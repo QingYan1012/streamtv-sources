@@ -1,0 +1,44 @@
+name: 7x24h Sync & Package IPTV Sources
+
+on:
+  schedule:
+    # Run every 2 hours around the clock (7x24h)
+    - cron: '0 */2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Scan, probe, deduplicate, and package live.m3u
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python scripts/sync.py \
+            --root . \
+            --repo "${{ github.repository }}" \
+            --branch "${{ github.ref_name }}" \
+            --discover
+
+      - name: Commit and push updated subscription
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add live.m3u live.txt status.json
+          if git diff --cached --quiet; then
+            echo "No source changes."
+          else
+            git commit -m "chore(sync): update live.m3u & live.txt"
+            git push
+          fi
