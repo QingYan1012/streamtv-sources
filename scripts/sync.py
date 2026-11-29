@@ -58,15 +58,61 @@ def normalize_name(name: str) -> str:
 
 def infer_group(name: str, existing: str) -> str:
     upper = name.upper()
+    if any(k in upper for k in ("4K", "8K", "UHD")) or "超高清" in name:
+        return "4K/超高清"
     if "CCTV" in upper or "CGTN" in upper or "央视" in name:
         return "央视频道"
     if "卫视" in name:
         return "卫视频道"
-    if any(k in name for k in ("翡翠", "明珠", "凤凰", "TVB", "香港", "澳门", "台湾", "东森", "中天")):
-        return "港澳台"
+    if any(
+        k in name
+        for k in ("翡翠", "明珠", "凤凰", "香港", "澳门", "台湾", "东森", "中天", "纬来", "民视", "台视", "中视", "华视", "三立", "年代", "八大", "爱尔达", "无线")
+    ) or any(k in upper for k in ("TVB", "VIUTV", "RTHK", "TVBS", "HOY")):
+        return "港澳台频道"
+    if any(k in name for k in ("少儿", "卡通", "动漫", "动画", "金鹰", "卡酷", "炫动", "优漫", "嘉佳", "哈哈")):
+        return "少儿动画"
+    if any(k in name for k in ("体育", "足球", "篮球", "高尔夫", "网球", "台球", "棋牌", "电竞", "赛事")):
+        return "体育赛事"
+    if any(k in name for k in ("影院", "剧场", "电影", "戏曲", "梨园", "动作", "喜剧", "经典", "家庭影")):
+        return "影视剧场"
+    if any(k in name for k in ("新闻", "财经", "资讯", "纪实", "探索", "科教", "法治", "军事", "国防")):
+        return "新闻财经"
+    if any(k in name for k in ("音乐", "综艺", "娱乐", "相声", "歌舞", "生活", "美食", "旅游")):
+        return "音乐综艺"
+    if any(
+        k in upper
+        for k in ("BBC", "CNN", "NHK", "KBS", "SBS", "MBC", "ARIRANG", "DW", "FRANCE", "JAZEERA", "BLOOMBERG", "CNA", "DISCOVERY", "NATGEO", "FOX", "HBO")
+    ):
+        return "国际频道"
+    if any(
+        k in name
+        for k in (
+            "北京", "上海", "天津", "重庆", "广东", "广州", "深圳", "珠江", "江苏", "南京", "浙江", "杭州",
+            "山东", "青岛", "四川", "成都", "湖北", "武汉", "湖南", "长沙", "河南", "郑州", "河北",
+            "辽宁", "沈阳", "吉林", "黑龙江", "陕西", "西安", "福建", "厦门", "江西", "安徽", "合肥",
+            "云南", "贵州", "广西", "海南", "山西", "甘肃", "青海", "宁夏", "新疆", "西藏", "内蒙",
+        )
+    ):
+        return "地方频道"
     if existing and existing.lower() not in ("undefined", "general", "未分组", ""):
         return existing
     return "其他频道"
+
+
+GROUP_ORDER = {
+    "央视频道": 0,
+    "卫视频道": 1,
+    "4K/超高清": 2,
+    "影视剧场": 3,
+    "体育赛事": 4,
+    "少儿动画": 5,
+    "新闻财经": 6,
+    "音乐综艺": 7,
+    "港澳台频道": 8,
+    "地方频道": 9,
+    "国际频道": 10,
+    "其他频道": 11,
+}
 
 
 def _extract_attr(line: str, key: str) -> str:
@@ -173,6 +219,46 @@ def _is_playlist_candidate(path: str, size: int) -> bool:
         "docs/",
     )
     return not any(token in lower for token in blocked)
+
+
+def extract_playlist_links(text: str, base_url: str) -> list[str]:
+    """Extract .m3u / .m3u8 / .txt playlist links from HTML/Markdown forum or index pages."""
+    found: list[str] = []
+    for match in re.findall(r'https?://[^\s"\'<>()]+\.(?:m3u8?|txt)', text, flags=re.IGNORECASE):
+        found.append(match.strip())
+    for rel in re.findall(r'href=["\']([^"\']+\.(?:m3u8?|txt))["\']', text, flags=re.IGNORECASE):
+        if not rel.startswith(("http://", "https://")):
+            found.append(urllib.parse.urljoin(base_url, rel))
+    return list(dict.fromkeys(found))
+
+
+def is_curated_source(entries: list[ChannelEntry], *, sample_size: int = 12, min_ok: int = 2) -> bool:
+    """精选准入：至少 10 个频道，且抽检可用率达标才写入 upstream.txt。"""
+    if len(entries) < 10:
+        return False
+    step = max(1, len(entries) // sample_size)
+    sample = entries[::step][:sample_size]
+    ok_count = 0
+    with concurrent.futures.ThreadPoolExecutor(max_workers=min(12, len(sample))) as pool:
+        for _, ok in pool.map(lambda e: probe_stream(e, 4.0), sample):
+            if ok:
+                ok_count += 1
+    return ok_count >= min_ok
+
+
+def discover_external_index_pages(pages: list[str]) -> list[str]:
+    """Scan non-GitHub forums, index pages, and regional directories for playlist links."""
+    found: list[str] = []
+    for page in pages:
+        try:
+            text = fetch_text(page, timeout=10.0)
+            if "#EXTINF" in text or ",#genre#" in text:
+                found.append(page)
+            else:
+                found.extend(extract_playlist_links(text, page)[:10])
+        except Exception as exc:  # noqa: BLE001
+            print(f"[warn] index page skip {page}: {exc}")
+    return list(dict.fromkeys(found))
 
 
 def discover_github_playlists(
@@ -364,8 +450,22 @@ def main() -> int:
     manual_set = set(manual_urls)
 
     if not args.merge_only:
+        index_pages_file = root / "index_pages.txt"
+        external_pages: list[str] = []
+        if index_pages_file.exists():
+            external_pages = [
+                line.strip()
+                for line in index_pages_file.read_text(encoding="utf-8", errors="replace").splitlines()
+                if line.strip() and not line.strip().startswith("#")
+            ]
+
         discovered_candidates = (
-            discover_github_playlists(own_repo=args.repo) if args.discover else []
+            [
+                *discover_github_playlists(own_repo=args.repo),
+                *discover_external_index_pages(external_pages),
+            ]
+            if args.discover
+            else []
         )
         valid_auto: list[str] = []
         for url in dict.fromkeys([*auto_urls, *discovered_candidates]):
@@ -377,9 +477,15 @@ def main() -> int:
                 continue
             try:
                 parsed = parse_playlist(fetch_text(url))
-                if len(parsed) >= 5:
+                # 已入库的自动源要求至少 5 条；新发现的候选源走精选准入（抽检通过才入库）。
+                if url in auto_urls:
+                    if len(parsed) >= 5:
+                        raw_entries.extend(parsed)
+                        valid_auto.append(url)
+                elif is_curated_source(parsed):
                     raw_entries.extend(parsed)
                     valid_auto.append(url)
+                    print(f"[curated] added {url} ({len(parsed)} channels)")
             except Exception as exc:  # noqa: BLE001
                 print(f"[warn] skip auto upstream {url}: {exc}")
 
@@ -411,7 +517,7 @@ def main() -> int:
                 if ok:
                     healthy.append(entry)
 
-    group_order = {"央视频道": 0, "卫视频道": 1, "港澳台": 2, "其他频道": 3}
+    group_order = GROUP_ORDER
     grouped: dict[str, list[ChannelEntry]] = {}
     for entry in healthy:
         grouped.setdefault(normalize_name(entry.name), []).append(entry)
