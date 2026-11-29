@@ -2,8 +2,8 @@ name: 7x24h Sync & Package IPTV Sources
 
 on:
   schedule:
-    # Run every 2 hours around the clock (7x24h)
-    - cron: '0 */2 * * *'
+    # Run every 2 hours at an off-peak minute to avoid GitHub :00 cron delays
+    - cron: '23 */2 * * *'
   workflow_dispatch:
 
 permissions:
