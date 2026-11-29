@@ -142,28 +142,126 @@ def fetch_text(url: str, timeout: float = 15.0, headers: dict[str, str] | None =
         return raw.decode("gbk", errors="replace")
 
 
-def discover_github_playlists(max_repos: int = 8) -> list[str]:
+DISCOVERY_MARKER = "# --- Auto-discovered GitHub IPTV sources ---"
+DISCOVERY_QUERIES = (
+    "iptv 直播源 in:name,description,readme",
+    "iptv m3u cn in:name,description",
+    "iptv-api in:name,description",
+    "iptv ipv4 m3u txt in:name,description",
+)
+
+
+def _is_playlist_candidate(path: str, size: int) -> bool:
+    if size < 200 or size > 5 * 1024 * 1024:
+        return False
+    lower = path.lower()
+    if not lower.endswith((".m3u", ".m3u8", ".txt")):
+        return False
+    blocked = (
+        "readme",
+        "license",
+        "requirements",
+        "changelog",
+        "contributing",
+        "package",
+        "tsconfig",
+        ".github/",
+        "node_modules/",
+        "test/",
+        "tests/",
+        "doc/",
+        "docs/",
+    )
+    return not any(token in lower for token in blocked)
+
+
+def discover_github_playlists(
+    *,
+    own_repo: str,
+    max_repos_per_query: int = 6,
+    max_files_per_repo: int = 3,
+    max_total: int = 30,
+) -> list[str]:
     token = os.environ.get("GITHUB_TOKEN", "").strip()
     headers = {"Accept": "application/vnd.github+json"}
     if token:
         headers["Authorization"] = f"Bearer {token}"
-    query = urllib.parse.quote("iptv m3u cn in:name,description")
-    api_url = f"https://api.github.com/search/repositories?q={query}&sort=updated&order=desc&per_page={max_repos}"
-    discovered: list[str] = []
-    try:
-        payload = json.loads(fetch_text(api_url, timeout=12.0, headers=headers))
-    except Exception as exc:  # noqa: BLE001
-        print(f"[warn] GitHub discovery failed: {exc}")
-        return discovered
 
-    for repo in payload.get("items", []):
-        full_name = repo.get("full_name")
-        branch = repo.get("default_branch") or "main"
-        if not full_name:
+    seen_repos: set[str] = {own_repo.lower()}
+    candidates: list[str] = []
+
+    for q in DISCOVERY_QUERIES:
+        if len(candidates) >= max_total:
+            break
+        query = urllib.parse.quote(q)
+        api_url = (
+            f"https://api.github.com/search/repositories"
+            f"?q={query}&sort=updated&order=desc&per_page={max_repos_per_query}"
+        )
+        try:
+            payload = json.loads(fetch_text(api_url, timeout=12.0, headers=headers))
+        except Exception as exc:  # noqa: BLE001
+            print(f"[warn] GitHub search failed ({q}): {exc}")
             continue
-        for candidate in ("live.m3u", "tv.m3u", "iptv.m3u", "cn.m3u", "playlist.m3u"):
-            discovered.append(f"https://raw.githubusercontent.com/{full_name}/{branch}/{candidate}")
-    return discovered
+
+        for repo in payload.get("items", []):
+            full_name = repo.get("full_name") or ""
+            branch = repo.get("default_branch") or "main"
+            if not full_name or full_name.lower() in seen_repos:
+                continue
+            seen_repos.add(full_name.lower())
+
+            tree_url = f"https://api.github.com/repos/{full_name}/git/trees/{branch}?recursive=1"
+            try:
+                tree_data = json.loads(fetch_text(tree_url, timeout=12.0, headers=headers))
+            except Exception as exc:  # noqa: BLE001
+                print(f"[warn] tree fetch failed ({full_name}): {exc}")
+                continue
+
+            picked = 0
+            for node in tree_data.get("tree", []):
+                if node.get("type") != "blob":
+                    continue
+                path = node.get("path") or ""
+                size = int(node.get("size") or 0)
+                if not _is_playlist_candidate(path, size):
+                    continue
+                encoded_path = "/".join(urllib.parse.quote(part) for part in path.split("/"))
+                candidates.append(f"https://raw.githubusercontent.com/{full_name}/{branch}/{encoded_path}")
+                picked += 1
+                if picked >= max_files_per_repo or len(candidates) >= max_total:
+                    break
+            if len(candidates) >= max_total:
+                break
+
+    return list(dict.fromkeys(candidates))
+
+
+def load_upstream_sections(upstream_file: Path) -> tuple[list[str], list[str]]:
+    manual: list[str] = []
+    auto: list[str] = []
+    in_auto = False
+    if not upstream_file.exists():
+        return manual, auto
+    for raw in upstream_file.read_text(encoding="utf-8", errors="replace").splitlines():
+        line = raw.strip()
+        if line == DISCOVERY_MARKER:
+            in_auto = True
+            continue
+        if not line or line.startswith("#"):
+            continue
+        (auto if in_auto else manual).append(line)
+    return list(dict.fromkeys(manual)), list(dict.fromkeys(auto))
+
+
+def save_upstream_sections(upstream_file: Path, manual: list[str], auto: list[str]) -> None:
+    lines = ["# 每行一个上游直播源地址（支持 M3U / M3U8 / TXT 格式，# 开头为注释）"]
+    lines.extend(manual)
+    if auto:
+        lines.append("")
+        lines.append(DISCOVERY_MARKER)
+        lines.extend(auto)
+    upstream_file.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
 def has_non_null_ts_packet(data: bytes) -> bool:
@@ -261,23 +359,38 @@ def main() -> int:
     if seed_file.exists():
         raw_entries.extend(parse_playlist(seed_file.read_text(encoding="utf-8", errors="replace")))
 
-    upstream_urls: list[str] = []
     upstream_file = root / "upstream.txt"
-    if upstream_file.exists():
-        for line in upstream_file.read_text(encoding="utf-8", errors="replace").splitlines():
-            u = line.strip()
-            if u and not u.startswith("#"):
-                upstream_urls.append(u)
-
-    if args.discover and not args.merge_only:
-        upstream_urls.extend(discover_github_playlists())
+    manual_urls, auto_urls = load_upstream_sections(upstream_file)
+    manual_set = set(manual_urls)
 
     if not args.merge_only:
-        for url in dict.fromkeys(upstream_urls):
+        discovered_candidates = (
+            discover_github_playlists(own_repo=args.repo) if args.discover else []
+        )
+        valid_auto: list[str] = []
+        for url in dict.fromkeys([*auto_urls, *discovered_candidates]):
+            if url in manual_set:
+                try:
+                    raw_entries.extend(parse_playlist(fetch_text(url)))
+                except Exception as exc:  # noqa: BLE001
+                    print(f"[warn] skip manual upstream {url}: {exc}")
+                continue
+            try:
+                parsed = parse_playlist(fetch_text(url))
+                if len(parsed) >= 5:
+                    raw_entries.extend(parsed)
+                    valid_auto.append(url)
+            except Exception as exc:  # noqa: BLE001
+                print(f"[warn] skip auto upstream {url}: {exc}")
+
+        for url in manual_urls:
             try:
                 raw_entries.extend(parse_playlist(fetch_text(url)))
             except Exception as exc:  # noqa: BLE001
-                print(f"[warn] skip upstream {url}: {exc}")
+                print(f"[warn] skip manual upstream {url}: {exc}")
+
+        if args.discover:
+            save_upstream_sections(upstream_file, manual_urls, valid_auto[:40])
 
     # Deduplicate strictly by stream URL.
     seen_urls: set[str] = set()
