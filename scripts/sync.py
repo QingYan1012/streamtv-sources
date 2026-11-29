@@ -390,7 +390,7 @@ def probe_stream(entry: ChannelEntry, timeout: float) -> tuple[ChannelEntry, boo
                 return entry, False
             entry.latency_ms = int((time.monotonic() - started) * 1000)
             return entry, True
-    except (urllib.error.URLError, TimeoutError, OSError, ValueError):
+    except Exception:  # noqa: BLE001
         return entry, False
 
 
@@ -433,8 +433,8 @@ def main() -> int:
     parser.add_argument("--branch", default="main")
     parser.add_argument("--discover", action="store_true", help="Discover extra GitHub IPTV repos via API")
     parser.add_argument("--merge-only", action="store_true", help="Skip network stream probing")
-    parser.add_argument("--timeout", type=float, default=7.0)
-    parser.add_argument("--workers", type=int, default=24)
+    parser.add_argument("--timeout", type=float, default=5.0)
+    parser.add_argument("--workers", type=int, default=48)
     parser.add_argument("--max-per-channel", type=int, default=4)
     args = parser.parse_args()
 
