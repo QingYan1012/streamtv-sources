@@ -44,6 +44,61 @@ class ChannelEntry:
     latency_ms: int | None = None
 
 
+def _hanzi_initial(ch: str) -> str:
+    """Return Pinyin initial (a-z) for common simplified Chinese characters via GBK table."""
+    if "a" <= ch <= "z" or "A" <= ch <= "Z":
+        return ch.lower()
+    if not ("\u4e00" <= ch <= "\u9fff"):
+        return ""
+    try:
+        b = ch.encode("gbk")
+    except UnicodeEncodeError:
+        return ch
+    if len(b) != 2:
+        return ch
+    code = b[0] * 256 + b[1]
+    table = (
+        (0xB0A1, "a"), (0xB0C5, "b"), (0xB2C1, "c"), (0xB4EE, "d"),
+        (0xB6EA, "e"), (0xB7A2, "f"), (0xB8C1, "g"), (0xB9FE, "h"),
+        (0xBBF7, "j"), (0xBFA6, "k"), (0xC0AC, "l"), (0xC2E8, "m"),
+        (0xC4C3, "n"), (0xC5B6, "o"), (0xC5BE, "p"), (0xC6DA, "q"),
+        (0xC8BB, "r"), (0xC8F6, "s"), (0xCBFA, "t"), (0xCDDA, "w"),
+        (0xCEF4, "x"), (0xD1B9, "y"), (0xD4D1, "z"),
+    )
+    if code < 0xB0A1 or code > 0xD7F9:
+        return ch
+    initial = "a"
+    for boundary, letter in table:
+        if code >= boundary:
+            initial = letter
+        else:
+            break
+    return initial
+
+
+def natural_pinyin_sort_key(name: str) -> tuple:
+    """Sort key: numbers sorted numerically, Chinese text sorted by Pinyin initials."""
+    cleaned = re.sub(
+        r"\b(8k|4k|uhd|fhd|full ?hd|hd|sd|2160p|1080p|1080i|720p|576p|480p|360p|240p)\b",
+        " ",
+        name,
+        flags=re.IGNORECASE,
+    )
+    cleaned = re.sub(r"\[[^\]]*\]", " ", cleaned).strip()
+    parts = re.split(r"(\d+)", cleaned)
+    tokens: list[tuple[int, int | str]] = []
+    for part in parts:
+        if not part:
+            continue
+        if part.isdigit():
+            tokens.append((0, int(part)))
+        else:
+            initials = "".join(_hanzi_initial(ch) for ch in part)
+            if initials:
+                tokens.append((1, initials))
+    return (tuple(tokens), name.lower())
+
+
 def normalize_name(name: str) -> str:
     cleaned = re.sub(
         r"\b(8k|4k|uhd|fhd|full ?hd|hd|sd|2160p|1080p|1080i|720p|576p|480p|360p|240p)\b",
@@ -369,7 +424,18 @@ def has_non_null_ts_packet(data: bytes) -> bool:
     return checked == 0
 
 
+def _first_hls_target(m3u8_text: str, base_url: str) -> str | None:
+    for raw in m3u8_text.splitlines():
+        line = raw.strip()
+        if not line or line.startswith("#"):
+            continue
+        return urllib.parse.urljoin(base_url, line)
+    return None
+
+
 def probe_stream(entry: ChannelEntry, timeout: float) -> tuple[ChannelEntry, bool]:
+    if "[not 24/7]" in entry.name.lower() or "[geo-blocked]" in entry.name.lower():
+        return entry, False
     started = time.monotonic()
     req = urllib.request.Request(entry.url, headers={"User-Agent": USER_AGENT})
     try:
@@ -384,8 +450,17 @@ def probe_stream(entry: ChannelEntry, timeout: float) -> tuple[ChannelEntry, boo
                 return entry, False
             if b"#EXTM3U" in chunk:
                 text = chunk.decode("utf-8", errors="ignore")
-                if "#EXTINF" not in text and ".ts" not in text and ".m3u8" not in text and "http" not in text:
+                target = _first_hls_target(text, resp.geturl() or entry.url)
+                if not target:
                     return entry, False
+                # Verify first sub-playlist or media segment is actually reachable.
+                seg_req = urllib.request.Request(target, headers={"User-Agent": USER_AGENT})
+                with urllib.request.urlopen(seg_req, timeout=timeout) as seg_resp:
+                    if not (200 <= seg_resp.status < 300):
+                        return entry, False
+                    seg_chunk = seg_resp.read(4096)
+                    if not seg_chunk:
+                        return entry, False
             elif not has_non_null_ts_packet(chunk):
                 return entry, False
             entry.latency_ms = int((time.monotonic() - started) * 1000)
@@ -433,9 +508,9 @@ def main() -> int:
     parser.add_argument("--branch", default="main")
     parser.add_argument("--discover", action="store_true", help="Discover extra GitHub IPTV repos via API")
     parser.add_argument("--merge-only", action="store_true", help="Skip network stream probing")
-    parser.add_argument("--timeout", type=float, default=5.0)
+    parser.add_argument("--timeout", type=float, default=4.0)
     parser.add_argument("--workers", type=int, default=48)
-    parser.add_argument("--max-per-channel", type=int, default=4)
+    parser.add_argument("--max-per-channel", type=int, default=3)
     args = parser.parse_args()
 
     root = Path(args.root)
@@ -527,7 +602,7 @@ def main() -> int:
         routes = sorted(grouped[key], key=lambda e: e.latency_ms if e.latency_ms is not None else 999999)
         final_entries.extend(routes[: args.max_per_channel])
 
-    final_entries.sort(key=lambda e: (group_order.get(e.group, 99), e.group, normalize_name(e.name)))
+    final_entries.sort(key=lambda e: (group_order.get(e.group, 99), e.group, natural_pinyin_sort_key(e.name)))
 
     sub_url = f"https://fastly.jsdelivr.net/gh/{args.repo}@{args.branch}/live.m3u"
     (root / "live.m3u").write_text(render_m3u(final_entries, sub_url=sub_url), encoding="utf-8")
