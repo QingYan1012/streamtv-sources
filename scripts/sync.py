@@ -42,6 +42,7 @@ class ChannelEntry:
     tvg_name: str = ""
     tvg_logo: str = ""
     latency_ms: int | None = None
+    is_adult: bool = False
 
 
 def _hanzi_initial(ch: str) -> str:
@@ -112,20 +113,35 @@ def normalize_name(name: str) -> str:
 
 
 _ADULT_ASCII_RE = re.compile(
-    r"(?:^|[^a-z0-9])(18\+|xxx|porn|nsfw|adult|hentai|erotic|jav|milf|sex|onlyfans|mycamtv|chaturbate|stripchat|cam4|bongacams|xvideos|pornhub|redtube|playboy|brazzers|penthouse)(?:[^a-z0-9]|$)",
+    r"(?:^|[^a-z0-9])(18\+|xxx|porn|nsfw|adult|hentai|erotic|jav|milf|sex|onlyfans|cam4|creampie|creampied|blowjob|handjob|threesome|cuckold|interracial|bigtits|bigdick|bigass|fetish|bdsm|pornstar|uncensored)(?:[^a-z0-9]|$)",
+    flags=re.IGNORECASE,
+)
+_ADULT_SUBSTR_RE = re.compile(
+    r"(adultiptv|redtraffic|mycamtv|chaturbate|stripchat|bongacams|onlyfans|pornhub|xvideos|redtube|brazzers|playboy|penthouse|fluxuslust|ddyunbo|ph[0-9a-f]{10,})",
     flags=re.IGNORECASE,
 )
 _ADULT_CN_WORDS = (
-    "成人", "福利", "伦理", "午夜", "情色", "十八禁", "里番", "无码", "有码", "三级", "色情",
+    "成人", "福利", "伦理", "午夜", "情色", "十八禁", "里番", "无码", "無碼", "有码", "有碼", "三级", "色情",
+    "小屁孩", "🈲", "二本道", "三本道", "一本道", "松视", "潘多拉欧美", "粉红台", "惊艳台", "玩美台",
+    "18岁", "18歲", "包皮", "屁股", "高潮", "自慰", "性爱", "性愛", "做爱", "做愛", "口交", "肛交",
+    "巨乳", "大奶", "内射", "內射", "潮吹", "熟女", "乱伦", "亂倫", "调教", "調教", "女优", "女優",
+    "麻豆", "糖心", "抖阴", "抖陰", "作弊秘书", "作弊秘書", "白妻", "娇小青少年", "嬌小青少年", "乱搞",
 )
 
 
+def is_adult_url(url: str) -> bool:
+    """Detect whether an upstream playlist URL itself is dedicated to 18+ content."""
+    return bool(_ADULT_SUBSTR_RE.search(url) or _ADULT_ASCII_RE.search(url))
+
+
 def is_adult_entry(entry: ChannelEntry) -> bool:
-    """Detect 18+ / adult channels by name, group, or URL so they stay isolated."""
+    """Detect 18+ / adult channels by upstream flag, name, group, or URL so they stay isolated."""
+    if entry.is_adult:
+        return True
     haystack = f"{entry.name} {entry.group} {entry.url}"
     if any(w in haystack for w in _ADULT_CN_WORDS):
         return True
-    return bool(_ADULT_ASCII_RE.search(haystack))
+    return bool(_ADULT_SUBSTR_RE.search(haystack) or _ADULT_ASCII_RE.search(haystack))
 
 
 def _package_subset(
@@ -580,14 +596,22 @@ def main() -> int:
         )
         valid_auto: list[str] = []
         for url in dict.fromkeys([*auto_urls, *discovered_candidates]):
+            adult_source = is_adult_url(url)
             if url in manual_set:
                 try:
-                    raw_entries.extend(parse_playlist(fetch_text(url)))
+                    parsed = parse_playlist(fetch_text(url))
+                    if adult_source:
+                        for e in parsed:
+                            e.is_adult = True
+                    raw_entries.extend(parsed)
                 except Exception as exc:  # noqa: BLE001
                     print(f"[warn] skip manual upstream {url}: {exc}")
                 continue
             try:
                 parsed = parse_playlist(fetch_text(url))
+                if adult_source:
+                    for e in parsed:
+                        e.is_adult = True
                 # 已入库的自动源要求至少 5 条；新发现的候选源走精选准入（抽检通过才入库）。
                 if url in auto_urls:
                     if len(parsed) >= 5:
@@ -602,7 +626,11 @@ def main() -> int:
 
         for url in manual_urls:
             try:
-                raw_entries.extend(parse_playlist(fetch_text(url)))
+                parsed = parse_playlist(fetch_text(url))
+                if is_adult_url(url):
+                    for e in parsed:
+                        e.is_adult = True
+                raw_entries.extend(parsed)
             except Exception as exc:  # noqa: BLE001
                 print(f"[warn] skip manual upstream {url}: {exc}")
 
