@@ -1,23 +1,17 @@
 {
-  "updated_at": "2026-11-30T04:20:57.318408+00:00",
-  "total_scanned": 50489,
-  "healthy_streams": 30702,
-  "published_streams": 14090,
-  "unique_channels": 11524,
+  "updated_at": "2026-11-30T08:16:04.635487+00:00",
+  "total_scanned": 57595,
+  "healthy_streams": 34154,
+  "published_streams": 14499,
+  "unique_channels": 11736,
   "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/live.m3u",
-  "adult": {
-    "healthy_streams": 15248,
-    "published_streams": 15248,
-    "unique_channels": 15244,
-    "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/adult.m3u"
-  },
   "categories": {
     "zh": {
-      "streams": 6961,
+      "streams": 5789,
       "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/zh.m3u"
     },
     "en": {
-      "streams": 4407,
+      "streams": 5599,
       "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/en.m3u"
     },
     "ja": {
@@ -25,28 +19,34 @@
       "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/ja.m3u"
     },
     "ko": {
-      "streams": 64,
+      "streams": 66,
       "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/ko.m3u"
     },
     "multi": {
-      "streams": 2642,
+      "streams": 3029,
       "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/multi.m3u"
     },
     "cn": {
-      "streams": 6961,
+      "streams": 5789,
       "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn.m3u"
     },
     "cn_cctv": {
-      "streams": 197,
+      "streams": 214,
       "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_cctv.m3u"
     },
     "cn_local": {
-      "streams": 319,
+      "streams": 389,
       "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_local.m3u"
     },
     "cn_third": {
-      "streams": 6445,
+      "streams": 5186,
       "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_third.m3u"
     }
+  },
+  "adult": {
+    "healthy_streams": 18229,
+    "published_streams": 18229,
+    "unique_channels": 18224,
+    "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/adult.m3u"
   }
 }
