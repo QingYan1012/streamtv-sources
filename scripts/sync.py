@@ -190,6 +190,35 @@ def is_adult_entry(entry: ChannelEntry) -> bool:
     return bool(_ADULT_SUBSTR_RE.search(haystack) or _ADULT_ASCII_RE.search(haystack))
 
 
+def clean_channel_name(name: str) -> str:
+    """Strip HD and resolution/codec tags from channel display names (keep CCTV-4K/8K)."""
+    trimmed = name.strip()
+    if re.match(r"^cctv[\s\-_]*(4k|8k)(?:\b|$)", trimmed, flags=re.IGNORECASE):
+        cleaned = re.sub(
+            r"[\(\[（【]\s*(?:uhd|fhd|full ?hd|hd|sd|2160p|1080p|1080i|720p|720i|576p|576i|480p|480i|360p|240p|hevc|h\.?265|h\.?264|hdr|sdr|s)\s*[\)\]）】]",
+            " ",
+            trimmed,
+            flags=re.IGNORECASE,
+        )
+        return re.sub(r"\s+", " ", cleaned).strip()
+    cleaned = re.sub(
+        r"[\(\[（【]\s*(?:8k|4k|uhd|fhd|full ?hd|hd|sd|2160p|1080p|1080i|720p|720i|576p|576i|480p|480i|360p|240p|hevc|h\.?265|h\.?264|hdr|sdr|s|\d{3,4})\s*[\)\]）】]",
+        " ",
+        trimmed,
+        flags=re.IGNORECASE,
+    )
+    cleaned = re.sub(
+        r"\b(?:8k|4k|uhd|fhd|full ?hd|hd|sd|2160p|1080p|1080i|720p|720i|576p|576i|480p|480i|360p|240p|hevc|h\.?265|h\.?264|hdr|sdr)\b",
+        " ",
+        cleaned,
+        flags=re.IGNORECASE,
+    )
+    cleaned = re.sub(r"(超高清|全高清|超蓝光|蓝光|超清|标清|高清|极清|原画)", " ", cleaned)
+    cleaned = re.sub(r"\s+", " ", cleaned)
+    cleaned = re.sub(r"[\s\-_]+$", "", cleaned).strip()
+    return cleaned or trimmed
+
+
 def _package_subset(
     entries: list[ChannelEntry],
     *,
@@ -222,6 +251,9 @@ def _package_subset(
             for r in picked:
                 if r.tvg_logo and "imgur.com" in r.tvg_logo.lower():
                     r.tvg_logo = ""
+        for r in picked:
+            r.name = clean_channel_name(r.name)
+            r.tvg_name = clean_channel_name(r.tvg_name or r.name)
         final_entries.extend(picked)
 
     def _is_tail(name: str) -> int:
