@@ -501,9 +501,21 @@ def fetch_text(url: str, timeout: float = 15.0, headers: dict[str, str] | None =
 DISCOVERY_MARKER = "# --- Auto-discovered GitHub IPTV sources ---"
 DISCOVERY_QUERIES = (
     "iptv 直播源 in:name,description,readme",
+    "iptv m3u in:name,description,readme",
     "iptv m3u cn in:name,description",
     "iptv-api in:name,description",
-    "iptv ipv4 m3u txt in:name,description",
+    "iptv ipv4 ipv6 m3u txt in:name,description",
+    "tvbox live m3u in:name,description,readme",
+    "m3u8 live tv streams in:name,description",
+    "free tv iptv m3u in:name,description",
+    "japan korea iptv m3u in:name,description,readme",
+    "iptv-org in:name,description",
+)
+WEB_SEARCH_QUERIES = (
+    "iptv m3u8 直播源",
+    "iptv playlist m3u github",
+    "tvbox live.txt 直播源",
+    "free iptv m3u8 streams",
 )
 
 
@@ -556,19 +568,92 @@ def is_curated_source(entries: list[ChannelEntry], *, sample_size: int = 12, min
     return ok_count >= min_ok
 
 
-def discover_external_index_pages(pages: list[str]) -> list[str]:
-    """Scan non-GitHub forums, index pages, and regional directories for playlist links."""
-    found: list[str] = []
-    for page in pages:
+def _extract_github_repos(text: str) -> list[str]:
+    repos: list[str] = []
+    for owner, repo in re.findall(r"https?://github\.com/([A-Za-z0-9_.-]+)/([A-Za-z0-9_.-]+)", text):
+        repo = repo.removesuffix(".git")
+        if owner.lower() in ("topics", "search", "explore", "orgs", "settings", "features", "marketplace"):
+            continue
+        if repo.lower() in ("issues", "pulls", "actions", "wiki", "releases", "blob", "tree"):
+            continue
+        repos.append(f"{owner}/{repo}")
+    return list(dict.fromkeys(repos))
+
+
+def discover_external_index_pages(pages: list[str], *, max_pages: int = 30, max_links: int = 150) -> tuple[list[str], list[str]]:
+    """Crawl non-GitHub forums, index pages, and web directories (2-hop) for playlist links & GitHub repos."""
+    found_playlists: list[str] = []
+    found_repos: list[str] = []
+    visited: set[str] = set()
+    queue: list[tuple[str, int]] = [(p, 0) for p in pages]
+
+    while queue and len(visited) < max_pages and len(found_playlists) < max_links:
+        page, depth = queue.pop(0)
+        if page in visited:
+            continue
+        visited.add(page)
         try:
             text = fetch_text(page, timeout=10.0)
             if "#EXTINF" in text or ",#genre#" in text:
-                found.append(page)
-            else:
-                found.extend(extract_playlist_links(text, page)[:10])
+                found_playlists.append(page)
+                continue
+            found_playlists.extend(extract_playlist_links(text, page)[:20])
+            found_repos.extend(_extract_github_repos(text))
+            if depth == 0:
+                # 1-hop follow sub-pages that look like IPTV/live/playlist directories
+                for sub in re.findall(r'href=["\'](https?://[^"\'#\s]+)["\']', text, flags=re.IGNORECASE):
+                    low = sub.lower()
+                    if any(k in low for k in ("iptv", "m3u", "live", "tv", "playlist", "zhibo")) and not low.endswith((".png", ".jpg", ".css", ".js", ".ico", ".svg")):
+                        if sub not in visited and len(queue) < max_pages:
+                            queue.append((sub, 1))
         except Exception as exc:  # noqa: BLE001
             print(f"[warn] index page skip {page}: {exc}")
-    return list(dict.fromkeys(found))
+    return list(dict.fromkeys(found_playlists))[:max_links], list(dict.fromkeys(found_repos))
+
+
+def discover_web_sources(*, max_results_per_query: int = 12) -> tuple[list[str], list[str], list[str]]:
+    """Search the open web (DuckDuckGo HTML + GitHub Topics) for IPTV playlists, index pages, and repos."""
+    playlists: list[str] = []
+    index_pages: list[str] = []
+    repos: list[str] = []
+    browser_headers = {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+    }
+
+    for topic_url in ("https://github.com/topics/iptv", "https://github.com/topics/m3u", "https://github.com/topics/iptv-channels"):
+        try:
+            html = fetch_text(topic_url, timeout=10.0, headers=browser_headers)
+            repos.extend(_extract_github_repos(html)[:20])
+        except Exception as exc:  # noqa: BLE001
+            print(f"[warn] topic crawl skip {topic_url}: {exc}")
+
+    for q in WEB_SEARCH_QUERIES:
+        search_url = f"https://html.duckduckgo.com/html/?q={urllib.parse.quote(q)}"
+        try:
+            html = fetch_text(search_url, timeout=10.0, headers=browser_headers)
+            raw_links = re.findall(r'uddg=([^&"\'>]+)', html)
+            decoded_links = [urllib.parse.unquote(u) for u in raw_links]
+            decoded_links.extend(re.findall(r'https?://[^\s"\'<>()]+\.(?:m3u8?|txt)', html, flags=re.IGNORECASE))
+            count = 0
+            for link in dict.fromkeys(decoded_links):
+                if not link.startswith(("http://", "https://")):
+                    continue
+                low = link.lower()
+                if any(b in low for b in ("duckduckgo.com", "google.com", "bing.com", "youtube.com", "bilibili.com")):
+                    continue
+                if low.endswith((".m3u", ".m3u8", ".txt")):
+                    playlists.append(link)
+                elif "github.com/" in low:
+                    repos.extend(_extract_github_repos(link))
+                else:
+                    index_pages.append(link)
+                count += 1
+                if count >= max_results_per_query:
+                    break
+        except Exception as exc:  # noqa: BLE001
+            print(f"[warn] web search skip ({q}): {exc}")
+
+    return list(dict.fromkeys(playlists)), list(dict.fromkeys(index_pages)), list(dict.fromkeys(repos))
 
 
 CURATED_GITHUB_REPOS = (
@@ -581,9 +666,10 @@ CURATED_GITHUB_REPOS = (
 def discover_github_playlists(
     *,
     own_repo: str,
-    max_repos_per_query: int = 6,
-    max_files_per_repo: int = 3,
-    max_total: int = 50,
+    extra_repos: list[str] | None = None,
+    max_repos_per_query: int = 10,
+    max_files_per_repo: int = 4,
+    max_total: int = 120,
 ) -> list[str]:
     token = os.environ.get("GITHUB_TOKEN", "").strip()
     headers = {"Accept": "application/vnd.github+json"}
@@ -611,10 +697,13 @@ def discover_github_playlists(
         if not tree_data:
             return
         picked = 0
+        readme_path = ""
         for node in tree_data.get("tree", []):
             if node.get("type") != "blob":
                 continue
             path = node.get("path") or ""
+            if not readme_path and path.lower() in ("readme.md", "readme.zh-cn.md"):
+                readme_path = path
             size = int(node.get("size") or 0)
             if not _is_playlist_candidate(path, size):
                 continue
@@ -623,8 +712,17 @@ def discover_github_playlists(
             picked += 1
             if picked >= max_files_per_repo or len(candidates) >= max_total:
                 break
+        if readme_path and len(candidates) < max_total:
+            try:
+                readme_url = f"https://raw.githubusercontent.com/{full_name}/{used_branch}/{readme_path}"
+                readme_text = fetch_text(readme_url, timeout=8.0)
+                for ext_link in extract_playlist_links(readme_text, readme_url)[:4]:
+                    if ext_link not in candidates:
+                        candidates.append(ext_link)
+            except Exception:  # noqa: BLE001
+                pass
 
-    for repo_name in CURATED_GITHUB_REPOS:
+    for repo_name in [*CURATED_GITHUB_REPOS, *(extra_repos or [])]:
         if len(candidates) >= max_total:
             break
         _scan_repo(repo_name)
@@ -809,14 +907,20 @@ def main() -> int:
                 if line.strip() and not line.strip().startswith("#")
             ]
 
-        discovered_candidates = (
-            [
-                *discover_github_playlists(own_repo=args.repo),
-                *discover_external_index_pages(external_pages),
-            ]
-            if args.discover
-            else []
-        )
+        if args.discover:
+            web_playlists, web_index_pages, web_repos = discover_web_sources()
+            idx_playlists, idx_repos = discover_external_index_pages(
+                list(dict.fromkeys([*external_pages, *web_index_pages]))
+            )
+            gh_playlists = discover_github_playlists(
+                own_repo=args.repo,
+                extra_repos=list(dict.fromkeys([*web_repos, *idx_repos])),
+            )
+            discovered_candidates = list(
+                dict.fromkeys([*web_playlists, *idx_playlists, *gh_playlists])
+            )
+        else:
+            discovered_candidates = []
         valid_auto: list[str] = []
         for url in dict.fromkeys([*auto_urls, *discovered_candidates]):
             adult_source = is_adult_url(url)
@@ -858,7 +962,7 @@ def main() -> int:
                 print(f"[warn] skip manual upstream {url}: {exc}")
 
         if args.discover:
-            save_upstream_sections(upstream_file, manual_urls, valid_auto[:80])
+            save_upstream_sections(upstream_file, manual_urls, valid_auto[:150])
 
     # Deduplicate strictly by stream URL and filter ad/spam channels.
     seen_urls: set[str] = set()
