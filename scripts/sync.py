@@ -80,7 +80,7 @@ def _hanzi_initial(ch: str) -> str:
 def natural_pinyin_sort_key(name: str) -> tuple:
     """Sort key: numbers sorted numerically, Chinese text sorted by Pinyin initials."""
     cleaned = re.sub(
-        r"\b(8k|4k|uhd|fhd|full ?hd|hd|sd|2160p|1080p|1080i|720p|576p|480p|360p|240p)\b",
+        r"\b(8k|4k|uhd|fhd|full ?hd|hd|sd|2160p|1080p|1080i|720p|720i|576p|576i|480p|480i|360p|240p)\b",
         " ",
         name,
         flags=re.IGNORECASE,
@@ -102,7 +102,7 @@ def natural_pinyin_sort_key(name: str) -> tuple:
 
 def normalize_name(name: str) -> str:
     cleaned = re.sub(
-        r"\b(8k|4k|uhd|fhd|full ?hd|hd|sd|2160p|1080p|1080i|720p|576p|480p|360p|240p)\b",
+        r"\b(8k|4k|uhd|fhd|full ?hd|hd|sd|2160p|1080p|1080i|720p|720i|576p|576i|480p|480i|360p|240p)\b",
         " ",
         name,
         flags=re.IGNORECASE,
@@ -110,6 +110,52 @@ def normalize_name(name: str) -> str:
     cleaned = re.sub(r"(超高清|全高清|超蓝光|蓝光|超清|标清|高清|极清|原画)", " ", cleaned)
     cleaned = re.sub(r"\[[^\]]*\]", " ", cleaned)
     return re.sub(r"[\s\-_.()\[\]]+", "", cleaned.lower()) or name.strip().lower()
+
+
+_AD_CN_WORDS = (
+    "广告", "购物", "商城", "直播带货", "卖货", "淘宝", "拼多多", "京东购物",
+    "微信号", "微信群", "公众号", "QQ群", "加群", "刷单", "兼职",
+    "博彩", "棋牌", "新葡京", "威尼斯人", "太阳城", "彩票", "六合彩",
+    "私服", "外挂", "代练", "招商", "加盟", "男科", "妇科",
+    "防迷路", "永久地址", "最新地址", "备用网址", "试看频道", "测试频道",
+    "温馨提示", "频道公告", "扫码", "联系客服",
+)
+_AD_URL_RE = re.compile(
+    r"(taobao\.com|pinduoduo\.com|jd\.com/ad|guanggao|/ad/|/ads/|promo|banner)",
+    flags=re.IGNORECASE,
+)
+
+
+def is_ad_entry(entry: ChannelEntry) -> bool:
+    """Filter out advertisement, shopping, gambling, and spam/notice channels."""
+    haystack = f"{entry.name} {entry.group}"
+    if any(w in haystack for w in _AD_CN_WORDS):
+        return True
+    if _AD_URL_RE.search(entry.url):
+        return True
+    return False
+
+
+_UNIFIED_LOGO_BASE = "https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv"
+_CCTV_LOGO_RE = re.compile(r"^cctv(\d+\+?)(?:综合|财经|综艺|中文国际|体育赛事|体育|电影|国防军事|军事农业|电视剧|纪录|科教|戏曲|社会与法|新闻|少儿|音乐|奥林匹克|农业农村)?(?:频道|台)?$")
+
+
+def unified_logo_for(name: str) -> str:
+    """Map common channels to a single unified logo source (fanmingming/live CDN)."""
+    if "伴音" in name or "半音" in name or "支持" in name:
+        return ""
+    norm = normalize_name(name)
+    if norm in ("cctv4k", "cctv8k"):
+        return f"{_UNIFIED_LOGO_BASE}/{norm.upper()}.png"
+    m = _CCTV_LOGO_RE.match(norm)
+    if m:
+        return f"{_UNIFIED_LOGO_BASE}/CCTV{m.group(1)}.png"
+    if norm.startswith("cgtn"):
+        return f"{_UNIFIED_LOGO_BASE}/CGTN.png"
+    if "卫视" in norm and len(norm) <= 8:
+        clean = norm[:-1] if norm.endswith("卫视台") else norm
+        return f"{_UNIFIED_LOGO_BASE}/{urllib.parse.quote(clean)}.png"
+    return ""
 
 
 _ADULT_ASCII_RE = re.compile(
@@ -157,21 +203,25 @@ def _package_subset(
     final_entries: list[ChannelEntry] = []
     for key in sorted(grouped.keys()):
         routes = sorted(grouped[key], key=lambda e: e.latency_ms if e.latency_ms is not None else 999999)
-        best_logo = ""
-        for r in routes:
-            if not r.logo:
-                continue
-            low = r.logo.lower()
-            if "gitee.com" not in low and "imgur.com" not in low:
-                best_logo = r.logo
-                break
-            if not best_logo:
-                best_logo = r.logo
+        unified = unified_logo_for(routes[0].name)
+        best_logo = unified
+        if not best_logo:
+            for r in routes:
+                if not r.tvg_logo:
+                    continue
+                low = r.tvg_logo.lower()
+                if "gitee.com" not in low and "imgur.com" not in low:
+                    best_logo = r.tvg_logo
+                    break
         picked = routes[:max_per_channel]
         if best_logo:
             for r in picked:
-                if not r.logo:
-                    r.logo = best_logo
+                if unified or not r.tvg_logo or "imgur.com" in r.tvg_logo.lower() or "gitee.com" in r.tvg_logo.lower():
+                    r.tvg_logo = best_logo
+        else:
+            for r in picked:
+                if r.tvg_logo and "imgur.com" in r.tvg_logo.lower():
+                    r.tvg_logo = ""
         final_entries.extend(picked)
 
     def _is_tail(name: str) -> int:
@@ -489,12 +539,19 @@ def discover_external_index_pages(pages: list[str]) -> list[str]:
     return list(dict.fromkeys(found))
 
 
+CURATED_GITHUB_REPOS = (
+    "CCSH/IPTV",
+    "fanmingming/live",
+    "lqtv/lqtv.github.io",
+)
+
+
 def discover_github_playlists(
     *,
     own_repo: str,
     max_repos_per_query: int = 6,
     max_files_per_repo: int = 3,
-    max_total: int = 30,
+    max_total: int = 50,
 ) -> list[str]:
     token = os.environ.get("GITHUB_TOKEN", "").strip()
     headers = {"Accept": "application/vnd.github+json"}
@@ -503,6 +560,42 @@ def discover_github_playlists(
 
     seen_repos: set[str] = {own_repo.lower()}
     candidates: list[str] = []
+
+    def _scan_repo(full_name: str, branch: str | None = None) -> None:
+        if not full_name or full_name.lower() in seen_repos:
+            return
+        seen_repos.add(full_name.lower())
+        branches = [branch] if branch else ["main", "master"]
+        tree_data = None
+        used_branch = branches[0]
+        for br in branches:
+            tree_url = f"https://api.github.com/repos/{full_name}/git/trees/{br}?recursive=1"
+            try:
+                tree_data = json.loads(fetch_text(tree_url, timeout=12.0, headers=headers))
+                used_branch = br
+                break
+            except Exception:  # noqa: BLE001
+                continue
+        if not tree_data:
+            return
+        picked = 0
+        for node in tree_data.get("tree", []):
+            if node.get("type") != "blob":
+                continue
+            path = node.get("path") or ""
+            size = int(node.get("size") or 0)
+            if not _is_playlist_candidate(path, size):
+                continue
+            encoded_path = "/".join(urllib.parse.quote(part) for part in path.split("/"))
+            candidates.append(f"https://raw.githubusercontent.com/{full_name}/{used_branch}/{encoded_path}")
+            picked += 1
+            if picked >= max_files_per_repo or len(candidates) >= max_total:
+                break
+
+    for repo_name in CURATED_GITHUB_REPOS:
+        if len(candidates) >= max_total:
+            break
+        _scan_repo(repo_name)
 
     for q in DISCOVERY_QUERIES:
         if len(candidates) >= max_total:
@@ -521,30 +614,7 @@ def discover_github_playlists(
         for repo in payload.get("items", []):
             full_name = repo.get("full_name") or ""
             branch = repo.get("default_branch") or "main"
-            if not full_name or full_name.lower() in seen_repos:
-                continue
-            seen_repos.add(full_name.lower())
-
-            tree_url = f"https://api.github.com/repos/{full_name}/git/trees/{branch}?recursive=1"
-            try:
-                tree_data = json.loads(fetch_text(tree_url, timeout=12.0, headers=headers))
-            except Exception as exc:  # noqa: BLE001
-                print(f"[warn] tree fetch failed ({full_name}): {exc}")
-                continue
-
-            picked = 0
-            for node in tree_data.get("tree", []):
-                if node.get("type") != "blob":
-                    continue
-                path = node.get("path") or ""
-                size = int(node.get("size") or 0)
-                if not _is_playlist_candidate(path, size):
-                    continue
-                encoded_path = "/".join(urllib.parse.quote(part) for part in path.split("/"))
-                candidates.append(f"https://raw.githubusercontent.com/{full_name}/{branch}/{encoded_path}")
-                picked += 1
-                if picked >= max_files_per_repo or len(candidates) >= max_total:
-                    break
+            _scan_repo(full_name, branch)
             if len(candidates) >= max_total:
                 break
 
@@ -756,12 +826,14 @@ def main() -> int:
                 print(f"[warn] skip manual upstream {url}: {exc}")
 
         if args.discover:
-            save_upstream_sections(upstream_file, manual_urls, valid_auto[:40])
+            save_upstream_sections(upstream_file, manual_urls, valid_auto[:80])
 
-    # Deduplicate strictly by stream URL.
+    # Deduplicate strictly by stream URL and filter ad/spam channels.
     seen_urls: set[str] = set()
     unique_entries: list[ChannelEntry] = []
     for entry in raw_entries:
+        if is_ad_entry(entry):
+            continue
         if entry.url not in seen_urls:
             seen_urls.add(entry.url)
             unique_entries.append(entry)
