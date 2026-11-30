@@ -111,6 +111,42 @@ def normalize_name(name: str) -> str:
     return re.sub(r"[\s\-_.()\[\]]+", "", cleaned.lower()) or name.strip().lower()
 
 
+_ADULT_ASCII_RE = re.compile(
+    r"(?:^|[^a-z0-9])(18\+|xxx|porn|nsfw|adult|hentai|erotic|jav|milf|sex|onlyfans|mycamtv|chaturbate|stripchat|cam4|bongacams|xvideos|pornhub|redtube|playboy|brazzers|penthouse)(?:[^a-z0-9]|$)",
+    flags=re.IGNORECASE,
+)
+_ADULT_CN_WORDS = (
+    "成人", "福利", "伦理", "午夜", "情色", "十八禁", "里番", "无码", "有码", "三级", "色情",
+)
+
+
+def is_adult_entry(entry: ChannelEntry) -> bool:
+    """Detect 18+ / adult channels by name, group, or URL so they stay isolated."""
+    haystack = f"{entry.name} {entry.group} {entry.url}"
+    if any(w in haystack for w in _ADULT_CN_WORDS):
+        return True
+    return bool(_ADULT_ASCII_RE.search(haystack))
+
+
+def _package_subset(
+    entries: list[ChannelEntry],
+    *,
+    max_per_channel: int,
+    group_order: dict[str, int],
+) -> tuple[list[ChannelEntry], int]:
+    grouped: dict[str, list[ChannelEntry]] = {}
+    for entry in entries:
+        grouped.setdefault(normalize_name(entry.name), []).append(entry)
+
+    final_entries: list[ChannelEntry] = []
+    for key in sorted(grouped.keys()):
+        routes = sorted(grouped[key], key=lambda e: e.latency_ms if e.latency_ms is not None else 999999)
+        final_entries.extend(routes[:max_per_channel])
+
+    final_entries.sort(key=lambda e: (group_order.get(e.group, 99), e.group, natural_pinyin_sort_key(e.name)))
+    return final_entries, len(grouped)
+
+
 def infer_group(name: str, existing: str) -> str:
     upper = name.upper()
     if any(k in upper for k in ("4K", "8K", "UHD")) or "超高清" in name:
@@ -592,31 +628,45 @@ def main() -> int:
                 if ok:
                     healthy.append(entry)
 
-    group_order = GROUP_ORDER
-    grouped: dict[str, list[ChannelEntry]] = {}
-    for entry in healthy:
-        grouped.setdefault(normalize_name(entry.name), []).append(entry)
+    normal_healthy = [e for e in healthy if not is_adult_entry(e)]
+    adult_healthy = [e for e in healthy if is_adult_entry(e)]
 
-    final_entries: list[ChannelEntry] = []
-    for key in sorted(grouped.keys()):
-        routes = sorted(grouped[key], key=lambda e: e.latency_ms if e.latency_ms is not None else 999999)
-        final_entries.extend(routes[: args.max_per_channel])
+    final_normal, normal_channels = _package_subset(
+        normal_healthy,
+        max_per_channel=args.max_per_channel,
+        group_order=GROUP_ORDER,
+    )
+    final_adult, adult_channels = _package_subset(
+        adult_healthy,
+        max_per_channel=args.max_per_channel,
+        group_order=GROUP_ORDER,
+    )
 
-    final_entries.sort(key=lambda e: (group_order.get(e.group, 99), e.group, natural_pinyin_sort_key(e.name)))
-
-    sub_url = f"https://fastly.jsdelivr.net/gh/{args.repo}@{args.branch}/live.m3u"
-    (root / "live.m3u").write_text(render_m3u(final_entries, sub_url=sub_url), encoding="utf-8")
-    (root / "live.txt").write_text(render_txt(final_entries), encoding="utf-8")
+    sub_url = f"https://gcore.jsdelivr.net/gh/{args.repo}@{args.branch}/live.m3u"
+    adult_sub_url = f"https://gcore.jsdelivr.net/gh/{args.repo}@{args.branch}/adult.m3u"
+    (root / "live.m3u").write_text(render_m3u(final_normal, sub_url=sub_url), encoding="utf-8")
+    (root / "live.txt").write_text(render_txt(final_normal), encoding="utf-8")
+    (root / "adult.m3u").write_text(render_m3u(final_adult, sub_url=adult_sub_url), encoding="utf-8")
+    (root / "adult.txt").write_text(render_txt(final_adult), encoding="utf-8")
     status = {
         "updated_at": dt.datetime.now(dt.timezone.utc).isoformat(),
         "total_scanned": len(unique_entries),
         "healthy_streams": len(healthy),
-        "published_streams": len(final_entries),
-        "unique_channels": len(grouped),
+        "published_streams": len(final_normal),
+        "unique_channels": normal_channels,
         "subscription_url": sub_url,
+        "adult": {
+            "healthy_streams": len(adult_healthy),
+            "published_streams": len(final_adult),
+            "unique_channels": adult_channels,
+            "subscription_url": adult_sub_url,
+        },
     }
     (root / "status.json").write_text(json.dumps(status, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"scanned={len(unique_entries)} healthy={len(healthy)} published={len(final_entries)} channels={len(grouped)}")
+    print(
+        f"scanned={len(unique_entries)} healthy={len(healthy)} "
+        f"normal={len(final_normal)}({normal_channels}ch) adult={len(final_adult)}({adult_channels}ch)"
+    )
     return 0
 
 

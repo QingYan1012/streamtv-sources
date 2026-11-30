@@ -2,14 +2,17 @@
 
 7×24 小时自动扫描 GitHub 及公开 IPTV 仓库，汇总、测活、筛选、去重并打包为单一订阅源的自动化仓库。
 
-## 订阅地址（单文件汇总源）
+## 订阅地址（正常频道与 18+ 独立分离）
 
-创建并推送到 `QingYan1012/streamtv-sources` 后，可直接在 StreamTV 中订阅以下任一地址（StreamTV 已内置 `raw.githubusercontent.com` → `jsDelivr` 自动镜像回退）：
-
+### 1. 正常频道（已严格过滤 18+ 内容）
+- **jsDelivr GCore 镜像（推荐）**：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/live.m3u`
+- **jsDelivr Fastly 镜像**：`https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/live.m3u`
 - **GitHub Raw**：`https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/live.m3u`
-- **jsDelivr Fastly 镜像（国内推荐）**：`https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/live.m3u`
-- **jsDelivr CDN 镜像**：`https://cdn.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/live.m3u`
-- **TXT 格式（兼容 TVBox / 传统壳）**：`https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/live.txt`
+- **TXT 格式**：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/live.txt`
+
+### 2. 18+ 独立订阅源（按需单独订阅）
+- **M3U 格式**：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/adult.m3u`
+- **TXT 格式**：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/adult.txt`
 
 ## 自动化流程
 
