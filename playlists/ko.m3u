@@ -1,5 +1,9 @@
 #EXTM3U x-tvg-url="https://epg.112114.xyz/pp.xml.gz"
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/ko.m3u"
+#EXTINF:-1 tvg-name="韩国电影2" group-title="影视剧场",韩国电影2
+https://epg.pw/stream/3d0b0e644d73932ced9b2a9e4c4eb3371abdf1a867bbd27267e7650c2e25fe69.m3u8
+#EXTINF:-1 tvg-name="韩国电影3" group-title="影视剧场",韩国电影3
+https://epg.pw/stream/8283baa9c305ecec457631b92ee1c01f25b4d6b8cf19e284d9efbd8de0789eb5.m3u8
 #EXTINF:-1 tvg-name="MBC体育" group-title="体育赛事",MBC体育
 http://211.33.246.4:32954/cj_live/myStream.sdp/chunklist_w517347500.m3u8
 #EXTINF:-1 tvg-name="韩国新闻" group-title="新闻财经",韩国新闻
@@ -10,35 +14,43 @@ https://srs.iybtv.cn/audio/AM1206/index.m3u8
 http://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="延边朝鲜语文艺生活广播 문예생활방송" group-title="音乐综艺",延边朝鲜语文艺生活广播 문예생활방송
 https://srs.iybtv.cn/audio/FM1023/index.m3u8
-#EXTINF:-1 tvg-id="ArirangTV.kr@SD" tvg-name="Arirang" group-title="国际频道",Arirang
-https://cdn-01.bonus-tv.ru/arirang_edge/playlist.m3u8
+#EXTINF:-1 tvg-name="Arirang" group-title="国际频道",Arirang
+http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b656000_sleng.m3u8
 #EXTINF:-1 tvg-name="Arirang" group-title="国际频道",Arirang
 http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/chunklist.m3u8
-#EXTINF:-1 tvg-id="ArirangRadio.kr@SD" tvg-name="Arirang Radio" group-title="国际频道",Arirang Radio
-https://amdlive-ch02-ctnd-com.akamaized.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ArirangRadio.kr@SD" tvg-name="Arirang Radio" group-title="国际频道",Arirang Radio
-http://amdlive-ch03.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ArirangRadio.kr@SD" tvg-name="Arirang Radio" group-title="国际频道",Arirang Radio
-http://amdlive-ch02.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Arirang" group-title="国际频道",Arirang
+http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8?checkedby:iptvcat.com
+#EXTINF:-1 tvg-name="Arirang" group-title="国际频道",Arirang
+http://amdlive-ch03.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-name="Arirang" group-title="国际频道",Arirang
+http://amdlive-ch02.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-id="ArirangTV.kr@SD" tvg-name="Arirang" group-title="国际频道",Arirang
+https://cdn-01.bonus-tv.ru/arirang_edge/playlist.m3u8
 #EXTINF:-1 tvg-id="ArirangRadio.kr@SD" tvg-name="Arirang Radio" group-title="国际频道",Arirang Radio
 http://amdlive.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ArirangRadio.kr@SD" tvg-name="Arirang Radio" group-title="国际频道",Arirang Radio
+http://amdlive-ch02.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ArirangRadio.kr@SD" tvg-name="Arirang Radio" group-title="国际频道",Arirang Radio
+http://amdlive-ch03.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ArirangRadio.kr@SD" tvg-name="Arirang Radio" group-title="国际频道",Arirang Radio
 http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ArirangTV.kr@SD" tvg-name="Arirang TV" group-title="国际频道",Arirang TV
-https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ArirangTV.kr@HD" tvg-name="Arirang TV" group-title="国际频道",Arirang TV
+#EXTINF:-1 tvg-id="ArirangRadio.kr@SD" tvg-name="Arirang Radio" group-title="国际频道",Arirang Radio
+https://amdlive-ch02-ctnd-com.akamaized.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ArirangTV.kr@HD" tvg-name="Arirang TV" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/ArirangTV.png" group-title="国际频道",Arirang TV
 https://dash3.antik.sk/live/test_arirang/playlist.m3u8
-#EXTINF:-1 tvg-id="ArirangTV.kr@SD" tvg-name="Arirang TV" group-title="国际频道",Arirang TV
-https://amdlive-ch02-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ArirangTV.kr@SD" tvg-name="Arirang TV" group-title="国际频道",Arirang TV
-http://amdlive-ch02.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ArirangTV.kr@SD" tvg-name="Arirang TV" group-title="国际频道",Arirang TV
-http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ArirangTV.kr@SD" tvg-name="Arirang TV" group-title="国际频道",Arirang TV
+#EXTINF:-1 tvg-id="ArirangTV.kr@SD" tvg-name="Arirang TV" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/ArirangTV.png" group-title="国际频道",Arirang TV
 https://amdlive-ch03-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ArirangTV.kr@SD" tvg-name="Arirang TV" group-title="国际频道",Arirang TV
+#EXTINF:-1 tvg-id="ArirangTV.kr@SD" tvg-name="Arirang TV" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/ArirangTV.png" group-title="国际频道",Arirang TV
+http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ArirangTV.kr@SD" tvg-name="Arirang TV" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/ArirangTV.png" group-title="国际频道",Arirang TV
 http://amdlive-ch03.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ArirangTV.kr@HD" tvg-name="Arirang TV" group-title="国际频道",Arirang TV
+#EXTINF:-1 tvg-id="ArirangTV.kr@SD" tvg-name="Arirang TV" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/ArirangTV.png" group-title="国际频道",Arirang TV
+http://amdlive-ch02.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ArirangTV.kr@SD" tvg-name="Arirang TV" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/ArirangTV.png" group-title="国际频道",Arirang TV
+https://amdlive-ch02-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ArirangTV.kr@SD" tvg-name="Arirang TV" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/ArirangTV.png" group-title="国际频道",Arirang TV
+https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ArirangTV.kr@HD" tvg-name="Arirang TV" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/ArirangTV.png" group-title="国际频道",Arirang TV
 https://freem3u.xyz/api/live/play.m3u8?vid=111
 #EXTINF:-1 tvg-id="ArirangUN.kr@SD" tvg-name="Arirang UN" group-title="国际频道",Arirang UN
 https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
@@ -52,6 +64,14 @@ https://api.xmgspace.me/api/kbs-stream/
 http://kbs-dokdo.gscdn.com/dokdo_300/dokdo_300.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="KBSWorld.kr@SD" tvg-name="KBS World" group-title="国际频道",KBS World
 https://stream8.cinerama.uz/1448/playlist.m3u8
+#EXTINF:-1 tvg-name="MBC" group-title="国际频道",MBC
+http://123.254.72.24:1935/tvlive/livestream2/chunklist_w396428287.m3u8
+#EXTINF:-1 tvg-name="MBC" group-title="国际频道",MBC
+http://123.254.72.24:1935/tvlive/livestream2/chunklist_w265464937.m3u8
+#EXTINF:-1 tvg-name="MBC" group-title="国际频道",MBC
+http://123.254.72.24:1935/tvlive/livestream2/chunklist_w854988460.m3u8
+#EXTINF:-1 tvg-name="MBC" group-title="国际频道",MBC
+http://123.254.72.24:1935/tvlive/livestream2/chunklist_w14884132.m3u8
 #EXTINF:-1 tvg-name="MBC" group-title="国际频道",MBC
 http://123.254.72.24:1935/tvlive/livestream2/playlist.m3u8
 #EXTINF:-1 tvg-id="MBC1.ae@SD" tvg-name="MBC 1" group-title="国际频道",MBC 1
@@ -92,8 +112,6 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-usa/cd8d40acdab28aac0582faa3bd3983f1/index.m3u8
 #EXTINF:-1 tvg-id="MBCMood.sa@HD" tvg-name="MBC Mood" tvg-logo="https://shahid.mbc.net/mediaObject/c2b6a882-458b-446e-b0fe-f97f7992149a?height=auto&width=144&croppingPoint=&version=1&type=png" group-title="国际频道",MBC Mood
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8
-#EXTINF:-1 tvg-id="MBCMood.sa@SD" tvg-name="MBC Mood" tvg-logo="https://shahid.mbc.net/mediaObject/c2b6a882-458b-446e-b0fe-f97f7992149a?height=auto&width=144&croppingPoint=&version=1&type=png" group-title="国际频道",MBC Mood
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-wanasah/13e82ea6232fa647c43b26e8a41f173d/index.m3u8
 #EXTINF:-1 tvg-id="MBCPersia.ae@SD" tvg-name="MBC Persia" group-title="国际频道",MBC Persia
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8
 #EXTINF:-1 tvg-id="MBCPersia.ae@SD" tvg-name="MBC Persia" group-title="国际频道",MBC Persia
@@ -132,12 +150,10 @@ http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8
 https://btn.nowcdn.co.kr/btn/btnlive2m/playlist.m3u8
 #EXTINF:-1 tvg-id="FGTV.kr@SD" tvg-name="FGTV (South Korea)" tvg-logo="https://i.ibb.co/crxz0fd/yfgc-hearder-logo.png" group-title="Religious",FGTV (South Korea)
 https://fgtvlive.fgtv.com/smil:fgtv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="TVN.cl@SD" tvg-name="TVN" group-title="cl",TVN
+#EXTINF:-1 tvg-id="TVN.cl@SD" tvg-name="TVN" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/tvN.png" group-title="cl",TVN
 http://138.121.15.230:9002/TVN/index.m3u8
-#EXTINF:-1 tvg-id="TVN.cl@SD" tvg-name="TVN" group-title="cl",TVN
+#EXTINF:-1 tvg-id="TVN.cl@SD" tvg-name="TVN" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/tvN.png" group-title="cl",TVN
 http://181.78.88.113:9800/play/a09f/index.m3u8
-#EXTINF:-1 tvg-id="TVN.cl@SD" tvg-name="TVN" group-title="cl",TVN
-https://iptv.bitred.cl/tvn/index.m3u8
 #EXTINF:-1 tvg-id="TVNFabula.pl@SD" tvg-name="TVN Fabula" group-title="pl",TVN Fabula
 http://91.226.96.110:5555/tvnfabula/index.m3u8
 #EXTINF:-1 tvg-name="韩国-BBS" group-title="明明大佬",韩国-BBS
@@ -152,6 +168,12 @@ http://ebsonairios.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8
 http://119.77.96.184:1935/chn05/chn05/chunklist_w1306745753.m3u8
 #EXTINF:-1 tvg-name="韩国-NBS Korea Agricultural Broadc" group-title="明明大佬",韩国-NBS Korea Agricultural Broadc
 https://media.joycorp.co.kr:4443/live/live_720p/playlist.m3u8
+#EXTINF:-1 tvg-name="국악방송" group-title="白名单测速",국악방송
+https://epg.pw/stream/5f3e490eafd98ed083068a823f7e783790acb0d86d386dccb05d8db5d768f6ac.m3u8
+#EXTINF:-1 tvg-name="韩国阿里郎" group-title="白名单测速",韩国阿里郎
+http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8
+#EXTINF:-1 tvg-name="韩国BBS불교방송" group-title="白名单测速",韩国BBS불교방송
+http://bbstv.clouducs.com:1935/bbstv-live/livestream/chunklist.m3u8
 #EXTINF:-1 tvg-name="KCTV 광주" group-title="韩国🇰🇷",KCTV 광주
 http://119.77.96.184:1935/chn05/chn05/chunklist.m3u8
 #EXTINF:-1 tvg-name="ANTV" group-title="🇰🇷韩国",ANTV
@@ -188,7 +210,7 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=872
 http://5ddfc48289114.streamlock.net/CHsoom/LIVE/playist.m3u8
 #EXTINF:-1 tvg-name="TV" group-title="🇰🇷韩国",TV
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=595
-#EXTINF:-1 tvg-name="TV1" group-title="🇰🇷韩国",TV1
+#EXTINF:-1 tvg-name="TV1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/64/Tv1-new.png" group-title="🇰🇷韩国",TV1
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=743
 #EXTINF:-1 tvg-name="TV3" group-title="🇰🇷韩国",TV3
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=630
