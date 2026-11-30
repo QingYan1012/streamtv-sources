@@ -43,6 +43,7 @@ class ChannelEntry:
     tvg_logo: str = ""
     latency_ms: int | None = None
     is_adult: bool = False
+    source_url: str = ""
 
 
 def _hanzi_initial(ch: str) -> str:
@@ -155,14 +156,50 @@ def is_ad_entry(entry: ChannelEntry) -> bool:
 
 
 _UNIFIED_LOGO_BASE = "https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv"
+_UNIFIED_LOGO_INDEX: dict[str, str] = {}
 _CCTV_LOGO_RE = re.compile(r"^cctv(\d+\+?)(?:综合|财经|综艺|中文国际|体育赛事|体育|电影|国防军事|军事农业|电视剧|纪录|科教|戏曲|社会与法|新闻|少儿|音乐|奥林匹克|农业农村)?(?:频道|台)?$")
 
 
+def load_unified_logo_index() -> dict[str, str]:
+    """Fetch complete channel logo index from fanmingming/live tv/ directory."""
+    global _UNIFIED_LOGO_INDEX
+    if _UNIFIED_LOGO_INDEX:
+        return _UNIFIED_LOGO_INDEX
+    token = os.environ.get("GITHUB_TOKEN", "").strip()
+    headers = {"Accept": "application/vnd.github+json"}
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    for br in ("main", "master"):
+        try:
+            tree_url = f"https://api.github.com/repos/fanmingming/live/git/trees/{br}?recursive=1"
+            data = json.loads(fetch_text(tree_url, timeout=12.0, headers=headers))
+            mapping: dict[str, str] = {}
+            for node in data.get("tree", []):
+                path = node.get("path") or ""
+                if not path.startswith("tv/") or not path.lower().endswith((".png", ".jpg", ".jpeg", ".webp")):
+                    continue
+                filename = path[3:]
+                stem = filename.rsplit(".", 1)[0]
+                norm = normalize_name(stem)
+                if norm and norm not in mapping:
+                    encoded = "/".join(urllib.parse.quote(p) for p in filename.split("/"))
+                    mapping[norm] = f"{_UNIFIED_LOGO_BASE}/{encoded}"
+            if mapping:
+                _UNIFIED_LOGO_INDEX = mapping
+                print(f"[logo] loaded {len(mapping)} unified logos from fanmingming/live")
+                return _UNIFIED_LOGO_INDEX
+        except Exception as exc:  # noqa: BLE001
+            print(f"[warn] logo index fetch failed ({br}): {exc}")
+    return _UNIFIED_LOGO_INDEX
+
+
 def unified_logo_for(name: str) -> str:
-    """Map common channels to a single unified logo source (fanmingming/live CDN)."""
+    """Map channels (CCTV, provincial, municipal, overseas) to unified fanmingming/live CDN logo."""
     if "伴音" in name or "半音" in name or "支持" in name:
         return ""
     norm = normalize_name(name)
+    if norm in _UNIFIED_LOGO_INDEX:
+        return _UNIFIED_LOGO_INDEX[norm]
     if norm in ("cctv4k", "cctv8k"):
         return f"{_UNIFIED_LOGO_BASE}/{norm.upper()}.png"
     m = _CCTV_LOGO_RE.match(norm)
@@ -237,6 +274,20 @@ def clean_channel_name(name: str) -> str:
     return cleaned or trimmed
 
 
+_CN_FRIENDLY_HINTS = ("mursor", "ottiptv", "miguvideo", "myalicdn", "jdshipin", "jsdelivr")
+
+
+def _route_priority_key(entry: ChannelEntry) -> tuple[int, int, int]:
+    """Prefer IPv4 & China-reachable hosts, then sort by measured probe latency."""
+    parsed = urllib.parse.urlsplit(entry.url)
+    host = parsed.hostname or ""
+    is_ipv6 = 1 if ":" in host else 0
+    low_url = entry.url.lower()
+    cn_penalty = 0 if any(h in low_url for h in _CN_FRIENDLY_HINTS) or re.match(r"^\d+\.\d+\.\d+\.\d+$", host) else 1
+    latency = entry.latency_ms if entry.latency_ms is not None else 999999
+    return (is_ipv6, cn_penalty, latency)
+
+
 def _package_subset(
     entries: list[ChannelEntry],
     *,
@@ -249,7 +300,7 @@ def _package_subset(
 
     final_entries: list[ChannelEntry] = []
     for key in sorted(grouped.keys()):
-        routes = sorted(grouped[key], key=lambda e: e.latency_ms if e.latency_ms is not None else 999999)
+        routes = sorted(grouped[key], key=_route_priority_key)
         unified = unified_logo_for(routes[0].name)
         best_logo = unified
         if not best_logo:
@@ -527,6 +578,8 @@ DISCOVERY_QUERIES = (
     "m3u8 live tv streams in:name,description",
     "free tv iptv m3u in:name,description",
     "japan korea iptv m3u in:name,description,readme",
+    "jp iptv m3u8 in:name,description,readme",
+    "kr iptv m3u8 in:name,description,readme",
     "iptv-org in:name,description",
 )
 WEB_SEARCH_QUERIES = (
@@ -534,6 +587,8 @@ WEB_SEARCH_QUERIES = (
     "iptv playlist m3u github",
     "tvbox live.txt 直播源",
     "free iptv m3u8 streams",
+    "日本 テレビ m3u8 iptv",
+    "한국 TV m3u8 iptv",
 )
 
 
@@ -824,6 +879,17 @@ def _first_hls_target(m3u8_text: str, base_url: str) -> str | None:
     return None
 
 
+def _verify_media_payload(data: bytes, content_type: str) -> bool:
+    if not data or len(data) < 2048:
+        return False
+    low_ct = content_type.lower()
+    if "html" in low_ct or data.lstrip()[:15].lower().startswith((b"<!doctype", b"<html")):
+        return False
+    if data[0] == TS_SYNC_BYTE and len(data) >= TS_PACKET_SIZE * 2:
+        return has_non_null_ts_packet(data)
+    return True
+
+
 def probe_stream(entry: ChannelEntry, timeout: float) -> tuple[ChannelEntry, bool]:
     if "[not 24/7]" in entry.name.lower() or "[geo-blocked]" in entry.name.lower():
         return entry, False
@@ -844,13 +910,30 @@ def probe_stream(entry: ChannelEntry, timeout: float) -> tuple[ChannelEntry, boo
                 target = _first_hls_target(text, resp.geturl() or entry.url)
                 if not target:
                     return entry, False
-                # Verify first sub-playlist or media segment is actually reachable.
                 seg_req = urllib.request.Request(target, headers={"User-Agent": USER_AGENT})
                 with urllib.request.urlopen(seg_req, timeout=timeout) as seg_resp:
                     if not (200 <= seg_resp.status < 300):
                         return entry, False
-                    seg_chunk = seg_resp.read(4096)
+                    seg_chunk = seg_resp.read(16384)
                     if not seg_chunk:
+                        return entry, False
+                    seg_ct = seg_resp.headers.get("Content-Type") or ""
+                    if b"#EXTM3U" in seg_chunk:
+                        # Master playlist -> follow 1 hop into actual media segment
+                        sub_target = _first_hls_target(
+                            seg_chunk.decode("utf-8", errors="ignore"),
+                            seg_resp.geturl() or target,
+                        )
+                        if not sub_target:
+                            return entry, False
+                        m_req = urllib.request.Request(sub_target, headers={"User-Agent": USER_AGENT})
+                        with urllib.request.urlopen(m_req, timeout=timeout) as m_resp:
+                            if not (200 <= m_resp.status < 300):
+                                return entry, False
+                            m_chunk = m_resp.read(16384)
+                            if not _verify_media_payload(m_chunk, m_resp.headers.get("Content-Type") or ""):
+                                return entry, False
+                    elif not _verify_media_payload(seg_chunk, seg_ct):
                         return entry, False
             elif not has_non_null_ts_packet(chunk):
                 return entry, False
@@ -915,7 +998,21 @@ def main() -> int:
     manual_urls, auto_urls = load_upstream_sections(upstream_file)
     manual_set = set(manual_urls)
 
+    prev_fail_streaks: dict[str, int] = {}
+    status_file = root / "status.json"
+    if status_file.exists():
+        try:
+            prev_status = json.loads(status_file.read_text(encoding="utf-8"))
+            raw_streaks = prev_status.get("upstream_fail_streaks")
+            if isinstance(raw_streaks, dict):
+                prev_fail_streaks = {str(k): int(v) for k, v in raw_streaks.items()}
+        except Exception:  # noqa: BLE001
+            pass
+
+    valid_auto: list[str] = list(auto_urls)
+
     if not args.merge_only:
+        load_unified_logo_index()
         index_pages_file = root / "index_pages.txt"
         external_pages: list[str] = []
         if index_pages_file.exists():
@@ -926,27 +1023,35 @@ def main() -> int:
             ]
 
         if args.discover:
+            discover_deadline = time.monotonic() + 90.0
             web_playlists, web_index_pages, web_repos = discover_web_sources()
-            idx_playlists, idx_repos = discover_external_index_pages(
-                list(dict.fromkeys([*external_pages, *web_index_pages]))
+            idx_playlists, idx_repos = (
+                discover_external_index_pages(list(dict.fromkeys([*external_pages, *web_index_pages])))
+                if time.monotonic() < discover_deadline
+                else ([], [])
             )
-            gh_playlists = discover_github_playlists(
-                own_repo=args.repo,
-                extra_repos=list(dict.fromkeys([*web_repos, *idx_repos])),
+            gh_playlists = (
+                discover_github_playlists(
+                    own_repo=args.repo,
+                    extra_repos=list(dict.fromkeys([*web_repos, *idx_repos])),
+                )
+                if time.monotonic() < discover_deadline
+                else []
             )
             discovered_candidates = list(
                 dict.fromkeys([*web_playlists, *idx_playlists, *gh_playlists])
             )
         else:
             discovered_candidates = []
-        valid_auto: list[str] = []
+        valid_auto = []
         for url in dict.fromkeys([*auto_urls, *discovered_candidates]):
             adult_source = is_adult_url(url)
             if url in manual_set:
                 try:
                     parsed = parse_playlist(fetch_text(url))
-                    if adult_source:
-                        for e in parsed:
+                    for e in parsed:
+                        e.source_url = url
+                        if adult_source:
                             e.is_adult = True
                     raw_entries.extend(parsed)
                 except Exception as exc:  # noqa: BLE001
@@ -954,8 +1059,9 @@ def main() -> int:
                 continue
             try:
                 parsed = parse_playlist(fetch_text(url))
-                if adult_source:
-                    for e in parsed:
+                for e in parsed:
+                    e.source_url = url
+                    if adult_source:
                         e.is_adult = True
                 # 已入库的自动源要求至少 5 条；新发现的候选源走精选准入（抽检通过才入库）。
                 if url in auto_urls:
@@ -972,15 +1078,13 @@ def main() -> int:
         for url in manual_urls:
             try:
                 parsed = parse_playlist(fetch_text(url))
-                if is_adult_url(url):
-                    for e in parsed:
+                for e in parsed:
+                    e.source_url = url
+                    if is_adult_url(url):
                         e.is_adult = True
                 raw_entries.extend(parsed)
             except Exception as exc:  # noqa: BLE001
                 print(f"[warn] skip manual upstream {url}: {exc}")
-
-        if args.discover:
-            save_upstream_sections(upstream_file, manual_urls, valid_auto[:150])
 
     # Deduplicate strictly by stream URL and filter ad/spam channels.
     seen_urls: set[str] = set()
@@ -1002,6 +1106,27 @@ def main() -> int:
                 entry, ok = fut.result()
                 if ok:
                     healthy.append(entry)
+
+    # 死源自动淘汰：连续 2 轮 0 条存活流的自动源从 upstream.txt 中剔除
+    next_fail_streaks: dict[str, int] = {}
+    if not args.merge_only:
+        healthy_counts: dict[str, int] = {}
+        for e in healthy:
+            if e.source_url:
+                healthy_counts[e.source_url] = healthy_counts.get(e.source_url, 0) + 1
+        kept_auto: list[str] = []
+        for url in valid_auto:
+            if healthy_counts.get(url, 0) > 0:
+                kept_auto.append(url)
+            else:
+                streak = prev_fail_streaks.get(url, 0) + 1
+                if streak < 2:
+                    next_fail_streaks[url] = streak
+                    kept_auto.append(url)
+                else:
+                    print(f"[prune] dropped dead auto upstream (2 zero-healthy runs): {url}")
+        if args.discover:
+            save_upstream_sections(upstream_file, manual_urls, kept_auto[:150])
 
     normal_healthy = [e for e in healthy if not is_adult_entry(e)]
     adult_healthy = [e for e in healthy if is_adult_entry(e)]
@@ -1040,6 +1165,7 @@ def main() -> int:
             "unique_channels": adult_channels,
             "subscription_url": adult_sub_url,
         },
+        "upstream_fail_streaks": next_fail_streaks,
     }
     (root / "status.json").write_text(json.dumps(status, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     _update_readmes(root, status)
