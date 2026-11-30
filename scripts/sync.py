@@ -157,9 +157,34 @@ def _package_subset(
     final_entries: list[ChannelEntry] = []
     for key in sorted(grouped.keys()):
         routes = sorted(grouped[key], key=lambda e: e.latency_ms if e.latency_ms is not None else 999999)
-        final_entries.extend(routes[:max_per_channel])
+        best_logo = ""
+        for r in routes:
+            if not r.logo:
+                continue
+            low = r.logo.lower()
+            if "gitee.com" not in low and "imgur.com" not in low:
+                best_logo = r.logo
+                break
+            if not best_logo:
+                best_logo = r.logo
+        picked = routes[:max_per_channel]
+        if best_logo:
+            for r in picked:
+                if not r.logo:
+                    r.logo = best_logo
+        final_entries.extend(picked)
 
-    final_entries.sort(key=lambda e: (group_order.get(e.group, 99), e.group, natural_pinyin_sort_key(e.name)))
+    def _is_tail(name: str) -> int:
+        return 1 if ("伴音" in name or "半音" in name or "支持" in name) else 0
+
+    final_entries.sort(
+        key=lambda e: (
+            group_order.get(e.group, 99),
+            e.group,
+            _is_tail(e.name),
+            natural_pinyin_sort_key(e.name),
+        )
+    )
     return final_entries, len(grouped)
 
 
@@ -658,7 +683,7 @@ def main() -> int:
     parser.add_argument("--merge-only", action="store_true", help="Skip network stream probing")
     parser.add_argument("--timeout", type=float, default=4.0)
     parser.add_argument("--workers", type=int, default=48)
-    parser.add_argument("--max-per-channel", type=int, default=3)
+    parser.add_argument("--max-per-channel", type=int, default=12)
     args = parser.parse_args()
 
     root = Path(args.root)
