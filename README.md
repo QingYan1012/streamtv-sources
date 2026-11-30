@@ -5,14 +5,14 @@
 ## 订阅地址（正常频道与 18+ 独立分离）
 
 ### 1. 正常频道（已严格过滤 18+ 内容）
-- **jsDelivr GCore 镜像（推荐）**：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/live.m3u`
-- **jsDelivr Fastly 镜像**：`https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/live.m3u`
-- **GitHub Raw**：`https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/live.m3u`
-- **TXT 格式**：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/live.txt`
+- **国内推荐（jsDelivr GCore 镜像）**：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/live.m3u`
+- **国内备用（jsDelivr Fastly 镜像）**：`https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/live.m3u`
+- **海外直连（GitHub Raw）**：`https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/live.m3u`
+- **TXT 格式（国内推荐）**：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/live.txt`
 
 ### 2. 18+ 独立订阅源（按需单独订阅）
-- **M3U 格式**：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/adult.m3u`
-- **TXT 格式**：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/adult.txt`
+- **M3U 格式（国内推荐）**：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/adult.m3u`
+- **TXT 格式（国内推荐）**：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/adult.txt`
 
 ## 自动化流程
 
