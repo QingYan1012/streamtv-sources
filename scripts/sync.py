@@ -101,15 +101,33 @@ def natural_pinyin_sort_key(name: str) -> tuple:
 
 
 def normalize_name(name: str) -> str:
+    trimmed = name.strip()
+    if "伴音" in trimmed or "半音" in trimmed or "支持" in trimmed:
+        return re.sub(r"[\s\-_.()\[\]]+", "", trimmed.lower())
+    m_ultra = re.match(r"^cctv[\s\-_]*(4k|8k)(?:\b|$)", trimmed, flags=re.IGNORECASE)
+    if m_ultra:
+        return f"cctv{m_ultra.group(1).lower()}"
     cleaned = re.sub(
-        r"\b(8k|4k|uhd|fhd|full ?hd|hd|sd|2160p|1080p|1080i|720p|720i|576p|576i|480p|480i|360p|240p)\b",
+        r"(?:\[(?:2160|1080|720|576|480|360|240|s|hd|fhd|uhd|4k|8k)\]|\b(?:8k|4k|uhd|fhd|full ?hd|hd|sd|2160p|1080p|1080i|720p|720i|576p|576i|480p|480i|360p|240p|hevc|h\.?265|h\.?264|hdr|sdr)\b)",
         " ",
-        name,
+        trimmed,
         flags=re.IGNORECASE,
     )
     cleaned = re.sub(r"(超高清|全高清|超蓝光|蓝光|超清|标清|高清|极清|原画)", " ", cleaned)
     cleaned = re.sub(r"\[[^\]]*\]", " ", cleaned)
-    return re.sub(r"[\s\-_.()\[\]]+", "", cleaned.lower()) or name.strip().lower()
+    norm = re.sub(r"[\s\-_.()\[\]]+", "", cleaned.lower()) or trimmed.lower()
+    if norm in ("cctv4美洲", "cctv4中文国际美洲"):
+        return "cctv4america"
+    if norm in ("cctv4欧洲", "cctv4中文国际欧洲"):
+        return "cctv4europe"
+    if norm in ("cctv4亚洲", "cctv4中文国际亚洲"):
+        return "cctv4asia"
+    m_cctv = _CCTV_LOGO_RE.match(norm)
+    if m_cctv:
+        return f"cctv{m_cctv.group(1)}"
+    if norm.endswith("卫视台"):
+        norm = norm[:-1]
+    return norm
 
 
 _AD_CN_WORDS = (
