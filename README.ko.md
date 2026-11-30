@@ -10,6 +10,25 @@ GitHub 및 공개 IPTV 저장소를 24시간 자동 스캔하여 활성 확인, 
 > - 스트리밍 미디어 파일은 저장하지 않습니다. 저작권 침해 삭제 문의는 **chuxinbengui@gmail.com** 으로 연락해 주세요.
 > - **MIT License** 로 오픈소스 공개됩니다.
 
+<!-- STATS_START -->
+## 사용 가능한 소스 수량 요약
+
+> 최근 업데이트: `2026-11-30 04:20 UTC` | 스캔: `50,489` | 정상 확인: `30,702`
+
+| 분류 | 파일 | 수량 | 비고 |
+| :--- | :--- | ---: | :--- |
+| 🌐 전체 정상 채널 | `live.m3u` / `live.txt` | **14,090** | 중복 제거 `11,524`개 채널 (18+ 제외) |
+| 🇨🇳 중국어 (`zh` / `cn`) | `playlists/zh.m3u` / `cn.m3u` | **6,961** | CCTV + 지역 + 서드파티 |
+| 🇨🇳 CCTV / CGTN | `playlists/cn_cctv.m3u` | **197** | CCTV 및 CGTN |
+| 🇨🇳 중국 지역 방송 | `playlists/cn_local.m3u` | **319** | 성별 위성 및 지역 채널 |
+| 🇨🇳 중국 서드파티 | `playlists/cn_third.m3u` | **6,445** | 홍콩/마카오/대만/영화/음악 |
+| 🇺🇸 영어 (`en`) | `playlists/en.m3u` | **4,407** | 영어 채널 |
+| 🇯🇵 일본어 (`ja`) | `playlists/ja.m3u` | **16** | 일본어 채널 |
+| 🇰🇷 한국어 (`ko`) | `playlists/ko.m3u` | **64** | 한국어 채널 |
+| 🌐 기타 다국어 (`multi`) | `playlists/multi.m3u` | **2,642** | 기타 다국어 및 국제 채널 |
+| 🔞 18+ 분리 소스 | `adult.m3u` / `adult.txt` | **15,248** | 중복 제거 `15,244`개 채널 |
+<!-- STATS_END -->
+
 ## 구독 주소 목록
 - 🌐 전체 정상 채널 (M3U): `https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/live.m3u`
 - 🇨🇳 중국어 (`zh`): `https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/zh.m3u`

@@ -791,11 +791,109 @@ def main() -> int:
         },
     }
     (root / "status.json").write_text(json.dumps(status, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    _update_readmes(root, status)
     print(
         f"scanned={len(unique_entries)} healthy={len(healthy)} "
         f"normal={len(final_normal)}({normal_channels}ch) adult={len(final_adult)}({adult_channels}ch)"
     )
     return 0
+
+
+def _update_readmes(root: Path, status: dict) -> None:
+    cats = status.get("categories", {})
+    adult = status.get("adult", {})
+    ts = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    scanned = f"{status.get('total_scanned', 0):,}"
+    healthy = f"{status.get('healthy_streams', 0):,}"
+    pub = f"{status.get('published_streams', 0):,}"
+    uniq = f"{status.get('unique_channels', 0):,}"
+    apub = f"{adult.get('published_streams', 0):,}"
+    auniq = f"{adult.get('unique_channels', 0):,}"
+    c = lambda k: f"{cats.get(k, {}).get('streams', 0):,}"
+
+    blocks = {
+        "README.md": (
+            f"<!-- STATS_START -->\n"
+            f"## 可用订阅源数量汇总\n\n"
+            f"> 最近更新：`{ts}` ｜ 本轮扫描：`{scanned}` 条 ｜ 测活通过：`{healthy}` 条\n\n"
+            f"| 分类 | 文件 | 可用源数量 | 说明 |\n"
+            f"| :--- | :--- | ---: | :--- |\n"
+            f"| 🌐 正常频道总表 | `live.m3u` / `live.txt` | **{pub}** | 去重频道 `{uniq}` 个（已过滤 18+） |\n"
+            f"| 🇨🇳 中文 / 国内汇整 | `playlists/zh.m3u` / `cn.m3u` | **{c('zh')}** | 央视 + 地方 + 国内三方 |\n"
+            f"| 🇨🇳 央视频道 | `playlists/cn_cctv.m3u` | **{c('cn_cctv')}** | CCTV 全套 + CGTN |\n"
+            f"| 🇨🇳 地方电视 | `playlists/cn_local.m3u` | **{c('cn_local')}** | 各省卫视 + 省市地方台 |\n"
+            f"| 🇨🇳 国内三方源 | `playlists/cn_third.m3u` | **{c('cn_third')}** | 港澳台 / 轮播影视 / 音乐 / 数字台 |\n"
+            f"| 🇺🇸 英语 | `playlists/en.m3u` | **{c('en')}** | 海外英语频道 |\n"
+            f"| 🇯🇵 日语 | `playlists/ja.m3u` | **{c('ja')}** | 日本语频道 |\n"
+            f"| 🇰🇷 韩语 | `playlists/ko.m3u` | **{c('ko')}** | 韩国语频道 |\n"
+            f"| 🌐 其他多语种 | `playlists/multi.m3u` | **{c('multi')}** | 其他语种及国际频道 |\n"
+            f"| 🔞 18+ 独立源 | `adult.m3u` / `adult.txt` | **{apub}** | 去重频道 `{auniq}` 个（单独隔离） |\n"
+            f"<!-- STATS_END -->"
+        ),
+        "README.en.md": (
+            f"<!-- STATS_START -->\n"
+            f"## Available Streams Summary\n\n"
+            f"> Last Updated: `{ts}` | Scanned: `{scanned}` | Healthy: `{healthy}`\n\n"
+            f"| Category | File | Streams | Notes |\n"
+            f"| :--- | :--- | ---: | :--- |\n"
+            f"| 🌐 Full Clean Playlist | `live.m3u` / `live.txt` | **{pub}** | `{uniq}` unique channels (18+ filtered) |\n"
+            f"| 🇨🇳 Chinese / China All-in-One | `playlists/zh.m3u` / `cn.m3u` | **{c('zh')}** | CCTV + Local + Third-party |\n"
+            f"| 🇨🇳 CCTV / CGTN | `playlists/cn_cctv.m3u` | **{c('cn_cctv')}** | CCTV & CGTN |\n"
+            f"| 🇨🇳 Provincial & Local TV | `playlists/cn_local.m3u` | **{c('cn_local')}** | Satellite & local channels |\n"
+            f"| 🇨🇳 Chinese Third-Party | `playlists/cn_third.m3u` | **{c('cn_third')}** | HK/MO/TW, movies, music, digital |\n"
+            f"| 🇺🇸 English | `playlists/en.m3u` | **{c('en')}** | English channels |\n"
+            f"| 🇯🇵 Japanese | `playlists/ja.m3u` | **{c('ja')}** | Japanese channels |\n"
+            f"| 🇰🇷 Korean | `playlists/ko.m3u` | **{c('ko')}** | Korean channels |\n"
+            f"| 🌐 Other Languages | `playlists/multi.m3u` | **{c('multi')}** | Multilingual & international |\n"
+            f"| 🔞 18+ Isolated | `adult.m3u` / `adult.txt` | **{apub}** | `{auniq}` unique channels |\n"
+            f"<!-- STATS_END -->"
+        ),
+        "README.ja.md": (
+            f"<!-- STATS_START -->\n"
+            f"## 利用可能ソース数サマリー\n\n"
+            f"> 最終更新：`{ts}` ｜ スキャン：`{scanned}` ｜ 疎通確認済：`{healthy}`\n\n"
+            f"| カテゴリ | ファイル | 件数 | 備考 |\n"
+            f"| :--- | :--- | ---: | :--- |\n"
+            f"| 🌐 全チャンネル（通常） | `live.m3u` / `live.txt` | **{pub}** | 重複排除後 `{uniq}` 局（18+ 除外） |\n"
+            f"| 🇨🇳 中国語（`zh` / `cn`） | `playlists/zh.m3u` / `cn.m3u` | **{c('zh')}** | CCTV + 地方局 + サードパーティ |\n"
+            f"| 🇨🇳 CCTV / CGTN | `playlists/cn_cctv.m3u` | **{c('cn_cctv')}** | CCTV 全般 + CGTN |\n"
+            f"| 🇨🇳 中国地方局 | `playlists/cn_local.m3u` | **{c('cn_local')}** | 各省衛星・地方チャンネル |\n"
+            f"| 🇨🇳 中国サードパーティ | `playlists/cn_third.m3u` | **{c('cn_third')}** | 香港・マカオ・台湾・映画・音楽 |\n"
+            f"| 🇺🇸 英語（`en`） | `playlists/en.m3u` | **{c('en')}** | 英語チャンネル |\n"
+            f"| 🇯🇵 日本語（`ja`） | `playlists/ja.m3u` | **{c('ja')}** | 日本語チャンネル |\n"
+            f"| 🇰🇷 韓国語（`ko`） | `playlists/ko.m3u` | **{c('ko')}** | 韓国語チャンネル |\n"
+            f"| 🌐 その他多言語（`multi`） | `playlists/multi.m3u` | **{c('multi')}** | その他多言語・国際放送 |\n"
+            f"| 🔞 18+ 分離ソース | `adult.m3u` / `adult.txt` | **{apub}** | 重複排除後 `{auniq}` 局 |\n"
+            f"<!-- STATS_END -->"
+        ),
+        "README.ko.md": (
+            f"<!-- STATS_START -->\n"
+            f"## 사용 가능한 소스 수량 요약\n\n"
+            f"> 최근 업데이트: `{ts}` | 스캔: `{scanned}` | 정상 확인: `{healthy}`\n\n"
+            f"| 분류 | 파일 | 수량 | 비고 |\n"
+            f"| :--- | :--- | ---: | :--- |\n"
+            f"| 🌐 전체 정상 채널 | `live.m3u` / `live.txt` | **{pub}** | 중복 제거 `{uniq}`개 채널 (18+ 제외) |\n"
+            f"| 🇨🇳 중국어 (`zh` / `cn`) | `playlists/zh.m3u` / `cn.m3u` | **{c('zh')}** | CCTV + 지역 + 서드파티 |\n"
+            f"| 🇨🇳 CCTV / CGTN | `playlists/cn_cctv.m3u` | **{c('cn_cctv')}** | CCTV 및 CGTN |\n"
+            f"| 🇨🇳 중국 지역 방송 | `playlists/cn_local.m3u` | **{c('cn_local')}** | 성별 위성 및 지역 채널 |\n"
+            f"| 🇨🇳 중국 서드파티 | `playlists/cn_third.m3u` | **{c('cn_third')}** | 홍콩/마카오/대만/영화/음악 |\n"
+            f"| 🇺🇸 영어 (`en`) | `playlists/en.m3u` | **{c('en')}** | 영어 채널 |\n"
+            f"| 🇯🇵 일본어 (`ja`) | `playlists/ja.m3u` | **{c('ja')}** | 일본어 채널 |\n"
+            f"| 🇰🇷 한국어 (`ko`) | `playlists/ko.m3u` | **{c('ko')}** | 한국어 채널 |\n"
+            f"| 🌐 기타 다국어 (`multi`) | `playlists/multi.m3u` | **{c('multi')}** | 기타 다국어 및 국제 채널 |\n"
+            f"| 🔞 18+ 분리 소스 | `adult.m3u` / `adult.txt` | **{apub}** | 중복 제거 `{auniq}`개 채널 |\n"
+            f"<!-- STATS_END -->"
+        ),
+    }
+    pattern = re.compile(r"<!-- STATS_START -->.*?<!-- STATS_END -->", re.DOTALL)
+    for name, block in blocks.items():
+        path = root / name
+        if not path.exists():
+            continue
+        text = path.read_text(encoding="utf-8")
+        updated = pattern.sub(block, text)
+        if updated != text:
+            path.write_text(updated, encoding="utf-8")
 
 
 if __name__ == "__main__":
