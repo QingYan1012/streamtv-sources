@@ -35,14 +35,17 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add upstream.txt live.m3u live.txt adult.m3u adult.txt status.json
+          git add upstream.txt live.m3u live.txt adult.m3u adult.txt status.json playlists/
           if git diff --cached --quiet; then
             echo "No source changes."
           else
-            git commit -m "chore(sync): update upstream.txt, live.m3u & adult.m3u"
+            git commit -m "chore(sync): update upstream.txt, live.m3u, playlists & adult.m3u"
             git push
             curl -fsS "https://purge.jsdelivr.net/gh/${{ github.repository }}@${{ github.ref_name }}/live.m3u" || true
             curl -fsS "https://purge.jsdelivr.net/gh/${{ github.repository }}@${{ github.ref_name }}/live.txt" || true
             curl -fsS "https://purge.jsdelivr.net/gh/${{ github.repository }}@${{ github.ref_name }}/adult.m3u" || true
             curl -fsS "https://purge.jsdelivr.net/gh/${{ github.repository }}@${{ github.ref_name }}/adult.txt" || true
+            for k in cn cn_cctv cn_local cn_third zh en ja ko multi; do
+              curl -fsS "https://purge.jsdelivr.net/gh/${{ github.repository }}@${{ github.ref_name }}/playlists/${k}.m3u" || true
+            done
           fi

@@ -221,6 +221,102 @@ GROUP_ORDER = {
     "其他频道": 11,
 }
 
+_ZH_CHAR_RE = re.compile(r"[\u4e00-\u9fff]")
+_JA_CHAR_RE = re.compile(r"[\u3040-\u30ff]")
+_KO_CHAR_RE = re.compile(r"[\uac00-\ud7af]")
+_EN_GROUP_RE = re.compile(
+    r"^(us|uk|gb|ca|au|nz|ie|sg)(?:_|$)|"
+    r"^(News|Entertainment|Movies|Series|Sports|Music|Kids|Documentary|Comedy|Education|Lifestyle|"
+    r"Business|Science|Culture|Religious|Shop|Auto|Travel|Cooking|Outdoor|Weather|Legislative|"
+    r"Classic|Family|Animation)(?:;|$)",
+    flags=re.IGNORECASE,
+)
+
+
+def classify_language(entry: ChannelEntry) -> str:
+    """Classify a normal channel into zh / ja / ko / en / multi."""
+    text = f"{entry.name} {entry.group}"
+    if _JA_CHAR_RE.search(text) or re.search(
+        r"(?:^|[^a-z])(jp|jpn|japan|nhk|fuji|asahi|tv tokyo)(?:[^a-z]|$)",
+        text,
+        flags=re.IGNORECASE,
+    ):
+        return "ja"
+    if _KO_CHAR_RE.search(text) or re.search(
+        r"(?:^|[^a-z])(kr|kor|korea|kbs|sbs|mbc|jtbc|tvn|arirang|韩国)(?:[^a-z]|$)",
+        text,
+        flags=re.IGNORECASE,
+    ):
+        return "ko"
+    if _ZH_CHAR_RE.search(text) or entry.group in GROUP_ORDER and entry.group != "国际频道":
+        return "zh"
+    if _EN_GROUP_RE.match(entry.group.strip()):
+        return "en"
+    if entry.group.startswith(("cn_", "tw_", "hk_")):
+        return "zh"
+    if re.search(
+        r"(?:^|[^a-z])(bbc|cnn|cnbc|bloomberg|fox|hbo|espn|discovery|natgeo|english)(?:[^a-z]|$)",
+        text,
+        flags=re.IGNORECASE,
+    ):
+        return "en"
+    return "multi"
+
+
+def classify_cn_bucket(entry: ChannelEntry) -> str:
+    """Split Chinese channels into cctv / local / third."""
+    upper = entry.name.upper()
+    if entry.group == "央视频道" or any(
+        k in upper for k in ("CCTV", "CGTN", "风云", "兵器", "怀旧剧场", "第一剧场", "世界地理", "文化精品")
+    ):
+        return "cctv"
+    if entry.group in ("卫视频道", "地方频道") or "卫视" in entry.name:
+        return "local"
+    return "third"
+
+
+def write_categorized_playlists(
+    root: Path,
+    entries: list[ChannelEntry],
+    *,
+    repo: str,
+    branch: str,
+) -> dict[str, dict[str, object]]:
+    """Write language-based and domestic split playlists under playlists/."""
+    out_dir = root / "playlists"
+    out_dir.mkdir(parents=True, exist_ok=True)
+
+    buckets: dict[str, list[ChannelEntry]] = {
+        "zh": [],
+        "en": [],
+        "ja": [],
+        "ko": [],
+        "multi": [],
+        "cn": [],
+        "cn_cctv": [],
+        "cn_local": [],
+        "cn_third": [],
+    }
+    for e in entries:
+        lang = classify_language(e)
+        buckets[lang].append(e)
+        if lang == "zh":
+            buckets["cn"].append(e)
+            buckets[f"cn_{classify_cn_bucket(e)}"].append(e)
+
+    stats: dict[str, dict[str, object]] = {}
+    for key, subset in buckets.items():
+        m3u_url = f"https://gcore.jsdelivr.net/gh/{repo}@{branch}/playlists/{key}.m3u"
+        (out_dir / f"{key}.m3u").write_text(
+            render_m3u(subset, sub_url=m3u_url), encoding="utf-8"
+        )
+        (out_dir / f"{key}.txt").write_text(render_txt(subset), encoding="utf-8")
+        stats[key] = {
+            "streams": len(subset),
+            "subscription_url": m3u_url,
+        }
+    return stats
+
 
 def _extract_attr(line: str, key: str) -> str:
     m = re.search(rf'{re.escape(key)}="([^"]*)"', line, flags=re.IGNORECASE)
@@ -676,6 +772,9 @@ def main() -> int:
     (root / "live.txt").write_text(render_txt(final_normal), encoding="utf-8")
     (root / "adult.m3u").write_text(render_m3u(final_adult, sub_url=adult_sub_url), encoding="utf-8")
     (root / "adult.txt").write_text(render_txt(final_adult), encoding="utf-8")
+    categories = write_categorized_playlists(
+        root, final_normal, repo=args.repo, branch=args.branch
+    )
     status = {
         "updated_at": dt.datetime.now(dt.timezone.utc).isoformat(),
         "total_scanned": len(unique_entries),
@@ -683,6 +782,7 @@ def main() -> int:
         "published_streams": len(final_normal),
         "unique_channels": normal_channels,
         "subscription_url": sub_url,
+        "categories": categories,
         "adult": {
             "healthy_streams": len(adult_healthy),
             "published_streams": len(final_adult),
