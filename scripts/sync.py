@@ -1179,7 +1179,12 @@ def main() -> int:
 def _update_readmes(root: Path, status: dict) -> None:
     cats = status.get("categories", {})
     adult = status.get("adult", {})
-    ts = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    raw_ts = status.get("updated_at")
+    try:
+        parsed_ts = dt.datetime.fromisoformat(raw_ts) if raw_ts else dt.datetime.now(dt.timezone.utc)
+        ts = parsed_ts.astimezone(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    except Exception:  # noqa: BLE001
+        ts = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     scanned = f"{status.get('total_scanned', 0):,}"
     healthy = f"{status.get('healthy_streams', 0):,}"
     pub = f"{status.get('published_streams', 0):,}"

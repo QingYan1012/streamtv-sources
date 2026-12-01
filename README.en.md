@@ -13,20 +13,20 @@ Automated 24/7 IPTV source aggregator that discovers, probes, deduplicates, filt
 <!-- STATS_START -->
 ## Available Streams Summary
 
-> Last Updated: `2026-11-30 04:20 UTC` | Scanned: `50,489` | Healthy: `30,702`
+> Last Updated: `2026-11-30 14:37 UTC` | Scanned: `89,268` | Healthy: `45,404`
 
 | Category | File | Streams | Notes |
 | :--- | :--- | ---: | :--- |
-| 🌐 Full Clean Playlist | `live.m3u` / `live.txt` | **14,090** | `11,524` unique channels (18+ filtered) |
-| 🇨🇳 Chinese / China All-in-One | `playlists/zh.m3u` / `cn.m3u` | **6,961** | CCTV + Local + Third-party |
-| 🇨🇳 CCTV / CGTN | `playlists/cn_cctv.m3u` | **197** | CCTV & CGTN |
-| 🇨🇳 Provincial & Local TV | `playlists/cn_local.m3u` | **319** | Satellite & local channels |
-| 🇨🇳 Chinese Third-Party | `playlists/cn_third.m3u` | **6,445** | HK/MO/TW, movies, music, digital |
-| 🇺🇸 English | `playlists/en.m3u` | **4,407** | English channels |
-| 🇯🇵 Japanese | `playlists/ja.m3u` | **16** | Japanese channels |
-| 🇰🇷 Korean | `playlists/ko.m3u` | **64** | Korean channels |
-| 🌐 Other Languages | `playlists/multi.m3u` | **2,642** | Multilingual & international |
-| 🔞 18+ Isolated | `adult.m3u` / `adult.txt` | **15,248** | `15,244` unique channels |
+| 🌐 Full Clean Playlist | `live.m3u` / `live.txt` | **24,468** | `18,011` unique channels (18+ filtered) |
+| 🇨🇳 Chinese / China All-in-One | `playlists/zh.m3u` / `cn.m3u` | **15,952** | CCTV + Local + Third-party |
+| 🇨🇳 CCTV / CGTN | `playlists/cn_cctv.m3u` | **576** | CCTV & CGTN |
+| 🇨🇳 Provincial & Local TV | `playlists/cn_local.m3u` | **1,370** | Satellite & local channels |
+| 🇨🇳 Chinese Third-Party | `playlists/cn_third.m3u` | **14,006** | HK/MO/TW, movies, music, digital |
+| 🇺🇸 English | `playlists/en.m3u` | **4,549** | English channels |
+| 🇯🇵 Japanese | `playlists/ja.m3u` | **57** | Japanese channels |
+| 🇰🇷 Korean | `playlists/ko.m3u` | **112** | Korean channels |
+| 🌐 Other Languages | `playlists/multi.m3u` | **3,798** | Multilingual & international |
+| 🔞 18+ Isolated | `adult.m3u` / `adult.txt` | **20,315** | `20,117` unique channels |
 <!-- STATS_END -->
 
 ## Subscription URLs
