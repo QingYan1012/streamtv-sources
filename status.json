@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-01T23:33:48.885375+00:00",
-  "total_scanned": 94434,
-  "healthy_streams": 48135,
-  "published_streams": 26257,
-  "unique_channels": 19646,
+  "updated_at": "2026-12-02T22:27:19.151919+00:00",
+  "total_scanned": 95636,
+  "healthy_streams": 50824,
+  "published_streams": 28093,
+  "unique_channels": 21044,
   "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/live.m3u",
   "categories": {
     "zh": {
-      "streams": 16949,
+      "streams": 18637,
       "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/zh.m3u"
     },
     "en": {
-      "streams": 4449,
+      "streams": 4596,
       "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/en.m3u"
     },
     "ja": {
-      "streams": 848,
+      "streams": 860,
       "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/ja.m3u"
     },
     "ko": {
@@ -23,40 +23,70 @@
       "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/ko.m3u"
     },
     "multi": {
-      "streams": 3898,
+      "streams": 3887,
       "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/multi.m3u"
     },
     "cn": {
-      "streams": 16949,
+      "streams": 18637,
       "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn.m3u"
     },
     "cn_cctv": {
-      "streams": 618,
+      "streams": 647,
       "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_cctv.m3u"
     },
     "cn_local": {
-      "streams": 1404,
+      "streams": 1577,
       "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_local.m3u"
     },
     "cn_third": {
-      "streams": 14927,
+      "streams": 16413,
       "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_third.m3u"
     }
   },
   "adult": {
-    "healthy_streams": 20829,
-    "published_streams": 20829,
-    "unique_channels": 20629,
+    "healthy_streams": 21463,
+    "published_streams": 21463,
+    "unique_channels": 21268,
     "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/adult.m3u"
   },
   "upstream_fail_streaks": {
-    "https://raw.githubusercontent.com/cupid940322/iptv-playlist/main/china.m3u": 1,
-    "https://liang272.github.io/iptv-guardian/live.m3u": 1,
-    "https://fastly.jsdelivr.net/gh/liang272/iptv-guardian@main/docs/healthy.m3u": 1,
-    "https://gcore.jsdelivr.net/gh/liang272/iptv-guardian@main/docs/healthy.m3u": 1,
-    "https://cdn.jsdelivr.net/gh/liang272/iptv-guardian@main/docs/healthy.m3u": 1,
-    "https://raw.githubusercontent.com/LEEQQFF/iptv-live/main/output/l.m3u": 1,
-    "https://raw.githubusercontent.com/LEEQQFF/iptv-live/main/output/live.txt": 1,
-    "https://leeqqff.github.io/iptv-live/l.m3u": 1
+    "https://raw.githubusercontent.com/kakaxi-1/IPTV/main/ipv4.txt": 1,
+    "https://iptv-org.github.io/iptv/countries/tw.m3u": 1,
+    "https://iptv-org.github.io/iptv/countries/sg.m3u": 1,
+    "https://iptv-org.github.io/iptv/countries/jp.m3u": 1,
+    "https://iptv-org.github.io/iptv/countries/kr.m3u": 1,
+    "https://lqtv.github.io/m3u/lqtv.m3u": 1,
+    "https://peterhchina.github.io/iptv/CCTV-V6.m3u": 1,
+    "https://peterhchina.github.io/iptv/CCTV-V4.m3u": 1,
+    "https://peterhchina.github.io/iptv/CNTV-V4.m3u": 1,
+    "https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live_lite.txt": 1,
+    "https://fanmingming.com/txt?url=https://live.fanmingming.com/tv/m3u/ipv6.m3u": 1,
+    "https://fanmingming.com/txt?url=https://live.fanmingming.cn/tv/m3u/ipv6.m3u": 1,
+    "https://raw.githubusercontent.com/lqtv/lqtv.github.io/main/m3u/tv1.m3u": 1,
+    "https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_cctv.m3u8": 1,
+    "https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_cctv_status.m3u8": 1,
+    "https://raw.githubusercontent.com/best-fan/iptv-sources/master/cn_all.m3u8": 1,
+    "https://gh.bravetimes.cn/https://raw.githubusercontent.com/best-fan/iptv-sources/master/cn_all.m3u8": 1,
+    "https://gh.bravetimes.cn/https://raw.githubusercontent.com/best-fan/iptv-sources/master/cn_all_status.m3u8": 1,
+    "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u": 1,
+    "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt": 1,
+    "https://live.zbds.top/tv/iptv4.txt": 1,
+    "https://live.zbds.top/tv/iptv4.m3u": 1,
+    "https://gh-proxy.com/raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.txt": 1,
+    "https://gh-proxy.com/raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u": 1,
+    "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_albania.m3u8": 1,
+    "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ae.m3u": 1,
+    "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/af.m3u": 1,
+    "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/al.m3u": 1,
+    "https://raw.githubusercontent.com/snake-git/IPTV-2026/master/playlists/playlist_albania.m3u8": 1,
+    "https://raw.githubusercontent.com/RaycornM/TVbox-IPTV/main/Tivi.txt": 1,
+    "https://raw.githubusercontent.com/peterHchina/iptv/main/CCTV-V6.m3u": 1,
+    "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/adult_live_channels/cat1.txt": 1,
+    "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/adult_live_channels/cat10.txt": 1,
+    "https://raw.githubusercontent.com/suijiafeng/iptv-aggregator/main/output/playlist.txt": 1,
+    "https://suijiafeng.github.io/iptv-aggregator/output/playlist.m3u": 1,
+    "https://suijiafeng.github.io/iptv-aggregator/output/playlist.txt": 1,
+    "https://raw.githubusercontent.com/zwc456baby/iptv_alive/master/live.m3u": 1,
+    "https://raw.githubusercontent.com/zwc456baby/iptv_alive/master/live.txt": 1
   }
 }
