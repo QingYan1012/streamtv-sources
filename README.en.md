@@ -13,21 +13,21 @@ Automated 24/7 IPTV source aggregator that discovers, probes, deduplicates, filt
 <!-- STATS_START -->
 ## Available Streams Summary
 
-> Last Updated: `2026-12-03 11:29 UTC` (`2026-12-03 19:29 UTC+8`) | Active Sources: `68/75` | Collected: `162,613` | Deduped Scanned: `90,451` | Healthy: `5,706`
+> Last Updated: `2026-12-03 21:52 UTC` (`2026-12-04 05:52 UTC+8`) | Active Sources: `111/111` | Collected: `219,335` | Deduped Scanned: `85,942` | Healthy: `43,276`
 
 | Category | File | Streams | Notes |
 | :--- | :--- | ---: | :--- |
-| 🌐 Full Clean Playlist | `live.m3u` / `live.txt` | **865** | `665` unique channels (18+ filtered) |
-| 🇨🇳 Chinese / China All-in-One | `playlists/zh.m3u` / `cn.m3u` | **533** | CCTV + Local + Third-party |
-| 🇨🇳 China Pure IPv4 | `playlists/cn_ipv4.m3u` / `cn_ipv4.txt` | **532** | IPv4-only & CN-accessible |
-| 🇨🇳 CCTV / CGTN | `playlists/cn_cctv.m3u` | **133** | CCTV & CGTN |
-| 🇨🇳 Provincial & Local TV | `playlists/cn_local.m3u` | **133** | Satellite & local channels |
-| 🇨🇳 Chinese Third-Party | `playlists/cn_third.m3u` | **266** | HK/MO/TW, movies, music, digital |
-| 🇺🇸 English | `playlists/en.m3u` | **172** | English channels |
-| 🇯🇵 Japanese | `playlists/ja.m3u` | **1** | Japanese channels |
-| 🇰🇷 Korean | `playlists/ko.m3u` | **6** | Korean channels |
-| 🌐 Other Languages | `playlists/multi.m3u` | **153** | Multilingual & international |
-| 🔞 18+ Isolated | `adult.m3u` / `adult.txt` | **4,841** | `4,841` unique channels |
+| 🌐 Full Clean Playlist | `live.m3u` / `live.txt` | **23,192** | `17,387` unique channels (18+ filtered) |
+| 🇨🇳 Chinese / China All-in-One | `playlists/zh.m3u` / `cn.m3u` | **14,760** | CCTV + Local + Third-party |
+| 🇨🇳 China Pure IPv4 | `playlists/cn_ipv4.m3u` / `cn_ipv4.txt` | **14,736** | IPv4-only & CN-accessible |
+| 🇨🇳 CCTV / CGTN | `playlists/cn_cctv.m3u` | **586** | CCTV & CGTN |
+| 🇨🇳 Provincial & Local TV | `playlists/cn_local.m3u` | **1,233** | Satellite & local channels |
+| 🇨🇳 Chinese Third-Party | `playlists/cn_third.m3u` | **12,917** | HK/MO/TW, movies, music, digital |
+| 🇺🇸 English | `playlists/en.m3u` | **4,581** | English channels |
+| 🇯🇵 Japanese | `playlists/ja.m3u` | **76** | Japanese channels |
+| 🇰🇷 Korean | `playlists/ko.m3u` | **109** | Korean channels |
+| 🌐 Other Languages | `playlists/multi.m3u` | **3,666** | Multilingual & international |
+| 🔞 18+ Isolated | `adult.m3u` / `adult.txt` | **19,858** | `19,701` unique channels |
 <!-- STATS_END -->
 
 ## Subscription URLs
