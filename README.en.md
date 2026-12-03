@@ -13,20 +13,21 @@ Automated 24/7 IPTV source aggregator that discovers, probes, deduplicates, filt
 <!-- STATS_START -->
 ## Available Streams Summary
 
-> Last Updated: `2026-12-02 22:27 UTC` | Scanned: `95,636` | Healthy: `50,824`
+> Last Updated: `2026-12-03 11:29 UTC` (`2026-12-03 19:29 UTC+8`) | Active Sources: `68/75` | Collected: `162,613` | Deduped Scanned: `90,451` | Healthy: `5,706`
 
 | Category | File | Streams | Notes |
 | :--- | :--- | ---: | :--- |
-| 🌐 Full Clean Playlist | `live.m3u` / `live.txt` | **28,093** | `21,044` unique channels (18+ filtered) |
-| 🇨🇳 Chinese / China All-in-One | `playlists/zh.m3u` / `cn.m3u` | **18,637** | CCTV + Local + Third-party |
-| 🇨🇳 CCTV / CGTN | `playlists/cn_cctv.m3u` | **647** | CCTV & CGTN |
-| 🇨🇳 Provincial & Local TV | `playlists/cn_local.m3u` | **1,577** | Satellite & local channels |
-| 🇨🇳 Chinese Third-Party | `playlists/cn_third.m3u` | **16,413** | HK/MO/TW, movies, music, digital |
-| 🇺🇸 English | `playlists/en.m3u` | **4,596** | English channels |
-| 🇯🇵 Japanese | `playlists/ja.m3u` | **860** | Japanese channels |
-| 🇰🇷 Korean | `playlists/ko.m3u` | **113** | Korean channels |
-| 🌐 Other Languages | `playlists/multi.m3u` | **3,887** | Multilingual & international |
-| 🔞 18+ Isolated | `adult.m3u` / `adult.txt` | **21,463** | `21,268` unique channels |
+| 🌐 Full Clean Playlist | `live.m3u` / `live.txt` | **865** | `665` unique channels (18+ filtered) |
+| 🇨🇳 Chinese / China All-in-One | `playlists/zh.m3u` / `cn.m3u` | **533** | CCTV + Local + Third-party |
+| 🇨🇳 China Pure IPv4 | `playlists/cn_ipv4.m3u` / `cn_ipv4.txt` | **532** | IPv4-only & CN-accessible |
+| 🇨🇳 CCTV / CGTN | `playlists/cn_cctv.m3u` | **133** | CCTV & CGTN |
+| 🇨🇳 Provincial & Local TV | `playlists/cn_local.m3u` | **133** | Satellite & local channels |
+| 🇨🇳 Chinese Third-Party | `playlists/cn_third.m3u` | **266** | HK/MO/TW, movies, music, digital |
+| 🇺🇸 English | `playlists/en.m3u` | **172** | English channels |
+| 🇯🇵 Japanese | `playlists/ja.m3u` | **1** | Japanese channels |
+| 🇰🇷 Korean | `playlists/ko.m3u` | **6** | Korean channels |
+| 🌐 Other Languages | `playlists/multi.m3u` | **153** | Multilingual & international |
+| 🔞 18+ Isolated | `adult.m3u` / `adult.txt` | **4,841** | `4,841` unique channels |
 <!-- STATS_END -->
 
 ## Subscription URLs
@@ -38,6 +39,7 @@ Automated 24/7 IPTV source aggregator that discovers, probes, deduplicates, filt
 
 ### 🇨🇳 Chinese Domestic (Aggregated & Split)
 - 🇨🇳 China All-in-One (M3U): `https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn.m3u`
+- 🇨🇳 China Pure IPv4 (M3U): `https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_ipv4.m3u`
 - 🇨🇳 CCTV / CGTN (M3U): `https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_cctv.m3u`
 - 🇨🇳 Provincial & Local TV (M3U): `https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_local.m3u`
 - 🇨🇳 Third-Party / HK-MO-TW (M3U): `https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_third.m3u`

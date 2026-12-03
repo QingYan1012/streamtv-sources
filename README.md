@@ -13,20 +13,21 @@
 <!-- STATS_START -->
 ## 可用订阅源数量汇总
 
-> 最近更新：`2026-12-02 22:27 UTC` ｜ 本轮扫描：`95,636` 条 ｜ 测活通过：`50,824` 条
+> 最近更新：`2026-12-03 19:29 UTC+8`（`2026-12-03 11:29 UTC`） ｜ 活跃上游：`68/75` 个 ｜ 原始采集：`162,613` 条 ｜ 去重待测：`90,451` 条 ｜ 测活通过：`5,706` 条
 
 | 分类 | 文件 | 可用源数量 | 说明 |
 | :--- | :--- | ---: | :--- |
-| 🌐 正常频道总表 | `live.m3u` / `live.txt` | **28,093** | 去重频道 `21,044` 个（已过滤 18+） |
-| 🇨🇳 中文 / 国内汇整 | `playlists/zh.m3u` / `cn.m3u` | **18,637** | 央视 + 地方 + 国内三方 |
-| 🇨🇳 央视频道 | `playlists/cn_cctv.m3u` | **647** | CCTV 全套 + CGTN |
-| 🇨🇳 地方电视 | `playlists/cn_local.m3u` | **1,577** | 各省卫视 + 省市地方台 |
-| 🇨🇳 国内三方源 | `playlists/cn_third.m3u` | **16,413** | 港澳台 / 轮播影视 / 音乐 / 数字台 |
-| 🇺🇸 英语 | `playlists/en.m3u` | **4,596** | 海外英语频道 |
-| 🇯🇵 日语 | `playlists/ja.m3u` | **860** | 日本语频道 |
-| 🇰🇷 韩语 | `playlists/ko.m3u` | **113** | 韩国语频道 |
-| 🌐 其他多语种 | `playlists/multi.m3u` | **3,887** | 其他语种及国际频道 |
-| 🔞 18+ 独立源 | `adult.m3u` / `adult.txt` | **21,463** | 去重频道 `21,268` 个（单独隔离） |
+| 🌐 正常频道总表 | `live.m3u` / `live.txt` | **865** | 去重频道 `665` 个（已过滤 18+） |
+| 🇨🇳 中文 / 国内汇整 | `playlists/zh.m3u` / `cn.m3u` | **533** | 央视 + 地方 + 国内三方 |
+| 🇨🇳 国内纯 IPv4 源 | `playlists/cn_ipv4.m3u` / `cn_ipv4.txt` | **532** | 剔除纯 IPv6 与海外受限域名 |
+| 🇨🇳 央视频道 | `playlists/cn_cctv.m3u` | **133** | CCTV 全套 + CGTN |
+| 🇨🇳 地方电视 | `playlists/cn_local.m3u` | **133** | 各省卫视 + 省市地方台 |
+| 🇨🇳 国内三方源 | `playlists/cn_third.m3u` | **266** | 港澳台 / 轮播影视 / 音乐 / 数字台 |
+| 🇺🇸 英语 | `playlists/en.m3u` | **172** | 海外英语频道 |
+| 🇯🇵 日语 | `playlists/ja.m3u` | **1** | 日本语频道 |
+| 🇰🇷 韩语 | `playlists/ko.m3u` | **6** | 韩国语频道 |
+| 🌐 其他多语种 | `playlists/multi.m3u` | **153** | 其他语种及国际频道 |
+| 🔞 18+ 独立源 | `adult.m3u` / `adult.txt` | **4,841** | 去重频道 `4,841` 个（单独隔离） |
 <!-- STATS_END -->
 
 ---
@@ -55,6 +56,11 @@
 - 🇨🇳 国内推荐（M3U）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn.m3u`
 - 🇨🇳 国内推荐（TXT）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn.txt`
 - 🇨🇳 GitHub 直连（M3U）：`https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn.m3u`
+
+### 🇨🇳 国内纯 IPv4 汇整源（无 IPv6 环境专享）
+- 🇨🇳 国内推荐（M3U）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_ipv4.m3u`
+- 🇨🇳 国内推荐（TXT）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_ipv4.txt`
+- 🇨🇳 GitHub 直连（M3U）：`https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_ipv4.m3u`
 
 ### 🇨🇳 央视频道（CCTV 全套 + CGTN）
 - 🇨🇳 国内推荐（M3U）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_cctv.m3u`

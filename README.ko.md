@@ -13,25 +13,27 @@ GitHub 및 공개 IPTV 저장소를 24시간 자동 스캔하여 활성 확인, 
 <!-- STATS_START -->
 ## 사용 가능한 소스 수량 요약
 
-> 최근 업데이트: `2026-12-02 22:27 UTC` | 스캔: `95,636` | 정상 확인: `50,824`
+> 최근 업데이트: `2026-12-03 11:29 UTC` (`2026-12-03 19:29 UTC+8`) | 활성 소스: `68/75` | 수집: `162,613` | 중복제거 스캔: `90,451` | 정상 확인: `5,706`
 
 | 분류 | 파일 | 수량 | 비고 |
 | :--- | :--- | ---: | :--- |
-| 🌐 전체 정상 채널 | `live.m3u` / `live.txt` | **28,093** | 중복 제거 `21,044`개 채널 (18+ 제외) |
-| 🇨🇳 중국어 (`zh` / `cn`) | `playlists/zh.m3u` / `cn.m3u` | **18,637** | CCTV + 지역 + 서드파티 |
-| 🇨🇳 CCTV / CGTN | `playlists/cn_cctv.m3u` | **647** | CCTV 및 CGTN |
-| 🇨🇳 중국 지역 방송 | `playlists/cn_local.m3u` | **1,577** | 성별 위성 및 지역 채널 |
-| 🇨🇳 중국 서드파티 | `playlists/cn_third.m3u` | **16,413** | 홍콩/마카오/대만/영화/음악 |
-| 🇺🇸 영어 (`en`) | `playlists/en.m3u` | **4,596** | 영어 채널 |
-| 🇯🇵 일본어 (`ja`) | `playlists/ja.m3u` | **860** | 일본어 채널 |
-| 🇰🇷 한국어 (`ko`) | `playlists/ko.m3u` | **113** | 한국어 채널 |
-| 🌐 기타 다국어 (`multi`) | `playlists/multi.m3u` | **3,887** | 기타 다국어 및 국제 채널 |
-| 🔞 18+ 분리 소스 | `adult.m3u` / `adult.txt` | **21,463** | 중복 제거 `21,268`개 채널 |
+| 🌐 전체 정상 채널 | `live.m3u` / `live.txt` | **865** | 중복 제거 `665`개 채널 (18+ 제외) |
+| 🇨🇳 중국어 (`zh` / `cn`) | `playlists/zh.m3u` / `cn.m3u` | **533** | CCTV + 지역 + 서드파티 |
+| 🇨🇳 중국 국내 IPv4 전용 | `playlists/cn_ipv4.m3u` | **532** | IPv6 제외 중국 내 접속 최적화 |
+| 🇨🇳 CCTV / CGTN | `playlists/cn_cctv.m3u` | **133** | CCTV 및 CGTN |
+| 🇨🇳 중국 지역 방송 | `playlists/cn_local.m3u` | **133** | 성별 위성 및 지역 채널 |
+| 🇨🇳 중국 서드파티 | `playlists/cn_third.m3u` | **266** | 홍콩/마카오/대만/영화/음악 |
+| 🇺🇸 영어 (`en`) | `playlists/en.m3u` | **172** | 영어 채널 |
+| 🇯🇵 일본어 (`ja`) | `playlists/ja.m3u` | **1** | 일본어 채널 |
+| 🇰🇷 한국어 (`ko`) | `playlists/ko.m3u` | **6** | 한국어 채널 |
+| 🌐 기타 다국어 (`multi`) | `playlists/multi.m3u` | **153** | 기타 다국어 및 국제 채널 |
+| 🔞 18+ 분리 소스 | `adult.m3u` / `adult.txt` | **4,841** | 중복 제거 `4,841`개 채널 |
 <!-- STATS_END -->
 
 ## 구독 주소 목록
 - 🌐 전체 정상 채널 (M3U): `https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/live.m3u`
 - 🇨🇳 중국어 (`zh`): `https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/zh.m3u`
+- 🇨🇳 중국 국내 IPv4 전용 (`cn_ipv4`): `https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_ipv4.m3u`
 - 🇺🇸 영어 (`en`): `https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/en.m3u`
 - 🇯🇵 일본어 (`ja`): `https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/ja.m3u`
 - 🇰🇷 한국어 (`ko`): `https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/ko.m3u`
