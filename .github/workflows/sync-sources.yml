@@ -52,7 +52,7 @@ jobs:
             for f in live.m3u live.txt adult.m3u adult.txt status.json; do
               curl -fsS "https://purge.jsdelivr.net/gh/${{ github.repository }}@${{ github.ref_name }}/${f}" || true
             done
-            for k in cn cn_ipv4 cn_cctv cn_local cn_third zh en ja ko multi; do
+            for k in cn cn_hq cn_ipv4 cn_cctv cn_local cn_third zh en ja ko multi; do
               curl -fsS "https://purge.jsdelivr.net/gh/${{ github.repository }}@${{ github.ref_name }}/playlists/${k}.m3u" || true
               curl -fsS "https://purge.jsdelivr.net/gh/${{ github.repository }}@${{ github.ref_name }}/playlists/${k}.txt" || true
             done

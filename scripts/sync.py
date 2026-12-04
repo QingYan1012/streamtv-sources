@@ -48,6 +48,82 @@ class ChannelEntry:
     source_url: str = ""
     source_urls: set[str] = field(default_factory=set)
     resolved_url: str = ""
+    bitrate_kbps: int = 0
+    height: int = 0
+    fps: int = 0
+    resolution: str = ""
+
+
+_BITRATE_MBPS_RE = re.compile(r"(?:^|[^0-9a-z])(\d{1,2}(?:\.\d+)?)\s*m(?:bps)?(?:[^0-9a-z]|$)", flags=re.IGNORECASE)
+_BITRATE_KBPS_RE = re.compile(r"(?:^|[^0-9])([2-9]\d{3}|[1-5]\d{4})\s*k(?:bps)?(?:[^0-9a-z]|$)", flags=re.IGNORECASE)
+_FPS_RE = re.compile(r"(?:^|[^0-9])(50|60|100|120)\s*(?:fps|帧)", flags=re.IGNORECASE)
+
+
+def infer_hint_quality(name: str, raw_url: str) -> tuple[int, int, int, str]:
+    """Infer initial (bitrate_kbps, height, fps, resolution) hints from channel title, $label, and URL."""
+    label = ""
+    if "$" in raw_url:
+        _, label = raw_url.split("$", 1)
+    haystack = f"{name} {label} {raw_url}"
+    upper = haystack.upper()
+
+    height = 0
+    resolution = ""
+    kbps = 0
+    fps = 0
+
+    m_fps = _FPS_RE.search(haystack)
+    if m_fps:
+        fps = int(m_fps.group(1))
+
+    title_and_label = f"{name} {label}"
+    title_upper = title_and_label.upper()
+
+    if re.search(r"(?:^|[^A-Z0-9])(?:8K|4320P|7680X4320)(?:[^A-Z0-9]|$)", title_upper):
+        height, resolution, kbps = 4320, "7680x4320", 36000
+    elif (
+        re.search(r"(?:^|[^A-Z0-9])(?:4K|2160P|3840X2160|UHD)(?:[^A-Z0-9]|$)", title_upper)
+        or "超高清" in title_and_label
+        or re.search(r"(?:/4k|cctv4k|2160p)", raw_url, flags=re.IGNORECASE)
+    ):
+        height, resolution, kbps = 2160, "3840x2160", 18000
+    elif (
+        re.search(r"(?:^|[^A-Z0-9])(?:1080P|1080I|1920X1080|FHD|FULL ?HD|HEVC|H\.?265|HDR)(?:[^A-Z0-9]|$)", title_upper)
+        or any(k in title_and_label for k in ("全高清", "超蓝光", "蓝光", "原画", "极清", "高码"))
+        or re.search(r"(?:cctv\d+\+?hd|_hd\b|/1080p|8000|4500|/fhd)", raw_url, flags=re.IGNORECASE)
+    ):
+        height, resolution, kbps = 1080, "1920x1080", 4500
+    elif re.search(r"(?:^|[^A-Z0-9])(?:720P|1280X720)(?:[^A-Z0-9]|$)", title_upper) or "高清" in title_and_label or "超清" in title_and_label:
+        height, resolution, kbps = 720, "1280x720", 2200
+
+    m_mbps = _BITRATE_MBPS_RE.search(f"{name} {label}")
+    if m_mbps:
+        parsed_kbps = int(float(m_mbps.group(1)) * 1000)
+        if 1000 <= parsed_kbps <= 100000:
+            kbps = max(kbps, parsed_kbps)
+            if kbps >= 12000 and height < 2160:
+                height, resolution = max(height, 1080), resolution or "1920x1080"
+            elif kbps >= 3500 and height < 1080:
+                height, resolution = 1080, "1920x1080"
+    else:
+        m_kbps = _BITRATE_KBPS_RE.search(haystack)
+        if m_kbps:
+            parsed_kbps = int(m_kbps.group(1))
+            kbps = max(kbps, parsed_kbps)
+            if kbps >= 3500 and height < 1080:
+                height, resolution = 1080, "1920x1080"
+
+    if fps >= 50 and kbps < 6000:
+        kbps = max(kbps, 6000)
+        if height < 1080:
+            height, resolution = 1080, "1920x1080"
+
+    return kbps, height, fps, resolution
+
+
+def is_high_bitrate_entry(entry: ChannelEntry) -> bool:
+    """True when stream is verified or declared >= 2.5 Mbps, >= 1080p, or >= 50fps."""
+    return entry.bitrate_kbps >= 2500 or entry.height >= 1080 or entry.fps >= 50
 
 
 _PRIVATE_HOST_RE = re.compile(
@@ -276,6 +352,41 @@ _UNIFIED_LOGO_INDEX: dict[str, str] = {}
 _CCTV_LOGO_RE = re.compile(r"^cctv(\d+\+?)(?:综合|财经|综艺|中文国际|体育赛事|体育|电影|国防军事|军事农业|电视剧|纪录|科教|戏曲|社会与法|新闻|少儿|音乐|奥林匹克|农业农村)?(?:频道|台)?$")
 
 
+def _fetch_repo_blobs(
+    full_name: str,
+    branches: list[str],
+    headers: dict[str, str] | None = None,
+) -> tuple[str, list[tuple[str, int]]]:
+    """Return (used_branch, [(path, size), ...]) using jsDelivr metadata API + GitHub Trees API fallback."""
+    has_token = bool(headers and headers.get("Authorization"))
+    for br in branches:
+        # Prefer GitHub API when authenticated; prefer jsDelivr CDN metadata when unauthenticated (no 60/hr limit)
+        order = ("gh", "jsd") if has_token else ("jsd", "gh")
+        for backend in order:
+            try:
+                if backend == "jsd":
+                    jsd_url = f"https://data.jsdelivr.com/v1/package/gh/{full_name}@{br}/flat"
+                    data = json.loads(fetch_text(jsd_url, timeout=8.0))
+                    files = data.get("files") or []
+                    if files:
+                        blobs = [(str(f.get("name", "")).lstrip("/"), int(f.get("size") or 2048)) for f in files]
+                        return br, blobs
+                else:
+                    tree_url = f"https://api.github.com/repos/{full_name}/git/trees/{br}?recursive=1"
+                    data = json.loads(fetch_text(tree_url, timeout=10.0, headers=headers))
+                    tree = data.get("tree") or []
+                    if tree:
+                        blobs = [
+                            (str(n.get("path") or ""), int(n.get("size") or 0))
+                            for n in tree
+                            if n.get("type") == "blob"
+                        ]
+                        return br, blobs
+            except Exception:  # noqa: BLE001
+                continue
+    return branches[0], []
+
+
 def load_unified_logo_index() -> dict[str, str]:
     """Fetch complete channel logo index from fanmingming/live tv/ directory."""
     global _UNIFIED_LOGO_INDEX
@@ -285,27 +396,20 @@ def load_unified_logo_index() -> dict[str, str]:
     headers = {"Accept": "application/vnd.github+json"}
     if token:
         headers["Authorization"] = f"Bearer {token}"
-    for br in ("main", "master"):
-        try:
-            tree_url = f"https://api.github.com/repos/fanmingming/live/git/trees/{br}?recursive=1"
-            data = json.loads(fetch_text(tree_url, timeout=12.0, headers=headers))
-            mapping: dict[str, str] = {}
-            for node in data.get("tree", []):
-                path = node.get("path") or ""
-                if not path.startswith("tv/") or not path.lower().endswith((".png", ".jpg", ".jpeg", ".webp")):
-                    continue
-                filename = path[3:]
-                stem = filename.rsplit(".", 1)[0]
-                norm = normalize_name(stem)
-                if norm and norm not in mapping:
-                    encoded = "/".join(urllib.parse.quote(p) for p in filename.split("/"))
-                    mapping[norm] = f"{_UNIFIED_LOGO_BASE}/{encoded}"
-            if mapping:
-                _UNIFIED_LOGO_INDEX = mapping
-                print(f"[logo] loaded {len(mapping)} unified logos from fanmingming/live")
-                return _UNIFIED_LOGO_INDEX
-        except Exception as exc:  # noqa: BLE001
-            print(f"[warn] logo index fetch failed ({br}): {exc}")
+    _, blobs = _fetch_repo_blobs("fanmingming/live", ["main", "master"], headers=headers)
+    mapping: dict[str, str] = {}
+    for path, _ in blobs:
+        if not path.startswith("tv/") or not path.lower().endswith((".png", ".jpg", ".jpeg", ".webp")):
+            continue
+        filename = path[3:]
+        stem = filename.rsplit(".", 1)[0]
+        norm = normalize_name(stem)
+        if norm and norm not in mapping:
+            encoded = "/".join(urllib.parse.quote(p) for p in filename.split("/"))
+            mapping[norm] = f"{_UNIFIED_LOGO_BASE}/{encoded}"
+    if mapping:
+        _UNIFIED_LOGO_INDEX = mapping
+        print(f"[logo] loaded {len(mapping)} unified logos from fanmingming/live", flush=True)
     return _UNIFIED_LOGO_INDEX
 
 
@@ -362,46 +466,64 @@ def is_adult_entry(entry: ChannelEntry) -> bool:
 
 
 def clean_channel_name(name: str) -> str:
-    """Strip HD and resolution/codec tags from channel display names (keep CCTV-4K/8K)."""
+    """Strip HD and resolution/codec tags and unify CCTV display names (e.g. CCTV-1..CCTV-17, CCTV-5+, CCTV-4K)."""
     trimmed = name.strip()
-    if re.match(r"^cctv[\s\-_]*(4k|8k)(?:\b|$)", trimmed, flags=re.IGNORECASE):
-        cleaned = re.sub(
-            r"[\(\[（【]\s*(?:uhd|fhd|full ?hd|hd|sd|2160p|1080p|1080i|720p|720i|576p|576i|480p|480i|360p|240p|hevc|h\.?265|h\.?264|hdr|sdr|s)\s*[\)\]）】]",
-            " ",
-            trimmed,
-            flags=re.IGNORECASE,
-        )
-        return re.sub(r"\s+", " ", cleaned).strip()
+    m_ultra = re.match(r"^cctv[\s\-_]*(4k|8k)(?:\b|[\s\-_(（\[ultra超高清hd]*$)", trimmed, flags=re.IGNORECASE)
+    if m_ultra and "伴音" not in trimmed and "半音" not in trimmed:
+        return f"CCTV-{m_ultra.group(1).upper()}"
     cleaned = re.sub(
-        r"[\(\[（【]\s*(?:8k|4k|uhd|fhd|full ?hd|hd|sd|2160p|1080p|1080i|720p|720i|576p|576i|480p|480i|360p|240p|hevc|h\.?265|h\.?264|hdr|sdr|s|\d{3,4})\s*[\)\]）】]",
+        r"[\(\[（【]\s*(?:8k|4k|uhd|fhd|full ?hd|hd|sd|2160p|1080p|1080i|720p|720i|576p|576i|480p|480i|360p|240p|hevc|h\.?265|h\.?264|hdr|sdr|50fps|60fps|\d{1,2}m|s|\d{3,4})\s*[\)\]）】]",
         " ",
         trimmed,
         flags=re.IGNORECASE,
     )
     cleaned = re.sub(
-        r"\b(?:8k|4k|uhd|fhd|full ?hd|hd|sd|2160p|1080p|1080i|720p|720i|576p|576i|480p|480i|360p|240p|hevc|h\.?265|h\.?264|hdr|sdr)\b",
+        r"\b(?:8k|4k|uhd|fhd|full ?hd|hd|sd|2160p|1080p|1080i|720p|720i|576p|576i|480p|480i|360p|240p|hevc|h\.?265|h\.?264|hdr|sdr|50fps|60fps)\b",
         " ",
         cleaned,
         flags=re.IGNORECASE,
     )
-    cleaned = re.sub(r"(超高清|全高清|超蓝光|蓝光|超清|标清|高清|极清|原画)", " ", cleaned)
+    cleaned = re.sub(r"(超高清|全高清|超蓝光|蓝光|超清|标清|高清|极清|原画|高码率|高码)", " ", cleaned)
     cleaned = re.sub(r"\s+", " ", cleaned)
     cleaned = re.sub(r"[\s\-_]+$", "", cleaned).strip()
+    if "伴音" not in cleaned and "半音" not in cleaned:
+        norm_cand = re.sub(r"[\s\-_.()\[\]]+", "", cleaned.lower())
+        m_num = _CCTV_LOGO_RE.match(norm_cand)
+        if m_num:
+            return f"CCTV-{m_num.group(1)}"
     return cleaned or trimmed
 
 
-_CN_FRIENDLY_HINTS = ("mursor", "ottiptv", "miguvideo", "myalicdn", "jdshipin", "jsdelivr")
+_CN_FRIENDLY_HINTS = ("mursor", "ottiptv", "miguvideo", "myalicdn", "jdshipin", "jsdelivr", "chinamobile", "cctv", "cztv")
 
 
-def _route_priority_key(entry: ChannelEntry) -> tuple[int, int, int]:
-    """Prefer IPv4 & China-reachable hosts, then sort by measured probe latency."""
+def _quality_tier(entry: ChannelEntry) -> int:
+    """0 = 4K/8K/12M+, 1 = 1080p50/5M+, 2 = FHD/2.5M+, 3 = 720p/1.2M+, 4 = SD/unknown."""
+    if entry.height >= 2160 or entry.bitrate_kbps >= 12000:
+        return 0
+    if entry.bitrate_kbps >= 5000 or (entry.height >= 1080 and entry.fps >= 50):
+        return 1
+    if entry.bitrate_kbps >= 2500 or entry.height >= 1080:
+        return 2
+    if entry.bitrate_kbps >= 1200 or entry.height >= 720:
+        return 3
+    return 4
+
+
+def _route_priority_key(entry: ChannelEntry) -> tuple[int, int, int, int, int, int]:
+    """Prioritize smooth high-bitrate (4K/1080p50/8M+) & CN-friendly routes, then lowest latency."""
     parsed = urllib.parse.urlsplit(entry.url)
     host = parsed.hostname or ""
     is_ipv6 = 1 if ":" in host else 0
     low_url = entry.url.lower()
     cn_penalty = 0 if any(h in low_url for h in _CN_FRIENDLY_HINTS) or re.match(r"^\d+\.\d+\.\d+\.\d+$", host) else 1
     latency = entry.latency_ms if entry.latency_ms is not None else 999999
-    return (is_ipv6, cn_penalty, latency)
+    sluggish = 1 if latency > 2400 else 0
+    tier = _quality_tier(entry)
+    # Keep IPv6 4K streams competitive for dedicated 4K channels while preferring IPv4 within same quality tier
+    v6_penalty = 0 if tier == 0 else is_ipv6
+    neg_bitrate_bucket = -(entry.bitrate_kbps // 400)
+    return (sluggish, tier, v6_penalty, cn_penalty, neg_bitrate_bucket, latency)
 
 
 def _package_subset(
@@ -427,7 +549,9 @@ def _package_subset(
                 if "gitee.com" not in low and "imgur.com" not in low:
                     best_logo = r.tvg_logo
                     break
-        picked = routes[:max_per_channel]
+        is_cctv = routes[0].group == "央视频道" or key.startswith("cctv")
+        cap = max(max_per_channel, 20) if is_cctv else max_per_channel
+        picked = routes[:cap]
         if best_logo:
             for r in picked:
                 if unified or not r.tvg_logo or "imgur.com" in r.tvg_logo.lower() or "gitee.com" in r.tvg_logo.lower():
@@ -449,7 +573,7 @@ def _package_subset(
             group_order.get(e.group, 99),
             e.group,
             _is_tail(e.name),
-            natural_pinyin_sort_key(e.name),
+            natural_pinyin_sort_key(normalize_name(e.name)),
         )
     )
     return final_entries, len(grouped)
@@ -457,10 +581,10 @@ def _package_subset(
 
 def infer_group(name: str, existing: str) -> str:
     upper = name.upper()
-    if any(k in upper for k in ("4K", "8K", "UHD")) or "超高清" in name:
-        return "4K/超高清"
     if "CCTV" in upper or "CGTN" in upper or "央视" in name:
         return "央视频道"
+    if any(k in upper for k in ("4K", "8K", "UHD")) or "超高清" in name:
+        return "4K/超高清"
     if "卫视" in name:
         return "卫视频道"
     if any(
@@ -586,6 +710,7 @@ def write_categorized_playlists(
         "multi": [],
         "cn": [],
         "cn_ipv4": [],
+        "cn_hq": [],
         "cn_cctv": [],
         "cn_local": [],
         "cn_third": [],
@@ -602,6 +727,8 @@ def write_categorized_playlists(
             host = urllib.parse.urlsplit(e.url).hostname or ""
             if ":" not in host:
                 buckets["cn_ipv4"].append(e)
+            if is_high_bitrate_entry(e):
+                buckets["cn_hq"].append(e)
             buckets[f"cn_{classify_cn_bucket(e)}"].append(e)
 
     stats: dict[str, dict[str, object]] = {}
@@ -639,6 +766,17 @@ def parse_playlist(text: str) -> list[ChannelEntry]:
                 norm_u = normalize_stream_url(line)
                 name = pending_line.split(",", 1)[-1].strip() or norm_u
                 group = infer_group(name, _extract_attr(pending_line, "group-title"))
+                kbps, height, fps, res = infer_hint_quality(name, f"{pending_line} {line}")
+                x_br = _extract_attr(pending_line, "x-bitrate")
+                if x_br and x_br.lower().endswith("kbps") and x_br[:-4].isdigit():
+                    kbps = max(kbps, int(x_br[:-4]))
+                x_res = _extract_attr(pending_line, "x-resolution")
+                if x_res and "x" in x_res:
+                    res = x_res
+                    try:
+                        height = max(height, int(x_res.lower().split("x", 1)[1]))
+                    except ValueError:
+                        pass
                 entries.append(
                     ChannelEntry(
                         name=name,
@@ -647,6 +785,10 @@ def parse_playlist(text: str) -> list[ChannelEntry]:
                         tvg_id=_extract_attr(pending_line, "tvg-id"),
                         tvg_name=_extract_attr(pending_line, "tvg-name") or name,
                         tvg_logo=_extract_attr(pending_line, "tvg-logo"),
+                        bitrate_kbps=kbps,
+                        height=height,
+                        fps=fps,
+                        resolution=res,
                     )
                 )
                 pending_line = None
@@ -668,12 +810,17 @@ def parse_playlist(text: str) -> list[ChannelEntry]:
             for candidate_url in right.split("#"):
                 u = normalize_stream_url(candidate_url)
                 if u.startswith(("http://", "https://")):
+                    kbps, height, fps, res = infer_hint_quality(left, candidate_url)
                     entries.append(
                         ChannelEntry(
                             name=left,
                             url=u,
                             group=infer_group(left, current_group),
                             tvg_name=left,
+                            bitrate_kbps=kbps,
+                            height=height,
+                            fps=fps,
+                            resolution=res,
                         )
                     )
     return entries
@@ -687,12 +834,14 @@ def _mirror_candidates(url: str) -> list[str]:
     if not m:
         return [url]
     owner, repo, br, path = m.groups()
-    return [
-        url,
+    mirrors = [
         f"https://gcore.jsdelivr.net/gh/{owner}/{repo}@{br}/{path}",
         f"https://fastly.jsdelivr.net/gh/{owner}/{repo}@{br}/{path}",
         f"https://cdn.jsdelivr.net/gh/{owner}/{repo}@{br}/{path}",
     ]
+    if os.environ.get("GITHUB_ACTIONS"):
+        return [url, *mirrors]
+    return [*mirrors, url]
 
 
 def _read_bounded(resp, max_bytes: int, deadline: float) -> bytes:
@@ -903,20 +1052,30 @@ def discover_web_sources(*, max_results_per_query: int = 12) -> tuple[list[str],
 
 
 CURATED_GITHUB_REPOS = (
-    "CCSH/IPTV",
-    "fanmingming/live",
-    "lqtv/lqtv.github.io",
-    "iptv-org/iptv",
-    "Free-TV/IPTV",
-    "vbskycn/iptv",
-    "Guovin/iptv-api",
+    "Hawaiine/Oasisic-IPTV",
+    "yifoo/autoiptv",
+    "yuanzl77/IPTV",
     "suxuang/myIPTV",
-    "BurningC4/Chinese-IPTV",
+    "vbskycn/iptv",
+    "fanmingming/live",
+    "Guovin/iptv-api",
+    "joevess/IPTV",
+    "ssili126/tv",
     "YanG-1989/m3u",
+    "BurningC4/Chinese-IPTV",
     "YueChan/Live",
     "Meroser/IPTV",
     "Kimentanm/aptv",
-    "joevess/IPTV",
+    "CCSH/IPTV",
+    "lqtv/lqtv.github.io",
+    "akiralereal/iptv",
+    "2010dainifei/IPTV",
+    "walke2019/MYIPTV",
+    "lzp1314/hd-iptv",
+    "zwc456baby/iptv_alive",
+    "suijiafeng/iptv-aggregator",
+    "iptv-org/iptv",
+    "Free-TV/IPTV",
 )
 
 
@@ -925,8 +1084,8 @@ def discover_github_playlists(
     own_repo: str,
     extra_repos: list[str] | None = None,
     max_repos_per_query: int = 10,
-    max_files_per_repo: int = 4,
-    max_total: int = 120,
+    max_files_per_repo: int = 5,
+    max_total: int = 150,
 ) -> list[str]:
     token = os.environ.get("GITHUB_TOKEN", "").strip()
     headers = {"Accept": "application/vnd.github+json"}
@@ -945,28 +1104,23 @@ def discover_github_playlists(
                 return
             seen_repos.add(full_name.lower())
         branches = [branch] if branch else ["main", "master"]
-        tree_data = None
-        used_branch = branches[0]
-        for br in branches:
-            tree_url = f"https://api.github.com/repos/{full_name}/git/trees/{br}?recursive=1"
-            try:
-                tree_data = json.loads(fetch_text(tree_url, timeout=10.0, headers=headers))
-                used_branch = br
-                break
-            except Exception:  # noqa: BLE001
-                continue
-        if not tree_data:
+        used_branch, blobs = _fetch_repo_blobs(full_name, branches, headers=headers)
+        if not blobs:
             return
         picked = 0
         readme_path = ""
         local_found: list[str] = []
-        for node in tree_data.get("tree", []):
-            if node.get("type") != "blob":
-                continue
-            path = node.get("path") or ""
+        # Prefer CCTV / 4K / China playlist filenames first within each repository
+        sorted_blobs = sorted(
+            blobs,
+            key=lambda item: (
+                0 if any(k in item[0].lower() for k in ("cctv", "4k", "china", "cn", "ipv4", "live", "iptv")) else 1,
+                item[0],
+            ),
+        )
+        for path, size in sorted_blobs:
             if not readme_path and path.lower() in ("readme.md", "readme.zh-cn.md"):
                 readme_path = path
-            size = int(node.get("size") or 0)
             if not _is_playlist_candidate(path, size):
                 continue
             encoded_path = "/".join(urllib.parse.quote(part) for part in path.split("/"))
@@ -1096,13 +1250,90 @@ def has_non_null_ts_packet(data: bytes) -> bool:
     return checked == 0
 
 
-def _first_hls_target(m3u8_text: str, base_url: str) -> str | None:
-    for raw in m3u8_text.splitlines():
-        line = raw.strip()
-        if not line or line.startswith("#"):
+_STREAM_BW_RE = re.compile(r"(?:AVERAGE-BANDWIDTH|BANDWIDTH)=(\d+)", flags=re.IGNORECASE)
+_STREAM_RES_RE = re.compile(r"RESOLUTION=(\d+)x(\d+)", flags=re.IGNORECASE)
+_STREAM_FPS_RE = re.compile(r"FRAME-RATE=([\d.]+)", flags=re.IGNORECASE)
+_EXTINF_DUR_RE = re.compile(r"#EXTINF:\s*([\d.]+)", flags=re.IGNORECASE)
+
+
+def _select_best_hls_target(
+    m3u8_text: str, base_url: str
+) -> tuple[str | None, float, int, int, int, str]:
+    """Select the highest-bitrate variant (for Master Playlists) or live segment + duration (for Media Playlists).
+
+    Returns (target_url, seg_duration_s, kbps, height, fps, resolution).
+    """
+    lines = [raw.strip() for raw in m3u8_text.splitlines() if raw.strip()]
+    variants: list[tuple[int, int, int, str, str]] = []
+    pending_inf: str | None = None
+    pending_dur: float = 0.0
+    media_segments: list[tuple[str, float]] = []
+
+    for line in lines:
+        if line.upper().startswith("#EXT-X-STREAM-INF:"):
+            pending_inf = line
             continue
-        return urllib.parse.urljoin(base_url, line)
-    return None
+        if line.upper().startswith("#EXTINF:"):
+            m_dur = _EXTINF_DUR_RE.match(line)
+            pending_dur = float(m_dur.group(1)) if m_dur else 0.0
+            continue
+        if line.startswith("#"):
+            continue
+
+        resolved = urllib.parse.urljoin(base_url, line)
+        if pending_inf is not None:
+            bws = [int(x) for x in _STREAM_BW_RE.findall(pending_inf)]
+            bw_bps = max(bws) if bws else 0
+            kbps = bw_bps // 1000
+            m_res = _STREAM_RES_RE.search(pending_inf)
+            w, h = (int(m_res.group(1)), int(m_res.group(2))) if m_res else (0, 0)
+            res_str = f"{w}x{h}" if w and h else ""
+            m_fps = _STREAM_FPS_RE.search(pending_inf)
+            fps = int(round(float(m_fps.group(1)))) if m_fps else 0
+            variants.append((h, kbps, fps, res_str, resolved))
+            pending_inf = None
+        else:
+            media_segments.append((resolved, pending_dur))
+            pending_dur = 0.0
+
+    if variants:
+        variants.sort(key=lambda v: (v[0], v[1], v[2]), reverse=True)
+        best_h, best_kbps, best_fps, best_res, best_url = variants[0]
+        return best_url, 0.0, best_kbps, best_h, best_fps, best_res
+
+    if media_segments:
+        # Pick a recent live segment (second-to-last if >=2 so it's fully written on CDN)
+        seg_url, seg_dur = media_segments[-2] if len(media_segments) >= 2 else media_segments[0]
+        return seg_url, seg_dur, 0, 0, 0, ""
+
+    return None, 0.0, 0, 0, 0, ""
+
+
+def _estimate_segment_kbps(resp, seg_duration: float) -> int:
+    """Compute exact encoded bitrate (kbps) from HTTP Content-Length / EXTINF segment duration."""
+    if seg_duration < 0.4:
+        return 0
+    cl_raw = resp.headers.get("Content-Length") or ""
+    if not cl_raw.isdigit():
+        return 0
+    content_len = int(cl_raw)
+    if content_len < 4096:
+        return 0
+    kbps = int((content_len * 8) / (seg_duration * 1000.0))
+    return kbps if 120 <= kbps <= 120_000 else 0
+
+
+def _ts_has_hevc(data: bytes) -> bool:
+    """Detect HEVC/H.265 stream descriptor (0x24) in MPEG-TS PMT packets."""
+    idx = data.find(bytes([TS_SYNC_BYTE]))
+    checked = 0
+    while 0 <= idx <= len(data) - TS_PACKET_SIZE and checked < 32:
+        pkt = data[idx : idx + TS_PACKET_SIZE]
+        if pkt[0] == TS_SYNC_BYTE and (b"\x24\xe0" in pkt or b"\x24\xe1" in pkt):
+            return True
+        idx += TS_PACKET_SIZE
+        checked += 1
+    return False
 
 
 def _verify_media_payload(data: bytes, content_type: str) -> bool:
@@ -1160,7 +1391,9 @@ def probe_stream(entry: ChannelEntry, timeout: float) -> tuple[ChannelEntry, boo
             _record_host_result(host, True)
             if not (200 <= resp.status < 300):
                 return entry, False
-            chunk = _read_bounded(resp, 8192, deadline)
+            t0 = time.monotonic()
+            chunk = _read_bounded(resp, 16384, deadline)
+            dt0 = max(0.005, time.monotonic() - t0)
             if not chunk:
                 return entry, False
             content_type = (resp.headers.get("Content-Type") or "").lower()
@@ -1168,7 +1401,18 @@ def probe_stream(entry: ChannelEntry, timeout: float) -> tuple[ChannelEntry, boo
                 return entry, False
             if b"#EXTM3U" in chunk:
                 text = chunk.decode("utf-8", errors="ignore")
-                target = _first_hls_target(text, resp.geturl() or safe_url)
+                target, seg_dur, m_kbps, m_h, m_fps, m_res = _select_best_hls_target(
+                    text, resp.geturl() or safe_url
+                )
+                if m_kbps > entry.bitrate_kbps:
+                    entry.bitrate_kbps = m_kbps
+                if m_h > entry.height:
+                    entry.height = m_h
+                if m_fps > entry.fps:
+                    entry.fps = m_fps
+                if m_res:
+                    entry.resolution = m_res
+
                 safe_target = _safe_iri_to_uri(target) if target else ""
                 if not safe_target or time.monotonic() > deadline:
                     return entry, False
@@ -1176,16 +1420,24 @@ def probe_stream(entry: ChannelEntry, timeout: float) -> tuple[ChannelEntry, boo
                 with urllib.request.urlopen(seg_req, timeout=timeout) as seg_resp:
                     if not (200 <= seg_resp.status < 300):
                         return entry, False
-                    seg_chunk = _read_bounded(seg_resp, 8192, deadline)
+                    seg_chunk = _read_bounded(seg_resp, 12288, deadline)
                     if not seg_chunk:
                         return entry, False
                     seg_ct = seg_resp.headers.get("Content-Type") or ""
                     if b"#EXTM3U" in seg_chunk:
-                        # Master playlist -> follow 1 hop into actual media segment
-                        sub_target = _first_hls_target(
+                        # Master playlist -> follow 1 hop into highest-bitrate media segment
+                        sub_target, sub_dur, s_kbps, s_h, s_fps, s_res = _select_best_hls_target(
                             seg_chunk.decode("utf-8", errors="ignore"),
                             seg_resp.geturl() or safe_target,
                         )
+                        if s_kbps > entry.bitrate_kbps:
+                            entry.bitrate_kbps = s_kbps
+                        if s_h > entry.height:
+                            entry.height = s_h
+                        if s_fps > entry.fps:
+                            entry.fps = s_fps
+                        if s_res and not entry.resolution:
+                            entry.resolution = s_res
                         safe_sub = _safe_iri_to_uri(sub_target) if sub_target else ""
                         if not safe_sub or time.monotonic() > deadline:
                             return entry, False
@@ -1193,13 +1445,44 @@ def probe_stream(entry: ChannelEntry, timeout: float) -> tuple[ChannelEntry, boo
                         with urllib.request.urlopen(m_req, timeout=timeout) as m_resp:
                             if not (200 <= m_resp.status < 300):
                                 return entry, False
-                            m_chunk = _read_bounded(m_resp, 8192, deadline)
+                            m_chunk = _read_bounded(m_resp, 12288, deadline)
                             if not _verify_media_payload(m_chunk, m_resp.headers.get("Content-Type") or ""):
                                 return entry, False
-                    elif not _verify_media_payload(seg_chunk, seg_ct):
-                        return entry, False
-            elif not has_non_null_ts_packet(chunk):
-                return entry, False
+                            est_kbps = _estimate_segment_kbps(m_resp, sub_dur)
+                            if est_kbps > entry.bitrate_kbps:
+                                entry.bitrate_kbps = est_kbps
+                            if _ts_has_hevc(m_chunk) and entry.height < 1080:
+                                entry.height = 1080
+                                entry.resolution = entry.resolution or "1920x1080"
+                    else:
+                        if not _verify_media_payload(seg_chunk, seg_ct):
+                            return entry, False
+                        est_kbps = _estimate_segment_kbps(seg_resp, seg_dur)
+                        if est_kbps > entry.bitrate_kbps:
+                            entry.bitrate_kbps = est_kbps
+                        if _ts_has_hevc(seg_chunk) and entry.height < 1080:
+                            entry.height = 1080
+                            entry.resolution = entry.resolution or "1920x1080"
+            else:
+                if not has_non_null_ts_packet(chunk):
+                    return entry, False
+                if _ts_has_hevc(chunk):
+                    entry.bitrate_kbps = max(entry.bitrate_kbps, 6500)
+                    if entry.height < 1080:
+                        entry.height = 1080
+                        entry.resolution = entry.resolution or "1920x1080"
+                elif len(chunk) >= 16384 and dt0 < 0.08 and entry.bitrate_kbps == 0:
+                    # Fast burst raw MPEG-TS stream (e.g. operator unicast/multicast proxy)
+                    entry.bitrate_kbps = 3200
+            if entry.bitrate_kbps >= 18000 and entry.height < 2160:
+                entry.height = 2160
+                entry.resolution = entry.resolution or "3840x2160"
+            elif entry.bitrate_kbps >= 3500 and entry.height < 1080:
+                entry.height = 1080
+                entry.resolution = entry.resolution or "1920x1080"
+            elif entry.bitrate_kbps >= 2000 and entry.height == 0:
+                entry.height = 720
+                entry.resolution = entry.resolution or "1280x720"
             entry.resolved_url = normalize_stream_url(resp.geturl() or safe_url)
             entry.latency_ms = int((time.monotonic() - started) * 1000)
             return entry, True
@@ -1225,6 +1508,10 @@ def render_m3u(entries: list[ChannelEntry], sub_url: str) -> str:
             attrs.append(f'tvg-name="{e.tvg_name}"')
         if e.tvg_logo:
             attrs.append(f'tvg-logo="{e.tvg_logo}"')
+        if e.bitrate_kbps > 0:
+            attrs.append(f'x-bitrate="{e.bitrate_kbps}kbps"')
+        if e.resolution:
+            attrs.append(f'x-resolution="{e.resolution}"')
         attrs.append(f'group-title="{e.group}"')
         lines.append(f"#EXTINF:-1 {' '.join(attrs)},{e.name}")
         lines.append(e.url)
@@ -1253,7 +1540,7 @@ def main() -> int:
     parser.add_argument("--merge-only", action="store_true", help="Skip network stream probing")
     parser.add_argument("--timeout", type=float, default=4.0)
     parser.add_argument("--workers", type=int, default=48)
-    parser.add_argument("--max-per-channel", type=int, default=12)
+    parser.add_argument("--max-per-channel", type=int, default=16)
     args = parser.parse_args()
 
     root = Path(args.root)
@@ -1325,7 +1612,7 @@ def main() -> int:
 
         def _fetch_upstream(u: str) -> tuple[str, list[ChannelEntry] | None]:
             try:
-                parsed = parse_playlist(fetch_text(u, timeout=12.0))
+                parsed = parse_playlist(fetch_text(u, timeout=15.0))
                 adult_src = is_adult_url(u)
                 for e in parsed:
                     e.source_url = u
@@ -1339,8 +1626,9 @@ def main() -> int:
 
         fetched_map: dict[str, list[ChannelEntry] | None] = {}
         if all_fetch_urls:
-            print(f"[fetch] pulling {len(all_fetch_urls)} upstream playlists concurrently...", flush=True)
-            with concurrent.futures.ThreadPoolExecutor(max_workers=20) as pool:
+            fetch_workers = 16 if os.environ.get("GITHUB_ACTIONS") else 6
+            print(f"[fetch] pulling {len(all_fetch_urls)} upstream playlists (workers={fetch_workers})...", flush=True)
+            with concurrent.futures.ThreadPoolExecutor(max_workers=fetch_workers) as pool:
                 for u, parsed in pool.map(_fetch_upstream, all_fetch_urls):
                     fetched_map[u] = parsed
 
@@ -1355,14 +1643,12 @@ def main() -> int:
             if url in manual_set:
                 continue
             parsed = fetched_map.get(url)
-            if not parsed:
-                continue
-            # 已入库的自动源要求至少 5 条；新发现的候选源走并发精选准入（抽检通过才入库）。
+            # 已入库的自动源：即使偶发拉取超时也保留进入 2 轮淘汰判定，避免单次网络抖动误删
             if url in auto_set:
-                if len(parsed) >= 5:
+                valid_auto.append(url)
+                if parsed and len(parsed) >= 5:
                     raw_entries.extend(parsed)
-                    valid_auto.append(url)
-            else:
+            elif parsed:
                 new_candidates_to_audit.append((url, parsed))
 
         if new_candidates_to_audit:
@@ -1396,18 +1682,66 @@ def main() -> int:
                 existing.tvg_logo = entry.tvg_logo
             if not existing.tvg_id and entry.tvg_id:
                 existing.tvg_id = entry.tvg_id
+            if entry.bitrate_kbps > existing.bitrate_kbps:
+                existing.bitrate_kbps = entry.bitrate_kbps
+            if entry.height > existing.height:
+                existing.height = entry.height
+            if entry.fps > existing.fps:
+                existing.fps = entry.fps
+            if entry.resolution and not existing.resolution:
+                existing.resolution = entry.resolution
             if entry.is_adult:
                 existing.is_adult = True
 
-    max_probe_per_channel = max(36, args.max_per_channel * 4)
+    has_ipv6 = True
+    if not args.merge_only:
+        has_ipv6 = False
+        for v6_host in ("2400:3200::1", "2606:4700:4700::1111"):
+            try:
+                with socket.create_connection((v6_host, 53), timeout=1.5):
+                    has_ipv6 = True
+                    break
+            except Exception:  # noqa: BLE001
+                pass
+
+    base_probe_cap = max(48, args.max_per_channel * 4)
+    cctv_probe_cap = max(96, args.max_per_channel * 6)
+    adult_total_cap = 8000
+    overseas_total_cap = 8000
+    adult_queued = 0
+    overseas_queued = 0
     per_ch_counts: dict[tuple[bool, str], int] = {}
     unique_entries: list[ChannelEntry] = []
-    for entry in by_url.values():
-        ch_key = (is_adult_entry(entry), normalize_name(entry.name))
+    # Sort candidates by quality tier & hint bitrate first so high-bitrate/4K/CCTV streams are never skipped
+    sorted_candidates = sorted(
+        by_url.values(),
+        key=lambda x: (_quality_tier(x), -x.bitrate_kbps),
+    )
+    for entry in sorted_candidates:
+        if not has_ipv6 and ":" in (urllib.parse.urlsplit(entry.url).hostname or ""):
+            continue
+        is_adlt = is_adult_entry(entry)
+        if is_adlt and adult_queued >= adult_total_cap:
+            continue
+        lang = "adult" if is_adlt else classify_language(entry)
+        is_core_asian = lang in ("zh", "ja", "ko")
+        if not is_adlt and not is_core_asian and overseas_queued >= overseas_total_cap:
+            continue
+        norm_ch = normalize_name(entry.name)
+        ch_key = (is_adlt, norm_ch)
+        cap = (
+            cctv_probe_cap
+            if (not is_adlt and (entry.group in ("央视频道", "卫视频道", "4K/超高清") or norm_ch.startswith("cctv")))
+            else base_probe_cap
+        )
         cnt = per_ch_counts.get(ch_key, 0)
-        if cnt >= max_probe_per_channel:
+        if cnt >= cap:
             continue
         per_ch_counts[ch_key] = cnt + 1
+        if is_adlt:
+            adult_queued += 1
+        elif not is_core_asian:
+            overseas_queued += 1
         unique_entries.append(entry)
 
     print(
@@ -1442,7 +1776,7 @@ def main() -> int:
         for src in (e.source_urls or ({e.source_url} if e.source_url else set())):
             healthy_counts[src] = healthy_counts.get(src, 0) + 1
 
-    probed_healthy.sort(key=lambda x: x.latency_ms if x.latency_ms is not None else 999_999)
+    probed_healthy.sort(key=_route_priority_key)
     seen_resolved: set[str] = set()
     healthy: list[ChannelEntry] = []
     for e in probed_healthy:
@@ -1502,6 +1836,12 @@ def main() -> int:
         root, final_normal, repo=args.repo, branch=args.branch
     )
     active_upstreams = sum(1 for cnt in healthy_counts.values() if cnt > 0)
+    hq_total = sum(1 for e in final_normal if is_high_bitrate_entry(e))
+    cctv_hq_total = sum(
+        1
+        for e in final_normal
+        if classify_cn_bucket(e) == "cctv" and is_high_bitrate_entry(e)
+    )
     status = {
         "updated_at": dt.datetime.now(dt.timezone.utc).isoformat(),
         "active_upstreams": active_upstreams,
@@ -1510,6 +1850,8 @@ def main() -> int:
         "total_scanned": len(unique_entries),
         "healthy_streams": len(healthy),
         "published_streams": len(final_normal),
+        "high_bitrate_streams": hq_total,
+        "cctv_high_bitrate_streams": cctv_hq_total,
         "unique_channels": normal_channels,
         "subscription_url": sub_url,
         "categories": categories,
@@ -1526,7 +1868,8 @@ def main() -> int:
     print(
         f"upstreams={active_upstreams}/{len(manual_urls) + len(kept_auto)} "
         f"raw={len(raw_entries)} scanned={len(unique_entries)} healthy={len(healthy)} "
-        f"normal={len(final_normal)}({normal_channels}ch) adult={len(final_adult)}({adult_channels}ch)"
+        f"normal={len(final_normal)}({normal_channels}ch, hq={hq_total}, cctv_hq={cctv_hq_total}) "
+        f"adult={len(final_adult)}({adult_channels}ch)"
     )
     return 0
 
@@ -1550,6 +1893,8 @@ def _update_readmes(root: Path, status: dict) -> None:
     scanned = f"{status.get('total_scanned', 0):,}"
     healthy = f"{status.get('healthy_streams', 0):,}"
     pub = f"{status.get('published_streams', 0):,}"
+    hq = f"{status.get('high_bitrate_streams', 0):,}"
+    cctv_hq = f"{status.get('cctv_high_bitrate_streams', 0):,}"
     uniq = f"{status.get('unique_channels', 0):,}"
     apub = f"{adult.get('published_streams', 0):,}"
     auniq = f"{adult.get('unique_channels', 0):,}"
@@ -1563,13 +1908,14 @@ def _update_readmes(root: Path, status: dict) -> None:
         "README.md": (
             f"<!-- STATS_START -->\n"
             f"## 可用订阅源数量汇总\n\n"
-            f"> 最近更新：`{ts_cst}`（`{ts_utc}`） ｜ {up_zh}原始采集：`{raw_col}` 条 ｜ 去重待测：`{scanned}` 条 ｜ 测活通过：`{healthy}` 条\n\n"
+            f"> 最近更新：`{ts_cst}`（`{ts_utc}`） ｜ {up_zh}原始采集：`{raw_col}` 条 ｜ 去重待测：`{scanned}` 条 ｜ 测活通过：`{healthy}` 条 ｜ 高码率优选：`{hq}` 条（央视高码 `{cctv_hq}` 条）\n\n"
             f"| 分类 | 文件 | 可用源数量 | 说明 |\n"
             f"| :--- | :--- | ---: | :--- |\n"
-            f"| 🌐 正常频道总表 | `live.m3u` / `live.txt` | **{pub}** | 去重频道 `{uniq}` 个（已过滤 18+） |\n"
+            f"| 🌐 正常频道总表 | `live.m3u` / `live.txt` | **{pub}** | 去重频道 `{uniq}` 个（高码率优先排序，已过滤 18+） |\n"
             f"| 🇨🇳 中文 / 国内汇整 | `playlists/zh.m3u` / `cn.m3u` | **{c('zh')}** | 央视 + 地方 + 国内三方 |\n"
+            f"| 🇨🇳 国内高码率精选 | `playlists/cn_hq.m3u` / `cn_hq.txt` | **{c('cn_hq')}** | 4K / 1080P / 50fps / ≥2.5Mbps 央视与国内高码源 |\n"
             f"| 🇨🇳 国内纯 IPv4 源 | `playlists/cn_ipv4.m3u` / `cn_ipv4.txt` | **{c('cn_ipv4')}** | 剔除纯 IPv6 与海外受限域名 |\n"
-            f"| 🇨🇳 央视频道 | `playlists/cn_cctv.m3u` | **{c('cn_cctv')}** | CCTV 全套 + CGTN |\n"
+            f"| 🇨🇳 央视频道 | `playlists/cn_cctv.m3u` | **{c('cn_cctv')}** | CCTV 全套 + 4K/8K + CGTN（高码率置顶：`{cctv_hq}` 条） |\n"
             f"| 🇨🇳 地方电视 | `playlists/cn_local.m3u` | **{c('cn_local')}** | 各省卫视 + 省市地方台 |\n"
             f"| 🇨🇳 国内三方源 | `playlists/cn_third.m3u` | **{c('cn_third')}** | 港澳台 / 轮播影视 / 音乐 / 数字台 |\n"
             f"| 🇺🇸 英语 | `playlists/en.m3u` | **{c('en')}** | 海外英语频道 |\n"
@@ -1582,13 +1928,14 @@ def _update_readmes(root: Path, status: dict) -> None:
         "README.en.md": (
             f"<!-- STATS_START -->\n"
             f"## Available Streams Summary\n\n"
-            f"> Last Updated: `{ts_utc}` (`{ts_cst}`) | {up_en}Collected: `{raw_col}` | Deduped Scanned: `{scanned}` | Healthy: `{healthy}`\n\n"
+            f"> Last Updated: `{ts_utc}` (`{ts_cst}`) | {up_en}Collected: `{raw_col}` | Scanned: `{scanned}` | Healthy: `{healthy}` | High-Bitrate: `{hq}` (CCTV HQ `{cctv_hq}`)\n\n"
             f"| Category | File | Streams | Notes |\n"
             f"| :--- | :--- | ---: | :--- |\n"
-            f"| 🌐 Full Clean Playlist | `live.m3u` / `live.txt` | **{pub}** | `{uniq}` unique channels (18+ filtered) |\n"
+            f"| 🌐 Full Clean Playlist | `live.m3u` / `live.txt` | **{pub}** | `{uniq}` unique channels (High-bitrate prioritized, 18+ filtered) |\n"
             f"| 🇨🇳 Chinese / China All-in-One | `playlists/zh.m3u` / `cn.m3u` | **{c('zh')}** | CCTV + Local + Third-party |\n"
+            f"| 🇨🇳 China High-Bitrate HD/4K | `playlists/cn_hq.m3u` / `cn_hq.txt` | **{c('cn_hq')}** | 4K / 1080P / 50fps / >=2.5Mbps CCTV & domestic |\n"
             f"| 🇨🇳 China Pure IPv4 | `playlists/cn_ipv4.m3u` / `cn_ipv4.txt` | **{c('cn_ipv4')}** | IPv4-only & CN-accessible |\n"
-            f"| 🇨🇳 CCTV / CGTN | `playlists/cn_cctv.m3u` | **{c('cn_cctv')}** | CCTV & CGTN |\n"
+            f"| 🇨🇳 CCTV / CGTN | `playlists/cn_cctv.m3u` | **{c('cn_cctv')}** | CCTV 1-17, 4K/8K & CGTN (`{cctv_hq}` HQ prioritized) |\n"
             f"| 🇨🇳 Provincial & Local TV | `playlists/cn_local.m3u` | **{c('cn_local')}** | Satellite & local channels |\n"
             f"| 🇨🇳 Chinese Third-Party | `playlists/cn_third.m3u` | **{c('cn_third')}** | HK/MO/TW, movies, music, digital |\n"
             f"| 🇺🇸 English | `playlists/en.m3u` | **{c('en')}** | English channels |\n"
@@ -1601,13 +1948,14 @@ def _update_readmes(root: Path, status: dict) -> None:
         "README.ja.md": (
             f"<!-- STATS_START -->\n"
             f"## 利用可能ソース数サマリー\n\n"
-            f"> 最終更新：`{ts_utc}`（`{ts_cst}`） ｜ {up_ja}収集：`{raw_col}` ｜ 重複排除後スキャン：`{scanned}` ｜ 疎通確認済：`{healthy}`\n\n"
+            f"> 最終更新：`{ts_utc}`（`{ts_cst}`） ｜ {up_ja}収集：`{raw_col}` ｜ スキャン：`{scanned}` ｜ 疎通確認済：`{healthy}` ｜ 高ビットレート：`{hq}`\n\n"
             f"| カテゴリ | ファイル | 件数 | 備考 |\n"
             f"| :--- | :--- | ---: | :--- |\n"
-            f"| 🌐 全チャンネル（通常） | `live.m3u` / `live.txt` | **{pub}** | 重複排除後 `{uniq}` 局（18+ 除外） |\n"
+            f"| 🌐 全チャンネル（通常） | `live.m3u` / `live.txt` | **{pub}** | 重複排除後 `{uniq}` 局（高ビットレート優先・18+ 除外） |\n"
             f"| 🇨🇳 中国語（`zh` / `cn`） | `playlists/zh.m3u` / `cn.m3u` | **{c('zh')}** | CCTV + 地方局 + サードパーティ |\n"
+            f"| 🇨🇳 中国高ビットレート厳選 | `playlists/cn_hq.m3u` | **{c('cn_hq')}** | 4K / 1080P / 50fps / >=2.5Mbps |\n"
             f"| 🇨🇳 中国国内 IPv4 専用 | `playlists/cn_ipv4.m3u` | **{c('cn_ipv4')}** | IPv6 除外・中国国内向け |\n"
-            f"| 🇨🇳 CCTV / CGTN | `playlists/cn_cctv.m3u` | **{c('cn_cctv')}** | CCTV 全般 + CGTN |\n"
+            f"| 🇨🇳 CCTV / CGTN | `playlists/cn_cctv.m3u` | **{c('cn_cctv')}** | CCTV 全般 + 4K/8K + CGTN（高画質 `{cctv_hq}` 件） |\n"
             f"| 🇨🇳 中国地方局 | `playlists/cn_local.m3u` | **{c('cn_local')}** | 各省衛星・地方チャンネル |\n"
             f"| 🇨🇳 中国サードパーティ | `playlists/cn_third.m3u` | **{c('cn_third')}** | 香港・マカオ・台湾・映画・音楽 |\n"
             f"| 🇺🇸 英語（`en`） | `playlists/en.m3u` | **{c('en')}** | 英語チャンネル |\n"
@@ -1620,13 +1968,14 @@ def _update_readmes(root: Path, status: dict) -> None:
         "README.ko.md": (
             f"<!-- STATS_START -->\n"
             f"## 사용 가능한 소스 수량 요약\n\n"
-            f"> 최근 업데이트: `{ts_utc}` (`{ts_cst}`) | {up_ko}수집: `{raw_col}` | 중복제거 스캔: `{scanned}` | 정상 확인: `{healthy}`\n\n"
+            f"> 최근 업데이트: `{ts_utc}` (`{ts_cst}`) | {up_ko}수집: `{raw_col}` | 스캔: `{scanned}` | 정상 확인: `{healthy}` | 고비트레이트: `{hq}`\n\n"
             f"| 분류 | 파일 | 수량 | 비고 |\n"
             f"| :--- | :--- | ---: | :--- |\n"
-            f"| 🌐 전체 정상 채널 | `live.m3u` / `live.txt` | **{pub}** | 중복 제거 `{uniq}`개 채널 (18+ 제외) |\n"
+            f"| 🌐 전체 정상 채널 | `live.m3u` / `live.txt` | **{pub}** | 중복 제거 `{uniq}`개 채널 (고화질 우선, 18+ 제외) |\n"
             f"| 🇨🇳 중국어 (`zh` / `cn`) | `playlists/zh.m3u` / `cn.m3u` | **{c('zh')}** | CCTV + 지역 + 서드파티 |\n"
+            f"| 🇨🇳 중국 고비트레이트 엄선 | `playlists/cn_hq.m3u` | **{c('cn_hq')}** | 4K / 1080P / 50fps / >=2.5Mbps |\n"
             f"| 🇨🇳 중국 국내 IPv4 전용 | `playlists/cn_ipv4.m3u` | **{c('cn_ipv4')}** | IPv6 제외 중국 내 접속 최적화 |\n"
-            f"| 🇨🇳 CCTV / CGTN | `playlists/cn_cctv.m3u` | **{c('cn_cctv')}** | CCTV 및 CGTN |\n"
+            f"| 🇨🇳 CCTV / CGTN | `playlists/cn_cctv.m3u` | **{c('cn_cctv')}** | CCTV 4K/8K 및 CGTN (고화질 `{cctv_hq}`개) |\n"
             f"| 🇨🇳 중국 지역 방송 | `playlists/cn_local.m3u` | **{c('cn_local')}** | 성별 위성 및 지역 채널 |\n"
             f"| 🇨🇳 중국 서드파티 | `playlists/cn_third.m3u` | **{c('cn_third')}** | 홍콩/마카오/대만/영화/음악 |\n"
             f"| 🇺🇸 영어 (`en`) | `playlists/en.m3u` | **{c('en')}** | 영어 채널 |\n"

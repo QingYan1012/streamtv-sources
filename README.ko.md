@@ -13,26 +13,28 @@ GitHub 및 공개 IPTV 저장소를 24시간 자동 스캔하여 활성 확인, 
 <!-- STATS_START -->
 ## 사용 가능한 소스 수량 요약
 
-> 최근 업데이트: `2026-12-03 21:52 UTC` (`2026-12-04 05:52 UTC+8`) | 활성 소스: `111/111` | 수집: `219,335` | 중복제거 스캔: `85,942` | 정상 확인: `43,276`
+> 최근 업데이트: `2026-12-04 01:17 UTC` (`2026-12-04 09:17 UTC+8`) | 활성 소스: `90/99` | 수집: `162,581` | 스캔: `58,481` | 정상 확인: `6,904` | 고비트레이트: `2,607`
 
 | 분류 | 파일 | 수량 | 비고 |
 | :--- | :--- | ---: | :--- |
-| 🌐 전체 정상 채널 | `live.m3u` / `live.txt` | **23,192** | 중복 제거 `17,387`개 채널 (18+ 제외) |
-| 🇨🇳 중국어 (`zh` / `cn`) | `playlists/zh.m3u` / `cn.m3u` | **14,760** | CCTV + 지역 + 서드파티 |
-| 🇨🇳 중국 국내 IPv4 전용 | `playlists/cn_ipv4.m3u` | **14,736** | IPv6 제외 중국 내 접속 최적화 |
-| 🇨🇳 CCTV / CGTN | `playlists/cn_cctv.m3u` | **586** | CCTV 및 CGTN |
-| 🇨🇳 중국 지역 방송 | `playlists/cn_local.m3u` | **1,233** | 성별 위성 및 지역 채널 |
-| 🇨🇳 중국 서드파티 | `playlists/cn_third.m3u` | **12,917** | 홍콩/마카오/대만/영화/음악 |
-| 🇺🇸 영어 (`en`) | `playlists/en.m3u` | **4,581** | 영어 채널 |
-| 🇯🇵 일본어 (`ja`) | `playlists/ja.m3u` | **76** | 일본어 채널 |
-| 🇰🇷 한국어 (`ko`) | `playlists/ko.m3u` | **109** | 한국어 채널 |
-| 🌐 기타 다국어 (`multi`) | `playlists/multi.m3u` | **3,666** | 기타 다국어 및 국제 채널 |
-| 🔞 18+ 분리 소스 | `adult.m3u` / `adult.txt` | **19,858** | 중복 제거 `19,701`개 채널 |
+| 🌐 전체 정상 채널 | `live.m3u` / `live.txt` | **3,412** | 중복 제거 `2,754`개 채널 (고화질 우선, 18+ 제외) |
+| 🇨🇳 중국어 (`zh` / `cn`) | `playlists/zh.m3u` / `cn.m3u` | **2,561** | CCTV + 지역 + 서드파티 |
+| 🇨🇳 중국 고비트레이트 엄선 | `playlists/cn_hq.m3u` | **1,872** | 4K / 1080P / 50fps / >=2.5Mbps |
+| 🇨🇳 중국 국내 IPv4 전용 | `playlists/cn_ipv4.m3u` | **2,545** | IPv6 제외 중국 내 접속 최적화 |
+| 🇨🇳 CCTV / CGTN | `playlists/cn_cctv.m3u` | **257** | CCTV 4K/8K 및 CGTN (고화질 `215`개) |
+| 🇨🇳 중국 지역 방송 | `playlists/cn_local.m3u` | **194** | 성별 위성 및 지역 채널 |
+| 🇨🇳 중국 서드파티 | `playlists/cn_third.m3u` | **2,094** | 홍콩/마카오/대만/영화/음악 |
+| 🇺🇸 영어 (`en`) | `playlists/en.m3u` | **403** | 영어 채널 |
+| 🇯🇵 일본어 (`ja`) | `playlists/ja.m3u` | **9** | 일본어 채널 |
+| 🇰🇷 한국어 (`ko`) | `playlists/ko.m3u` | **30** | 한국어 채널 |
+| 🌐 기타 다국어 (`multi`) | `playlists/multi.m3u` | **409** | 기타 다국어 및 국제 채널 |
+| 🔞 18+ 분리 소스 | `adult.m3u` / `adult.txt` | **3,460** | 중복 제거 `3,460`개 채널 |
 <!-- STATS_END -->
 
 ## 구독 주소 목록
 - 🌐 전체 정상 채널 (M3U): `https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/live.m3u`
 - 🇨🇳 중국어 (`zh`): `https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/zh.m3u`
+- 🇨🇳 중국 고비트레이트 엄선 (`cn_hq`): `https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_hq.m3u`
 - 🇨🇳 중국 국내 IPv4 전용 (`cn_ipv4`): `https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_ipv4.m3u`
 - 🇺🇸 영어 (`en`): `https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/en.m3u`
 - 🇯🇵 일본어 (`ja`): `https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/ja.m3u`
