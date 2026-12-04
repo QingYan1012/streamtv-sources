@@ -1,20 +1,120 @@
 #EXTM3U x-tvg-url="https://epg.51zmt.top:8000/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://epg.51zmt.top:8000/e.xml,https://epg.112114.xyz/pp.xml.gz"
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/ja.m3u"
+#EXTINF:-1 tvg-id="NHKGeneralTV.jp@JOJGDTV" tvg-name="NHK General TV JOJG-DTV" x-bitrate="20256kbps" x-resolution="1440x1080" group-title="国际频道",NHK General TV JOJG-DTV
+https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8
 #EXTINF:-1 tvg-id="NHK東京・総合_jp" tvg-name="NHK G" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_g.png" x-bitrate="3200kbps" x-resolution="1280x720" group-title="国际频道",NHK G Tokyo
 http://tsb-mega.i9.ee/stream/nhkg_avc_1080p
-#EXTINF:-1 tvg-id="NHKWorldJapan.jp@SD" tvg-name="NHK World-Japan" x-bitrate="8666kbps" x-resolution="1920x1080" group-title="国际频道",NHK World-Japan
-https://fta.ektv.in/live/417/master.m3u8
-#EXTINF:-1 tvg-id="NHKWorldJapan.jp@HD" tvg-name="NHK World-Japan" x-bitrate="4190kbps" x-resolution="1280x720" group-title="国际频道",NHK World-Japan
+#EXTINF:-1 tvg-id="NHKWorldJapan.jp@SD" tvg-name="NHK World" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/NHKWorld.png" x-bitrate="7003kbps" x-resolution="1920x1080" group-title="国际频道",NHK World
+https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
+#EXTINF:-1 tvg-id="NHKWorldJapan.jp@HD" tvg-name="NHK World-Japan" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NHK_World_Japan.png" x-bitrate="3900kbps" x-resolution="1280x720" group-title="国际频道",NHK World-Japan
 http://170.83.16.50/NHK_WORLD/index.m3u8
-#EXTINF:-1 tvg-id="大富ラジオ" tvg-name="大富ラジオ" x-bitrate="3200kbps" x-resolution="1280x720" group-title="12-Radio#Music",大富ラジオ
+#EXTINF:-1 tvg-id="NHKWorldJapan.jp@SD" tvg-name="NHK World-Japan" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NHK_World_Japan.png" x-bitrate="4540kbps" x-resolution="1920x1080" group-title="国际频道",NHK World-Japan
+https://cdn.pishow.tv/ott/live/455/master.m3u8
+#EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-name="NHK World-Japan" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_world_japan.png" x-bitrate="3572kbps" x-resolution="1280x720" group-title="国际频道",NHK WORLD-JAPAN
+https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
+#EXTINF:-1 tvg-id="NHKWorldJapan.jp@SD" tvg-name="NHK World-Japan" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NHK_World_Japan.png" x-bitrate="8799kbps" x-resolution="1920x1080" group-title="国际频道",NHK World-Japan
+https://fta.ektv.in/live/417/master.m3u8
+#EXTINF:-1 tvg-id="NHKWorldJapan.jp@HD" tvg-name="NHK World-Japan" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NHK_World_Japan.png" x-bitrate="6365kbps" x-resolution="1920x1080" group-title="国际频道",NHK World-Japan
+https://freem3u.xyz/api/live/play.m3u8?vid=106
+#EXTINF:-1 tvg-id="NHKWorldPremium.jp@SD" tvg-name="NHK World Premium" x-bitrate="2200kbps" x-resolution="1280x720" group-title="国际频道",NHK World Premium
+https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
+#EXTINF:-1 tvg-id="368337" tvg-name="日本-NHK World-Japan" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%97%A5%E6%9C%AC_NHK_World_Japan.png" x-bitrate="3572kbps" x-resolution="1280x720" group-title="国际频道",日本-NHK World-Japan
+https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
+#EXTINF:-1 tvg-id="大富ラジオ" tvg-name="大富ラジオ" x-bitrate="3200kbps" x-resolution="1280x720" group-title="16-Radio#Music",大富ラジオ
 https://stream.zeno.fm/oaxp6mswcqltv
-#EXTINF:-1 tvg-id="fastch_v2_kids" tvg-name="アニマックス FREE (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_kids.png" x-bitrate="5452kbps" x-resolution="1920x1080" group-title="FAST",Animax FREE (アニマックス FREE (FAST))
+#EXTINF:-1 tvg-id="CartoonNetwork.jp@HD" tvg-name="Cartoon Network (Japan)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" x-bitrate="2185kbps" x-resolution="1920x1080" group-title="Animation;Kids",Cartoon Network (Japan)
+http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
+#EXTINF:-1 tvg-id="MTV.jp@SD" tvg-name="MTV (Japan)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" x-bitrate="1403kbps" x-resolution="1920x1080" group-title="Entertainment",MTV (Japan)
+http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun
+#EXTINF:-1 tvg-id="fastch_v2_kids" tvg-name="アニマックス FREE (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_kids.png" x-bitrate="4107kbps" x-resolution="1920x1080" group-title="FAST",Animax FREE (アニマックス FREE (FAST))
 https://livetv.fastv.jp/channel_assembly/69608FB2725E0FA3B972/master.m3u8
-#EXTINF:-1 tvg-id="fastch_v2_asdrm" tvg-name="エンタメ・アジア (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_asdrm.png" x-bitrate="13049kbps" x-resolution="1920x1080" group-title="FAST",Entertainment Asia (エンタメ・アジア (FAST))
+#EXTINF:-1 tvg-id="fastch_v2_busns" tvg-name="ビジネス・プレミアム (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_busns.png" x-bitrate="2938kbps" x-resolution="1920x1080" group-title="FAST",Business Premium (ビジネス・プレミアム (FAST))
+https://livetv.fastv.jp/channel_assembly/69607EBD725E0F65BEE4/master.m3u8
+#EXTINF:-1 tvg-id="fastch_v2_camng" tvg-name="キャンプ・アウトドア (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_camng.png" x-bitrate="7261kbps" x-resolution="1920x1080" group-title="FAST",Camp and Outdoors (キャンプ・アウトドア (FAST))
+https://livetv.fastv.jp/channel_assembly/69607E1D725E0FB5AC23/master.m3u8
+#EXTINF:-1 tvg-id="fastch_v2_asdrm" tvg-name="エンタメ・アジア (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_asdrm.png" x-bitrate="6508kbps" x-resolution="1920x1080" group-title="FAST",Entertainment Asia (エンタメ・アジア (FAST))
 https://livetv.fastv.jp/channel_assembly/696078CF64B81069221E/master.m3u8
-#EXTINF:-1 tvg-id="fastch_v2_hokkaido" tvg-name="丸ごと北海道 (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_hokkaido.png" x-bitrate="10252kbps" x-resolution="1920x1080" group-title="FAST",Marugoto Hokkaido (丸ごと北海道 (FAST))
+#EXTINF:-1 tvg-id="fastch_v2_entns" tvg-name="エンタメニュース (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_entns.png" x-bitrate="4623kbps" x-resolution="1920x1080" group-title="FAST",Entertainment News (エンタメニュース (FAST))
+https://livetv.fastv.jp/channel_assembly/6960899D64B80F9C740C/master.m3u8
+#EXTINF:-1 tvg-id="fastch_v2_goshogi" tvg-name="囲碁・将棋ライト (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_goshogi.png" x-bitrate="4917kbps" x-resolution="1920x1080" group-title="FAST",Igo and Shogi Light (Fast TV) (囲碁・将棋ライト (FAST))
+https://livetv.fastv.jp/channel_assembly/69998C7B725E30DA4170/master.m3u8
+#EXTINF:-1 tvg-id="fastch_v2_krdrm" tvg-name="韓流チャンネル (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_krdrm.png" x-bitrate="5806kbps" x-resolution="1920x1080" group-title="FAST",Korean Drama Channel (韓流チャンネル (FAST))
+https://livetv.fastv.jp/channel_assembly/6960905473F5101B6A17/master.m3u8
+#EXTINF:-1 tvg-id="fastch_v2_hokkaido" tvg-name="丸ごと北海道 (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_hokkaido.png" x-bitrate="8472kbps" x-resolution="1920x1080" group-title="FAST",Marugoto Hokkaido (丸ごと北海道 (FAST))
 https://livetv.fastv.jp/channel_assembly/69998D0964B83951E552/master.m3u8
+#EXTINF:-1 tvg-id="fastch_v2_news1" tvg-name="丸ごと九州 (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_news1.png" x-bitrate="5326kbps" x-resolution="1920x1080" group-title="FAST",Marugoto Kyushu (丸ごと九州 (FAST))
+https://livetv.fastv.jp/channel_assembly/696090F573F51039B31F/master.m3u8
+#EXTINF:-1 tvg-id="fastch_v2_recip" tvg-name="観るたび (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_recip.png" x-bitrate="11921kbps" x-resolution="1920x1080" group-title="FAST",Mirutabi (観るたび (FAST))
+https://livetv.fastv.jp/channel_assembly/6960965C64B80F2C027D/master.m3u8
+#EXTINF:-1 tvg-id="fastch_v2_pett1" tvg-name="ペットTV (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_pett1.png" x-bitrate="4810kbps" x-resolution="1920x1080" group-title="FAST",Pet TV (ペットTV (FAST))
+https://livetv.fastv.jp/channel_assembly/69551F080000E209AD09/master.m3u8
+#EXTINF:-1 tvg-id="fastch_v2_jpthp" tvg-name="ぴあ落語ざんまい (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_jpthp.png" x-bitrate="2529kbps" x-resolution="1920x1080" group-title="FAST",Pia Rakugo Zanmai (ぴあ落語ざんまい (FAST))
+https://livetv.fastv.jp/channel_assembly/69608EE9725E0F73BF30/master.m3u8
+#EXTINF:-1 tvg-id="fastch_v2_tokai" tvg-name="東海ロキポ (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_tokai.png" x-bitrate="14363kbps" x-resolution="1920x1080" group-title="FAST",Tokai Locipo (東海ロキポ (FAST))
+https://livetv.fastv.jp/channel_assembly/69998DB5725E30535DA6/master.m3u8
+#EXTINF:-1 tvg-id="fastch_v2_travl" tvg-name="今日のごはんなに? (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_travl.png" x-bitrate="5469kbps" x-resolution="1920x1080" group-title="FAST",What’s for Dinner? (今日のごはんなに? (FAST))
+https://livetv.fastv.jp/channel_assembly/696095BC725E0FE5F3E9/master.m3u8
+#EXTINF:-1 tvg-id="DisneyChannel.jp@SD" tvg-name="Disney Channel (Japan)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" x-bitrate="2162kbps" x-resolution="1920x1080" group-title="Kids",Disney Channel (Japan)
+http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun
+#EXTINF:-1 tvg-id="CGNTVJapan.jp@SD" tvg-name="CGNTV Japan" x-bitrate="6766kbps" x-resolution="1920x1080" group-title="Religious",CGNTV Japan
+https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.m3u8
+#EXTINF:-1 tvg-id="QVC.jp@SD" tvg-name="QVC (Japan)" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="Shop",QVC (Japan)
+https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8
+#EXTINF:-1 tvg-id="ShopChannel.jp" tvg-name="Shop Channel" x-bitrate="1446kbps" group-title="TV#Japan",Shop Channel
+http://stream1.shopch.jp/HLS/out2/prog_index.m3u8
+#EXTINF:-1 tvg-name="东映チャンネル" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东映チャンネル.png" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/国外电视台202409.m3u",东映チャンネル
+https://epg.pw/stream/7c08c183610740794e0f39e158a44d85e6b400eea9eac7e2aaf09706f05bbf40.m3u8
+#EXTINF:-1 tvg-name="日本映画専门チャンネル" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/日本映画専门チャンネル.png" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/国外电视台202409.m3u",日本映画専门チャンネル
+https://epg.pw/stream/4ac6d730dcafe4489bb717443135c990423085e6ebdc8253d61fa8dab568bc32.m3u8
+#EXTINF:-1 tvg-name="JOJG-DTV" x-bitrate="7320kbps" x-resolution="1920x1080" group-title="jp",JOJG-DTV
+https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="rch_90" tvg-name="Euronews" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/euronews.png" x-bitrate="5060kbps" x-resolution="1920x1080" group-title="ラクテンTV",Euronews
+https://cdn-apne1.tsv2.amagi.tv/linear/amg00882-euronewssa-euronewsengjp-rakutenjp/playlist.m3u8
 #EXTINF:-1 tvg-id="rch_112" tvg-name="GSTV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/gstv.png" x-bitrate="7149kbps" x-resolution="1280x720" group-title="ラクテンTV",GSTV (R Channel)
 https://rch01e-alive-hls.akamaized.net/15bcd044c531aa99/out/v1/339db39dc83c421f94a8cebb777e4d02/index.m3u8
+#EXTINF:-1 tvg-id="rch_56" tvg-name="共同通信News" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_56.png" x-bitrate="4730kbps" x-resolution="1920x1080" group-title="ラクテンTV",Kyodo News (共同通信News)
+https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news3hlscmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="rch_114" tvg-name="九州・沖縄 街ネタ" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_114.png" x-bitrate="4515kbps" x-resolution="1920x1080" group-title="ラクテンTV",Kyushu and Okinawa Local (九州・沖縄 街ネタ)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-local-contents-cmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="rch_74" tvg-name="麻雀" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_74.png" x-bitrate="4735kbps" x-resolution="1920x1080" group-title="ラクテンTV",Mahjong (麻雀)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-mahjong-cmaf1-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="rch_34" tvg-name="ムビドラTV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_34.png" x-bitrate="4962kbps" x-resolution="1920x1080" group-title="ラクテンTV",Mubidora TV (ムビドラTV)
+https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-moviecmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="rch_103" tvg-name="NewsWorld" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/newsworld.png" x-bitrate="4716kbps" x-resolution="1920x1080" group-title="ラクテンTV",NewsWorld
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-newsworld-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="rch_101" tvg-name="日テレNEWSセレクト" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_101.png" x-bitrate="4950kbps" x-resolution="1920x1080" group-title="ラクテンTV",NTV News Select (日テレNEWSセレクト)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-ntv-newsselect-cmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="rch_97" tvg-name="NTV Pro Wrestling" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/ntv_pro_wrestling.png" x-bitrate="5035kbps" x-resolution="1920x1080" group-title="ラクテンTV",NTV Pro Wrestling
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-ntv-pro-wrestling-hls-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="rch_54" tvg-name="オリコンニュース" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_54.png" x-bitrate="4747kbps" x-resolution="1920x1080" group-title="ラクテンTV",Oricon News (オリコンニュース)
+https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news2cmafhls-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="rch_35" tvg-name="パチンコ・パチスロ" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_35.png" x-bitrate="4723kbps" x-resolution="1920x1080" group-title="ラクテンTV",Pachinko and Pachislot (パチンコ・パチスロ)
+https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-pachislocmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="rch_113" tvg-name="ぷれいば！" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_113.png" x-bitrate="4724kbps" x-resolution="1920x1080" group-title="ラクテンTV",Pureiba! Games (ぷれいば！)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-game-cmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="rch_102" tvg-name="QVC" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/qvc.png" x-bitrate="4716kbps" x-resolution="1920x1080" group-title="ラクテンTV",QVC (R Channel)
+https://d1flvb4iqlercm.cloudfront.net/r-channel/live.m3u8
+#EXTINF:-1 tvg-id="rch_120" tvg-name="Reuters 60" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/reuters_60.png" x-bitrate="4715kbps" x-resolution="1920x1080" group-title="ラクテンTV",Reuters 60
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00453-reuters-reuters-hls-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="rch_73" tvg-name="手塚プロダクションTV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_73.png" x-bitrate="5249kbps" x-resolution="1920x1080" group-title="ラクテンTV",Tezuka Productions TV (手塚プロダクションTV)
+https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-anime5-cmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="rch_104" tvg-name="that’s 70s" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/thats_70s.png" x-bitrate="4716kbps" x-resolution="1920x1080" group-title="ラクテンTV",That’s 70s (that’s 70s)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnow70s-rakutenjp/playlist.m3u8
 #EXTINF:-1 tvg-id="rch_105" tvg-name="that’s 80s" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/thats_80s.png" x-bitrate="4716kbps" x-resolution="1920x1080" group-title="ラクテンTV",That’s 80s (that’s 80s)
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnow80s-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="rch_106" tvg-name="that’s 90s00s" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/thats_90s00s.png" x-bitrate="4716kbps" x-resolution="1920x1080" group-title="ラクテンTV",That’s 90s00s (that’s 90s00s)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightning-now90s00s-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="rch_107" tvg-name="that’s Rock" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/thats_rock.png" x-bitrate="4716kbps" x-resolution="1920x1080" group-title="ラクテンTV",That’s Rock (that’s Rock)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnowrock-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="rch_86" tvg-name="ワンニャンチャンネル" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_86.png" x-bitrate="4515kbps" x-resolution="1920x1080" group-title="ラクテンTV",Wan Nyan Channel (ワンニャンチャンネル)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-pet-cmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-name="地狱ヽ妖妖" tvg-logo="http://huyaimg.msstatic.com/avatar/1062/41/605e2cb27decc8fd6dbe2fc7779e49_180_135.jpg?1448346204" x-bitrate="3200kbps" x-resolution="1280x720" group-title="一起看",地狱ヽ妖妖
+https://mursor.ottiptv.cc/huya/11352869
+#EXTINF:-1 tvg-name="偷心大盗ヽ龍宝" tvg-logo="http://huyaimg.msstatic.com/avatar/1034/ad/52ee6b86d88cd6de2c12c6051a5ae6_180_135.jpg?1446036196" x-bitrate="3200kbps" x-resolution="1280x720" group-title="一起看",偷心大盗ヽ龍宝
+https://mursor.ottiptv.cc/huya/11342386
+#EXTINF:-1 tvg-name="勞資ヽ尐爺" tvg-logo="http://huyaimg.msstatic.com/avatar/1051/da/f7ad34d0e4f05947169c68fd202d8c_180_135.jpg?1448267842" x-bitrate="3200kbps" x-resolution="1280x720" group-title="一起看",勞資ヽ尐爺
+https://mursor.ottiptv.cc/huya/11342434
+#EXTINF:-1 tvg-name="フジテレビ" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="白名单测速",フジテレビ
+https://epg.pw/stream/dd09f0d5f835cb5521caa5d049edc62353ffc5deecb058db0ad424d928d9405f.m3u8
+#EXTINF:-1 tvg-name="东京ホパト1" x-bitrate="1000kbps" x-resolution="720x406" group-title="白名单测速",东京ホパト1
+https://vip2.slbfsl.com/20230410/AItFaYor/index.m3u8
