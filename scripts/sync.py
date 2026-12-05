@@ -4,7 +4,7 @@
 from __future__ import annotations
 
 import argparse, asyncio, bisect, collections, concurrent.futures, datetime as dt, functools
-import ipaddress, json, os, re, socket, ssl, time, urllib.error, urllib.parse, urllib.request, zlib
+import ipaddress, json, multiprocessing as mp, os, re, socket, ssl, time, urllib.error, urllib.parse, urllib.request, zlib
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -682,7 +682,7 @@ def probe_streams(entries: list[ChannelEntry], *, timeout: float = 3.2, concurre
     tasks = [(s, timeout, max(16, concurrency // max(1, sum(1 for x in shards if x))), log_progress) for s in shards if s]
     if executor is not None:
         return [e for part in executor.map(_probe_shard, tasks) for e in part]
-    with concurrent.futures.ProcessPoolExecutor(max_workers=len(tasks)) as ex:
+    with concurrent.futures.ProcessPoolExecutor(max_workers=len(tasks), mp_context=mp.get_context("spawn")) as ex:
         return [e for part in ex.map(_probe_shard, tasks) for e in part]
 class _SafeRedirectHandler(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, req: urllib.request.Request, fp: object, code: int, msg: str, headers: object, newurl: str) -> urllib.request.Request | None:

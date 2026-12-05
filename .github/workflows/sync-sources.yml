@@ -1,6 +1,12 @@
 name: 7x24h Sync & Package IPTV Sources
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/sync.py'
+      - 'seed.m3u'
+      - '.github/workflows/sync-sources.yml'
   schedule:
     # Run every 2 hours at an off-peak minute to avoid GitHub :00 cron delays
     - cron: '23 */2 * * *'
