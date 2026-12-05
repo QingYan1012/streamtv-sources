@@ -26,6 +26,9 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Run unit & security test suite
+        run: python -m unittest discover -s tests -v
+
       - name: Discover, probe (2-hop), deduplicate, package & update READMEs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -34,7 +37,7 @@ jobs:
             --root . \
             --repo "${{ github.repository }}" \
             --branch "${{ github.ref_name }}" \
-            --workers 96 \
+            --workers 320 \
             --timeout 3.2 \
             --discover
 
