@@ -434,7 +434,10 @@ class SyncEngineTests(unittest.TestCase):
             if "codeberg.org/api/v1/repos/" in url and "/git/trees/" in url:
                 return json.dumps({"tree": [{"type": "blob", "path": "live.m3u8", "size": 2048}]})
             if "api.github.com/search/repositories" in url:
-                return json.dumps({"items": [{"full_name": "freshgh/freshiptv", "default_branch": "main"}]})
+                return json.dumps({"items": [{"full_name": "freshgh/freshiptv", "default_branch": "main"}, {"full_name": "huge/monorepo", "default_branch": "main"}]})
+            if "huge/monorepo" in url:
+                # Truncated 12MB JSON stream must be safely ignored without JSONDecodeError!
+                return '{"tree":[{"path":"unterminated'
             if "data.jsdelivr.com/v1/package/gh/freshgh/freshiptv@main/flat" in url:
                 return json.dumps({"files": [{"name": "/cctv_hd.m3u", "size": 4096}]})
             if "data.jsdelivr.com/v1/package/gh/" in url:

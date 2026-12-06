@@ -680,13 +680,18 @@ def _safe_fetch(url: str, *, timeout: float = 10.0, headers: dict[str, str] | No
         if warn:
             print(f"[warn] {warn}: {exc}")
         return ""
+def _json_obj(raw: str) -> object:
+    try:
+        return json.loads(raw) if raw else None
+    except Exception:  # noqa: BLE001
+        return None
 def _fetch_repo_blobs(full_name: str, branches: list[str], headers: dict[str, str] | None = None) -> tuple[str, list[tuple[str, int]]]:
     for br in branches:
         for be in (("gh", "jsd") if (headers and headers.get("Authorization")) else ("jsd", "gh")):
-            if be == "jsd" and (raw := _safe_fetch(f"https://data.jsdelivr.com/v1/package/gh/{full_name}@{br}/flat", timeout=8.0)) and (files := json.loads(raw).get("files")):
-                return br, [(str(f.get("name", "")).lstrip("/"), int(f.get("size") or 2048)) for f in files]
-            if be == "gh" and (raw := _safe_fetch(f"https://api.github.com/repos/{full_name}/git/trees/{br}?recursive=1", timeout=10.0, headers=headers)) and (tree := json.loads(raw).get("tree")):
-                return br, [(str(n.get("path") or ""), int(n.get("size") or 0)) for n in tree if n.get("type") == "blob"]
+            if be == "jsd" and isinstance(obj := _json_obj(_safe_fetch(f"https://data.jsdelivr.com/v1/package/gh/{full_name}@{br}/flat", timeout=8.0)), dict) and (files := obj.get("files")):
+                return br, [(str(f.get("name", "")).lstrip("/"), int(f.get("size") or 2048)) for f in files if isinstance(f, dict)]
+            if be == "gh" and isinstance(obj := _json_obj(_safe_fetch(f"https://api.github.com/repos/{full_name}/git/trees/{br}?recursive=1", timeout=10.0, headers=headers)), dict) and (tree := obj.get("tree")):
+                return br, [(str(n.get("path") or ""), int(n.get("size") or 0)) for n in tree if isinstance(n, dict) and n.get("type") == "blob"]
     return branches[0], []
 def load_unified_logo_index() -> dict[str, str]:
     global _UNIFIED_LOGO_INDEX
@@ -754,20 +759,20 @@ def discover_public_forges(*, extra_repos: list[str] | None = None, max_files_pe
     gh_hdrs = {"Accept": "application/vnd.github+json", **({"Authorization": f"Bearer {tok}"} if tok else {})}
     gl_repos = {r[7:].lower(): (r[7:], "main") for r in (extra_repos or ()) if r.startswith("gitlab:")}
     cb_repos = {r[9:].lower(): (r[9:], "main") for r in (extra_repos or ()) if r.startswith("codeberg:")}
-    raw_g = _safe_fetch("https://api.github.com/gists/public?per_page=60", timeout=9.0, headers=gh_hdrs)
-    candidates = [str(ru) for g in (json.loads(raw_g) if raw_g.lstrip().startswith("[") else ()) for f in (g.get("files") or {}).values() if _is_playlist_candidate(str(f.get("filename") or ""), int(f.get("size") or 512)) and (ru := f.get("raw_url"))]
+    g_arr = arr if isinstance(arr := _json_obj(_safe_fetch("https://api.github.com/gists/public?per_page=60", timeout=9.0, headers=gh_hdrs)), list) else ()
+    candidates = [str(ru) for g in g_arr if isinstance(g, dict) for f in (g.get("files") or {}).values() if isinstance(f, dict) and _is_playlist_candidate(str(f.get("filename") or ""), int(f.get("size") or 512)) and (ru := f.get("raw_url"))]
     for q in FORGE_SEARCH_TERMS:
-        if raw_gl := _safe_fetch(f"https://gitlab.com/api/v4/projects?search={urllib.parse.quote(q)}&order_by=last_activity_at&per_page=10", timeout=9.0):
-            gl_repos.update({pns.lower(): (pns, str(p.get("default_branch") or "main")) for p in (json.loads(raw_gl) if raw_gl.lstrip().startswith("[") else ()) if (pns := str(p.get("path_with_namespace") or "")) and pns.lower() not in gl_repos})
-        if raw_cb := _safe_fetch(f"https://codeberg.org/api/v1/repos/search?q={urllib.parse.quote(q)}&limit=10", timeout=9.0):
-            cb_repos.update({fn.lower(): (fn, str(p.get("default_branch") or "main")) for p in (json.loads(raw_cb).get("data") or () if raw_cb.lstrip().startswith("{") else ()) if (fn := str(p.get("full_name") or "")) and fn.lower() not in cb_repos})
+        if isinstance(gl_arr := _json_obj(_safe_fetch(f"https://gitlab.com/api/v4/projects?search={urllib.parse.quote(q)}&order_by=last_activity_at&per_page=10", timeout=9.0)), list):
+            gl_repos.update({pns.lower(): (pns, str(p.get("default_branch") or "main")) for p in gl_arr if isinstance(p, dict) and (pns := str(p.get("path_with_namespace") or "")) and pns.lower() not in gl_repos})
+        if isinstance(cb_obj := _json_obj(_safe_fetch(f"https://codeberg.org/api/v1/repos/search?q={urllib.parse.quote(q)}&limit=10", timeout=9.0)), dict):
+            cb_repos.update({fn.lower(): (fn, str(p.get("default_branch") or "main")) for p in (cb_obj.get("data") or ()) if isinstance(p, dict) and (fn := str(p.get("full_name") or "")) and fn.lower() not in cb_repos})
     for pns, br in list(gl_repos.values())[:24]:
-        if raw_t := _safe_fetch(f"https://gitlab.com/api/v4/projects/{urllib.parse.quote(pns, safe='')}/repository/tree?recursive=true&per_page=100", timeout=9.0):
-            picked = [str(n.get("path") or "") for n in (json.loads(raw_t) if raw_t.lstrip().startswith("[") else ()) if n.get("type") == "blob" and _is_playlist_candidate(str(n.get("path") or ""), 2048)]
+        if isinstance(gl_t := _json_obj(_safe_fetch(f"https://gitlab.com/api/v4/projects/{urllib.parse.quote(pns, safe='')}/repository/tree?recursive=true&per_page=100", timeout=9.0)), list):
+            picked = [str(n.get("path") or "") for n in gl_t if isinstance(n, dict) and n.get("type") == "blob" and _is_playlist_candidate(str(n.get("path") or ""), 2048)]
             candidates.extend(f"https://gitlab.com/{pns}/-/raw/{br}/{'/'.join(urllib.parse.quote(s) for s in p.split('/'))}" for p in picked[:max_files_per_repo])
     for fn, br in list(cb_repos.values())[:24]:
-        if raw_t := _safe_fetch(f"https://codeberg.org/api/v1/repos/{fn}/git/trees/{urllib.parse.quote(br)}?recursive=1", timeout=9.0):
-            picked = [str(n.get("path") or "") for n in (json.loads(raw_t).get("tree") or () if raw_t.lstrip().startswith("{") else ()) if n.get("type") == "blob" and _is_playlist_candidate(str(n.get("path") or ""), int(n.get("size") or 2048))]
+        if isinstance(cb_t := _json_obj(_safe_fetch(f"https://codeberg.org/api/v1/repos/{fn}/git/trees/{urllib.parse.quote(br)}?recursive=1", timeout=9.0)), dict):
+            picked = [str(n.get("path") or "") for n in (cb_t.get("tree") or ()) if isinstance(n, dict) and n.get("type") == "blob" and _is_playlist_candidate(str(n.get("path") or ""), int(n.get("size") or 2048))]
             candidates.extend(f"https://codeberg.org/{fn}/raw/branch/{br}/{'/'.join(urllib.parse.quote(s) for s in p.split('/'))}" for p in picked[:max_files_per_repo])
     return dedupe_upstream_urls(candidates[:max_total])
 
@@ -801,13 +806,13 @@ def discover_github_playlists(*, own_repo: str, extra_repos: list[str] | None = 
     disc: list[tuple[str, str | None]] = []
     with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
         for raw in ex.map(lambda u: _safe_fetch(u, timeout=10.0, headers=hdrs), search_urls):
-            for rp in (json.loads(raw).get("items", []) if raw.lstrip().startswith("{") else ()):
-                if (fn := rp.get("full_name") or "") and fn.lower() not in seen:
+            for rp in (obj.get("items") or () if isinstance(obj := _json_obj(raw), dict) else ()):
+                if isinstance(rp, dict) and (fn := rp.get("full_name") or "") and fn.lower() not in seen:
                     seen.add(fn.lower())
                     disc.append((fn, rp.get("default_branch") or "main"))
     for cq in (("EXTINF extension:m3u", "genre extension:txt", "tvg-name CCTV extension:m3u") if tok else ()):
-        if raw := _safe_fetch(f"https://api.github.com/search/code?q={urllib.parse.quote(cq)}&per_page=20", timeout=10.0, headers=hdrs):
-            candidates.extend(f"https://raw.githubusercontent.com/{fn}/{rp.get('default_branch') or 'main'}/{'/'.join(urllib.parse.quote(s) for s in p.split('/'))}" for it in (json.loads(raw).get("items", []) if raw.lstrip().startswith("{") else ()) if (fn := (rp := it.get("repository") or {}).get("full_name") or "") and fn.lower() != own_repo.lower() and (p := it.get("path") or ""))
+        if isinstance(c_obj := _json_obj(_safe_fetch(f"https://api.github.com/search/code?q={urllib.parse.quote(cq)}&per_page=20", timeout=10.0, headers=hdrs)), dict):
+            candidates.extend(f"https://raw.githubusercontent.com/{fn}/{rp.get('default_branch') or 'main'}/{'/'.join(urllib.parse.quote(s) for s in p.split('/'))}" for it in (c_obj.get("items") or ()) if isinstance(it, dict) and (fn := (rp := it.get("repository") or {}).get("full_name") or "") and fn.lower() != own_repo.lower() and (p := it.get("path") or ""))
     _run_scans(disc[:56], max_total)
     return dedupe_upstream_urls(candidates[:max_total])
 
