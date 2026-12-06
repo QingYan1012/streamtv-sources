@@ -1,4 +1,4 @@
-name: 7x24h Sync & Package IPTV Sources
+name: 7x24h Global Discovery, Sync & Package IPTV Sources
 
 on:
   push:
@@ -6,11 +6,29 @@ on:
     paths:
       - 'scripts/sync.py'
       - 'seed.m3u'
+      - 'upstream.txt'
+      - 'index_pages.txt'
       - '.github/workflows/sync-sources.yml'
   schedule:
-    # Run every 2 hours at an off-peak minute to avoid GitHub :00 cron delays
+    # Run every 2 hours at off-peak minute :23 for global repo/web discovery + 2-hop health probing
     - cron: '23 */2 * * *'
   workflow_dispatch:
+    inputs:
+      discover:
+        description: 'Run whole-web & multi-forge public source discovery'
+        required: false
+        default: true
+        type: boolean
+      workers:
+        description: 'Async 2-hop probing concurrency'
+        required: false
+        default: '320'
+        type: string
+      max_auto_upstreams:
+        description: 'Max yield-ranked auto-discovered upstreams retained'
+        required: false
+        default: '240'
+        type: string
 
 concurrency:
   group: sync-iptv-sources
@@ -21,8 +39,9 @@ permissions:
 
 jobs:
   sync:
+    if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 40
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -32,22 +51,27 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Run unit & security test suite
+      - name: Run unit, security & discovery test suite
         run: python -m unittest discover -s tests -v
 
-      - name: Discover, probe (2-hop), deduplicate, package & update READMEs
+      - name: Global discover (GitHub/GitLab/Codeberg/Gist/Web/Index), 2-hop probe & package
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          DISC_FLAG="--discover"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.discover }}" = "false" ]; then
+            DISC_FLAG=""
+          fi
           python -u scripts/sync.py \
             --root . \
             --repo "${{ github.repository }}" \
             --branch "${{ github.ref_name }}" \
-            --workers 320 \
+            --workers "${{ inputs.workers || '320' }}" \
+            --max-auto-upstreams "${{ inputs.max_auto_upstreams || '240' }}" \
             --timeout 3.2 \
-            --discover
+            ${DISC_FLAG}
 
-      - name: Commit, push updated playlists & README, and purge CDN cache
+      - name: Commit, push updated playlists/upstreams/READMEs & purge CDN cache
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -55,10 +79,10 @@ jobs:
           if git diff --cached --quiet; then
             echo "No source changes."
           else
-            git commit -m "chore(sync): auto-update verified IPTV playlists, status & README"
+            git commit -m "chore(sync): auto-discover public repos/sources, verify playlists & update README"
             git pull --rebase origin "${{ github.ref_name }}"
             git push origin "HEAD:${{ github.ref_name }}"
-            for f in live.m3u live.txt adult.m3u adult.txt status.json; do
+            for f in live.m3u live.txt adult.m3u adult.txt status.json upstream.txt index_pages.txt; do
               curl -fsS "https://purge.jsdelivr.net/gh/${{ github.repository }}@${{ github.ref_name }}/${f}" || true
             done
             for k in cn cn_hq cn_ipv4 cn_cctv cn_local cn_third zh en ja ko multi; do

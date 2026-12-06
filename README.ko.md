@@ -2,7 +2,7 @@
 
 🌐 **언어 / Language**: [🇨🇳 简体中文](README.md) | [🇺🇸 English](README.en.md) | [🇯🇵 日本語](README.ja.md) | [🇰🇷 한국어](README.ko.md)
 
-GitHub 및 공개 IPTV 저장소를 24시간 자동 스캔하여 활성 확인, 중복 제거 후 **언어별 및 중국 국내 카테고리별**로 패키징하는 오픈소스 프로젝트입니다.
+2시간마다 **GitHub / GitLab / Codeberg / Public Gists / 웹 검색 및 공개 인덱스**에서 공개 IPTV 저장소와 소스를 자동 탐색·2-Hop 활성 확인·중복 제거 후 **언어별 및 중국 국내 카테고리별**로 패키징하는 오픈소스 프로젝트입니다.
 
 > [!IMPORTANT]
 > **면책 조항 및 오픈소스 라이선스**:

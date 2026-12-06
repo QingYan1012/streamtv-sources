@@ -2,7 +2,7 @@
 
 🌐 **语言 / Language**：[🇨🇳 简体中文](README.md) | [🇺🇸 English](README.en.md) | [🇯🇵 日本語](README.ja.md) | [🇰🇷 한국어](README.ko.md)
 
-7×24 小时自动扫描 GitHub 及公开 IPTV 仓库，汇总、测活、筛选、去重并按**语言与国内频道类型**分流打包的开源自动化仓库。
+7×24 小时每 2 小时定期全网搜寻 **GitHub / GitLab / Codeberg / Gist 公开仓库与全网公开直播源 / TVBox 配置 / 导航索引页**，经异步 2-Hop 媒体段测活、筛选、去重并按**语言与国内频道类型**分流打包的开源自动化仓库。
 
 > [!IMPORTANT]
 > **免责声明与开源协议**：
@@ -111,6 +111,15 @@
 - 🌐 GitHub 仓库直连（M3U）：`https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/multi.m3u`
 - 🌐 国内镜像（GCore M3U）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/multi.m3u`
 - 🌐 TXT 格式：`https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/multi.txt`
+
+---
+
+## 四、7×24h 定期全网公开库及公开源搜寻机制
+
+本仓库通过 GitHub Actions 每 **2 小时**（`23 */2 * * *`）自动执行全网公开源搜寻与存活淘汰闭环：
+1. **多代码托管平台公开库扫描**：并发检索 **GitHub**（仓库最新更新 + 高星双榜、代码内容搜索、Topics 专题）、**GitLab 公共项目 API**、**Codeberg 开源仓库 API** 及 **GitHub Public Gists** 中的 `.m3u` / `.m3u8` / `.txt` 与 TVBox `lives` JSON 配置。
+2. **全网搜索引擎与公开导航页历寻**：并发查询 Bing RSS 与 DuckDuckGo 搜索结果，深度遍历 `index_pages.txt` 中的公开直播源导航站，自动将网页 `/blob/` 链接规范化为 Raw 直链。
+3. **2-Hop 实流抽检准入与优胜劣汰**：新发现的公开源须通过真实 MPEG-TS / fMP4 媒体分片抽检方可入库写入 `upstream.txt` 与 `index_pages.txt`；每次全量测活后按**存活流产量降序留存（上限 240 个自动上游）**，连续 2 轮 0 存活的失效源自动剔除。
 
 ---
 

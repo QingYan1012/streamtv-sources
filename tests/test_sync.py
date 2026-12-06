@@ -380,6 +380,92 @@ class SyncEngineTests(unittest.TestCase):
                 self.assertEqual(sync.main(), 1)
             self.assertEqual((root / "live.m3u").read_text(encoding="utf-8"), big_content)
 
+    def test_09_multi_platform_global_discovery_and_tvbox_index_persistence(self) -> None:
+        # 1. Blob-to-raw canonicalization across GitHub, GitLab, Codeberg, and ghproxy mirrors
+        self.assertEqual(
+            sync.canonicalize_upstream_url("https://github.com/demo/iptv/blob/main/live.m3u"),
+            "https://raw.githubusercontent.com/demo/iptv/main/live.m3u",
+        )
+        self.assertEqual(
+            sync.canonicalize_upstream_url("https://gitlab.com/tvteam/live/-/blob/master/cn.m3u8"),
+            "https://gitlab.com/tvteam/live/-/raw/master/cn.m3u8",
+        )
+        self.assertEqual(
+            sync.canonicalize_upstream_url("https://codeberg.org/open/iptv/src/branch/main/all.m3u"),
+            "https://codeberg.org/open/iptv/raw/branch/main/all.m3u",
+        )
+
+        # 2. Playlist link extraction: query-string playlists + TVBox JSON "lives" + multi-forge repo slugs
+        html_and_tvbox = '''
+        <a href="sub/local.m3u?token=1">Local</a>
+        https://cdn.public-tv.org/feeds/cctv.m3u8?ver=2
+        https://github.com/newowner/newiptv
+        https://gitlab.com/gluser/gliptv
+        https://codeberg.org/cbuser/cbiptv
+        {"spider":"./jar.jar","lives":[{"name":"CN","url":"https://tvbox.public-tv.org/live.txt"},{"name":"Bad","url":"https://tvbox.public-tv.org/plug.jar"}]}
+        '''
+        links = sync.extract_playlist_links(html_and_tvbox, "https://dir.public-tv.org/index.html")
+        self.assertIn("https://cdn.public-tv.org/feeds/cctv.m3u8?ver=2", links)
+        self.assertIn("https://dir.public-tv.org/sub/local.m3u?token=1", links)
+        self.assertIn("https://tvbox.public-tv.org/live.txt", links)
+        self.assertNotIn("https://tvbox.public-tv.org/plug.jar", links)
+
+        repos = sync._extract_github_repos(html_and_tvbox)
+        self.assertIn("newowner/newiptv", repos)
+        self.assertIn("gitlab:gluser/gliptv", repos)
+        self.assertIn("codeberg:cbuser/cbiptv", repos)
+
+        # 3. Mocked whole-web (Bing RSS + DDG + Topics), Public Forges (Gist + GitLab + Codeberg), and Non-Starving GitHub Search
+        def _fake_safe_fetch(url: str, **_kw: object) -> str:
+            if "github.com/topics/" in url:
+                return '<a href="https://github.com/topicuser/topiciptv">Repo</a>'
+            if "bing.com/search" in url:
+                return "<rss><channel><item><link>https://nav.public-tv.org/list.html</link></item><item><link>https://gitlab.com/binggl/iptv</link></item></channel></rss>"
+            if "duckduckgo.com" in url:
+                return '<a href="?uddg=https%3A%2F%2Fdirect.public-tv.org%2Ffeed.m3u">DDG</a>'
+            if "api.github.com/gists/public" in url:
+                return json.dumps([{"files": {"tv.m3u": {"filename": "tv.m3u", "size": 1200, "raw_url": "https://gist.githubusercontent.com/u/1/raw/tv.m3u"}}}])
+            if "gitlab.com/api/v4/projects?" in url:
+                return json.dumps([{"path_with_namespace": "glsearch/tv", "default_branch": "main"}])
+            if "gitlab.com/api/v4/projects/" in url and "/repository/tree" in url:
+                return json.dumps([{"type": "blob", "path": "streams/cn.m3u"}])
+            if "codeberg.org/api/v1/repos/search" in url:
+                return json.dumps({"data": [{"full_name": "cbsearch/tv", "default_branch": "main"}]})
+            if "codeberg.org/api/v1/repos/" in url and "/git/trees/" in url:
+                return json.dumps({"tree": [{"type": "blob", "path": "live.m3u8", "size": 2048}]})
+            if "api.github.com/search/repositories" in url:
+                return json.dumps({"items": [{"full_name": "freshgh/freshiptv", "default_branch": "main"}]})
+            if "data.jsdelivr.com/v1/package/gh/freshgh/freshiptv@main/flat" in url:
+                return json.dumps({"files": [{"name": "/cctv_hd.m3u", "size": 4096}]})
+            if "data.jsdelivr.com/v1/package/gh/" in url:
+                # Even if curated repos return 5 files each, freshgh/freshiptv MUST NOT be starved!
+                return json.dumps({"files": [{"name": f"/f{k}.m3u", "size": 2048} for k in range(5)]})
+            return ""
+
+        with unittest.mock.patch.object(sync, "_safe_fetch", side_effect=_fake_safe_fetch):
+            w_pl, w_idx, w_rp = sync.discover_web_sources()
+            self.assertIn("https://direct.public-tv.org/feed.m3u", w_pl)
+            self.assertIn("https://nav.public-tv.org/list.html", w_idx)
+            self.assertIn("topicuser/topiciptv", w_rp)
+            self.assertIn("gitlab:binggl/iptv", w_rp)
+
+            fg_pl = sync.discover_public_forges(extra_repos=w_rp)
+            self.assertIn("https://gist.githubusercontent.com/u/1/raw/tv.m3u", fg_pl)
+            self.assertIn("https://gitlab.com/glsearch/tv/-/raw/main/streams/cn.m3u", fg_pl)
+            self.assertIn("https://gitlab.com/binggl/iptv/-/raw/main/streams/cn.m3u", fg_pl)
+            self.assertIn("https://codeberg.org/cbsearch/tv/raw/branch/main/live.m3u8", fg_pl)
+
+            gh_pl = sync.discover_github_playlists(own_repo="QingYan1012/streamtv-sources", extra_repos=w_rp)
+            self.assertIn("https://raw.githubusercontent.com/freshgh/freshiptv/main/cctv_hd.m3u", gh_pl)
+
+        # 4. Auto-discovered index_pages.txt round-trip persistence
+        with tempfile.TemporaryDirectory() as td:
+            idx_p = pathlib.Path(td) / "index_pages.txt"
+            sync.save_index_sections(idx_p, ["https://manual.public-tv.org/"], ["https://auto.public-tv.org/list", "http://127.0.0.1/private"])
+            m_idx, a_idx = sync.load_index_sections(idx_p)
+            self.assertEqual(m_idx, ["https://manual.public-tv.org/"])
+            self.assertEqual(a_idx, ["https://auto.public-tv.org/list"])
+
 
 def _init_bench_worker() -> None:
     orig = sync.is_public_ip

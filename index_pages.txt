@@ -1,5 +1,7 @@
-# 非 GitHub 仓库的论坛、导航站或地区直播源索引页（每行一个 URL）
-# sync.py 会自动抓取这些页面中的 .m3u / .m3u8 / .txt 链接，经过抽检精选后写入 upstream.txt
+# 非 GitHub 仓库的公开直播源索引页、论坛或导航站（每行一个 URL）
+https://iptv-org.github.io/iptv/index.m3u
+https://iptv-org.github.io/iptv/index.country.m3u
+https://iptv-org.github.io/iptv/index.language.m3u
 https://iptv-org.github.io/iptv/regions/asia.m3u
 https://iptv-org.github.io/iptv/countries/cn.m3u
 https://iptv-org.github.io/iptv/countries/hk.m3u
@@ -11,5 +13,9 @@ https://iptv-org.github.io/iptv/countries/kr.m3u
 https://live.hacks.tools/tv/iptv4.m3u
 https://live.zbds.top/tv/iptv4.m3u
 https://live.zhoujie218.top/tv/iptv4.m3u
+https://live.yang-1989.eu.org/Live.m3u
 https://epg.51zmt.top:8001/
 https://lqtv.github.io/
+https://peterhchina.github.io/iptv/IPTV-V4.m3u
+https://suijiafeng.github.io/iptv-aggregator/output/playlist.m3u
+https://yonsm.github.io/IPTV/iptv.m3u8
