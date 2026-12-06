@@ -1,66 +1,83 @@
 {
-  "updated_at": "2026-12-06T03:27:36.706977+00:00",
-  "active_upstreams": 129,
-  "total_upstreams": 137,
-  "raw_collected": 230831,
-  "total_scanned": 58655,
-  "healthy_streams": 25455,
-  "published_streams": 19043,
-  "high_bitrate_streams": 11389,
-  "cctv_high_bitrate_streams": 576,
-  "unique_channels": 14374,
+  "updated_at": "2026-12-06T07:33:58.749829+00:00",
+  "active_upstreams": 182,
+  "total_upstreams": 191,
+  "raw_collected": 285654,
+  "total_scanned": 62154,
+  "healthy_streams": 26349,
+  "published_streams": 19834,
+  "high_bitrate_streams": 10854,
+  "cctv_high_bitrate_streams": 564,
+  "unique_channels": 14981,
   "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/live.m3u",
   "categories": {
     "zh": {
-      "streams": 14346,
+      "streams": 15229,
       "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/zh.m3u"
     },
     "en": {
-      "streams": 2970,
+      "streams": 3135,
       "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/en.m3u"
     },
     "ja": {
-      "streams": 148,
+      "streams": 125,
       "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/ja.m3u"
     },
     "ko": {
-      "streams": 116,
+      "streams": 115,
       "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/ko.m3u"
     },
     "multi": {
-      "streams": 1463,
+      "streams": 1230,
       "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/multi.m3u"
     },
     "cn": {
-      "streams": 14303,
+      "streams": 15191,
       "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn.m3u"
     },
     "cn_ipv4": {
-      "streams": 14303,
+      "streams": 15191,
       "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_ipv4.m3u"
     },
     "cn_hq": {
-      "streams": 7159,
+      "streams": 6675,
       "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_hq.m3u"
     },
     "cn_cctv": {
-      "streams": 627,
+      "streams": 632,
       "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_cctv.m3u"
     },
     "cn_local": {
-      "streams": 1301,
+      "streams": 1385,
       "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_local.m3u"
     },
     "cn_third": {
-      "streams": 12375,
+      "streams": 13174,
       "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_third.m3u"
     }
   },
   "adult": {
-    "healthy_streams": 5917,
-    "published_streams": 5917,
-    "unique_channels": 5917,
+    "healthy_streams": 5921,
+    "published_streams": 5921,
+    "unique_channels": 5920,
     "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/adult.m3u"
   },
-  "upstream_fail_streaks": {}
+  "discovery": {
+    "enabled": true,
+    "platforms": [
+      "github",
+      "gitlab",
+      "codeberg",
+      "gist",
+      "web_search",
+      "index_pages"
+    ],
+    "candidates_found": 258,
+    "newly_curated_upstreams": 54,
+    "auto_upstreams": 167,
+    "auto_index_pages": 0
+  },
+  "upstream_fail_streaks": {
+    "https://raw.githubusercontent.com/ireentv/IreenTv-Auto-Update-Playlist/main/live_sports_hd.m3u": 1
+  }
 }
