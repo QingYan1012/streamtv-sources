@@ -84,9 +84,9 @@
     "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz",
     "mirror_url": "https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/epg.xml.gz",
     "upstream_list_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg_upstream.txt",
-    "active_sources": 5,
+    "active_sources": 6,
     "total_sources": 12,
-    "channels": 1192,
+    "channels": 1049,
     "programmes": 110000,
     "sources": [
       {
@@ -108,6 +108,10 @@
       {
         "url": "https://epg.pw/xmltv/epg_CN.xml.gz",
         "programmes": 37157
+      },
+      {
+        "url": "https://raw.githubusercontent.com/fanmingming/live/main/e.xml",
+        "programmes": 29633
       }
     ]
   },

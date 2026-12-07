@@ -28,7 +28,7 @@
 | 🇯🇵 일본어 (`ja`) | `playlists/ja.m3u` | **254** | 일본어 채널 |
 | 🇰🇷 한국어 (`ko`) | `playlists/ko.m3u` | **106** | 한국어 채널 |
 | 🌐 기타 다국어 (`multi`) | `playlists/multi.m3u` | **1,981** | 기타 다국어 및 국제 채널 |
-| 📅 EPG 전자 편성표 | `epg.xml.gz` / `epg_upstream.txt` | **110,000** | 활성 EPG 소스 `5`개 · `1,192`개 채널 |
+| 📅 EPG 전자 편성표 | `epg.xml.gz` / `epg_upstream.txt` | **110,000** | 활성 EPG 소스 `6`개 · `1,049`개 채널 |
 | 🔞 18+ 분리 소스 | `adult.m3u` / `adult.txt` | **5,847** | 중복 제거 `5,843`개 채널 |
 <!-- STATS_END -->
 

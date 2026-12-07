@@ -846,16 +846,21 @@ def sync_epg_bundle(root: Path, *, repo: str, branch: str, discovered_epg: list[
         for u, xml in ex.map(lambda u: (u, _safe_fetch(u, timeout=14.0, max_bytes=30 * 1024 * 1024)), all_epg):
             if not xml or "<programme" not in xml or len(p_matches := list(_EPG_PROG_RE.finditer(xml))) < (1 if (u in manual_set or u in auto_set) else 10):
                 continue
-            epg_counts[u], keep_all = len(p_matches), (len(p_matches) <= 60)
+            epg_counts[u], keep_all, src_id_map = len(p_matches), (len(p_matches) <= 60), {}
             for cm in _EPG_CH_RE.finditer(xml):
-                ch_xml.setdefault(cid_l := (cid := cm.group(1).strip()).lower(), cm.group(0))
-                matched_cids.add(cid_l) if (want_ch and (normalize_name(cid) in want_ch or any(normalize_name(dn) in want_ch for dn in _EPG_DISP_RE.findall(cm.group(0))))) else None
+                raw_id, dns = cm.group(1).strip(), [d.strip() for d in _EPG_DISP_RE.findall(cm.group(0)) if d.strip() and '"' not in d and "<" not in d]
+                eff = (dns[0] if (dns and raw_id.isascii() and raw_id.isdigit()) else raw_id)
+                src_id_map[raw_id], cid_l = eff, eff.lower()
+                ch_xml.setdefault(cid_l, f'<channel id="{eff}"><display-name>{dns[0] if dns else eff}</display-name></channel>')
+                matched_cids.add(cid_l) if (want_ch and (normalize_name(eff) in want_ch or any(normalize_name(d) in want_ch for d in dns))) else None
             for pm in p_matches:
                 attrs = dict(_EPG_ATTR_RE.findall(pm.group(1)))
-                cid, s_raw, e_raw = attrs.get("channel", "").strip(), re.sub(r"\D", "", attrs.get("start", ""))[:14], re.sub(r"\D", "", attrs.get("stop", ""))[:14]
+                raw_c, s_raw, e_raw = attrs.get("channel", "").strip(), re.sub(r"\D", "", attrs.get("start", ""))[:14], re.sub(r"\D", "", attrs.get("stop", ""))[:14]
+                cid = src_id_map.get(raw_c, raw_c)
                 if cid and (keep_all or ((not e_raw or e_raw >= w_min) and (not s_raw or s_raw <= w_max))) and (pk := (cid.lower(), s_raw[:12])) not in seen_prog:
                     seen_prog.add(pk)
-                    progs.append((0 if (not want_ch or cid.lower() in matched_cids or normalize_name(cid) in want_ch) else 1, cid.lower(), s_raw, pm.group(0)))
+                    blk = pm.group(0).replace(f'channel="{raw_c}"', f'channel="{cid}"', 1) if cid != raw_c else pm.group(0)
+                    progs.append((0 if (not want_ch or cid.lower() in matched_cids or normalize_name(cid) in want_ch) else 1, cid.lower(), s_raw, blk))
     picked_progs = sorted(progs, key=lambda it: (it[0], it[1], it[2]))[:110_000]
     used_cids, next_streaks = {it[1] for it in picked_progs}, {}
     if picked_progs:

@@ -28,7 +28,7 @@
 | 🇯🇵 日本語（`ja`） | `playlists/ja.m3u` | **254** | 日本語チャンネル |
 | 🇰🇷 韓国語（`ko`） | `playlists/ko.m3u` | **106** | 韓国語チャンネル |
 | 🌐 その他多言語（`multi`） | `playlists/multi.m3u` | **1,981** | その他 다국어 |
-| 📅 EPG 電子番組表 | `epg.xml.gz` / `epg_upstream.txt` | **110,000** | 有効 EPG 元 `5` 件 · `1,192` 局カバー |
+| 📅 EPG 電子番組表 | `epg.xml.gz` / `epg_upstream.txt` | **110,000** | 有効 EPG 元 `6` 件 · `1,049` 局カバー |
 | 🔞 18+ 分離ソース | `adult.m3u` / `adult.txt` | **5,847** | 重複排除後 `5,843` 局 |
 <!-- STATS_END -->
 

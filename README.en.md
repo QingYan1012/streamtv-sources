@@ -28,7 +28,7 @@ Automated 24/7 IPTV source aggregator (every 2 hours) that searches **GitHub, Gi
 | 🇯🇵 Japanese | `playlists/ja.m3u` | **254** | Japanese channels |
 | 🇰🇷 Korean | `playlists/ko.m3u` | **106** | Korean channels |
 | 🌐 Other Languages | `playlists/multi.m3u` | **1,981** | Multilingual & international |
-| 📅 EPG TV Guide | `epg.xml.gz` / `epg_upstream.txt` | **110,000** | `5` active EPG feeds · `1,192` channels |
+| 📅 EPG TV Guide | `epg.xml.gz` / `epg_upstream.txt` | **110,000** | `6` active EPG feeds · `1,049` channels |
 | 🔞 18+ Isolated | `adult.m3u` / `adult.txt` | **5,847** | `5,843` unique channels |
 <!-- STATS_END -->
 
