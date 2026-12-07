@@ -890,7 +890,7 @@ def deduplicate_entries(raw_entries: list[ChannelEntry]) -> dict[str, ChannelEnt
     return by_url
 def main() -> int:
     ap = argparse.ArgumentParser(description="High-throughput async IPTV aggregator, prober & packager.")
-    for flag, kw in (("--root", {"default": "."}), ("--repo", {"default": "QingYan1012/streamtv-sources"}), ("--branch", {"default": "main"}), ("--discover", {"action": "store_true"}), ("--merge-only", {"action": "store_true"}), ("--timeout", {"type": float, "default": 3.2}), ("--workers", {"type": int, "default": 192}), ("--max-per-channel", {"type": int, "default": 20}), ("--max-auto-upstreams", {"type": int, "default": 240})):
+    for flag, kw in (("--root", {"default": "."}), ("--repo", {"default": "QingYan1012/streamtv-sources"}), ("--branch", {"default": "main"}), ("--discover", {"action": "store_true"}), ("--merge-only", {"action": "store_true"}), ("--timeout", {"type": float, "default": 3.2}), ("--workers", {"type": int, "default": 192}), ("--max-per-channel", {"type": int, "default": 20}), ("--max-auto-upstreams", {"type": int, "default": 300})):
         ap.add_argument(flag, **kw)
     args = ap.parse_args()
     root, upstream_file, idx_file, status_file, by_url, seen_chunks = Path(args.root), Path(args.root) / "upstream.txt", Path(args.root) / "index_pages.txt", Path(args.root) / "status.json", {}, {}

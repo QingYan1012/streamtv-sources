@@ -27,7 +27,7 @@ on:
       max_auto_upstreams:
         description: 'Max yield-ranked auto-discovered upstreams retained'
         required: false
-        default: '240'
+        default: '300'
         type: string
 
 concurrency:
@@ -68,7 +68,7 @@ jobs:
             --branch "${{ github.ref_name }}" \
             --workers "${{ inputs.workers || '320' }}" \
             --max-per-channel 20 \
-            --max-auto-upstreams "${{ inputs.max_auto_upstreams || '240' }}" \
+            --max-auto-upstreams "${{ inputs.max_auto_upstreams || '300' }}" \
             --timeout 3.2 \
             ${DISC_FLAG}
 
