@@ -129,7 +129,7 @@ def _hanzi_initial(ch: str) -> str:
 @functools.lru_cache(maxsize=32768)
 def natural_pinyin_sort_key(name: str) -> tuple:
     cleaned = _BRACKET_ANY_RE.sub(" ", _TAG_STRIP_RE.sub(" ", name)).strip()
-    return (tuple(t for p in re.split(r"(\d+)", cleaned) if p and (t := ((0, int(p)) if p.isdigit() else (1, "".join(_hanzi_initial(c) for c in p))))[1] != ""), name.lower())
+    return (tuple(t for p in re.split(r"([0-9]+)", cleaned) if p and (t := ((0, int(p)) if (p.isascii() and p.isdigit()) else (1, "".join(_hanzi_initial(c) for c in p))))[1] != ""), name.lower())
 @functools.lru_cache(maxsize=32768)
 def normalize_name(name: str) -> str:
     if "伴音" in (t := name.strip()) or "半音" in t or "支持" in t:
@@ -243,8 +243,8 @@ def _parse_m3u_pair(inf_body: str, extgrp: str, url_line: str) -> tuple[str, str
     grp, (kbps, h, fps, res) = infer_group(name, (_fast_attr(meta, low_m, 'group-title="') if low_m else "") or extgrp), infer_hint_quality(name, url_line)
     if not low_m:
         return (name, norm_u, grp, "", name, "", kbps, h, fps, res)
-    kbps = max(kbps, int(x_br[:-4])) if ((x_br := _fast_attr(meta, low_m, 'x-bitrate="')).lower().endswith("kbps") and x_br[:-4].isdigit()) else kbps
-    res, h = (x_res, max(h, int(hp)) if (hp := x_res.lower().split("x", 1)[1]).isdigit() else h) if "x" in (x_res := _fast_attr(meta, low_m, 'x-resolution="')) else (res, h)
+    kbps = max(kbps, int(x_br[:-4])) if ((x_br := _fast_attr(meta, low_m, 'x-bitrate="')).lower().endswith("kbps") and x_br[:-4].isascii() and x_br[:-4].isdigit()) else kbps
+    res, h = (x_res, max(h, int(hp)) if ((hp := x_res.lower().split("x", 1)[1]).isascii() and hp.isdigit()) else h) if "x" in (x_res := _fast_attr(meta, low_m, 'x-resolution="')) else (res, h)
     return (name, norm_u, grp, _fast_attr(meta, low_m, 'tvg-id="'), _fast_attr(meta, low_m, 'tvg-name="') or name, _fast_attr(meta, low_m, 'tvg-logo="'), kbps, h, fps, res)
 def _extract_m3u_rest(rest: str, extgrp: str) -> tuple[str, str]:
     if "#" not in rest and "\n" not in (u_fast := rest.strip()):
@@ -352,11 +352,16 @@ def _parse_hls_raw(m3u8_text: str) -> tuple[str | None, float, int, int, int, st
         h, kb, fp, rs, u = max(variants, key=lambda v: (v[0], v[1], v[2]))
         return u, 0.0, kb, h, fp, rs
     return (*(segs[-2] if len(segs) >= 2 else segs[0]), 0, 0, 0, "") if (segs and not ("#EXT-X-ENDLIST" in up_all and len(segs) <= 3 and 0.0 < tot_dur < 25.0)) else (None, 0.0, 0, 0, 0, "")
+def _safe_urljoin(base: str, rel: str) -> str:
+    try:
+        return urllib.parse.urljoin(base, rel)
+    except ValueError:
+        return ""
 def _select_best_hls_target(m3u8_text: str, base_url: str) -> tuple[str | None, float, int, int, int, str]:
     rel, dur, kb, h, fp, rs = _parse_hls_raw(m3u8_text)
-    return (res_u, dur, kb, h, fp, rs) if (rel and (res_u := urllib.parse.urljoin(base_url, rel)).startswith(("http://", "https://"))) else (None, 0.0, 0, 0, 0, "")
+    return (res_u, dur, kb, h, fp, rs) if (rel and (res_u := _safe_urljoin(base_url, rel)).startswith(("http://", "https://"))) else (None, 0.0, 0, 0, 0, "")
 def _parse_total_segment_bytes(hdrs: dict[str, str]) -> int:
-    return int(tail) if ((cr := hdrs.get("content-range", "")) and (tail := cr.rsplit("/", 1)[-1].strip()).isdigit()) else (int(cl) if (cl := hdrs.get("content-length", "").strip()).isdigit() else 0)
+    return int(tail) if ((cr := hdrs.get("content-range", "")) and (tail := cr.rsplit("/", 1)[-1].strip()).isascii() and tail.isdigit()) else (int(cl) if ((cl := hdrs.get("content-length", "").strip()).isascii() and cl.isdigit()) else 0)
 def _decompress_body(raw: bytes, encoding: str, max_bytes: int) -> bytes:
     enc = encoding.lower().strip()
     for wb in (((31,) if enc != "deflate" else (15, -15)) if (enc in ("gzip", "x-gzip", "deflate") or (not enc and raw[:2] == b"\x1f\x8b")) else ()):
@@ -674,14 +679,14 @@ def _is_tvbox_cfg(path: str, size: int) -> bool:
     return 120 <= size <= 524288 and path.lower().rsplit("/", 1)[-1] in ("tvbox.json", "api.json", "live.json", "config.json", "box.json")
 def extract_playlist_links(text: str, base_url: str) -> list[str]:
     direct = [m.strip().rstrip(".,;]") for m in re.findall(r'https?://[^\s"\'<>()]+(?:\.(?:m3u8?|txt)(?:\?[^\s"\'<>()]*)?|/raw/[^\s"\'<>()]+)', text, flags=re.I)]
-    rel = [urllib.parse.urljoin(base_url, r) for r in re.findall(r'href=["\']([^"\']+\.(?:m3u8?|txt)(?:\?[^"\']*)?)["\']', text, flags=re.I) if not r.startswith(("http://", "https://"))]
+    rel = [u for r in re.findall(r'href=["\']([^"\']+\.(?:m3u8?|txt)(?:\?[^"\']*)?)["\']', text, flags=re.I) if not r.startswith(("http://", "https://")) and (u := _safe_urljoin(base_url, r))]
     tvbox = [u for blk in re.findall(r'"lives"\s*:\s*\[(.*?)\]', text, flags=re.S) for u in re.findall(r'"url"\s*:\s*"(https?://[^"\s]+)"', blk) if not u.lower().split("?", 1)[0].endswith((".jar", ".apk", ".zip", ".png", ".jpg", ".json"))] if '"lives"' in text else []
     return list(dict.fromkeys([*direct, *rel, *tvbox]))
 def extract_epg_links(text: str, base_url: str = "") -> list[str]:
     tvg = [u.strip() for raw in re.findall(r'(?:x-tvg-url|url-tvg)\s*=\s*["\']([^"\']+)["\']', text[:8192], flags=re.I) for u in raw.split(",") if u.strip().startswith(("http://", "https://"))]
     tvbox = [u.strip() for u in re.findall(r'"epg"\s*:\s*"(https?://[^"\s{]+)"', text, flags=re.I) if "{" not in u and not u.endswith("=")]
     direct = [m.strip().rstrip(".,;]") for m in re.findall(r'https?://[^\s"\'<>()]+\.xml(?:\.gz)?(?:\?[^\s"\'<>()]*)?', text, flags=re.I) if any(k in m.lower() for k in ("epg", "xmltv", "/e.xml", "pp.xml", "all.xml", "tv.xml", "guide")) and not any(b in m.lower() for b in ("sitemap", "rss", "atom", "pom.xml"))]
-    rel = [urllib.parse.urljoin(base_url, r) for r in (re.findall(r'href=["\']([^"\']+\.xml(?:\.gz)?(?:\?[^"\']*)?)["\']', text, flags=re.I) if base_url else ()) if not r.startswith(("http://", "https://")) and any(k in r.lower() for k in ("epg", "xmltv", "e.xml", "pp.xml", "all.xml", "guide"))]
+    rel = [u for r in (re.findall(r'href=["\']([^"\']+\.xml(?:\.gz)?(?:\?[^"\']*)?)["\']', text, flags=re.I) if base_url else ()) if not r.startswith(("http://", "https://")) and any(k in r.lower() for k in ("epg", "xmltv", "e.xml", "pp.xml", "all.xml", "guide")) and (u := _safe_urljoin(base_url, r))]
     return list(dict.fromkeys([*tvg, *tvbox, *direct, *rel]))
 def _extract_github_repos(text: str) -> list[str]:
     bad_o = {"topics", "search", "explore", "orgs", "settings", "features", "marketplace", "users", "groups", "dashboard", "help"}
@@ -832,26 +837,25 @@ def sync_epg_bundle(root: Path, *, repo: str, branch: str, discovered_epg: list[
     manual_epg, auto_epg = load_epg_sections(epg_file)
     if merge_only:
         return DEFAULT_EPG_URL, {"subscription_url": epg_gz_url, "active_sources": 0, "total_sources": len(manual_epg) + len(auto_epg), "channels": 0, "programmes": 0, "sources": []}, {}
-    all_epg, manual_set, auto_set = dedupe_epg_urls([*manual_epg, *auto_epg, *discovered_epg], own_repo=repo)[:72], set(manual_epg), set(auto_epg)
-    with concurrent.futures.ThreadPoolExecutor(max_workers=10) as ex:
-        fetched = dict(ex.map(lambda u: (u, _safe_fetch(u, timeout=15.0, max_bytes=42 * 1024 * 1024)), all_epg)) if all_epg else {}
+    all_epg, manual_set, auto_set = dedupe_epg_urls([*manual_epg, *auto_epg, *discovered_epg], own_repo=repo)[:48], set(manual_epg), set(auto_epg)
     now_u = dt.datetime.now(dt.timezone.utc)
     w_min, w_max = (now_u - dt.timedelta(hours=30)).strftime("%Y%m%d%H%M%S"), (now_u + dt.timedelta(hours=84)).strftime("%Y%m%d%H%M%S")
     want_ch = {normalize_name(x) for e in channels for x in (e.name, e.tvg_id, e.tvg_name) if x}
     ch_xml, matched_cids, seen_prog, progs, epg_counts = {}, set(), set(), [], {}
-    for u in all_epg:
-        if not (xml := fetched.get(u)) or "<programme" not in xml or len(p_matches := list(_EPG_PROG_RE.finditer(xml))) < (1 if (u in manual_set or u in auto_set) else 10):
-            continue
-        epg_counts[u], keep_all = len(p_matches), (len(p_matches) <= 60)
-        for cm in _EPG_CH_RE.finditer(xml):
-            ch_xml.setdefault(cid_l := (cid := cm.group(1).strip()).lower(), cm.group(0))
-            matched_cids.add(cid_l) if (want_ch and (normalize_name(cid) in want_ch or any(normalize_name(dn) in want_ch for dn in _EPG_DISP_RE.findall(cm.group(0))))) else None
-        for pm in p_matches:
-            attrs = dict(_EPG_ATTR_RE.findall(pm.group(1)))
-            cid, s_raw, e_raw = attrs.get("channel", "").strip(), re.sub(r"\D", "", attrs.get("start", ""))[:14], re.sub(r"\D", "", attrs.get("stop", ""))[:14]
-            if cid and (keep_all or ((not e_raw or e_raw >= w_min) and (not s_raw or s_raw <= w_max))) and (pk := (cid.lower(), s_raw[:12])) not in seen_prog:
-                seen_prog.add(pk)
-                progs.append((0 if (not want_ch or cid.lower() in matched_cids or normalize_name(cid) in want_ch) else 1, cid.lower(), s_raw, pm.group(0)))
+    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
+        for u, xml in ex.map(lambda u: (u, _safe_fetch(u, timeout=14.0, max_bytes=30 * 1024 * 1024)), all_epg):
+            if not xml or "<programme" not in xml or len(p_matches := list(_EPG_PROG_RE.finditer(xml))) < (1 if (u in manual_set or u in auto_set) else 10):
+                continue
+            epg_counts[u], keep_all = len(p_matches), (len(p_matches) <= 60)
+            for cm in _EPG_CH_RE.finditer(xml):
+                ch_xml.setdefault(cid_l := (cid := cm.group(1).strip()).lower(), cm.group(0))
+                matched_cids.add(cid_l) if (want_ch and (normalize_name(cid) in want_ch or any(normalize_name(dn) in want_ch for dn in _EPG_DISP_RE.findall(cm.group(0))))) else None
+            for pm in p_matches:
+                attrs = dict(_EPG_ATTR_RE.findall(pm.group(1)))
+                cid, s_raw, e_raw = attrs.get("channel", "").strip(), re.sub(r"\D", "", attrs.get("start", ""))[:14], re.sub(r"\D", "", attrs.get("stop", ""))[:14]
+                if cid and (keep_all or ((not e_raw or e_raw >= w_min) and (not s_raw or s_raw <= w_max))) and (pk := (cid.lower(), s_raw[:12])) not in seen_prog:
+                    seen_prog.add(pk)
+                    progs.append((0 if (not want_ch or cid.lower() in matched_cids or normalize_name(cid) in want_ch) else 1, cid.lower(), s_raw, pm.group(0)))
     picked_progs = sorted(progs, key=lambda it: (it[0], it[1], it[2]))[:110_000]
     used_cids, next_streaks = {it[1] for it in picked_progs}, {}
     if picked_progs:
@@ -942,11 +946,11 @@ def main() -> int:
                 raw_count, new_curated, _ = raw_count + len(cand), new_curated + 1, valid_auto.append(u)
                 print(f"[curated] added {u} ({len(cand)} channels)", flush=True)
     has_v6 = args.merge_only or any(_can_connect_v6(h) for h in ("2400:3200::1", "2606:4700:4700::1111"))
-    b_cap, c_cap, ad_q, ov_q, per_ch, unique_entries = max(48, args.max_per_channel * 4), max(96, args.max_per_channel * 6), 0, 0, {}, []
+    b_cap, c_cap, ad_q, ov_q, per_ch, unique_entries = max(48, args.max_per_channel * 3), max(80, args.max_per_channel * 5), 0, 0, {}, []
     for e in sorted(by_url.values(), key=lambda x: (_quality_tier(x), -x.bitrate_kbps)):
         adlt, nch = is_adult_entry(e), normalize_name(e.name)
         asian, cap = (not adlt and classify_language(e) in ("zh", "ja", "ko")), (c_cap if (not adlt and (e.group in ("央视频道", "卫视频道", "4K/超高清") or nch.startswith("cctv"))) else b_cap)
-        if (not has_v6 and "://[" in e.url) or (adlt and ad_q >= 8000) or (not adlt and not asian and ov_q >= 8000) or (cnt := per_ch.get((adlt, nch), 0)) >= cap:
+        if len(unique_entries) >= 78000 or (not has_v6 and "://[" in e.url) or (adlt and ad_q >= 8000) or (not adlt and not asian and ov_q >= 8000) or (cnt := per_ch.get((adlt, nch), 0)) >= cap:
             continue
         per_ch[(adlt, nch)], ad_q, ov_q, _ = cnt + 1, ad_q + int(adlt), ov_q + int(not adlt and not asian), unique_entries.append(e)
     print(f"[dedup] raw={raw_count} url_unique={len(by_url)} probe_queue={len(unique_entries)}", flush=True)

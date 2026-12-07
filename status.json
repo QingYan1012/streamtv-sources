@@ -79,5 +79,37 @@
   },
   "upstream_fail_streaks": {
     "https://github.com/Esmequiinn/txt-list/releases/download/iptv/list.m3u": 1
-  }
+  },
+  "epg": {
+    "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz",
+    "mirror_url": "https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/epg.xml.gz",
+    "upstream_list_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg_upstream.txt",
+    "active_sources": 5,
+    "total_sources": 12,
+    "channels": 1192,
+    "programmes": 110000,
+    "sources": [
+      {
+        "url": "https://epg.pw/xmltv/epg_TW.xml.gz",
+        "programmes": 91821
+      },
+      {
+        "url": "https://epg.pw/xmltv/epg_US.xml.gz",
+        "programmes": 82061
+      },
+      {
+        "url": "https://epg.pw/xmltv/epg_HK.xml.gz",
+        "programmes": 48465
+      },
+      {
+        "url": "https://epg.pw/xmltv/epg_JP.xml.gz",
+        "programmes": 38156
+      },
+      {
+        "url": "https://epg.pw/xmltv/epg_CN.xml.gz",
+        "programmes": 37157
+      }
+    ]
+  },
+  "epg_fail_streaks": {}
 }
