@@ -159,7 +159,7 @@ def is_adult_entry(entry: ChannelEntry) -> bool:
 @functools.lru_cache(maxsize=32768)
 def infer_group(name: str, existing: str) -> str:
     low, ex = name.lower(), existing.strip()
-    return next((grp for rx, grp in _GROUP_RULES if rx.search(low)), ex if ex and ex.lower() not in ("undefined", "general", "未分组") else "其他频道")
+    return next((grp for rx, grp in _GROUP_RULES if rx.search(low)), ex if (ex and "://" not in ex and len(ex) <= 32 and ex.lower() not in ("undefined", "general", "未分组")) else "其他频道")
 @functools.lru_cache(maxsize=32768)
 def _classify_lang_pair(name: str, group: str) -> str:
     if _JA_RE.search(low := f"{name} {group}".lower()) or _KO_RE.search(low):
