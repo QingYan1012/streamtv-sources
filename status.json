@@ -1,92 +1,22 @@
 {
-  "updated_at": "2026-12-06T22:10:25.577129+00:00",
-  "active_upstreams": 246,
-  "total_upstreams": 255,
-  "raw_collected": 396230,
-  "total_scanned": 74959,
-  "healthy_streams": 29758,
-  "published_streams": 23260,
-  "high_bitrate_streams": 13024,
-  "cctv_high_bitrate_streams": 560,
-  "unique_channels": 17355,
+  "updated_at": "2026-12-07T06:31:27.341311+00:00",
+  "active_upstreams": 263,
+  "total_upstreams": 275,
+  "raw_collected": 434004,
+  "total_scanned": 78000,
+  "healthy_streams": 30667,
+  "published_streams": 24126,
+  "high_bitrate_streams": 15061,
+  "cctv_high_bitrate_streams": 597,
+  "unique_channels": 17019,
   "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/live.m3u",
-  "categories": {
-    "zh": {
-      "streams": 19094,
-      "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/zh.m3u"
-    },
-    "en": {
-      "streams": 1825,
-      "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/en.m3u"
-    },
-    "ja": {
-      "streams": 254,
-      "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/ja.m3u"
-    },
-    "ko": {
-      "streams": 106,
-      "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/ko.m3u"
-    },
-    "multi": {
-      "streams": 1981,
-      "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/multi.m3u"
-    },
-    "cn": {
-      "streams": 18715,
-      "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn.m3u"
-    },
-    "cn_ipv4": {
-      "streams": 18715,
-      "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_ipv4.m3u"
-    },
-    "cn_hq": {
-      "streams": 8978,
-      "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_hq.m3u"
-    },
-    "cn_cctv": {
-      "streams": 658,
-      "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_cctv.m3u"
-    },
-    "cn_local": {
-      "streams": 1462,
-      "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_local.m3u"
-    },
-    "cn_third": {
-      "streams": 16595,
-      "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_third.m3u"
-    }
-  },
-  "adult": {
-    "healthy_streams": 5847,
-    "published_streams": 5847,
-    "unique_channels": 5843,
-    "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/adult.m3u"
-  },
-  "discovery": {
-    "enabled": true,
-    "platforms": [
-      "github",
-      "gitlab",
-      "codeberg",
-      "gist",
-      "web_search",
-      "index_pages"
-    ],
-    "candidates_found": 275,
-    "newly_curated_upstreams": 33,
-    "auto_upstreams": 231,
-    "auto_index_pages": 0
-  },
-  "upstream_fail_streaks": {
-    "https://github.com/Esmequiinn/txt-list/releases/download/iptv/list.m3u": 1
-  },
   "epg": {
     "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz",
     "mirror_url": "https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/epg.xml.gz",
     "upstream_list_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg_upstream.txt",
-    "active_sources": 6,
-    "total_sources": 12,
-    "channels": 1049,
+    "active_sources": 39,
+    "total_sources": 42,
+    "channels": 1478,
     "programmes": 110000,
     "sources": [
       {
@@ -95,7 +25,7 @@
       },
       {
         "url": "https://epg.pw/xmltv/epg_US.xml.gz",
-        "programmes": 82061
+        "programmes": 81803
       },
       {
         "url": "https://epg.pw/xmltv/epg_HK.xml.gz",
@@ -111,9 +41,156 @@
       },
       {
         "url": "https://raw.githubusercontent.com/fanmingming/live/main/e.xml",
-        "programmes": 29633
+        "programmes": 31044
+      },
+      {
+        "url": "https://epg.112114.xyz/pp.xml.gz",
+        "programmes": 10268
+      },
+      {
+        "url": "http://epg.51zmt.top:8000/e.xml.gz",
+        "programmes": 7401
+      },
+      {
+        "url": "http://epg.51zmt.top:8000/e.xml",
+        "programmes": 7401
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Meroser/EPG-test/main/tvxml-Meroser.xml.gz",
+        "programmes": 71742
+      },
+      {
+        "url": "https://duckkota.github.io/iptv/epg/guide.xml.gz",
+        "programmes": 58034
+      },
+      {
+        "url": "https://iptv.yang-1989.xyz/epg.xml.gz",
+        "programmes": 55277
+      },
+      {
+        "url": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/epg/epg.xml",
+        "programmes": 52573
+      },
+      {
+        "url": "https://epg.kanya.io/us/guide.xml.gz",
+        "programmes": 52030
+      },
+      {
+        "url": "https://raw.githubusercontent.com/jamsluuuuu/iptv/main/epg.xml",
+        "programmes": 48948
+      },
+      {
+        "url": "https://dx-epg.pages.dev/epg.gz",
+        "programmes": 31503
+      },
+      {
+        "url": "https://live.fanmingming.com/e.xml",
+        "programmes": 31044
+      },
+      {
+        "url": "https://live.fanmingming.cn/e.xml",
+        "programmes": 31044
+      },
+      {
+        "url": "https://raw.githubusercontent.com/iptvjs/iptv/main/epg/fmml.xml",
+        "programmes": 31044
+      },
+      {
+        "url": "https://github.com/Hawaiine/Oasisic-IPTV/releases/download/epg-latest/guide.xml.gz",
+        "programmes": 28304
+      },
+      {
+        "url": "https://github.com/Hawaiine/Oasisic-IPTV/releases/download/epg-latest/guide.xml",
+        "programmes": 28304
+      },
+      {
+        "url": "https://epg.catvod.com/epg.xml",
+        "programmes": 18746
+      },
+      {
+        "url": "http://epg.51zmt.top:8000/e1.xml.gz",
+        "programmes": 17021
+      },
+      {
+        "url": "https://raw.githubusercontent.com/CCSH/IPTV/main/e.xml",
+        "programmes": 15550
       }
     ]
+  },
+  "categories": {
+    "zh": {
+      "streams": 19926,
+      "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/zh.m3u"
+    },
+    "en": {
+      "streams": 1836,
+      "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/en.m3u"
+    },
+    "ja": {
+      "streams": 256,
+      "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/ja.m3u"
+    },
+    "ko": {
+      "streams": 106,
+      "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/ko.m3u"
+    },
+    "multi": {
+      "streams": 2002,
+      "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/multi.m3u"
+    },
+    "cn": {
+      "streams": 19420,
+      "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn.m3u"
+    },
+    "cn_ipv4": {
+      "streams": 19420,
+      "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_ipv4.m3u"
+    },
+    "cn_hq": {
+      "streams": 10861,
+      "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_hq.m3u"
+    },
+    "cn_cctv": {
+      "streams": 675,
+      "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_cctv.m3u"
+    },
+    "cn_local": {
+      "streams": 1973,
+      "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_local.m3u"
+    },
+    "cn_third": {
+      "streams": 16772,
+      "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_third.m3u"
+    }
+  },
+  "adult": {
+    "healthy_streams": 5846,
+    "published_streams": 5846,
+    "unique_channels": 5826,
+    "subscription_url": "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/adult.m3u"
+  },
+  "discovery": {
+    "enabled": true,
+    "platforms": [
+      "github",
+      "gitlab",
+      "codeberg",
+      "gist",
+      "web_search",
+      "index_pages",
+      "epg_xmltv"
+    ],
+    "candidates_found": 254,
+    "newly_curated_upstreams": 21,
+    "auto_upstreams": 251,
+    "auto_index_pages": 0,
+    "auto_epg_sources": 42
+  },
+  "upstream_fail_streaks": {
+    "https://raw.githubusercontent.com/Juaito/Channels/main/TV_D.m3u": 1,
+    "https://raw.githubusercontent.com/atsushi444/iptv/main/tv.m3u": 1,
+    "https://raw.githubusercontent.com/jygldj/dxdszb/main/cctv.m3u": 1,
+    "https://dxdszb.pages.dev/cctv.m3u": 1
   },
   "epg_fail_streaks": {}
 }
