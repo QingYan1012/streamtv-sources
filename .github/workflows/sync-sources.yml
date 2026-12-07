@@ -67,6 +67,7 @@ jobs:
             --repo "${{ github.repository }}" \
             --branch "${{ github.ref_name }}" \
             --workers "${{ inputs.workers || '320' }}" \
+            --max-per-channel 20 \
             --max-auto-upstreams "${{ inputs.max_auto_upstreams || '240' }}" \
             --timeout 3.2 \
             ${DISC_FLAG}
