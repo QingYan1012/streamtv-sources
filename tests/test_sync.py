@@ -513,6 +513,38 @@ class SyncEngineTests(unittest.TestCase):
             _, auto_saved = sync.load_epg_sections(root / "epg_upstream.txt")
             self.assertIn("https://disc-epg.public-tv.org/all.xml.gz", auto_saved)
 
+    def test_11_shared_inflight_shield_prevents_cancelled_error_propagation(self) -> None:
+        async def _scenario() -> tuple[str, tuple[int, dict[str, str], bytes, str]]:
+            pool = sync.AsyncHttpPool()
+
+            async def _slow_fetch_raw(url: str, **_kw: object) -> tuple[int, dict[str, str], bytes, str]:
+                await asyncio.sleep(0.08)
+                return 206, {"content-type": "video/mp2t"}, b"ok-segment", url
+
+            async def _short_waiter() -> str:
+                try:
+                    async with asyncio.timeout(0.02):
+                        await pool.fetch("https://203.0.113.10/seg.ts", shared=True)
+                    return "unexpected"
+                except TimeoutError:
+                    return "timed_out"
+
+            async def _normal_waiter() -> tuple[int, dict[str, str], bytes, str]:
+                await asyncio.sleep(0.005)
+                async with asyncio.timeout(0.5):
+                    return await pool.fetch("https://203.0.113.10/seg.ts", shared=True)
+
+            try:
+                with unittest.mock.patch.object(pool, "_fetch_raw", side_effect=_slow_fetch_raw):
+                    return await asyncio.gather(_short_waiter(), _normal_waiter())
+            finally:
+                await pool.close()
+
+        short_res, normal_res = asyncio.run(_scenario())
+        self.assertEqual(short_res, "timed_out")
+        self.assertEqual(normal_res[0], 206)
+        self.assertEqual(normal_res[2], b"ok-segment")
+
 
 def _init_bench_worker() -> None:
     orig = sync.is_public_ip

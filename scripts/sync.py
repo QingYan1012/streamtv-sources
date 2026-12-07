@@ -449,6 +449,8 @@ class AsyncHttpPool:
         for q in self._idle.values():
             while q:
                 q.pop()[1].close()
+        for t in self._inflight.values():
+            t.cancel() if not t.done() else None
         self._idle.clear()
         self._inflight.clear()
         self._idle_n = 0
@@ -472,13 +474,10 @@ class AsyncHttpPool:
         if not shared:
             return await self._fetch_raw(url, timeout=timeout, max_bytes=max_bytes, use_range=use_range)
         self._inflight.clear() if len(self._inflight) > 16384 else None
-        if (ck := (url, max_bytes, use_range)) not in self._inflight:
-            self._inflight[ck] = asyncio.create_task(self._fetch_raw(url, timeout=timeout, max_bytes=max_bytes, use_range=use_range))
-        try:
-            return await self._inflight[ck]
-        except BaseException:
-            self._inflight.pop(ck, None)
-            raise
+        if (task := self._inflight.get(ck := (url, max_bytes, use_range))) is None:
+            task = self._inflight[ck] = asyncio.create_task(self._fetch_raw(url, timeout=timeout, max_bytes=max_bytes, use_range=use_range))
+            task.add_done_callback(lambda f, k=ck: (self._inflight.pop(k, None), f.exception()) if (not f.cancelled() and f.exception() is not None) else (self._inflight.pop(k, None) if f.cancelled() else None))
+        return await asyncio.shield(task)
     async def _req_once(self, key: tuple[str, str, int], netloc: str, req_b: bytes, *, timeout: float, max_bytes: int) -> tuple[int, dict[str, str], bytes]:
         for attempt in range(2):
             w, pooled = None, False
@@ -569,7 +568,7 @@ async def _probe_one_async(entry: ChannelEntry, pool: AsyncHttpPool, timeout: fl
                 break
         entry.resolved_url, entry.latency_ms = (normalize_stream_url(resolved_first or entry.url) or entry.url), int((time.monotonic() - started) * 1000)
         return entry, True
-    except Exception:  # noqa: BLE001
+    except (Exception, asyncio.CancelledError):  # noqa: BLE001
         return entry, False
 async def probe_streams_async(entries: list[ChannelEntry], *, timeout: float = 3.2, concurrency: int = 512, log_progress: bool = True, pool: AsyncHttpPool | None = None) -> list[ChannelEntry]:
     if not entries:
@@ -678,14 +677,14 @@ def _is_epg_candidate(path: str, size: int) -> bool:
 def _is_tvbox_cfg(path: str, size: int) -> bool:
     return 120 <= size <= 524288 and path.lower().rsplit("/", 1)[-1] in ("tvbox.json", "api.json", "live.json", "config.json", "box.json")
 def extract_playlist_links(text: str, base_url: str) -> list[str]:
-    direct = [m.strip().rstrip(".,;]") for m in re.findall(r'https?://[^\s"\'<>()]+(?:\.(?:m3u8?|txt)(?:\?[^\s"\'<>()]*)?|/raw/[^\s"\'<>()]+)', text, flags=re.I)]
+    direct = [m.strip().rstrip(".,;]") for m in re.findall(r'https?://[^\s"\'<>()\[\]`]+(?:\.(?:m3u8?|txt)(?:\?[^\s"\'<>()\[\]`]*)?|/raw/[^\s"\'<>()\[\]`]+)', text, flags=re.I)]
     rel = [u for r in re.findall(r'href=["\']([^"\']+\.(?:m3u8?|txt)(?:\?[^"\']*)?)["\']', text, flags=re.I) if not r.startswith(("http://", "https://")) and (u := _safe_urljoin(base_url, r))]
     tvbox = [u for blk in re.findall(r'"lives"\s*:\s*\[(.*?)\]', text, flags=re.S) for u in re.findall(r'"url"\s*:\s*"(https?://[^"\s]+)"', blk) if not u.lower().split("?", 1)[0].endswith((".jar", ".apk", ".zip", ".png", ".jpg", ".json"))] if '"lives"' in text else []
     return list(dict.fromkeys([*direct, *rel, *tvbox]))
 def extract_epg_links(text: str, base_url: str = "") -> list[str]:
     tvg = [u.strip() for raw in re.findall(r'(?:x-tvg-url|url-tvg)\s*=\s*["\']([^"\']+)["\']', text[:8192], flags=re.I) for u in raw.split(",") if u.strip().startswith(("http://", "https://"))]
     tvbox = [u.strip() for u in re.findall(r'"epg"\s*:\s*"(https?://[^"\s{]+)"', text, flags=re.I) if "{" not in u and not u.endswith("=")]
-    direct = [m.strip().rstrip(".,;]") for m in re.findall(r'https?://[^\s"\'<>()]+\.xml(?:\.gz)?(?:\?[^\s"\'<>()]*)?', text, flags=re.I) if any(k in m.lower() for k in ("epg", "xmltv", "/e.xml", "pp.xml", "all.xml", "tv.xml", "guide")) and not any(b in m.lower() for b in ("sitemap", "rss", "atom", "pom.xml"))]
+    direct = [m.strip().rstrip(".,;]") for m in re.findall(r'https?://[^\s"\'<>()\[\]`]+\.xml(?:\.gz)?(?:\?[^\s"\'<>()\[\]`]*)?', text, flags=re.I) if any(k in m.lower() for k in ("epg", "xmltv", "/e.xml", "pp.xml", "all.xml", "tv.xml", "guide")) and not any(b in m.lower() for b in ("sitemap", "rss", "atom", "pom.xml"))]
     rel = [u for r in (re.findall(r'href=["\']([^"\']+\.xml(?:\.gz)?(?:\?[^"\']*)?)["\']', text, flags=re.I) if base_url else ()) if not r.startswith(("http://", "https://")) and any(k in r.lower() for k in ("epg", "xmltv", "e.xml", "pp.xml", "all.xml", "guide")) and (u := _safe_urljoin(base_url, r))]
     return list(dict.fromkeys([*tvg, *tvbox, *direct, *rel]))
 def _extract_github_repos(text: str) -> list[str]:
