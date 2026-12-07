@@ -7,6 +7,7 @@ on:
       - 'scripts/sync.py'
       - 'seed.m3u'
       - 'upstream.txt'
+      - 'epg_upstream.txt'
       - 'index_pages.txt'
       - '.github/workflows/sync-sources.yml'
   schedule:
@@ -76,14 +77,14 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add upstream.txt index_pages.txt live.m3u live.txt adult.m3u adult.txt status.json playlists/ README.md README.en.md README.ja.md README.ko.md
+          git add upstream.txt epg_upstream.txt epg.xml.gz index_pages.txt live.m3u live.txt adult.m3u adult.txt status.json playlists/ README.md README.en.md README.ja.md README.ko.md
           if git diff --cached --quiet; then
             echo "No source changes."
           else
-            git commit -m "chore(sync): auto-discover public repos/sources, verify playlists & update README"
+            git commit -m "chore(sync): auto-discover public repos/sources/epg, verify playlists & update README"
             git pull --rebase origin "${{ github.ref_name }}"
             git push origin "HEAD:${{ github.ref_name }}"
-            for f in live.m3u live.txt adult.m3u adult.txt status.json upstream.txt index_pages.txt; do
+            for f in live.m3u live.txt adult.m3u adult.txt epg.xml.gz epg_upstream.txt status.json upstream.txt index_pages.txt; do
               curl -fsS "https://purge.jsdelivr.net/gh/${{ github.repository }}@${{ github.ref_name }}/${f}" || true
             done
             for k in cn cn_hq cn_ipv4 cn_cctv cn_local cn_third zh en ja ko multi; do

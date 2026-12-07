@@ -469,6 +469,50 @@ class SyncEngineTests(unittest.TestCase):
             self.assertEqual(m_idx, ["https://manual.public-tv.org/"])
             self.assertEqual(a_idx, ["https://auto.public-tv.org/list"])
 
+    def test_10_epg_global_discovery_merge_and_xmltv_gz_packaging(self) -> None:
+        sample_m3u_and_tvbox = '''#EXTM3U x-tvg-url="https://epg-a.public-tv.org/e.xml.gz, https://github.com/u/epgrepo/blob/main/guide.xml"
+        {"epg":"https://tvbox.public-tv.org/epg.xml.gz","epg_tpl":"https://bad.org/?ch={name}"}
+        <a href="xmltv/all.xml.gz">Guide</a>
+        '''
+        epg_links = sync.extract_epg_links(sample_m3u_and_tvbox, "https://dir.public-tv.org/index.html")
+        deduped = sync.dedupe_epg_urls(epg_links, own_repo="QingYan1012/streamtv-sources")
+        self.assertIn("https://epg-a.public-tv.org/e.xml.gz", deduped)
+        self.assertIn("https://raw.githubusercontent.com/u/epgrepo/main/guide.xml", deduped)
+        self.assertIn("https://tvbox.public-tv.org/epg.xml.gz", deduped)
+        self.assertIn("https://dir.public-tv.org/xmltv/all.xml.gz", deduped)
+
+        xml_feed_1 = (
+            '<?xml version="1.0" encoding="UTF-8"?><tv>'
+            '<channel id="CCTV1"><display-name>CCTV-1</display-name></channel>'
+            + "".join(
+                f'<programme start="20261206{h:02d}0000 +0800" stop="20261206{h:02d}5900 +0800" channel="CCTV1"><title>Prog {h}</title></programme>'
+                for h in range(12)
+            )
+            + "</tv>"
+        )
+        with tempfile.TemporaryDirectory() as td:
+            root = pathlib.Path(td)
+            sync.save_epg_sections(root / "epg_upstream.txt", ["https://manual-epg.public-tv.org/e.xml"], [])
+            with unittest.mock.patch.object(sync, "_safe_fetch", side_effect=lambda u, **_kw: xml_feed_1 if "public-tv.org" in u else ""):
+                hdr_epg, meta, streaks = sync.sync_epg_bundle(
+                    root,
+                    repo="QingYan1012/streamtv-sources",
+                    branch="main",
+                    discovered_epg=["https://disc-epg.public-tv.org/all.xml.gz"],
+                    channels=[sync.ChannelEntry("CCTV-1", "https://ok.public-tv.org/1.m3u8", "央视频道", tvg_id="CCTV1")],
+                    prev_streaks={},
+                )
+            self.assertEqual(streaks, {})
+            self.assertTrue((root / "epg.xml.gz").exists())
+            decompressed = zlib.decompress((root / "epg.xml.gz").read_bytes(), 31).decode("utf-8")
+            self.assertIn('<channel id="CCTV1">', decompressed)
+            self.assertIn("<title>Prog 0</title>", decompressed)
+            self.assertEqual(meta["active_sources"], 2)
+            self.assertEqual(meta["programmes"], 12)
+            self.assertIn("https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz", hdr_epg)
+            _, auto_saved = sync.load_epg_sections(root / "epg_upstream.txt")
+            self.assertIn("https://disc-epg.public-tv.org/all.xml.gz", auto_saved)
+
 
 def _init_bench_worker() -> None:
     orig = sync.is_public_ip

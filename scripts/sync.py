@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""High-throughput async IPTV aggregator, 2-hop segment prober, deduplicator & packager."""
+"""High-throughput async IPTV & EPG XMLTV aggregator, 2-hop segment prober, deduplicator & packager."""
 
 from __future__ import annotations
 
@@ -14,16 +14,15 @@ try:
 except Exception:  # noqa: BLE001
     pass
 USER_AGENT, TS_PACKET_SIZE, TS_SYNC_BYTE, TS_NULL_PID = "StreamTV-Aggregator/2.0", 188, 0x47, 0x1FFF
-DEFAULT_EPG_URL = "https://epg.51zmt.top:8000/e.xml,https://epg.112114.xyz/pp.xml.gz"
-DISCOVERY_MARKER, INDEX_DISCOVERY_MARKER = "# --- Auto-discovered GitHub IPTV sources ---", "# --- Auto-discovered public index pages ---"
+DEFAULT_EPG_URL = "https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
+DISCOVERY_MARKER, INDEX_DISCOVERY_MARKER, EPG_DISCOVERY_MARKER = "# --- Auto-discovered GitHub IPTV sources ---", "# --- Auto-discovered public index pages ---", "# --- Auto-discovered public EPG XMLTV sources ---"
 _UNIFIED_LOGO_BASE, _UNIFIED_LOGO_INDEX = "https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv", {}
 GROUP_ORDER = {"央视频道": 0, "卫视频道": 1, "4K/超高清": 2, "影视剧场": 3, "体育赛事": 4, "少儿动画": 5, "新闻财经": 6, "音乐综艺": 7, "港澳台频道": 8, "地方频道": 9, "国际频道": 10, "其他频道": 11}
-CURATED_GITHUB_REPOS = ("best-fan/iptv-sources", "zilong7728/Collect-IPTV", "Hawaiine/Oasisic-IPTV", "yifoo/autoiptv", "yuanzl77/IPTV", "suxuang/myIPTV", "vbskycn/iptv", "fanmingming/live", "Guovin/iptv-api", "joevess/IPTV", "ssili126/tv", "YanG-1989/m3u", "BurningC4/Chinese-IPTV", "YueChan/Live", "Meroser/IPTV", "Kimentanm/aptv", "CCSH/IPTV", "lqtv/lqtv.github.io", "akiralereal/iptv", "2010dainifei/IPTV", "walke2019/MYIPTV", "lzp1314/hd-iptv", "zwc456baby/iptv_alive", "suijiafeng/iptv-aggregator", "peterHchina/iptv", "nut7nan/my-tv-sources", "Alan08Xb/IPTV-sources", "luanmuc/tv-live", "iptv-org/iptv", "Free-TV/IPTV")
-DISCOVERY_QUERIES = ("iptv 直播源 in:name,description,readme", "iptv m3u in:name,description,readme", "iptv m3u cn in:name,description", "cctv 4k iptv m3u in:name,description,readme", "iptv-api in:name,description", "iptv ipv4 ipv6 m3u txt in:name,description", "tvbox live m3u in:name,description,readme", "影视仓 直播源 in:name,description,readme", "m3u8 live tv streams in:name,description", "free tv iptv m3u in:name,description", "japan korea iptv m3u in:name,description,readme", "jp iptv m3u8 in:name,description,readme", "kr iptv m3u8 in:name,description,readme", "iptv-org in:name,description")
-WEB_SEARCH_QUERIES = ("iptv m3u8 直播源", "EXTM3U CCTV m3u", "iptv playlist m3u github gitlab", "tvbox live.txt 直播源", "free iptv m3u8 streams", "日本 テレビ m3u8 iptv", "한국 TV m3u8 iptv")
-FORGE_SEARCH_TERMS, GITHUB_TOPICS = ("iptv", "m3u", "m3u8", "tvbox"), ("iptv", "m3u", "m3u8", "iptv-channels", "iptv-playlist", "iptv-m3u", "live-tv", "tvbox")
+CURATED_GITHUB_REPOS = ("best-fan/iptv-sources", "zilong7728/Collect-IPTV", "Hawaiine/Oasisic-IPTV", "yifoo/autoiptv", "yuanzl77/IPTV", "suxuang/myIPTV", "vbskycn/iptv", "fanmingming/live", "Guovin/iptv-api", "joevess/IPTV", "ssili126/tv", "YanG-1989/m3u", "BurningC4/Chinese-IPTV", "YueChan/Live", "Meroser/IPTV", "Kimentanm/aptv", "CCSH/IPTV", "lqtv/lqtv.github.io", "akiralereal/iptv", "2010dainifei/IPTV", "walke2019/MYIPTV", "lzp1314/hd-iptv", "zwc456baby/iptv_alive", "suijiafeng/iptv-aggregator", "peterHchina/iptv", "nut7nan/my-tv-sources", "Alan08Xb/IPTV-sources", "luanmuc/tv-live", "iptv-org/iptv", "Free-TV/IPTV", "iptv-org/epg", "erwcc/epg")
+DISCOVERY_QUERIES = ("iptv 直播源 in:name,description,readme", "iptv m3u in:name,description,readme", "iptv m3u cn in:name,description", "cctv 4k iptv m3u in:name,description,readme", "iptv-api in:name,description", "iptv ipv4 ipv6 m3u txt in:name,description", "tvbox live m3u in:name,description,readme", "影视仓 直播源 in:name,description,readme", "m3u8 live tv streams in:name,description", "free tv iptv m3u in:name,description", "japan korea iptv m3u in:name,description,readme", "jp iptv m3u8 in:name,description,readme", "kr iptv m3u8 in:name,description,readme", "iptv-org in:name,description", "epg xmltv in:name,description,readme", "epg 节目单 xml in:name,description,readme")
+WEB_SEARCH_QUERIES = ("iptv m3u8 直播源", "EXTM3U CCTV m3u", "iptv playlist m3u github gitlab", "tvbox live.txt 直播源", "free iptv m3u8 streams", "日本 テレビ m3u8 iptv", "한국 TV m3u8 iptv", "xmltv epg.xml.gz 节目单", "x-tvg-url epg xml iptv")
+FORGE_SEARCH_TERMS, GITHUB_TOPICS = ("iptv", "m3u", "m3u8", "tvbox", "xmltv", "epg"), ("iptv", "m3u", "m3u8", "iptv-channels", "iptv-playlist", "iptv-m3u", "live-tv", "tvbox", "xmltv", "epg")
 ChannelEntry = make_dataclass("ChannelEntry", ["name", "url", "group", ("tvg_id", str, ""), ("tvg_name", str, ""), ("tvg_logo", str, ""), ("latency_ms", int | None, None), ("is_adult", bool, False), ("source_url", str, ""), ("source_urls", set[str] | None, None), ("resolved_url", str, ""), ("bitrate_kbps", int, 0), ("height", int, 0), ("fps", int, 0), ("resolution", str, "")], slots=True)
-
 _CTRL_RE, _MULTI_SLASH_RE, _EXTINF_NORM_RE = re.compile(r"[\x00-\x20\x7f]"), re.compile(r"/{2,}"), re.compile(r"(?i)#extinf:?")
 _CCTV_LOGO_RE = re.compile(r"^cctv(\d+\+?)(?:综合|财经|综艺|中文国际|体育赛事|体育|电影|国防军事|军事农业|电视剧|纪录|科教|戏曲|社会与法|新闻|少儿|音乐|奥林匹克|农业农村)?(?:频道|台)?$")
 _CCTV_ULTRA_RE = re.compile(r"^cctv[\s\-_]*(4k|8k)(?:\b|[\s\-_(（\[ultra超高清hd]*$)", re.I)
@@ -46,12 +45,14 @@ _GBK_CODES, _GBK_LETTERS = (0xB0A1, 0xB0C5, 0xB2C1, 0xB4EE, 0xB6EA, 0xB7A2, 0xB8
 _CGNAT_NET, _BENCH_NET = ipaddress.ip_network("100.64.0.0/10"), ipaddress.ip_network("198.18.0.0/15")
 _STREAM_BW_RE, _STREAM_RES_RE = re.compile(r"(?:AVERAGE-BANDWIDTH|BANDWIDTH)=(\d+)", re.I), re.compile(r"RESOLUTION=(\d+)x(\d+)", re.I)
 _STREAM_FPS_RE, _EXTINF_DUR_RE, _STATS_BLOCK_RE = re.compile(r"FRAME-RATE=([\d.]+)", re.I), re.compile(r"#EXTINF:\s*([\d.]+)", re.I), re.compile(r"<!-- STATS_START -->.*?<!-- STATS_END -->", re.DOTALL)
+_EPG_CH_RE, _EPG_DISP_RE, _EPG_PROG_RE, _EPG_ATTR_RE = re.compile(r'<channel\s+[^>]*?id=["\']([^"\']+)["\'][^>]*>.*?</channel>', re.S), re.compile(r"<display-name[^>]*>(.*?)</display-name>", re.S), re.compile(r"<programme\s+([^>]+)>.*?</programme>", re.S), re.compile(r'(\b(?:channel|start|stop))\s*=\s*["\']([^"\']+)["\']')
 
-
-def atomic_write_text(path: Path, content: str) -> None:
+def atomic_write_bytes(path: Path, data: bytes) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    (tmp := path.with_name(f".{path.name}.{os.getpid()}.tmp")).write_text(content, encoding="utf-8")
+    (tmp := path.with_name(f".{path.name}.{os.getpid()}.tmp")).write_bytes(data)
     os.replace(tmp, path)
+def atomic_write_text(path: Path, content: str) -> None:
+    atomic_write_bytes(path, content.encode("utf-8"))
 @functools.lru_cache(maxsize=16384)
 def is_public_ip(ip_str: str) -> bool:
     try:
@@ -65,19 +66,15 @@ def infer_hint_quality(name: str, raw_url: str) -> tuple[int, int, int, str]:
     tl_low, url_low = f"{name} {raw_url.split('$', 1)[1] if '$' in raw_url else ''}".lower(), raw_url.lower()
     hay_low, fps = f"{tl_low} {url_low}", (int(m_fps.group(1)) if (m_fps := _FPS_RE.search(f"{tl_low} {url_low}")) else 0)
     height, res, kbps = next(((h, r, kb) for nr, ur, h, r, kb in _QUALITY_HINTS if nr.search(tl_low) or (ur and ur.search(url_low))), (0, "", 0))
-    if (m_m := _BITRATE_MBPS_RE.search(tl_low)) and 1000 <= (pk := int(float(m_m.group(1)) * 1000)) <= 100000:
-        kbps = max(kbps, pk)
-    elif m_k := _BITRATE_KBPS_RE.search(hay_low):
-        kbps = max(kbps, int(m_k.group(1)))
+    m_m = _BITRATE_MBPS_RE.search(tl_low)
+    kbps = max(kbps, pk) if (m_m and 1000 <= (pk := int(float(m_m.group(1)) * 1000)) <= 100000) else (max(kbps, int(m_k.group(1))) if (m_k := _BITRATE_KBPS_RE.search(hay_low)) else kbps)
     kbps = max(kbps, 6000) if fps >= 50 else kbps
     return (kbps, 1080, fps, res or "1920x1080") if (kbps >= 3500 and height < 1080) else (kbps, height, fps, res)
 def is_high_bitrate_entry(entry: ChannelEntry) -> bool:
     return entry.bitrate_kbps >= 2500 or entry.height >= 1080 or entry.fps >= 50
-
 @functools.lru_cache(maxsize=65536)
 def normalize_stream_url(raw_url: str) -> str:
-    u = bp.strip() if ("$" in (u := raw_url.strip()) and (bp := u.split("$", 1)[0]).startswith(("http://", "https://", "HTTP://", "HTTPS://"))) else u
-    u = u.split("#", 1)[0] if "#" in u else u
+    u = (bp.strip() if ("$" in (u0 := raw_url.strip()) and (bp := u0.split("$", 1)[0]).startswith(("http://", "https://", "HTTP://", "HTTPS://"))) else u0).split("#", 1)[0]
     if _CTRL_RE.search(u):
         return ""
     try:
@@ -93,9 +90,7 @@ def _safe_iri_to_uri(url: str) -> str:
     if not url or "," in url or "|" in url or not (norm := normalize_stream_url(url)):
         return ""
     sp = urllib.parse.urlsplit(norm)
-    if (host := sp.hostname or "") in ("example.com", "www.example.com") or any(ord(c) > 127 for c in host):
-        return ""
-    return urllib.parse.urlunsplit((sp.scheme, sp.netloc, urllib.parse.quote(urllib.parse.unquote(sp.path), safe="/:@&+$,;-_.!~*'()"), urllib.parse.quote(urllib.parse.unquote(sp.query), safe="=:&?/+$,;-_.!~*'()"), ""))
+    return "" if ((host := sp.hostname or "") in ("example.com", "www.example.com") or any(ord(c) > 127 for c in host)) else urllib.parse.urlunsplit((sp.scheme, sp.netloc, urllib.parse.quote(urllib.parse.unquote(sp.path), safe="/:@&+$,;-_.!~*'()"), urllib.parse.quote(urllib.parse.unquote(sp.query), safe="=:&?/+$,;-_.!~*'()"), ""))
 def _resolved_dedup_key(url: str) -> str:
     if "?" not in (norm := normalize_stream_url(url) or url):
         return norm
@@ -111,10 +106,7 @@ def is_invalid_or_private_stream(url: str) -> bool:
     except ValueError:
         return False
 def canonicalize_upstream_url(url: str) -> str:
-    u = url.strip()
-    for pfx in ("https://gh-proxy.com/", "https://gh-proxy.org/", "https://gh.bravetimes.cn/", "https://mirror.ghproxy.com/", "https://ghproxy.net/", "https://ghproxy.com/"):
-        if u.startswith(pfx):
-            u = tail if (tail := u[len(pfx):]).startswith("http") else f"https://{tail.lstrip('/')}"
+    u = next(((tail if (tail := u0[len(p):]).startswith("http") else f"https://{tail.lstrip('/')}") for p in ("https://gh-proxy.com/", "https://gh-proxy.org/", "https://gh.bravetimes.cn/", "https://mirror.ghproxy.com/", "https://ghproxy.net/", "https://ghproxy.com/") if (u0 := url.strip()).startswith(p)), url.strip())
     for rx, rep in ((r"^https?://raw\.githubusercontent\.com/([^/]+)/([^/]+)/refs/heads/([^/]+)/(.+)$", r"https://raw.githubusercontent.com/\1/\2/\3/\4"), (r"^https?://github\.com/([^/]+)/([^/]+)/(?:blob|raw)/(?:refs/heads/)?([^/]+)/(.+)$", r"https://raw.githubusercontent.com/\1/\2/\3/\4"), (r"^https?://gitlab\.com/(.+?)/-/blob/([^/]+)/(.+)$", r"https://gitlab.com/\1/-/raw/\2/\3"), (r"^https?://codeberg\.org/([^/]+/[^/]+)/src/branch/([^/]+)/(.+)$", r"https://codeberg.org/\1/raw/branch/\2/\3")):
         u = re.sub(rx, rep, u)
     return f"https://raw.githubusercontent.com/{jsd[1]}/{jsd[2]}/{jsd[3]}/{jsd[4]}" if (jsd := re.match(r"^https?://(?:gcore|fastly|cdn)\.jsdelivr\.net/gh/([^/]+)/([^@]+)@([^/]+)/(.+)$", u)) else u
@@ -122,17 +114,18 @@ def dedupe_upstream_urls(urls: list[str]) -> list[str]:
     canon = list(dict.fromkeys(s for u in urls if u.strip() and (s := _safe_iri_to_uri(canonicalize_upstream_url(u)))))
     m3u_stems = {u.rsplit(".", 1)[0].lower() for u in canon if u.lower().endswith((".m3u", ".m3u8"))}
     return [u for u in canon if "/radio/" not in (low := u.lower()) and "radio" not in (fn := low.rsplit("/", 1)[-1]) and fn not in ("fm.m3u", "fm.txt") and not (low.endswith(".txt") and u.rsplit(".", 1)[0].lower() in m3u_stems)]
-
+def dedupe_epg_urls(urls: list[str], *, own_repo: str = "") -> list[str]:
+    own_low = own_repo.lower()
+    canon = [s for u in urls for p in u.split(",") if p.strip() and (s := _safe_iri_to_uri(canonicalize_upstream_url(p))) and not is_invalid_or_private_stream(s) and (not own_low or own_low not in s.lower())]
+    return [u for u in dict.fromkeys(canon) if not u.lower().split("?", 1)[0].endswith((".m3u", ".m3u8", ".txt", ".jar", ".apk", ".zip", ".png", ".jpg", ".json", ".html"))]
 @functools.lru_cache(maxsize=65536)
 def _hanzi_initial(ch: str) -> str:
     if "a" <= ch <= "z" or "A" <= ch <= "Z":
         return ch.lower()
-    if "\u4e00" <= ch <= "\u9fff":
-        try:
-            return _GBK_LETTERS[bisect.bisect_right(_GBK_CODES, code) - 1] if len(b := ch.encode("gbk")) == 2 and 0xB0A1 <= (code := b[0] * 256 + b[1]) <= 0xD7F9 else ch
-        except UnicodeEncodeError:
-            return ch
-    return ""
+    try:
+        return (_GBK_LETTERS[bisect.bisect_right(_GBK_CODES, code) - 1] if len(b := ch.encode("gbk")) == 2 and 0xB0A1 <= (code := b[0] * 256 + b[1]) <= 0xD7F9 else ch) if "\u4e00" <= ch <= "\u9fff" else ""
+    except UnicodeEncodeError:
+        return ch
 @functools.lru_cache(maxsize=32768)
 def natural_pinyin_sort_key(name: str) -> tuple:
     cleaned = _BRACKET_ANY_RE.sub(" ", _TAG_STRIP_RE.sub(" ", name)).strip()
@@ -184,9 +177,7 @@ def unified_logo_for(name: str) -> str:
         return ""
     if (norm := normalize_name(name)) in _UNIFIED_LOGO_INDEX:
         return _UNIFIED_LOGO_INDEX[norm]
-    if norm in ("cctv4k", "cctv8k"):
-        return f"{_UNIFIED_LOGO_BASE}/{norm.upper()}.png"
-    return f"{_UNIFIED_LOGO_BASE}/CCTV{m.group(1)}.png" if (m := _CCTV_LOGO_RE.match(norm)) else (f"{_UNIFIED_LOGO_BASE}/CGTN.png" if norm.startswith("cgtn") else (f"{_UNIFIED_LOGO_BASE}/{urllib.parse.quote(norm)}.png" if ("卫视" in norm and len(norm) <= 8) else ""))
+    return f"{_UNIFIED_LOGO_BASE}/{norm.upper()}.png" if norm in ("cctv4k", "cctv8k") else (f"{_UNIFIED_LOGO_BASE}/CCTV{m.group(1)}.png" if (m := _CCTV_LOGO_RE.match(norm)) else (f"{_UNIFIED_LOGO_BASE}/CGTN.png" if norm.startswith("cgtn") else (f"{_UNIFIED_LOGO_BASE}/{urllib.parse.quote(norm)}.png" if ("卫视" in norm and len(norm) <= 8) else "")))
 def _quality_tier(e: ChannelEntry) -> int:
     return 0 if (e.height >= 2160 or e.bitrate_kbps >= 12000) else (1 if (e.bitrate_kbps >= 5000 or (e.height >= 1080 and e.fps >= 50)) else (2 if (e.bitrate_kbps >= 2500 or e.height >= 1080) else (3 if (e.bitrate_kbps >= 1200 or e.height >= 720) else 4)))
 @functools.lru_cache(maxsize=65536)
@@ -213,43 +204,34 @@ def _package_subset(entries: list[ChannelEntry], *, max_per_channel: int, group_
             r.name, r.tvg_name = clean_channel_name(r.name), clean_channel_name(r.tvg_name or r.name)
         head = picked[0]
         buckets.append(((group_order.get(head.group, 99), head.group, int("伴音" in head.name or "半音" in head.name or "支持" in head.name), natural_pinyin_sort_key(normalize_name(head.name))), picked))
-    buckets.sort(key=lambda item: item[0])
-    return [r for _, picked in buckets for r in picked], len(grouped)
-
-def render_m3u(entries: list[ChannelEntry], sub_url: str) -> str:
-    lines = [f'#EXTM3U x-tvg-url="{DEFAULT_EPG_URL}" url-tvg="{DEFAULT_EPG_URL}"', f'#EXT-X-SUB-URL="{sub_url}"']
-    for e in entries:
-        attrs = " ".join([x for x in (f'tvg-id="{e.tvg_id}"' if e.tvg_id else "", f'tvg-name="{e.tvg_name}"' if e.tvg_name else "", f'tvg-logo="{e.tvg_logo}"' if e.tvg_logo else "", f'x-bitrate="{e.bitrate_kbps}kbps"' if e.bitrate_kbps > 0 else "", f'x-resolution="{e.resolution}"' if e.resolution else "", f'group-title="{e.group}"') if x])
-        lines.append(f"#EXTINF:-1 {attrs},{e.name}\n{e.url}")
-    return "\n".join(lines) + "\n"
+    return [r for _, picked in sorted(buckets, key=lambda item: item[0]) for r in picked], len(grouped)
+def render_m3u(entries: list[ChannelEntry], sub_url: str, epg_url: str = DEFAULT_EPG_URL) -> str:
+    hdr = f'#EXTM3U x-tvg-url="{epg_url}" url-tvg="{epg_url}"\n#EXT-X-SUB-URL="{sub_url}"'
+    body = [f"#EXTINF:-1 {' '.join(x for x in (f'tvg-id=\"{e.tvg_id}\"' if e.tvg_id else '', f'tvg-name=\"{e.tvg_name}\"' if e.tvg_name else '', f'tvg-logo=\"{e.tvg_logo}\"' if e.tvg_logo else '', f'x-bitrate=\"{e.bitrate_kbps}kbps\"' if e.bitrate_kbps > 0 else '', f'x-resolution=\"{e.resolution}\"' if e.resolution else '', f'group-title=\"{e.group}\"') if x)},{e.name}\n{e.url}" for e in entries]
+    return "\n".join([hdr, *body]) + "\n"
 def render_txt(entries: list[ChannelEntry]) -> str:
     lines, cur_grp = [], None
     for e in entries:
-        if e.group != cur_grp:
-            lines.extend((*(("",) if lines else ()), f"{e.group},#genre#"))
-            cur_grp = e.group
-        lines.append(f"{e.name},{e.url}")
+        lines.extend((*(("",) if lines else ()), f"{e.group},#genre#")) if e.group != cur_grp else None
+        cur_grp, _ = e.group, lines.append(f"{e.name},{e.url}")
     return "\n".join(lines) + "\n"
-def write_categorized_playlists(root: Path, entries: list[ChannelEntry], *, repo: str, branch: str) -> dict[str, dict[str, object]]:
+def write_categorized_playlists(root: Path, entries: list[ChannelEntry], *, repo: str, branch: str, epg_url: str = DEFAULT_EPG_URL) -> dict[str, dict[str, object]]:
     (out_dir := root / "playlists").mkdir(parents=True, exist_ok=True)
     buckets: dict[str, list[ChannelEntry]] = {k: [] for k in ("zh", "en", "ja", "ko", "multi", "cn", "cn_ipv4", "cn_hq", "cn_cctv", "cn_local", "cn_third")}
     for e in entries:
         buckets[lang := classify_language(e)].append(e)
         if lang == "zh" and not any(bh in e.url.lower() for bh in ("youtube.com", "youtu.be", "twitch.tv", "pluto.tv", "samsungtvplus")):
             buckets["cn"].append(e)
-            if "://[" not in e.url:
-                buckets["cn_ipv4"].append(e)
-            if is_high_bitrate_entry(e):
-                buckets["cn_hq"].append(e)
+            buckets["cn_ipv4"].extend((e,) if "://[" not in e.url else ())
+            buckets["cn_hq"].extend((e,) if is_high_bitrate_entry(e) else ())
             buckets[f"cn_{classify_cn_bucket(e)}"].append(e)
     stats: dict[str, dict[str, object]] = {}
     for k, subset in buckets.items():
         m3u_url = f"https://gcore.jsdelivr.net/gh/{repo}@{branch}/playlists/{k}.m3u"
-        atomic_write_text(out_dir / f"{k}.m3u", render_m3u(subset, sub_url=m3u_url))
+        atomic_write_text(out_dir / f"{k}.m3u", render_m3u(subset, sub_url=m3u_url, epg_url=epg_url))
         atomic_write_text(out_dir / f"{k}.txt", render_txt(subset))
         stats[k] = {"streams": len(subset), "subscription_url": m3u_url}
     return stats
-
 def _fast_attr(meta: str, low_meta: str, key_eq: str) -> str:
     return meta[start:end].strip() if (idx := low_meta.find(key_eq)) >= 0 and (end := meta.find('"', start := idx + len(key_eq))) >= start else ""
 @functools.lru_cache(maxsize=65536)
@@ -261,10 +243,8 @@ def _parse_m3u_pair(inf_body: str, extgrp: str, url_line: str) -> tuple[str, str
     grp, (kbps, h, fps, res) = infer_group(name, (_fast_attr(meta, low_m, 'group-title="') if low_m else "") or extgrp), infer_hint_quality(name, url_line)
     if not low_m:
         return (name, norm_u, grp, "", name, "", kbps, h, fps, res)
-    if (x_br := _fast_attr(meta, low_m, 'x-bitrate="')).lower().endswith("kbps") and x_br[:-4].isdigit():
-        kbps = max(kbps, int(x_br[:-4]))
-    if "x" in (x_res := _fast_attr(meta, low_m, 'x-resolution="')):
-        res, h = x_res, (max(h, int(hp)) if (hp := x_res.lower().split("x", 1)[1]).isdigit() else h)
+    kbps = max(kbps, int(x_br[:-4])) if ((x_br := _fast_attr(meta, low_m, 'x-bitrate="')).lower().endswith("kbps") and x_br[:-4].isdigit()) else kbps
+    res, h = (x_res, max(h, int(hp)) if (hp := x_res.lower().split("x", 1)[1]).isdigit() else h) if "x" in (x_res := _fast_attr(meta, low_m, 'x-resolution="')) else (res, h)
     return (name, norm_u, grp, _fast_attr(meta, low_m, 'tvg-id="'), _fast_attr(meta, low_m, 'tvg-name="') or name, _fast_attr(meta, low_m, 'tvg-logo="'), kbps, h, fps, res)
 def _extract_m3u_rest(rest: str, extgrp: str) -> tuple[str, str]:
     if "#" not in rest and "\n" not in (u_fast := rest.strip()):
@@ -294,8 +274,7 @@ def parse_playlist(text: str) -> list[ChannelEntry]:
             if right == "#genre#":
                 cur_grp = left or "其他频道"
             elif right.startswith(("http://", "https://", "HTTP://", "HTTPS://")):
-                grp = infer_group(left, cur_grp)
-                entries.extend(ChannelEntry(left, u, grp, "", left, "", None, False, "", None, "", *infer_hint_quality(left, c)) for c in right.split("#") if (u := normalize_stream_url(c)))
+                entries.extend(ChannelEntry(left, u, infer_group(left, cur_grp), "", left, "", None, False, "", None, "", *infer_hint_quality(left, c)) for c in right.split("#") if (u := normalize_stream_url(c)))
     return entries
 def _merge_entry(by_url: dict[str, ChannelEntry], e: ChannelEntry) -> ChannelEntry | None:
     if is_invalid_or_private_stream(e.url) or is_ad_entry(e):
@@ -329,7 +308,6 @@ def ingest_playlist(text: str, by_url: dict[str, ChannelEntry], *, source_url: s
         e.source_url, e.is_adult = source_url, (e.is_adult or is_adult)
         _merge_entry(by_url, e)
     return len(parsed)
-
 def has_non_null_ts_packet(data: bytes) -> bool:
     if (n := len(data)) < TS_PACKET_SIZE * 2 or (start := next((i for i in range(min(n - TS_PACKET_SIZE, TS_PACKET_SIZE * 3)) if data[i] == TS_SYNC_BYTE and data[i + TS_PACKET_SIZE] == TS_SYNC_BYTE), -1)) < 0:
         return False
@@ -387,22 +365,17 @@ def _decompress_body(raw: bytes, encoding: str, max_bytes: int) -> bytes:
         except zlib.error:
             continue
     return raw[:max_bytes]
-
-
 @functools.lru_cache(maxsize=65536)
 def _prep_http_url(url: str) -> tuple[str, tuple[str, str, int], str, bytes, bytes] | None:
     if not (safe := _safe_iri_to_uri(url)) or is_invalid_or_private_stream(safe):
         return None
     sp = urllib.parse.urlsplit(safe)
     scheme, host, netloc = sp.scheme, (sp.hostname or "").lower(), sp.netloc.lower()
-    port = sp.port or (443 if scheme == "https" else 80)
-    target = f"{sp.path or '/'}{f'?{sp.query}' if sp.query else ''}"
+    port, target = (sp.port or (443 if scheme == "https" else 80)), f"{sp.path or '/'}{f'?{sp.query}' if sp.query else ''}"
     host_h = f"{f'[{host}]' if ':' in host else host}:{port}" if ((scheme == "http" and port != 80) or (scheme == "https" and port != 443)) else (f"[{host}]" if ":" in host else host)
     base = f"GET {target} HTTP/1.1\r\nHost: {host_h}\r\nUser-Agent: {USER_AGENT}\r\nAccept: */*\r\nAccept-Encoding: gzip, deflate\r\nConnection: keep-alive\r\n"
     return safe, (scheme, host, port), netloc, (base + "\r\n").encode("latin-1"), base.encode("latin-1")
 
-
-# --- Zero-Dependency Async HTTP/1.1 Keep-Alive Pool Engine ---
 class AsyncHttpPool:
     def __init__(self, *, max_per_host: int = 32, max_idle_total: int = 384, verify_ssl: bool = False) -> None:
         self._idle: collections.OrderedDict[tuple[str, str, int], list[tuple[asyncio.StreamReader, asyncio.StreamWriter, float]]] = collections.OrderedDict()
@@ -463,8 +436,7 @@ class AsyncHttpPool:
             if oq:
                 oq.pop(0)[1].close()
                 self._idle_n -= 1
-            if not oq:
-                self._idle.pop(ok, None)
+            self._idle.pop(ok, None) if not oq else None
         q.append((r, w, time.monotonic()))
         self._idle.move_to_end(key)
         self._idle_n += 1
@@ -494,8 +466,7 @@ class AsyncHttpPool:
     async def fetch(self, url: str, *, timeout: float = 3.2, max_bytes: int = 8192, use_range: bool = False, shared: bool = False) -> tuple[int, dict[str, str], bytes, str]:
         if not shared:
             return await self._fetch_raw(url, timeout=timeout, max_bytes=max_bytes, use_range=use_range)
-        if len(self._inflight) > 16384:
-            self._inflight.clear()
+        self._inflight.clear() if len(self._inflight) > 16384 else None
         if (ck := (url, max_bytes, use_range)) not in self._inflight:
             self._inflight[ck] = asyncio.create_task(self._fetch_raw(url, timeout=timeout, max_bytes=max_bytes, use_range=use_range))
         try:
@@ -520,8 +491,7 @@ class AsyncHttpPool:
                     if status in (204, 304) or not (200 <= status < 300):
                         cl_n = 0 if status in (204, 304) else (int(cs) if (cs := hdrs.get("content-length", "")).isdigit() else -1)
                         if keep and 0 <= cl_n <= 4096:
-                            if cl_n > 0:
-                                await r.readexactly(cl_n)
+                            await r.readexactly(cl_n) if cl_n > 0 else None
                             self._release(key, r, w)
                         else:
                             w.close()
@@ -530,18 +500,15 @@ class AsyncHttpPool:
                 self._release(key, r, w) if (reuse and keep) else w.close()
                 return status, hdrs, (_decompress_body(body, enc, max_bytes * 4) if (enc := hdrs.get("content-encoding", "")) else body)
             except PermissionError:
-                if w:
-                    w.close()
+                w.close() if w else None
                 raise
             except Exception:
-                if w:
-                    w.close()
+                w.close() if w else None
                 if pooled and attempt == 0:
                     continue
                 self._stats.setdefault(netloc, [0, 0])[1] += 1
                 raise
         raise TimeoutError("request failed")
-
     async def _read_body(self, r: asyncio.StreamReader, hdrs: dict[str, str], *, max_bytes: int) -> tuple[bytes, bool]:
         buf = bytearray()
         if "chunked" in hdrs.get("transfer-encoding", "").lower():
@@ -591,7 +558,7 @@ async def _probe_one_async(entry: ChannelEntry, pool: AsyncHttpPool, timeout: fl
                 break
             else:
                 return entry, False
-        for min_kb, min_h, def_res in ((18000, 2160, "3840x2160"), (3500, 1080, "1920x1080"), (2000, 720, "1280x720")):
+        for min_kb, min_h, def_res in ((18000, 2160, "3840x2160"), (3500, 1080, "1920x1080"), (2000, 720, "1920x1080" if entry.height >= 1080 else "1280x720")):
             if entry.bitrate_kbps >= min_kb and (entry.height < min_h if min_h >= 1080 else entry.height == 0):
                 entry.height, entry.resolution = min_h, entry.resolution or def_res
                 break
@@ -599,7 +566,6 @@ async def _probe_one_async(entry: ChannelEntry, pool: AsyncHttpPool, timeout: fl
         return entry, True
     except Exception:  # noqa: BLE001
         return entry, False
-
 async def probe_streams_async(entries: list[ChannelEntry], *, timeout: float = 3.2, concurrency: int = 512, log_progress: bool = True, pool: AsyncHttpPool | None = None) -> list[ChannelEntry]:
     if not entries:
         return []
@@ -612,15 +578,12 @@ async def probe_streams_async(entries: list[ChannelEntry], *, timeout: float = 3
             idx, nxt = nxt, nxt + 1
             ent, ok = await _probe_one_async(entries[idx], active_pool, timeout)
             done += 1
-            if ok:
-                healthy.append(ent)
-            if log_progress and (done % 2500 == 0 or done == total):
-                print(f"[probe] {done}/{total} checked, healthy={len(healthy)}", flush=True)
+            healthy.append(ent) if ok else None
+            print(f"[probe] {done}/{total} checked, healthy={len(healthy)}", flush=True) if (log_progress and (done % 2500 == 0 or done == total)) else None
     try:
         await asyncio.gather(*(_worker() for _ in range(min(total, max(16, concurrency)))))
     finally:
-        if own_pool:
-            await active_pool.close()
+        await active_pool.close() if own_pool else None
     return healthy
 def probe_stream(entry: ChannelEntry, timeout: float = 3.2) -> tuple[ChannelEntry, bool]:
     return (res[0], True) if (res := asyncio.run(probe_streams_async([entry], timeout=timeout, concurrency=16, log_progress=False))) else (entry, False)
@@ -673,12 +636,11 @@ def fetch_text(url: str, timeout: float = 10.0, headers: dict[str, str] | None =
         except Exception as exc:  # noqa: BLE001
             last_err = exc
     raise last_err or RuntimeError(f"Failed to fetch {url}")
-def _safe_fetch(url: str, *, timeout: float = 10.0, headers: dict[str, str] | None = None, warn: str = "") -> str:
+def _safe_fetch(url: str, *, timeout: float = 10.0, headers: dict[str, str] | None = None, warn: str = "", max_bytes: int = 12 * 1024 * 1024) -> str:
     try:
-        return fetch_text(url, timeout=timeout, headers=headers)
+        return fetch_text(url, timeout=timeout, headers=headers, max_bytes=max_bytes)
     except Exception as exc:  # noqa: BLE001
-        if warn:
-            print(f"[warn] {warn}: {exc}")
+        print(f"[warn] {warn}: {exc}") if warn else None
         return ""
 def _json_obj(raw: str) -> object:
     try:
@@ -704,16 +666,23 @@ def load_unified_logo_index() -> dict[str, str]:
         unified_logo_for.cache_clear()
         print(f"[logo] loaded {len(mapping)} unified logos from fanmingming/live", flush=True)
     return _UNIFIED_LOGO_INDEX
-
 def _is_playlist_candidate(path: str, size: int) -> bool:
     return 200 <= size <= 5 * 1024 * 1024 and (low := path.lower()).endswith((".m3u", ".m3u8", ".txt")) and not any(t in low for t in ("readme", "license", "requirements", "changelog", "contributing", "package", "tsconfig", ".github/", "node_modules/", "test/", "tests/", "doc/", "docs/"))
+def _is_epg_candidate(path: str, size: int) -> bool:
+    return 400 <= size <= 45 * 1024 * 1024 and (low := path.lower()).endswith((".xml", ".xml.gz")) and any(k in low for k in ("epg", "xmltv", "/e.xml", "e.xml", "pp.xml", "all.xml", "tv.xml", "guide")) and not any(b in low for b in ("pom.xml", "sitemap", "rss", "atom", "manifest", "strings.xml", "layout/", ".idea/", ".github/", "test/", "tests/"))
 def _is_tvbox_cfg(path: str, size: int) -> bool:
-    return 120 <= size <= 524288 and (fn := path.lower().rsplit("/", 1)[-1]) in ("tvbox.json", "api.json", "live.json", "config.json", "box.json")
+    return 120 <= size <= 524288 and path.lower().rsplit("/", 1)[-1] in ("tvbox.json", "api.json", "live.json", "config.json", "box.json")
 def extract_playlist_links(text: str, base_url: str) -> list[str]:
     direct = [m.strip().rstrip(".,;]") for m in re.findall(r'https?://[^\s"\'<>()]+(?:\.(?:m3u8?|txt)(?:\?[^\s"\'<>()]*)?|/raw/[^\s"\'<>()]+)', text, flags=re.I)]
     rel = [urllib.parse.urljoin(base_url, r) for r in re.findall(r'href=["\']([^"\']+\.(?:m3u8?|txt)(?:\?[^"\']*)?)["\']', text, flags=re.I) if not r.startswith(("http://", "https://"))]
     tvbox = [u for blk in re.findall(r'"lives"\s*:\s*\[(.*?)\]', text, flags=re.S) for u in re.findall(r'"url"\s*:\s*"(https?://[^"\s]+)"', blk) if not u.lower().split("?", 1)[0].endswith((".jar", ".apk", ".zip", ".png", ".jpg", ".json"))] if '"lives"' in text else []
     return list(dict.fromkeys([*direct, *rel, *tvbox]))
+def extract_epg_links(text: str, base_url: str = "") -> list[str]:
+    tvg = [u.strip() for raw in re.findall(r'(?:x-tvg-url|url-tvg)\s*=\s*["\']([^"\']+)["\']', text[:8192], flags=re.I) for u in raw.split(",") if u.strip().startswith(("http://", "https://"))]
+    tvbox = [u.strip() for u in re.findall(r'"epg"\s*:\s*"(https?://[^"\s{]+)"', text, flags=re.I) if "{" not in u and not u.endswith("=")]
+    direct = [m.strip().rstrip(".,;]") for m in re.findall(r'https?://[^\s"\'<>()]+\.xml(?:\.gz)?(?:\?[^\s"\'<>()]*)?', text, flags=re.I) if any(k in m.lower() for k in ("epg", "xmltv", "/e.xml", "pp.xml", "all.xml", "tv.xml", "guide")) and not any(b in m.lower() for b in ("sitemap", "rss", "atom", "pom.xml"))]
+    rel = [urllib.parse.urljoin(base_url, r) for r in (re.findall(r'href=["\']([^"\']+\.xml(?:\.gz)?(?:\?[^"\']*)?)["\']', text, flags=re.I) if base_url else ()) if not r.startswith(("http://", "https://")) and any(k in r.lower() for k in ("epg", "xmltv", "e.xml", "pp.xml", "all.xml", "guide"))]
+    return list(dict.fromkeys([*tvg, *tvbox, *direct, *rel]))
 def _extract_github_repos(text: str) -> list[str]:
     bad_o = {"topics", "search", "explore", "orgs", "settings", "features", "marketplace", "users", "groups", "dashboard", "help"}
     bad_r = {"issues", "pulls", "actions", "wiki", "releases", "blob", "tree", "-", "raw", "src", "commit", "commits"}
@@ -721,12 +690,13 @@ def _extract_github_repos(text: str) -> list[str]:
     return list(dict.fromkeys(f"{p}{o}/{r.removesuffix('.git')}" for p, h in specs for o, r in re.findall(rf"https?://{h}/([A-Za-z0-9_.-]+)/([A-Za-z0-9_.-]+)", text) if o.lower() not in bad_o and r.removesuffix(".git").lower() not in bad_r))
 def is_curated_source(entries: list[ChannelEntry], *, sample_size: int = 12, min_ok: int = 2) -> bool:
     return len(entries) >= 10 and len(asyncio.run(probe_streams_async(entries[:: max(1, len(entries) // sample_size)][:sample_size], timeout=3.5, concurrency=12, log_progress=False))) >= min_ok
-def discover_external_index_pages(pages: list[str], *, max_pages: int = 36, max_links: int = 180, page_hits: dict[str, list[str]] | None = None) -> tuple[list[str], list[str]]:
+def discover_external_index_pages(pages: list[str], *, max_pages: int = 36, max_links: int = 180, page_hits: dict[str, list[str]] | None = None, epg_out: list[str] | None = None) -> tuple[list[str], list[str]]:
     playlists, repos, visited, q = [], [], set(), collections.deque((p, p, 0) for p in pages)
     while q and len(visited) < max_pages and len(playlists) < max_links:
         page, root_p, depth = q.popleft()
         if page in visited or not (visited.add(page) or (text := _safe_fetch(page, timeout=10.0, warn=f"index page skip {page}"))):
             continue
+        epg_out.extend(extract_epg_links(text, page)[:12]) if epg_out is not None else None
         if "#EXTINF" in text or ",#genre#" in text:
             playlists.append(page)
             page_hits.setdefault(root_p, []).append(page) if page_hits is not None else None
@@ -734,9 +704,9 @@ def discover_external_index_pages(pages: list[str], *, max_pages: int = 36, max_
         playlists.extend(found := extract_playlist_links(text, page)[:24])
         page_hits.setdefault(root_p, []).extend(found) if (page_hits is not None and found) else None
         repos.extend(_extract_github_repos(text))
-        q.extend((sub, root_p, 1) for sub in (re.findall(r'href=["\'](https?://[^"\'#\s]+)["\']', text, flags=re.I) if depth == 0 else ()) if any(k in (low := sub.lower()) for k in ("iptv", "m3u", "live", "tv", "playlist", "zhibo", "tvbox")) and not low.endswith((".png", ".jpg", ".css", ".js", ".ico", ".svg", ".apk", ".zip")) and sub not in visited and len(q) < max_pages)
+        q.extend((sub, root_p, 1) for sub in (re.findall(r'href=["\'](https?://[^"\'#\s]+)["\']', text, flags=re.I) if depth == 0 else ()) if any(k in (low := sub.lower()) for k in ("iptv", "m3u", "live", "tv", "playlist", "zhibo", "tvbox", "epg", "xmltv")) and not low.endswith((".png", ".jpg", ".css", ".js", ".ico", ".svg", ".apk", ".zip")) and sub not in visited and len(q) < max_pages)
     return list(dict.fromkeys(playlists))[:max_links], list(dict.fromkeys(repos))
-def discover_web_sources(*, max_results_per_query: int = 15) -> tuple[list[str], list[str], list[str]]:
+def discover_web_sources(*, max_results_per_query: int = 15, epg_out: list[str] | None = None) -> tuple[list[str], list[str], list[str]]:
     playlists, index_pages, repos = [], [], []
     hdrs = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36"}
     bad_hosts = ("duckduckgo.com", "google.com", "bing.com", "microsoft.com", "youtube.com", "bilibili.com", "zhihu.com")
@@ -749,18 +719,22 @@ def discover_web_sources(*, max_results_per_query: int = 15) -> tuple[list[str],
         if kind == "topic":
             repos.extend(_extract_github_repos(body)[:24])
             continue
-        raw_links = re.findall(r"<link>(https?://[^<\s]+)</link>", body) if kind == "rss" else [*(urllib.parse.unquote(u) for u in re.findall(r'uddg=([^&"\'>]+)', body)), *re.findall(r'https?://[^\s"\'<>()]+\.(?:m3u8?|txt)(?:\?[^\s"\'<>()]*)?', body, flags=re.I)]
+        epg_out.extend(extract_epg_links(body)[:12]) if epg_out is not None else None
+        raw_links = re.findall(r"<link>(https?://[^<\s]+)</link>", body) if kind == "rss" else [*(urllib.parse.unquote(u) for u in re.findall(r'uddg=([^&"\'>]+)', body)), *re.findall(r'https?://[^\s"\'<>()]+\.(?:m3u8?|txt|xml(?:\.gz)?)(?:\?[^\s"\'<>()]*)?', body, flags=re.I)]
         for lk in [x for x in dict.fromkeys(x.replace("&amp;", "&").strip() for x in raw_links) if x.startswith(("http://", "https://")) and not any(b in x.lower() for b in bad_hosts)][:max_results_per_query]:
-            low = lk.lower()
-            playlists.append(lk) if (low.split("?", 1)[0].endswith((".m3u", ".m3u8", ".txt")) or "gist.githubusercontent.com/" in low) else (repos.extend(_extract_github_repos(lk)) if any(h in low for h in ("github.com/", "gitlab.com/", "codeberg.org/")) else index_pages.append(lk))
+            bp = (low := lk.lower()).split("?", 1)[0]
+            epg_out.append(lk) if (epg_out is not None and bp.endswith((".xml", ".xml.gz"))) else (playlists.append(lk) if (bp.endswith((".m3u", ".m3u8", ".txt")) or "gist.githubusercontent.com/" in low) else (repos.extend(_extract_github_repos(lk)) if any(h in low for h in ("github.com/", "gitlab.com/", "codeberg.org/")) else index_pages.append(lk)))
     return list(dict.fromkeys(playlists)), list(dict.fromkeys(index_pages)), list(dict.fromkeys(repos))
-def discover_public_forges(*, extra_repos: list[str] | None = None, max_files_per_repo: int = 5, max_total: int = 120) -> list[str]:
+def discover_public_forges(*, extra_repos: list[str] | None = None, max_files_per_repo: int = 5, max_total: int = 120, epg_out: list[str] | None = None) -> list[str]:
     tok = os.environ.get("GITHUB_TOKEN", "").strip()
     gh_hdrs = {"Accept": "application/vnd.github+json", **({"Authorization": f"Bearer {tok}"} if tok else {})}
     gl_repos = {r[7:].lower(): (r[7:], "main") for r in (extra_repos or ()) if r.startswith("gitlab:")}
     cb_repos = {r[9:].lower(): (r[9:], "main") for r in (extra_repos or ()) if r.startswith("codeberg:")}
     g_arr = arr if isinstance(arr := _json_obj(_safe_fetch("https://api.github.com/gists/public?per_page=60", timeout=9.0, headers=gh_hdrs)), list) else ()
-    candidates = [str(ru) for g in g_arr if isinstance(g, dict) for f in (g.get("files") or {}).values() if isinstance(f, dict) and _is_playlist_candidate(str(f.get("filename") or ""), int(f.get("size") or 512)) and (ru := f.get("raw_url"))]
+    candidates = []
+    for f in (fv for g in g_arr if isinstance(g, dict) for fv in (g.get("files") or {}).values() if isinstance(fv, dict) and fv.get("raw_url")):
+        fn, sz, ru = str(f.get("filename") or ""), int(f.get("size") or 512), str(f["raw_url"])
+        candidates.append(ru) if _is_playlist_candidate(fn, sz) else (epg_out.append(ru) if (epg_out is not None and _is_epg_candidate(fn, sz)) else None)
     for q in FORGE_SEARCH_TERMS:
         if isinstance(gl_arr := _json_obj(_safe_fetch(f"https://gitlab.com/api/v4/projects?search={urllib.parse.quote(q)}&order_by=last_activity_at&per_page=10", timeout=9.0)), list):
             gl_repos.update({pns.lower(): (pns, str(p.get("default_branch") or "main")) for p in gl_arr if isinstance(p, dict) and (pns := str(p.get("path_with_namespace") or "")) and pns.lower() not in gl_repos})
@@ -768,35 +742,40 @@ def discover_public_forges(*, extra_repos: list[str] | None = None, max_files_pe
             cb_repos.update({fn.lower(): (fn, str(p.get("default_branch") or "main")) for p in (cb_obj.get("data") or ()) if isinstance(p, dict) and (fn := str(p.get("full_name") or "")) and fn.lower() not in cb_repos})
     for pns, br in list(gl_repos.values())[:24]:
         if isinstance(gl_t := _json_obj(_safe_fetch(f"https://gitlab.com/api/v4/projects/{urllib.parse.quote(pns, safe='')}/repository/tree?recursive=true&per_page=100", timeout=9.0)), list):
-            picked = [str(n.get("path") or "") for n in gl_t if isinstance(n, dict) and n.get("type") == "blob" and _is_playlist_candidate(str(n.get("path") or ""), 2048)]
-            candidates.extend(f"https://gitlab.com/{pns}/-/raw/{br}/{'/'.join(urllib.parse.quote(s) for s in p.split('/'))}" for p in picked[:max_files_per_repo])
+            blobs = [str(n.get("path") or "") for n in gl_t if isinstance(n, dict) and n.get("type") == "blob"]
+            candidates.extend(f"https://gitlab.com/{pns}/-/raw/{br}/{'/'.join(urllib.parse.quote(s) for s in p.split('/'))}" for p in [b for b in blobs if _is_playlist_candidate(b, 2048)][:max_files_per_repo])
+            epg_out.extend(f"https://gitlab.com/{pns}/-/raw/{br}/{'/'.join(urllib.parse.quote(s) for s in p.split('/'))}" for p in [b for b in blobs if _is_epg_candidate(b, 4096)][:3]) if epg_out is not None else None
     for fn, br in list(cb_repos.values())[:24]:
         if isinstance(cb_t := _json_obj(_safe_fetch(f"https://codeberg.org/api/v1/repos/{fn}/git/trees/{urllib.parse.quote(br)}?recursive=1", timeout=9.0)), dict):
-            picked = [str(n.get("path") or "") for n in (cb_t.get("tree") or ()) if isinstance(n, dict) and n.get("type") == "blob" and _is_playlist_candidate(str(n.get("path") or ""), int(n.get("size") or 2048))]
-            candidates.extend(f"https://codeberg.org/{fn}/raw/branch/{br}/{'/'.join(urllib.parse.quote(s) for s in p.split('/'))}" for p in picked[:max_files_per_repo])
+            blobs = [(str(n.get("path") or ""), int(n.get("size") or 2048)) for n in (cb_t.get("tree") or ()) if isinstance(n, dict) and n.get("type") == "blob"]
+            candidates.extend(f"https://codeberg.org/{fn}/raw/branch/{br}/{'/'.join(urllib.parse.quote(s) for s in p.split('/'))}" for p, sz in [b for b in blobs if _is_playlist_candidate(b[0], b[1])][:max_files_per_repo])
+            epg_out.extend(f"https://codeberg.org/{fn}/raw/branch/{br}/{'/'.join(urllib.parse.quote(s) for s in p.split('/'))}" for p, sz in [b for b in blobs if _is_epg_candidate(b[0], b[1])][:3]) if epg_out is not None else None
     return dedupe_upstream_urls(candidates[:max_total])
-
-def discover_github_playlists(*, own_repo: str, extra_repos: list[str] | None = None, max_repos_per_query: int = 12, max_files_per_repo: int = 5, max_total: int = 320) -> list[str]:
+def discover_github_playlists(*, own_repo: str, extra_repos: list[str] | None = None, max_repos_per_query: int = 12, max_files_per_repo: int = 5, max_total: int = 320, epg_out: list[str] | None = None) -> list[str]:
     tok = os.environ.get("GITHUB_TOKEN", "").strip()
-    hdrs, seen, candidates = {"Accept": "application/vnd.github+json", **({"Authorization": f"Bearer {tok}"} if tok else {})}, {own_repo.lower()}, []
-    def _scan(item: tuple[str, str | None]) -> list[str]:
+    hdrs, seen, candidates, epg_cands = {"Accept": "application/vnd.github+json", **({"Authorization": f"Bearer {tok}"} if tok else {})}, {own_repo.lower()}, [], []
+    def _scan(item: tuple[str, str | None]) -> tuple[list[str], list[str]]:
         ubr, blobs = _fetch_repo_blobs(item[0], [item[1]] if item[1] else ["main", "master"], headers=hdrs)
-        found, r_path, cfg_paths = [], "", []
-        for path, sz in sorted(blobs, key=lambda b: (0 if any(k in b[0].lower() for k in ("cctv", "4k", "china", "cn", "ipv4", "live", "iptv")) else 1, b[0])):
+        found, epg_f, r_path, cfg_paths = [], [], "", []
+        for path, sz in sorted(blobs, key=lambda b: (0 if any(k in b[0].lower() for k in ("cctv", "4k", "china", "cn", "ipv4", "live", "iptv", "epg")) else 1, b[0])):
             r_path = path if (not r_path and path.lower() in ("readme.md", "readme.zh-cn.md")) else r_path
             if _is_playlist_candidate(path, sz) and len(found) < max_files_per_repo:
                 found.append(f"https://raw.githubusercontent.com/{item[0]}/{ubr}/{'/'.join(urllib.parse.quote(p) for p in path.split('/'))}")
+            elif _is_epg_candidate(path, sz) and len(epg_f) < 4:
+                epg_f.append(f"https://raw.githubusercontent.com/{item[0]}/{ubr}/{'/'.join(urllib.parse.quote(p) for p in path.split('/'))}")
             elif _is_tvbox_cfg(path, sz) and len(cfg_paths) < 2:
                 cfg_paths.append(path)
         for doc_p in (*(p for p in (r_path,) if p), *cfg_paths):
             if rtxt := _safe_fetch(ru := f"https://raw.githubusercontent.com/{item[0]}/{ubr}/{'/'.join(urllib.parse.quote(p) for p in doc_p.split('/'))}", timeout=8.0):
                 found.extend(extract_playlist_links(rtxt, ru)[:4])
-        return found
+                epg_f.extend(extract_epg_links(rtxt, ru)[:4])
+        return found, epg_f
     def _run_scans(items: list[tuple[str, str | None]], cap: int) -> None:
         if items and len(candidates) < cap:
             with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
-                for res in ex.map(_scan, items):
+                for res, ef in ex.map(_scan, items):
                     candidates.extend(res)
+                    epg_cands.extend(ef)
                     if len(candidates) >= cap:
                         break
     init = [(r, None) for r in dict.fromkeys([*CURATED_GITHUB_REPOS, *(r for r in (extra_repos or ()) if ":" not in r)]) if r and r.lower() not in seen]
@@ -810,12 +789,13 @@ def discover_github_playlists(*, own_repo: str, extra_repos: list[str] | None = 
                 if isinstance(rp, dict) and (fn := rp.get("full_name") or "") and fn.lower() not in seen:
                     seen.add(fn.lower())
                     disc.append((fn, rp.get("default_branch") or "main"))
-    for cq in (("EXTINF extension:m3u", "genre extension:txt", "tvg-name CCTV extension:m3u") if tok else ()):
+    for cq, is_epg_q in ((("EXTINF extension:m3u", False), ("genre extension:txt", False), ("tvg-name CCTV extension:m3u", False), ("programme start channel extension:xml", True)) if tok else ()):
         if isinstance(c_obj := _json_obj(_safe_fetch(f"https://api.github.com/search/code?q={urllib.parse.quote(cq)}&per_page=20", timeout=10.0, headers=hdrs)), dict):
-            candidates.extend(f"https://raw.githubusercontent.com/{fn}/{rp.get('default_branch') or 'main'}/{'/'.join(urllib.parse.quote(s) for s in p.split('/'))}" for it in (c_obj.get("items") or ()) if isinstance(it, dict) and (fn := (rp := it.get("repository") or {}).get("full_name") or "") and fn.lower() != own_repo.lower() and (p := it.get("path") or ""))
+            hits = [f"https://raw.githubusercontent.com/{fn}/{rp.get('default_branch') or 'main'}/{'/'.join(urllib.parse.quote(s) for s in p.split('/'))}" for it in (c_obj.get("items") or ()) if isinstance(it, dict) and (fn := (rp := it.get("repository") or {}).get("full_name") or "") and fn.lower() != own_repo.lower() and (p := it.get("path") or "")]
+            epg_cands.extend(hits) if is_epg_q else candidates.extend(hits)
     _run_scans(disc[:56], max_total)
+    epg_out.extend(epg_cands) if epg_out is not None else None
     return dedupe_upstream_urls(candidates[:max_total])
-
 def _clean_page_urls(xs: list[str]) -> list[str]:
     return list(dict.fromkeys(s for x in xs if (s := _safe_iri_to_uri(x)) and not is_invalid_or_private_stream(s)))
 def _load_marked_sections(file_path: Path, marker: str, *, normalize_upstreams: bool) -> tuple[list[str], list[str]]:
@@ -831,8 +811,7 @@ def _load_marked_sections(file_path: Path, marker: str, *, normalize_upstreams: 
 def _save_marked_sections(file_path: Path, header: str, marker: str, manual: list[str], auto: list[str], *, normalize_upstreams: bool) -> None:
     clean_fn = dedupe_upstream_urls if normalize_upstreams else _clean_page_urls
     cm = clean_fn(manual)
-    ca = [u for u in clean_fn(auto) if u not in set(cm)]
-    atomic_write_text(file_path, "\n".join([header, *cm, *(["", marker, *ca] if ca else [])]) + "\n")
+    atomic_write_text(file_path, "\n".join([header, *cm, *(["", marker, *ca] if (ca := [u for u in clean_fn(auto) if u not in set(cm)]) else [])]) + "\n")
 def load_upstream_sections(upstream_file: Path) -> tuple[list[str], list[str]]:
     return _load_marked_sections(upstream_file, DISCOVERY_MARKER, normalize_upstreams=True)
 def save_upstream_sections(upstream_file: Path, manual: list[str], auto: list[str]) -> None:
@@ -841,42 +820,68 @@ def load_index_sections(index_file: Path) -> tuple[list[str], list[str]]:
     return _load_marked_sections(index_file, INDEX_DISCOVERY_MARKER, normalize_upstreams=False)
 def save_index_sections(index_file: Path, manual: list[str], auto: list[str]) -> None:
     _save_marked_sections(index_file, "# 非 GitHub 仓库的公开直播源索引页、论坛或导航站（每行一个 URL）", INDEX_DISCOVERY_MARKER, manual, auto, normalize_upstreams=False)
+def load_epg_sections(epg_file: Path) -> tuple[list[str], list[str]]:
+    m, a = _load_marked_sections(epg_file, EPG_DISCOVERY_MARKER, normalize_upstreams=False)
+    cm = dedupe_epg_urls(m)
+    return cm, [u for u in dedupe_epg_urls(a) if u not in set(cm)]
+def save_epg_sections(epg_file: Path, manual: list[str], auto: list[str]) -> None:
+    _save_marked_sections(epg_file, "# 每行一个上游 EPG 电子节目单地址（支持 XMLTV .xml / .xml.gz 格式，# 开头为注释）", EPG_DISCOVERY_MARKER, dedupe_epg_urls(manual), dedupe_epg_urls(auto), normalize_upstreams=False)
 
-_README_META = (
-    ("README.md", "## 可用订阅源数量汇总", "> 最近更新：`{ts_cst}`（`{ts_utc}`） ｜ {up}原始采集：`{raw}` 条 ｜ 去重待测：`{scan}` 条 ｜ 测活通过：`{ok}` 条 ｜ 高码率优选：`{hq}` 条（央视高码 `{cctv_hq}` 条）", ("分类", "文件", "可用源数量", "说明")),
-    ("README.en.md", "## Available Streams Summary", "> Last Updated: `{ts_utc}` (`{ts_cst}`) | {up}Collected: `{raw}` | Scanned: `{scan}` | Healthy: `{ok}` | High-Bitrate: `{hq}` (CCTV HQ `{cctv_hq}`)", ("Category", "File", "Streams", "Notes")),
-    ("README.ja.md", "## 利用可能ソース数サマリー", "> 最終更新：`{ts_utc}`（`{ts_cst}`） ｜ {up}収集：`{raw}` ｜ スキャン：`{scan}` ｜ 疎通確認済：`{ok}` ｜ 高ビットレート：`{hq}`", ("カテゴリ", "ファイル", "件数", "備考")),
-    ("README.ko.md", "## 사용 가능한 소스 수량 요약", "> 최근 업데이트: `{ts_utc}` (`{ts_cst}`) | {up}수집: `{raw}` | 스캔: `{scan}` | 정상 확인: `{ok}` | 고비트레이트: `{hq}`", ("분류", "파일", "수량", "비고")),
-)
-_README_ROWS = (
-    ("`live.m3u` / `live.txt`", "{pub}", ("🌐 正常频道总表", "去重频道 `{uniq}` 个（高码率优先排序，已过滤 18+）"), ("🌐 Full Clean Playlist", "`{uniq}` unique channels (High-bitrate prioritized, 18+ filtered)"), ("🌐 全チャンネル（通常）", "重複排除後 `{uniq}` 局（高ビットレート優先・18+ 除外）"), ("🌐 전체 정상 채널", "중복 제거 `{uniq}`개 채널 (고화질 우선, 18+ 제외)")),
-    ("`playlists/zh.m3u` / `cn.m3u`", "{zh}", ("🇨🇳 中文 / 国内汇整", "央视 + 地方 + 国内三方"), ("🇨🇳 Chinese / China All-in-One", "CCTV + Local + Third-party"), ("🇨🇳 中国語（`zh` / `cn`）", "CCTV + 地方局 + サードパーティ"), ("🇨🇳 중국어 (`zh` / `cn`)", "CCTV + 지역 + 서드파티")),
-    ("`playlists/cn_hq.m3u` / `cn_hq.txt`", "{cn_hq}", ("🇨🇳 国内高码率精选", "4K / 1080P / 50fps / ≥2.5Mbps 央视与国内高码源"), ("🇨🇳 China High-Bitrate HD/4K", "4K / 1080P / 50fps / >=2.5Mbps CCTV & domestic"), ("🇨🇳 中国高ビットレート厳選", "4K / 1080P / 50fps / >=2.5Mbps"), ("🇨🇳 중국 고비트레이트 엄선", "4K / 1080P / 50fps / >=2.5Mbps")),
-    ("`playlists/cn_ipv4.m3u` / `cn_ipv4.txt`", "{cn_ipv4}", ("🇨🇳 国内纯 IPv4 源", "剔除纯 IPv6 与海外受限域名"), ("🇨🇳 China Pure IPv4", "IPv4-only & CN-accessible"), ("🇨🇳 中国国内 IPv4 専用", "IPv6 除外・中国国内向け"), ("🇨🇳 중국 국내 IPv4 전용", "IPv6 제외 중국 내 접속 최적화")),
-    ("`playlists/cn_cctv.m3u`", "{cn_cctv}", ("🇨🇳 央视频道", "CCTV 全套 + 4K/8K + CGTN（高码率置顶：`{cctv_hq}` 条）"), ("🇨🇳 CCTV / CGTN", "CCTV 1-17, 4K/8K & CGTN (`{cctv_hq}` HQ prioritized)"), ("🇨🇳 CCTV / CGTN", "CCTV 全般 + 4K/8K + CGTN（高画質 `{cctv_hq}` 件）"), ("🇨🇳 CCTV / CGTN", "CCTV 4K/8K 및 CGTN (고화질 `{cctv_hq}`개)")),
-    ("`playlists/cn_local.m3u`", "{cn_local}", ("🇨🇳 地方电视", "各省卫视 + 省市地方台"), ("🇨🇳 Provincial & Local TV", "Satellite & local channels"), ("🇨🇳 中国地方局", "各省衛星・地方チャンネル"), ("🇨🇳 중국 지역 방송", "성별 위성 및 지역 채널")),
-    ("`playlists/cn_third.m3u`", "{cn_third}", ("🇨🇳 国内三方源", "港澳台 / 轮播影视 / 音乐 / 数字台"), ("🇨🇳 Chinese Third-Party", "HK/MO/TW, movies, music, digital"), ("🇨🇳 中国サードパーティ", "香港・マカオ・台湾・映画・音楽"), ("🇨🇳 중국 서드파티", "홍콩/마카오/대만/영화/음악")),
-    ("`playlists/en.m3u`", "{en}", ("🇺🇸 英语", "海外英语频道"), ("🇺🇸 English", "English channels"), ("🇺🇸 英語（`en`）", "英語チャンネル"), ("🇺🇸 영어 (`en`)", "영어 채널")),
-    ("`playlists/ja.m3u`", "{ja}", ("🇯🇵 日语", "日本语频道"), ("🇯🇵 Japanese", "Japanese channels"), ("🇯🇵 日本語（`ja`）", "日本語チャンネル"), ("🇯🇵 일본어 (`ja`)", "일본어 채널")),
-    ("`playlists/ko.m3u`", "{ko}", ("🇰🇷 韩语", "韩国语频道"), ("🇰🇷 Korean", "Korean channels"), ("🇰🇷 韓国語（`ko`）", "韓国語チャンネル"), ("🇰🇷 한국어 (`ko`)", "한국어 채널")),
-    ("`playlists/multi.m3u`", "{multi}", ("🌐 其他多语种", "其他语种及国际频道"), ("🌐 Other Languages", "Multilingual & international"), ("🌐 その他多言語（`multi`）", "その他多言語・国際放送"), ("🌐 기타 다국어 (`multi`)", "기타 다국어 및 국제 채널")),
-    ("`adult.m3u` / `adult.txt`", "{apub}", ("🔞 18+ 独立源", "去重频道 `{auniq}` 个（单独隔离）"), ("🔞 18+ Isolated", "`{auniq}` unique channels"), ("🔞 18+ 分離ソース", "重複排除後 `{auniq}` 局"), ("🔞 18+ 분리 소스", "중복 제거 `{auniq}`개 채널")),
-)
+def sync_epg_bundle(root: Path, *, repo: str, branch: str, discovered_epg: list[str], channels: list[ChannelEntry], prev_streaks: dict[str, int], merge_only: bool = False, max_auto_epg: int = 80) -> tuple[str, dict[str, object], dict[str, int]]:
+    epg_file, epg_gz_url = root / "epg_upstream.txt", f"https://gcore.jsdelivr.net/gh/{repo}@{branch}/epg.xml.gz"
+    manual_epg, auto_epg = load_epg_sections(epg_file)
+    if merge_only:
+        return DEFAULT_EPG_URL, {"subscription_url": epg_gz_url, "active_sources": 0, "total_sources": len(manual_epg) + len(auto_epg), "channels": 0, "programmes": 0, "sources": []}, {}
+    all_epg, manual_set, auto_set = dedupe_epg_urls([*manual_epg, *auto_epg, *discovered_epg], own_repo=repo)[:72], set(manual_epg), set(auto_epg)
+    with concurrent.futures.ThreadPoolExecutor(max_workers=10) as ex:
+        fetched = dict(ex.map(lambda u: (u, _safe_fetch(u, timeout=15.0, max_bytes=42 * 1024 * 1024)), all_epg)) if all_epg else {}
+    now_u = dt.datetime.now(dt.timezone.utc)
+    w_min, w_max = (now_u - dt.timedelta(hours=30)).strftime("%Y%m%d%H%M%S"), (now_u + dt.timedelta(hours=84)).strftime("%Y%m%d%H%M%S")
+    want_ch = {normalize_name(x) for e in channels for x in (e.name, e.tvg_id, e.tvg_name) if x}
+    ch_xml, matched_cids, seen_prog, progs, epg_counts = {}, set(), set(), [], {}
+    for u in all_epg:
+        if not (xml := fetched.get(u)) or "<programme" not in xml or len(p_matches := list(_EPG_PROG_RE.finditer(xml))) < (1 if (u in manual_set or u in auto_set) else 10):
+            continue
+        epg_counts[u], keep_all = len(p_matches), (len(p_matches) <= 60)
+        for cm in _EPG_CH_RE.finditer(xml):
+            ch_xml.setdefault(cid_l := (cid := cm.group(1).strip()).lower(), cm.group(0))
+            matched_cids.add(cid_l) if (want_ch and (normalize_name(cid) in want_ch or any(normalize_name(dn) in want_ch for dn in _EPG_DISP_RE.findall(cm.group(0))))) else None
+        for pm in p_matches:
+            attrs = dict(_EPG_ATTR_RE.findall(pm.group(1)))
+            cid, s_raw, e_raw = attrs.get("channel", "").strip(), re.sub(r"\D", "", attrs.get("start", ""))[:14], re.sub(r"\D", "", attrs.get("stop", ""))[:14]
+            if cid and (keep_all or ((not e_raw or e_raw >= w_min) and (not s_raw or s_raw <= w_max))) and (pk := (cid.lower(), s_raw[:12])) not in seen_prog:
+                seen_prog.add(pk)
+                progs.append((0 if (not want_ch or cid.lower() in matched_cids or normalize_name(cid) in want_ch) else 1, cid.lower(), s_raw, pm.group(0)))
+    picked_progs = sorted(progs, key=lambda it: (it[0], it[1], it[2]))[:110_000]
+    used_cids, next_streaks = {it[1] for it in picked_progs}, {}
+    if picked_progs:
+        xml_out = '<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="streamtv-sources">\n' + "\n".join([*(ch_xml.get(c, f'<channel id="{c}"><display-name>{c}</display-name></channel>') for c in sorted(used_cids)), *(it[3] for it in picked_progs)]) + "\n</tv>\n"
+        comp = zlib.compressobj(9, zlib.DEFLATED, 31)
+        atomic_write_bytes(root / "epg.xml.gz", comp.compress(xml_out.encode("utf-8")) + comp.flush())
+    kept_auto = [u for u in all_epg if u not in manual_set and (epg_counts.get(u, 0) > 0 or (u in auto_set and (st := prev_streaks.get(u, 0) + 1) < 2 and not next_streaks.setdefault(u, st) * 0))]
+    kept_auto = sorted(kept_auto, key=lambda u: (-epg_counts.get(u, 0), u not in auto_set))[:max_auto_epg]
+    save_epg_sections(epg_file, manual_epg, kept_auto) if (epg_file.exists() or kept_auto or manual_epg) else None
+    healthy_urls = sorted([u for u, c in epg_counts.items() if c > 0], key=lambda u: (u not in manual_set, -epg_counts[u]))
+    hdr_epg = ",".join(dict.fromkeys([*(([epg_gz_url]) if picked_progs else ()), *healthy_urls[:3], *DEFAULT_EPG_URL.split(",")]))
+    epg_meta = {"subscription_url": epg_gz_url, "mirror_url": f"https://raw.githubusercontent.com/{repo}/{branch}/epg.xml.gz", "upstream_list_url": f"https://gcore.jsdelivr.net/gh/{repo}@{branch}/epg_upstream.txt", "active_sources": len(healthy_urls), "total_sources": len(manual_epg) + len(kept_auto), "channels": len(used_cids), "programmes": len(picked_progs), "sources": [{"url": u, "programmes": epg_counts[u]} for u in healthy_urls[:24]]}
+    print(f"[epg] sources={len(healthy_urls)}/{len(all_epg)} channels={len(used_cids)} programmes={len(picked_progs)}", flush=True)
+    return hdr_epg, epg_meta, next_streaks
+_README_META = (("README.md", "## 可用订阅源数量汇总", "> 最近更新：`{ts_cst}`（`{ts_utc}`） ｜ {up}原始采集：`{raw}` 条 ｜ 去重待测：`{scan}` 条 ｜ 测活通过：`{ok}` 条 ｜ 高码率优选：`{hq}` 条（央视高码 `{cctv_hq}` 条）", ("分类", "文件", "可用源数量", "说明")), ("README.en.md", "## Available Streams Summary", "> Last Updated: `{ts_utc}` (`{ts_cst}`) | {up}Collected: `{raw}` | Scanned: `{scan}` | Healthy: `{ok}` | High-Bitrate: `{hq}` (CCTV HQ `{cctv_hq}`)", ("Category", "File", "Streams", "Notes")), ("README.ja.md", "## 利用可能ソース数サマリー", "> 最終更新：`{ts_utc}`（`{ts_cst}`） ｜ {up}収集：`{raw}` ｜ スキャン：`{scan}` ｜ 疎通確認済：`{ok}` ｜ 高ビットレート：`{hq}`", ("カテゴリ", "ファイル", "件数", "備考")), ("README.ko.md", "## 사용 가능한 소스 수량 요약", "> 최근 업데이트: `{ts_utc}` (`{ts_cst}`) | {up}수집: `{raw}` | 스캔: `{scan}` | 정상 확인: `{ok}` | 고비트레이트: `{hq}`", ("분류", "파일", "수량", "비고")))
+_README_ROWS = (("`live.m3u` / `live.txt`", "{pub}", ("🌐 正常频道总表", "去重频道 `{uniq}` 个（高码率优先排序，已过滤 18+）"), ("🌐 Full Clean Playlist", "`{uniq}` unique channels (High-bitrate prioritized, 18+ filtered)"), ("🌐 全チャンネル（通常）", "重複排除後 `{uniq}` 局（高ビットレート優先・18+ 除外）"), ("🌐 전체 정상 채널", "중복 제거 `{uniq}`개 채널 (고화질 우선, 18+ 제외)")), ("`playlists/zh.m3u` / `cn.m3u`", "{zh}", ("🇨🇳 中文 / 国内汇整", "央视 + 地方 + 国内三方"), ("🇨🇳 Chinese / China All-in-One", "CCTV + Local + Third-party"), ("🇨🇳 中国語（`zh` / `cn`）", "CCTV + 地方局 + サードパーティ"), ("🇨🇳 중국어 (`zh` / `cn`)", "CCTV + 지역 + 서드파티")), ("`playlists/cn_hq.m3u` / `cn_hq.txt`", "{cn_hq}", ("🇨🇳 国内高码率精选", "4K / 1080P / 50fps / ≥2.5Mbps 央视与国内高码源"), ("🇨🇳 China High-Bitrate HD/4K", "4K / 1080P / 50fps / >=2.5Mbps CCTV & domestic"), ("🇨🇳 中国高ビットレート厳選", "4K / 1080P / 50fps / >=2.5Mbps"), ("🇨🇳 중국 고비트레이트 엄선", "4K / 1080P / 50fps / >=2.5Mbps")), ("`playlists/cn_ipv4.m3u` / `cn_ipv4.txt`", "{cn_ipv4}", ("🇨🇳 国内纯 IPv4 源", "剔除纯 IPv6 与海外受限域名"), ("🇨🇳 China Pure IPv4", "IPv4-only & CN-accessible"), ("🇨🇳 中国国内 IPv4 専用", "IPv6 除外・中国国内向け"), ("🇨🇳 중국 국내 IPv4 전용", "IPv6 제외 중국 내 접속 최적화")), ("`playlists/cn_cctv.m3u`", "{cn_cctv}", ("🇨🇳 央视频道", "CCTV 全套 + 4K/8K + CGTN（高码率置顶：`{cctv_hq}` 条）"), ("🇨🇳 CCTV / CGTN", "CCTV 1-17, 4K/8K & CGTN (`{cctv_hq}` HQ prioritized)"), ("🇨🇳 CCTV / CGTN", "CCTV 全般 + 4K/8K + CGTN（高画質 `{cctv_hq}` 件）"), ("🇨🇳 CCTV / CGTN", "CCTV 4K/8K 및 CGTN (고화질 `{cctv_hq}`개)")), ("`playlists/cn_local.m3u`", "{cn_local}", ("🇨🇳 地方电视", "各省卫视 + 省市地方台"), ("🇨🇳 Provincial & Local TV", "Satellite & local channels"), ("🇨🇳 中国地方局", "各省衛星・地方チャンネル"), ("🇨🇳 중국 지역 방송", "성별 위성 및 지역 채널")), ("`playlists/cn_third.m3u`", "{cn_third}", ("🇨🇳 国内三方源", "港澳台 / 轮播影视 / 音乐 / 数字台"), ("🇨🇳 Chinese Third-Party", "HK/MO/TW, movies, music, digital"), ("🇨🇳 中国サードパーティ", "香港・マカオ・台湾・映画・音楽"), ("🇨🇳 중국 서드파티", "홍콩/마카오/대만/영화/음악")), ("`playlists/en.m3u`", "{en}", ("🇺🇸 英语", "海外英语频道"), ("🇺🇸 English", "English channels"), ("🇺🇸 英語（`en`）", "英語チャンネル"), ("🇺🇸 영어 (`en`)", "영어 채널")), ("`playlists/ja.m3u`", "{ja}", ("🇯🇵 日语", "日本语频道"), ("🇯🇵 Japanese", "Japanese channels"), ("🇯🇵 日本語（`ja`）", "日本語チャンネル"), ("🇯🇵 일본어 (`ja`)", "일본어 채널")), ("`playlists/ko.m3u`", "{ko}", ("🇰🇷 韩语", "韩国语频道"), ("🇰🇷 Korean", "Korean channels"), ("🇰🇷 韓国語（`ko`）", "韓国語チャンネル"), ("🇰🇷 한국어 (`ko`)", "한국어 채널")), ("`playlists/multi.m3u`", "{multi}", ("🌐 其他多语种", "其他语种及国际频道"), ("🌐 Other Languages", "Multilingual & international"), ("🌐 その他多言語（`multi`）", "その他 다국어"), ("🌐 기타 다국어 (`multi`)", "기타 다국어 및 국제 채널")), ("`epg.xml.gz` / `epg_upstream.txt`", "{epg_p}", ("📅 EPG 电子节目单", "全网自动搜寻 `{epg_s}` 个有效源 · 覆盖 `{epg_c}` 个频道"), ("📅 EPG TV Guide", "`{epg_s}` active EPG feeds · `{epg_c}` channels"), ("📅 EPG 電子番組表", "有効 EPG 元 `{epg_s}` 件 · `{epg_c}` 局カバー"), ("📅 EPG 전자 편성표", "활성 EPG 소스 `{epg_s}`개 · `{epg_c}`개 채널")), ("`adult.m3u` / `adult.txt`", "{apub}", ("🔞 18+ 独立源", "去重频道 `{auniq}` 个（单独隔离）"), ("🔞 18+ Isolated", "`{auniq}` unique channels"), ("🔞 18+ 分離ソース", "重複排除後 `{auniq}` 局"), ("🔞 18+ 분리 소스", "중복 제거 `{auniq}`개 채널")))
 def _update_readmes(root: Path, status: dict) -> None:
-    cats, adult, cst_tz = status.get("categories", {}), status.get("adult", {}), dt.timezone(dt.timedelta(hours=8))
+    cats, adult, epg_st, cst_tz = status.get("categories", {}), status.get("adult", {}), status.get("epg", {}), dt.timezone(dt.timedelta(hours=8))
     try:
         pts = dt.datetime.fromisoformat(status["updated_at"]) if status.get("updated_at") else dt.datetime.now(dt.timezone.utc)
     except Exception:  # noqa: BLE001
         pts = dt.datetime.now(dt.timezone.utc)
     act, tot = status.get("active_upstreams", 0), status.get("total_upstreams", 0)
     ups = (f"活跃上游：`{act}/{tot}` 个 ｜ ", f"Active Sources: `{act}/{tot}` | ", f"有効取得元：`{act}/{tot}` ｜ ", f"활성 소스: `{act}/{tot}` | ") if tot else ("", "", "", "")
-    ctx = {"ts_utc": pts.astimezone(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"), "ts_cst": pts.astimezone(cst_tz).strftime("%Y-%m-%d %H:%M UTC+8"), "raw": f"{status.get('raw_collected', status.get('total_scanned', 0)):,}", "scan": f"{status.get('total_scanned', 0):,}", "ok": f"{status.get('healthy_streams', 0):,}", "pub": f"{status.get('published_streams', 0):,}", "hq": f"{status.get('high_bitrate_streams', 0):,}", "cctv_hq": f"{status.get('cctv_high_bitrate_streams', 0):,}", "uniq": f"{status.get('unique_channels', 0):,}", "apub": f"{adult.get('published_streams', 0):,}", "auniq": f"{adult.get('unique_channels', 0):,}", **{k: f"{cats.get(k, {}).get('streams', 0):,}" for k in ("zh", "cn_hq", "cn_ipv4", "cn_cctv", "cn_local", "cn_third", "en", "ja", "ko", "multi")}}
+    ctx = {"ts_utc": pts.astimezone(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"), "ts_cst": pts.astimezone(cst_tz).strftime("%Y-%m-%d %H:%M UTC+8"), "raw": f"{status.get('raw_collected', status.get('total_scanned', 0)):,}", "scan": f"{status.get('total_scanned', 0):,}", "ok": f"{status.get('healthy_streams', 0):,}", "pub": f"{status.get('published_streams', 0):,}", "hq": f"{status.get('high_bitrate_streams', 0):,}", "cctv_hq": f"{status.get('cctv_high_bitrate_streams', 0):,}", "uniq": f"{status.get('unique_channels', 0):,}", "epg_p": f"{epg_st.get('programmes', 0):,}", "epg_s": f"{epg_st.get('active_sources', 0)}", "epg_c": f"{epg_st.get('channels', 0):,}", "apub": f"{adult.get('published_streams', 0):,}", "auniq": f"{adult.get('unique_channels', 0):,}", **{k: f"{cats.get(k, {}).get('streams', 0):,}" for k in ("zh", "cn_hq", "cn_ipv4", "cn_cctv", "cn_local", "cn_third", "en", "ja", "ko", "multi")}}
     for idx, (fname, title, sum_tpl, cols) in enumerate(_README_META):
         if (path := root / fname).exists():
             fctx = {**ctx, "up": ups[idx]}
             tlines = [f"| {cols[0]} | {cols[1]} | {cols[2]} | {cols[3]} |", "| :--- | :--- | ---: | :--- |", *(f"| {lc[idx][0]} | {fc} | **{vt.format_map(fctx)}** | {lc[idx][1].format_map(fctx)} |" for fc, vt, *lc in _README_ROWS)]
-            if (updated := _STATS_BLOCK_RE.sub(lambda _: f"<!-- STATS_START -->\n{title}\n\n{sum_tpl.format_map(fctx)}\n\n" + "\n".join(tlines) + "\n<!-- STATS_END -->", orig := path.read_text(encoding="utf-8"))) != orig:
-                atomic_write_text(path, updated)
+            atomic_write_text(path, updated) if (updated := _STATS_BLOCK_RE.sub(lambda _: f"<!-- STATS_START -->\n{title}\n\n{sum_tpl.format_map(fctx)}\n\n" + "\n".join(tlines) + "\n<!-- STATS_END -->", orig := path.read_text(encoding="utf-8"))) != orig else None
 def _can_connect_v6(host: str) -> bool:
     try:
         with socket.create_connection((host, 53), timeout=1.5):
@@ -889,69 +894,61 @@ def deduplicate_entries(raw_entries: list[ChannelEntry]) -> dict[str, ChannelEnt
         _merge_entry(by_url, e)
     return by_url
 def main() -> int:
-    ap = argparse.ArgumentParser(description="High-throughput async IPTV aggregator, prober & packager.")
+    ap = argparse.ArgumentParser(description="High-throughput async IPTV & EPG aggregator, prober & packager.")
     for flag, kw in (("--root", {"default": "."}), ("--repo", {"default": "QingYan1012/streamtv-sources"}), ("--branch", {"default": "main"}), ("--discover", {"action": "store_true"}), ("--merge-only", {"action": "store_true"}), ("--timeout", {"type": float, "default": 3.2}), ("--workers", {"type": int, "default": 192}), ("--max-per-channel", {"type": int, "default": 20}), ("--max-auto-upstreams", {"type": int, "default": 300})):
         ap.add_argument(flag, **kw)
     args = ap.parse_args()
     root, upstream_file, idx_file, status_file, by_url, seen_chunks = Path(args.root), Path(args.root) / "upstream.txt", Path(args.root) / "index_pages.txt", Path(args.root) / "status.json", {}, {}
-    raw_count = ingest_playlist((root / "seed.m3u").read_text(encoding="utf-8-sig", errors="replace"), by_url, seen_chunks=seen_chunks) if (root / "seed.m3u").exists() else 0
+    seed_txt = (root / "seed.m3u").read_text(encoding="utf-8-sig", errors="replace") if (root / "seed.m3u").exists() else ""
+    raw_count = ingest_playlist(seed_txt, by_url, seen_chunks=seen_chunks) if seed_txt else 0
     manual_urls, auto_urls = load_upstream_sections(upstream_file)
     manual_idx, auto_idx = load_index_sections(idx_file)
-    manual_set, auto_set, prev_streaks = set(manual_urls), set(auto_urls), {}
-    try:
-        prev_streaks = {str(k): int(v) for k, v in rs.items()} if status_file.exists() and isinstance(rs := json.loads(status_file.read_text(encoding="utf-8")).get("upstream_fail_streaks"), dict) else {}
-    except Exception:  # noqa: BLE001
-        pass
-    valid_auto, discovered, w_idx, page_hits, new_curated = list(auto_urls), [], [], {}, 0
+    manual_set, auto_set, prev_streaks, prev_epg_streaks = set(manual_urls), set(auto_urls), {}, {}
+    if status_file.exists() and isinstance(st_old := _json_obj(status_file.read_text(encoding="utf-8")), dict):
+        prev_streaks = {str(k): int(v) for k, v in rs.items()} if isinstance(rs := st_old.get("upstream_fail_streaks"), dict) else {}
+        prev_epg_streaks = {str(k): int(v) for k, v in es.items()} if isinstance(es := st_old.get("epg_fail_streaks"), dict) else {}
+    valid_auto, discovered, disc_epg, w_idx, page_hits, new_curated = list(auto_urls), [], extract_epg_links(seed_txt), [], {}, 0
     if not args.merge_only:
         load_unified_logo_index()
         seed_pages = list(dict.fromkeys([*manual_idx, *auto_idx]))
         if args.discover:
             dl = time.monotonic() + 105.0
-            w_pl, w_idx, w_rp = discover_web_sources()
-            i_pl, i_rp = discover_external_index_pages(list(dict.fromkeys([*seed_pages, *w_idx])), page_hits=page_hits) if time.monotonic() < dl else ([], [])
+            w_pl, w_idx, w_rp = discover_web_sources(epg_out=disc_epg)
+            i_pl, i_rp = discover_external_index_pages(list(dict.fromkeys([*seed_pages, *w_idx])), page_hits=page_hits, epg_out=disc_epg) if time.monotonic() < dl else ([], [])
             extra_rp = list(dict.fromkeys([*w_rp, *i_rp]))
-            fg_pl = discover_public_forges(extra_repos=extra_rp) if time.monotonic() < dl else []
-            gh_pl = discover_github_playlists(own_repo=args.repo, extra_repos=extra_rp) if time.monotonic() < dl else []
+            fg_pl = discover_public_forges(extra_repos=extra_rp, epg_out=disc_epg) if time.monotonic() < dl else []
+            gh_pl = discover_github_playlists(own_repo=args.repo, extra_repos=extra_rp, epg_out=disc_epg) if time.monotonic() < dl else []
             discovered = dedupe_upstream_urls([*w_pl, *i_pl, *fg_pl, *gh_pl])
-            print(f"[discover] candidates={len(discovered)} (web={len(w_pl)} index={len(i_pl)} forges={len(fg_pl)} github={len(gh_pl)})", flush=True)
+            print(f"[discover] candidates={len(discovered)} epg_candidates={len(dedupe_epg_urls(disc_epg, own_repo=args.repo))} (web={len(w_pl)} index={len(i_pl)} forges={len(fg_pl)} github={len(gh_pl)})", flush=True)
         elif seed_pages:
-            discovered = dedupe_upstream_urls(discover_external_index_pages(seed_pages, max_pages=24, max_links=100, page_hits=page_hits)[0])
+            discovered = dedupe_upstream_urls(discover_external_index_pages(seed_pages, max_pages=24, max_links=100, page_hits=page_hits, epg_out=disc_epg)[0])
         all_urls, fw = list(dict.fromkeys([*manual_urls, *auto_urls, *discovered])), (24 if os.environ.get("GITHUB_ACTIONS") else 16)
         print(f"[fetch] pulling {len(all_urls)} upstream playlists (workers={fw})...", flush=True)
         with concurrent.futures.ThreadPoolExecutor(max_workers=fw) as ex:
             fetched_txt = dict(ex.map(lambda u: (u, _safe_fetch(u, timeout=15.0, warn=f"skip upstream {u}")), all_urls)) if all_urls else {}
-        for u in manual_urls:
-            if txt := fetched_txt.get(u):
-                raw_count += ingest_playlist(txt, by_url, source_url=u, is_adult=is_adult_url(u), seen_chunks=seen_chunks)
+        disc_epg.extend(u for txt in fetched_txt.values() if txt for u in extract_epg_links(txt[:8192]))
+        raw_count += sum(ingest_playlist(txt, by_url, source_url=u, is_adult=is_adult_url(u), seen_chunks=seen_chunks) for u in manual_urls if (txt := fetched_txt.get(u)))
         valid_auto = []
-        for u in dict.fromkeys([*auto_urls, *discovered]):
-            if u in manual_set:
-                continue
+        for u in [x for x in dict.fromkeys([*auto_urls, *discovered]) if x not in manual_set]:
             txt = fetched_txt.get(u)
             if u in auto_set:
                 valid_auto.append(u)
-                if txt and (txt.count("#EXTINF") >= 5 or txt.count(",http") >= 5):
-                    raw_count += ingest_playlist(txt, by_url, source_url=u, is_adult=is_adult_url(u), seen_chunks=seen_chunks)
+                raw_count += ingest_playlist(txt, by_url, source_url=u, is_adult=is_adult_url(u), seen_chunks=seen_chunks) if (txt and (txt.count("#EXTINF") >= 5 or txt.count(",http") >= 5)) else 0
             elif txt and len(cand := parse_playlist(txt)) >= 10 and is_curated_source(cand):
                 adlt = is_adult_url(u)
                 for e in cand:
                     e.source_url, e.is_adult = u, (e.is_adult or adlt)
                     _merge_entry(by_url, e)
-                raw_count, new_curated = raw_count + len(cand), new_curated + 1
-                valid_auto.append(u)
+                raw_count, new_curated, _ = raw_count + len(cand), new_curated + 1, valid_auto.append(u)
                 print(f"[curated] added {u} ({len(cand)} channels)", flush=True)
     has_v6 = args.merge_only or any(_can_connect_v6(h) for h in ("2400:3200::1", "2606:4700:4700::1111"))
     b_cap, c_cap, ad_q, ov_q, per_ch, unique_entries = max(48, args.max_per_channel * 4), max(96, args.max_per_channel * 6), 0, 0, {}, []
     for e in sorted(by_url.values(), key=lambda x: (_quality_tier(x), -x.bitrate_kbps)):
-        if not has_v6 and "://[" in e.url:
-            continue
         adlt, nch = is_adult_entry(e), normalize_name(e.name)
         asian, cap = (not adlt and classify_language(e) in ("zh", "ja", "ko")), (c_cap if (not adlt and (e.group in ("央视频道", "卫视频道", "4K/超高清") or nch.startswith("cctv"))) else b_cap)
-        if (adlt and ad_q >= 8000) or (not adlt and not asian and ov_q >= 8000) or (cnt := per_ch.get((adlt, nch), 0)) >= cap:
+        if (not has_v6 and "://[" in e.url) or (adlt and ad_q >= 8000) or (not adlt and not asian and ov_q >= 8000) or (cnt := per_ch.get((adlt, nch), 0)) >= cap:
             continue
-        per_ch[(adlt, nch)], ad_q, ov_q = cnt + 1, ad_q + int(adlt), ov_q + int(not adlt and not asian)
-        unique_entries.append(e)
+        per_ch[(adlt, nch)], ad_q, ov_q, _ = cnt + 1, ad_q + int(adlt), ov_q + int(not adlt and not asian), unique_entries.append(e)
     print(f"[dedup] raw={raw_count} url_unique={len(by_url)} probe_queue={len(unique_entries)}", flush=True)
     probed = unique_entries if args.merge_only else probe_streams(unique_entries, timeout=args.timeout, concurrency=args.workers)
     h_counts: dict[str, int] = collections.Counter(src for e in probed for src in (e.source_urls or ({e.source_url} if e.source_url else ())))
@@ -964,13 +961,7 @@ def main() -> int:
         return 1
     next_streaks, kept_auto, kept_idx_auto = {}, list(valid_auto), list(auto_idx)
     if not args.merge_only:
-        kept_auto = []
-        for u in valid_auto:
-            if h_counts.get(u, 0) > 0:
-                kept_auto.append(u)
-            elif (st := prev_streaks.get(u, 0) + 1) < 2:
-                next_streaks[u] = st
-                kept_auto.append(u)
+        kept_auto = [u for u in valid_auto if h_counts.get(u, 0) > 0 or ((st := prev_streaks.get(u, 0) + 1) < 2 and not next_streaks.setdefault(u, st) * 0)]
         kept_auto = sorted(kept_auto, key=lambda u: (-h_counts.get(u, 0), u in auto_set))[: args.max_auto_upstreams]
         save_upstream_sections(upstream_file, manual_urls, kept_auto)
         if idx_file.exists() or w_idx:
@@ -978,17 +969,17 @@ def main() -> int:
             save_index_sections(idx_file, manual_idx, kept_idx_auto)
     final_norm, norm_ch = _package_subset(normal_h, max_per_channel=args.max_per_channel, group_order=GROUP_ORDER)
     final_adlt, adlt_ch = _package_subset(adult_h, max_per_channel=args.max_per_channel, group_order=GROUP_ORDER)
+    hdr_epg, epg_meta, next_epg_streaks = sync_epg_bundle(root, repo=args.repo, branch=args.branch, discovered_epg=disc_epg, channels=final_norm, prev_streaks=prev_epg_streaks, merge_only=args.merge_only)
     sub_u, adlt_u = f"https://gcore.jsdelivr.net/gh/{args.repo}@{args.branch}/live.m3u", f"https://gcore.jsdelivr.net/gh/{args.repo}@{args.branch}/adult.m3u"
-    for p, txt in ((root / "live.m3u", render_m3u(final_norm, sub_url=sub_u)), (root / "live.txt", render_txt(final_norm)), (root / "adult.m3u", render_m3u(final_adlt, sub_url=adlt_u)), (root / "adult.txt", render_txt(final_adlt))):
+    for p, txt in ((root / "live.m3u", render_m3u(final_norm, sub_url=sub_u, epg_url=hdr_epg)), (root / "live.txt", render_txt(final_norm)), (root / "adult.m3u", render_m3u(final_adlt, sub_url=adlt_u, epg_url=hdr_epg)), (root / "adult.txt", render_txt(final_adlt))):
         atomic_write_text(p, txt)
-    cats = write_categorized_playlists(root, final_norm, repo=args.repo, branch=args.branch)
+    cats = write_categorized_playlists(root, final_norm, repo=args.repo, branch=args.branch, epg_url=hdr_epg)
     act_up, hq_tot, cctv_hq = sum(1 for c in h_counts.values() if c > 0), sum(1 for e in final_norm if is_high_bitrate_entry(e)), sum(1 for e in final_norm if classify_cn_bucket(e) == "cctv" and is_high_bitrate_entry(e))
-    disc_meta = {"enabled": bool(args.discover), "platforms": ["github", "gitlab", "codeberg", "gist", "web_search", "index_pages"], "candidates_found": len(discovered), "newly_curated_upstreams": new_curated, "auto_upstreams": len(kept_auto), "auto_index_pages": len(kept_idx_auto)}
-    status = {"updated_at": dt.datetime.now(dt.timezone.utc).isoformat(), "active_upstreams": act_up, "total_upstreams": len(manual_urls) + len(kept_auto), "raw_collected": raw_count, "total_scanned": len(unique_entries), "healthy_streams": len(healthy), "published_streams": len(final_norm), "high_bitrate_streams": hq_tot, "cctv_high_bitrate_streams": cctv_hq, "unique_channels": norm_ch, "subscription_url": sub_u, "categories": cats, "adult": {"healthy_streams": len(adult_h), "published_streams": len(final_adlt), "unique_channels": adlt_ch, "subscription_url": adlt_u}, "discovery": disc_meta, "upstream_fail_streaks": next_streaks}
+    disc_meta = {"enabled": bool(args.discover), "platforms": ["github", "gitlab", "codeberg", "gist", "web_search", "index_pages", "epg_xmltv"], "candidates_found": len(discovered), "newly_curated_upstreams": new_curated, "auto_upstreams": len(kept_auto), "auto_index_pages": len(kept_idx_auto), "auto_epg_sources": epg_meta.get("total_sources", 0)}
+    status = {"updated_at": dt.datetime.now(dt.timezone.utc).isoformat(), "active_upstreams": act_up, "total_upstreams": len(manual_urls) + len(kept_auto), "raw_collected": raw_count, "total_scanned": len(unique_entries), "healthy_streams": len(healthy), "published_streams": len(final_norm), "high_bitrate_streams": hq_tot, "cctv_high_bitrate_streams": cctv_hq, "unique_channels": norm_ch, "subscription_url": sub_u, "epg": epg_meta, "categories": cats, "adult": {"healthy_streams": len(adult_h), "published_streams": len(final_adlt), "unique_channels": adlt_ch, "subscription_url": adlt_u}, "discovery": disc_meta, "upstream_fail_streaks": next_streaks, "epg_fail_streaks": next_epg_streaks}
     atomic_write_text(status_file, json.dumps(status, ensure_ascii=False, indent=2) + "\n")
     _update_readmes(root, status)
-    print(f"upstreams={act_up}/{len(manual_urls) + len(kept_auto)} raw={raw_count} scanned={len(unique_entries)} healthy={len(healthy)} normal={len(final_norm)}({norm_ch}ch, hq={hq_tot}, cctv_hq={cctv_hq}) adult={len(final_adlt)}({adlt_ch}ch)")
+    print(f"upstreams={act_up}/{len(manual_urls) + len(kept_auto)} raw={raw_count} scanned={len(unique_entries)} healthy={len(healthy)} normal={len(final_norm)}({norm_ch}ch, hq={hq_tot}, cctv_hq={cctv_hq}) epg={epg_meta.get('programmes', 0)} adult={len(final_adlt)}({adlt_ch}ch)")
     return 0
-
 if __name__ == "__main__":
     raise SystemExit(main())

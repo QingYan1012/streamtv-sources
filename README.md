@@ -114,12 +114,21 @@
 
 ---
 
-## 四、7×24h 定期全网公开库及公开源搜寻机制
+## 四、EPG 电子节目单全网聚合源
 
-本仓库通过 GitHub Actions 每 **2 小时**（`23 */2 * * *`）自动执行全网公开源搜寻与存活淘汰闭环：
-1. **多代码托管平台公开库扫描**：并发检索 **GitHub**（仓库最新更新 + 高星双榜、代码内容搜索、Topics 专题）、**GitLab 公共项目 API**、**Codeberg 开源仓库 API** 及 **GitHub Public Gists** 中的 `.m3u` / `.m3u8` / `.txt` 与 TVBox `lives` JSON 配置。
-2. **全网搜索引擎与公开导航页历寻**：并发查询 Bing RSS 与 DuckDuckGo 搜索结果，深度遍历 `index_pages.txt` 中的公开直播源导航站，自动将网页 `/blob/` 链接规范化为 Raw 直链。
-3. **2-Hop 实流抽检准入与优胜劣汰**：新发现的公开源须通过真实 MPEG-TS / fMP4 媒体分片抽检方可入库写入 `upstream.txt` 与 `index_pages.txt`；每次全量测活后按**存活流产量降序留存（上限 240 个自动上游）**，连续 2 轮 0 存活的失效源自动剔除。
+- 📅 国内推荐（jsDelivr GCore XMLTV.gz）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz`
+- 📅 国内备用（jsDelivr Fastly XMLTV.gz）：`https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz`
+- 📅 海外直连（GitHub Raw XMLTV.gz）：`https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/epg.xml.gz`
+- 📅 全网自动收录 EPG 上游清单：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg_upstream.txt`
+
+---
+
+## 五、7×24h 定期全网公开库、直播源与 EPG 搜寻机制
+
+本仓库通过 GitHub Actions 每 **2 小时**（`23 */2 * * *`）自动执行全网公开源及 EPG 节目单搜寻与存活淘汰闭环：
+1. **多代码托管平台公开库扫描**：并发检索 **GitHub**（仓库最新更新 + 高星双榜、代码内容搜索、Topics 专题）、**GitLab 公共项目 API**、**Codeberg 开源仓库 API** 及 **GitHub Public Gists** 中的 `.m3u` / `.m3u8` / `.txt`、TVBox `lives`/`epg` JSON 配置及 `.xml` / `.xml.gz` 节目单。
+2. **全网搜索引擎与公开导航页历寻**：并发查询 Bing RSS 与 DuckDuckGo 搜索结果，深度遍历 `index_pages.txt` 中的公开直播源导航站，并自动从全部上游 M3U 头部提取 `x-tvg-url` / `url-tvg` 节目单节点。
+3. **2-Hop 实流与 XMLTV 核验及优胜劣汰**：新发现的直播源须通过真实 MPEG-TS / fMP4 媒体分片抽检写入 `upstream.txt`（择优保留前 **300 个**高产公开源）；新发现的 EPG 源须通过有效 `<programme>` 节目块核验写入 `epg_upstream.txt`，并按在播频道优先去重合并打包为 `epg.xml.gz`，连续 2 轮失效自动剔除。
 
 ---
 
