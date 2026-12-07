@@ -13,23 +13,23 @@ Automated 24/7 IPTV source aggregator (every 2 hours) that searches **GitHub, Gi
 <!-- STATS_START -->
 ## Available Streams Summary
 
-> Last Updated: `2026-12-07 09:19 UTC` (`2026-12-07 17:19 UTC+8`) | Active Sources: `277/289` | Collected: `445,036` | Scanned: `78,000` | Healthy: `35,121` | High-Bitrate: `15,988` (CCTV HQ `633`)
+> Last Updated: `2026-12-07 15:54 UTC` (`2026-12-07 23:54 UTC+8`) | Active Sources: `295/306` | Collected: `483,035` | Scanned: `78,000` | Healthy: `35,362` | High-Bitrate: `17,133` (CCTV HQ `621`)
 
 | Category | File | Streams | Notes |
 | :--- | :--- | ---: | :--- |
-| 🌐 Full Clean Playlist | `live.m3u` / `live.txt` | **28,568** | `18,621` unique channels (High-bitrate prioritized, 18+ filtered) |
-| 🇨🇳 Chinese / China All-in-One | `playlists/zh.m3u` / `cn.m3u` | **23,952** | CCTV + Local + Third-party |
-| 🇨🇳 China High-Bitrate HD/4K | `playlists/cn_hq.m3u` / `cn_hq.txt` | **11,379** | 4K / 1080P / 50fps / >=2.5Mbps CCTV & domestic |
-| 🇨🇳 China Pure IPv4 | `playlists/cn_ipv4.m3u` / `cn_ipv4.txt` | **23,433** | IPv4-only & CN-accessible |
-| 🇨🇳 CCTV / CGTN | `playlists/cn_cctv.m3u` | **737** | CCTV 1-17, 4K/8K & CGTN (`633` HQ prioritized) |
-| 🇨🇳 Provincial & Local TV | `playlists/cn_local.m3u` | **2,607** | Satellite & local channels |
-| 🇨🇳 Chinese Third-Party | `playlists/cn_third.m3u` | **20,089** | HK/MO/TW, movies, music, digital |
-| 🇺🇸 English | `playlists/en.m3u` | **2,852** | English channels |
-| 🇯🇵 Japanese | `playlists/ja.m3u` | **118** | Japanese channels |
-| 🇰🇷 Korean | `playlists/ko.m3u` | **86** | Korean channels |
-| 🌐 Other Languages | `playlists/multi.m3u` | **1,560** | Multilingual & international |
-| 📅 EPG TV Guide | `epg.xml.gz` / `epg_upstream.txt` | **110,000** | `38` active EPG feeds · `1,504` channels |
-| 🔞 18+ Isolated | `adult.m3u` / `adult.txt` | **5,834** | `5,814` unique channels |
+| 🌐 Full Clean Playlist | `live.m3u` / `live.txt` | **28,769** | `18,577` unique channels (High-bitrate prioritized, 18+ filtered) |
+| 🇨🇳 Chinese / China All-in-One | `playlists/zh.m3u` / `cn.m3u` | **23,865** | CCTV + Local + Third-party |
+| 🇨🇳 China High-Bitrate HD/4K | `playlists/cn_hq.m3u` / `cn_hq.txt` | **12,225** | 4K / 1080P / 50fps / >=2.5Mbps CCTV & domestic |
+| 🇨🇳 China Pure IPv4 | `playlists/cn_ipv4.m3u` / `cn_ipv4.txt` | **23,346** | IPv4-only & CN-accessible |
+| 🇨🇳 CCTV / CGTN | `playlists/cn_cctv.m3u` | **730** | CCTV 1-17, 4K/8K & CGTN (`621` HQ prioritized) |
+| 🇨🇳 Provincial & Local TV | `playlists/cn_local.m3u` | **2,622** | Satellite & local channels |
+| 🇨🇳 Chinese Third-Party | `playlists/cn_third.m3u` | **19,994** | HK/MO/TW, movies, music, digital |
+| 🇺🇸 English | `playlists/en.m3u` | **2,785** | English channels |
+| 🇯🇵 Japanese | `playlists/ja.m3u` | **106** | Japanese channels |
+| 🇰🇷 Korean | `playlists/ko.m3u` | **88** | Korean channels |
+| 🌐 Other Languages | `playlists/multi.m3u` | **1,925** | Multilingual & international |
+| 📅 EPG TV Guide | `epg.xml.gz` / `epg_upstream.txt` | **110,000** | `39` active EPG feeds · `1,572` channels |
+| 🔞 18+ Isolated | `adult.m3u` / `adult.txt` | **5,849** | `5,829` unique channels |
 <!-- STATS_END -->
 
 ## Subscription URLs
