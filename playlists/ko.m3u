@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
+#EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz,https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz,https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/ko.m3u"
 #EXTINF:-1 tvg-name="tvN 어느날 우리집 현관으로 멸망이 들어왔다" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",tvN 어느날 우리집 현관으로 멸망이 들어왔다
 https://jmp2.uk/stvp-KRBC4500001A5
@@ -6,10 +6,14 @@ https://jmp2.uk/stvp-KRBC4500001A5
 https://epg.pw/stream/3d0b0e644d73932ced9b2a9e4c4eb3371abdf1a867bbd27267e7650c2e25fe69.m3u8
 #EXTINF:-1 tvg-name="韩国电影3" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="影视剧场",韩国电影3
 https://epg.pw/stream/8283baa9c305ecec457631b92ee1c01f25b4d6b8cf19e284d9efbd8de0789eb5.m3u8
+#EXTINF:-1 tvg-id="PersianaKorea.fr@SD" tvg-name="Persiana Korea" x-bitrate="1495kbps" group-title="影视剧场",Persiana Korea
+https://korhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="韩国|MBC体育" group-title="体育赛事",韩国|MBC体育
 http://211.33.246.4:32954/cj_live/myStream.sdp/chunklist_w517347500.m3u8
 #EXTINF:-1 tvg-id="ArirangWorld.kr" tvg-name="韩国新闻" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/67cfa9368d2d135744732a3aed3baecb3fadcf13/countries/international/arirang-int.png" x-bitrate="2207kbps" x-resolution="1280x720" group-title="新闻财经",韩国新闻
 http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b2256000_sleng.m3u8
+#EXTINF:-1 tvg-id="KTV.kr@SD" tvg-name="KTV (South Korea)" tvg-logo="https://i.ibb.co/WkrLDJW/Screenshot-20230714-135036-removebg-preview.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="新闻财经",KTV (South Korea)
+https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="韩国歌舞" x-bitrate="3200kbps" x-resolution="1280x720" group-title="音乐综艺",韩国歌舞
 https://vd3.bdstatic.com/mda-kasdx4z9kq62e918/sc/mda-kasdx4z9kq62e918.mp4?pd=19&vt=1&playlist=%5B%22hd%22%2C%22sc%22%5D
 #EXTINF:-1 tvg-name="ARIRANG" tvg-logo="https://tv.khabriya.in/uploads/arirang-app-logo1-1692109738967.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="国际频道",ARIRANG
@@ -18,6 +22,8 @@ http://tv.cloudcdn.me/live.ts?channelId=133069&uid=10223&deviceMac=00:1A:79:F2:0
 http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ArirangTV.kr@SD" tvg-name="Arirang" tvg-logo="https://tv.khabriya.in/uploads/arirang-app-logo1-1692109738967.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="国际频道",Arirang
 http://amdlive-ch02.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ArirangTV.kr@SD" tvg-name="Arirang" tvg-logo="https://tv.khabriya.in/uploads/arirang-app-logo1-1692109738967.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="国际频道",Arirang
+http://amdlive-ch03.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ArirangTV.kr@SD" tvg-name="Arirang" tvg-logo="https://tv.khabriya.in/uploads/arirang-app-logo1-1692109738967.png" x-bitrate="3930kbps" x-resolution="1024x576" group-title="国际频道",Arirang
 https://cdn-01.bonus-tv.ru/arirang_edge/playlist.m3u8
 #EXTINF:-1 tvg-id="Arirang" tvg-name="Arirang" tvg-logo="https://live.fanmingming.cn/tv/Arirang.png" x-bitrate="3802kbps" x-resolution="1920x1080" group-title="国际频道",Arirang
@@ -32,8 +38,6 @@ https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/ch
 http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b2256000_sleng.m3u8
 #EXTINF:-1 tvg-name="Arirang" tvg-logo="https://tv.khabriya.in/uploads/arirang-app-logo1-1692109738967.png" x-bitrate="565kbps" group-title="国际频道",Arirang
 http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b656000_sleng.m3u8
-#EXTINF:-1 tvg-id="ArirangTV.kr@SD" tvg-name="Arirang" tvg-logo="https://tv.khabriya.in/uploads/arirang-app-logo1-1692109738967.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="国际频道",Arirang
-http://amdlive-ch03.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ArirangRadio.kr@SD" tvg-name="Arirang Radio" x-bitrate="4500kbps" x-resolution="1280x720" group-title="国际频道",Arirang Radio
 http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ArirangRadio.kr@SD" tvg-name="Arirang Radio" x-bitrate="4500kbps" x-resolution="1280x720" group-title="国际频道",Arirang Radio
@@ -42,24 +46,32 @@ https://amdlive-ch02-ctnd-com.akamaized.net/arirang_3ch/smil:arirang_3ch.smil/pl
 http://amdlive.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ArirangRadio.kr@SD" tvg-name="Arirang Radio" x-bitrate="4500kbps" x-resolution="1280x720" group-title="国际频道",Arirang Radio
 http://amdlive-ch02.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ArirangTV.kr@HD" tvg-name="Arirang TV" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/ArirangTV.png" x-bitrate="6165kbps" x-resolution="1920x1080" group-title="国际频道",Arirang TV
+https://freem3u.xyz/api/live/play.m3u8?vid=111
 #EXTINF:-1 tvg-id="ArirangTV.kr@SD" tvg-name="Arirang TV" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/ArirangTV.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="国际频道",Arirang TV
 https://amdlive-ch02-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ArirangTV.kr@SD" tvg-name="Arirang TV" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/ArirangTV.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="国际频道",Arirang TV
 https://amdlive-ch03-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ArirangTV.kr@HD" tvg-name="Arirang TV" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/ArirangTV.png" x-bitrate="2371kbps" x-resolution="1280x720" group-title="国际频道",Arirang TV
 https://dash3.antik.sk/live/test_arirang/playlist.m3u8
-#EXTINF:-1 tvg-id="ArirangTV.kr@HD" tvg-name="Arirang TV" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/ArirangTV.png" x-bitrate="6165kbps" x-resolution="1920x1080" group-title="国际频道",Arirang TV
-https://freem3u.xyz/api/live/play.m3u8?vid=111
 #EXTINF:-1 tvg-name="Arirang TV UN" x-bitrate="4004kbps" x-resolution="1920x1080" group-title="国际频道",Arirang TV UN
 http://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ArirangUN.kr@SD" tvg-name="Arirang UN" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",Arirang UN
 https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="BBSTV.kr@SD" tvg-name="BBS TV (South Korea)" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",BBS TV (South Korea)
+http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="FGTV.kr@SD" tvg-name="FGTV (South Korea)" tvg-logo="https://i.ibb.co/crxz0fd/yfgc-hearder-logo.png" x-bitrate="2200kbps" x-resolution="1280x720" group-title="国际频道",FGTV (South Korea)
+https://fgtvlive.fgtv.com/smil:fgtv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ArirangTV.kr@SD" tvg-name="韩国-Arirang" tvg-logo="https://tv.khabriya.in/uploads/arirang-app-logo1-1692109738967.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="国际频道",韩国-Arirang
 https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="韩国|CJB|SBS" x-bitrate="3371kbps" x-resolution="1280x720" group-title="国际频道",韩国|CJB|SBS
 http://8.138.7.223/tv/korea.php?id=14
 #EXTINF:-1 tvg-id="KBS N 스포츠" tvg-name="KBS N 스포츠" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/KBS N 스포츠.png" group-title="国际频道",KBS N 스포츠
 http://167.88.62.43:64005/0.ts
+#EXTINF:-1 tvg-name="MBC 4" x-bitrate="2592kbps" x-resolution="1920x1080" group-title="国际频道",MBC 4
+http://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8
+#EXTINF:-1 tvg-name="MBC 5" x-bitrate="2651kbps" x-resolution="1920x1080" group-title="国际频道",MBC 5
+http://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
 #EXTINF:-1 tvg-id="MBCAmerica.us@SD" tvg-name="MBC America" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",MBC America
 https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/624ff8f9-db18-da92-4d42-896fa2ff3eb3/source/index.m3u8
 #EXTINF:-1 tvg-id="MBCPlusDrama.sa@SD" tvg-name="MBC+Drama" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",MBC+Drama
@@ -68,6 +80,12 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f
 https://dbbv9umqcd7cs.cloudfront.net/out/v1/db15b75c3cc0400c91961468d6a232ac/index.m3u8
 #EXTINF:-1 tvg-id="MBCFM.ae@SD" tvg-name="MBC FM" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",MBC FM
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-fm/3f36f7db6086acf058dc51681c87f8ad/index.m3u8
+#EXTINF:-1 tvg-id="MBCMasr.eg@SD" tvg-name="MBC Masr" x-bitrate="3453kbps" x-resolution="960x540" group-title="国际频道",MBC Masr
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mbc_masr/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="MBC Masr Drama" tvg-logo="https://media0070.elcinema.com/tvguide/1399_1.png" x-bitrate="2592kbps" x-resolution="1920x1080" group-title="国际频道",MBC Masr Drama
+http://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8
+#EXTINF:-1 tvg-id="MBCPersia.ae@SD" tvg-name="MBC Persia" x-bitrate="4500kbps" x-resolution="1280x720" group-title="国际频道",MBC Persia
+https://hls.mbcpersia.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="MBCTV.in@SD" tvg-name="MBC TV" tvg-logo="https://dtil.tmsimg.com/assets/s135691_ld_h15_aa.png?lock=720x540" x-bitrate="2540kbps" x-resolution="1280x720" group-title="国际频道",MBC TV
 https://samitaorigin.tangotv.in/MBCTV/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="MBCTV.in@SD" tvg-name="MBC TV" tvg-logo="https://dtil.tmsimg.com/assets/s135691_ld_h15_aa.png?lock=720x540" x-bitrate="1336kbps" x-resolution="720x576" group-title="国际频道",MBC TV
@@ -76,99 +94,81 @@ https://fta.ektv.in/live/667/master.m3u8
 https://sbs-ice.streamguys1.com/sbschill-radio-industry-app
 #EXTINF:-1 tvg-name="SBS PopAsia" x-bitrate="97kbps" group-title="国际频道",SBS PopAsia
 https://sbs-hls.streamguys1.com/cra/popasia/playlist.m3u8
+#EXTINF:-1 tvg-id="韩国tvN" tvg-name="tvN" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/tvN.png" x-bitrate="6547kbps" x-resolution="1920x1080" group-title="国际频道",tvN
+https://d2zyqoz1zsj2mq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-i9yul1lyegl6e-ssai-prd/6d07fe2a_003a_4879_acfc_44e3c3c10f03/hls/playlist.m3u8?tvN
+#EXTINF:-1 tvg-id="TVN.cl@SD" tvg-name="TVN" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/tvN.png" x-bitrate="6078kbps" x-resolution="1920x1080" group-title="国际频道",TVN
+https://iptv.bitred.cl/tvn/index.m3u8
+#EXTINF:-1 tvg-id="TVN.cl@SD" tvg-name="TVN" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/tvN.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",TVN
+http://186.33.57.100:8000/play/a10b/index.m3u8
+#EXTINF:-1 tvg-id="TVN.cl@SD" tvg-name="TVN" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/tvN.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",TVN
+http://138.121.15.230:9002/TVN/index.m3u8
+#EXTINF:-1 tvg-id="TVN.cl@SD" tvg-name="TVN" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/tvN.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",TVN
+http://181.78.88.113:9800/play/a09f/index.m3u8
+#EXTINF:-1 tvg-name="tvN" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/tvN.png" x-bitrate="2192kbps" x-resolution="1280x720" group-title="国际频道",tvN
+https://backup.760515.xyz/playlist/tvN-playlist.m3u8
+#EXTINF:-1 tvg-name="국악방송" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="其他频道",국악방송
+https://epg.pw/stream/5f3e490eafd98ed083068a823f7e783790acb0d86d386dccb05d8db5d768f6ac.m3u8
+#EXTINF:-1 tvg-id="EBSKids.kr" tvg-name="EBS 키즈" x-bitrate="612kbps" group-title="其他频道",EBS 키즈
+http://ebsonairios.ebs.co.kr/ebsutablet500k/_definst_/tablet500k/chunklist_w1965791004.m3u8?zshijd
+#EXTINF:-1 tvg-name="韩国阿里郎" x-bitrate="3434kbps" x-resolution="1280x720" group-title="其他频道",韩国阿里郎
+http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8
+#EXTINF:-1 tvg-name="韩国ArirangTV" x-bitrate="3330kbps" x-resolution="1280x720" group-title="其他频道",韩国ArirangTV
+http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8
+#EXTINF:-1 tvg-name="韩国BBS불교방송" x-bitrate="2283kbps" x-resolution="1920x1080" group-title="其他频道",韩国BBS불교방송
+http://bbstv.clouducs.com:1935/bbstv-live/livestream/chunklist.m3u8
+#EXTINF:-1 tvg-name="韩国|BBS" x-bitrate="2286kbps" x-resolution="1280x720" group-title="其他频道",韩国|BBS
+http://bbstv.clouducs.com:1935/bbstv-live/livestream/chunklist_w1216149699.m3u8
+#EXTINF:-1 tvg-name="韩国-BBS佛教广播" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/BBS佛教广播.png" x-bitrate="2286kbps" x-resolution="1280x720" group-title="其他频道",韩国-BBS佛教广播
+http://bbstv.clouducs.com:1935/bbstv-live/livestream/chunklist_w1403706733.m3u8
+#EXTINF:-1 tvg-id="EBS1TV.kr" tvg-name="韩国EBS-1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/EBS_1TV_Logo.svg/960px-EBS_1TV_Logo.svg.png" x-bitrate="1105kbps" group-title="其他频道",韩国EBS-1
+http://ebsonair.ebs.co.kr/groundwavefamilypc/familypc1m/chunklist_w1960240276.m3u8
+#EXTINF:-1 tvg-id="EBS1TV.kr" tvg-name="韩国EBS-1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/EBS_1TV_Logo.svg/960px-EBS_1TV_Logo.svg.png" x-bitrate="1147kbps" x-resolution="711x400" group-title="其他频道",韩国EBS-1
+http://ebsonair.ebs.co.kr/groundwavefamilypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-id="EBS1TV.kr" tvg-name="韩国EBS1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/EBS_1TV_Logo.svg/960px-EBS_1TV_Logo.svg.png" x-bitrate="625kbps" x-resolution="640x360" group-title="其他频道",韩国EBS1
+http://ebsonairios.ebs.co.kr/groundwavetablet500k/tablet500k/playlist.m3u8?zshijd
 #EXTINF:-1 tvg-name="韩国|EBS1" x-bitrate="1136kbps" x-resolution="711x400" group-title="其他频道",韩国|EBS1
 http://8.138.7.223/tv/korea.php?id=2
 #EXTINF:-1 tvg-name="韩国|EBS1" x-bitrate="620kbps" x-resolution="640x360" group-title="其他频道",韩国|EBS1
 http://8.138.7.223/tv/korea.php?id=5
+#EXTINF:-1 tvg-id="EBS2TV.kr" tvg-name="韩国EBS-2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/EBS_2TV_Logo.svg/960px-EBS_2TV_Logo.svg.png" x-bitrate="1162kbps" x-resolution="711x400" group-title="其他频道",韩国EBS-2
+http://ebsonair.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-name="韩国EBS2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/EBS_2TV_Logo.svg/960px-EBS_2TV_Logo.svg.png" x-bitrate="627kbps" x-resolution="640x360" group-title="其他频道",韩国EBS2
+http://ebsonairios.ebs.co.kr/ebs2tablet500k/tablet500k/ebs2tablet500k.index.m3u8?zshijd
 #EXTINF:-1 tvg-name="韩国|EBS+2" x-bitrate="620kbps" x-resolution="640x360" group-title="其他频道",韩国|EBS+2
 http://8.138.7.223/tv/korea.php?id=10
 #EXTINF:-1 tvg-name="韩国|EBS2" x-bitrate="1160kbps" x-resolution="711x400" group-title="其他频道",韩国|EBS2
 http://8.138.7.223/tv/korea.php?id=3
 #EXTINF:-1 tvg-name="韩国|EBS2" x-bitrate="627kbps" x-resolution="640x360" group-title="其他频道",韩国|EBS2
 http://8.138.7.223/tv/korea.php?id=6
+#EXTINF:-1 tvg-id="EBSe" tvg-name="韩国-EBSe" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/EBSe.png" x-bitrate="1140kbps" x-resolution="711x400" group-title="其他频道",韩国-EBSe
+http://ebsonairios.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-id="EBSEnglish.kr" tvg-name="韩国EBS-E" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/EBSe.png" x-bitrate="1160kbps" x-resolution="711x400" group-title="其他频道",韩国EBS-E
+http://ebsonair.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8
 #EXTINF:-1 tvg-name="韩国|EBSe" x-bitrate="626kbps" x-resolution="640x360" group-title="其他频道",韩国|EBSe
 http://8.138.7.223/tv/korea.php?id=11
 #EXTINF:-1 tvg-name="韩国|EBSi" x-bitrate="629kbps" x-resolution="640x360" group-title="其他频道",韩国|EBSi
 http://8.138.7.223/tv/korea.php?id=9
+#EXTINF:-1 tvg-name="🔄韩国歌曲" group-title="其他频道",🔄韩国歌曲
+https://xn--vusr00g.v.nxog.top/m/tv/xjj.php?id=0
+#EXTINF:-1 tvg-id="KBSLiveCamDokDo.kr" tvg-name="韩国|KBSLIVE" x-bitrate="585kbps" x-resolution="960x540" group-title="其他频道",韩国|KBSLIVE
+http://kbs-dokdo.gscdn.com/dokdo_300/dokdo_300.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="韩国KCTV" tvg-name="韩国KCTV" x-bitrate="3775kbps" x-resolution="1920x1080" group-title="其他频道",韩国KCTV
+http://119.77.96.184:1935/chn21/chn21/chunklist_w252131137.m3u8
+#EXTINF:-1 tvg-name="韩国|KCTV" x-bitrate="4079kbps" x-resolution="1920x1080" group-title="其他频道",韩国|KCTV
+http://119.77.96.184:1935/chn05/chn05/chunklist_tvbox6.com.m3u8
+#EXTINF:-1 tvg-id="NBS.kr" tvg-name="韩国NBS农业广播" x-bitrate="1474kbps" x-resolution="1280x720" group-title="其他频道",韩国NBS农业广播
+https://media.joycorp.co.kr:4443/live/live_720p/playlist.m3u8
+#EXTINF:-1 tvg-name="韩国女团dj" group-title="其他频道",韩国女团dj
+https://vd3.bdstatic.com/mda-mknba5i60je0d2dn/sc/cae_h264/1637654844357830568/mda-mknba5i60je0d2dn.mp4
 #EXTINF:-1 tvg-id="SBS 스포츠" tvg-name="韩·SBS스포츠" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/SBS 스포츠.png" group-title="其他频道",韩·SBS스포츠
 http://167.88.62.43:64029/0.ts
-#EXTINF:-1 tvg-id="EBS2TV.kr" tvg-name="韩国EBS-2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/EBS_2TV_Logo.svg/960px-EBS_2TV_Logo.svg.png" x-bitrate="1162kbps" x-resolution="711x400" group-title="13#外语",韩国EBS-2
-http://ebsonair.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8
-#EXTINF:-1 tvg-name="韩国EBS2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/EBS_2TV_Logo.svg/960px-EBS_2TV_Logo.svg.png" x-bitrate="627kbps" x-resolution="640x360" group-title="白名单测速",韩国EBS2
-http://ebsonairios.ebs.co.kr/ebs2tablet500k/tablet500k/ebs2tablet500k.index.m3u8?zshijd
-#EXTINF:-1 tvg-id="KBS韩国国际广播电台" tvg-name="KBS韩国国际广播电台" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/KBS_World_%282009%29.svg/330px-KBS_World_%282009%29.svg.png" x-bitrate="160kbps" group-title="15-Radio#华语",KBS韩国国际广播电台
+#EXTINF:-1 tvg-id="KBS韩国国际广播电台" tvg-name="KBS韩国国际广播电台" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/KBS_World_%282009%29.svg/330px-KBS_World_%282009%29.svg.png" x-bitrate="160kbps" group-title="其他频道",KBS韩国国际广播电台
 https://api.xmgspace.me/api/kbs-stream/
-#EXTINF:-1 tvg-id="KTV.kr@SD" tvg-name="KTV (South Korea)" tvg-logo="https://i.ibb.co/WkrLDJW/Screenshot-20230714-135036-removebg-preview.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="Legislative;News",KTV (South Korea)
-https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="PersianaKorea.fr@SD" tvg-name="Persiana Korea" x-bitrate="1495kbps" group-title="Movies",Persiana Korea
-https://korhls.persiana.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="BBSTV.kr@SD" tvg-name="BBS TV (South Korea)" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="Religious",BBS TV (South Korea)
-http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="FGTV.kr@SD" tvg-name="FGTV (South Korea)" tvg-logo="https://i.ibb.co/crxz0fd/yfgc-hearder-logo.png" x-bitrate="2200kbps" x-resolution="1280x720" group-title="Religious",FGTV (South Korea)
-https://fgtvlive.fgtv.com/smil:fgtv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="TVN.cl@SD" tvg-name="TVN" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/tvN.png" x-bitrate="6078kbps" x-resolution="1920x1080" group-title="cl",TVN
-https://iptv.bitred.cl/tvn/index.m3u8
-#EXTINF:-1 tvg-id="TVN.cl@SD" tvg-name="TVN" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/tvN.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="cl",TVN
-http://186.33.57.100:8000/play/a10b/index.m3u8
-#EXTINF:-1 tvg-id="TVN.cl@SD" tvg-name="TVN" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/tvN.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="cl",TVN
-http://138.121.15.230:9002/TVN/index.m3u8
-#EXTINF:-1 tvg-id="TVN.cl@SD" tvg-name="TVN" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/tvN.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="cl",TVN
-http://181.78.88.113:9800/play/a09f/index.m3u8
-#EXTINF:-1 tvg-name="tvN" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/tvN.png" x-bitrate="2192kbps" x-resolution="1280x720" group-title="白名单测速",tvN
-https://backup.760515.xyz/playlist/tvN-playlist.m3u8
-#EXTINF:-1 tvg-id="韩国tvN" tvg-name="tvN" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/tvN.png" x-bitrate="6547kbps" x-resolution="1920x1080" group-title="13#外语",tvN
-https://d2zyqoz1zsj2mq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-i9yul1lyegl6e-ssai-prd/6d07fe2a_003a_4879_acfc_44e3c3c10f03/hls/playlist.m3u8?tvN
-#EXTINF:-1 tvg-id="EBSKids.kr" tvg-name="EBS 키즈" x-bitrate="612kbps" group-title="其他",EBS 키즈
-http://ebsonairios.ebs.co.kr/ebsutablet500k/_definst_/tablet500k/chunklist_w1965791004.m3u8?zshijd
-#EXTINF:-1 tvg-id="韩国KCTV" tvg-name="韩国KCTV" x-bitrate="3775kbps" x-resolution="1920x1080" group-title="其他",韩国KCTV
-http://119.77.96.184:1935/chn21/chn21/chunklist_w252131137.m3u8
-#EXTINF:-1 tvg-name="국악방송" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="白名单测速",국악방송
-https://epg.pw/stream/5f3e490eafd98ed083068a823f7e783790acb0d86d386dccb05d8db5d768f6ac.m3u8
-#EXTINF:-1 tvg-name="韩国阿里郎" x-bitrate="3434kbps" x-resolution="1280x720" group-title="白名单测速",韩国阿里郎
-http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8
-#EXTINF:-1 tvg-name="韩国ArirangTV" x-bitrate="3330kbps" x-resolution="1280x720" group-title="白名单测速",韩国ArirangTV
-http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8
-#EXTINF:-1 tvg-name="韩国BBS불교방송" x-bitrate="2283kbps" x-resolution="1920x1080" group-title="白名单测速",韩国BBS불교방송
-http://bbstv.clouducs.com:1935/bbstv-live/livestream/chunklist.m3u8
-#EXTINF:-1 tvg-name="韩国|BBS" x-bitrate="2286kbps" x-resolution="1280x720" group-title="白名单测速",韩国|BBS
-http://bbstv.clouducs.com:1935/bbstv-live/livestream/chunklist_w1216149699.m3u8
-#EXTINF:-1 tvg-name="韩国-BBS佛教广播" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/BBS佛教广播.png" x-bitrate="2286kbps" x-resolution="1280x720" group-title="白名单测速",韩国-BBS佛教广播
-http://bbstv.clouducs.com:1935/bbstv-live/livestream/chunklist_w1403706733.m3u8
-#EXTINF:-1 tvg-id="EBS1TV.kr" tvg-name="韩国EBS1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/EBS_1TV_Logo.svg/960px-EBS_1TV_Logo.svg.png" x-bitrate="625kbps" x-resolution="640x360" group-title="白名单测速",韩国EBS1
-http://ebsonairios.ebs.co.kr/groundwavetablet500k/tablet500k/playlist.m3u8?zshijd
-#EXTINF:-1 tvg-id="EBS1TV.kr" tvg-name="韩国EBS-1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/EBS_1TV_Logo.svg/960px-EBS_1TV_Logo.svg.png" x-bitrate="1105kbps" group-title="13#外语",韩国EBS-1
-http://ebsonair.ebs.co.kr/groundwavefamilypc/familypc1m/chunklist_w1960240276.m3u8
-#EXTINF:-1 tvg-id="EBS1TV.kr" tvg-name="韩国EBS-1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/EBS_1TV_Logo.svg/960px-EBS_1TV_Logo.svg.png" x-bitrate="1147kbps" x-resolution="711x400" group-title="13#外语",韩国EBS-1
-http://ebsonair.ebs.co.kr/groundwavefamilypc/familypc1m/playlist.m3u8
-#EXTINF:-1 tvg-id="EBSe" tvg-name="韩国-EBSe" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/EBSe.png" x-bitrate="1140kbps" x-resolution="711x400" group-title="白名单测速",韩国-EBSe
-http://ebsonairios.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8
-#EXTINF:-1 tvg-id="EBSEnglish.kr" tvg-name="韩国EBS-E" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/EBSe.png" x-bitrate="1160kbps" x-resolution="711x400" group-title="13#外语",韩国EBS-E
-http://ebsonair.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8
-#EXTINF:-1 tvg-name="🔄韩国歌曲" group-title="白名单测速",🔄韩国歌曲
-https://xn--vusr00g.v.nxog.top/m/tv/xjj.php?id=0
-#EXTINF:-1 tvg-id="KBSLiveCamDokDo.kr" tvg-name="韩国|KBSLIVE" x-bitrate="585kbps" x-resolution="960x540" group-title="白名单测速",韩国|KBSLIVE
-http://kbs-dokdo.gscdn.com/dokdo_300/dokdo_300.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="韩国|KCTV" x-bitrate="4079kbps" x-resolution="1920x1080" group-title="白名单测速",韩国|KCTV
-http://119.77.96.184:1935/chn05/chn05/chunklist_tvbox6.com.m3u8
-#EXTINF:-1 tvg-id="NBS.kr" tvg-name="韩国NBS农业广播" x-bitrate="1474kbps" x-resolution="1280x720" group-title="白名单测速",韩国NBS农业广播
-https://media.joycorp.co.kr:4443/live/live_720p/playlist.m3u8
-#EXTINF:-1 tvg-name="韩国女团dj" group-title="白名单测速",韩国女团dj
-https://vd3.bdstatic.com/mda-mknba5i60je0d2dn/sc/cae_h264/1637654844357830568/mda-mknba5i60je0d2dn.mp4
-#EXTINF:-1 tvg-name="MBC 4" x-bitrate="2592kbps" x-resolution="1920x1080" group-title="国际频道",MBC 4
-http://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8
-#EXTINF:-1 tvg-name="MBC 5" x-bitrate="2651kbps" x-resolution="1920x1080" group-title="国际频道",MBC 5
-http://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
-#EXTINF:-1 tvg-id="MBCMasr.eg@SD" tvg-name="MBC Masr" x-bitrate="3453kbps" x-resolution="960x540" group-title="国际频道",MBC Masr
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mbc_masr/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-name="MBC Masr Drama" tvg-logo="https://media0070.elcinema.com/tvguide/1399_1.png" x-bitrate="2592kbps" x-resolution="1920x1080" group-title="国际频道",MBC Masr Drama
-http://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8
-#EXTINF:-1 tvg-id="MBCPersia.ae@SD" tvg-name="MBC Persia" x-bitrate="4500kbps" x-resolution="1280x720" group-title="国际频道",MBC Persia
-https://hls.mbcpersia.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="TVN.cl@SD" tvg-name="TVN(Chile)" x-bitrate="5280kbps" x-resolution="1920x1080" group-title="白名单测速",TVN(Chile)
-http://15.204.246.24:8080/TVNHD/index.m3u8
-#EXTINF:-1 tvg-id="TVN.do@HD" tvg-name="TVN(DominicanRepublic)[Not24/7]" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/4037-294x165-FFFFFF.jpg" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="白名单测速",TVN(DominicanRepublic)[Not24/7]
-https://5790d294af2dc.streamlock.net/tvn/tvn/playlist.m3u8
-#EXTINF:-1 tvg-id="TVN.pl@SD" tvg-name="TVN(Poland)" x-bitrate="2970kbps" x-resolution="1280x720" group-title="白名单测速",TVN(Poland)
-http://91.226.96.110:5555/tvn/index.m3u8
-#EXTINF:-1 tvg-id="아리랑TV" tvg-name="아리랑TV" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/아리랑TV.png" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="📺其他频道",아리랑TV
+#EXTINF:-1 tvg-id="아리랑TV" tvg-name="아리랑TV" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/아리랑TV.png" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="其他频道",아리랑TV
 https://epg.pw/stream/f71b00bffdc25476502479870351e7f801879a9b7bbce6bc77332b7f8b0dbd7a.m3u8
+#EXTINF:-1 tvg-id="TVN.cl@SD" tvg-name="TVN(Chile)" x-bitrate="5280kbps" x-resolution="1920x1080" group-title="其他频道",TVN(Chile)
+http://15.204.246.24:8080/TVNHD/index.m3u8
+#EXTINF:-1 tvg-id="TVN.do@HD" tvg-name="TVN(DominicanRepublic)[Not24/7]" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/4037-294x165-FFFFFF.jpg" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="其他频道",TVN(DominicanRepublic)[Not24/7]
+https://5790d294af2dc.streamlock.net/tvn/tvn/playlist.m3u8
+#EXTINF:-1 tvg-id="TVN.pl@SD" tvg-name="TVN(Poland)" x-bitrate="2970kbps" x-resolution="1280x720" group-title="其他频道",TVN(Poland)
+http://91.226.96.110:5555/tvn/index.m3u8

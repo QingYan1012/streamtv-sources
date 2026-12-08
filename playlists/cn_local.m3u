@@ -1,10 +1,10 @@
-#EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
+#EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz,https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz,https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_local.m3u"
 #EXTINF:-1 tvg-name="安多卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",安多卫视
 http://s.zssss.eu.org:888/udp/239.94.0.110:5140
 #EXTINF:-1 tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" x-bitrate="4539kbps" x-resolution="1920x1080" group-title="卫视频道",安多卫视
 http://39.164.143.66:13994/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="安多卫视[ipv6]" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="卫视频道",安多卫视[ipv6]
+#EXTINF:-1 tvg-name="安多卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="卫视频道",安多卫视
 https://epg.pw/stream/8e4f0385cec55d0651e098bc548a52dd8948995d4c052205c8667df425adb6c9.m3u8
 #EXTINF:-1 tvg-name="安多卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",安多卫视
 http://171.213.144.137:4022/udp/239.94.0.110:5140
@@ -54,6 +54,8 @@ http://192.151.150.154/live/ahwshd.m3u8
 http://198.204.228.26/live/ahwshd.m3u8
 #EXTINF:-1 tvg-name="安徽卫视移动" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E7%A7%BB%E5%8A%A8.png" x-bitrate="4172kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视移动
 http://39.165.39.49:85/tsfile/live/1134_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="[BD]吉林卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/bd%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8799kbps" x-resolution="1920x1080" group-title="卫视频道",[BD]吉林卫视
+https://epg.pw/stream/657b3cc8f2106d0e0b52d0bc7f0e15db544b37b3e86bf5f486f351b9db61fa2e.m3u8
 #EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png" x-bitrate="9997kbps" x-resolution="1920x1080" group-title="卫视频道",北京卫视
 http://103.72.172.253:8041/hls/345649569/index.m3u8
 #EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png" x-bitrate="8800kbps" x-resolution="1920x1080" group-title="卫视频道",北京卫视
@@ -262,9 +264,9 @@ http://www.3344.uk:8888/rtp/239.77.1.12:5146
 http://lsa.familyds.com:8188/udp/239.77.0.215:5146
 #EXTINF:-1 tvg-name="大湾区卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A7%E6%B9%BE%E5%8C%BA%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",大湾区卫视
 http://lbyjlt.vv5678.cn:8880/udp/239.77.0.215:5146
-#EXTINF:-1 tvg-name="大湾区卫视（海外版）" x-bitrate="1430kbps" group-title="卫视频道",大湾区卫视（海外版）
+#EXTINF:-1 tvg-name="大湾区卫视（海外版）" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A7%E6%B9%BE%E5%8C%BA%E5%8D%AB%E8%A7%86%E6%B5%B7%E5%A4%96%E7%89%88.png" x-bitrate="1430kbps" group-title="卫视频道",大湾区卫视（海外版）
 http://tv.8610000.cn:555/gdtv/gdtv.php?id=46
-#EXTINF:-1 tvg-name="大湾区卫视（海外版）" x-bitrate="1388kbps" group-title="卫视频道",大湾区卫视（海外版）
+#EXTINF:-1 tvg-name="大湾区卫视（海外版）" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A7%E6%B9%BE%E5%8C%BA%E5%8D%AB%E8%A7%86%E6%B5%B7%E5%A4%96%E7%89%88.png" x-bitrate="1388kbps" group-title="卫视频道",大湾区卫视（海外版）
 http://mg.hmysapp.cn:177/gdtv.php?id=46
 #EXTINF:-1 tvg-id="凤凰卫视" tvg-name="凤凰卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%87%A4%E5%87%B0%E5%8D%AB%E8%A7%86.png" x-bitrate="199kbps" group-title="卫视频道",凤凰卫视
 http://122.152.202.33/s/81a8a44f/index.m3u8?id=15
@@ -288,6 +290,46 @@ http://tv.8610000.cn:555/gdtv/gdtv.php?id=51
 http://120.198.86.186:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="广东南方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%97%E6%96%B9%E5%8D%AB%E8%A7%86.png" x-bitrate="2499kbps" x-resolution="1920x1080" group-title="卫视频道",广东南方卫视
 http://120.198.86.251:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="广东卫视 4K" tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="卫视频道",广东卫视
+http://14.145.187.250:4022/rtp/239.77.1.16:5146
+#EXTINF:-1 tvg-id="广东卫视 4K" tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="卫视频道",广东卫视
+http://14.145.187.250:4022/rtp/239.77.1.96:5146
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="10328kbps" x-resolution="1920x1080" group-title="卫视频道",广东卫视
+http://183.11.239.36:808/hls/80/index.m3u8
+#EXTINF:-1 tvg-id="539712" tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="9999kbps" x-resolution="1920x1080" group-title="卫视频道",广东卫视
+http://115.150.63.77:9902/tsfile/live/0001_20.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="9000kbps" x-resolution="1920x1080" group-title="卫视频道",广东卫视
+http://112.123.243.37:50085/tsfile/live/0135_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="8803kbps" x-resolution="1920x1080" group-title="卫视频道",广东卫视
+http://120.198.95.220:9901/tsfile/live/1006_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="8803kbps" x-resolution="1920x1080" group-title="卫视频道",广东卫视
+http://218.104.239.114:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="539712" tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="9116kbps" x-resolution="1920x1080" group-title="卫视频道",广东卫视
+http://120.40.39.246:352/newlive/live/hls/34/live.m3u8
+#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="8801kbps" x-resolution="1920x1080" group-title="卫视频道",广东卫视
+http://120.198.86.186:9901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="8818kbps" x-resolution="1920x1080" group-title="卫视频道",广东卫视
+http://120.238.94.82:9901/tsfile/live/1009_1.m3u8
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="8875kbps" x-resolution="1920x1080" group-title="卫视频道",广东卫视
+http://221.7.175.154:8445/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="8799kbps" x-resolution="1920x1080" group-title="卫视频道",广东卫视
+http://113.90.154.189:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="539712" tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="8664kbps" x-resolution="1920x1080" group-title="卫视频道",广东卫视
+http://125.42.150.191:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="8700kbps" x-resolution="1920x1080" group-title="卫视频道",广东卫视
+http://183.94.146.79:9901/tsfile/live/0142_2.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="8700kbps" x-resolution="1920x1080" group-title="卫视频道",广东卫视
+http://61.136.172.236:9901/tsfile/live/0125_1.m3u8
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="8797kbps" x-resolution="1920x1080" group-title="卫视频道",广东卫视
+http://59.39.89.130:60901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="8298kbps" x-resolution="1920x1080" group-title="卫视频道",广东卫视
+http://222.169.85.8:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="539712" tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="6904kbps" x-resolution="1920x1080" group-title="卫视频道",广东卫视
+http://58.56.162.102:4466/newlive/live/hls/25/live.m3u8
+#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="6589kbps" x-resolution="1920x1080" group-title="卫视频道",广东卫视
+http://59.172.112.202:8000/hls/23/index.m3u8
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="5069kbps" x-resolution="1920x1080" group-title="卫视频道",广东卫视
+http://by4.nty.tv189.cn/live/tm-ysgdws-4000k.m3u8
 #EXTINF:-1 tvg-id="539851" tvg-name="甘肃卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%94%98%E8%82%83%E5%8D%AB%E8%A7%86.png" x-bitrate="10823kbps" x-resolution="1920x1080" group-title="卫视频道",甘肃卫视
 http://111.61.236.247:9081/hls/54/index.m3u8
 #EXTINF:-1 tvg-id="539851" tvg-name="甘肃卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%94%98%E8%82%83%E5%8D%AB%E8%A7%86.png" x-bitrate="10705kbps" x-resolution="1920x1080" group-title="卫视频道",甘肃卫视
@@ -414,6 +456,8 @@ http://221.7.175.154:8445/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
 http://183.11.239.36:808/hls/54/index.m3u8
 #EXTINF:-1 tvg-id="539695" tvg-name="河北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="10698kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
 http://222.89.19.132:808/hls/42/index.m3u8
+#EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="9999kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
+http://221.7.175.127:9901/tsfile/live/1045_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="9302kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
 http://175.8.214.163:9002/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="539695" tvg-name="河北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="9304kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
@@ -426,6 +470,8 @@ http://115.150.63.77:9902/tsfile/live/0001_24.m3u8?key=txiptv&playlive=1&authid=
 http://118.122.144.115:8888/newlive/live/hls/33/live.m3u8
 #EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8800kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
 http://112.123.243.37:50085/tsfile/live/0018_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8736kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
+http://61.136.172.236:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8300kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
 http://61.138.128.226:29901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
@@ -444,10 +490,6 @@ http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8
 http://198.204.228.26/live/hebws.m3u8
 #EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",河北卫视
 http://s.zssss.eu.org:888/udp/239.94.0.86:5140
-#EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="9999kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
-http://221.7.175.127:9901/tsfile/live/1045_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8736kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
-http://61.136.172.236:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="539692" tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="10726kbps" x-resolution="1920x1080" group-title="卫视频道",湖北卫视
 http://222.89.19.132:808/hls/47/index.m3u8
 #EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="9217kbps" x-resolution="1920x1080" group-title="卫视频道",湖北卫视
@@ -616,6 +658,46 @@ http://113.64.92.29:4022/rtp/239.253.43.101:5146
 https://livelyws1.chinamcache.com/lyws/newlive_zb03.m3u8?auth_key=1767148001-0-0-0650c6542c331540df214a79a09a2356
 #EXTINF:-1 tvg-name="海南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",海南卫视
 http://s.zssss.eu.org:888/udp/239.94.0.100:5140
+#EXTINF:-1 tvg-id="湖南卫视 4K" tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="卫视频道",湖南卫视
+http://113.64.92.29:4022/rtp/239.77.1.30:5146
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="12126kbps" x-resolution="1920x1080" group-title="卫视频道",湖南卫视
+http://221.7.175.154:8445/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="539731" tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="卫视频道",湖南卫视
+https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8801kbps" x-resolution="1920x1080" group-title="卫视频道",湖南卫视
+http://118.193.115.2:9901/tsfile/live/0128_2.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="539731" tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8965kbps" x-resolution="1920x1080" group-title="卫视频道",湖南卫视
+http://118.122.144.115:8888/newlive/live/hls/30/live.m3u8
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8800kbps" x-resolution="1920x1080" group-title="卫视频道",湖南卫视
+http://112.123.243.37:50085/tsfile/live/1002_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8801kbps" x-resolution="1920x1080" group-title="卫视频道",湖南卫视
+http://218.104.239.114:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="9133kbps" x-resolution="1920x1080" group-title="卫视频道",湖南卫视
+http://58.56.162.102:4466/newlive/live/hls/18/live.m3u8
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8807kbps" x-resolution="1920x1080" group-title="卫视频道",湖南卫视
+http://120.198.86.186:9901/tsfile/live/1058_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8961kbps" x-resolution="1920x1080" group-title="卫视频道",湖南卫视
+http://221.226.51.220:50081/newlive/live/hls/29/live.m3u8
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8999kbps" x-resolution="1920x1080" group-title="卫视频道",湖南卫视
+http://115.150.63.77:9902/tsfile/live/1064_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8668kbps" x-resolution="1920x1080" group-title="卫视频道",湖南卫视
+http://125.42.150.191:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8649kbps" x-resolution="1920x1080" group-title="卫视频道",湖南卫视
+http://183.94.146.79:9901/tsfile/live/0128_2.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8799kbps" x-resolution="1920x1080" group-title="卫视频道",湖南卫视
+http://111.59.24.227:8181/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8555kbps" x-resolution="1920x1080" group-title="卫视频道",湖南卫视
+http://59.172.112.202:8000/hls/18/index.m3u8
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8664kbps" x-resolution="1920x1080" group-title="卫视频道",湖南卫视
+http://49.87.154.246:10091/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8717kbps" x-resolution="1920x1080" group-title="卫视频道",湖南卫视
+http://61.136.172.236:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8298kbps" x-resolution="1920x1080" group-title="卫视频道",湖南卫视
+http://61.138.128.226:29901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="539731" tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",湖南卫视
+http://74.91.26.218:82/live/hnwshd.m3u8
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",湖南卫视
+http://39.77.159.206:4002/rtp/239.253.254.82:8000
 #EXTINF:-1 tvg-name="💚湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%F0%9F%92%9A%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="12638kbps" x-resolution="1920x1080" group-title="卫视频道",💚湖南卫视
 http://218.77.84.102:85/tsfile/live/145/2001_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-name="湖南卫视F" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86f.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",湖南卫视F
@@ -678,8 +760,6 @@ http://61.136.172.236:9901/tsfile/live/0116_1.m3u8
 http://61.136.172.236:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="吉林卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8300kbps" x-resolution="1920x1080" group-title="卫视频道",吉林卫视
 http://61.138.128.226:29901/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="[BD]吉林卫视[ipv6]" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8799kbps" x-resolution="1920x1080" group-title="卫视频道",[BD]吉林卫视[ipv6]
-https://epg.pw/stream/657b3cc8f2106d0e0b52d0bc7f0e15db544b37b3e86bf5f486f351b9db61fa2e.m3u8
 #EXTINF:-1 tvg-id="539864" tvg-name="吉林卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4929kbps" x-resolution="1920x1080" group-title="卫视频道",吉林卫视
 http://112.27.5.218:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="农林卫视" tvg-name="吉林卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4815kbps" x-resolution="1920x1080" group-title="卫视频道",吉林卫视
@@ -758,6 +838,8 @@ http://120.198.86.186:9901/tsfile/live/1066_1.m3u8?key=txiptv&playlive=1&authid=
 http://61.136.172.236:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="539876" tvg-name="江西卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="8799kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视
 http://115.150.63.77:9902/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="8622kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视
+http://61.136.172.236:9901/tsfile/live/0138_1.m3u8
 #EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="7997kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视
 http://60.187.246.34:85/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="5572kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视
@@ -776,8 +858,6 @@ http://192.151.150.154/live/jxwshd.m3u8
 http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视
 http://by4.nty.tv189.cn/live/tm-ysjxws-4000k.m3u8
-#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="8622kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视
-http://61.136.172.236:9901/tsfile/live/0138_1.m3u8
 #EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",江西卫视
 http://183.162.205.235:4022/rtp/238.1.78.26:6136
 #EXTINF:-1 tvg-id="572182" tvg-name="康巴卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="卫视频道",康巴卫视
@@ -1084,6 +1164,8 @@ http://38.75.136.137:98/gslb/dsdqpub/sdjy.m3u8?auth=testpub
 http://198.204.228.26/live/sdjy.m3u8
 #EXTINF:-1 tvg-name="山东教育卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86.png" x-bitrate="2167kbps" x-resolution="1280x720" group-title="卫视频道",山东教育卫视
 http://114.228.118.207:7788/609154353
+#EXTINF:-1 tvg-id="539861" tvg-name="山东教育卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86.png" x-bitrate="2444kbps" x-resolution="1280x720" group-title="卫视频道",山东教育卫视
+http://mg.cttv.vip/609154353
 #EXTINF:-1 tvg-name="山东教育卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",山东教育卫视
 http://112.192.73.50:8484/rtp/239.0.0.197:5140
 #EXTINF:-1 tvg-name="山东教育卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",山东教育卫视
@@ -1094,8 +1176,6 @@ http://xmzj.f3322.net:8188/udp/239.94.0.106:5140
 http://s.zssss.eu.org:888/udp/239.94.0.106:5140
 #EXTINF:-1 tvg-name="山东教育卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",山东教育卫视
 http://ddns.55682750.xyz:18888/udp/239.94.0.106:5140
-#EXTINF:-1 tvg-id="539861" tvg-name="山东教育卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86.png" x-bitrate="2444kbps" x-resolution="1280x720" group-title="卫视频道",山东教育卫视
-http://mg.cttv.vip/609154353
 #EXTINF:-1 tvg-id="539740" tvg-name="山东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="卫视频道",山东卫视
 http://173.208.212.130:8181/720p/sdws.m3u8
 #EXTINF:-1 tvg-id="539740" tvg-name="山东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="11029kbps" x-resolution="1920x1080" group-title="卫视频道",山东卫视
@@ -1148,12 +1228,12 @@ http://120.238.84.45:9901/tsfile/live/1035_1.m3u8?key=txiptv&playlive=1&authid=0
 http://120.237.39.10:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-name="少儿卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B0%91%E5%84%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="2739kbps" x-resolution="1280x720" group-title="卫视频道",少儿卫视
 http://120.196.235.42:9901/tsfile/live/1038_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="上海卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%8A%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="8302kbps" x-resolution="1920x1080" group-title="卫视频道",上海卫视
+http://222.169.85.8:9901/tsfile/live/0018_1.m3u8
 #EXTINF:-1 tvg-id="上海卫视" tvg-name="上海卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%8A%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="2522kbps" x-resolution="1280x720" group-title="卫视频道",上海卫视
 http://36.136.38.87:9901/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="上海卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%8A%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="2599kbps" x-resolution="1280x720" group-title="卫视频道",上海卫视
 http://36.136.38.87:85/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="上海卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%8A%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="8302kbps" x-resolution="1920x1080" group-title="卫视频道",上海卫视
-http://222.169.85.8:9901/tsfile/live/0018_1.m3u8
 #EXTINF:-1 tvg-id="539632" tvg-name="三沙卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" x-bitrate="10428kbps" x-resolution="1920x1080" group-title="卫视频道",三沙卫视
 http://183.11.239.36:808/hls/76/index.m3u8
 #EXTINF:-1 tvg-id="539632" tvg-name="三沙卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" x-bitrate="8976kbps" x-resolution="1920x1080" group-title="卫视频道",三沙卫视
@@ -1178,16 +1258,16 @@ http://61.138.128.226:29901/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid
 http://14.145.187.250:4022/rtp/239.253.43.113:5146
 #EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",三沙卫视
 http://14.145.187.250:4022/rtp/239.77.1.117:5146
+#EXTINF:-1 tvg-name="三沙卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",三沙卫视
+http://114.254.36.150:8888/rtp/239.3.1.155:4120
+#EXTINF:-1 tvg-name="三沙卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",三沙卫视
+http://183.162.205.235:4022/rtp/238.1.78.27:6144
 #EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" x-bitrate="974kbps" group-title="卫视频道",三沙卫视
 https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8
 #EXTINF:-1 tvg-name="三沙卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",三沙卫视
 http://ddns.55682750.xyz:18888/udp/239.94.0.105:5140
 #EXTINF:-1 tvg-name="三沙卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",三沙卫视
 http://xmzj.f3322.net:8188/udp/239.94.0.105:5140
-#EXTINF:-1 tvg-name="三沙卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",三沙卫视
-http://114.254.36.150:8888/rtp/239.3.1.155:4120
-#EXTINF:-1 tvg-name="三沙卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",三沙卫视
-http://183.162.205.235:4022/rtp/238.1.78.27:6144
 #EXTINF:-1 tvg-id="539843" tvg-name="山西卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="10231kbps" x-resolution="1920x1080" group-title="卫视频道",山西卫视
 http://222.89.19.132:808/hls/56/index.m3u8
 #EXTINF:-1 tvg-id="539843" tvg-name="山西卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="9979kbps" x-resolution="1920x1080" group-title="卫视频道",山西卫视
@@ -1400,12 +1480,12 @@ http://218.13.170.98:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0
 http://by4.nty.tv189.cn/live/tm-dxxzws-4000k.m3u8
 #EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="3638kbps" x-resolution="1920x1080" group-title="卫视频道",西藏卫视
 http://feiniu-nas.xipinju.top:8767/xizangws.m3u8
-#EXTINF:-1 tvg-id="香港卫视" tvg-name="香港卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%A6%99%E6%B8%AF%E5%8D%AB%E8%A7%86.png" x-bitrate="160kbps" group-title="卫视频道",香港卫视
-https://piccpndali.v.myalicdn.com/audio/xianggangweishi_2.m3u8
 #EXTINF:-1 tvg-id="香港卫视" tvg-name="香港卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%A6%99%E6%B8%AF%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",香港卫视
 https://epg.pw/stream/ad0b854c8dbe94e0e45c618aa5a6da822e8437f77ae84fdf6718423015495aaa.m3u8
 #EXTINF:-1 tvg-id="香港卫视" tvg-name="香港卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%A6%99%E6%B8%AF%E5%8D%AB%E8%A7%86.png" x-bitrate="140kbps" x-resolution="1920x1080" group-title="卫视频道",香港卫视
 https://piccpndks.v.kcdnvip.com/audio/xianggangweishi_2.m3u8
+#EXTINF:-1 tvg-id="香港卫视" tvg-name="香港卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%A6%99%E6%B8%AF%E5%8D%AB%E8%A7%86.png" x-bitrate="160kbps" group-title="卫视频道",香港卫视
+https://piccpndali.v.myalicdn.com/audio/xianggangweishi_2.m3u8
 #EXTINF:-1 tvg-name="香港卫视文旅" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%A6%99%E6%B8%AF%E5%8D%AB%E8%A7%86%E6%96%87%E6%97%85.png" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="卫视频道",香港卫视文旅
 https://epg.pw/stream/092a08c73e2f252b5b864bbf21fc7753e7c59c706165977ab071e8b2216da0cb.m3u8
 #EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" x-bitrate="10479kbps" x-resolution="1920x1080" group-title="卫视频道",新疆卫视
@@ -1502,10 +1582,14 @@ http://s.zssss.eu.org:888/udp/239.94.0.104:5140
 http://183.237.71.182:40000/hls/60/index.m3u8
 #EXTINF:-1 tvg-name="延边卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BB%B6%E8%BE%B9%E5%8D%AB%E8%A7%86.png" x-bitrate="2499kbps" x-resolution="1280x720" group-title="卫视频道",延边卫视
 http://61.138.128.226:29901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="延边卫视" tvg-name="延边卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BB%B6%E8%BE%B9%E5%8D%AB%E8%A7%86.png" x-bitrate="1882kbps" group-title="卫视频道",延边卫视
+https://srs.iyb983.cn/video/CYS/index.m3u8
 #EXTINF:-1 tvg-name="延边卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BB%B6%E8%BE%B9%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",延边卫视
 http://112.192.73.50:8484/rtp/239.0.0.76:5140
 #EXTINF:-1 tvg-name="延边卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BB%B6%E8%BE%B9%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",延边卫视
 http://171.213.144.137:4022/udp/239.94.0.107:5140
+#EXTINF:-1 tvg-id="延边卫视" tvg-name="延边卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BB%B6%E8%BE%B9%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",延边卫视
+http://14.145.187.250:4022/rtp/239.77.1.99:5146
 #EXTINF:-1 tvg-name="延边卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BB%B6%E8%BE%B9%E5%8D%AB%E8%A7%86.png" x-bitrate="1013kbps" group-title="卫视频道",延边卫视
 http://stream2.jlntv.cn/jlyb/sd/live.m3u8
 #EXTINF:-1 tvg-name="延边卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BB%B6%E8%BE%B9%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",延边卫视
@@ -1514,10 +1598,6 @@ http://s.zssss.eu.org:888/udp/239.94.0.107:5140
 http://ddns.55682750.xyz:18888/udp/239.94.0.107:5140
 #EXTINF:-1 tvg-name="延边卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BB%B6%E8%BE%B9%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",延边卫视
 http://xmzj.f3322.net:8188/udp/239.94.0.107:5140
-#EXTINF:-1 tvg-id="延边卫视" tvg-name="延边卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BB%B6%E8%BE%B9%E5%8D%AB%E8%A7%86.png" x-bitrate="1882kbps" group-title="卫视频道",延边卫视
-https://srs.iyb983.cn/video/CYS/index.m3u8
-#EXTINF:-1 tvg-id="延边卫视" tvg-name="延边卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BB%B6%E8%BE%B9%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",延边卫视
-http://14.145.187.250:4022/rtp/239.77.1.99:5146
 #EXTINF:-1 tvg-id="延边卫视" tvg-name="延边卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BB%B6%E8%BE%B9%E5%8D%AB%E8%A7%86.png" x-bitrate="225kbps" group-title="卫视频道",延边卫视
 http://satellitepull.cnr.cn/live/wxybws/playlist.m3u8
 #EXTINF:-1 tvg-id="539641" tvg-name="云南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="10368kbps" x-resolution="1920x1080" group-title="卫视频道",云南卫视
@@ -1562,6 +1642,46 @@ http://sagrad.org:8181/3m1080p/ynws.m3u8
 http://ddns.55682750.xyz:18888/udp/239.94.0.90:5140
 #EXTINF:-1 tvg-name="综合卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%BB%BC%E5%90%88%E5%8D%AB%E8%A7%86.png" x-bitrate="2737kbps" x-resolution="1280x720" group-title="卫视频道",综合卫视
 http://120.196.235.42:9901/tsfile/live/1085_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="浙江卫视 4K" tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="卫视频道",浙江卫视
+http://183.33.58.3:8686/rtp/239.77.1.32:5146
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="1920x1080" group-title="卫视频道",浙江卫视
+https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="8999kbps" x-resolution="1920x1080" group-title="卫视频道",浙江卫视
+http://112.123.243.37:50085/tsfile/live/0019_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="8803kbps" x-resolution="1920x1080" group-title="卫视频道",浙江卫视
+http://218.104.239.114:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="8801kbps" x-resolution="1920x1080" group-title="卫视频道",浙江卫视
+http://61.143.43.2:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="8801kbps" x-resolution="1920x1080" group-title="卫视频道",浙江卫视
+http://120.198.86.186:9901/tsfile/live/1059_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="9001kbps" x-resolution="1920x1080" group-title="卫视频道",浙江卫视
+http://115.150.63.77:9902/tsfile/live/1065_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="8704kbps" x-resolution="1920x1080" group-title="卫视频道",浙江卫视
+http://61.136.172.236:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="539700" tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="8163kbps" x-resolution="1920x1080" group-title="卫视频道",浙江卫视
+http://183.11.239.36:808/hls/37/index.m3u8
+#EXTINF:-1 tvg-id="539700" tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="5339kbps" x-resolution="1920x1080" group-title="卫视频道",浙江卫视
+http://ali-m-l.cztv.com/channels/lantian/channel15/1080p.m3u8
+#EXTINF:-1 tvg-id="539700" tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="5360kbps" x-resolution="1920x1080" group-title="卫视频道",浙江卫视
+http://112.27.5.218:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="539700" tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",浙江卫视
+http://107.150.60.122/live/zjwshd.m3u8
+#EXTINF:-1 tvg-id="539700" tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",浙江卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=zjwshd
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",浙江卫视
+http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
+#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",浙江卫视
+http://39.77.159.206:4002/rtp/239.253.254.84:8000
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",浙江卫视
+http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
+#EXTINF:-1 tvg-id="539700" tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="3635kbps" x-resolution="1920x1080" group-title="卫视频道",浙江卫视
+http://204.12.221.218:8181/3m1080p/zjws.m3u8
+#EXTINF:-1 tvg-id="539700" tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="3411kbps" x-resolution="1280x720" group-title="卫视频道",浙江卫视
+http://173.208.212.130:8181/720p/zjws.m3u8
+#EXTINF:-1 tvg-id="539700" tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="3411kbps" x-resolution="1280x720" group-title="卫视频道",浙江卫视
+http://38.75.136.137:98/gslb/dsdqpub/zjwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="3411kbps" x-resolution="1280x720" group-title="卫视频道",浙江卫视
+http://192.151.150.154/live/zjwshd.m3u8
 #EXTINF:-1 tvg-id="539790" tvg-name="重庆卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="13246kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
 http://221.7.175.154:8445/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="539790" tvg-name="重庆卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="10911kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
@@ -1606,60 +1726,60 @@ http://112.123.243.37:50085/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid
 http://zh.sqitv.com:888/hls/62/index.m3u8
 #EXTINF:-1 tvg-id="安徽卫视伴音" tvg-name="安徽卫视伴音" tvg-logo="https://epg.112114.xyz/logo/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" x-bitrate="156kbps" group-title="卫视频道",安徽卫视伴音
 https://piccpndali.v.myalicdn.com/audio/anhui_2.m3u8
-#EXTINF:-1 tvg-id="北京卫视伴音" tvg-name="北京卫视伴音" tvg-logo="https://gitee.com/suxuang/logo/raw/master/logo/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png" x-bitrate="156kbps" group-title="卫视频道",北京卫视伴音
+#EXTINF:-1 tvg-id="北京卫视伴音" tvg-name="北京卫视伴音" x-bitrate="156kbps" group-title="卫视频道",北京卫视伴音
 https://piccpndali.v.myalicdn.com/audio/btv1_2.m3u8
 #EXTINF:-1 tvg-id="东方卫视伴音" tvg-name="东方卫视伴音" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" x-bitrate="155kbps" group-title="卫视频道",东方卫视伴音
 https://piccpndali.v.myalicdn.com/audio/dongfang_2.m3u8
 #EXTINF:-1 tvg-name="东方卫视伴音" tvg-logo="http://ghp.keleyaa.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/东方卫视.png" x-bitrate="214kbps" group-title="卫视频道",东方卫视伴音
 http://satellitepull.cnr.cn/live/wx32dfws/playlist.m3u8
-#EXTINF:-1 tvg-id="湖北卫视伴音" tvg-name="湖北卫视伴音" tvg-logo="https://gitee.com/suxuang/logo/raw/master/logo/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="156kbps" group-title="卫视频道",湖北卫视伴音
+#EXTINF:-1 tvg-id="湖北卫视伴音" tvg-name="湖北卫视伴音" x-bitrate="156kbps" group-title="卫视频道",湖北卫视伴音
 https://piccpndali.v.myalicdn.com/audio/hubei_2.m3u8
-#EXTINF:-1 tvg-id="辽宁卫视伴音" tvg-name="辽宁卫视伴音" tvg-logo="https://gitee.com/suxuang/logo/raw/master/logo/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png" x-bitrate="157kbps" group-title="卫视频道",辽宁卫视伴音
+#EXTINF:-1 tvg-id="辽宁卫视伴音" tvg-name="辽宁卫视伴音" x-bitrate="157kbps" group-title="卫视频道",辽宁卫视伴音
 https://piccpndali.v.myalicdn.com/audio/liaoning_2.m3u8
-#EXTINF:-1 tvg-id="四川卫视伴音" tvg-name="四川卫视伴音" tvg-logo="https://gitee.com/suxuang/logo/raw/master/logo/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="155kbps" group-title="卫视频道",四川卫视伴音
+#EXTINF:-1 tvg-id="四川卫视伴音" tvg-name="四川卫视伴音" x-bitrate="155kbps" group-title="卫视频道",四川卫视伴音
 https://piccpndali.v.myalicdn.com/audio/sichuan_2.m3u8
-#EXTINF:-1 tvg-id="山东卫视伴音" tvg-name="山东卫视伴音" tvg-logo="https://gitee.com/suxuang/logo/raw/master/logo/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="156kbps" group-title="卫视频道",山东卫视伴音
+#EXTINF:-1 tvg-id="山东卫视伴音" tvg-name="山东卫视伴音" x-bitrate="156kbps" group-title="卫视频道",山东卫视伴音
 https://piccpndali.v.myalicdn.com/audio/shandong_2.m3u8
-#EXTINF:-1 tvg-id="天津卫视伴音" tvg-name="天津卫视伴音" tvg-logo="https://gitee.com/suxuang/logo/raw/master/logo/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" x-bitrate="156kbps" group-title="卫视频道",天津卫视伴音
+#EXTINF:-1 tvg-id="天津卫视伴音" tvg-name="天津卫视伴音" x-bitrate="156kbps" group-title="卫视频道",天津卫视伴音
 https://piccpndali.v.myalicdn.com/audio/tianjin_2.m3u8
-#EXTINF:-1 tvg-id="539726" tvg-name="北京卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864K.png" x-bitrate="24995kbps" x-resolution="3840x2160" group-title="4K/超高清",北京卫视4K
+#EXTINF:-1 tvg-id="539726" tvg-name="北京卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864k.png" x-bitrate="24995kbps" x-resolution="3840x2160" group-title="4K/超高清",北京卫视4K
 http://121.19.134.70:808/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="539726" tvg-name="北京卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",北京卫视4K
+#EXTINF:-1 tvg-id="539726" tvg-name="北京卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",北京卫视4K
 http://107.150.60.122/live/bjwshd.m3u8
-#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",北京卫视4K
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",北京卫视4K
 http://110.40.170.5:8890/diai/live_iptv.php?id=23&token=sfjfd78tfk
-#EXTINF:-1 tvg-id="北京卫视4K超高清" tvg-name="北京卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",北京卫视4K
+#EXTINF:-1 tvg-id="北京卫视4K超高清" tvg-name="北京卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",北京卫视4K
 http://14.145.187.250:4022/rtp/239.77.0.2:5146
-#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",北京卫视4K
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",北京卫视4K
 http://110.72.84.64:808/hls/137/index.m3u8
-#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",北京卫视4K
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",北京卫视4K
 http://60.220.167.47:9003/hls/20/index.m3u8
-#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",北京卫视4K
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",北京卫视4K
 http://110.72.84.64:808/hls/1005/index.m3u8
-#EXTINF:-1 tvg-name="北京卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",北京卫视4K
+#EXTINF:-1 tvg-name="北京卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",北京卫视4K
 http://110.72.84.44:808/hls/137/index.m3u8
-#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",北京卫视4K
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",北京卫视4K
 http://60.220.167.63:9003/hls/20/index.m3u8
-#EXTINF:-1 tvg-id="北京卫视4K超高清" tvg-name="北京卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",北京卫视4K
+#EXTINF:-1 tvg-id="北京卫视4K超高清" tvg-name="北京卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",北京卫视4K
 http://14.145.187.250:4022/rtp/239.77.0.233:5146
-#EXTINF:-1 tvg-name="北京卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",北京卫视4K
+#EXTINF:-1 tvg-name="北京卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",北京卫视4K
 http://183.162.205.235:4022/rtp/238.1.79.24:4304
-#EXTINF:-1 tvg-name="北京卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",北京卫视4K
+#EXTINF:-1 tvg-name="北京卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",北京卫视4K
 http://114.228.118.207:7788/630287636
-#EXTINF:-1 tvg-id="北京卫视4K超高清" tvg-name="北京卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",北京卫视4K
+#EXTINF:-1 tvg-id="北京卫视4K超高清" tvg-name="北京卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",北京卫视4K
 http://14.145.187.250:4022/rtp/239.77.0.3:5146
-#EXTINF:-1 tvg-id="539726" tvg-name="北京卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",北京卫视4K
-http://sagrad.org:8181/3m1080p/bjws.m3u8
-#EXTINF:-1 tvg-name="北京卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",北京卫视4K
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476912.m3u8
-#EXTINF:-1 tvg-name="北京卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",北京卫视4K
-http://emby.xlangnan.cn:8189/rtp/239.254.201.68:6000
-#EXTINF:-1 tvg-name="北京卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",北京卫视4K
-http://xmzj.f3322.net:8188/udp/239.94.0.112:5140
-#EXTINF:-1 tvg-name="北京卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",北京卫视4K
-http://xmzj.f3322.net:8188/udp/239.94.0.111:5140
-#EXTINF:-1 tvg-id="北京卫视4K超高清" tvg-name="北京卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",北京卫视4K
+#EXTINF:-1 tvg-id="北京卫视4K超高清" tvg-name="北京卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",北京卫视4K
 http://14.145.187.250:4022/rtp/239.77.1.13:5146
+#EXTINF:-1 tvg-id="539726" tvg-name="北京卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",北京卫视4K
+http://sagrad.org:8181/3m1080p/bjws.m3u8
+#EXTINF:-1 tvg-name="北京卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",北京卫视4K
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476912.m3u8
+#EXTINF:-1 tvg-name="北京卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",北京卫视4K
+http://emby.xlangnan.cn:8189/rtp/239.254.201.68:6000
+#EXTINF:-1 tvg-name="北京卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",北京卫视4K
+http://xmzj.f3322.net:8188/udp/239.94.0.112:5140
+#EXTINF:-1 tvg-name="北京卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",北京卫视4K
+http://xmzj.f3322.net:8188/udp/239.94.0.111:5140
 #EXTINF:-1 tvg-name="东方卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",东方卫视4K
 http://198.204.228.26/live/dfws4k.m3u8
 #EXTINF:-1 tvg-name="东方卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",东方卫视4K
@@ -1698,126 +1818,46 @@ http://xmzj.f3322.net:8188/udp/239.94.0.120:5140
 http://xmzj.f3322.net:8188/udp/239.94.0.119:5140
 #EXTINF:-1 tvg-id="东方卫视4K" tvg-name="东方卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",东方卫视4K
 https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
-#EXTINF:-1 tvg-id="广东卫视 4K" tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视
-http://14.145.187.250:4022/rtp/239.77.1.16:5146
-#EXTINF:-1 tvg-id="广东卫视 4K" tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视
-http://14.145.187.250:4022/rtp/239.77.1.96:5146
-#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="10328kbps" x-resolution="1920x1080" group-title="卫视频道",广东卫视
-http://183.11.239.36:808/hls/80/index.m3u8
-#EXTINF:-1 tvg-id="539712" tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="9999kbps" x-resolution="1920x1080" group-title="卫视频道",广东卫视
-http://115.150.63.77:9902/tsfile/live/0001_20.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="9000kbps" x-resolution="1920x1080" group-title="卫视频道",广东卫视
-http://112.123.243.37:50085/tsfile/live/0135_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="8803kbps" x-resolution="1920x1080" group-title="卫视频道",广东卫视
-http://120.198.95.220:9901/tsfile/live/1006_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="8803kbps" x-resolution="1920x1080" group-title="卫视频道",广东卫视
-http://218.104.239.114:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="539712" tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="9116kbps" x-resolution="1920x1080" group-title="卫视频道",广东卫视
-http://120.40.39.246:352/newlive/live/hls/34/live.m3u8
-#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="8801kbps" x-resolution="1920x1080" group-title="卫视频道",广东卫视
-http://120.198.86.186:9901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="8818kbps" x-resolution="1920x1080" group-title="卫视频道",广东卫视
-http://120.238.94.82:9901/tsfile/live/1009_1.m3u8
-#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="8875kbps" x-resolution="1920x1080" group-title="卫视频道",广东卫视
-http://221.7.175.154:8445/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="8799kbps" x-resolution="1920x1080" group-title="卫视频道",广东卫视
-http://113.90.154.189:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="539712" tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="8664kbps" x-resolution="1920x1080" group-title="卫视频道",广东卫视
-http://125.42.150.191:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="8700kbps" x-resolution="1920x1080" group-title="卫视频道",广东卫视
-http://183.94.146.79:9901/tsfile/live/0142_2.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="8700kbps" x-resolution="1920x1080" group-title="卫视频道",广东卫视
-http://61.136.172.236:9901/tsfile/live/0125_1.m3u8
-#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="8797kbps" x-resolution="1920x1080" group-title="卫视频道",广东卫视
-http://59.39.89.130:60901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="8298kbps" x-resolution="1920x1080" group-title="卫视频道",广东卫视
-http://222.169.85.8:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="539712" tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="6904kbps" x-resolution="1920x1080" group-title="卫视频道",广东卫视
-http://58.56.162.102:4466/newlive/live/hls/25/live.m3u8
-#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="6589kbps" x-resolution="1920x1080" group-title="卫视频道",广东卫视
-http://59.172.112.202:8000/hls/23/index.m3u8
-#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="5069kbps" x-resolution="1920x1080" group-title="卫视频道",广东卫视
-http://by4.nty.tv189.cn/live/tm-ysgdws-4000k.m3u8
-#EXTINF:-1 tvg-id="539712" tvg-name="广东卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视4K
+#EXTINF:-1 tvg-id="539712" tvg-name="广东卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视4K
 http://192.151.150.154/live/gdwshd.m3u8
-#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视4K
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视4K
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdws4k
-#EXTINF:-1 tvg-name="广东卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视4K
+#EXTINF:-1 tvg-name="广东卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视4K
 http://192.151.150.154/live/gdws4k.m3u8
-#EXTINF:-1 tvg-id="539712" tvg-name="广东卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视4K
+#EXTINF:-1 tvg-id="539712" tvg-name="广东卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视4K
 http://198.204.228.26/live/gdwshd.m3u8
-#EXTINF:-1 tvg-name="广东卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视4K
+#EXTINF:-1 tvg-name="广东卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视4K
 http://107.150.60.122/live/gdws4k.m3u8
-#EXTINF:-1 tvg-name="广东卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视4K
+#EXTINF:-1 tvg-name="广东卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视4K
 http://204.12.221.218:8181/3m1080p/gdws4k.m3u8
-#EXTINF:-1 tvg-name="广东卫视4k" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视4k
+#EXTINF:-1 tvg-name="广东卫视4k" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视4k
 http://198.204.228.26/live/gdws4k.m3u8
-#EXTINF:-1 tvg-name="广东卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视4K
+#EXTINF:-1 tvg-name="广东卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视4K
 http://173.208.212.130:8181/720p/gdws4k.m3u8
-#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视4K
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视4K
 http://204.12.221.218:8181/3m1080p/gdwshd.m3u8
-#EXTINF:-1 tvg-name="广东卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视4K
+#EXTINF:-1 tvg-name="广东卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视4K
 http://110.72.84.64:808/hls/11/index.m3u8
-#EXTINF:-1 tvg-name="广东卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视4K
+#EXTINF:-1 tvg-name="广东卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视4K
 http://110.72.84.44:808/hls/11/index.m3u8
-#EXTINF:-1 tvg-name="广东卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视4K
+#EXTINF:-1 tvg-name="广东卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视4K
 http://60.220.167.47:9003/hls/37/index.m3u8
-#EXTINF:-1 tvg-name="广东卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视4K
+#EXTINF:-1 tvg-name="广东卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视4K
 http://175.8.214.163:9002/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="广东卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视4K
+#EXTINF:-1 tvg-name="广东卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视4K
 http://60.220.167.63:9003/hls/37/index.m3u8
-#EXTINF:-1 tvg-name="广东卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视4K
+#EXTINF:-1 tvg-name="广东卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视4K
 http://183.162.205.235:4022/rtp/238.1.79.25:4312
-#EXTINF:-1 tvg-id="广东卫视4K超高清" tvg-name="广东卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视4K
+#EXTINF:-1 tvg-id="广东卫视4K超高清" tvg-name="广东卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视4K
 http://14.145.187.250:4022/rtp/239.77.0.66:5146
-#EXTINF:-1 tvg-id="广东卫视4K超高清" tvg-name="广东卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视4K
+#EXTINF:-1 tvg-id="广东卫视4K超高清" tvg-name="广东卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视4K
 http://14.145.187.250:4022/rtp/239.77.0.65:5146
-#EXTINF:-1 tvg-name="广东卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视4K
+#EXTINF:-1 tvg-name="广东卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视4K
 http://61.138.99.166:10080/hls/79/index.m3u8
-#EXTINF:-1 tvg-name="广东卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视4K
+#EXTINF:-1 tvg-name="广东卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视4K
 http://cloud.sunrisecom.wang:8888/rtp/233.18.204.218:5140
-#EXTINF:-1 tvg-name="广东卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视4K
+#EXTINF:-1 tvg-name="广东卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",广东卫视4K
 http://ddns.55682750.xyz:18888/udp/239.94.0.114:5140
-#EXTINF:-1 tvg-id="湖南卫视 4K" tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",湖南卫视
-http://113.64.92.29:4022/rtp/239.77.1.30:5146
-#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="12126kbps" x-resolution="1920x1080" group-title="卫视频道",湖南卫视
-http://221.7.175.154:8445/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="539731" tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="卫视频道",湖南卫视
-https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8
-#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8801kbps" x-resolution="1920x1080" group-title="卫视频道",湖南卫视
-http://118.193.115.2:9901/tsfile/live/0128_2.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="539731" tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8965kbps" x-resolution="1920x1080" group-title="卫视频道",湖南卫视
-http://118.122.144.115:8888/newlive/live/hls/30/live.m3u8
-#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8800kbps" x-resolution="1920x1080" group-title="卫视频道",湖南卫视
-http://112.123.243.37:50085/tsfile/live/1002_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8801kbps" x-resolution="1920x1080" group-title="卫视频道",湖南卫视
-http://218.104.239.114:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="9133kbps" x-resolution="1920x1080" group-title="卫视频道",湖南卫视
-http://58.56.162.102:4466/newlive/live/hls/18/live.m3u8
-#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8807kbps" x-resolution="1920x1080" group-title="卫视频道",湖南卫视
-http://120.198.86.186:9901/tsfile/live/1058_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8961kbps" x-resolution="1920x1080" group-title="卫视频道",湖南卫视
-http://221.226.51.220:50081/newlive/live/hls/29/live.m3u8
-#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8999kbps" x-resolution="1920x1080" group-title="卫视频道",湖南卫视
-http://115.150.63.77:9902/tsfile/live/1064_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8668kbps" x-resolution="1920x1080" group-title="卫视频道",湖南卫视
-http://125.42.150.191:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8649kbps" x-resolution="1920x1080" group-title="卫视频道",湖南卫视
-http://183.94.146.79:9901/tsfile/live/0128_2.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8799kbps" x-resolution="1920x1080" group-title="卫视频道",湖南卫视
-http://111.59.24.227:8181/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8555kbps" x-resolution="1920x1080" group-title="卫视频道",湖南卫视
-http://59.172.112.202:8000/hls/18/index.m3u8
-#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8664kbps" x-resolution="1920x1080" group-title="卫视频道",湖南卫视
-http://49.87.154.246:10091/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8717kbps" x-resolution="1920x1080" group-title="卫视频道",湖南卫视
-http://61.136.172.236:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8298kbps" x-resolution="1920x1080" group-title="卫视频道",湖南卫视
-http://61.138.128.226:29901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="539731" tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",湖南卫视
-http://74.91.26.218:82/live/hnwshd.m3u8
-#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",湖南卫视
-http://39.77.159.206:4002/rtp/239.253.254.82:8000
 #EXTINF:-1 tvg-name="河南卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",河南卫视4K
 http://110.72.84.64:808/hls/49/index.m3u8
 #EXTINF:-1 tvg-name="河南卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",河南卫视4K
@@ -1892,6 +1932,8 @@ http://183.162.205.235:4022/rtp/238.1.78.37:4088
 http://198.204.228.26/live/jsws4k.m3u8
 #EXTINF:-1 tvg-id="江苏卫视4K超高清" tvg-name="江苏卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",江苏卫视4K
 http://14.145.187.250:4022/rtp/239.77.0.57:5146
+#EXTINF:-1 tvg-id="539834" tvg-name="江苏卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",江苏卫视4K
+http://8.138.7.223/tv/jsws4k.php
 #EXTINF:-1 tvg-name="江苏卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",江苏卫视4K
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476906.m3u8
 #EXTINF:-1 tvg-name="江苏卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",江苏卫视4K
@@ -1902,8 +1944,6 @@ http://ddns.55682750.xyz:18888/udp/239.94.0.117:5140
 http://s.zssss.eu.org:888/udp/239.94.0.117:5140
 #EXTINF:-1 tvg-name="江苏卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",江苏卫视4K
 http://xmzj.f3322.net:8188/udp/239.94.0.117:5140
-#EXTINF:-1 tvg-id="539834" tvg-name="江苏卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",江苏卫视4K
-http://8.138.7.223/tv/jsws4k.php
 #EXTINF:-1 tvg-name="四川卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",四川卫视4K
 http://107.150.60.122/live/scws4k.m3u8
 #EXTINF:-1 tvg-name="四川卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",四川卫视4K
@@ -1978,86 +2018,46 @@ http://112.99.195.122:65000/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid
 http://183.162.205.235:4022/rtp/238.1.79.29:4344
 #EXTINF:-1 tvg-name="山东卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",山东卫视4K
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708860.m3u8
-#EXTINF:-1 tvg-name="深圳卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",深圳卫视4K
+#EXTINF:-1 tvg-name="深圳卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",深圳卫视4K
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=szws4k
-#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",深圳卫视4K
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",深圳卫视4K
 http://204.12.221.218:8181/3m1080p/szwshd.m3u8
-#EXTINF:-1 tvg-name="深圳卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",深圳卫视4K
+#EXTINF:-1 tvg-name="深圳卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",深圳卫视4K
 http://204.12.221.218:8181/3m1080p/szws4k.m3u8
-#EXTINF:-1 tvg-name="深圳卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",深圳卫视4K
+#EXTINF:-1 tvg-name="深圳卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",深圳卫视4K
 http://192.187.124.34:81/live/szws4k.m3u8
-#EXTINF:-1 tvg-name="深圳卫视4k" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",深圳卫视4k
+#EXTINF:-1 tvg-name="深圳卫视4k" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",深圳卫视4k
 http://198.204.228.26/live/szws4k.m3u8
-#EXTINF:-1 tvg-name="深圳卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",深圳卫视4K
+#EXTINF:-1 tvg-name="深圳卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",深圳卫视4K
 http://173.208.212.130:8181/1080p/szws4k.m3u8
-#EXTINF:-1 tvg-name="深圳卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",深圳卫视4K
+#EXTINF:-1 tvg-name="深圳卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",深圳卫视4K
 http://38.75.136.137:98/gslb/dsdqpub/szws4k.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="深圳卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",深圳卫视4K
+#EXTINF:-1 tvg-name="深圳卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",深圳卫视4K
 http://38.75.136.137:98/gslb/dsdqbv/szws4k.m3u8?auth=test20251009
-#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",深圳卫视4K
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",深圳卫视4K
 http://218.13.139.26:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="深圳卫视4K超高清" tvg-name="深圳卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",深圳卫视4K
+#EXTINF:-1 tvg-id="深圳卫视4K超高清" tvg-name="深圳卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",深圳卫视4K
 http://113.64.92.29:4022/rtp/239.77.0.67:5146
-#EXTINF:-1 tvg-name="深圳卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",深圳卫视4K
+#EXTINF:-1 tvg-name="深圳卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",深圳卫视4K
 http://110.72.84.64:808/hls/1008/index.m3u8
-#EXTINF:-1 tvg-name="深圳卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",深圳卫视4K
+#EXTINF:-1 tvg-name="深圳卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",深圳卫视4K
 http://110.72.84.44:808/hls/1008/index.m3u8
-#EXTINF:-1 tvg-id="深圳卫视4K超高清" tvg-name="深圳卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",深圳卫视4K
+#EXTINF:-1 tvg-id="深圳卫视4K超高清" tvg-name="深圳卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",深圳卫视4K
 http://113.64.92.29:4022/rtp/239.77.1.191:5146
-#EXTINF:-1 tvg-id="深圳卫视4K超高清" tvg-name="深圳卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",深圳卫视4K
+#EXTINF:-1 tvg-id="深圳卫视4K超高清" tvg-name="深圳卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",深圳卫视4K
 http://113.64.92.29:4022/rtp/239.77.1.24:5146
-#EXTINF:-1 tvg-id="深圳卫视4K超高清" tvg-name="深圳卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",深圳卫视4K
+#EXTINF:-1 tvg-id="深圳卫视4K超高清" tvg-name="深圳卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",深圳卫视4K
 http://183.33.58.3:8686/rtp/239.77.1.194:5146
-#EXTINF:-1 tvg-name="深圳卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",深圳卫视4K
+#EXTINF:-1 tvg-name="深圳卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",深圳卫视4K
 http://183.162.205.235:4022/rtp/238.1.79.26:4320
-#EXTINF:-1 tvg-id="深圳卫视4K超高清" tvg-name="深圳卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",深圳卫视4K
+#EXTINF:-1 tvg-id="深圳卫视4K超高清" tvg-name="深圳卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",深圳卫视4K
 http://113.64.92.29:4022/rtp/239.77.1.14:5146
-#EXTINF:-1 tvg-id="深圳卫视4K超高清" tvg-name="深圳卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",深圳卫视4K
+#EXTINF:-1 tvg-id="深圳卫视4K超高清" tvg-name="深圳卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",深圳卫视4K
 http://113.64.92.29:4022/rtp/239.77.1.194:5146
-#EXTINF:-1 tvg-name="深圳卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",深圳卫视4K
+#EXTINF:-1 tvg-name="深圳卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",深圳卫视4K
 http://cloud.sunrisecom.wang:8888/rtp/233.18.204.219:5140
-#EXTINF:-1 tvg-name="深圳卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",深圳卫视4K
+#EXTINF:-1 tvg-name="深圳卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",深圳卫视4K
 http://s.zssss.eu.org:888/udp/239.94.0.113:5140
-#EXTINF:-1 tvg-id="浙江卫视 4K" tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",浙江卫视
-http://183.33.58.3:8686/rtp/239.77.1.32:5146
-#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="1920x1080" group-title="卫视频道",浙江卫视
-https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
-#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="8999kbps" x-resolution="1920x1080" group-title="卫视频道",浙江卫视
-http://112.123.243.37:50085/tsfile/live/0019_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="8803kbps" x-resolution="1920x1080" group-title="卫视频道",浙江卫视
-http://218.104.239.114:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="8801kbps" x-resolution="1920x1080" group-title="卫视频道",浙江卫视
-http://61.143.43.2:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="8801kbps" x-resolution="1920x1080" group-title="卫视频道",浙江卫视
-http://120.198.86.186:9901/tsfile/live/1059_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="9001kbps" x-resolution="1920x1080" group-title="卫视频道",浙江卫视
-http://115.150.63.77:9902/tsfile/live/1065_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="8704kbps" x-resolution="1920x1080" group-title="卫视频道",浙江卫视
-http://61.136.172.236:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="539700" tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="8163kbps" x-resolution="1920x1080" group-title="卫视频道",浙江卫视
-http://183.11.239.36:808/hls/37/index.m3u8
-#EXTINF:-1 tvg-id="539700" tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="5339kbps" x-resolution="1920x1080" group-title="卫视频道",浙江卫视
-http://ali-m-l.cztv.com/channels/lantian/channel15/1080p.m3u8
-#EXTINF:-1 tvg-id="539700" tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="5360kbps" x-resolution="1920x1080" group-title="卫视频道",浙江卫视
-http://112.27.5.218:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="539700" tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",浙江卫视
-http://107.150.60.122/live/zjwshd.m3u8
-#EXTINF:-1 tvg-id="539700" tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",浙江卫视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=zjwshd
-#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",浙江卫视
-http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
-#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",浙江卫视
-http://39.77.159.206:4002/rtp/239.253.254.84:8000
-#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",浙江卫视
-http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
-#EXTINF:-1 tvg-id="539700" tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="3635kbps" x-resolution="1920x1080" group-title="卫视频道",浙江卫视
-http://204.12.221.218:8181/3m1080p/zjws.m3u8
-#EXTINF:-1 tvg-id="539700" tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="3411kbps" x-resolution="1280x720" group-title="卫视频道",浙江卫视
-http://173.208.212.130:8181/720p/zjws.m3u8
-#EXTINF:-1 tvg-id="539700" tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="3411kbps" x-resolution="1280x720" group-title="卫视频道",浙江卫视
-http://38.75.136.137:98/gslb/dsdqpub/zjwshd.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="3411kbps" x-resolution="1280x720" group-title="卫视频道",浙江卫视
-http://192.151.150.154/live/zjwshd.m3u8
 #EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",浙江卫视4K
 http://74.91.26.218:82/live/zjwshd.m3u8
 #EXTINF:-1 tvg-id="539700" tvg-name="浙江卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",浙江卫视4K
@@ -2144,6 +2144,14 @@ http://satellitepull.cnr.cn/live/wxahxxgb/playlist.m3u8
 http://satellitepull.cnr.cn/live/wx32hljjtgb/playlist.m3u8
 #EXTINF:-1 tvg-id="爱上海" tvg-name="爱上海" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/爱上海.png" x-bitrate="8615kbps" x-resolution="1920x1080" group-title="地方频道",爱上海
 http://bp-resource-dfl.bestv.cn/152/3/video.m3u8
+#EXTINF:-1 tvg-name="[BD]内蒙古农牧" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%86%9C%E7%89%A7.png" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="地方频道",[BD]内蒙古农牧
+https://epg.pw/stream/f426a12024c3d2a6271d7b4e1514b8da71aeef77a9033c211e1e49a8386a8668.m3u8
+#EXTINF:-1 tvg-name="[BD]陕西都市青春" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E9%83%BD%E5%B8%82%E9%9D%92%E6%98%A5.png" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="地方频道",[BD]陕西都市青春
+https://epg.pw/stream/4b5ab67e1e16244226143cde3847c6e7c8e1402906611e48a1f3562b3f709bbf.m3u8
+#EXTINF:-1 tvg-id="539842" tvg-name="[BD]浙江国际" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%9B%BD%E9%99%85.png" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="地方频道",[BD]浙江国际
+https://epg.pw/stream/04f8e81b2de97b2248ae306a5154c7623036b7698fcab51d564fd0ff8a31c564.m3u8
+#EXTINF:-1 tvg-id="539891" tvg-name="[BD]浙江民生休闲" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E6%B0%91%E7%94%9F%E4%BC%91%E9%97%B2.png" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="地方频道",[BD]浙江民生休闲
+https://epg.pw/stream/e557930ad2b9039ae136a9a13434e42dc05dbf6fd672cb0058a35d7f846b6ddc.m3u8
 #EXTINF:-1 tvg-id="北京" tvg-name="北京" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E5%8C%97%E4%BA%AC.png" x-bitrate="10136kbps" x-resolution="1920x1080" group-title="地方频道",北京
 http://110.72.74.25:808/hls/1005/index.m3u8
 #EXTINF:-1 tvg-id="北京" tvg-name="北京" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E5%8C%97%E4%BA%AC.png" x-bitrate="10136kbps" x-resolution="1920x1080" group-title="地方频道",北京
@@ -2322,6 +2330,8 @@ https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE
 http://220.169.109.72:802/udp/239.76.253.122:9000
 #EXTINF:-1 tvg-id="长子综合" tvg-name="长子综合" tvg-logo="https://livecdn.zbds.org/logo/长子综合.png" x-bitrate="8401kbps" x-resolution="1920x1080" group-title="地方频道",长子综合
 https://www.wxhcgbds.com:8081/channelTv/WXTV_1.m3u8?zshanxd
+#EXTINF:-1 tvg-id="阳曲综合" tvg-name="长子综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/长子综合.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",长子综合
+https://83awgyp5.live.sxmty.com/live/hls/6f6f4b36f9bd42628b718b595ba507ed/724b7e8907a8414d873eb2a2f69bfa18.m3u8?zshanxd
 #EXTINF:-1 tvg-name="大爱四川" group-title="地方频道",大爱四川
 http://171.213.144.137:4022/udp/239.94.1.12:5140
 #EXTINF:-1 tvg-name="大爱四川" group-title="地方频道",大爱四川
@@ -2330,6 +2340,14 @@ http://ddns.55682750.xyz:18888/udp/239.94.1.12:5140
 http://xmzj.f3322.net:8188/udp/239.94.1.12:5140
 #EXTINF:-1 tvg-id="敦化一套" tvg-name="敦化一套" tvg-logo="https://livecdn.zbds.org/logo/敦化一套.png" x-bitrate="200kbps" group-title="地方频道",敦化一套
 http://stream8.jlntv.cn/dhtv/playlist.m3u8
+#EXTINF:-1 tvg-id="敦化一套" tvg-name="敦化一套" tvg-logo="https://live.fanmingming.cn/tv/敦化一套.png" x-bitrate="200kbps" group-title="地方频道",敦化一套
+http://stream8.jlntv.cn/dhtv/playlist.m3u8?zjild
+#EXTINF:-1 tvg-id="德惠综合" tvg-name="德惠综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/德惠综合.png" x-bitrate="425kbps" group-title="地方频道",德惠综合
+http://stream11.jlntv.cn/dehuitv/sd/live.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
+#EXTINF:-1 tvg-name="德惠综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/德惠综合.png" x-bitrate="424kbps" group-title="地方频道",德惠综合
+http://stream11.jlntv.cn/dehuitv/sd/live.m3u8?zjild
+#EXTINF:-1 tvg-id="德惠综合" tvg-name="德惠综合" tvg-logo="https://livecdn.zbds.org/logo/德惠综合.png" x-bitrate="324kbps" group-title="地方频道",德惠综合
+http://stream11.jlntv.cn/dehuitv/sd/live.m3u8
 #EXTINF:-1 tvg-name="DjMut-全粤语Electro精选广东小丸子vs广西科目老表串烧" group-title="地方频道",DjMut-全粤语Electro精选广东小丸子vs广西科目老表串烧
 https://mp4.djuu.com/c2/16/2025/df52073c940e645f.m4a
 #EXTINF:-1 tvg-id="定襄综合" tvg-name="定襄综合" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/定襄综合.png" x-bitrate="2092kbps" x-resolution="1280x720" group-title="地方频道",定襄综合
@@ -2436,6 +2454,10 @@ http://39.165.39.49:85/tsfile/live/1125_1.m3u8?key=txiptv&playlive=0&authid=0
 http://39.165.39.49:19901/tsfile/live/1125_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="广安公共" tvg-name="广安公共" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广安公共.png" x-bitrate="3460kbps" x-resolution="1920x1080" group-title="地方频道",广安公共
 http://live1.gatv.com.cn:85/live/GGPD.m3u8
+#EXTINF:-1 tvg-id="广安公共" tvg-name="广安公共" tvg-logo="https://live.fanmingming.cn/tv/广安公共.png" x-bitrate="941kbps" x-resolution="1920x1080" group-title="地方频道",广安公共
+http://live1.gatv.com.cn:85/live/GGPD_ggpdzm.m3u8?zsicd
+#EXTINF:-1 tvg-id="广安公共" tvg-name="广安公共" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广安公共.png" x-bitrate="871kbps" group-title="地方频道",广安公共
+http://live1.gatv.com.cn:85/live/GGPD_ggpdzm.m3u8
 #EXTINF:-1 tvg-id="鬼吹灯之云南虫谷" tvg-name="鬼吹灯之云南虫谷" tvg-logo="https://live.fanmingming.cn/tv/鬼吹灯之云南虫谷.png" group-title="地方频道",鬼吹灯之云南虫谷
 https://live.metshop.top/huya/11352898
 #EXTINF:-1 tvg-name="广东爱情故事" group-title="地方频道",广东爱情故事
@@ -2524,6 +2546,8 @@ http://121.9.14.195:50085/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
 http://120.238.85.131:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="广东影视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%BD%B1%E8%A7%86.png" x-bitrate="8179kbps" x-resolution="1920x1080" group-title="地方频道",广东影视
 http://112.92.129.96:9898/hls/10/index.m3u8
+#EXTINF:-1 tvg-name="广东影视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%BD%B1%E8%A7%86.png" x-bitrate="8470kbps" x-resolution="1920x1080" group-title="地方频道",广东影视
+http://xhyx.gz.cn:1698/hls/65/index.m3u8
 #EXTINF:-1 tvg-name="广东影视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%BD%B1%E8%A7%86.png" x-bitrate="4309kbps" x-resolution="1920x1080" group-title="地方频道",广东影视
 http://110.72.84.64:808/hls/59/index.m3u8
 #EXTINF:-1 tvg-id="广东影视" tvg-name="广东影视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%BD%B1%E8%A7%86.png" x-bitrate="4309kbps" x-resolution="1920x1080" group-title="地方频道",广东影视
@@ -2550,8 +2574,6 @@ http://204.12.221.218:8181/3m1080p/gdtvs4.m3u8
 http://173.208.234.146/live/gdtvs4.m3u8
 #EXTINF:-1 tvg-name="广东影视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%BD%B1%E8%A7%86.png" x-bitrate="1387kbps" group-title="地方频道",广东影视
 http://mg.hmysapp.cn:177/gdtv.php?id=53
-#EXTINF:-1 tvg-name="广东影视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%BD%B1%E8%A7%86.png" x-bitrate="8470kbps" x-resolution="1920x1080" group-title="地方频道",广东影视
-http://xhyx.gz.cn:1698/hls/65/index.m3u8
 #EXTINF:-1 tvg-name="广东影视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%BD%B1%E8%A7%86.png" x-bitrate="1386kbps" group-title="地方频道",广东影视
 https://tv.ygo233.top/relay/gdtv-53.m3u8
 #EXTINF:-1 tvg-id="广东影视1" tvg-name="广东影视1" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E5%B9%BF%E4%B8%9C%E5%BD%B1%E8%A7%861.png" x-bitrate="3403kbps" x-resolution="1280x720" group-title="地方频道",广东影视1
@@ -2564,10 +2586,16 @@ http://120.198.86.251:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=
 http://ls.qingting.fm/live/470.m3u8
 #EXTINF:-1 tvg-name="广东优悦广播(南粤) FM105.7" group-title="地方频道",广东优悦广播(南粤) FM105.7
 http://live.xmcdn.com/live/255/64.m3u8
+#EXTINF:-1 tvg-name="广东珠江" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E7%8F%A0%E6%B1%9F.png" x-bitrate="10055kbps" x-resolution="1920x1080" group-title="地方频道",广东珠江
+http://183.11.239.36:808/hls/83/index.m3u8
 #EXTINF:-1 tvg-name="广东珠江" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E7%8F%A0%E6%B1%9F.png" x-bitrate="9485kbps" x-resolution="1920x1080" group-title="地方频道",广东珠江
 http://218.13.139.26:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="广东珠江" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E7%8F%A0%E6%B1%9F.png" x-bitrate="8999kbps" x-resolution="1920x1080" group-title="地方频道",广东珠江
 http://183.62.8.58:50085/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="广东珠江" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E7%8F%A0%E6%B1%9F.png" x-bitrate="8801kbps" x-resolution="1920x1080" group-title="地方频道",广东珠江
+http://121.9.14.195:50085/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="广东珠江" tvg-name="广东珠江" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E7%8F%A0%E6%B1%9F.png" x-bitrate="8832kbps" x-resolution="1920x1080" group-title="地方频道",广东珠江
+http://218.13.170.98:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="广东珠江" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E7%8F%A0%E6%B1%9F.png" x-bitrate="8799kbps" x-resolution="1920x1080" group-title="地方频道",广东珠江
 http://120.198.95.220:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-id="广东珠江" tvg-name="广东珠江" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E7%8F%A0%E6%B1%9F.png" x-bitrate="8000kbps" x-resolution="1920x1080" group-title="地方频道",广东珠江
@@ -2588,22 +2616,16 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdzj
 http://192.151.150.154/live/gdzj.m3u8
 #EXTINF:-1 tvg-id="GDTVZJ" tvg-name="广东珠江" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E7%8F%A0%E6%B1%9F.png" x-bitrate="2200kbps" x-resolution="1280x720" group-title="地方频道",广东珠江
 http://38.75.136.137:98/gslb/dsdqpub/gdzj.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="广东珠江" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E7%8F%A0%E6%B1%9F.png" x-bitrate="1737kbps" group-title="地方频道",广东珠江
+https://tv.ygo233.top/relay/gdtv-44.m3u8
+#EXTINF:-1 tvg-name="广东珠江" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E7%8F%A0%E6%B1%9F.png" x-bitrate="1711kbps" group-title="地方频道",广东珠江
+http://tv.8610000.cn:555/gdtv/gdtv.php?id=44
 #EXTINF:-1 tvg-id="广东珠江" tvg-name="广东珠江" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E7%8F%A0%E6%B1%9F.png" x-bitrate="389kbps" group-title="地方频道",广东珠江
 http://198.204.228.26/live/gdzj.m3u8
 #EXTINF:-1 tvg-name="广东珠江" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E7%8F%A0%E6%B1%9F.png" group-title="地方频道",广东珠江
 https://live.ximalaya.com/radio-first-page-app/live/252/64.m3u8?transcode=ts
 #EXTINF:-1 tvg-name="广东珠江" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E7%8F%A0%E6%B1%9F.png" group-title="地方频道",广东珠江
 http://live.xmcdn.com/live/252/64.m3u8
-#EXTINF:-1 tvg-name="广东珠江" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E7%8F%A0%E6%B1%9F.png" x-bitrate="10055kbps" x-resolution="1920x1080" group-title="地方频道",广东珠江
-http://183.11.239.36:808/hls/83/index.m3u8
-#EXTINF:-1 tvg-name="广东珠江" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E7%8F%A0%E6%B1%9F.png" x-bitrate="8801kbps" x-resolution="1920x1080" group-title="地方频道",广东珠江
-http://121.9.14.195:50085/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="广东珠江" tvg-name="广东珠江" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E7%8F%A0%E6%B1%9F.png" x-bitrate="8832kbps" x-resolution="1920x1080" group-title="地方频道",广东珠江
-http://218.13.170.98:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="广东珠江" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E7%8F%A0%E6%B1%9F.png" x-bitrate="1737kbps" group-title="地方频道",广东珠江
-https://tv.ygo233.top/relay/gdtv-44.m3u8
-#EXTINF:-1 tvg-name="广东珠江" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E7%8F%A0%E6%B1%9F.png" x-bitrate="1711kbps" group-title="地方频道",广东珠江
-http://tv.8610000.cn:555/gdtv/gdtv.php?id=44
 #EXTINF:-1 tvg-name="广东珠江经济台 FM97.4" group-title="地方频道",广东珠江经济台 FM97.4
 http://ls.qingting.fm/live/1259.m3u8
 #EXTINF:-1 tvg-name="广东珠江频道" x-bitrate="9300kbps" x-resolution="1920x1080" group-title="地方频道",广东珠江频道
@@ -2782,6 +2804,10 @@ http://sagrad.org:8181/3m1080p/gxys.m3u8
 http://111.59.24.227:8181/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="广西影视频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E5%B9%BF%E8%A5%BF%E5%BD%B1%E8%A7%86J.png" x-bitrate="2641kbps" x-resolution="1280x720" group-title="地方频道",广西影视频道
 http://36.136.38.87:85/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="古县综合" tvg-name="古县综合" tvg-logo="http://tb.91kds.cn/tb/sxlfgx.jpg" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",古县综合
+https://l2fpdktp.live.sxmty.com/live/hls/e4c3b363cc4549788e2d983f403e07db/d99ce1eb686e41b9afc888110bd95aa7.m3u8
+#EXTINF:-1 tvg-id="古县综合" tvg-name="古县综合" tvg-logo="https://livecdn.zbds.org/logo/古县综合.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",古县综合
+https://l2fpdktp.live.sxmty.com/live/hls/e4c3b363cc4549788e2d983f403e07db/d99ce1eb686e41b9afc888110bd95aa7.m3u8?zshanxd
 #EXTINF:-1 tvg-id="广州电视台综合频道" tvg-name="广州电视台综合频道" tvg-logo="https://live.fanmingming.com/tv/广州电视台综合频道.png" x-bitrate="1574kbps" group-title="地方频道",广州电视台综合频道
 https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=dce137597806f62ae6fdfc40328a336e&txTime=191b5fc1c86
 #EXTINF:-1 tvg-name="贵州电台经济广播 FM98.9" group-title="地方频道",贵州电台经济广播 FM98.9
@@ -2810,10 +2836,10 @@ http://www.3344.uk:8888/rtp/239.253.43.75:5146
 http://ls.qingting.fm/live/1773.m3u8
 #EXTINF:-1 tvg-id="南国都市" tvg-name="广州南国" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/南国都市.png" x-bitrate="5102kbps" x-resolution="1920x1080" group-title="地方频道",广州南国
 http://tencentplaygzrb01.gztv.com/live/nanguodushi.m3u8
-#EXTINF:-1 tvg-name="广州南国都市" x-bitrate="5160kbps" x-resolution="1920x1080" group-title="地方频道",广州南国都市
-https://cdn15.163189.xyz/163189/ngds
 #EXTINF:-1 tvg-name="广州南国都市" x-bitrate="5722kbps" x-resolution="1920x1080" group-title="地方频道",广州南国都市
 https://cdn15.123.rr.kg/163189/ngds
+#EXTINF:-1 tvg-name="广州南国都市" x-bitrate="5160kbps" x-resolution="1920x1080" group-title="地方频道",广州南国都市
+https://cdn15.163189.xyz/163189/ngds
 #EXTINF:-1 tvg-name="贵州天元围棋" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",贵州天元围棋
 http://xmzj.f3322.net:8188/udp/239.94.1.152:5140
 #EXTINF:-1 tvg-name="贵州天元围棋" group-title="地方频道",贵州天元围棋
@@ -2830,6 +2856,8 @@ http://183.239.236.91:8088/hls/43/index.m3u8
 http://xhyx.gz.cn:1698/hls/93/index.m3u8
 #EXTINF:-1 tvg-id="贵州影视文艺" tvg-name="贵州影视文艺" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/贵州影视文艺.png" x-bitrate="1491kbps" group-title="地方频道",贵州影视文艺
 https://qnhi-hls.gzstv.com/livegztv-hi/CH03_hi.m3u8
+#EXTINF:-1 tvg-id="广州综合" tvg-name="广州综合" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E5%B7%9E%E7%BB%BC%E5%90%88.png" x-bitrate="1313kbps" x-resolution="1920x1080" group-title="地方频道",广州综合
+https://tencentplaygsm.gztv.com/live/zonghes.m3u8?txTime=65797c44&%3BtxSecret=7e4590b2320037d7ce49ce9eac2dd6c0
 #EXTINF:-1 tvg-id="广州综合" tvg-name="广州综合" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E5%B7%9E%E7%BB%BC%E5%90%88.png" x-bitrate="2200kbps" x-resolution="1280x720" group-title="地方频道",广州综合
 http://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab479fd5667&txTime=18d3c4690e8
 #EXTINF:-1 tvg-id="广州综合" tvg-name="广州综合" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E5%B7%9E%E7%BB%BC%E5%90%88.png" x-bitrate="2200kbps" x-resolution="1280x720" group-title="地方频道",广州综合
@@ -2862,8 +2890,6 @@ https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=439b0fd2cf766b363c93a59c
 https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=9e5008d4b91944fa76a957a93ae54870&txTime=1903e5f1cfd
 #EXTINF:-1 tvg-name="广州综合" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E5%B7%9E%E7%BB%BC%E5%90%88.png" x-bitrate="938kbps" group-title="地方频道",广州综合
 https://168.sryze.cc/163189/gzzh
-#EXTINF:-1 tvg-id="广州综合" tvg-name="广州综合" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E5%B7%9E%E7%BB%BC%E5%90%88.png" x-bitrate="1313kbps" x-resolution="1920x1080" group-title="地方频道",广州综合
-https://tencentplaygsm.gztv.com/live/zonghes.m3u8?txTime=65797c44&%3BtxSecret=7e4590b2320037d7ce49ce9eac2dd6c0
 #EXTINF:-1 tvg-name="广州综合频道" x-bitrate="9300kbps" x-resolution="1920x1080" group-title="地方频道",广州综合频道
 http://120.198.86.186:9901/tsfile/live/1097_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="广州综合频道" x-bitrate="8799kbps" x-resolution="1920x1080" group-title="地方频道",广州综合频道
@@ -2906,7 +2932,7 @@ http://s.zssss.eu.org:888/udp/239.94.1.172:5140
 http://xmzj.f3322.net:8188/udp/239.94.1.172:5140
 #EXTINF:-1 tvg-name="湖北精彩影视" group-title="地方频道",湖北精彩影视
 http://ddns.55682750.xyz:18888/udp/239.94.1.172:5140
-#EXTINF:-1 tvg-id="586901" tvg-name="河北经济" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/河北经济.png" group-title="地方频道",河北经济
+#EXTINF:-1 tvg-id="586901" tvg-name="河北经济" group-title="地方频道",河北经济
 http://ls.qingting.fm/live/4546579.m3u8
 #EXTINF:-1 tvg-name="湖北经济广播" x-bitrate="228kbps" group-title="地方频道",湖北经济广播
 https://satellitepull.cnr.cn/live/wx32hubjjgb/playlist.m3u8
@@ -2958,20 +2984,20 @@ http://ls.qingting.fm/live/1650.m3u8
 http://www.160606.xyz:10010/rtp/239.254.200.23:6000
 #EXTINF:-1 tvg-name="河北农民" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河北农民.png" group-title="地方频道",河北农民
 http://emby.xlangnan.cn:8189/rtp/239.254.200.23:6000
-#EXTINF:-1 tvg-id="河北三农" tvg-name="河北三农" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/河北三农.png" x-bitrate="8670kbps" x-resolution="1920x1080" group-title="地方频道",河北三农
+#EXTINF:-1 tvg-id="河北三农" tvg-name="河北三农" x-bitrate="8670kbps" x-resolution="1920x1080" group-title="地方频道",河北三农
 http://121.19.134.70:808/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="湖北-武汉交通广播·武汉市应急广播电" group-title="地方频道",湖北-武汉交通广播·武汉市应急广播电
 http://ls.qingting.fm/live/4665.m3u8
-#EXTINF:-1 tvg-id="586930" tvg-name="河北影视" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/河北影视.png" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="地方频道",河北影视
+#EXTINF:-1 tvg-id="586930" tvg-name="河北影视" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="地方频道",河北影视
 https://epg.pw/stream/f927788e08949e5333ad97affc4fb4b9649bef97948e0794f1ec0936054bd8c3.m3u8
 #EXTINF:-1 tvg-name="湖北影视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖北影视.png" x-bitrate="8588kbps" x-resolution="1920x1080" group-title="地方频道",湖北影视
 http://183.94.146.79:9901/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="湖北影视" tvg-name="湖北影视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖北影视.png" x-bitrate="660kbps" group-title="地方频道",湖北影视
 http://198.204.228.26/live/hbys.m3u8
-#EXTINF:-1 tvg-name="河北影视剧" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/河北影视剧.png" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="地方频道",河北影视剧
-https://epg.pw/stream/c052b9f414bbbf9c00616f9184da6d11fa730d903171e2ae8d1ef1b80538f600.m3u8
 #EXTINF:-1 tvg-name="河北影视剧" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/河北影视剧.png" x-bitrate="8666kbps" x-resolution="1920x1080" group-title="地方频道",河北影视剧
 http://121.19.134.70:808/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="河北影视剧" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/河北影视剧.png" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="地方频道",河北影视剧
+https://epg.pw/stream/c052b9f414bbbf9c00616f9184da6d11fa730d903171e2ae8d1ef1b80538f600.m3u8
 #EXTINF:-1 tvg-name="河北影视剧频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河北影视剧频道
 http://lghome.haitun99.com:4022/rtp/239.254.200.20:6000
 #EXTINF:-1 tvg-name="河北影视剧频道" group-title="地方频道",河北影视剧频道
@@ -3148,7 +3174,7 @@ http://39.165.39.49:85/tsfile/live/1114_1.m3u8?key=txiptv&playlive=0&authid=0
 http://39.165.39.49:85/tsfile/live/1158_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="河南公共" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8D%97%E5%85%AC%E5%85%B1.png" x-bitrate="3891kbps" x-resolution="1920x1080" group-title="地方频道",河南公共
 http://tvcdn.stream3.hndt.com/tv/65b93894017e10000ae6b07d00000000_transios/playlist.m3u8?wsSecret=e80255423bbab65438dbd91eecc02145&wsTime=1796716994
-#EXTINF:-1 tvg-id="湖南公共" tvg-name="湖南公共" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/湖南公共.png" x-bitrate="2490kbps" x-resolution="1280x720" group-title="地方频道",湖南公共
+#EXTINF:-1 tvg-id="湖南公共" tvg-name="湖南公共" x-bitrate="2490kbps" x-resolution="1280x720" group-title="地方频道",湖南公共
 http://124.228.160.3:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="湖南公共F" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",湖南公共F
 http://220.169.109.72:802/udp/239.76.245.123:1234
@@ -3186,14 +3212,14 @@ http://sagrad.org:8181/3m1080p/hngj.m3u8
 https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNGJMPP360.m3u8
 #EXTINF:-1 tvg-id="586537" tvg-name="湖南国际" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%9B%BD%E9%99%85.png" group-title="地方频道",湖南国际
 http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269812.ts
-#EXTINF:-1 tvg-name="湖南国际F" group-title="地方频道",湖南国际F
-http://220.169.109.72:802/udp/239.76.252.124:9000
-#EXTINF:-1 tvg-name="湖南国际F" group-title="地方频道",湖南国际F
-http://220.169.109.72:802/udp/239.76.245.124:1234
 #EXTINF:-1 tvg-name="湖南国际F" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",湖南国际F
 http://www.zlizi.cn:4023/udp/239.76.252.124:9000
 #EXTINF:-1 tvg-name="湖南国际F" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",湖南国际F
 http://0000505.xyz:8888/udp/239.76.252.124:9000
+#EXTINF:-1 tvg-name="湖南国际F" group-title="地方频道",湖南国际F
+http://220.169.109.72:802/udp/239.76.252.124:9000
+#EXTINF:-1 tvg-name="湖南国际F" group-title="地方频道",湖南国际F
+http://220.169.109.72:802/udp/239.76.245.124:1234
 #EXTINF:-1 tvg-name="湖南国际F" group-title="地方频道",湖南国际F
 http://www.zlizi.cn:4023/udp/239.76.245.124:1234
 #EXTINF:-1 tvg-name="湖南国际FHD" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",湖南国际FHD
@@ -3352,6 +3378,8 @@ http://www.siyao.xin:4000/rtp/225.1.4.100:1129
 http://live.xmcdn.com/live/1271/64.m3u8
 #EXTINF:-1 tvg-name="河南武术频道" x-bitrate="4833kbps" x-resolution="1920x1080" group-title="地方频道",河南武术频道
 https://dxtx.hntv.tv/live/wssj.m3u8?txSecret=c38b4d31ba4c45c6babb5c47132123e3&txTime=7ABB976A&wsSecret=3227a1364f61bbeec13aa9d790c20a6f&wsTime=1792181002
+#EXTINF:-1 tvg-name="河南武术世界" x-bitrate="10636kbps" x-resolution="1920x1080" group-title="地方频道",河南武术世界
+http://222.89.19.83:808/hls/25/index.m3u8
 #EXTINF:-1 tvg-name="河南武术世界" x-bitrate="10213kbps" x-resolution="1920x1080" group-title="地方频道",河南武术世界
 http://222.89.19.132:808/hls/25/index.m3u8
 #EXTINF:-1 tvg-name="河南武术世界" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河南武术世界
@@ -3360,14 +3388,12 @@ http://h.vanshun.com:8802/udp/239.49.0.205:8000
 http://t.7ze.top:4022/udp/239.49.0.205:8000
 #EXTINF:-1 tvg-name="河南武术世界" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",河南武术世界
 http://j1900.silicaite.top:58888/udp/239.49.0.205:8000
-#EXTINF:-1 tvg-name="河南武术世界" x-bitrate="10636kbps" x-resolution="1920x1080" group-title="地方频道",河南武术世界
-http://222.89.19.83:808/hls/25/index.m3u8
+#EXTINF:-1 tvg-name="河南文物宝库" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",河南文物宝库
+http://39.77.159.206:4002/rtp/239.253.254.141:8000
 #EXTINF:-1 tvg-name="河南文物宝库" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",河南文物宝库
 http://h.vanshun.com:8802/udp/239.49.0.209:8000
 #EXTINF:-1 tvg-name="河南文物宝库" x-bitrate="3229kbps" x-resolution="1280x720" group-title="地方频道",河南文物宝库
 https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=c9c242fe82bdccf405cdd2c13f9e4f26&wsTime=1792181002
-#EXTINF:-1 tvg-name="河南文物宝库" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",河南文物宝库
-http://39.77.159.206:4002/rtp/239.253.254.141:8000
 #EXTINF:-1 tvg-name="河南乡村频道" x-bitrate="9755kbps" x-resolution="1920x1080" group-title="地方频道",河南乡村频道
 http://39.165.39.49:19901/tsfile/live/1094_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-name="河南移动电视" x-bitrate="9614kbps" x-resolution="1920x1080" group-title="地方频道",河南移动电视
@@ -3386,6 +3412,8 @@ http://www.flyju.top:8899/rtp/225.1.4.101:1130
 http://www.siyao.xin:4000/rtp/225.1.4.101:1130
 #EXTINF:-1 tvg-name="湖南電影@@5[1920x1080][13.0mb][geo-limited]" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",湖南電影@@5[1920x1080][13.0mb][geo-limited]
 https://epg.pw/stream/2d0d2673872e143d9eddc43d409b2da1e79fa551dcc74df51f6d14aeee533346.m3u8
+#EXTINF:-1 tvg-id="怀仁综合" tvg-name="怀仁综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/怀仁综合.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",怀仁综合
+http://1yp7hc5p.live.sxmty.com/live/hls/bff8529922344209985b6e49baa9555a/efa2543628fc4a7ea93d3d6c975f77dc.m3u8?zshanxd
 #EXTINF:-1 tvg-id="怀仁综合" tvg-name="怀仁综合" tvg-logo="https://livecdn.zbds.org/logo/怀仁综合.png" x-bitrate="1068kbps" x-resolution="1920x1080" group-title="地方频道",怀仁综合
 https://1yp7hc5p.live.sxmty.com/live/hls/bff8529922344209985b6e49baa9555a/efa2543628fc4a7ea93d3d6c975f77dc-1.m3u8
 #EXTINF:-1 tvg-name="杭州交通广播 FM91.8" group-title="地方频道",杭州交通广播 FM91.8
@@ -3434,6 +3462,10 @@ http://106.8.17.2:14258/rtp/239.254.200.27:6000
 http://lghome.haitun99.com:4022/rtp/239.254.200.27:6000
 #EXTINF:-1 tvg-name="睛彩河北" group-title="地方频道",睛彩河北
 http://emby.xlangnan.cn:8189/rtp/239.254.200.27:6000
+#EXTINF:-1 tvg-id="晋江市电视台" tvg-name="晋江电视台" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/晋江电视台.png" x-bitrate="2186kbps" x-resolution="1280x720" group-title="地方频道",晋江电视台
+https://live.ijjnews.com/jjtv/sd/live.m3u8
+#EXTINF:-1 tvg-id="晋江电视台" tvg-name="晋江电视台" tvg-logo="https://livecdn.zbds.org/logo/晋江电视台.png" x-bitrate="2138kbps" x-resolution="1280x720" group-title="地方频道",晋江电视台
+http://stream.jinjiang.tv/1/sd/live.m3u8?zfud
 #EXTINF:-1 tvg-name="健康河南融媒" group-title="地方频道",健康河南融媒
 http://171.8.138.91:8800/rtp/239.16.20.52:10520
 #EXTINF:-1 tvg-name="健康河南融媒" group-title="地方频道",健康河南融媒
@@ -3510,8 +3542,6 @@ http://satellitepull.cnr.cn/live/wxjlxcgb/playlist.m3u8
 http://wanda01.e7q.com:18090/rtp/239.253.142.176:3000
 #EXTINF:-1 tvg-id="吉林乡村" tvg-name="吉林乡村" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/吉林乡村.png" x-bitrate="201kbps" group-title="地方频道",吉林乡村
 https://satellitepull.cnr.cn/live/wxjlxcgb/playlist.m3u8
-#EXTINF:-1 tvg-id="586561" tvg-name="[VGA]吉林乡村_(900p)_[not_24/7]" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/吉林乡村.png" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="地方频道",[VGA]吉林乡村_(900p)_[not_24/7]
-https://epg.pw/stream/69c843e9479e054c8323b5a23b74f4f70e8fd3d87354bcbef12195bed8043aeb.m3u8
 #EXTINF:-1 tvg-name="吉林永吉综合" x-bitrate="539kbps" group-title="地方频道",吉林永吉综合
 http://stream10.jlntv.cn/yongji/playlist.m3u8
 #EXTINF:-1 tvg-name="吉林影视" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",吉林影视
@@ -3600,6 +3630,10 @@ http://121.237.245.192:8888/rtp/239.49.8.118:8000
 http://121.237.245.211:8888/rtp/239.49.8.118:8000
 #EXTINF:-1 tvg-name="江苏影视频道" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",江苏影视频道
 http://h.vanshun.com:8802/udp/239.49.8.118:8000
+#EXTINF:-1 tvg-id="九台综合" tvg-name="九台综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/九台综合.png" group-title="地方频道",九台综合
+http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
+#EXTINF:-1 tvg-id="九台综合" tvg-name="九台综合" tvg-logo="https://livecdn.zbds.org/logo/九台综合.png" group-title="地方频道",九台综合
+http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8
 #EXTINF:-1 tvg-id="586648" tvg-name="江西都市" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西都市.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",江西都市
 http://173.208.212.130:8181/1080p/jxtv2.m3u8
 #EXTINF:-1 tvg-id="586648" tvg-name="江西都市" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西都市.png" x-bitrate="1453kbps" group-title="地方频道",江西都市
@@ -3662,6 +3696,10 @@ http://204.12.221.218:8181/3m1080p/jxtv8.m3u8
 http://38.75.136.137:98/gslb/dsdqpub/jxtv8.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="开化国家公园" tvg-name="开化国家公园" tvg-logo="https://www.xn--rgv465a.top/tvlogo/开化国家公园.png" x-bitrate="1617kbps" group-title="地方频道",开化国家公园
 http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed
+#EXTINF:-1 tvg-id="开化国家公园" tvg-name="开化国家公园" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/开化国家公园.png" x-bitrate="1617kbps" group-title="地方频道",开化国家公园
+http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8zzhed
+#EXTINF:-1 tvg-id="开化国家公园" tvg-name="开化国家公园" tvg-logo="https://live.fanmingming.cn/tv/开化国家公园.png" x-bitrate="1617kbps" group-title="地方频道",开化国家公园
+http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8
 #EXTINF:-1 tvg-id="辽宁北方" tvg-name="辽宁北方" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%BE%BD%E5%AE%81%E5%8C%97%E6%96%B9.png" x-bitrate="8800kbps" x-resolution="1920x1080" group-title="地方频道",辽宁北方
 http://dassby.qqff.top:99/live/辽宁北方/index.m3u8
 #EXTINF:-1 tvg-name="辽宁北方" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%BE%BD%E5%AE%81%E5%8C%97%E6%96%B9.png" x-bitrate="2472kbps" x-resolution="1280x720" group-title="地方频道",辽宁北方
@@ -3758,12 +3796,12 @@ http://ls.qingting.fm/live/28140.m3u8
 http://mg.cttv.vip/838151753
 #EXTINF:-1 tvg-name="南京文旅纪录" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",南京文旅纪录
 http://acp-cloud.asuscomm.com:4000/udp/239.49.0.38:8000
-#EXTINF:-1 tvg-name="南京文旅纪录" x-bitrate="1021kbps" group-title="地方频道",南京文旅纪录
-http://nklive.nbs.cn/hls/9b2005c4-046c-422f-ba45-e6adc4f4de07/index.m3u8
 #EXTINF:-1 tvg-name="南京文旅纪录" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",南京文旅纪录
 http://h.vanshun.com:8802/udp/239.49.0.38:8000
 #EXTINF:-1 tvg-name="南京文旅纪录" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",南京文旅纪录
 http://j1900.silicaite.top:58888/udp/239.49.0.38:8000
+#EXTINF:-1 tvg-name="南京文旅纪录" x-bitrate="1021kbps" group-title="地方频道",南京文旅纪录
+http://nklive.nbs.cn/hls/9b2005c4-046c-422f-ba45-e6adc4f4de07/index.m3u8
 #EXTINF:-1 tvg-id="南京眼" tvg-name="南京眼" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/南京眼.png" x-bitrate="1682kbps" group-title="地方频道",南京眼
 https://nklive2.nbs.cn/hls/2496cb32-fa2a-469b-bfd7-2d1991d671d5/index.m3u8
 #EXTINF:-1 tvg-id="南宁影视" tvg-name="南京影视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E5%8D%97%E5%AE%81%E5%BD%B1%E8%A7%86.png" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="地方频道",南京影视
@@ -3776,8 +3814,6 @@ http://120.238.84.45:9901/tsfile/live/1072_1.m3u8?key=txiptv&playlive=1&authid=0
 http://61.138.99.166:10080/hls/40/index.m3u8
 #EXTINF:-1 tvg-name="内蒙古蒙语II" x-bitrate="9491kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古蒙语II
 http://61.138.99.166:10080/hls/39/index.m3u8
-#EXTINF:-1 tvg-name="[BD]内蒙古农牧" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%86%9C%E7%89%A7.png" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="地方频道",[BD]内蒙古农牧
-https://epg.pw/stream/f426a12024c3d2a6271d7b4e1514b8da71aeef77a9033c211e1e49a8386a8668.m3u8
 #EXTINF:-1 tvg-id="内蒙经济" tvg-name="内蒙经济" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙经济.png" x-bitrate="12085kbps" x-resolution="1920x1080" group-title="地方频道",内蒙经济
 http://61.138.99.166:10080/hls/34/index.m3u8
 #EXTINF:-1 tvg-name="内蒙卡秋" group-title="地方频道",内蒙卡秋
@@ -3796,6 +3832,8 @@ https://baheyi.pages.dev/douyu/1679707
 http://111.113.89.66:2000/rtp/239.121.4.93:8532
 #EXTINF:-1 tvg-id="普陀新闻综合" tvg-name="普陀电视台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/普陀电视台.png" x-bitrate="1653kbps" group-title="地方频道",普陀电视台
 http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8
+#EXTINF:-1 tvg-id="普陀电视台" tvg-name="普陀电视台" tvg-logo="https://live.fanmingming.cn/tv/普陀电视台.png" x-bitrate="1653kbps" group-title="地方频道",普陀电视台
+https://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8
 #EXTINF:-1 tvg-name="青岛1" group-title="地方频道",青岛1
 http://123.168.210.194:6777/rtp/239.21.1.69:5002
 #EXTINF:-1 tvg-name="青岛2" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",青岛2
@@ -3824,6 +3862,14 @@ http://123.168.210.194:6777/rtp/239.21.2.57:5002
 http://ls.qingting.fm/live/5008.m3u8
 #EXTINF:-1 tvg-id="庆元新闻综合" tvg-name="庆元综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/庆元综合.png" x-bitrate="2257kbps" x-resolution="1280x720" group-title="地方频道",庆元综合
 http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8
+#EXTINF:-1 tvg-name="庆元综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/庆元综合.png" x-bitrate="2257kbps" x-resolution="1280x720" group-title="地方频道",庆元综合
+http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="庆元综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/庆元综合.png" x-bitrate="2257kbps" x-resolution="1280x720" group-title="地方频道",庆元综合
+http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
+#EXTINF:-1 tvg-name="庆元综合" tvg-logo="https://tb.zbds.top/logo/庆元综合.png" x-bitrate="2257kbps" x-resolution="1280x720" group-title="地方频道",庆元综合
+http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?zzhed[%E6%B5%99%E6%B1%9F]%E6%B4%9E%E5%A4%B4%E7%BB%BC%E5%90%88%E9%A2%91%E9%81%93
+#EXTINF:-1 tvg-id="庆元综合" tvg-name="庆元综合" tvg-logo="https://live.fanmingming.cn/tv/庆元综合.png" x-bitrate="2257kbps" x-resolution="1280x720" group-title="地方频道",庆元综合
+http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?zzhed?
 #EXTINF:-1 tvg-id="苏阿灿户外 - 广州三团联动《熊掌》" tvg-name="苏阿灿户外 - 广州三团联动《熊掌》" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/苏阿灿户外 - 广州三团联动《熊掌》.png" group-title="地方频道",苏阿灿户外 - 广州三团联动《熊掌》
 https://baheyi.pages.dev/douyu/3903192
 #EXTINF:-1 tvg-name="四川|巴中综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/%E5%B7%B4%E4%B8%AD%E7%BB%BC%E5%90%88.png" x-bitrate="1162kbps" group-title="地方频道",四川|巴中综合
@@ -3839,13 +3885,13 @@ http://ls.qingting.fm/live/4891.m3u8
 #EXTINF:-1 tvg-name="四川城市之音 CityFM FM102.6" group-title="地方频道",四川城市之音 CityFM FM102.6
 http://ls.qingting.fm/live/1111.m3u8
 #EXTINF:-1 tvg-name="四川妇儿" group-title="地方频道",四川妇儿
+http://171.213.144.137:4022/udp/239.94.0.75:5140
+#EXTINF:-1 tvg-name="四川妇儿" group-title="地方频道",四川妇儿
 http://s.zssss.eu.org:888/udp/239.94.0.75:5140
 #EXTINF:-1 tvg-name="四川妇儿" group-title="地方频道",四川妇儿
 http://ddns.55682750.xyz:18888/udp/239.94.0.75:5140
 #EXTINF:-1 tvg-name="四川妇儿" group-title="地方频道",四川妇儿
 http://xmzj.f3322.net:8188/udp/239.94.0.75:5140
-#EXTINF:-1 tvg-name="四川妇儿" group-title="地方频道",四川妇儿
-http://171.213.144.137:4022/udp/239.94.0.75:5140
 #EXTINF:-1 tvg-name="四川妇女儿童" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%A6%87%E5%A5%B3%E5%84%BF%E7%AB%A5.png" group-title="地方频道",四川妇女儿童
 http://112.192.73.50:8484/rtp/239.0.0.7:5140
 #EXTINF:-1 tvg-name="四川妇女儿童" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%A6%87%E5%A5%B3%E5%84%BF%E7%AB%A5.png" group-title="地方频道",四川妇女儿童
@@ -3870,12 +3916,12 @@ http://107.150.60.122/live/sctv2.m3u8
 http://38.75.136.137:98/gslb/dsdqbv/sctv2.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="四川经济" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E7%BB%8F%E6%B5%8E.png" x-bitrate="708kbps" group-title="地方频道",四川经济
 http://192.151.150.154/live/sctv2.m3u8
+#EXTINF:-1 tvg-name="四川经济频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川经济频道
+http://ddns.55682750.xyz:18888/udp/239.94.0.70:5140
 #EXTINF:-1 tvg-name="四川经济频道" group-title="地方频道",四川经济频道
 http://s.zssss.eu.org:888/udp/239.94.0.70:5140
 #EXTINF:-1 tvg-name="四川经济频道" group-title="地方频道",四川经济频道
 http://xmzj.f3322.net:8188/udp/239.94.0.70:5140
-#EXTINF:-1 tvg-name="四川经济频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川经济频道
-http://ddns.55682750.xyz:18888/udp/239.94.0.70:5140
 #EXTINF:-1 tvg-name="四川交通广播 FM101.7" group-title="地方频道",四川交通广播 FM101.7
 http://live.xmcdn.com/live/752/64.m3u8
 #EXTINF:-1 tvg-name="四川交通广播 FM101.7" group-title="地方频道",四川交通广播 FM101.7
@@ -3956,12 +4002,12 @@ http://110.72.74.25:808/hls/36/index.m3u8
 http://107.150.60.122/live/sdjy.m3u8
 #EXTINF:-1 tvg-id="539861" tvg-name="山东教育" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" x-bitrate="3357kbps" x-resolution="1280x720" group-title="地方频道",山东教育
 http://183.11.239.36:808/hls/72/index.m3u8
-#EXTINF:-1 tvg-id="539861" tvg-name="山东教育[ipv6]" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="地方频道",山东教育[ipv6]
+#EXTINF:-1 tvg-id="539861" tvg-name="山东教育" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" x-bitrate="2709kbps" x-resolution="1280x720" group-title="地方频道",山东教育
+http://121.19.134.70:808/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="539861" tvg-name="山东教育" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="地方频道",山东教育
 https://epg.pw/stream/67911f1285034e2069916410b1758afbe35aa5930be8eb67a09c995cd5e1243e.m3u8
 #EXTINF:-1 tvg-id="539861" tvg-name="山东教育" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" x-bitrate="2761kbps" x-resolution="1280x720" group-title="地方频道",山东教育
 http://dassby.qqff.top:99/live/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86/index.m3u8
-#EXTINF:-1 tvg-id="539861" tvg-name="山东教育" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" x-bitrate="2709kbps" x-resolution="1280x720" group-title="地方频道",山东教育
-http://121.19.134.70:808/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="山东教育频道" x-bitrate="2709kbps" x-resolution="1280x720" group-title="地方频道",山东教育频道
 http://120.238.84.45:9901/tsfile/live/1062_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="山东教育频道" x-bitrate="2714kbps" x-resolution="1280x720" group-title="地方频道",山东教育频道
@@ -3978,10 +4024,10 @@ http://123.168.210.194:6777/rtp/239.21.1.183:5002
 http://ls.qingting.fm/live/60258.m3u8
 #EXTINF:-1 tvg-id="山东齐鲁" tvg-name="山东齐鲁" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E9%BD%90%E9%B2%81.png" x-bitrate="8999kbps" x-resolution="1920x1080" group-title="地方频道",山东齐鲁
 http://222.134.245.16:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="山东齐鲁频道" group-title="地方频道",山东齐鲁频道
-http://123.168.210.194:6777/rtp/239.21.1.134:5002
 #EXTINF:-1 tvg-name="山东齐鲁频道" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",山东齐鲁频道
 http://39.77.159.206:4002/rtp/239.253.254.114:8000
+#EXTINF:-1 tvg-name="山东齐鲁频道" group-title="地方频道",山东齐鲁频道
+http://123.168.210.194:6777/rtp/239.21.1.134:5002
 #EXTINF:-1 tvg-id="山东棋王弈哥 - 花活儿处理三星五费！！" tvg-name="山东棋王弈哥 - 花活儿处理三星五费！！" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/山东棋王弈哥 - 花活儿处理三星五费！！.png" group-title="地方频道",山东棋王弈哥 - 花活儿处理三星五费！！
 https://baheyi.pages.dev/douyu/844947
 #EXTINF:-1 tvg-name="山东-TsingtaoEconomicsRadio" group-title="地方频道",山东-TsingtaoEconomicsRadio
@@ -4004,10 +4050,10 @@ http://ls.qingting.fm/live/4865.m3u8
 http://ls.qingting.fm/live/4014.m3u8
 #EXTINF:-1 tvg-id="山东文旅" tvg-name="山东文旅" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%96%87%E6%97%85.png" x-bitrate="9001kbps" x-resolution="1920x1080" group-title="地方频道",山东文旅
 http://144.123.165.186:9901/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="山东文旅频道" group-title="地方频道",山东文旅频道
-http://144.255.31.42:6688/rtp/239.21.1.176:5002
 #EXTINF:-1 tvg-name="山东文旅频道" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",山东文旅频道
 http://39.77.159.206:4002/rtp/239.253.254.160:8000
+#EXTINF:-1 tvg-name="山东文旅频道" group-title="地方频道",山东文旅频道
+http://144.255.31.42:6688/rtp/239.21.1.176:5002
 #EXTINF:-1 tvg-name="山东文旅频道" group-title="地方频道",山东文旅频道
 http://123.168.210.194:6777/rtp/239.21.1.176:5002
 #EXTINF:-1 tvg-name="山东-烟台交通广播" group-title="地方频道",山东-烟台交通广播
@@ -4150,8 +4196,6 @@ http://173.208.212.130:8181/720p/sntv2.m3u8
 http://192.151.150.154/live/sntv2.m3u8
 #EXTINF:-1 tvg-name="陕西都市青春" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E9%83%BD%E5%B8%82%E9%9D%92%E6%98%A5.png" x-bitrate="2410kbps" x-resolution="1920x1080" group-title="地方频道",陕西都市青春
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sntv2
-#EXTINF:-1 tvg-name="[BD]陕西都市青春[ipv6]" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E9%83%BD%E5%B8%82%E9%9D%92%E6%98%A5.png" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="地方频道",[BD]陕西都市青春[ipv6]
-https://epg.pw/stream/4b5ab67e1e16244226143cde3847c6e7c8e1402906611e48a1f3562b3f709bbf.m3u8
 #EXTINF:-1 tvg-name="陕西都市青春" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E9%83%BD%E5%B8%82%E9%9D%92%E6%98%A5.png" x-bitrate="2405kbps" x-resolution="1280x720" group-title="地方频道",陕西都市青春
 http://204.12.221.218:8181/3m1080p/sntv2.m3u8
 #EXTINF:-1 tvg-name="陕西都市青春" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E9%83%BD%E5%B8%82%E9%9D%92%E6%98%A5.png" x-bitrate="2405kbps" x-resolution="1280x720" group-title="地方频道",陕西都市青春
@@ -4162,11 +4206,11 @@ http://38.75.136.137:98/gslb/dsdqbv/sntv2.m3u8?auth=test20251009
 http://mg.cttv.vip/956909358
 #EXTINF:-1 tvg-name="陕西二套" x-bitrate="3396kbps" x-resolution="1280x720" group-title="地方频道",陕西二套
 http://112.46.85.60:8009/hls/19/index.m3u8
-#EXTINF:-1 tvg-id="588453" tvg-name="山西公共" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/山西公共.png" x-bitrate="8529kbps" x-resolution="1920x1080" group-title="地方频道",山西公共
+#EXTINF:-1 tvg-id="588453" tvg-name="山西公共" x-bitrate="8529kbps" x-resolution="1920x1080" group-title="地方频道",山西公共
 http://113.25.252.226:9901/tsfile/live/1045_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="陕西公共" tvg-name="陕西公共" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%85%AC%E5%85%B1.png" group-title="地方频道",陕西公共
 http://ls.qingting.fm/live/1222.m3u8
-#EXTINF:-1 tvg-name="陕西公共频道[ipv6]" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/陕西公共.png" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="地方频道",陕西公共频道[ipv6]
+#EXTINF:-1 tvg-name="陕西公共频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/陕西公共.png" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="地方频道",陕西公共频道
 https://epg.pw/stream/2002749dd41e07964f7b751bcba54af9db4f6719bc378d0ba6ebb2679f19141b.m3u8
 #EXTINF:-1 tvg-name="陕西国学频道" group-title="地方频道",陕西国学频道
 http://183.236.43.98:4111/udp/239.77.0.226:5146
@@ -4264,6 +4308,14 @@ https://epg.pw/stream/b493ddd1a113751d7924062be602f98313d60185dea9c5ffd516f72730
 http://112.46.85.60:8009/hls/18/index.m3u8
 #EXTINF:-1 tvg-name="山西综合广播 FM90.4" group-title="地方频道",山西综合广播 FM90.4
 http://live.xmcdn.com/live/893/64.m3u8
+#EXTINF:-1 tvg-name="上虞新商都" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/上虞新商都.png" x-bitrate="3502kbps" x-resolution="1920x1080" group-title="地方频道",上虞新商都
+http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8?zzhed?
+#EXTINF:-1 tvg-id="上虞新商都" tvg-name="上虞新商都" tvg-logo="https://livecdn.zbds.org/logo/上虞新商都.png" x-bitrate="3561kbps" x-resolution="1920x1080" group-title="地方频道",上虞新商都
+http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8
+#EXTINF:-1 tvg-id="上虞新商都" tvg-name="上虞新商都" tvg-logo="https://live.fanmingming.cn/tv/上虞新商都.png" x-bitrate="3295kbps" x-resolution="1920x1080" group-title="地方频道",上虞新商都
+http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8?zzhed
+#EXTINF:-1 tvg-id="上虞新商都" tvg-name="上虞新商都" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/上虞新商都.png" x-bitrate="3467kbps" x-resolution="1280x720" group-title="地方频道",上虞新商都
+http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8?zzhed\r\n
 #EXTINF:-1 tvg-id="深圳" tvg-name="深圳" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E6%B7%B1%E5%9C%B3.png" x-bitrate="10037kbps" x-resolution="1920x1080" group-title="地方频道",深圳
 http://110.72.71.138:808/hls/1008/index.m3u8
 #EXTINF:-1 tvg-id="深圳" tvg-name="深圳" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E6%B7%B1%E5%9C%B3.png" x-bitrate="10037kbps" x-resolution="1920x1080" group-title="地方频道",深圳
@@ -4292,12 +4344,12 @@ http://xhyx.gz.cn:1698/hls/69/index.m3u8
 http://xhyx.gz.cn:1698/hls/68/index.m3u8
 #EXTINF:-1 tvg-id="586929" tvg-name="深圳电视剧频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/深圳电视剧频道.png" x-bitrate="10631kbps" x-resolution="1920x1080" group-title="地方频道",深圳电视剧频道
 http://183.11.239.36:808/hls/141/index.m3u8
+#EXTINF:-1 tvg-name="深圳电视剧频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/深圳电视剧频道.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",深圳电视剧频道
+http://home.8v8.fun:4333/udp/239.77.1.125:5146
 #EXTINF:-1 tvg-id="深圳电视剧频道" tvg-name="深圳电视剧频道" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/深圳电视剧频道.png" group-title="地方频道",深圳电视剧频道
 http://14.145.187.250:4022/rtp/239.77.1.177:5146
 #EXTINF:-1 tvg-id="深圳电视剧频道" tvg-name="深圳电视剧频道" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/深圳电视剧频道.png" group-title="地方频道",深圳电视剧频道
 http://14.145.187.250:4022/rtp/239.77.1.125:5146
-#EXTINF:-1 tvg-name="深圳电视剧频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/深圳电视剧频道.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",深圳电视剧频道
-http://home.8v8.fun:4333/udp/239.77.1.125:5146
 #EXTINF:-1 tvg-name="深圳电视剧频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/深圳电视剧频道.png" group-title="地方频道",深圳电视剧频道
 http://183.236.43.98:4111/udp/239.77.1.177:5146
 #EXTINF:-1 tvg-name="深圳电视剧频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/深圳电视剧频道.png" group-title="地方频道",深圳电视剧频道
@@ -4324,14 +4376,14 @@ http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269811.ts
 http://ls.qingting.fm/live/1272.m3u8
 #EXTINF:-1 tvg-name="深圳龙岗频道" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/深圳龙岗频道.png" x-bitrate="8500kbps" x-resolution="1920x1080" group-title="地方频道",深圳龙岗频道
 http://120.196.235.42:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="深圳龙岗频道" tvg-name="深圳龙岗频道" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/深圳龙岗频道.png" group-title="地方频道",深圳龙岗频道
+http://14.145.187.250:4022/rtp/239.77.1.223:5146
 #EXTINF:-1 tvg-name="深圳龙岗频道" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/深圳龙岗频道.png" group-title="地方频道",深圳龙岗频道
 http://nas.xxika.net:8188/udp/239.77.1.223:5146
 #EXTINF:-1 tvg-name="深圳龙岗频道" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/深圳龙岗频道.png" group-title="地方频道",深圳龙岗频道
 http://www.yahao.host:4022/udp/239.77.1.223:5146
 #EXTINF:-1 tvg-name="深圳龙岗频道" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/深圳龙岗频道.png" group-title="地方频道",深圳龙岗频道
 http://line1.huase.ltd:8888/udp/239.77.1.223:5146
-#EXTINF:-1 tvg-id="深圳龙岗频道" tvg-name="深圳龙岗频道" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/深圳龙岗频道.png" group-title="地方频道",深圳龙岗频道
-http://14.145.187.250:4022/rtp/239.77.1.223:5146
 #EXTINF:-1 tvg-name="深圳龙岗频道" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/深圳龙岗频道.png" group-title="地方频道",深圳龙岗频道
 http://vpn.jk960.cn:8686/udp/239.77.1.223:5146
 #EXTINF:-1 tvg-name="深圳私家车广播 FM94.2" group-title="地方频道",深圳私家车广播 FM94.2
@@ -4369,9 +4421,9 @@ http://vpn.jk960.cn:8686/udp/239.77.1.175:5146
 #EXTINF:-1 tvg-name="深圳移动电视" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/深圳移动电视.png" group-title="地方频道",深圳移动电视
 http://home.8v8.fun:4333/udp/239.77.1.175:5146
 #EXTINF:-1 tvg-name="深圳盐田台" group-title="地方频道",深圳盐田台
-http://nas.xxika.net:8188/udp/239.77.1.246:5146
-#EXTINF:-1 tvg-name="深圳盐田台" group-title="地方频道",深圳盐田台
 http://183.236.43.98:4111/udp/239.77.1.246:5146
+#EXTINF:-1 tvg-name="深圳盐田台" group-title="地方频道",深圳盐田台
+http://nas.xxika.net:8188/udp/239.77.1.246:5146
 #EXTINF:-1 tvg-name="深圳盐田台" group-title="地方频道",深圳盐田台
 http://vpn.jk960.cn:8686/udp/239.77.1.246:5146
 #EXTINF:-1 tvg-name="深圳直播2" x-bitrate="4839kbps" x-resolution="1920x1080" group-title="地方频道",深圳直播2
@@ -4492,10 +4544,12 @@ http://60.30.67.45:8834/udp/225.1.1.149:5002
 http://sagrad.org:8181/3m1080p/tjtv3.m3u8
 #EXTINF:-1 tvg-name="天津影视频道" group-title="地方频道",天津影视频道
 http://168250.xyz:1111/rtp/239.5.1.2:5000
-#EXTINF:-1 tvg-name="武汉电视剧" tvg-logo="https://epg.pw/media/images/channel/2022/05/31/large/20220531142852941384_64.jpg" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",武汉电视剧
-http://qnapxuan.mycloudnas.com:10001/rtp/239.69.1.146:10512
+#EXTINF:-1 tvg-id="586561" tvg-name="[VGA]吉林乡村_(900p)_[not_24/7]" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/吉林乡村.png" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="地方频道",[VGA]吉林乡村_(900p)_[not_24/7]
+https://epg.pw/stream/69c843e9479e054c8323b5a23b74f4f70e8fd3d87354bcbef12195bed8043aeb.m3u8
 #EXTINF:-1 tvg-name="[VGA]武汉电视剧" tvg-logo="https://epg.pw/media/images/channel/2022/05/31/large/20220531142852941384_64.jpg" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="地方频道",[VGA]武汉电视剧
 https://epg.pw/stream/453349f87c7f953c1def3cb52e7a9312505eed5ed2fbaa97d9b928c3f582d392.m3u8
+#EXTINF:-1 tvg-name="武汉电视剧" tvg-logo="https://epg.pw/media/images/channel/2022/05/31/large/20220531142852941384_64.jpg" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",武汉电视剧
+http://qnapxuan.mycloudnas.com:10001/rtp/239.69.1.146:10512
 #EXTINF:-1 tvg-name="武汉电视剧" tvg-logo="https://epg.pw/media/images/channel/2022/05/31/large/20220531142852941384_64.jpg" group-title="地方频道",武汉电视剧
 http://wlei.myds.me:52057/rtp/239.69.1.146:10512
 #EXTINF:-1 tvg-name="武汉电视剧" tvg-logo="https://epg.pw/media/images/channel/2022/05/31/large/20220531142852941384_64.jpg" group-title="地方频道",武汉电视剧
@@ -4522,7 +4576,7 @@ http://112.46.85.60:8009/hls/29/index.m3u8
 http://live.xmcdn.com/live/1371/64.m3u8
 #EXTINF:-1 tvg-name="西安交通广播 FM104.3" group-title="地方频道",西安交通广播 FM104.3
 http://ls.qingting.fm/live/1611.m3u8
-#EXTINF:-1 tvg-name="西安丝路频道[ipv6]" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E5%AE%89%E4%B8%9D%E8%B7%AF%E9%A2%91%E9%81%93.png" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="地方频道",西安丝路频道[ipv6]
+#EXTINF:-1 tvg-name="西安丝路频道" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E5%AE%89%E4%B8%9D%E8%B7%AF%E9%A2%91%E9%81%93.png" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="地方频道",西安丝路频道
 https://epg.pw/stream/1bd5b214360247a799940afd4d0bd2fc51ffc83c20ff18f481f3029e1b86e078.m3u8
 #EXTINF:-1 tvg-name="西安一套" x-bitrate="1737kbps" group-title="地方频道",西安一套
 http://112.46.85.60:8009/hls/28/index.m3u8
@@ -4538,8 +4592,6 @@ http://111.59.24.227:8181/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&authid=0
 http://120.70.60.179:9901/tsfile/live/1006_1.m3u8?authid=0&key=txiptv&playlive=1
 #EXTINF:-1 tvg-id="新疆3" tvg-name="新疆3" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E6%96%B0%E7%96%863.png" x-bitrate="4209kbps" x-resolution="1920x1080" group-title="地方频道",新疆3
 http://111.59.24.227:8181/tsfile/live/1031_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="XinjiangTV3.cn@SD" tvg-name="新疆3套哈语" x-bitrate="8769kbps" x-resolution="1920x1080" group-title="地方频道",新疆3套哈语
-http://120.70.60.179:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="新疆4" tvg-name="新疆4" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E6%96%B0%E7%96%864.png" x-bitrate="236kbps" group-title="地方频道",新疆4
 http://111.59.24.227:8181/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="新疆5" tvg-name="新疆5" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E6%96%B0%E7%96%865.png" x-bitrate="4206kbps" x-resolution="1920x1080" group-title="地方频道",新疆5
@@ -4586,6 +4638,10 @@ http://play-sh13.quklive.com/live/1702360350551252.m3u8?auth_key=2037107484-8001
 http://ls.qingting.fm/live/4868.m3u8
 #EXTINF:-1 tvg-name="袖中忽见洮河北" tvg-logo="https://huyaimg.msstatic.com/avatar/1044/e0/a0c587be606cc16597f8664ffd608c_180_135.jpg?1646813769" group-title="地方频道",袖中忽见洮河北
 https://live.ottiptv.cc/huya/26355788
+#EXTINF:-1 tvg-id="延边汉语综合" tvg-name="延边-2" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/延边汉语综合.png" x-bitrate="1876kbps" x-resolution="1920x1080" group-title="地方频道",延边-2
+https://srs.iyb983.cn/video/ybtv2/index.m3u8
+#EXTINF:-1 tvg-id="延边2" tvg-name="延边2" tvg-logo="https://livecdn.zbds.org/logo/延边2.png" x-bitrate="500kbps" group-title="地方频道",延边2
+http://stream5.jlntv.cn/wq/playlist.m3u8
 #EXTINF:-1 tvg-name="叶丽仪-上海滩" group-title="地方频道",叶丽仪-上海滩
 https://www.iesdouyin.com/aweme/v1/playwm/?video_id=v0300fg10000c56uiubc77uc6dubb3q0&ratio=720p&line=0
 #EXTINF:-1 tvg-id="云南都市" tvg-name="云南都市" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E9%83%BD%E5%B8%82.png" x-bitrate="1534kbps" group-title="地方频道",云南都市
@@ -4622,6 +4678,14 @@ https://hwapi.yntv.net/62hdvf/utrat7.m3u8
 http://106.59.3.189:55555/udp/239.200.201.57:8180
 #EXTINF:-1 tvg-name="夜上海" group-title="地方频道",夜上海
 https://txmov2.a.kwimgs.com/upic/2022/06/25/08/BMjAyMjA2MjUwODA1MTRfOTU2MzA3MDg4Xzc3NTUyMTIxMzIwXzJfMw==_b_B02f248afc38f71b802e4f701d8298503.mp4?clientCacheKey=3xpd5sve4kq4yk6_b.mp4&tt=b&di=24710b6c&bp=10000
+#EXTINF:-1 tvg-id="餘姚姚江文化" tvg-name="余姚姚江文化" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/余姚姚江文化.png" x-bitrate="1777kbps" group-title="地方频道",余姚姚江文化
+https://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8
+#EXTINF:-1 tvg-id="余姚姚江文化" tvg-name="余姚姚江文化" tvg-logo="https://live.fanmingming.cn/tv/余姚姚江文化.png" x-bitrate="876kbps" group-title="地方频道",余姚姚江文化
+http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="余姚姚江文化" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/余姚姚江文化.png" x-bitrate="876kbps" group-title="地方频道",余姚姚江文化
+http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8zzhed
+#EXTINF:-1 tvg-id="余姚姚江文化" tvg-name="余姚姚江文化" tvg-logo="https://www.xn--rgv465a.top/tvlogo/余姚姚江文化.png" x-bitrate="876kbps" group-title="地方频道",余姚姚江文化
+https://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8
 #EXTINF:-1 tvg-name="中国-河南警广之声" x-bitrate="128kbps" group-title="地方频道",中国-河南警广之声
 http://stream3.hndt.com/now/prIgXGFo/playlist.m3u8
 #EXTINF:-1 tvg-id="浙江" tvg-name="浙江" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E6%B5%99%E6%B1%9F.png" x-bitrate="12827kbps" x-resolution="1920x1080" group-title="地方频道",浙江
@@ -4668,8 +4732,6 @@ http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8?zzhed
 https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8?token=19c3a8c4bc14e15a9c73ba6684d78456
 #EXTINF:-1 tvg-id="浙江国际" tvg-name="浙江国际" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%9B%BD%E9%99%85.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",浙江国际
 https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
-#EXTINF:-1 tvg-id="539842" tvg-name="[BD]浙江国际" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%9B%BD%E9%99%85.png" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="地方频道",[BD]浙江国际
-https://epg.pw/stream/04f8e81b2de97b2248ae306a5154c7623036b7698fcab51d564fd0ff8a31c564.m3u8
 #EXTINF:-1 tvg-name="浙江国际" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%9B%BD%E9%99%85.png" x-bitrate="1988kbps" group-title="地方频道",浙江国际
 https://zwebl02.cztv.com/live/channel101080Pnew.m3u8?auth_key=2524708799-ca798ce95dda85537a46f2eb5be537be-0-895310d00bcd28384a9238088f08375a
 #EXTINF:-1 tvg-id="539842" tvg-name="浙江国际" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%9B%BD%E9%99%85.png" x-bitrate="832kbps" group-title="地方频道",浙江国际
@@ -4744,8 +4806,6 @@ http://ls.qingting.fm/live/4521.m3u8
 http://ali-m-l.cztv.com/channels/lantian/channel06/1080p.m3u8
 #EXTINF:-1 tvg-id="浙江民生休闲" tvg-name="浙江民生休闲" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E6%B0%91%E7%94%9F%E4%BC%91%E9%97%B2.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",浙江民生休闲
 https://ali-m-l.cztv.com/channels/lantian/channel06/1080p.m3u8
-#EXTINF:-1 tvg-id="539891" tvg-name="[BD]浙江民生休闲" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E6%B0%91%E7%94%9F%E4%BC%91%E9%97%B2.png" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="地方频道",[BD]浙江民生休闲
-https://epg.pw/stream/e557930ad2b9039ae136a9a13434e42dc05dbf6fd672cb0058a35d7f846b6ddc.m3u8
 #EXTINF:-1 tvg-name="浙江民生休闲" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E6%B0%91%E7%94%9F%E4%BC%91%E9%97%B2.png" x-bitrate="1334kbps" group-title="地方频道",浙江民生休闲
 https://zwebl02.cztv.com/live/channel061080Pnew.m3u8?auth_key=2524708799-ca798ce95dda85537a46f2eb5be537be-0-282c3b532279f2b8bad8ebde1b41632f
 #EXTINF:-1 tvg-id="539891" tvg-name="浙江民生休闲" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E6%B0%91%E7%94%9F%E4%BC%91%E9%97%B2.png" x-bitrate="229kbps" group-title="地方频道",浙江民生休闲
@@ -4842,16 +4902,16 @@ http://ls.qingting.fm/live/1502.m3u8
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cqkj
 #EXTINF:-1 tvg-name="重庆红叶" x-bitrate="2193kbps" x-resolution="1280x720" group-title="地方频道",重庆红叶
 http://38.75.136.137:98/gslb/dsdqpub/cqkj.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="重庆红叶频道" group-title="地方频道",重庆红叶频道
-http://58.17.134.3:8002/udp/225.0.4.193:7980
 #EXTINF:-1 tvg-name="重庆红叶频道" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",重庆红叶频道
 http://msen.site:8000/rtp/235.254.196.215:1132
+#EXTINF:-1 tvg-name="重庆红叶频道" group-title="地方频道",重庆红叶频道
+http://58.17.134.3:8002/udp/225.0.4.193:7980
+#EXTINF:-1 tvg-name="重庆红岩文化" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",重庆红岩文化
+http://msen.site:8000/rtp/235.254.198.182:7980
 #EXTINF:-1 tvg-name="重庆红岩文化" x-bitrate="2200kbps" x-resolution="1280x720" group-title="地方频道",重庆红岩文化
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cqss
 #EXTINF:-1 tvg-name="重庆红岩文化" x-bitrate="2206kbps" x-resolution="1280x720" group-title="地方频道",重庆红岩文化
 http://38.75.136.137:98/gslb/dsdqpub/cqss.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="重庆红岩文化" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",重庆红岩文化
-http://msen.site:8000/rtp/235.254.198.182:7980
 #EXTINF:-1 tvg-name="重庆经济广播" x-bitrate="231kbps" group-title="地方频道",重庆经济广播
 http://satellitepull.cnr.cn/live/wxcqjjgb/playlist.m3u8
 #EXTINF:-1 tvg-name="重庆交通广播 FM95.5" group-title="地方频道",重庆交通广播 FM95.5
@@ -4894,6 +4954,8 @@ http://home.8v8.fun:4333/udp/239.77.1.205:5146
 http://173.208.212.130:8181/1080p/cqds.m3u8
 #EXTINF:-1 tvg-name="重庆社会与法" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95.png" x-bitrate="2188kbps" x-resolution="1920x1080" group-title="地方频道",重庆社会与法
 http://198.204.228.26/live/cqds.m3u8
+#EXTINF:-1 tvg-name="重庆社会与法" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",重庆社会与法
+http://msen.site:8000/rtp/235.254.198.181:7980
 #EXTINF:-1 tvg-name="重庆社会与法" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95.png" x-bitrate="2156kbps" x-resolution="1280x720" group-title="地方频道",重庆社会与法
 http://204.12.221.218:8181/3m1080p/cqds.m3u8
 #EXTINF:-1 tvg-name="重庆社会与法" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95.png" x-bitrate="2156kbps" x-resolution="1280x720" group-title="地方频道",重庆社会与法
@@ -4912,8 +4974,6 @@ http://38.75.136.137:98/gslb/dsdqpub/cqds.m3u8?auth=testpub
 http://sagrad.org:8181/3m1080p/cqds.m3u8
 #EXTINF:-1 tvg-name="重庆社会与法" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95.png" group-title="地方频道",重庆社会与法
 http://58.17.134.3:8002/udp/225.0.4.190:7980
-#EXTINF:-1 tvg-name="重庆社会与法" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",重庆社会与法
-http://msen.site:8000/rtp/235.254.198.181:7980
 #EXTINF:-1 tvg-name="重庆时红岩文化" group-title="地方频道",重庆时红岩文化
 http://58.17.134.3:8002/udp/225.0.4.196:7980
 #EXTINF:-1 tvg-name="重庆新农村" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E6%96%B0%E5%86%9C%E6%9D%91.png" x-bitrate="2188kbps" x-resolution="1920x1080" group-title="地方频道",重庆新农村
@@ -4930,10 +4990,10 @@ http://msen.site:8000/rtp/235.254.196.217:1140
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cqys
 #EXTINF:-1 tvg-name="重庆影视剧" tvg-logo="https://raw.githubusercontent.com/XinMan939/iptv-api/master/config/logo/重庆影视.png" x-bitrate="2208kbps" x-resolution="1280x720" group-title="地方频道",重庆影视剧
 http://38.75.136.137:98/gslb/dsdqpub/cqys.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="重庆影视剧频道" group-title="地方频道",重庆影视剧频道
-http://58.17.134.3:8002/udp/225.0.4.192:7980
 #EXTINF:-1 tvg-name="重庆影视剧频道" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",重庆影视剧频道
 http://msen.site:8000/rtp/235.254.198.180:7980
+#EXTINF:-1 tvg-name="重庆影视剧频道" group-title="地方频道",重庆影视剧频道
+http://58.17.134.3:8002/udp/225.0.4.192:7980
 #EXTINF:-1 tvg-name="重庆-重庆文艺广播" x-bitrate="228kbps" group-title="地方频道",重庆-重庆文艺广播
 http://satellitepull.cnr.cn/live/wxcqwygb/playlist.m3u8
 #EXTINF:-1 tvg-name="重庆-重庆综合广播" x-bitrate="229kbps" group-title="地方频道",重庆-重庆综合广播
@@ -4956,21 +5016,9 @@ http://ls.qingting.fm/live/4921.m3u8
 https://livezzutv.chinamcache.com/zb02/zb02.m3u8?auth_key=1694413413-0-0-fdccf5824fa42b4a2e285f73e7d2d12b
 #EXTINF:-1 tvg-name="郑州汽车广播 FM91.2" group-title="地方频道",郑州汽车广播 FM91.2
 http://ls.qingting.fm/live/1211.m3u8
-#EXTINF:-1 tvg-id="馨儿MIRANDA - 广州三团联动" tvg-name="馨儿MIRANDA - 广州三团联动" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/馨儿MIRANDA - 广州三团联动.png" group-title="地方频道",馨儿MIRANDA - 广州三团联动
-https://baheyi.pages.dev/douyu/148487
-#EXTINF:-1 tvg-id="古县综合" tvg-name="古县综合" tvg-logo="https://livecdn.zbds.org/logo/古县综合.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",古县综合
-https://l2fpdktp.live.sxmty.com/live/hls/e4c3b363cc4549788e2d983f403e07db/d99ce1eb686e41b9afc888110bd95aa7.m3u8?zshanxd
-#EXTINF:-1 tvg-id="德惠综合" tvg-name="德惠综合" tvg-logo="https://livecdn.zbds.org/logo/德惠综合.png" x-bitrate="324kbps" group-title="地方频道",德惠综合
-http://stream11.jlntv.cn/dehuitv/sd/live.m3u8
-#EXTINF:-1 tvg-id="晋江电视台" tvg-name="晋江电视台" tvg-logo="https://livecdn.zbds.org/logo/晋江电视台.png" x-bitrate="2138kbps" x-resolution="1280x720" group-title="地方频道",晋江电视台
-http://stream.jinjiang.tv/1/sd/live.m3u8?zfud
-#EXTINF:-1 tvg-id="九台综合" tvg-name="九台综合" tvg-logo="https://livecdn.zbds.org/logo/九台综合.png" group-title="地方频道",九台综合
-http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8
-#EXTINF:-1 tvg-id="上虞新商都" tvg-name="上虞新商都" tvg-logo="https://livecdn.zbds.org/logo/上虞新商都.png" x-bitrate="3561kbps" x-resolution="1920x1080" group-title="地方频道",上虞新商都
-http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8
-#EXTINF:-1 tvg-id="延边2" tvg-name="延边2" tvg-logo="https://livecdn.zbds.org/logo/延边2.png" x-bitrate="500kbps" group-title="地方频道",延边2
-http://stream5.jlntv.cn/wq/playlist.m3u8
-#EXTINF:-1 tvg-id="余姚姚江文化" tvg-name="余姚姚江文化" tvg-logo="https://www.xn--rgv465a.top/tvlogo/余姚姚江文化.png" x-bitrate="876kbps" group-title="地方频道",余姚姚江文化
-https://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8
+#EXTINF:-1 tvg-id="璧山综合" tvg-name="璧山综合" tvg-logo="https://live.fanmingming.cn/tv/璧山综合.png" x-bitrate="3039kbps" x-resolution="1280x720" group-title="地方频道",璧山综合
+http://222.179.42.129:8181/hls1.m3u8
 #EXTINF:-1 tvg-name="璧山综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/璧山综合.png" x-bitrate="2953kbps" x-resolution="1280x720" group-title="地方频道",璧山综合
 http://222.179.42.129:8181/hls1.m3u8?zzhongqd
+#EXTINF:-1 tvg-id="馨儿MIRANDA - 广州三团联动" tvg-name="馨儿MIRANDA - 广州三团联动" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/馨儿MIRANDA - 广州三团联动.png" group-title="地方频道",馨儿MIRANDA - 广州三团联动
+https://baheyi.pages.dev/douyu/148487
