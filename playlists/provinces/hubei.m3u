@@ -1,136 +1,120 @@
-#EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz"
+#EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/hubei.m3u"
-#EXTINF:-1 tvg-name="2026湖北卫视春晚" x-bitrate="2266kbps" x-resolution="1920x1080" group-title="卫视频道",2026湖北卫视春晚
-https://cdn.yzzy31-play.com/20260217/14693_25989f1d/index.m3u8
-#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="10458kbps" x-resolution="1920x1080" group-title="卫视频道",湖北卫视
-http://110.72.84.47:808/hls/1010/index.m3u8
+#EXTINF:-1 tvg-name="[BD]湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/bd%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4000kbps" x-resolution="1280x720" group-title="卫视频道",[BD]湖北卫视
+https://epg.pw/stream/a168d5ee9a5535ed5d363fe5b921fc96b8e59faeb98d0a1780505ad1384b0a00.m3u8
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="13075kbps" x-resolution="1920x1080" group-title="卫视频道",湖北卫视
+http://221.7.175.154:8445/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="10797kbps" x-resolution="1920x1080" group-title="卫视频道",湖北卫视
 http://110.72.84.64:808/hls/1010/index.m3u8
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="10497kbps" x-resolution="1920x1080" group-title="卫视频道",湖北卫视
+http://110.72.84.47:808/hls/1010/index.m3u8
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="10546kbps" x-resolution="1920x1080" group-title="卫视频道",湖北卫视
+http://120.76.248.139/live/bfgd/4200000102.m3u8
+#EXTINF:-1 tvg-id="539778" tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="10278kbps" x-resolution="1920x1080" group-title="卫视频道",湖北卫视
+http://27.129.145.110:4433/hls/39/index.m3u8
+#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="9567kbps" x-resolution="1920x1080" group-title="卫视频道",湖北卫视
+http://118.122.144.115:8888/newlive/live/hls/36/live.m3u8
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8844kbps" x-resolution="1920x1080" group-title="卫视频道",湖北卫视
+http://101.66.194.151:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8800kbps" x-resolution="1920x1080" group-title="卫视频道",湖北卫视
+http://112.123.243.37:50085/tsfile/live/1001_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8844kbps" x-resolution="1920x1080" group-title="卫视频道",湖北卫视
+http://101.66.199.46:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8801kbps" x-resolution="1920x1080" group-title="卫视频道",湖北卫视
+http://218.104.239.114:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8999kbps" x-resolution="1920x1080" group-title="卫视频道",湖北卫视
 http://183.62.8.58:50085/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8689kbps" x-resolution="1920x1080" group-title="卫视频道",湖北卫视
-http://61.136.172.236:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8689kbps" x-resolution="1920x1080" group-title="卫视频道",湖北卫视
-http://61.136.172.236:9901/tsfile/live/0132_1.m3u8
-#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8797kbps" x-resolution="1920x1080" group-title="卫视频道",湖北卫视
-http://120.238.84.45:9901/tsfile/live/1055_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8167kbps" x-resolution="1920x1080" group-title="卫视频道",湖北卫视
-http://183.11.239.36:808/hls/46/index.m3u8
-#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8013kbps" x-resolution="1920x1080" group-title="卫视频道",湖北卫视
-http://222.90.21.30:9901/hls/19/index.m3u8
-#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6669kbps" x-resolution="1920x1080" group-title="卫视频道",湖北卫视
-http://110.72.81.210:808/hls/27/index.m3u8
-#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6669kbps" x-resolution="1920x1080" group-title="卫视频道",湖北卫视
-http://110.72.74.72:808/hls/27/index.m3u8
-#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6669kbps" x-resolution="1920x1080" group-title="卫视频道",湖北卫视
-http://110.72.71.138:808/hls/27/index.m3u8
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="9160kbps" x-resolution="1920x1080" group-title="卫视频道",湖北卫视
+http://120.40.39.246:352/newlive/live/hls/36/live.m3u8
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8799kbps" x-resolution="1920x1080" group-title="卫视频道",湖北卫视
+http://59.39.89.130:60901/tsfile/live/0125_12.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8704kbps" x-resolution="1920x1080" group-title="卫视频道",湖北卫视
+http://183.94.146.79:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="539778" tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8158kbps" x-resolution="1920x1080" group-title="卫视频道",湖北卫视
+http://222.223.41.27:8888/hls/41/index.m3u8
+#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="7912kbps" x-resolution="1920x1080" group-title="卫视频道",湖北卫视
+http://219.147.245.238:25480/newlive/live/hls/90/live.m3u8
 #EXTINF:-1 tvg-id="539692" tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6587kbps" x-resolution="1920x1080" group-title="卫视频道",湖北卫视
 http://59.172.112.202:8000/hls/17/index.m3u8
-#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6438kbps" x-resolution="1920x1080" group-title="卫视频道",湖北卫视
-http://110.72.79.85:808/hls/27/index.m3u8
-#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6355kbps" x-resolution="1920x1080" group-title="卫视频道",湖北卫视
-http://110.72.71.182:808/hls/27/index.m3u8
-#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",湖北卫视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hbwshd
-#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",湖北卫视
-http://107.150.60.122/live/hbwshd.m3u8
-#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",湖北卫视
-http://39.77.159.206:4002/rtp/239.253.254.88:8000
-#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="3260kbps" x-resolution="1280x720" group-title="卫视频道",湖北卫视
-http://38.75.136.137:98/gslb/dsdqpub/hbwshd.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="3226kbps" x-resolution="1920x1080" group-title="卫视频道",湖北卫视
-http://198.204.228.26/live/hbwshd.m3u8
-#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="3388kbps" x-resolution="1280x720" group-title="卫视频道",湖北卫视
-http://45.192.97.170:8880/play/1872.m3u8
-#EXTINF:-1 tvg-name="湖北卫视移动" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86%E7%A7%BB%E5%8A%A8.png" x-bitrate="4185kbps" x-resolution="1920x1080" group-title="卫视频道",湖北卫视移动
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8799kbps" x-resolution="1920x1080" group-title="卫视频道",湖北卫视
+http://120.196.235.42:9901/tsfile/live/1060_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8796kbps" x-resolution="1920x1080" group-title="卫视频道",湖北卫视
+http://114.241.110.52:85/tsfile/live/40/1040_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-id="539692" tvg-name="湖北卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8302kbps" x-resolution="1920x1080" group-title="卫视频道",湖北卫视
+http://222.169.85.8:9901/tsfile/live/0132_1.m3u8
+#EXTINF:-1 tvg-name="湖北卫视移动" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86%E7%A7%BB%E5%8A%A8.png" x-bitrate="4273kbps" x-resolution="1920x1080" group-title="卫视频道",湖北卫视移动
 http://39.165.39.49:85/tsfile/live/1143_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-id="湖北卫视伴音" tvg-name="湖北卫视伴音" x-bitrate="156kbps" group-title="卫视频道",湖北卫视伴音
+#EXTINF:-1 tvg-id="湖北卫视伴音" tvg-name="湖北卫视伴音" x-bitrate="156kbps" x-resolution="1920x1080" group-title="卫视频道",湖北卫视伴音
 https://piccpndali.v.myalicdn.com/audio/hubei_2.m3u8
-#EXTINF:-1 tvg-name="湖北经典音乐" x-bitrate="225kbps" group-title="影视剧场",湖北经典音乐
-https://satellitepull.cnr.cn/live/wx32hubyygb/playlist.m3u8
 #EXTINF:-1 tvg-id="武汉经典音乐广播" tvg-name="武汉经典音乐广播" group-title="影视剧场",武汉经典音乐广播
 http://ls.qingting.fm/live/1297.m3u8
-#EXTINF:-1 tvg-name="武汉少儿" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="少儿动画",武汉少儿
+#EXTINF:-1 tvg-name="武汉少儿" x-bitrate="4000kbps" x-resolution="1280x720" group-title="少儿动画",武汉少儿
 https://epg.pw/stream/27cd1eac8d351cc84757c70d2e26ed14cb26bb6c81a7c33b569d083b99db4129.m3u8
 #EXTINF:-1 tvg-name="黄石新闻综合频道" tvg-logo="http://www.nettvpro.xyz/uploads/26/1-26011515412DQ.png" x-bitrate="3250kbps" x-resolution="1280x720" group-title="新闻财经",黄石新闻综合频道
 https://huangshifb-live21.cjyun.org/10200/s10200-huangshitv01.m3u8?auth_key=1798732799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-881db406245fb25ab51e962f0b5b23a1
-#EXTINF:-1 tvg-name="十堰新闻" x-bitrate="759kbps" group-title="新闻财经",十堰新闻
-https://p8.vzan.com/slowlive/107436374931822089/live.m3u8?zbid=351104&tpid=1182075904
-#EXTINF:-1 tvg-name="武汉新闻综合" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",武汉新闻综合
-http://m3u.fanhuahust.top:8188/rtp/239.69.1.145:10506
-#EXTINF:-1 tvg-name="武汉新闻综合" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="新闻财经",武汉新闻综合
-https://epg.pw/stream/277c2b350a2b37b80dd8a4b766d55c7bf7b44e2b0cdfbe38024cf5803f80ace4.m3u8
-#EXTINF:-1 tvg-name="武汉新闻综合" group-title="新闻财经",武汉新闻综合
-http://zhangkx717.cn:9999/rtp/239.69.1.145:10506
-#EXTINF:-1 tvg-name="武汉新闻综合" group-title="新闻财经",武汉新闻综合
+#EXTINF:-1 tvg-name="武汉新闻" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/武汉新闻.png" x-bitrate="1744kbps" x-resolution="1280x720" group-title="新闻财经",武汉新闻
+http://8.134.101.151/wuhan
+#EXTINF:-1 tvg-name="武汉新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/武汉一台新闻综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",武汉新闻综合
 http://wlei.myds.me:52057/rtp/239.69.1.145:10506
-#EXTINF:-1 tvg-name="武汉新闻综合" group-title="新闻财经",武汉新闻综合
+#EXTINF:-1 tvg-name="武汉新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/武汉一台新闻综合.png" group-title="新闻财经",武汉新闻综合
+http://zhangkx717.cn:9999/rtp/239.69.1.145:10506
+#EXTINF:-1 tvg-name="武汉新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/武汉一台新闻综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",武汉新闻综合
+http://m3u.fanhuahust.top:8188/rtp/239.69.1.145:10506
+#EXTINF:-1 tvg-name="武汉新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/武汉一台新闻综合.png" x-bitrate="4000kbps" x-resolution="1280x720" group-title="新闻财经",武汉新闻综合
+https://epg.pw/stream/277c2b350a2b37b80dd8a4b766d55c7bf7b44e2b0cdfbe38024cf5803f80ace4.m3u8
+#EXTINF:-1 tvg-name="武汉新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/武汉一台新闻综合.png" group-title="新闻财经",武汉新闻综合
 http://hiliu.myds.me:18088/rtp/239.69.1.145:10506
-#EXTINF:-1 tvg-name="武汉新闻综合" group-title="新闻财经",武汉新闻综合
-http://qnapxuan.mycloudnas.com:10001/rtp/239.69.1.145:10506
-#EXTINF:-1 tvg-id="武汉新闻综合" tvg-name="武汉一台新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/武汉一台新闻综合.png" x-bitrate="1706kbps" group-title="新闻财经",武汉一台新闻综合
+#EXTINF:-1 tvg-id="武汉新闻综合" tvg-name="武汉一台新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/武汉一台新闻综合.png" x-bitrate="1831kbps" x-resolution="1280x720" group-title="新闻财经",武汉一台新闻综合
 https://livestream.hannews.com.cn/hannews/1511-hannews.m3u8?txSecret=d5f030dd267db26d2311752e7cfcea76&txTime=6B352A80
-#EXTINF:-1 tvg-id="武汉新闻综合" tvg-name="武汉一台新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/武汉一台新闻综合.png" x-bitrate="1706kbps" group-title="新闻财经",武汉一台新闻综合
-http://livestream.hannews.com.cn/hannews/1511-hannews.m3u8?txSecret=894cfb3bf400ee80f6b4c1a1ed0bd3ab&txTime=760D3C40
-#EXTINF:-1 tvg-id="武汉一台新闻综合" tvg-name="武汉一台新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/武汉一台新闻综合.png" group-title="新闻财经",武汉一台新闻综合
+#EXTINF:-1 tvg-id="武汉新闻综合" tvg-name="武汉一台新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/武汉一台新闻综合.png" group-title="新闻财经",武汉一台新闻综合
+http://ls.qingting.fm/live/20198/64k.m3u8
+#EXTINF:-1 tvg-id="武汉新闻综合" tvg-name="武汉一台新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/武汉一台新闻综合.png" group-title="新闻财经",武汉一台新闻综合
 https://ls.qingting.fm/live/20198/64k.m3u8
-#EXTINF:-1 tvg-name="新闻-湖北经济资讯广播FM99.8" x-bitrate="222kbps" group-title="新闻财经",新闻-湖北经济资讯广播FM99.8
-http://satellitepull.cnr.cn/live/wx32hubjjgb/playlist.m3u8
 #EXTINF:-1 tvg-name="湖北-恩施交通音乐广播" group-title="音乐综艺",湖北-恩施交通音乐广播
 https://live.xmcdn.com/live/1434/64.m3u8
 #EXTINF:-1 tvg-name="湖北-十堰旅游生活广播" group-title="音乐综艺",湖北-十堰旅游生活广播
 http://live.xmcdn.com/live/2682/64.m3u8
-#EXTINF:-1 tvg-name="武汉科技生活" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",武汉科技生活
-http://m3u.fanhuahust.top:8188/rtp/239.69.1.251:11148
-#EXTINF:-1 tvg-name="武汉科技生活" group-title="音乐综艺",武汉科技生活
-http://hiliu.myds.me:18088/rtp/239.69.1.251:11148
 #EXTINF:-1 tvg-name="武汉科技生活" group-title="音乐综艺",武汉科技生活
 http://zhangkx717.cn:9999/rtp/239.69.1.251:11148
 #EXTINF:-1 tvg-name="武汉科技生活" group-title="音乐综艺",武汉科技生活
 http://wlei.myds.me:52057/rtp/239.69.1.251:11148
-#EXTINF:-1 tvg-name="武汉科技生活" group-title="音乐综艺",武汉科技生活
-http://qnapxuan.mycloudnas.com:10001/rtp/239.69.1.251:11148
-#EXTINF:-1 tvg-name="襄阳音乐广播[0*0]" group-title="音乐综艺",襄阳音乐广播[0*0]
+#EXTINF:-1 tvg-name="武汉科技生活" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",武汉科技生活
+http://m3u.fanhuahust.top:8188/rtp/239.69.1.251:11148
+#EXTINF:-1 tvg-name="武汉科技生活" x-resolution="1920x1080" group-title="音乐综艺",武汉科技生活
+http://www.661130.xyz:8188/rtp/239.69.1.251:11148
+#EXTINF:-1 tvg-name="襄阳音乐广播" group-title="音乐综艺",襄阳音乐广播
 http://ls.qingting.fm/live/5057.m3u8
-#EXTINF:-1 tvg-id="湖北" tvg-name="湖北" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E6%B9%96%E5%8C%97.png" x-bitrate="10493kbps" x-resolution="1920x1080" group-title="地方频道",湖北
-http://110.72.71.182:808/hls/1010/index.m3u8
-#EXTINF:-1 tvg-id="湖北" tvg-name="湖北" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E6%B9%96%E5%8C%97.png" x-bitrate="10622kbps" x-resolution="1920x1080" group-title="地方频道",湖北
-http://110.72.79.85:808/hls/1010/index.m3u8
-#EXTINF:-1 tvg-id="湖北" tvg-name="湖北" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E6%B9%96%E5%8C%97.png" x-bitrate="10623kbps" x-resolution="1920x1080" group-title="地方频道",湖北
-http://110.72.79.28:808/hls/1010/index.m3u8
-#EXTINF:-1 tvg-id="湖北" tvg-name="湖北" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E6%B9%96%E5%8C%97.png" x-bitrate="9967kbps" x-resolution="1920x1080" group-title="地方频道",湖北
-http://110.72.81.210:808/hls/1010/index.m3u8
-#EXTINF:-1 tvg-id="湖北" tvg-name="湖北" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E6%B9%96%E5%8C%97.png" x-bitrate="9967kbps" x-resolution="1920x1080" group-title="地方频道",湖北
+#EXTINF:-1 tvg-id="湖北" tvg-name="湖北" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E6%B9%96%E5%8C%97.png" x-bitrate="10947kbps" x-resolution="1920x1080" group-title="地方频道",湖北
 http://110.72.74.72:808/hls/1010/index.m3u8
-#EXTINF:-1 tvg-id="湖北" tvg-name="湖北" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E6%B9%96%E5%8C%97.png" x-bitrate="9967kbps" x-resolution="1920x1080" group-title="地方频道",湖北
-http://110.72.71.138:808/hls/1010/index.m3u8
 #EXTINF:-1 tvg-name="湖北-恩施综合广播" group-title="地方频道",湖北-恩施综合广播
 https://live.xmcdn.com/live/1435/64.m3u8
 #EXTINF:-1 tvg-name="湖北精彩影视" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",湖北精彩影视
-http://171.213.144.137:4022/udp/239.94.1.172:5140
-#EXTINF:-1 tvg-name="湖北精彩影视" group-title="地方频道",湖北精彩影视
+http://s.zssss.eu.org:888/udp/239.94.1.172:5140
+#EXTINF:-1 tvg-name="湖北精彩影视" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",湖北精彩影视
+http://ddns.55682750.xyz:18888/udp/239.94.1.172:5140
+#EXTINF:-1 tvg-name="湖北精彩影视" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",湖北精彩影视
 http://xmzj.f3322.net:8188/udp/239.94.1.172:5140
 #EXTINF:-1 tvg-name="湖北精彩影视" group-title="地方频道",湖北精彩影视
-http://s.zssss.eu.org:888/udp/239.94.1.172:5140
-#EXTINF:-1 tvg-name="湖北精彩影视" group-title="地方频道",湖北精彩影视
-http://ddns.55682750.xyz:18888/udp/239.94.1.172:5140
+http://171.213.144.137:4022/udp/239.94.1.172:5140
 #EXTINF:-1 tvg-name="湖北经济广播" x-bitrate="236kbps" group-title="地方频道",湖北经济广播
 https://satellitepull.cnr.cn/live/wx32hubjjgb/playlist.m3u8
-#EXTINF:-1 tvg-name="湖北经视" x-bitrate="8565kbps" x-resolution="1920x1080" group-title="地方频道",湖北经视
+#EXTINF:-1 tvg-name="湖北经视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖北经视.png" x-bitrate="8576kbps" x-resolution="1920x1080" group-title="地方频道",湖北经视
 http://183.94.146.79:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="湖北经视频道" group-title="地方频道",湖北经视频道
-http://www.661130.xyz:8188/rtp/239.69.1.41:9886
-#EXTINF:-1 tvg-name="湖北经视频道" group-title="地方频道",湖北经视频道
-http://hiliu.myds.me:18088/rtp/239.69.1.41:9886
-#EXTINF:-1 tvg-name="湖北经视频道" group-title="地方频道",湖北经视频道
-http://m3u.fanhuahust.top:8188/rtp/239.69.1.41:9886
-#EXTINF:-1 tvg-name="湖北经视频道" group-title="地方频道",湖北经视频道
+#EXTINF:-1 tvg-name="湖北经视频道" tvg-logo="https://simlive.github.io/tvlogo/img/Hubei6.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",湖北经视频道
+http://1.iii666.top:8188/udp/239.69.1.41:9886
+#EXTINF:-1 tvg-name="湖北经视频道" tvg-logo="https://simlive.github.io/tvlogo/img/Hubei6.png" group-title="地方频道",湖北经视频道
 http://zhangkx717.cn:9999/rtp/239.69.1.41:9886
-#EXTINF:-1 tvg-name="湖北教育" x-bitrate="8407kbps" x-resolution="1920x1080" group-title="地方频道",湖北教育
+#EXTINF:-1 tvg-name="湖北经视频道" tvg-logo="https://simlive.github.io/tvlogo/img/Hubei6.png" group-title="地方频道",湖北经视频道
+http://hiliu.myds.me:18088/rtp/239.69.1.41:9886
+#EXTINF:-1 tvg-name="湖北经视频道" tvg-logo="https://simlive.github.io/tvlogo/img/Hubei6.png" group-title="地方频道",湖北经视频道
+http://www.661130.xyz:8188/rtp/239.69.1.41:9886
+#EXTINF:-1 tvg-name="湖北经视频道" tvg-logo="https://simlive.github.io/tvlogo/img/Hubei6.png" group-title="地方频道",湖北经视频道
+http://m3u.fanhuahust.top:8188/rtp/239.69.1.41:9886
+#EXTINF:-1 tvg-name="湖北教育" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖北教育.png" x-bitrate="8506kbps" x-resolution="1920x1080" group-title="地方频道",湖北教育
 http://183.94.146.79:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="湖北教育频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",湖北教育频道
 http://www.661130.xyz:8188/rtp/239.69.1.206:10878
-#EXTINF:-1 tvg-name="湖北教育频道" group-title="地方频道",湖北教育频道
+#EXTINF:-1 tvg-name="湖北教育频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",湖北教育频道
 http://hiliu.myds.me:18088/rtp/239.69.1.206:10878
 #EXTINF:-1 tvg-name="湖北教育频道" group-title="地方频道",湖北教育频道
 http://zhangkx717.cn:9999/rtp/239.69.1.206:10878
@@ -139,68 +123,54 @@ http://m3u.fanhuahust.top:8188/rtp/239.69.1.206:10878
 #EXTINF:-1 tvg-name="湖北快乐垂钓" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/快乐垂钓.png" group-title="地方频道",湖北快乐垂钓
 http://171.213.144.137:4022/udp/239.94.1.153:5140
 #EXTINF:-1 tvg-name="湖北快乐垂钓" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/快乐垂钓.png" group-title="地方频道",湖北快乐垂钓
-http://xmzj.f3322.net:8188/udp/239.94.1.153:5140
-#EXTINF:-1 tvg-name="湖北快乐垂钓" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/快乐垂钓.png" group-title="地方频道",湖北快乐垂钓
 http://s.zssss.eu.org:888/udp/239.94.1.153:5140
-#EXTINF:-1 tvg-name="湖北垄上" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖北垄上.png" x-bitrate="8603kbps" x-resolution="1920x1080" group-title="地方频道",湖北垄上
+#EXTINF:-1 tvg-name="湖北快乐垂钓" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/快乐垂钓.png" group-title="地方频道",湖北快乐垂钓
+http://ddns.55682750.xyz:18888/udp/239.94.1.153:5140
+#EXTINF:-1 tvg-name="湖北快乐垂钓" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/快乐垂钓.png" group-title="地方频道",湖北快乐垂钓
+http://xmzj.f3322.net:8188/udp/239.94.1.153:5140
+#EXTINF:-1 tvg-name="湖北垄上" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖北垄上.png" x-bitrate="8668kbps" x-resolution="1920x1080" group-title="地方频道",湖北垄上
 http://183.94.146.79:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="湖北垄上" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖北垄上.png" group-title="地方频道",湖北垄上
 http://www.zyhfm.com:8088/rtp/239.69.1.43:9898
 #EXTINF:-1 tvg-name="湖北垄上频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",湖北垄上频道
 http://zhangkx717.cn:9999/rtp/239.69.1.43:9898
 #EXTINF:-1 tvg-name="湖北垄上频道" group-title="地方频道",湖北垄上频道
-http://www.661130.xyz:8188/rtp/239.69.1.43:9898
-#EXTINF:-1 tvg-name="湖北垄上频道" group-title="地方频道",湖北垄上频道
 http://m3u.fanhuahust.top:8188/rtp/239.69.1.43:9898
 #EXTINF:-1 tvg-name="湖北垄上频道" group-title="地方频道",湖北垄上频道
-http://qnapxuan.mycloudnas.com:10001/rtp/239.69.1.43:9898
-#EXTINF:-1 tvg-name="湖北-武汉交通广播·武汉市应急广播电" group-title="地方频道",湖北-武汉交通广播·武汉市应急广播电
-http://ls.qingting.fm/live/4665.m3u8
-#EXTINF:-1 tvg-name="湖北影视" x-bitrate="8352kbps" x-resolution="1920x1080" group-title="地方频道",湖北影视
+http://www.661130.xyz:8188/rtp/239.69.1.43:9898
+#EXTINF:-1 tvg-name="湖北影视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖北影视.png" x-bitrate="8485kbps" x-resolution="1920x1080" group-title="地方频道",湖北影视
 http://183.94.146.79:9901/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="湖北影视频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",湖北影视频道
-http://m3u.fanhuahust.top:8188/rtp/239.69.1.204:10866
+#EXTINF:-1 tvg-id="湖北影视" tvg-name="湖北影视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖北影视.png" x-bitrate="227kbps" x-resolution="1280x720" group-title="地方频道",湖北影视
+http://107.150.60.122/live/hbys.m3u8
 #EXTINF:-1 tvg-name="湖北影视频道" group-title="地方频道",湖北影视频道
 http://zhangkx717.cn:9999/rtp/239.69.1.204:10866
-#EXTINF:-1 tvg-name="湖北影视频道" group-title="地方频道",湖北影视频道
-http://www.661130.xyz:8188/rtp/239.69.1.204:10866
-#EXTINF:-1 tvg-name="湖北综合" tvg-logo="http://ghp.keleyaa.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/湖北综合.png" x-bitrate="8051kbps" x-resolution="1920x1080" group-title="地方频道",湖北综合
+#EXTINF:-1 tvg-name="湖北影视频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",湖北影视频道
+http://m3u.fanhuahust.top:8188/rtp/239.69.1.204:10866
+#EXTINF:-1 tvg-name="湖北综合" tvg-logo="http://ghp.keleyaa.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/湖北综合.png" x-bitrate="8062kbps" x-resolution="1920x1080" group-title="地方频道",湖北综合
 http://219.139.124.61:8089/hls/36/index.m3u8
 #EXTINF:-1 tvg-name="湖北综合频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",湖北综合频道
 http://m3u.fanhuahust.top:8188/rtp/239.69.1.42:9892
-#EXTINF:-1 tvg-name="湖北之声" x-bitrate="226kbps" group-title="地方频道",湖北之声
-http://satellitepull.cnr.cn/live/wx32hubzsgb/playlist.m3u8
-#EXTINF:-1 tvg-name="湖北之声" x-bitrate="226kbps" group-title="地方频道",湖北之声
+#EXTINF:-1 tvg-name="湖北之声" x-bitrate="234kbps" group-title="地方频道",湖北之声
 https://satellitepull.cnr.cn/live/wx32hubzsgb/playlist.m3u8
-#EXTINF:-1 tvg-name="[VGA]武汉电视剧" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="地方频道",[VGA]武汉电视剧
-https://epg.pw/stream/453349f87c7f953c1def3cb52e7a9312505eed5ed2fbaa97d9b928c3f582d392.m3u8
+#EXTINF:-1 tvg-name="武汉电视剧" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",武汉电视剧
+http://wlei.myds.me:52057/rtp/239.69.1.146:10512
 #EXTINF:-1 tvg-name="武汉电视剧" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",武汉电视剧
 http://zhangkx717.cn:9999/rtp/239.69.1.146:10512
 #EXTINF:-1 tvg-name="武汉电视剧" group-title="地方频道",武汉电视剧
-http://qnapxuan.mycloudnas.com:10001/rtp/239.69.1.146:10512
-#EXTINF:-1 tvg-name="武汉电视剧" group-title="地方频道",武汉电视剧
-http://wlei.myds.me:52057/rtp/239.69.1.146:10512
-#EXTINF:-1 tvg-name="武汉电视剧" group-title="地方频道",武汉电视剧
 http://m3u.fanhuahust.top:8188/rtp/239.69.1.146:10512
-#EXTINF:-1 tvg-name="武汉经济" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="地方频道",武汉经济
+#EXTINF:-1 tvg-name="武汉经济" x-bitrate="4000kbps" x-resolution="1280x720" group-title="地方频道",武汉经济
 https://epg.pw/stream/60692e28a9cf28d4d2bc7f266c2bca9418f30b3ffdc15f5f702871690d35acfa.m3u8
-#EXTINF:-1 tvg-name="武汉教育频道" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="地方频道",武汉教育频道
+#EXTINF:-1 tvg-name="武汉教育频道" x-bitrate="4000kbps" x-resolution="1280x720" group-title="地方频道",武汉教育频道
 https://epg.pw/stream/c5bc53591db0451f2626ddff43e2de1460de1cbb8d7225d9d8c45e9660e9cb51.m3u8
 #EXTINF:-1 tvg-name="武汉教育频道" group-title="地方频道",武汉教育频道
-http://zhangkx717.cn:9999/rtp/239.69.1.60:9994
-#EXTINF:-1 tvg-name="武汉教育频道" group-title="地方频道",武汉教育频道
-http://qnapxuan.mycloudnas.com:10001/rtp/239.69.1.60:9994
+http://m3u.fanhuahust.top:8188/rtp/239.69.1.60:9994
 #EXTINF:-1 tvg-name="武汉教育频道" group-title="地方频道",武汉教育频道
 http://wlei.myds.me:52057/rtp/239.69.1.60:9994
 #EXTINF:-1 tvg-name="武汉教育频道" group-title="地方频道",武汉教育频道
-http://m3u.fanhuahust.top:8188/rtp/239.69.1.60:9994
-#EXTINF:-1 tvg-name="武汉文体" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="地方频道",武汉文体
-https://epg.pw/stream/b5e5c2bf78a8bed49158096472f899ffe30bc2a0ca4ac0471778b117308ec49b.m3u8
-#EXTINF:-1 tvg-name="襄阳交通广播 FM89.0" group-title="其他频道",襄阳交通广播 FM89.0
-http://ls.qingting.fm/live/1308.m3u8
+http://zhangkx717.cn:9999/rtp/239.69.1.60:9994
+#EXTINF:-1 tvg-name="十堰经济频道" x-bitrate="2186kbps" x-resolution="1920x1080" group-title="其他频道",十堰经济频道
+https://p8.vzan.com/slowlive/984657316521891422/live.m3u8?zbid=351104&tpid=1200789290
 #EXTINF:-1 tvg-name="襄阳交通广播 FM89.0" group-title="其他频道",襄阳交通广播 FM89.0
 http://ls.qingting.fm/live/1307.m3u8
-#EXTINF:-1 tvg-name="宜昌当阳综合" group-title="其他频道",宜昌当阳综合
-http://1.iii666.top:8188/udp/239.69.1.9:9694
-#EXTINF:-1 tvg-name="宜昌五峰综合" group-title="其他频道",宜昌五峰综合
-http://1.iii666.top:8188/udp/239.69.1.38:9868
+#EXTINF:-1 tvg-name="襄阳交通广播 FM89.0" group-title="其他频道",襄阳交通广播 FM89.0
+http://ls.qingting.fm/live/1308.m3u8
