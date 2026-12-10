@@ -194,6 +194,9 @@ class V4UpgradesTests(unittest.TestCase):
         self.assertEqual(sync.clean_channel_name("无线翡翠台"), "翡翠台")
         self.assertEqual(sync.clean_channel_name("凤凰卫视中文台"), "凤凰中文")
         self.assertEqual(sync.clean_channel_name("旅游卫视"), "海南卫视")
+        for v4k in ("CCTV4K_1080P", "CCTV4K超高清频道", "CCTV-4K 2160P", "CCTV4K(备)"):
+            self.assertEqual(sync.normalize_name(v4k), "cctv4k")
+            self.assertEqual(sync.clean_channel_name(v4k), "CCTV-4K")
 
         # Poison placard / testcard URLs rejected immediately
         self.assertTrue(sync.is_invalid_or_private_stream("http://203.0.113.50/live/placard.ts"))
