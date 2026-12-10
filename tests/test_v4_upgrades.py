@@ -209,6 +209,11 @@ class V4UpgradesTests(unittest.TestCase):
         e_fast = sync.ChannelEntry("CCTV-1", "http://203.0.113.82/fast.m3u8", "央视频道", latency_ms=260, bitrate_kbps=8000, height=1080)
         e_slow = sync.ChannelEntry("CCTV-1", "http://203.0.113.83/slow.m3u8", "央视频道", latency_ms=1950, bitrate_kbps=9500, height=1080)
         self.assertLess(sync._route_priority_key(e_fast), sync._route_priority_key(e_slow))
+        e_hq_playable = sync.ChannelEntry("CCTV-1", "http://203.0.113.84/hq.m3u8", "央视频道", latency_ms=520, bitrate_kbps=11200, height=1080)
+        e_lq_slightly_faster = sync.ChannelEntry("CCTV-1", "http://203.0.113.85/lq.m3u8", "央视频道", latency_ms=280, bitrate_kbps=5200, height=1080)
+        self.assertLess(sync._route_priority_key(e_hq_playable), sync._route_priority_key(e_lq_slightly_faster))
+        lite25, _ = v4_engine.build_lite_and_provinces([sync.ChannelEntry("CCTV-1", f"http://203.0.113.90/{i}.m3u8", "央视频道") for i in range(25)], norm_fn=sync.normalize_name)
+        self.assertEqual(len(lite25), 20)
 
         # Stability rolling 8-bit uptime mask + EWMA priority ranking
         with tempfile.TemporaryDirectory() as td:

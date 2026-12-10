@@ -441,7 +441,7 @@ def build_lite_and_provinces(
     *,
     norm_fn,
     lite_order: tuple[str, ...] = DEFAULT_LITE_ORDER,
-    lite_per_ch: int = 5,
+    lite_per_ch: int = 20,
 ) -> tuple[list, dict[str, tuple[str, list]]]:
     """Build template-ordered cn_lite entries + 31 provincial sub-playlists from packaged normal entries."""
     by_norm: dict[str, list] = collections.defaultdict(list)
