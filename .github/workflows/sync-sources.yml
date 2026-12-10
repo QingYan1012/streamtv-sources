@@ -114,7 +114,7 @@ jobs:
             --workers "${{ inputs.workers || '320' }}" \
             --max-per-channel 20 \
             --max-auto-upstreams "${{ inputs.max_auto_upstreams || '300' }}" \
-            --timeout 3.2 \
+            --timeout 2.6 \
             ${DISC_FLAG}
 
       - name: Commit, conflict-free push updated playlists/READMEs & purge CDN cache

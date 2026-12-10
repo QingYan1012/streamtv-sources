@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
+#EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/tianjin.m3u"
 #EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" x-bitrate="13221kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视
 http://221.7.175.154:8445/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -52,16 +52,16 @@ http://192.151.150.154/live/tjtv5.m3u8
 http://38.75.136.137:98/gslb/dsdqpub/tjtv5.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="天津体育" tvg-name="天津体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天津体育.png" x-bitrate="2200kbps" x-resolution="1280x720" group-title="体育赛事",天津体育
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjtv5
-#EXTINF:-1 tvg-name="天津体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天津体育.png" x-bitrate="1109kbps" x-resolution="1280x720" group-title="体育赛事",天津体育
-http://173.208.212.130:8181/720p/tjtv5.m3u8
-#EXTINF:-1 tvg-name="天津体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天津体育.png" x-bitrate="2047kbps" x-resolution="1280x720" group-title="体育赛事",天津体育
-http://sagrad.org:8181/3m1080p/tjtv5.m3u8
 #EXTINF:-1 tvg-name="天津体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天津体育.png" x-bitrate="2036kbps" x-resolution="1280x720" group-title="体育赛事",天津体育
 http://107.150.60.122/live/tjtv5.m3u8
 #EXTINF:-1 tvg-name="天津体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天津体育.png" x-bitrate="2036kbps" x-resolution="1280x720" group-title="体育赛事",天津体育
 http://204.12.221.218:8181/3m1080p/tjtv5.m3u8
 #EXTINF:-1 tvg-name="天津体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天津体育.png" x-bitrate="2036kbps" x-resolution="1280x720" group-title="体育赛事",天津体育
 http://198.204.228.26/live/tjtv5.m3u8
+#EXTINF:-1 tvg-name="天津体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天津体育.png" x-bitrate="1109kbps" x-resolution="1280x720" group-title="体育赛事",天津体育
+http://173.208.212.130:8181/720p/tjtv5.m3u8
+#EXTINF:-1 tvg-name="天津体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天津体育.png" x-bitrate="2047kbps" x-resolution="1280x720" group-title="体育赛事",天津体育
+http://sagrad.org:8181/3m1080p/tjtv5.m3u8
 #EXTINF:-1 tvg-name="天津体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天津体育.png" group-title="体育赛事",天津体育
 http://60.30.67.45:8834/udp/225.1.1.122:5002
 #EXTINF:-1 tvg-id="天津体育" tvg-name="天津体育" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/天津体育.png" group-title="体育赛事",天津体育
@@ -84,10 +84,10 @@ http://204.12.221.218:8181/3m1080p/tjtv1.m3u8
 http://107.150.60.122/live/tjtv1.m3u8
 #EXTINF:-1 tvg-id="天津新闻" tvg-name="天津新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津新闻.png" x-bitrate="1558kbps" x-resolution="1280x720" group-title="新闻财经",天津新闻
 http://198.204.228.26/live/tjtv1.m3u8
-#EXTINF:-1 tvg-id="天津新闻" tvg-name="天津新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津新闻.png" x-bitrate="1956kbps" x-resolution="1280x720" group-title="新闻财经",天津新闻
-http://sagrad.org:8181/3m1080p/tjtv1.m3u8
 #EXTINF:-1 tvg-id="天津新闻" tvg-name="天津新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津新闻.png" x-bitrate="1558kbps" x-resolution="1280x720" group-title="新闻财经",天津新闻
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjtv1
+#EXTINF:-1 tvg-id="天津新闻" tvg-name="天津新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津新闻.png" x-bitrate="1956kbps" x-resolution="1280x720" group-title="新闻财经",天津新闻
+http://sagrad.org:8181/3m1080p/tjtv1.m3u8
 #EXTINF:-1 tvg-name="天津新闻|澜露直播" x-bitrate="11616kbps" x-resolution="1920x1080" group-title="新闻财经",天津新闻|澜露直播
 http://ak.cj022.com:10080/hls/2/index.m3u8
 #EXTINF:-1 tvg-name="天津新闻频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",天津新闻频道
@@ -102,10 +102,10 @@ http://110.72.66.22:808/hls/1009/index.m3u8
 http://110.72.76.122:808/hls/1009/index.m3u8
 #EXTINF:-1 tvg-id="天津" tvg-name="天津" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E5%A4%A9%E6%B4%A5.png" x-bitrate="9969kbps" x-resolution="1920x1080" group-title="地方频道",天津
 http://110.72.76.15:808/hls/1009/index.m3u8
-#EXTINF:-1 tvg-id="天津" tvg-name="天津" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津.png" x-bitrate="460kbps" x-resolution="480x270" group-title="地方频道",天津
-https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/5f03d9f1684241f696b25a19ffc44145/main.m3u8
 #EXTINF:-1 tvg-id="天津" tvg-name="天津" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E5%A4%A9%E6%B4%A5.png" x-bitrate="9993kbps" x-resolution="1920x1080" group-title="地方频道",天津
 http://110.72.76.22:808/hls/1009/index.m3u8
+#EXTINF:-1 tvg-id="天津" tvg-name="天津" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津.png" x-bitrate="460kbps" x-resolution="480x270" group-title="地方频道",天津
+https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/5f03d9f1684241f696b25a19ffc44145/main.m3u8
 #EXTINF:-1 tvg-id="天津都市" tvg-name="天津都市" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津都市.png" x-bitrate="1872kbps" x-resolution="1280x720" group-title="地方频道",天津都市
 http://38.75.136.137:98/gslb/dsdqpub/tjtv4.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="天津都市" tvg-name="天津都市" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津都市.png" x-bitrate="1617kbps" x-resolution="1280x720" group-title="地方频道",天津都市

@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
+#EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/jiangsu.m3u"
 #EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="1920x1080" group-title="卫视频道",江苏卫视
 http://38.75.136.137:98/gslb/dsdqpub/jswshd.m3u8?auth=testpub
@@ -62,6 +62,10 @@ http://112.99.195.122:65000/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid
 http://14.145.187.250:4022/rtp/239.77.0.57:5146
 #EXTINF:-1 tvg-name="江苏卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="1920x1080" group-title="4K/超高清",江苏卫视4K
 http://222.223.41.27:8888/hls/29/index.m3u8
+#EXTINF:-1 tvg-name="江苏卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="1920x1080" group-title="4K/超高清",江苏卫视4K
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jsws4k
+#EXTINF:-1 tvg-id="江苏卫视4K" tvg-name="江苏卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",江苏卫视4K
+http://8.138.7.223/tv/jsws4k.php
 #EXTINF:-1 tvg-name="江苏卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",江苏卫视4K
 http://183.162.205.235:4022/rtp/238.1.78.37:4088
 #EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",江苏卫视4K
@@ -70,10 +74,6 @@ https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476906.m3u8
 http://s.zssss.eu.org:888/udp/239.94.0.117:5140
 #EXTINF:-1 tvg-name="江苏卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",江苏卫视4K
 http://ddns.55682750.xyz:18888/udp/239.94.0.117:5140
-#EXTINF:-1 tvg-name="江苏卫视4K" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="1920x1080" group-title="4K/超高清",江苏卫视4K
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jsws4k
-#EXTINF:-1 tvg-id="江苏卫视4K" tvg-name="江苏卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",江苏卫视4K
-http://8.138.7.223/tv/jsws4k.php
 #EXTINF:-1 tvg-id="苏州4k" tvg-name="苏州4k" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%8B%8F%E5%B7%9E4K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",苏州4k
 http://tylive.kan0512.com/norecord/csztv4k_hd.flv
 #EXTINF:-1 tvg-id="苏州" tvg-name="苏州4k" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%8B%8F%E5%B7%9E4K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",苏州4k
@@ -170,18 +170,18 @@ http://120.198.84.146:9901/tsfile/live/1067_1.m3u8
 http://59.39.89.130:60901/tsfile/live/0125_27.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="优漫卡通" tvg-name="优漫卡通" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BC%98%E6%BC%AB%E5%8D%A1%E9%80%9A.png" x-bitrate="4190kbps" x-resolution="720x576" group-title="少儿动画",优漫卡通
 http://sagrad.org:8181/3m1080p/ymkt.m3u8
-#EXTINF:-1 tvg-name="优漫卡通" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BC%98%E6%BC%AB%E5%8D%A1%E9%80%9A.png" x-bitrate="2288kbps" x-resolution="720x576" group-title="少儿动画",优漫卡通
-http://39.165.39.49:85/tsfile/live/1092_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="优漫卡通" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BC%98%E6%BC%AB%E5%8D%A1%E9%80%9A.png" x-bitrate="4000kbps" x-resolution="1280x720" group-title="少儿动画",优漫卡通
 https://epg.pw/stream/1a493f984affc629db2079c4527d4cf799d8ed816b577fcb57a045bf2ac989e7.m3u8
+#EXTINF:-1 tvg-name="优漫卡通" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BC%98%E6%BC%AB%E5%8D%A1%E9%80%9A.png" x-bitrate="2288kbps" x-resolution="720x576" group-title="少儿动画",优漫卡通
+http://39.165.39.49:85/tsfile/live/1092_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="优漫卡通" tvg-name="优漫卡通" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BC%98%E6%BC%AB%E5%8D%A1%E9%80%9A.png" group-title="少儿动画",优漫卡通
 http://14.145.187.250:4022/rtp/239.77.0.222:5146
 #EXTINF:-1 tvg-name="常州新闻综合" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",常州新闻综合
 http://acp-cloud.asuscomm.com:4000/udp/239.49.1.83:8000
-#EXTINF:-1 tvg-name="常州新闻综合" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="新闻财经",常州新闻综合
-http://j1900.silicaite.top:58888/udp/239.49.1.83:8000
 #EXTINF:-1 tvg-name="常州新闻综合" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",常州新闻综合
 http://h.vanshun.com:8802/udp/239.49.1.83:8000
+#EXTINF:-1 tvg-name="常州新闻综合" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="新闻财经",常州新闻综合
+http://j1900.silicaite.top:58888/udp/239.49.1.83:8000
 #EXTINF:-1 tvg-name="江苏财经广播" x-bitrate="228kbps" group-title="新闻财经",江苏财经广播
 http://satellitepull.cnr.cn/live/wx32jsjkgb/playlist.m3u8
 #EXTINF:-1 tvg-name="江苏新闻" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",江苏新闻
@@ -258,32 +258,32 @@ http://ls.qingting.fm/live/2777.m3u8
 http://h.vanshun.com:8802/udp/239.49.1.77:8000
 #EXTINF:-1 tvg-name="无锡新闻综合" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="新闻财经",无锡新闻综合
 http://j1900.silicaite.top:58888/udp/239.49.1.77:8000
-#EXTINF:-1 tvg-id="徐州新闻综合" tvg-name="徐州新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/徐州新闻综合.png" x-bitrate="1854kbps" x-resolution="1920x1080" group-title="新闻财经",徐州新闻综合
-http://stream3.huaihai.tv/xwzh1t/sd/live.m3u8
 #EXTINF:-1 tvg-name="徐州新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/徐州新闻综合.png" x-bitrate="11171kbps" x-resolution="1920x1080" group-title="新闻财经",徐州新闻综合
 http://stream3.huaihai.tv/xzxw/playlist.m3u8
+#EXTINF:-1 tvg-id="徐州新闻综合" tvg-name="徐州新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/徐州新闻综合.png" x-bitrate="1854kbps" x-resolution="1920x1080" group-title="新闻财经",徐州新闻综合
+http://stream3.huaihai.tv/xwzh1t/sd/live.m3u8
 #EXTINF:-1 tvg-name="扬州新闻广播" group-title="新闻财经",扬州新闻广播
 http://ls.qingting.fm/live/5000.m3u8?aac
+#EXTINF:-1 tvg-name="镇江新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/镇江新闻综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",镇江新闻综合
+http://acp-cloud.asuscomm.com:4000/udp/239.49.0.98:8000
 #EXTINF:-1 tvg-name="镇江新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/镇江新闻综合.png" x-bitrate="4442kbps" x-resolution="1920x1080" group-title="新闻财经",镇江新闻综合
 http://zjtv-wshls.homecdn.com/live/2aa50.m3u8?wsSession=a263bdc5a26cd01b57a80359-170493712215358&wsIPSercert=f56bd6194d219a5172dbed60eca6e9b0
 #EXTINF:-1 tvg-id="jszjtv1" tvg-name="镇江新闻综合" tvg-logo="https://tb.zbds.top/logo/镇江新闻综合.png" x-bitrate="4426kbps" x-resolution="1920x1080" group-title="新闻财经",镇江新闻综合
 http://zjtv-wshls.homecdn.com/live/2aa50.m3u8
+#EXTINF:-1 tvg-name="镇江新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/镇江新闻综合.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="新闻财经",镇江新闻综合
+http://h.vanshun.com:8802/udp/239.49.0.98:8000
 #EXTINF:-1 tvg-name="镇江新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/镇江新闻综合.png" x-bitrate="4379kbps" x-resolution="1920x1080" group-title="新闻财经",镇江新闻综合
 http://zjtv-wshls.homecdn.com/live/2aa50.m3u8?wsSession=a263bdc5a26cd01b57a80359-170493712215358
 #EXTINF:-1 tvg-name="镇江新闻综合" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/镇江新闻综合.png" x-bitrate="4321kbps" x-resolution="1920x1080" group-title="新闻财经",镇江新闻综合
 http://zjtv-wshls.homecdn.com/live/2aa50.m3u8?wsSession=a263bdc5a26cd01b57a80359-170493712215358&amp;wsIPSercert=f56bd6194d219a5172dbed60eca6e9b0
-#EXTINF:-1 tvg-name="镇江新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/镇江新闻综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",镇江新闻综合
-http://acp-cloud.asuscomm.com:4000/udp/239.49.0.98:8000
-#EXTINF:-1 tvg-name="镇江新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/镇江新闻综合.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="新闻财经",镇江新闻综合
-http://h.vanshun.com:8802/udp/239.49.0.98:8000
 #EXTINF:-1 tvg-name="江苏综艺" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%8B%8F%E7%BB%BC%E8%89%BA.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",江苏综艺
 http://qwrt.ansun.de5.net:7088/%E6%B1%9F%E8%8B%8F/%E6%B1%9F%E8%8B%8F%E7%BB%BC%E8%89%BAHD
+#EXTINF:-1 tvg-name="江苏综艺频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",江苏综艺频道
+http://h.vanshun.com:8802/udp/239.49.8.108:8000
 #EXTINF:-1 tvg-name="江苏综艺频道" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="音乐综艺",江苏综艺频道
 http://121.237.245.211:8888/rtp/239.49.8.108:8000
 #EXTINF:-1 tvg-name="江苏综艺频道" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="音乐综艺",江苏综艺频道
 http://121.237.245.192:8888/rtp/239.49.8.108:8000
-#EXTINF:-1 tvg-name="江苏综艺频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",江苏综艺频道
-http://h.vanshun.com:8802/udp/239.49.8.108:8000
 #EXTINF:-1 tvg-name="江苏综艺频道" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="音乐综艺",江苏综艺频道
 http://121.237.245.5:8888/rtp/239.49.8.108:8000
 #EXTINF:-1 tvg-name="南京生活频道" group-title="音乐综艺",南京生活频道
@@ -324,14 +324,14 @@ http://stream3.huaihai.tv/xz2t/sd/live.m3u8
 http://ls.qingting.fm/live/2805.m3u8
 #EXTINF:-1 tvg-id="江苏" tvg-name="江苏" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E6%B1%9F%E8%8B%8F.png" x-bitrate="12527kbps" x-resolution="1920x1080" group-title="地方频道",江苏
 http://110.72.71.182:808/hls/1007/index.m3u8
+#EXTINF:-1 tvg-id="江苏" tvg-name="江苏" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E6%B1%9F%E8%8B%8F.png" x-bitrate="12650kbps" x-resolution="1920x1080" group-title="地方频道",江苏
+http://110.72.76.22:808/hls/1007/index.m3u8
 #EXTINF:-1 tvg-id="江苏" tvg-name="江苏" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E6%B1%9F%E8%8B%8F.png" x-bitrate="12373kbps" x-resolution="1920x1080" group-title="地方频道",江苏
 http://110.72.76.122:808/hls/1007/index.m3u8
 #EXTINF:-1 tvg-id="江苏" tvg-name="江苏" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E6%B1%9F%E8%8B%8F.png" x-bitrate="11627kbps" x-resolution="1920x1080" group-title="地方频道",江苏
 http://110.72.76.15:808/hls/1007/index.m3u8
 #EXTINF:-1 tvg-id="江苏" tvg-name="江苏" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E6%B1%9F%E8%8B%8F.png" x-bitrate="11240kbps" x-resolution="1920x1080" group-title="地方频道",江苏
 http://110.72.66.22:808/hls/1007/index.m3u8
-#EXTINF:-1 tvg-id="江苏" tvg-name="江苏" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E6%B1%9F%E8%8B%8F.png" x-bitrate="12650kbps" x-resolution="1920x1080" group-title="地方频道",江苏
-http://110.72.76.22:808/hls/1007/index.m3u8
 #EXTINF:-1 tvg-name="江苏|财富天下" x-bitrate="9969kbps" x-resolution="1920x1080" group-title="地方频道",江苏|财富天下
 http://120.76.248.139/live/bfgd/4200000231.m3u8
 #EXTINF:-1 tvg-name="江苏财富天下" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/财富天下.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",江苏财富天下
@@ -357,11 +357,11 @@ http://121.237.245.192:8888/rtp/239.49.8.107:8000
 #EXTINF:-1 tvg-name="江苏城市频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",江苏城市频道
 http://acp-cloud.asuscomm.com:4000/udp/239.49.8.107:8000
 #EXTINF:-1 tvg-name="江苏城市频道" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",江苏城市频道
+http://121.237.245.5:8888/rtp/239.49.8.107:8000
+#EXTINF:-1 tvg-name="江苏城市频道" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",江苏城市频道
 http://h.vanshun.com:8802/udp/239.49.8.107:8000
 #EXTINF:-1 tvg-name="江苏城市频道" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",江苏城市频道
 http://j1900.silicaite.top:58888/udp/239.49.8.107:8000
-#EXTINF:-1 tvg-name="江苏城市频道" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",江苏城市频道
-http://121.237.245.5:8888/rtp/239.49.8.107:8000
 #EXTINF:-1 tvg-name="江苏国际" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%8B%8F%E5%9B%BD%E9%99%85.png" group-title="地方频道",江苏国际
 http://qwrt.ansun.de5.net:7088/%E6%B1%9F%E8%8B%8F/%E6%B1%9F%E8%8B%8F%E5%9B%BD%E9%99%85
 #EXTINF:-1 tvg-name="江苏国际频道" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",江苏国际频道
@@ -383,9 +383,9 @@ http://live.xmcdn.com/live/536/64.m3u8
 #EXTINF:-1 tvg-name="江苏教育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/江苏教育.png" group-title="地方频道",江苏教育
 http://qwrt.ansun.de5.net:7088/%E6%B1%9F%E8%8B%8F/%E6%B1%9F%E8%8B%8F%E6%95%99%E8%82%B2HD
 #EXTINF:-1 tvg-name="江苏教育频道" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",江苏教育频道
-http://t.7ze.top:4022/udp/239.49.8.122:8000
-#EXTINF:-1 tvg-name="江苏教育频道" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",江苏教育频道
 http://121.237.245.5:8888/rtp/239.49.8.122:8000
+#EXTINF:-1 tvg-name="江苏教育频道" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",江苏教育频道
+http://t.7ze.top:4022/udp/239.49.8.122:8000
 #EXTINF:-1 tvg-name="江苏-KiangsuFinanceRadio" x-resolution="1920x1080" group-title="地方频道",江苏-KiangsuFinanceRadio
 http://lzlive.vojs.cn/caijing/92/live.m3u8
 #EXTINF:-1 tvg-name="江苏-KiangsuGeneralNewsRadio" x-resolution="1920x1080" group-title="地方频道",江苏-KiangsuGeneralNewsRadio
@@ -412,10 +412,10 @@ http://qwrt.ansun.de5.net:7088/%E6%B1%9F%E8%8B%8F/%E6%B1%9F%E8%8B%8F%E5%BD%B1%E8
 http://121.237.245.192:8888/rtp/239.49.8.118:8000
 #EXTINF:-1 tvg-name="江苏影视频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",江苏影视频道
 http://121.237.245.211:8888/rtp/239.49.8.118:8000
-#EXTINF:-1 tvg-name="江苏影视频道" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",江苏影视频道
-http://h.vanshun.com:8802/udp/239.49.8.118:8000
 #EXTINF:-1 tvg-name="江苏影视频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",江苏影视频道
 http://121.237.245.5:8888/rtp/239.49.8.118:8000
+#EXTINF:-1 tvg-name="江苏影视频道" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",江苏影视频道
+http://h.vanshun.com:8802/udp/239.49.8.118:8000
 #EXTINF:-1 tvg-id="南京教科" tvg-name="南京教科" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/南京教科.png" x-bitrate="2200kbps" x-resolution="854x480" group-title="地方频道",南京教科
 http://mg.cttv.vip/838153729
 #EXTINF:-1 tvg-id="南京教育科技" tvg-name="南京教育科技" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/南京教育科技.png" x-bitrate="1302kbps" x-resolution="1280x720" group-title="地方频道",南京教育科技
@@ -472,10 +472,10 @@ http://live.xmcdn.com/live/741/64.m3u8
 http://live.xmcdn.com/live/64/64.m3u8
 #EXTINF:-1 tvg-name="苏州汽车广播 FM102.8" group-title="其他频道",苏州汽车广播 FM102.8
 http://live.xmcdn.com/live/66/64.m3u8
-#EXTINF:-1 tvg-name="泰州-1" x-bitrate="2700kbps" x-resolution="640x360" group-title="其他频道",泰州-1
-http://stream1.mytaizhou.net/xwzhnew/playlist.m3u8
 #EXTINF:-1 tvg-name="泰州1" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="其他频道",泰州1
 http://j1900.silicaite.top:58888/udp/239.49.0.215:8000
+#EXTINF:-1 tvg-name="泰州-1" x-bitrate="2700kbps" x-resolution="640x360" group-title="其他频道",泰州-1
+http://stream1.mytaizhou.net/xwzhnew/playlist.m3u8
 #EXTINF:-1 tvg-name="泰州3" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",泰州3
 http://acp-cloud.asuscomm.com:4000/udp/239.49.0.222:8000
 #EXTINF:-1 tvg-name="泰州泰兴综合" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="其他频道",泰州泰兴综合

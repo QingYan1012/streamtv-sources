@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
+#EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/henan.m3u"
 #EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="11262kbps" x-resolution="1920x1080" group-title="卫视频道",河南卫视
 http://221.221.137.78:8000/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -76,14 +76,14 @@ http://ls.qingting.fm/live/1223.m3u8
 http://171.8.138.91:8800/rtp/239.16.20.144:11440
 #EXTINF:-1 tvg-name="安阳新闻综合" group-title="新闻财经",安阳新闻综合
 http://1.192.242.60:8188/rtp/239.16.20.144:11440
-#EXTINF:-1 tvg-name="河南法治频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8D%97%E6%B3%95%E6%B2%BB.png" group-title="新闻财经",河南法治频道
-http://171.8.138.91:8800/rtp/239.16.10.122:2000
 #EXTINF:-1 tvg-id="539696" tvg-name="河南法治频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8D%97%E6%B3%95%E6%B2%BB.png" x-bitrate="4292kbps" x-resolution="1920x1080" group-title="新闻财经",河南法治频道
 http://123.207.224.130:123/henan/henan.php?id=hmfz
-#EXTINF:-1 tvg-id="hatv6" tvg-name="河南新闻" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8D%97%E6%96%B0%E9%97%BB.png" x-bitrate="2234kbps" x-resolution="1920x1080" group-title="新闻财经",河南新闻
-https://hngd-cdn-hls-pull-tx-1.hntv.tv/saas_live/6b74358e0b514f8bbe95640403a91445/playlist.m3u8?wsSecret=f0f60173cd9c52c693cc5aec0f98138d&wsTime=1978133090
+#EXTINF:-1 tvg-name="河南法治频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8D%97%E6%B3%95%E6%B2%BB.png" group-title="新闻财经",河南法治频道
+http://171.8.138.91:8800/rtp/239.16.10.122:2000
 #EXTINF:-1 tvg-name="河南新闻" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8D%97%E6%96%B0%E9%97%BB.png" x-bitrate="4902kbps" x-resolution="1920x1080" group-title="新闻财经",河南新闻
 http://39.165.39.49:85/tsfile/live/1112_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-id="hatv6" tvg-name="河南新闻" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8D%97%E6%96%B0%E9%97%BB.png" x-bitrate="2234kbps" x-resolution="1920x1080" group-title="新闻财经",河南新闻
+https://hngd-cdn-hls-pull-tx-1.hntv.tv/saas_live/6b74358e0b514f8bbe95640403a91445/playlist.m3u8?wsSecret=f0f60173cd9c52c693cc5aec0f98138d&wsTime=1978133090
 #EXTINF:-1 tvg-name="河南新闻频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8D%97%E6%96%B0%E9%97%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",河南新闻频道
 http://171.8.138.91:8800/rtp/239.16.20.168:11680
 #EXTINF:-1 tvg-id="539789" tvg-name="河南新闻频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8D%97%E6%96%B0%E9%97%BB.png" x-bitrate="8093kbps" x-resolution="1920x1080" group-title="新闻财经",河南新闻频道
@@ -152,24 +152,24 @@ https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/1cc55a7a
 http://222.89.19.83:808/hls/20/index.m3u8
 #EXTINF:-1 tvg-name="河南电视剧" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8D%97%E7%94%B5%E8%A7%86%E5%89%A7.png" x-bitrate="4902kbps" x-resolution="1920x1080" group-title="地方频道",河南电视剧
 http://39.165.39.49:85/tsfile/live/1111_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="河南电视剧频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8D%97%E7%94%B5%E8%A7%86%E5%89%A7.png" group-title="地方频道",河南电视剧频道
-http://171.8.138.91:8800/rtp/239.16.20.167:11670
-#EXTINF:-1 tvg-name="河南电视剧频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8D%97%E7%94%B5%E8%A7%86%E5%89%A7.png" group-title="地方频道",河南电视剧频道
-http://1.192.242.60:8188/rtp/239.16.20.167:11670
 #EXTINF:-1 tvg-id="539786" tvg-name="河南电视剧频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8D%97%E7%94%B5%E8%A7%86%E5%89%A7.png" x-bitrate="8037kbps" x-resolution="1920x1080" group-title="地方频道",河南电视剧频道
 http://zh.sqitv.com:888/hls/29/index.m3u8
 #EXTINF:-1 tvg-name="河南电视剧频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8D%97%E7%94%B5%E8%A7%86%E5%89%A7.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河南电视剧频道
 http://www.flyju.top:8899/rtp/225.1.4.55:1084
+#EXTINF:-1 tvg-name="河南电视剧频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8D%97%E7%94%B5%E8%A7%86%E5%89%A7.png" group-title="地方频道",河南电视剧频道
+http://171.8.138.91:8800/rtp/239.16.20.167:11670
+#EXTINF:-1 tvg-name="河南电视剧频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8D%97%E7%94%B5%E8%A7%86%E5%89%A7.png" group-title="地方频道",河南电视剧频道
+http://1.192.242.60:8188/rtp/239.16.20.167:11670
 #EXTINF:-1 tvg-id="321" tvg-name="河南都市频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/河南都市.png" x-bitrate="10944kbps" x-resolution="1920x1080" group-title="地方频道",河南都市频道
 http://222.89.96.36:8001/hls/17/index.m3u8
-#EXTINF:-1 tvg-name="河南都市频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/河南都市.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河南都市频道
-http://171.8.138.91:8800/rtp/239.16.20.164:11640
-#EXTINF:-1 tvg-name="河南都市频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/河南都市.png" x-bitrate="4898kbps" x-resolution="1920x1080" group-title="地方频道",河南都市频道
-http://39.165.39.49:19901/tsfile/live/1106_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="539875" tvg-name="河南都市频道" tvg-logo="https://simlive.github.io/tvlogo/img/Henan1.png" x-bitrate="10663kbps" x-resolution="1920x1080" group-title="地方频道",河南都市频道
 http://222.89.19.83:808/hls/17/index.m3u8
 #EXTINF:-1 tvg-name="河南都市频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/河南都市.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河南都市频道
+http://171.8.138.91:8800/rtp/239.16.20.164:11640
+#EXTINF:-1 tvg-name="河南都市频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/河南都市.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河南都市频道
 http://1.192.242.60:8188/rtp/239.16.20.164:11640
+#EXTINF:-1 tvg-name="河南都市频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/河南都市.png" x-bitrate="4898kbps" x-resolution="1920x1080" group-title="地方频道",河南都市频道
+http://39.165.39.49:19901/tsfile/live/1106_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="河南法制" tvg-name="河南法制" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E6%B2%B3%E5%8D%97%E6%B3%95%E5%88%B6.png" x-bitrate="11228kbps" x-resolution="1920x1080" group-title="地方频道",河南法制
 http://182.126.117.148:808/hls/20/index.m3u8
 #EXTINF:-1 tvg-name="河南法制" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E6%B2%B3%E5%8D%97%E6%B3%95%E5%88%B6.png" x-bitrate="4903kbps" x-resolution="1920x1080" group-title="地方频道",河南法制
@@ -238,50 +238,50 @@ http://live.xmcdn.com/live/1271/64.m3u8
 https://dxtx.hntv.tv/live/wssj.m3u8?txSecret=c38b4d31ba4c45c6babb5c47132123e3&txTime=7ABB976A&wsSecret=3227a1364f61bbeec13aa9d790c20a6f&wsTime=1792181002
 #EXTINF:-1 tvg-name="河南武术世界" x-bitrate="10810kbps" x-resolution="1920x1080" group-title="地方频道",河南武术世界
 http://222.89.19.83:808/hls/25/index.m3u8
-#EXTINF:-1 tvg-name="河南武术世界" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",河南武术世界
-http://t.7ze.top:4022/udp/239.49.0.205:8000
-#EXTINF:-1 tvg-name="河南武术世界" group-title="地方频道",河南武术世界
-http://171.119.204.48:6000/rtp/226.0.2.97:8688
 #EXTINF:-1 tvg-name="河南武术世界" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河南武术世界
 http://h.vanshun.com:8802/udp/239.49.0.205:8000
 #EXTINF:-1 tvg-name="河南武术世界" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",河南武术世界
 http://39.77.159.206:4002/rtp/239.253.254.140:8000
+#EXTINF:-1 tvg-name="河南武术世界" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",河南武术世界
+http://t.7ze.top:4022/udp/239.49.0.205:8000
+#EXTINF:-1 tvg-name="河南武术世界" group-title="地方频道",河南武术世界
+http://171.119.204.48:6000/rtp/226.0.2.97:8688
 #EXTINF:-1 tvg-name="河南文物宝库" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河南文物宝库
 http://t.7ze.top:4022/udp/239.49.0.209:8000
+#EXTINF:-1 tvg-name="河南文物宝库" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",河南文物宝库
+http://39.77.159.206:4002/rtp/239.253.254.141:8000
 #EXTINF:-1 tvg-name="河南文物宝库" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",河南文物宝库
 http://h.vanshun.com:8802/udp/239.49.0.209:8000
 #EXTINF:-1 tvg-name="河南文物宝库" x-bitrate="4799kbps" x-resolution="1920x1080" group-title="地方频道",河南文物宝库
 https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=c9c242fe82bdccf405cdd2c13f9e4f26&wsTime=1792181002
 #EXTINF:-1 tvg-name="河南文物宝库" group-title="地方频道",河南文物宝库
 http://171.119.204.48:6000/rtp/226.0.2.110:8792
-#EXTINF:-1 tvg-name="河南文物宝库" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",河南文物宝库
-http://39.77.159.206:4002/rtp/239.253.254.141:8000
 #EXTINF:-1 tvg-name="河南乡村频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8D%97%E4%B9%A1%E6%9D%91.png" x-bitrate="9764kbps" x-resolution="1920x1080" group-title="地方频道",河南乡村频道
 http://39.165.39.49:19901/tsfile/live/1094_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-name="河南乡村频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8D%97%E4%B9%A1%E6%9D%91.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河南乡村频道
+http://171.8.138.91:8800/rtp/239.16.20.195:11950
 #EXTINF:-1 tvg-id="539829" tvg-name="河南乡村频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8D%97%E4%B9%A1%E6%9D%91.png" x-bitrate="8087kbps" x-resolution="1920x1080" group-title="地方频道",河南乡村频道
 http://zh.sqitv.com:888/hls/33/index.m3u8
 #EXTINF:-1 tvg-name="河南乡村频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8D%97%E4%B9%A1%E6%9D%91.png" group-title="地方频道",河南乡村频道
 http://1.192.242.60:8188/rtp/239.16.20.195:11950
-#EXTINF:-1 tvg-name="河南乡村频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8D%97%E4%B9%A1%E6%9D%91.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河南乡村频道
-http://171.8.138.91:8800/rtp/239.16.20.195:11950
 #EXTINF:-1 tvg-name="河南移动电视" x-bitrate="9757kbps" x-resolution="1920x1080" group-title="地方频道",河南移动电视
 http://39.165.39.49:19901/tsfile/live/1125_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-name="河南移动电视" group-title="地方频道",河南移动电视
-http://1.192.242.60:8188/rtp/239.16.20.204:12040
-#EXTINF:-1 tvg-name="河南移动电视" group-title="地方频道",河南移动电视
-http://www.siyao.xin:4000/rtp/225.1.5.40:1350
 #EXTINF:-1 tvg-name="河南移动电视" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河南移动电视
 http://www.flyju.top:8899/rtp/225.1.5.40:1350
 #EXTINF:-1 tvg-name="河南移动电视" group-title="地方频道",河南移动电视
+http://1.192.242.60:8188/rtp/239.16.20.204:12040
+#EXTINF:-1 tvg-name="河南移动电视" group-title="地方频道",河南移动电视
 http://171.8.138.91:8800/rtp/239.16.20.204:12040
+#EXTINF:-1 tvg-name="河南移动电视" group-title="地方频道",河南移动电视
+http://www.siyao.xin:4000/rtp/225.1.5.40:1350
 #EXTINF:-1 tvg-name="河南中华功夫" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河南中华功夫
 http://1.192.242.60:8188/rtp/239.16.20.173:11730
 #EXTINF:-1 tvg-name="河南中华功夫" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河南中华功夫
 http://www.siyao.xin:4000/rtp/225.1.4.101:1130
-#EXTINF:-1 tvg-name="河南中华功夫" group-title="地方频道",河南中华功夫
-http://171.8.138.91:8800/rtp/239.16.20.173:11730
 #EXTINF:-1 tvg-name="河南中华功夫" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河南中华功夫
 http://www.flyju.top:8899/rtp/225.1.4.101:1130
+#EXTINF:-1 tvg-name="河南中华功夫" group-title="地方频道",河南中华功夫
+http://171.8.138.91:8800/rtp/239.16.20.173:11730
 #EXTINF:-1 tvg-name="健康河南融媒" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",健康河南融媒
 http://1.192.242.60:8188/rtp/239.16.20.52:10520
 #EXTINF:-1 tvg-name="中国-河南警广之声" x-bitrate="320kbps" group-title="地方频道",中国-河南警广之声

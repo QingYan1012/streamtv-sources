@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
+#EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_lite.m3u"
 #EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV-1" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV1.png" x-bitrate="11264kbps" x-resolution="1920x1080" group-title="央视频道",CCTV-1
 http://221.221.137.78:8000/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -50,15 +50,15 @@ http://120.76.248.139/live/bfgd/4200000064.m3u8
 http://118.122.144.115:8888/newlive/live/hls/5/live.m3u8
 #EXTINF:-1 tvg-name="CCTV-5" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV5.png" x-bitrate="9300kbps" x-resolution="1920x1080" group-title="央视频道",CCTV-5
 http://120.238.84.45:9901/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV-5+" tvg-name="CCTV-5+" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV5%2B.png" x-bitrate="13062kbps" x-resolution="1920x1080" group-title="央视频道",CCTV-5+
+#EXTINF:-1 tvg-id="CCTV-5+" tvg-name="CCTV-5+" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV5+.png" x-bitrate="13062kbps" x-resolution="1920x1080" group-title="央视频道",CCTV-5+
 http://223.112.114.228:50080/newlive/live/hls/180/live.m3u8
-#EXTINF:-1 tvg-name="CCTV-5+" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV5%2B.png" x-bitrate="12997kbps" x-resolution="1920x1080" group-title="央视频道",CCTV-5+
+#EXTINF:-1 tvg-name="CCTV-5+" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV5+.png" x-bitrate="12997kbps" x-resolution="1920x1080" group-title="央视频道",CCTV-5+
 http://120.198.86.186:9901/tsfile/live/1025_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV-5+" tvg-name="CCTV-5+" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV5%2B.png" x-bitrate="11339kbps" x-resolution="1920x1080" group-title="央视频道",CCTV-5+
+#EXTINF:-1 tvg-id="CCTV-5+" tvg-name="CCTV-5+" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV5+.png" x-bitrate="11339kbps" x-resolution="1920x1080" group-title="央视频道",CCTV-5+
 http://110.72.84.64:808/hls/14/index.m3u8
-#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV-5+" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV5%2B.png" x-bitrate="11264kbps" x-resolution="1920x1080" group-title="央视频道",CCTV-5+
+#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV-5+" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV5+.png" x-bitrate="11264kbps" x-resolution="1920x1080" group-title="央视频道",CCTV-5+
 http://221.221.137.78:8000/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV-5+" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV5%2B.png" x-bitrate="10668kbps" x-resolution="1920x1080" group-title="央视频道",CCTV-5+
+#EXTINF:-1 tvg-name="CCTV-5+" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV5+.png" x-bitrate="10668kbps" x-resolution="1920x1080" group-title="央视频道",CCTV-5+
 http://183.237.71.182:40000/hls/16/index.m3u8
 #EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV-6" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV6.png" x-bitrate="10000kbps" x-resolution="1920x1080" group-title="央视频道",CCTV-6
 http://120.76.248.139/live/bfgd/4200000065.m3u8
@@ -210,16 +210,16 @@ https://english-liveali.cgtn.com/hls/yypdyyctzb/playlist.m3u8
 https://english-livetx.cgtn.com/hls/yypdyyctzb/playlist.m3u8
 #EXTINF:-1 tvg-id="CGTN.cn@SD" tvg-name="CGTN" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" x-bitrate="5860kbps" x-resolution="1920x1080" group-title="央视频道",CGTN
 https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
-#EXTINF:-1 tvg-id="CGTN DOCUMENTARY" tvg-name="CGTN纪录" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN%E7%BA%AA%E5%BD%95.png" x-bitrate="10535kbps" x-resolution="1920x1080" group-title="央视频道",CGTN纪录
+#EXTINF:-1 tvg-id="CGTN DOCUMENTARY" tvg-name="CGTN纪录" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" x-bitrate="10535kbps" x-resolution="1920x1080" group-title="央视频道",CGTN纪录
 http://61.138.99.166:10089/hls/21/index.m3u8
-#EXTINF:-1 tvg-name="CGTN纪录" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN%E7%BA%AA%E5%BD%95.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",CGTN纪录
+#EXTINF:-1 tvg-name="CGTN纪录" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",CGTN纪录
 http://60.4.28.14:8077/rtp/239.253.93.195:6373
-#EXTINF:-1 tvg-id="544390" tvg-name="CGTN纪录" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN%E7%BA%AA%E5%BD%95.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",CGTN纪录
+#EXTINF:-1 tvg-name="CGTN纪录" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",CGTN纪录
+http://112.109.206.234:9999/rtp/239.255.40.183:8208
+#EXTINF:-1 tvg-id="544390" tvg-name="CGTN纪录" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",CGTN纪录
 http://tv.cloudcdn.me/live.ts?channelId=127317&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
-#EXTINF:-1 tvg-id="cgtn_纪录" tvg-name="CGTN纪录" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN%E7%BA%AA%E5%BD%95.png" x-bitrate="6400kbps" x-resolution="1920x1080" group-title="央视频道",CGTN纪录
+#EXTINF:-1 tvg-id="cgtn_纪录" tvg-name="CGTN纪录" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" x-bitrate="6400kbps" x-resolution="1920x1080" group-title="央视频道",CGTN纪录
 https://english-liveali.cgtn.com/hls/yypdjlctzb/playlist.m3u8
-#EXTINF:-1 tvg-name="CGTN纪录" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN%E7%BA%AA%E5%BD%95.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",CGTN纪录
-http://tv.cloudcdn.me/live.ts?channelId=127317&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="1920x1080" group-title="卫视频道",湖南卫视
 http://107.150.60.122/live/hnwshd.m3u8
 #EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="1280x720" group-title="卫视频道",湖南卫视
@@ -576,10 +576,10 @@ http://183.239.108.37:1698/hls/97/index.m3u8
 http://120.234.44.98:18180/TV00000000000000000024@HHZT
 #EXTINF:-1 tvg-name="凤凰香港" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%87%A4%E5%87%B0%E5%8D%AB%E8%A7%86%E9%A6%99%E6%B8%AF%E5%8F%B0.png" x-bitrate="5000kbps" x-resolution="1920x1080" group-title="港澳台频道",凤凰香港
 https://cdn.qd.je/163189.php?id=fhhk
-#EXTINF:-1 tvg-id="410355" tvg-name="凤凰香港" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%87%A4%E5%87%B0%E5%8D%AB%E8%A7%86%E9%A6%99%E6%B8%AF%E5%8F%B0.png" x-bitrate="3834kbps" x-resolution="1920x1080" group-title="港澳台频道",凤凰香港
-https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8
 #EXTINF:-1 tvg-id="凤凰卫视" tvg-name="凤凰香港" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%87%A4%E5%87%B0%E5%8D%AB%E8%A7%86%E9%A6%99%E6%B8%AF%E5%8F%B0.png" x-bitrate="4283kbps" x-resolution="1920x1080" group-title="港澳台频道",凤凰香港
 https://cdn6.cc.cd/163189/fhhk
+#EXTINF:-1 tvg-id="凤凰香港" tvg-name="凤凰香港" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%87%A4%E5%87%B0%E5%8D%AB%E8%A7%86%E9%A6%99%E6%B8%AF%E5%8F%B0.png" x-bitrate="4000kbps" x-resolution="1280x720" group-title="港澳台频道",凤凰香港
+https://epg.pw/stream/8770e89223a086eb1b8a0c931e42296d772a8069ad3eb72540e0c434e7cb3e93.m3u8
 #EXTINF:-1 tvg-id="TVB翡翠台" tvg-name="翡翠台" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%BF%A1%E7%BF%A0%E5%8F%B0.png" x-bitrate="18000kbps" x-resolution="1920x1080" group-title="港澳台频道",翡翠台
 http://php.jdshipin.com/TVOD/iptv.php?id=fct
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%BF%A1%E7%BF%A0%E5%8F%B0.png" x-bitrate="18000kbps" x-resolution="1920x1080" group-title="港澳台频道",翡翠台
@@ -598,8 +598,8 @@ http://tv.cloudcdn.me/live.ts?channelId=133058&uid=10223&deviceMac=00:1A:79:F2:0
 https://cdn5.163189.xyz/163189/mztvtt
 #EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%98%8E%E7%8F%A0%E5%8F%B0.png" x-bitrate="4256kbps" x-resolution="1920x1080" group-title="港澳台频道",明珠台
 https://cdn3.indevs.in/stream/tvb/mzt/
-#EXTINF:-1 tvg-name="明珠台" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%98%8E%E7%8F%A0%E5%8F%B0.png" x-bitrate="2410kbps" x-resolution="1280x720" group-title="港澳台频道",明珠台
-http://116.77.33.98:44330/tsfile/live/1009_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="明珠台" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%98%8E%E7%8F%A0%E5%8F%B0.png" x-bitrate="4000kbps" x-resolution="1280x720" group-title="港澳台频道",明珠台
+https://epg.pw/stream/f42018f6a87ee859dd148a8a07a62fb3085e00fb148a67e6ef6d3c685ba9155c.m3u8
 #EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E4%BD%93%E8%82%B2.png" x-bitrate="9300kbps" x-resolution="1920x1080" group-title="体育赛事",广东体育
 http://120.238.94.82:9901/tsfile/live/1012_1.m3u8
 #EXTINF:-1 tvg-name="广东体育" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E4%BD%93%E8%82%B2.png" x-bitrate="9479kbps" x-resolution="1920x1080" group-title="体育赛事",广东体育
@@ -642,14 +642,14 @@ http://112.27.5.218:9901/tsfile/live/faacts/1035_1.m3u8?key=txiptv&playlive=1&au
 http://218.13.170.98:9901/tsfile/live/1021_1.m3u8
 #EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9A.png" x-bitrate="8801kbps" x-resolution="1920x1080" group-title="少儿动画",嘉佳卡通
 http://120.198.86.186:9901/tsfile/live/1053_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="嘉佳卡通" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9A.png" x-bitrate="8883kbps" x-resolution="1920x1080" group-title="少儿动画",嘉佳卡通
+http://120.238.84.45:9901/tsfile/live/1038_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="嘉佳卡通" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9A.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="少儿动画",嘉佳卡通
 http://112.109.206.234:9999/rtp/239.255.40.26:8208
+#EXTINF:-1 tvg-name="嘉佳卡通" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9A.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",嘉佳卡通
+http://60.4.28.14:8077/rtp/239.253.93.203:6381
 #EXTINF:-1 tvg-name="嘉佳卡通" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9A.png" x-bitrate="5000kbps" x-resolution="1920x1080" group-title="少儿动画",嘉佳卡通
 http://120.196.235.42:9901/tsfile/live/1041_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9A.png" x-bitrate="5021kbps" x-resolution="1920x1080" group-title="少儿动画",嘉佳卡通
-http://120.198.95.220:9901/tsfile/live/1031_1.m3u8?key=txiptv&playlive=1&down=1
-#EXTINF:-1 tvg-name="嘉佳卡通" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9A.png" x-bitrate="5021kbps" x-resolution="1920x1080" group-title="少儿动画",嘉佳卡通
-http://120.237.39.10:9901/tsfile/live/1031_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-name="第一财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/第一财经.png" x-bitrate="9696kbps" x-resolution="1920x1080" group-title="新闻财经",第一财经
 http://180.165.12.42:50001/tsfile/live/0001_43.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="第一财经" tvg-name="第一财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/第一财经.png" x-bitrate="4238kbps" x-resolution="1920x1080" group-title="新闻财经",第一财经

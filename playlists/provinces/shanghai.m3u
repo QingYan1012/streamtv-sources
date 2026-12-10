@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
+#EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/shanghai.m3u"
 #EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="1920x1080" group-title="卫视频道",东方卫视
 http://38.75.136.137:98/gslb/dsdqpub/dfwshd.m3u8?auth=testpub
@@ -113,19 +113,19 @@ http://171.8.138.91:8800/rtp/239.16.20.38:10380
 #EXTINF:-1 tvg-name="上海都市剧场" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/都市剧场.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="影视剧场",上海都市剧场
 http://171.213.144.137:4022/udp/239.94.1.133:5140
 #EXTINF:-1 tvg-name="上海都市剧场" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/都市剧场.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="影视剧场",上海都市剧场
+http://39.77.159.206:4002/rtp/239.253.254.98:8000
+#EXTINF:-1 tvg-name="上海都市剧场" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/都市剧场.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="影视剧场",上海都市剧场
 http://s.zssss.eu.org:888/udp/239.94.1.133:5140
 #EXTINF:-1 tvg-name="上海都市剧场" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/都市剧场.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="影视剧场",上海都市剧场
 http://ddns.55682750.xyz:18888/udp/239.94.1.133:5140
-#EXTINF:-1 tvg-name="上海都市剧场" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/都市剧场.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="影视剧场",上海都市剧场
-http://39.77.159.206:4002/rtp/239.253.254.98:8000
 #EXTINF:-1 tvg-name="上海都市剧场" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/都市剧场.png" group-title="影视剧场",上海都市剧场
 http://171.119.204.48:6000/rtp/226.0.2.81:8560
-#EXTINF:-1 tvg-name="上海欢笑剧场" group-title="影视剧场",上海欢笑剧场
-http://168250.xyz:1111/rtp/239.5.1.39:5000
 #EXTINF:-1 tvg-name="上海欢笑剧场" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="影视剧场",上海欢笑剧场
 http://1.192.242.60:8188/rtp/239.16.20.39:10390
 #EXTINF:-1 tvg-name="上海欢笑剧场" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="影视剧场",上海欢笑剧场
 http://171.8.138.91:8800/rtp/239.16.20.39:10390
+#EXTINF:-1 tvg-name="上海欢笑剧场" group-title="影视剧场",上海欢笑剧场
+http://168250.xyz:1111/rtp/239.5.1.39:5000
 #EXTINF:-1 tvg-name="上海经典947 FM94.7" group-title="影视剧场",上海经典947 FM94.7
 http://live.xmcdn.com/live/54/64.m3u8
 #EXTINF:-1 tvg-name="[BD]五星体育" x-bitrate="4000kbps" x-resolution="1280x720" group-title="体育赛事",[BD]五星体育
@@ -162,6 +162,8 @@ http://218.1.145.110:30100/rtp/233.18.204.58:5140
 http://222.89.19.83:808/hls/63/index.m3u8
 #EXTINF:-1 tvg-id="哈哈炫动" tvg-name="哈哈炫动" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%93%88%E5%93%88%E7%82%AB%E5%8A%A8.png" x-bitrate="4438kbps" x-resolution="1920x1080" group-title="少儿动画",哈哈炫动
 http://38.75.136.137:98/gslb/dsdqpub/xdkthd.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="哈哈炫动" tvg-name="哈哈炫动" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%93%88%E5%93%88%E7%82%AB%E5%8A%A8.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="少儿动画",哈哈炫动
+http://173.208.212.130:8181/1080p/xdkthd.m3u8
 #EXTINF:-1 tvg-name="哈哈炫动" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%93%88%E5%93%88%E7%82%AB%E5%8A%A8.png" x-bitrate="4240kbps" x-resolution="1920x1080" group-title="少儿动画",哈哈炫动
 http://204.12.221.218:8181/3m1080p/xdkthd.m3u8
 #EXTINF:-1 tvg-id="哈哈炫动" tvg-name="哈哈炫动" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%93%88%E5%93%88%E7%82%AB%E5%8A%A8.png" x-bitrate="4389kbps" x-resolution="1920x1080" group-title="少儿动画",哈哈炫动
@@ -172,16 +174,14 @@ http://173.208.212.130:8181/720p/xdkthd.m3u8
 http://198.204.228.26/live/xdkthd.m3u8
 #EXTINF:-1 tvg-id="哈哈炫动" tvg-name="哈哈炫动" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%93%88%E5%93%88%E7%82%AB%E5%8A%A8.png" x-bitrate="4232kbps" x-resolution="1920x1080" group-title="少儿动画",哈哈炫动
 http://192.151.150.154/live/xdkthd.m3u8
+#EXTINF:-1 tvg-id="哈哈炫动" tvg-name="哈哈炫动" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%93%88%E5%93%88%E7%82%AB%E5%8A%A8.png" x-bitrate="4389kbps" x-resolution="1920x1080" group-title="少儿动画",哈哈炫动
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xdkthd
 #EXTINF:-1 tvg-id="哈哈炫动" tvg-name="哈哈炫动" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%93%88%E5%93%88%E7%82%AB%E5%8A%A8.png" x-bitrate="4316kbps" x-resolution="1920x1080" group-title="少儿动画",哈哈炫动
 http://sagrad.org:8181/3m1080p/xdkthd.m3u8
 #EXTINF:-1 tvg-id="哈哈炫动" tvg-name="哈哈炫动" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%93%88%E5%93%88%E7%82%AB%E5%8A%A8.png" x-bitrate="2290kbps" x-resolution="720x576" group-title="少儿动画",哈哈炫动
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XUANDONG/G_XUANDONG.m3u8
 #EXTINF:-1 tvg-id="ToonmaxTV.cn" tvg-name="哈哈炫动" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%93%88%E5%93%88%E7%82%AB%E5%8A%A8.png" group-title="少儿动画",哈哈炫动
 http://218.1.186.106:9988/rtp/233.18.204.54:5140
-#EXTINF:-1 tvg-id="哈哈炫动" tvg-name="哈哈炫动" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%93%88%E5%93%88%E7%82%AB%E5%8A%A8.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="少儿动画",哈哈炫动
-http://173.208.212.130:8181/1080p/xdkthd.m3u8
-#EXTINF:-1 tvg-id="哈哈炫动" tvg-name="哈哈炫动" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%93%88%E5%93%88%E7%82%AB%E5%8A%A8.png" x-bitrate="4389kbps" x-resolution="1920x1080" group-title="少儿动画",哈哈炫动
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xdkthd
 #EXTINF:-1 tvg-id="ToonmaxTV.cn" tvg-name="哈哈炫动" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%93%88%E5%93%88%E7%82%AB%E5%8A%A8.png" group-title="少儿动画",哈哈炫动
 http://218.1.145.110:30100/rtp/233.18.204.54:5140
 #EXTINF:-1 tvg-name="上海动漫秀场" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/动漫秀场.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",上海动漫秀场
@@ -193,9 +193,9 @@ http://223.167.230.155:4022/rtp/233.18.204.54:5140
 #EXTINF:-1 tvg-name="上海动漫秀场" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/动漫秀场.png" group-title="少儿动画",上海动漫秀场
 http://223.167.230.155:4022/rtp/233.18.204.46:5140
 #EXTINF:-1 tvg-name="上海动漫秀场" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/动漫秀场.png" group-title="少儿动画",上海动漫秀场
-http://cloud.sunrisecom.wang:8888/rtp/233.18.204.54:5140
-#EXTINF:-1 tvg-name="上海动漫秀场" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/动漫秀场.png" group-title="少儿动画",上海动漫秀场
 http://171.119.204.48:6000/rtp/226.0.2.183:9376
+#EXTINF:-1 tvg-name="上海动漫秀场" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/动漫秀场.png" group-title="少儿动画",上海动漫秀场
+http://cloud.sunrisecom.wang:8888/rtp/233.18.204.54:5140
 #EXTINF:-1 tvg-name="上海哈哈炫动" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",上海哈哈炫动
 http://rongrong.synology.me:14022/rtp/233.18.204.7:5140
 #EXTINF:-1 tvg-name="上海哈哈炫动" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",上海哈哈炫动
@@ -224,14 +224,14 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dycjhd
 http://mg.cttv.vip/608780988
 #EXTINF:-1 tvg-name="第一财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/第一财经.png" x-bitrate="691kbps" x-resolution="640x360" group-title="新闻财经",第一财经
 http://123.207.224.130:123/shanghai/caijing.php?id=dycj
+#EXTINF:-1 tvg-id="第一财经" tvg-name="第一财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/第一财经.png" group-title="新闻财经",第一财经
+http://218.1.145.110:30100/rtp/233.18.204.59:5140
 #EXTINF:-1 tvg-id="第一财经电视伴音" tvg-name="第一财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京青年.png" group-title="新闻财经",第一财经
 http://a1live.livecdn.yicai.com/live/radio_tv.m3u8
 #EXTINF:-1 tvg-id="上海第一财经" tvg-name="第一财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/第一财经.png" group-title="新闻财经",第一财经
 http://ls.qingting.fm/live/276.m3u8
 #EXTINF:-1 tvg-id="第一财经" tvg-name="第一财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/第一财经.png" group-title="新闻财经",第一财经
 http://live.xmcdn.com/live/56/64.m3u8
-#EXTINF:-1 tvg-id="第一财经" tvg-name="第一财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/第一财经.png" group-title="新闻财经",第一财经
-http://218.1.145.110:30100/rtp/233.18.204.59:5140
 #EXTINF:-1 tvg-name="第一财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/第一财经.png" group-title="新闻财经",第一财经
 https://iptv.catvod.com/douyin/diyicaijing
 #EXTINF:-1 tvg-id="上海第一财经" tvg-name="第一财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/第一财经.png" x-bitrate="229kbps" group-title="新闻财经",第一财经
@@ -239,9 +239,13 @@ https://satellitepull.cnr.cn/live/wx32dycjgb/playlist.m3u8
 #EXTINF:-1 tvg-id="第一财经（一财官网线路）" tvg-name="第一财经（一财官网线路）" group-title="新闻财经",第一财经（一财官网线路）
 https://a1live.livecdn.yicai.com/live/yicai_radio.m3u8
 #EXTINF:-1 tvg-name="上海东方财经" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
+http://171.119.204.48:6000/rtp/226.0.2.76:8520
+#EXTINF:-1 tvg-name="上海东方财经" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
 http://zjhuct.synology.me:8881/rtp/233.50.200.177:5140
 #EXTINF:-1 tvg-name="上海东方财经" x-bitrate="4500kbps" x-resolution="1280x720" group-title="新闻财经",上海东方财经
 http://173.208.212.130:8181/1080p/dfcj.m3u8
+#EXTINF:-1 tvg-name="上海东方财经" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
+http://39.77.159.206:4002/rtp/239.253.254.94:8000
 #EXTINF:-1 tvg-name="上海东方财经" x-bitrate="2046kbps" x-resolution="1280x720" group-title="新闻财经",上海东方财经
 http://192.151.150.154/live/dfcj.m3u8
 #EXTINF:-1 tvg-name="上海东方财经" x-bitrate="2046kbps" x-resolution="1280x720" group-title="新闻财经",上海东方财经
@@ -250,6 +254,8 @@ http://38.75.136.137:98/gslb/dsdqpub/dfcj.m3u8?auth=testpub
 http://204.12.221.218:8181/3m1080p/dfcj.m3u8
 #EXTINF:-1 tvg-name="上海东方财经" x-bitrate="1627kbps" x-resolution="1280x720" group-title="新闻财经",上海东方财经
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dfcj
+#EXTINF:-1 tvg-name="上海东方财经" x-bitrate="1456kbps" x-resolution="1280x720" group-title="新闻财经",上海东方财经
+http://198.204.228.26/live/dfcj.m3u8
 #EXTINF:-1 tvg-name="上海东方财经" x-bitrate="1160kbps" x-resolution="1280x720" group-title="新闻财经",上海东方财经
 http://173.208.212.130:8181/720p/dfcj.m3u8
 #EXTINF:-1 tvg-name="上海东方财经" x-bitrate="1160kbps" x-resolution="1280x720" group-title="新闻财经",上海东方财经
@@ -258,24 +264,18 @@ http://sagrad.org:8181/3m1080p/dfcj.m3u8
 http://1.192.242.60:8188/rtp/239.16.20.64:10640
 #EXTINF:-1 tvg-name="上海东方财经" group-title="新闻财经",上海东方财经
 http://171.8.138.91:8800/rtp/239.16.20.64:10640
-#EXTINF:-1 tvg-name="上海东方财经" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
-http://171.119.204.48:6000/rtp/226.0.2.76:8520
-#EXTINF:-1 tvg-name="上海东方财经" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
-http://39.77.159.206:4002/rtp/239.253.254.94:8000
-#EXTINF:-1 tvg-name="上海东方财经" x-bitrate="1456kbps" x-resolution="1280x720" group-title="新闻财经",上海东方财经
-http://198.204.228.26/live/dfcj.m3u8
 #EXTINF:-1 tvg-name="上海东方财经" group-title="新闻财经",上海东方财经
 http://124.112.189.42:4022/rtp/238.1.78.73:6456
 #EXTINF:-1 tvg-name="上海第一财经" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%8A%E6%B5%B7%E7%AC%AC%E4%B8%80%E8%B4%A2%E7%BB%8F.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海第一财经
 http://223.167.230.155:4022/rtp/233.18.204.65:5140
+#EXTINF:-1 tvg-name="上海第一财经" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%8A%E6%B5%B7%E7%AC%AC%E4%B8%80%E8%B4%A2%E7%BB%8F.png" x-bitrate="4785kbps" x-resolution="1280x720" group-title="新闻财经",上海第一财经
+http://t.061899.xyz/tl/tl.php?id=dycj
 #EXTINF:-1 tvg-name="上海第一财经" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%8A%E6%B5%B7%E7%AC%AC%E4%B8%80%E8%B4%A2%E7%BB%8F.png" group-title="新闻财经",上海第一财经
 http://223.167.230.155:4022/rtp/233.18.204.59:5140
 #EXTINF:-1 tvg-name="上海第一财经" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%8A%E6%B5%B7%E7%AC%AC%E4%B8%80%E8%B4%A2%E7%BB%8F.png" group-title="新闻财经",上海第一财经
 http://223.167.230.155:4022/rtp/233.18.204.5:5140
 #EXTINF:-1 tvg-name="上海第一财经" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%8A%E6%B5%B7%E7%AC%AC%E4%B8%80%E8%B4%A2%E7%BB%8F.png" x-resolution="720x576" group-title="新闻财经",上海第一财经
 http://shenhua.asuscomm.com:8888/rtp/233.18.204.5:5140
-#EXTINF:-1 tvg-name="上海第一财经" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%8A%E6%B5%B7%E7%AC%AC%E4%B8%80%E8%B4%A2%E7%BB%8F.png" x-bitrate="4785kbps" x-resolution="1280x720" group-title="新闻财经",上海第一财经
-http://t.061899.xyz/tl/tl.php?id=dycj
 #EXTINF:-1 tvg-id="点掌财经" tvg-name="上海点掌财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/上海点掌财经.png" x-bitrate="2971kbps" x-resolution="1280x720" group-title="新闻财经",上海点掌财经
 http://volcanopull.aniu.tv/live/aniu2/index.m3u8
 #EXTINF:-1 tvg-id="上海点掌财经" tvg-name="上海点掌财经" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/上海点掌财经.png" x-bitrate="2971kbps" x-resolution="1280x720" group-title="新闻财经",上海点掌财经
@@ -283,7 +283,11 @@ https://volcanopull.aniu.tv/live/aniu2/index.m3u8
 #EXTINF:-1 tvg-name="上海|法治天地" x-bitrate="8980kbps" x-resolution="1920x1080" group-title="新闻财经",上海|法治天地
 http://120.76.248.139/live/bfgd/4200000162.m3u8
 #EXTINF:-1 tvg-name="上海法治天地" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海法治天地
+http://1.192.242.60:8188/rtp/239.16.20.156:11560
+#EXTINF:-1 tvg-name="上海法治天地" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海法治天地
 http://ddns.55682750.xyz:18888/udp/239.94.1.166:5140
+#EXTINF:-1 tvg-name="上海法治天地" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="新闻财经",上海法治天地
+http://39.77.159.206:4002/rtp/239.253.254.96:8000
 #EXTINF:-1 tvg-name="上海法治天地" group-title="新闻财经",上海法治天地
 http://171.8.138.91:8800/rtp/239.16.20.156:11560
 #EXTINF:-1 tvg-name="上海法治天地" group-title="新闻财经",上海法治天地
@@ -294,26 +298,22 @@ http://223.167.230.155:4022/rtp/233.18.204.49:5140
 http://223.167.230.155:4022/rtp/233.18.204.12:5140
 #EXTINF:-1 tvg-name="上海法治天地" group-title="新闻财经",上海法治天地
 http://s.zssss.eu.org:888/udp/239.94.1.166:5140
-#EXTINF:-1 tvg-name="上海法治天地" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海法治天地
-http://1.192.242.60:8188/rtp/239.16.20.156:11560
-#EXTINF:-1 tvg-name="上海法治天地" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="新闻财经",上海法治天地
-http://39.77.159.206:4002/rtp/239.253.254.96:8000
 #EXTINF:-1 tvg-name="上海纪实" x-bitrate="9300kbps" x-resolution="1920x1080" group-title="新闻财经",上海纪实
 http://120.196.235.42:9901/tsfile/live/1067_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="上海纪实" x-bitrate="2459kbps" x-resolution="1280x720" group-title="新闻财经",上海纪实
 http://120.198.86.186:9901/tsfile/live/1080_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="上海纪实人文" group-title="新闻财经",上海纪实人文
 http://171.119.204.48:6000/rtp/226.0.2.193:9456
-#EXTINF:-1 tvg-name="上海乐游纪实" group-title="新闻财经",上海乐游纪实
-http://171.119.204.48:6000/rtp/226.0.2.77:8528
 #EXTINF:-1 tvg-name="上海乐游纪实" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海乐游纪实
 http://1.192.242.60:8188/rtp/239.16.20.111:11110
+#EXTINF:-1 tvg-name="上海乐游纪实" group-title="新闻财经",上海乐游纪实
+http://171.119.204.48:6000/rtp/226.0.2.77:8528
 #EXTINF:-1 tvg-name="上海新闻" x-bitrate="9466kbps" x-resolution="1920x1080" group-title="新闻财经",上海新闻
 http://38.75.136.137:98/gslb/dsdqpub/shxwhd.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="上海新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/新闻综合.png" group-title="新闻财经",上海新闻综合
-http://223.167.230.155:4022/rtp/233.18.204.57:5140
 #EXTINF:-1 tvg-name="上海新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/新闻综合.png" x-bitrate="4710kbps" x-resolution="1280x720" group-title="新闻财经",上海新闻综合
 http://k.061899.xyz/k.php?id=shxw
+#EXTINF:-1 tvg-name="上海新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/新闻综合.png" group-title="新闻财经",上海新闻综合
+http://223.167.230.155:4022/rtp/233.18.204.57:5140
 #EXTINF:-1 tvg-name="上海新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/新闻综合.png" group-title="新闻财经",上海新闻综合
 http://223.167.230.155:4022/rtp/233.18.204.189:5140
 #EXTINF:-1 tvg-id="纪实人文伴音" tvg-name="纪实人文伴音" tvg-logo="https://live.fanmingming.com/tv/%E7%BA%AA%E5%AE%9E%E4%BA%BA%E6%96%87.png" group-title="新闻财经",纪实人文伴音
@@ -382,14 +382,14 @@ http://107.150.60.122/live/shylhd.m3u8
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=shylhd
 #EXTINF:-1 tvg-id="上海都市" tvg-name="上海都市" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%8A%E6%B5%B7%E9%83%BD%E5%B8%82.png" x-bitrate="4139kbps" x-resolution="1920x1080" group-title="地方频道",上海都市
 http://173.208.212.130:8181/720p/shylhd.m3u8
-#EXTINF:-1 tvg-id="上海都市" tvg-name="上海都市" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%8A%E6%B5%B7%E9%83%BD%E5%B8%82.png" x-bitrate="4420kbps" x-resolution="1920x1080" group-title="地方频道",上海都市
-http://sagrad.org:8181/3m1080p/shylhd.m3u8
-#EXTINF:-1 tvg-id="STVCity.cn" tvg-name="上海都市" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%8A%E6%B5%B7%E9%83%BD%E5%B8%82.png" group-title="地方频道",上海都市
-http://218.1.145.110:30100/rtp/233.18.204.53:5140
 #EXTINF:-1 tvg-id="上海都市" tvg-name="上海都市" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%8A%E6%B5%B7%E9%83%BD%E5%B8%82.png" x-bitrate="4226kbps" x-resolution="1920x1080" group-title="地方频道",上海都市
 http://204.12.221.218:8181/3m1080p/shylhd.m3u8
 #EXTINF:-1 tvg-id="上海都市" tvg-name="上海都市" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%8A%E6%B5%B7%E9%83%BD%E5%B8%82.png" x-bitrate="4139kbps" x-resolution="1920x1080" group-title="地方频道",上海都市
 http://198.204.228.26/live/shylhd.m3u8
+#EXTINF:-1 tvg-id="上海都市" tvg-name="上海都市" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%8A%E6%B5%B7%E9%83%BD%E5%B8%82.png" x-bitrate="4420kbps" x-resolution="1920x1080" group-title="地方频道",上海都市
+http://sagrad.org:8181/3m1080p/shylhd.m3u8
+#EXTINF:-1 tvg-id="STVCity.cn" tvg-name="上海都市" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%8A%E6%B5%B7%E9%83%BD%E5%B8%82.png" group-title="地方频道",上海都市
+http://218.1.145.110:30100/rtp/233.18.204.53:5140
 #EXTINF:-1 tvg-name="上海都市频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",上海都市频道
 http://223.167.230.155:4022/rtp/233.18.204.53:5140
 #EXTINF:-1 tvg-name="上海都市频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",上海都市频道
@@ -418,30 +418,30 @@ http://223.167.230.155:4022/rtp/233.18.204.11:5140
 http://shenhua.asuscomm.com:8888/rtp/233.18.204.11:5140
 #EXTINF:-1 tvg-id="上海教育" tvg-name="上海教育" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%8A%E6%B5%B7%E6%95%99%E8%82%B2.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="地方频道",上海教育
 http://173.208.212.130:8181/1080p/shjy.m3u8
+#EXTINF:-1 tvg-name="上海教育" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%8A%E6%B5%B7%E6%95%99%E8%82%B2.png" x-resolution="1920x1080" group-title="地方频道",上海教育
+http://223.167.230.155:4022/rtp/233.18.204.63:5140
 #EXTINF:-1 tvg-id="上海教育" tvg-name="上海教育" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%8A%E6%B5%B7%E6%95%99%E8%82%B2.png" x-bitrate="1280kbps" x-resolution="1280x720" group-title="地方频道",上海教育
 http://38.75.136.137:98/gslb/dsdqpub/shjy.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="上海教育" tvg-name="上海教育" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%8A%E6%B5%B7%E6%95%99%E8%82%B2.png" x-bitrate="1280kbps" x-resolution="1280x720" group-title="地方频道",上海教育
 http://192.151.150.154/live/shjy.m3u8
 #EXTINF:-1 tvg-id="上海教育" tvg-name="上海教育" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%8A%E6%B5%B7%E6%95%99%E8%82%B2.png" x-bitrate="1233kbps" x-resolution="1280x720" group-title="地方频道",上海教育
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=shjy
-#EXTINF:-1 tvg-id="上海教育" tvg-name="上海教育" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%8A%E6%B5%B7%E6%95%99%E8%82%B2.png" x-bitrate="1042kbps" x-resolution="1280x720" group-title="地方频道",上海教育
-http://204.12.221.218:8181/3m1080p/shjy.m3u8
-#EXTINF:-1 tvg-name="上海教育" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%8A%E6%B5%B7%E6%95%99%E8%82%B2.png" x-resolution="1920x1080" group-title="地方频道",上海教育
-http://223.167.230.155:4022/rtp/233.18.204.63:5140
-#EXTINF:-1 tvg-id="上海教育" tvg-name="上海教育" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%8A%E6%B5%B7%E6%95%99%E8%82%B2.png" x-bitrate="1280kbps" x-resolution="1280x720" group-title="地方频道",上海教育
-http://sagrad.org:8181/3m1080p/shjy.m3u8
 #EXTINF:-1 tvg-id="上海教育" tvg-name="上海教育" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%8A%E6%B5%B7%E6%95%99%E8%82%B2.png" x-bitrate="1322kbps" x-resolution="1280x720" group-title="地方频道",上海教育
 http://107.150.60.122/live/shjy.m3u8
+#EXTINF:-1 tvg-id="上海教育" tvg-name="上海教育" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%8A%E6%B5%B7%E6%95%99%E8%82%B2.png" x-bitrate="1280kbps" x-resolution="1280x720" group-title="地方频道",上海教育
+http://173.208.212.130:8181/720p/shjy.m3u8
+#EXTINF:-1 tvg-id="上海教育" tvg-name="上海教育" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%8A%E6%B5%B7%E6%95%99%E8%82%B2.png" x-bitrate="1042kbps" x-resolution="1280x720" group-title="地方频道",上海教育
+http://204.12.221.218:8181/3m1080p/shjy.m3u8
 #EXTINF:-1 tvg-id="上海教育" tvg-name="上海教育" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%8A%E6%B5%B7%E6%95%99%E8%82%B2.png" x-bitrate="506kbps" x-resolution="1280x720" group-title="地方频道",上海教育
 http://38.75.136.137:98/gslb/dsdqbv/shjy.m3u8?auth=test20251009
+#EXTINF:-1 tvg-id="上海教育" tvg-name="上海教育" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%8A%E6%B5%B7%E6%95%99%E8%82%B2.png" x-bitrate="1280kbps" x-resolution="1280x720" group-title="地方频道",上海教育
+http://sagrad.org:8181/3m1080p/shjy.m3u8
+#EXTINF:-1 tvg-id="ShanghaiEducationTelevisionStation.cn" tvg-name="上海教育" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%8A%E6%B5%B7%E6%95%99%E8%82%B2.png" group-title="地方频道",上海教育
+http://218.1.145.110:30100/rtp/233.18.204.63:5140
 #EXTINF:-1 tvg-name="上海教育" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%8A%E6%B5%B7%E6%95%99%E8%82%B2.png" group-title="地方频道",上海教育
 http://rongrong.synology.me:14022/rtp/233.18.204.63:5140
 #EXTINF:-1 tvg-name="上海教育" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%8A%E6%B5%B7%E6%95%99%E8%82%B2.png" group-title="地方频道",上海教育
 http://shenhua.asuscomm.com:8888/rtp/233.18.204.63:5140
-#EXTINF:-1 tvg-id="上海教育" tvg-name="上海教育" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%8A%E6%B5%B7%E6%95%99%E8%82%B2.png" x-bitrate="1280kbps" x-resolution="1280x720" group-title="地方频道",上海教育
-http://173.208.212.130:8181/720p/shjy.m3u8
-#EXTINF:-1 tvg-id="ShanghaiEducationTelevisionStation.cn" tvg-name="上海教育" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%8A%E6%B5%B7%E6%95%99%E8%82%B2.png" group-title="地方频道",上海教育
-http://218.1.145.110:30100/rtp/233.18.204.63:5140
 #EXTINF:-1 tvg-id="上海教育电视台" tvg-name="上海教育电视台" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/上海教育电视台.png" x-bitrate="1808kbps" x-resolution="1920x1080" group-title="地方频道",上海教育电视台
 http://tencent-live.setv.sh.cn/live/programme_setvweb.m3u8?txSecret=fd19aacaed289e44e3f6d8baa5485a41&txTime=82DF98A7
 #EXTINF:-1 tvg-name="上海乐游频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/乐游.png" group-title="地方频道",上海乐游频道
@@ -462,16 +462,16 @@ https://live.metshop.top/yy/1382745184
 http://luobo.bkpcp.top/yy/1382745184
 #EXTINF:-1 tvg-name="上海戏剧曲艺 AM1197" group-title="地方频道",上海戏剧曲艺 AM1197
 http://live.xmcdn.com/live/60/64.m3u8
-#EXTINF:-1 tvg-name="上海游戏风云" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/游戏风云.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",上海游戏风云
-http://ddns.55682750.xyz:18888/udp/239.94.1.46:5140
-#EXTINF:-1 tvg-name="上海游戏风云" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/游戏风云.png" group-title="地方频道",上海游戏风云
-http://s.zssss.eu.org:888/udp/239.94.1.46:5140
 #EXTINF:-1 tvg-name="上海游戏风云" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/游戏风云.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="地方频道",上海游戏风云
 http://223.167.230.155:4022/rtp/233.18.204.13:5140
+#EXTINF:-1 tvg-name="上海游戏风云" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/游戏风云.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",上海游戏风云
+http://ddns.55682750.xyz:18888/udp/239.94.1.46:5140
 #EXTINF:-1 tvg-name="上海游戏风云" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/游戏风云.png" group-title="地方频道",上海游戏风云
 http://223.167.230.155:4022/rtp/233.18.204.44:5140
 #EXTINF:-1 tvg-name="上海游戏风云" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/游戏风云.png" group-title="地方频道",上海游戏风云
 http://171.119.204.48:6000/rtp/226.0.2.78:8536
+#EXTINF:-1 tvg-name="上海游戏风云" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/游戏风云.png" group-title="地方频道",上海游戏风云
+http://s.zssss.eu.org:888/udp/239.94.1.46:5140
 #EXTINF:-1 tvg-name="叶丽仪-上海滩" group-title="地方频道",叶丽仪-上海滩
 https://www.iesdouyin.com/aweme/v1/playwm/?video_id=v0300fg10000c56uiubc77uc6dubb3q0&ratio=720p&line=0
 #EXTINF:-1 tvg-name="夜上海" group-title="地方频道",夜上海

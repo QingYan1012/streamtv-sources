@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
+#EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/liaoning.m3u"
 #EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png" x-bitrate="13111kbps" x-resolution="1920x1080" group-title="卫视频道",辽宁卫视
 http://223.112.114.228:50080/newlive/live/hls/33/live.m3u8
@@ -88,10 +88,10 @@ https://live.masbcx.cn/fe60c7f6a746404590186208394ceb43/935bce782af148c18a8048ea
 http://www.191919.xyz:8888/rtp/238.1.78.77:6488
 #EXTINF:-1 tvg-name="马鞍山科教生活" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/马鞍山科教生活.png" group-title="新闻财经",马鞍山科教生活
 http://nicolethree.top:8188/rtp/238.1.78.77:6488
-#EXTINF:-1 tvg-id="马鞍山新闻综合" tvg-name="马鞍山新闻综合" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/马鞍山新闻综合.png" x-bitrate="6990kbps" x-resolution="1920x1080" group-title="新闻财经",马鞍山新闻综合
-https://live.masbcx.cn/37da93f77452420d8990a9e91d865b81/94a165a5a7104676b7c68e39b4917d20.m3u8?auth_key=2334657789-9dd6b0079eb842f3a29bba1254dfedc3-0-2175f4b991c6e69d890d998237654a14
 #EXTINF:-1 tvg-name="马鞍山新闻综合" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/马鞍山新闻综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",马鞍山新闻综合
 http://nicolethree.top:8188/rtp/238.1.79.15:4232
+#EXTINF:-1 tvg-id="马鞍山新闻综合" tvg-name="马鞍山新闻综合" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/马鞍山新闻综合.png" x-bitrate="6990kbps" x-resolution="1920x1080" group-title="新闻财经",马鞍山新闻综合
+https://live.masbcx.cn/37da93f77452420d8990a9e91d865b81/94a165a5a7104676b7c68e39b4917d20.m3u8?auth_key=2334657789-9dd6b0079eb842f3a29bba1254dfedc3-0-2175f4b991c6e69d890d998237654a14
 #EXTINF:-1 tvg-name="马鞍山新闻综合" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/马鞍山新闻综合.png" group-title="新闻财经",马鞍山新闻综合
 http://183.162.205.235:4022/rtp/238.1.79.15:4232
 #EXTINF:-1 tvg-name="沈阳新闻广播 FM104.5" group-title="新闻财经",沈阳新闻广播 FM104.5
@@ -112,10 +112,10 @@ http://dassby.qqff.top:99/live/辽宁生活/index.m3u8
 http://107.150.60.122/live/lnsh.m3u8
 #EXTINF:-1 tvg-id="辽宁生活" tvg-name="辽宁生活" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%BE%BD%E5%AE%81%E7%94%9F%E6%B4%BB.png" x-bitrate="2525kbps" x-resolution="1280x720" group-title="音乐综艺",辽宁生活
 http://198.204.228.26/live/lnsh.m3u8
-#EXTINF:-1 tvg-id="辽宁生活" tvg-name="辽宁生活" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%BE%BD%E5%AE%81%E7%94%9F%E6%B4%BB.png" x-bitrate="2485kbps" x-resolution="720x576" group-title="音乐综艺",辽宁生活
-http://38.75.136.137:98/gslb/dsdqpub/lnsh.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="辽宁生活" tvg-name="辽宁生活" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%BE%BD%E5%AE%81%E7%94%9F%E6%B4%BB.png" x-bitrate="2598kbps" x-resolution="720x576" group-title="音乐综艺",辽宁生活
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lnsh
+#EXTINF:-1 tvg-id="辽宁生活" tvg-name="辽宁生活" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%BE%BD%E5%AE%81%E7%94%9F%E6%B4%BB.png" x-bitrate="2485kbps" x-resolution="720x576" group-title="音乐综艺",辽宁生活
+http://38.75.136.137:98/gslb/dsdqpub/lnsh.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="辽宁生活频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",辽宁生活频道
 http://httplive.slave.bfgd.com.cn:14311/playurl?playtype=live&protocol=http&accesstoken=R5F2408FEU3198804BK78052214IE73560DFP2BF4M340CE68V0Z339CBW1626D4D261E46FEA&playtoken=31608RMZHGPUCXX10&programid=4200000073
 #EXTINF:-1 tvg-name="辽宁生活频道" x-bitrate="2510kbps" x-resolution="720x576" group-title="音乐综艺",辽宁生活频道
@@ -140,10 +140,10 @@ http://dassby.qqff.top:99/live/辽宁北方/index.m3u8
 http://107.150.60.122/live/lnbf.m3u8
 #EXTINF:-1 tvg-id="辽宁北方" tvg-name="辽宁北方" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%BE%BD%E5%AE%81%E5%8C%97%E6%96%B9.png" x-bitrate="2486kbps" x-resolution="1280x720" group-title="地方频道",辽宁北方
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lnbf
-#EXTINF:-1 tvg-id="辽宁北方" tvg-name="辽宁北方" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%BE%BD%E5%AE%81%E5%8C%97%E6%96%B9.png" group-title="地方频道",辽宁北方
-http://node502.cqcqcq.run:4022/rtp/232.0.0.211:9240
 #EXTINF:-1 tvg-id="辽宁北方" tvg-name="辽宁北方" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%BE%BD%E5%AE%81%E5%8C%97%E6%96%B9.png" x-bitrate="2478kbps" x-resolution="720x576" group-title="地方频道",辽宁北方
 http://198.204.228.26/live/lnbf.m3u8
+#EXTINF:-1 tvg-id="辽宁北方" tvg-name="辽宁北方" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%BE%BD%E5%AE%81%E5%8C%97%E6%96%B9.png" group-title="地方频道",辽宁北方
+http://node502.cqcqcq.run:4022/rtp/232.0.0.211:9240
 #EXTINF:-1 tvg-name="辽宁北方频道" x-bitrate="2457kbps" x-resolution="720x576" group-title="地方频道",辽宁北方频道
 http://63.141.230.178/live/lnbf.m3u8
 #EXTINF:-1 tvg-name="辽宁-朝阳交通广播" group-title="地方频道",辽宁-朝阳交通广播
@@ -214,10 +214,10 @@ http://38.75.136.137:98/gslb/dsdqpub/lnjy.m3u8?auth=testpub
 http://httplive.slave.bfgd.com.cn:14311/playurl?playtype=live&protocol=http&accesstoken=R5F2408FEU3198804BK78052214IE73560DFP2BF4M340CE68V0Z339CBW1626D4D261E46FEA&playtoken=31608RMZHGPUCXX10&programid=4200000075
 #EXTINF:-1 tvg-id="辽宁教育青少" tvg-name="辽宁教育青少" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/辽宁教育青少.png" x-bitrate="2445kbps" x-resolution="720x576" group-title="地方频道",辽宁教育青少
 http://198.204.228.26/live/lnjy.m3u8
-#EXTINF:-1 tvg-name="辽宁教育青少" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/辽宁教育青少.png" group-title="地方频道",辽宁教育青少
-http://fb4wd00001.f3322.net:1111/rtp/232.0.0.241:1234
 #EXTINF:-1 tvg-id="辽宁教育青少" tvg-name="辽宁教育青少" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/辽宁教育青少.png" x-bitrate="2439kbps" x-resolution="720x576" group-title="地方频道",辽宁教育青少
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lnjy
+#EXTINF:-1 tvg-name="辽宁教育青少" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/辽宁教育青少.png" group-title="地方频道",辽宁教育青少
+http://fb4wd00001.f3322.net:1111/rtp/232.0.0.241:1234
 #EXTINF:-1 tvg-name="辽宁|龙港综合" x-bitrate="6999kbps" x-resolution="1920x1080" group-title="地方频道",辽宁|龙港综合
 http://120.76.248.139/live/bfgd/4200000490.m3u8
 #EXTINF:-1 tvg-name="辽宁-辽宁广播台乡村广播" x-bitrate="226kbps" group-title="地方频道",辽宁-辽宁广播台乡村广播
@@ -246,10 +246,10 @@ http://107.150.60.122/live/lnys.m3u8
 http://fb4wd00001.f3322.net:1111/rtp/232.0.0.25:1234
 #EXTINF:-1 tvg-name="辽宁影视剧" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/辽宁影视剧.png" group-title="地方频道",辽宁影视剧
 http://c.qrjcwy.eu.org:8099/udp/232.0.0.97:8534
-#EXTINF:-1 tvg-name="辽宁影视剧频道" x-bitrate="2495kbps" x-resolution="720x576" group-title="地方频道",辽宁影视剧频道
-http://63.141.230.178/live/lnys.m3u8
 #EXTINF:-1 tvg-name="辽宁影视剧频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",辽宁影视剧频道
 http://httplive.slave.bfgd.com.cn:14311/playurl?playtype=live&protocol=http&accesstoken=R5F2408FEU3198804BK78052214IE73560DFP2BF4M340CE68V0Z339CBW1626D4D261E46FEA&playtoken=31608RMZHGPUCXX10&programid=4200000070
+#EXTINF:-1 tvg-name="辽宁影视剧频道" x-bitrate="2495kbps" x-resolution="720x576" group-title="地方频道",辽宁影视剧频道
+http://63.141.230.178/live/lnys.m3u8
 #EXTINF:-1 tvg-name="辽宁综合广播 FM102.9" group-title="地方频道",辽宁综合广播 FM102.9
 http://ls.qingting.fm/live/23793.m3u8
 #EXTINF:-1 tvg-name="辽宁之声" x-bitrate="230kbps" group-title="地方频道",辽宁之声

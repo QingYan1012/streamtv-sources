@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
+#EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/qinghai.m3u"
 #EXTINF:-1 tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" x-bitrate="5758kbps" x-resolution="1920x1080" group-title="卫视频道",安多卫视
 http://110.72.71.182:808/hls/4/index.m3u8
@@ -65,9 +65,13 @@ http://118.193.115.2:9901/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="2600kbps" x-resolution="1280x720" group-title="卫视频道",青海卫视
 http://124.90.45.52:9901/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="上海东方财经" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
+http://171.119.204.48:6000/rtp/226.0.2.76:8520
+#EXTINF:-1 tvg-name="上海东方财经" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
 http://zjhuct.synology.me:8881/rtp/233.50.200.177:5140
 #EXTINF:-1 tvg-name="上海东方财经" x-bitrate="4500kbps" x-resolution="1280x720" group-title="新闻财经",上海东方财经
 http://173.208.212.130:8181/1080p/dfcj.m3u8
+#EXTINF:-1 tvg-name="上海东方财经" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
+http://39.77.159.206:4002/rtp/239.253.254.94:8000
 #EXTINF:-1 tvg-name="上海东方财经" x-bitrate="2046kbps" x-resolution="1280x720" group-title="新闻财经",上海东方财经
 http://192.151.150.154/live/dfcj.m3u8
 #EXTINF:-1 tvg-name="上海东方财经" x-bitrate="2046kbps" x-resolution="1280x720" group-title="新闻财经",上海东方财经
@@ -76,6 +80,8 @@ http://38.75.136.137:98/gslb/dsdqpub/dfcj.m3u8?auth=testpub
 http://204.12.221.218:8181/3m1080p/dfcj.m3u8
 #EXTINF:-1 tvg-name="上海东方财经" x-bitrate="1627kbps" x-resolution="1280x720" group-title="新闻财经",上海东方财经
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dfcj
+#EXTINF:-1 tvg-name="上海东方财经" x-bitrate="1456kbps" x-resolution="1280x720" group-title="新闻财经",上海东方财经
+http://198.204.228.26/live/dfcj.m3u8
 #EXTINF:-1 tvg-name="上海东方财经" x-bitrate="1160kbps" x-resolution="1280x720" group-title="新闻财经",上海东方财经
 http://173.208.212.130:8181/720p/dfcj.m3u8
 #EXTINF:-1 tvg-name="上海东方财经" x-bitrate="1160kbps" x-resolution="1280x720" group-title="新闻财经",上海东方财经
@@ -84,12 +90,6 @@ http://sagrad.org:8181/3m1080p/dfcj.m3u8
 http://1.192.242.60:8188/rtp/239.16.20.64:10640
 #EXTINF:-1 tvg-name="上海东方财经" group-title="新闻财经",上海东方财经
 http://171.8.138.91:8800/rtp/239.16.20.64:10640
-#EXTINF:-1 tvg-name="上海东方财经" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
-http://171.119.204.48:6000/rtp/226.0.2.76:8520
-#EXTINF:-1 tvg-name="上海东方财经" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
-http://39.77.159.206:4002/rtp/239.253.254.94:8000
-#EXTINF:-1 tvg-name="上海东方财经" x-bitrate="1456kbps" x-resolution="1280x720" group-title="新闻财经",上海东方财经
-http://198.204.228.26/live/dfcj.m3u8
 #EXTINF:-1 tvg-name="上海东方财经" group-title="新闻财经",上海东方财经
 http://124.112.189.42:4022/rtp/238.1.78.73:6456
 #EXTINF:-1 tvg-name="青海交通音乐广播FM97.2[0*0]" group-title="音乐综艺",青海交通音乐广播FM97.2[0*0]

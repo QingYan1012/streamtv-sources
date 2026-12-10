@@ -202,6 +202,13 @@ class V4UpgradesTests(unittest.TestCase):
         self.assertTrue(sync.is_invalid_or_private_stream("http://203.0.113.50/live/placard.ts"))
         self.assertTrue(sync.is_invalid_or_private_stream("http://203.0.113.50/live/testcard.m3u8"))
         self.assertTrue(sync.is_invalid_or_private_stream("http://203.0.113.50/vod/offline.mp4"))
+        for ad_nm in ("快乐购", "浙江好易购", "家有购物", "可可昕 - 【购买入口】", "免费订阅：请勿贩卖", "更新日期", "加群防失联"):
+            self.assertTrue(sync.is_ad_entry(sync.ChannelEntry(ad_nm, "http://203.0.113.60/a.m3u8", "其他频道")), ad_nm)
+        for legit_nm in ("商丘1新闻综合", "东方卫视", "CCTV-2", "第一财经", "意大利 · TG Norba 24"):
+            self.assertFalse(sync.is_ad_entry(sync.ChannelEntry(legit_nm, "http://203.0.113.60/b.m3u8", "卫视频道")), legit_nm)
+        e_fast = sync.ChannelEntry("CCTV-1", "http://203.0.113.82/fast.m3u8", "央视频道", latency_ms=260, bitrate_kbps=8000, height=1080)
+        e_slow = sync.ChannelEntry("CCTV-1", "http://203.0.113.83/slow.m3u8", "央视频道", latency_ms=1950, bitrate_kbps=9500, height=1080)
+        self.assertLess(sync._route_priority_key(e_fast), sync._route_priority_key(e_slow))
 
         # Stability rolling 8-bit uptime mask + EWMA priority ranking
         with tempfile.TemporaryDirectory() as td:

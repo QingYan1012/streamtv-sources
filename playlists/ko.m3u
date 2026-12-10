@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
+#EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/ko.m3u"
 #EXTINF:-1 tvg-name="tvN 어느날 우리집 현관으로 멸망이 들어왔다" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",tvN 어느날 우리집 현관으로 멸망이 들어왔다
 https://jmp2.uk/stvp-KRBC4500001A5
@@ -182,10 +182,10 @@ http://8.138.7.223/tv/korea.php?id=7
 http://8.138.7.223/tv/korea.php?id=8
 #EXTINF:-1 tvg-id="EBS2TV.kr" tvg-name="韩国-EBS2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/EBS_2TV_Logo.svg/960px-EBS_2TV_Logo.svg.png" x-bitrate="1143kbps" x-resolution="720x400" group-title="其他频道",韩国-EBS2
 http://ebsonairios.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8
-#EXTINF:-1 tvg-name="韩国EBS2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/EBS_2TV_Logo.svg/960px-EBS_2TV_Logo.svg.png" x-bitrate="628kbps" x-resolution="640x360" group-title="其他频道",韩国EBS2
-http://ebsonairios.ebs.co.kr/ebs2tablet500k/tablet500k/ebs2tablet500k.index.m3u8?zshijd
 #EXTINF:-1 tvg-id="EBS2TV.kr" tvg-name="韩国EBS-2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/EBS_2TV_Logo.svg/960px-EBS_2TV_Logo.svg.png" x-bitrate="1150kbps" x-resolution="720x400" group-title="其他频道",韩国EBS-2
 http://ebsonair.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-name="韩国EBS2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/EBS_2TV_Logo.svg/960px-EBS_2TV_Logo.svg.png" x-bitrate="628kbps" x-resolution="640x360" group-title="其他频道",韩国EBS2
+http://ebsonairios.ebs.co.kr/ebs2tablet500k/tablet500k/ebs2tablet500k.index.m3u8?zshijd
 #EXTINF:-1 tvg-name="韩国|EBS2" x-bitrate="631kbps" x-resolution="640x360" group-title="其他频道",韩国|EBS2
 http://8.138.7.223/tv/korea.php?id=6
 #EXTINF:-1 tvg-id="EBSEnglish.kr" tvg-name="韩国EBS-E" x-bitrate="1155kbps" x-resolution="720x400" group-title="其他频道",韩国EBS-E

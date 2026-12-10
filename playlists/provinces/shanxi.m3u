@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
+#EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/shanxi.m3u"
 #EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="13221kbps" x-resolution="1920x1080" group-title="卫视频道",山西卫视
 http://221.7.175.154:8445/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -78,10 +78,10 @@ http://113.26.251.182:8009/hls/24/index.m3u8
 http://171.119.204.48:6000/rtp/226.0.2.235:9792
 #EXTINF:-1 tvg-name="山西经济广播 FM95.8" group-title="地方频道",山西经济广播 FM95.8
 http://live.xmcdn.com/live/891/64.m3u8
-#EXTINF:-1 tvg-name="山西经济与科技" x-bitrate="4695kbps" x-resolution="1920x1080" group-title="地方频道",山西经济与科技
-http://113.26.251.182:8009/hls/20/index.m3u8
 #EXTINF:-1 tvg-name="山西经济与科技" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山西经济与科技
 http://171.119.204.48:6000/rtp/226.0.2.236:9800
+#EXTINF:-1 tvg-name="山西经济与科技" x-bitrate="4695kbps" x-resolution="1920x1080" group-title="地方频道",山西经济与科技
+http://113.26.251.182:8009/hls/20/index.m3u8
 #EXTINF:-1 tvg-name="山西健康之声" group-title="地方频道",山西健康之声
 http://live.xmcdn.com/live/2736/64.m3u8
 #EXTINF:-1 tvg-name="山西交通频道 FM88.0" group-title="地方频道",山西交通频道 FM88.0

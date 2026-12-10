@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
+#EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/jilin.m3u"
 #EXTINF:-1 tvg-name="[BD]吉林卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/bd%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8799kbps" x-resolution="1920x1080" group-title="卫视频道",[BD]吉林卫视
 https://epg.pw/stream/657b3cc8f2106d0e0b52d0bc7f0e15db544b37b3e86bf5f486f351b9db61fa2e.m3u8
@@ -50,6 +50,8 @@ http://14.145.187.250:4022/rtp/239.77.0.10:5146
 http://183.11.239.36:808/hls/15/index.m3u8
 #EXTINF:-1 tvg-name="延边卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BB%B6%E8%BE%B9%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",延边卫视
 http://171.213.144.137:4022/udp/239.94.0.107:5140
+#EXTINF:-1 tvg-id="延边卫视" tvg-name="延边卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BB%B6%E8%BE%B9%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",延边卫视
+http://14.145.187.250:4022/rtp/239.77.1.99:5146
 #EXTINF:-1 tvg-name="延边卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BB%B6%E8%BE%B9%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",延边卫视
 http://s.zssss.eu.org:888/udp/239.94.0.107:5140
 #EXTINF:-1 tvg-name="延边卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BB%B6%E8%BE%B9%E5%8D%AB%E8%A7%86.png" x-bitrate="2930kbps" x-resolution="720x576" group-title="卫视频道",延边卫视
@@ -68,18 +70,16 @@ http://218.1.145.110:30100/rtp/233.18.204.155:5140
 http://stream2.jlntv.cn/jlyb/sd/live.m3u8
 #EXTINF:-1 tvg-name="延边卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BB%B6%E8%BE%B9%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",延边卫视
 http://ddns.55682750.xyz:18888/udp/239.94.0.107:5140
-#EXTINF:-1 tvg-id="延边卫视" tvg-name="延边卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BB%B6%E8%BE%B9%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",延边卫视
-http://14.145.187.250:4022/rtp/239.77.1.99:5146
 #EXTINF:-1 tvg-name="吉林东北戏曲" x-bitrate="100kbps" x-resolution="320x240" group-title="影视剧场",吉林东北戏曲
 http://stream12.jlntv.cn/xqpdhd/playlist.m3u8
 #EXTINF:-1 tvg-name="吉林市科教" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/吉林市科教.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",吉林市科教
 http://wanda01.e7q.com:18090/rtp/239.253.142.212:3000
 #EXTINF:-1 tvg-name="吉林市科教" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/吉林市科教.png" group-title="新闻财经",吉林市科教
 http://36.108.172.237:10206/stream/channelid/678776556?ticket=77ccb1b2dd970e722564a34732c4a0e8b58eeae1
-#EXTINF:-1 tvg-name="吉林市新闻" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/吉林市新闻.png" x-resolution="720x576" group-title="新闻财经",吉林市新闻
-http://wanda01.e7q.com:18090/rtp/239.253.142.211:3000
 #EXTINF:-1 tvg-name="吉林市新闻" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/吉林市新闻.png" x-resolution="640x480" group-title="新闻财经",吉林市新闻
 http://36.108.172.237:10206/stream/channelid/1547302023?ticket=d6f77584ffa38302512849dcd2cdba3f5d522066
+#EXTINF:-1 tvg-name="吉林市新闻" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/吉林市新闻.png" x-resolution="720x576" group-title="新闻财经",吉林市新闻
+http://wanda01.e7q.com:18090/rtp/239.253.142.211:3000
 #EXTINF:-1 tvg-name="吉林新闻" x-bitrate="532kbps" x-resolution="720x576" group-title="新闻财经",吉林新闻
 http://123.207.224.130:123/jilin/jilin.php?id=jlszh
 #EXTINF:-1 tvg-name="吉林新闻综合广播" x-bitrate="230kbps" group-title="新闻财经",吉林新闻综合广播
@@ -98,8 +98,6 @@ https://epg.pw/stream/04ac8c4edbe52123a87086c280432bedc30a94e45ba312eca7fc80f16b
 http://satellitepull.cnr.cn/live/wxybxwgb/playlist.m3u8
 #EXTINF:-1 tvg-id="吉林生活" tvg-name="吉林生活" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/吉林生活.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="音乐综艺",吉林生活
 http://173.208.212.130:8181/1080p/jlsh.m3u8
-#EXTINF:-1 tvg-name="吉林生活" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/吉林生活.png" x-bitrate="1048kbps" x-resolution="1280x720" group-title="音乐综艺",吉林生活
-http://173.208.212.130:8181/720p/jlsh.m3u8
 #EXTINF:-1 tvg-id="吉林生活" tvg-name="吉林生活" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/吉林生活.png" x-bitrate="1745kbps" x-resolution="1280x720" group-title="音乐综艺",吉林生活
 http://38.75.136.137:98/gslb/dsdqbv/jlsh.m3u8?auth=test20251009
 #EXTINF:-1 tvg-id="吉林生活" tvg-name="吉林生活" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/吉林生活.png" x-bitrate="1588kbps" x-resolution="1280x720" group-title="音乐综艺",吉林生活
@@ -110,6 +108,8 @@ http://38.75.136.137:98/gslb/dsdqpub/jlsh.m3u8?auth=testpub
 http://107.150.60.122/live/jlsh.m3u8
 #EXTINF:-1 tvg-id="吉林生活" tvg-name="吉林生活" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/吉林生活.png" x-bitrate="1588kbps" x-resolution="1280x720" group-title="音乐综艺",吉林生活
 http://192.151.150.154/live/jlsh.m3u8
+#EXTINF:-1 tvg-name="吉林生活" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/吉林生活.png" x-bitrate="1048kbps" x-resolution="1280x720" group-title="音乐综艺",吉林生活
+http://173.208.212.130:8181/720p/jlsh.m3u8
 #EXTINF:-1 tvg-id="吉林生活" tvg-name="吉林生活" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/吉林生活.png" x-bitrate="556kbps" x-resolution="1280x720" group-title="音乐综艺",吉林生活
 http://198.204.228.26/live/jlsh.m3u8
 #EXTINF:-1 tvg-id="吉林生活" tvg-name="吉林生活" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/吉林生活.png" x-bitrate="556kbps" x-resolution="1280x720" group-title="音乐综艺",吉林生活
@@ -192,6 +192,8 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jlxc
 http://204.12.221.218:8181/3m1080p/jlxc.m3u8
 #EXTINF:-1 tvg-id="吉林乡村" tvg-name="吉林乡村" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/吉林乡村.png" x-bitrate="1270kbps" x-resolution="1280x720" group-title="地方频道",吉林乡村
 http://107.150.60.122/live/jlxc.m3u8
+#EXTINF:-1 tvg-id="吉林乡村" tvg-name="吉林乡村" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/吉林乡村.png" x-bitrate="1083kbps" x-resolution="1280x720" group-title="地方频道",吉林乡村
+http://198.204.228.26/live/jlxc.m3u8
 #EXTINF:-1 tvg-id="吉林乡村" tvg-name="吉林乡村" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/吉林乡村.png" x-bitrate="644kbps" x-resolution="1280x720" group-title="地方频道",吉林乡村
 http://173.208.212.130:8181/720p/jlxc.m3u8
 #EXTINF:-1 tvg-id="吉林乡村" tvg-name="吉林乡村" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/吉林乡村.png" x-bitrate="792kbps" x-resolution="1280x720" group-title="地方频道",吉林乡村
@@ -200,8 +202,6 @@ http://192.151.150.154/live/jlxc.m3u8
 http://38.75.136.137:98/gslb/dsdqbv/jlxc.m3u8?auth=test20251009
 #EXTINF:-1 tvg-id="吉林乡村" tvg-name="吉林乡村" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/吉林乡村.png" x-bitrate="782kbps" x-resolution="1280x720" group-title="地方频道",吉林乡村
 http://sagrad.org:8181/3m1080p/jlxc.m3u8
-#EXTINF:-1 tvg-id="吉林乡村" tvg-name="吉林乡村" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/吉林乡村.png" x-bitrate="1083kbps" x-resolution="1280x720" group-title="地方频道",吉林乡村
-http://198.204.228.26/live/jlxc.m3u8
 #EXTINF:-1 tvg-id="吉林乡村" tvg-name="吉林乡村" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/吉林乡村.png" x-bitrate="229kbps" group-title="地方频道",吉林乡村
 http://satellitepull.cnr.cn/live/wxjlxcgb/playlist.m3u8
 #EXTINF:-1 tvg-name="吉林乡村" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/吉林乡村.png" group-title="地方频道",吉林乡村
@@ -236,10 +236,10 @@ http://ls.qingting.fm/live/4850.m3u8
 http://stream10.jlntv.cn/jiutaitv/playlist.m3u8
 #EXTINF:-1 tvg-name="长春市民" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",长春市民
 http://wanda01.e7q.com:18090/rtp/239.253.142.95:3000
-#EXTINF:-1 tvg-id="双阳综合" tvg-name="长春双阳综合" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/双阳综合.png" x-bitrate="655kbps" x-resolution="720x576" group-title="其他频道",长春双阳综合
-http://stream11.jlntv.cn/shuangyang/sd/live.m3u8
 #EXTINF:-1 tvg-name="长春双阳综合" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/双阳综合.png" x-bitrate="882kbps" x-resolution="720x576" group-title="其他频道",长春双阳综合
 http://stream11.jlntv.cn/shuangyang/playlist.m3u8
+#EXTINF:-1 tvg-id="双阳综合" tvg-name="长春双阳综合" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/双阳综合.png" x-bitrate="655kbps" x-resolution="720x576" group-title="其他频道",长春双阳综合
+http://stream11.jlntv.cn/shuangyang/sd/live.m3u8
 #EXTINF:-1 tvg-name="长春文旅" group-title="其他频道",长春文旅
 http://wanda01.e7q.com:18090/rtp/239.253.142.94:3000
 #EXTINF:-1 tvg-name="长春综合" tvg-logo="http://tb.91kds.cn/tb/jlcctv.jpg" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",长春综合
@@ -278,6 +278,8 @@ http://stream5.jlntv.cn/wq/playlist.m3u8
 http://stream8.jlntv.cn/ljtv/playlist.m3u8
 #EXTINF:-1 tvg-name="延边2台" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",延边2台
 http://wanda01.e7q.com:18090/rtp/239.253.142.215:3000
+#EXTINF:-1 tvg-id="延边朝鲜语综合" tvg-name="延边朝鲜语综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/延边朝鲜语综合.png" x-bitrate="2329kbps" x-resolution="1920x1080" group-title="其他频道",延边朝鲜语综合
+http://srs.iyb983.cn/video/ybtv1/index.m3u8
 #EXTINF:-1 tvg-name="延边朝鲜语综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/延边朝鲜语综合.png" x-bitrate="2344kbps" x-resolution="1920x1080" group-title="其他频道",延边朝鲜语综合
 https://srs.iyb983.cn/video/ybtv1/index.m3u8?id=jlybtv1&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1791154149&ev=20250113&sign=ca39aca8270cfba50b9bc1579535c075
 #EXTINF:-1 tvg-name="延边朝鲜语综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/延边朝鲜语综合.png" x-bitrate="2344kbps" x-resolution="1920x1080" group-title="其他频道",延边朝鲜语综合
@@ -292,8 +294,6 @@ https://srs.iyb983.cn/video/ybtv1/index.m3u8?id=jlybtv1&app=com.jiaoxiang.fangna
 https://srs.iyb983.cn/video/ybtv1/index.m3u8?id=jlybtv1&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1796003088&ev=20250113&sign=64a21c7bba4dc80573738588ac737a05
 #EXTINF:-1 tvg-name="延边朝鲜语综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/延边朝鲜语综合.png" x-bitrate="2344kbps" x-resolution="1920x1080" group-title="其他频道",延边朝鲜语综合
 https://srs.iyb983.cn/video/ybtv1/index.m3u8?id=jlybtv1&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1793574787&ev=20250113&sign=1200bb53622bd5a9321488e60eeabce6
-#EXTINF:-1 tvg-id="延边朝鲜语综合" tvg-name="延边朝鲜语综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/延边朝鲜语综合.png" x-bitrate="2329kbps" x-resolution="1920x1080" group-title="其他频道",延边朝鲜语综合
-http://srs.iyb983.cn/video/ybtv1/index.m3u8
 #EXTINF:-1 tvg-id="延边朝鲜语综合" tvg-name="延边朝鲜语综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/延边朝鲜语综合.png" x-bitrate="2352kbps" x-resolution="1920x1080" group-title="其他频道",延边朝鲜语综合
 https://srs.iyb983.cn/video/ybtv1/index.m3u8
 #EXTINF:-1 tvg-name="延边朝鲜语综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/延边朝鲜语综合.png" x-bitrate="2326kbps" x-resolution="1920x1080" group-title="其他频道",延边朝鲜语综合
