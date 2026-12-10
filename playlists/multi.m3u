@@ -1,13 +1,13 @@
-#EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
+#EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz"
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/multi.m3u"
 #EXTINF:-1 tvg-id="Clarity 4K" tvg-name="Clarity" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",Clarity
 https://pb-qyrvophnifz47.akamaized.net/2160p-vtt/index.m3u8
 #EXTINF:-1 tvg-name="Clarity" x-bitrate="18058kbps" x-resolution="3840x2160" group-title="4K/超高清",Clarity
 https://jmp2.uk/stvp-USBA3800005NI
+#EXTINF:-1 tvg-id="FunBoxUHD.nl@SD" tvg-name="FunBox x-bitrate=18000kbps x-resolution=3840x2160 group-title= / ,like Gecko) Chrome/149.0.0.0 Safari/537.3 group-title=Relax,FunBox" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",FunBox x-bitrate=18000kbps x-resolution=3840x2160 group-title= / ,like Gecko) Chrome/149.0.0.0 Safari/537.3 group-title=Relax,FunBox
+https://webtvstream.bhtelecom.ba/funbox.m3u8
 #EXTINF:-1 tvg-id="IRIBUHD.ir" tvg-name="IRIB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/IRIB_FARATAR_UHD.png/960px-IRIB_FARATAR_UHD.png" x-bitrate="99000kbps" x-resolution="3840x2160" group-title="4K/超高清",IRIB
 https://ncdn.telewebion.ir/faratar/live/playlist.m3u8
-#EXTINF:-1 tvg-id="FunBoxUHD.nl@SD" tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.3 group-title=Relax,FunBox" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",like Gecko) Chrome/149.0.0.0 Safari/537.3 group-title=Relax,FunBox
-https://webtvstream.bhtelecom.ba/funbox.m3u8
 #EXTINF:-1 tvg-name="Loupe" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/loupe.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",Loupe
 https://jmp2.uk/stvp-USBB1000002TK
 #EXTINF:-1 tvg-id="Love Nature 4K" tvg-name="Love Nature" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/LoveNature.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",Love Nature
@@ -18,12 +18,12 @@ https://pb-ehs1glsha1juy.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73d
 https://jmp2.uk/stvp-USBA3400003IP
 #EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="LOVE NATURE" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/LoveNature.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",LOVE NATURE
 http://a3569457544-zabava-htlive.cdn.ngenix.net/hls/CH_LOVENATURE4K_HLS/bw20000000/playlist.m3u8
+#EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/LoveNature.png" x-bitrate="6046kbps" x-resolution="1920x1080" group-title="4K/超高清",Love Nature
+https://vizioaaaa-blueantmedia-usa-vizio-pghll.amagi.tv/playlist/vizioAAAA-blueantmedia-usa-vizio/playlist.m3u8
 #EXTINF:-1 tvg-id="LoveNature.ca@HD" tvg-name="Love Nature" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/LoveNature.png" x-bitrate="5580kbps" x-resolution="1920x1080" group-title="4K/超高清",Love Nature
 https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
 #EXTINF:-1 tvg-name="LoveNature" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/LoveNature.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="4K/超高清",LoveNature
 https://bamus-lovenature-lg.amagi.tv/1080p-cc/index.m3u8
-#EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/LoveNature.png" x-bitrate="6046kbps" x-resolution="1920x1080" group-title="4K/超高清",Love Nature
-https://vizioaaaa-blueantmedia-usa-vizio-pghll.amagi.tv/playlist/vizioAAAA-blueantmedia-usa-vizio/playlist.m3u8
 #EXTINF:-1 tvg-id="custom.pornbox-4k-baeb" tvg-name="PORNBOX : BAEB" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",PORNBOX : BAEB
 http://dgda92.com/live/RodrigoVivas/BQFVZK8HAc/791561.ts
 #EXTINF:-1 tvg-id="custom.pornbox-4k-cum-4k" tvg-name="PORNBOX : CUM" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",PORNBOX : CUM
@@ -256,10 +256,10 @@ https://timelesstv1.b-cdn.net/hls/TimelessTV.m3u8
 https://42bea5f2.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fVGlueUhvdXNlTmF0aW9uX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="TrueCrime.uk@SD" tvg-name="True Crime" x-bitrate="4912kbps" x-resolution="1920x1080" group-title="影视剧场",True Crime
 https://b6cca454.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9UcnVlQ3JpbWVVS2Zyb21DQlNSZWFsaXR5X0hMUw/playlist.m3u8
-#EXTINF:-1 tvg-id="TVEStar.es" tvg-name="TVE Star" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5e/Star_TVE_2026.svg" x-bitrate="4905kbps" x-resolution="1920x1080" group-title="影视剧场",TVE Star
-https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_dvr_1080.m3u8
 #EXTINF:-1 tvg-id="TVEStar.es@HD" tvg-name="TVEStar" tvg-logo="https://i.ibb.co/j98NY8Mr/starcolor.png" x-bitrate="6708kbps" x-resolution="1920x1080" group-title="影视剧场",TVEStar
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_1080.m3u8
+#EXTINF:-1 tvg-id="TVEStar.es" tvg-name="TVE Star" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5e/Star_TVE_2026.svg" x-bitrate="4905kbps" x-resolution="1920x1080" group-title="影视剧场",TVE Star
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_dvr_1080.m3u8
 #EXTINF:-1 tvg-id="TVLand.us" tvg-name="TV Land" x-bitrate="6825kbps" x-resolution="1920x1080" group-title="影视剧场",TV Land
 https://s10host3.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config12/wkyc/24x7/index.m3u8?vendor=LocalNow&height=1080&ip_addr=187.14.239.54&page_url=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&width=1920&app_version=0.0.0&ccpa_us_privacy=1YNY&device_devicetype=desktop_web&ads.cdnhost=s10host3.localnow.api.cms.amdvids.com&ads.playbackid=8624FEB7-327C-4089-BB1C-783DF1B728A4&ads.n1=rule_id&ads.v1=3DD25AFA-F895-4BAA-9D6D-089AAD5E7187-1781621125&ads.n3=qp_content_id&ads.v3=8624FEB7-327C-4089-BB1C-783DF1B728A4&ads.n4=content_name&ads.v4=WKYC%20Cleveland%20OH&ads.n21=us_privacy&ads.v21=1NYY&ads.n22=dnt&ads.v22=&ads.n23=device_make&ads.v23=&ads.n24=ua&ads.v24=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n25=channel_name&ads.v25=WKYC%20Cleveland%20OH&ads.n26=content_custom_1_param&ads.v26=8624FEB7-327C-4089-BB1C-783DF1B728A4&ads.n27=content_custom_2_param&ads.v27=AMDB013606&ads.n28=content_type&ads.v28=channel&ads.n29=h&ads.v29=1080&ads.n30=cust_devicename&ads.v30=desktop_web&ads.n31=pos&ads.v31=midroll&ads.n32=channel_rating&ads.v32=TV-PG&ads.n33=content_producer_name&ads.v33=Tegna%20INC&ads.n34=channel_ext_id&ads.v34=&ads.n35=channel_company_id&ads.v35=AMDP500555&ads.n36=content_livestream&ads.v36=1&ads.n37=network_name&ads.v37=wkyc-cleveland&ads.n38=w&ads.v38=1920&ads.n39=app_version&ads.v39=0.0.0&ads.n40=did&ads.v40=&ads.n41=channel_id&ads.v41=8624FEB7-327C-4089-BB1C-783DF1B728A4&ads.n42=channel_brand_id&ads.v42=AMDB013606&ads.n43=device_type&ads.v43=&ads.n44=url&ads.v44=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n45=app_bundle&ads.v45=&ads.n46=channel_language&ads.v46=en&ads.n47=content_custom_3_param&ads.v47=channel&ads.n48=channel_corp&ads.v48=Tegna%20INC&ads.n49=app_name&ads.v49=&ads.n50=content_provider&ads.v50=wkyc-cleveland&ads.n51=app_store_url&ads.v51=&ads.n52=channel_genre&ads.v52=News&ads.n53=ifa_type&ads.v53=&ads.n54=device_model&ads.v54=&ads.n55=gpp&ads.v55=&ads.n56=gpp_sid&ads.v56=&ads.n57=channel_title&ads.v57=WKYC%20Cleveland%20OH&ads.n58=ip&ads.v58=187.14.239.54
 #EXTINF:-1 tvg-id="UniversalCinema.us@SD" tvg-name="Universal Cinema" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="影视剧场",Universal Cinema
@@ -530,10 +530,10 @@ https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8
 https://d25tgymtnqzu8s.cloudfront.net/smil:berita/playlist.m3u8?id=5
 #EXTINF:-1 tvg-id="Bharat24.in" tvg-name="Bharat24" tvg-logo="https://dtil.tmsimg.com/assets/s142710_ld_h15_aa.png?lock=720x540" x-bitrate="5430kbps" x-resolution="1920x1080" group-title="新闻财经",Bharat24
 https://vglivessai.akamaized.net/ptnr-lg/title-Bharat24News_LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/ebcf5152-686a-43ae-ad13-15bc198112b7/index.m3u8
-#EXTINF:-1 tvg-id="Bharat24 (1080p)" tvg-name="Bharat24" tvg-logo="https://dtil.tmsimg.com/assets/s142710_ld_h15_aa.png?lock=720x540" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="新闻财经",Bharat24
-https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/2774c390ad884e06a7b0257c8489e23d/index.m3u8
 #EXTINF:-1 tvg-id="Bharat24.in@SD" tvg-name="Bharat24" tvg-logo="https://dtil.tmsimg.com/assets/s142710_ld_h15_aa.png?lock=720x540" x-bitrate="5340kbps" x-resolution="1280x720" group-title="新闻财经",Bharat24
 https://cdn.ottlive.co.in/bharat24/index.m3u8
+#EXTINF:-1 tvg-id="Bharat24 (1080p)" tvg-name="Bharat24" tvg-logo="https://dtil.tmsimg.com/assets/s142710_ld_h15_aa.png?lock=720x540" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="新闻财经",Bharat24
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/2774c390ad884e06a7b0257c8489e23d/index.m3u8
 #EXTINF:-1 tvg-id="BIGTV.in" tvg-name="BIG TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/BIGTV%20Logo_2000_X_1125_Transpharent.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="新闻财经",BIG TV
 https://mumbai-edge.smartplaytv.in/BIGTV/index.m3u8
 #EXTINF:-1 tvg-id="BTBInfo.pl" tvg-name="BTB Info" tvg-logo="https://btb.j00r.us/img.php?id=87fa06e1418604cb096a0bb3f24e4371&type=Primary&w=400&t=BTB+Info" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="新闻财经",BTB Info
@@ -548,10 +548,10 @@ https://d2ny9lo79ujali.cloudfront.net/CBC_News_International.m3u8
 http://192.151.150.154/live/cetv3.m3u8
 #EXTINF:-1 tvg-id="CGTV.us@SD" tvg-name="CGTV" tvg-logo="https://champaignil.gov/wp-content/uploads/2011/06/cgtv-page-logo.jpg" x-bitrate="4500kbps" x-resolution="1280x720" group-title="新闻财经",CGTV
 https://champaign-cablecast.cablecast.tv/live/stream-2/live.m3u8
-#EXTINF:-1 tvg-id="Chardikla Gurbaani TV (1080p)" tvg-name="ChardiklaGurbaaniTV" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="新闻财经",ChardiklaGurbaaniTV
-https://chardikalatimestv.gigabitcdn.net/in-chardikala/chardikala-gurbani-tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ChardiklaGurbaaniTV.in" tvg-name="Chardikla Gurbaani TV" x-bitrate="5876kbps" x-resolution="1920x1080" group-title="新闻财经",Chardikla Gurbaani TV
 https://chardiklagurbani.akamaized.net/chardiklagurbanitv/master.m3u8
+#EXTINF:-1 tvg-id="Chardikla Gurbaani TV (1080p)" tvg-name="ChardiklaGurbaaniTV" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="新闻财经",ChardiklaGurbaaniTV
+https://chardikalatimestv.gigabitcdn.net/in-chardikala/chardikala-gurbani-tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CityChannelHD.in@SD" tvg-name="CityChannel" tvg-logo="https://play-lh.googleusercontent.com/i1oMnqeHg0lx5Dz-cndC9KWlDiwcY12_fif6YIVRYWZbw2CgpuGzabrWTPeh2aAa61PYXxSvWPtYlbSOLPbYmDs" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="新闻财经",CityChannel
 https://live.skystream.in/live/citytv2924/index.m3u8
 #EXTINF:-1 tvg-id="CityTVWhittier.us@SD" tvg-name="CityTV Whittier" x-bitrate="4500kbps" x-resolution="1280x720" group-title="新闻财经",CityTV Whittier
@@ -714,12 +714,12 @@ http://213.91.179.28:8000/play/a0cf
 http://213.91.179.28:8000/play/a0c0
 #EXTINF:-1 tvg-id="India Daily Live (1080p)" tvg-name="IndiaDailyLive" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/India_Daily_24x7.png" x-bitrate="7310kbps" x-resolution="1920x1080" group-title="新闻财经",IndiaDailyLive
 https://indiadaily.ottlive.co.in/indiadailylive/index.m3u8
+#EXTINF:-1 tvg-id="IndiaDailyLive.in@SD" tvg-name="India Daily Live" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/IndiaDaily24x7_2025_transparent.png" x-bitrate="6045kbps" x-resolution="1920x1080" group-title="新闻财经",India Daily Live
+https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/60d22520-d44d-48a5-b1f1-75d2742ad209/index.m3u8
 #EXTINF:-1 tvg-id="IndiaDailyLive.in" tvg-name="India Daily Live" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/IndiaDaily24x7_2025_transparent.png" x-bitrate="5760kbps" x-resolution="1920x1080" group-title="新闻财经",India Daily Live
 https://vglivessai.akamaized.net/ptnr-lg/title-India_Daily_24*7/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/594fc7fe-7762-4362-aba6-f3958757b8c5/index.m3u8
 #EXTINF:-1 tvg-id="IndiaDailyLive.in@SD" tvg-name="India Daily Live" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/IndiaDaily24x7_2025_transparent.png" x-bitrate="5830kbps" x-resolution="1920x1080" group-title="新闻财经",India Daily Live
 https://cdn.ottlive.co.in/indiadailylive/index.m3u8
-#EXTINF:-1 tvg-id="IndiaDailyLive.in@SD" tvg-name="India Daily Live" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/IndiaDaily24x7_2025_transparent.png" x-bitrate="6045kbps" x-resolution="1920x1080" group-title="新闻财经",India Daily Live
-https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/60d22520-d44d-48a5-b1f1-75d2742ad209/index.m3u8
 #EXTINF:-1 tvg-id="IndiaToday.in@SD" tvg-name="India Today" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_INDIA_TODAY/images/LOGO_HD/image.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="新闻财经",India Today
 https://d2lk5u59tns74c.cloudfront.net/out/v1/d4435039c7d1433d9b9d0b6cdc9dd4ff/index.m3u8
 #EXTINF:-1 tvg-id="INWILD.nl@SD" tvg-name="INWILD" tvg-logo="https://cdn.uc.assets.prezly.com/92770c71-9d6f-400f-8311-38e9cfec52c2/InWild_landscape-green.png" x-bitrate="6046kbps" x-resolution="1920x1080" group-title="新闻财经",INWILD
@@ -832,10 +832,10 @@ https://linear-190.frequency.stream/dist/xumo/190/hls/master/playlist.m3u8
 https://linear-190.frequency.stream/mt/vizio/190/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="RepublicBharat.in" tvg-name="Republic Bharat" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/R.Bharat.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="新闻财经",Republic Bharat
 https://d2lk5u59tns74c.cloudfront.net/out/v1/7e8b490d6b9c4013a3e3e874aa352212/index.m3u8
-#EXTINF:-1 tvg-id="RepublicTV.in" tvg-name="Republic TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/REPUBLIC%20TV.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="新闻财经",Republic TV
-https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/2e31d831f08640ff92f65003bdc89991/index.m3u8
 #EXTINF:-1 tvg-id="RepublicTV.in@SD" tvg-name="Republic TV" tvg-logo="https://dtil.tmsimg.com/assets/s143723_ld_h15_aa.png?lock=720x540" x-bitrate="5060kbps" x-resolution="1920x1080" group-title="新闻财经",Republic TV
 https://samsung-republictv.amagi.tv/ts-ap-s1-n1/playlist/samsungin-republictv-samsungindia/playlist.m3u8
+#EXTINF:-1 tvg-id="RepublicTV.in" tvg-name="Republic TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/REPUBLIC%20TV.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="新闻财经",Republic TV
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/2e31d831f08640ff92f65003bdc89991/index.m3u8
 #EXTINF:-1 tvg-id="ReutersTV.us@SD" tvg-name="Reuters TV" x-bitrate="4715kbps" x-resolution="1920x1080" group-title="新闻财经",Reuters TV
 https://amg00453-reuters-amg00453c1-rakuten-uk-2110.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-rakutenuk/playlist.m3u8
 #EXTINF:-1 tvg-id="ReutersTV.us@SD" tvg-name="Reuters TV" x-bitrate="4715kbps" x-resolution="1920x1080" group-title="新闻财经",Reuters TV
@@ -848,10 +848,10 @@ http://186.33.57.100:8000/play/a2sl/index.m3u8
 https://wisewatchoott.wiseplayout.com/RT/master.m3u8
 #EXTINF:-1 tvg-id="RTArabic.ru" tvg-name="RT Arabic" x-bitrate="5218kbps" x-resolution="1920x1080" group-title="新闻财经",RT Arabic
 https://rt-arb.rttv.com/live/rtarab/playlist.m3u8
-#EXTINF:-1 tvg-id="RTenEspanol.ru@SD" tvg-name="RTenEspanol" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/500px-Russia-today-logo.svg.png" x-bitrate="4664kbps" x-resolution="1920x1080" group-title="新闻财经",RTenEspanol
-https://rt-esp.rttv.com/dvr/rtesp/playlist.m3u8
 #EXTINF:-1 tvg-id="RTenEspanol.ru" tvg-name="RT en Espanol" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/960px-Russia-today-logo.svg.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="新闻财经",RT en Espanol
 http://168.196.127.137:6001/play/a0a9/index.m3u8
+#EXTINF:-1 tvg-id="RTenEspanol.ru@SD" tvg-name="RTenEspanol" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/500px-Russia-today-logo.svg.png" x-bitrate="4664kbps" x-resolution="1920x1080" group-title="新闻财经",RTenEspanol
+https://rt-esp.rttv.com/dvr/rtesp/playlist.m3u8
 #EXTINF:-1 tvg-id="RTIndia.in@HD" tvg-name="RT India" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a0/Russia-today-logo.svg" x-bitrate="5860kbps" x-resolution="1920x1080" group-title="新闻财经",RT India
 https://mumbai-edge.smartplaytv.in/RTIndia/index.m3u8
 #EXTINF:-1 tvg-id="RTIndia.in@HD" tvg-name="RT India" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a0/Russia-today-logo.svg" x-bitrate="5870kbps" x-resolution="1920x1080" group-title="新闻财经",RT India
@@ -940,12 +940,12 @@ https://amg01438-amg01438c12-vizio-us-10904.playouts.now.amagi.tv/playlist.m3u8
 http://vg-zeefta.akamaized.net/ptnr-yupptv/title-wion/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/20c3c0d9-0256-43fe-bca6-70fdd490b957/main.m3u8
 #EXTINF:-1 tvg-id="WorldPunjabiTV.in" tvg-name="World Punjabi TV" tvg-logo="https://papaji.freetvindia.com/media/World_Punjabi_TV.png" x-bitrate="7320kbps" x-resolution="1920x1080" group-title="新闻财经",World Punjabi TV
 https://stream.ottlive.co.in/worldpunjabitv/index.m3u8
+#EXTINF:-1 tvg-id="WorldPunjabiTV.in@SD" tvg-name="World Punjabi TV" tvg-logo="https://papaji.freetvindia.com/media/World_Punjabi_TV.png" x-bitrate="7320kbps" x-resolution="1920x1080" group-title="新闻财经",World Punjabi TV
+https://livingindiaottlive.akamaized.net/worldpunjabitv/index.m3u8
 #EXTINF:-1 tvg-id="WorldPunjabiTV.in@SD" tvg-name="World Punjabi TV" tvg-logo="https://papaji.freetvindia.com/media/World_Punjabi_TV.png" x-bitrate="6550kbps" x-resolution="1920x1080" group-title="新闻财经",World Punjabi TV
 https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/1cd73d38-bbd2-4d81-9ba7-58293f2e65a8/index.m3u8
 #EXTINF:-1 tvg-id="WorldPunjabiTV.in@SD" tvg-name="WorldPunjabiTV" tvg-logo="https://papaji.freetvindia.com/media/World_Punjabi_TV.png" x-bitrate="6170kbps" x-resolution="1920x1080" group-title="新闻财经",WorldPunjabiTV
 https://live1.ottlive.co.in/worldpunjabitv/worldpunjabitv/index.m3u8
-#EXTINF:-1 tvg-id="WorldPunjabiTV.in@SD" tvg-name="World Punjabi TV" tvg-logo="https://papaji.freetvindia.com/media/World_Punjabi_TV.png" x-bitrate="7320kbps" x-resolution="1920x1080" group-title="新闻财经",World Punjabi TV
-https://livingindiaottlive.akamaized.net/worldpunjabitv/index.m3u8
 #EXTINF:-1 tvg-id="YahooFinance.us" tvg-name="Yahoo! Finance" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Yahoo_Finance.png" x-bitrate="6046kbps" x-resolution="1920x1080" group-title="新闻财经",Yahoo! Finance
 https://amg00119-amg00119c1-firetv-us-4205.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="YahooFinance.us@SD" tvg-name="Yahoo! Finance" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Yahoo_Finance.png" x-bitrate="6046kbps" x-resolution="1920x1080" group-title="新闻财经",Yahoo! Finance
@@ -960,10 +960,10 @@ https://yahoo-roku-us.amagi.tv/playlist.m3u8
 https://yahoo-plex.amagi.tv/hls/amagi_hls_data_yahoofina-yahoofinance-plex/CDN/playlist.m3u8
 #EXTINF:-1 tvg-id="YouDotGov.us@SD" tvg-name="YouDotGov" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="新闻财经",YouDotGov
 https://reflect-communitytv.cablecast.tv/live-3/live/stream-1/live.m3u8
-#EXTINF:-1 tvg-id="2x2.ru" tvg-name="2x2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/2x2_TV_Logo.svg/1920px-2x2_TV_Logo.svg.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="音乐综艺",2x2
-http://185.23.80.23:8080/2x2/index.m3u8
 #EXTINF:-1 tvg-id="2x2.ru@SD" tvg-name="2x2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/2x2_TV_Logo.svg/1920px-2x2_TV_Logo.svg.png" x-bitrate="6023kbps" x-resolution="1920x1080" group-title="音乐综艺",2x2
 https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?e=2068731801&s=tenr-yHXUv1wibfka78s2A&scheme=https
+#EXTINF:-1 tvg-id="2x2.ru" tvg-name="2x2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/2x2_TV_Logo.svg/1920px-2x2_TV_Logo.svg.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="音乐综艺",2x2
+http://185.23.80.23:8080/2x2/index.m3u8
 #EXTINF:-1 tvg-id="9XTashan.in" tvg-name="9X Tashan" tvg-logo="https://dtil.tmsimg.com/assets/s142504_ld_h15_aa.png?lock=720x540" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="音乐综艺",9X Tashan
 http://107.167.16.138/9xtashan/index.m3u8?token=test
 #EXTINF:-1 tvg-id="9XTashan.in@SD" tvg-name="9X Tashan" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/9x-tashan.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="音乐综艺",9X Tashan
@@ -1274,12 +1274,12 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-panorama-fm/ea22f3856a1b772f7
 https://jmp2.uk/plu-61c1db901346480007b7c345.m3u8
 #EXTINF:-1 tvg-id="PartyMix.ro@HD" tvg-name="Party Mix" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lCn4ThcMw7giX9jeLHURb1oqoNIYN3YlObhwLkrsSNfg=w226-c-h226-k-c0x00ffffff-no-l90-rj" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="音乐综艺",Party Mix
 https://hls02ns.antenaplay.ro/hls/party-mix-hd/index.m3u8
-#EXTINF:-1 tvg-id="PasionesLatinAmerica.us@HD" tvg-name="PasionesLatinAmerica" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="音乐综艺",PasionesLatinAmerica
-https://cdnbarinas.tvzamora.com/pasiones/index.m3u8
 #EXTINF:-1 tvg-id="PasionesLatinAmerica.us" tvg-name="Pasiones Latin America" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="音乐综艺",Pasiones Latin America
 http://190.93.224.42/PASIONES/index.m3u8
 #EXTINF:-1 tvg-id="PasionesLatinAmerica.us@SD" tvg-name="PasionesLatinAmerica" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="音乐综艺",PasionesLatinAmerica
 http://15.204.246.24:8080/PasionesHD/index.m3u8
+#EXTINF:-1 tvg-id="PasionesLatinAmerica.us@HD" tvg-name="PasionesLatinAmerica" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="音乐综艺",PasionesLatinAmerica
+https://cdnbarinas.tvzamora.com/pasiones/index.m3u8
 #EXTINF:-1 tvg-id="PleasantProgramming.us@HD" tvg-name="Pleasant Programming" tvg-logo="https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="音乐综艺",Pleasant Programming
 https://hls.botflix.tv/pleasant-programming/index.m3u8
 #EXTINF:-1 tvg-id="PlousTV.ve@SD" tvg-name="Plous TV" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="音乐综艺",Plous TV
@@ -1336,14 +1336,14 @@ https://fast-channels.sinclairstoryline.com/TBD/index.m3u8
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02104-imagicommcommun-kokibreaking-ono/playlist.m3u8
 #EXTINF:-1 tvg-id="Roar.us@WTVF" tvg-name="Roar WTVF" tvg-logo="https://iili.io/FxYNwOB.md.png" x-bitrate="5253kbps" x-resolution="1920x1080" group-title="音乐综艺",Roar WTVF
 https://amg01438-amg01438c25-vizio-us-10911.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="RussiaK.ru@HD" tvg-name="Russia-K" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Russia-Cultura.svg/960px-Russia-Cultura.svg.png" x-bitrate="6413kbps" x-resolution="1920x1080" group-title="音乐综艺",Russia-K
-https://stream.smotrim.ru/hls2/russia_k/playlist_5.m3u8
 #EXTINF:-1 tvg-id="RussiaK.ru" tvg-name="Russia-K" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Russia-Cultura.svg/960px-Russia-Cultura.svg.png" x-bitrate="18363kbps" x-resolution="1920x1080" group-title="音乐综艺",Russia-K
 https://live-gtrk.smotrim.ru/vgtrk/4/kultura-hd/index.m3u8
-#EXTINF:-1 tvg-id="RUTV.ru" tvg-name="RU.TV" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="音乐综艺",RU.TV
-http://185.121.1.163:8083/RuTV/index.m3u8
+#EXTINF:-1 tvg-id="RussiaK.ru@HD" tvg-name="Russia-K" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Russia-Cultura.svg/960px-Russia-Cultura.svg.png" x-bitrate="6413kbps" x-resolution="1920x1080" group-title="音乐综艺",Russia-K
+https://stream.smotrim.ru/hls2/russia_k/playlist_5.m3u8
 #EXTINF:-1 tvg-id="RUTV.ru@SD" tvg-name="RU.TV" x-bitrate="6800kbps" x-resolution="1920x1080" group-title="音乐综艺",RU.TV
 https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
+#EXTINF:-1 tvg-id="RUTV.ru" tvg-name="RU.TV" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="音乐综艺",RU.TV
+http://185.121.1.163:8083/RuTV/index.m3u8
 #EXTINF:-1 tvg-id="SaudiThaqafiyaTV.sa@SD" tvg-name="Saudi Thaqafiya TV" tvg-logo="https://shahid.mbc.net/mediaObject/55f69983-5b4b-47c7-9c25-06ed5ad860a4?height=auto&width=512&croppingPoint=&version=1&type=jpeg" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="音乐综艺",Saudi Thaqafiya TV
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thaqafeyyah/28c0d2a20dbf1dc049ce15d3973f494b/index.m3u8
 #EXTINF:-1 tvg-id="ScorchTV.tt@SD" tvg-name="Scorch TV" x-bitrate="6352kbps" x-resolution="1920x1080" group-title="音乐综艺",Scorch TV
@@ -1612,10 +1612,10 @@ https://soul-5mincrafteng-rakuten.amagi.tv/playlist.m3u8
 https://d1l7vcuh4hn9ei.cloudfront.net/8OutOf10Cats_GB.m3u8
 #EXTINF:-1 tvg-id="9XJhakaas.in@SD" tvg-name="9X Jhakaas" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/9x-jhakaas.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",9X Jhakaas
 https://wiselp.wiseplayout.com/9X_Jhakaas/master.m3u8
-#EXTINF:-1 tvg-id="9XM.in@SD" tvg-name="9XM" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_9XM/images/LOGO_HD/image.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",9XM
-https://wiselp.wiseplayout.com/9XM/master.m3u8
 #EXTINF:-1 tvg-id="9XM.in@SD" tvg-name="9XM" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/9xm.png" x-bitrate="5570kbps" x-resolution="1920x1080" group-title="国际频道",9XM
 https://cc-706183qeo55ez.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-706183qeo55ez/DIYC/PMSL/9X/9XMusic_IN/9XMusic_IN.m3u8
+#EXTINF:-1 tvg-id="9XM.in@SD" tvg-name="9XM" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_9XM/images/LOGO_HD/image.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",9XM
+https://wiselp.wiseplayout.com/9XM/master.m3u8
 #EXTINF:-1 tvg-id="Channel12.ru@SD" tvg-name="12 канал" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",12 канал
 https://12channel.bonus-tv.ru/cdn/12channel_blackout/playlist.m3u8
 #EXTINF:-1 tvg-id="Volgograd24.ru@SD" tvg-name="Волгоград 24" x-bitrate="6192kbps" x-resolution="1920x1080" group-title="国际频道",Волгоград 24
@@ -2008,10 +2008,10 @@ http://15.204.246.24:8080/CHVHD/index.m3u8
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3bd726a3-0d30-491d-b5e7-e1afb6e02112/manifest.m3u8
 #EXTINF:-1 tvg-id="Cinecanal.us@Panregional" tvg-name="Cinecanal" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cinecanal-1080p.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",Cinecanal
 http://201.240.104.137:8000/play/a07v/index.m3u8?hls
-#EXTINF:-1 tvg-id="Cinecanal.us@Panregional" tvg-name="Cinecanal" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png" x-bitrate="4560kbps" x-resolution="1920x1080" group-title="国际频道",Cinecanal
-https://cdnbarinas.tvzamora.com/cinecanal/index.m3u8
 #EXTINF:-1 tvg-id="Cinecanal.us@Panregional" tvg-name="Cinecanal" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",Cinecanal
 http://15.204.246.24:8080/CinecanalHD/index.m3u8
+#EXTINF:-1 tvg-id="Cinecanal.us@Panregional" tvg-name="Cinecanal" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png" x-bitrate="4560kbps" x-resolution="1920x1080" group-title="国际频道",Cinecanal
+https://cdnbarinas.tvzamora.com/cinecanal/index.m3u8
 #EXTINF:-1 tvg-id="Cinecanal.us@Pacific" tvg-name="CinecanalPacific" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",CinecanalPacific
 http://138.121.15.230:9002/CINECANAL/index.m3u8
 #EXTINF:-1 tvg-id="Cinecanal.us@Pacific" tvg-name="Cinecanal Pacific" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",Cinecanal Pacific
@@ -2206,10 +2206,10 @@ https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=16660
 #EXTINF:-1 tvg-name="Earth Touch" x-bitrate="5129kbps" x-resolution="1920x1080" group-title="国际频道",Earth Touch
 https://amg01823-earthtouch-amg01823c1-samsung-gb-862.playouts.now.amagi.tv/playlist/amg01823-earthtouch-earthtouch-samsunggb/playlist.m3u8
-#EXTINF:-1 tvg-id="EcuadorTV.ec@SD" tvg-name="Ecuador TV" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",Ecuador TV
-http://186.33.57.100:8000/play/a19h/index.m3u8
 #EXTINF:-1 tvg-id="EcuadorTV.ec" tvg-name="EcuadorTV" x-bitrate="8595kbps" x-resolution="1920x1080" group-title="国际频道",EcuadorTV
 https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8
+#EXTINF:-1 tvg-id="EcuadorTV.ec@SD" tvg-name="Ecuador TV" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",Ecuador TV
+http://186.33.57.100:8000/play/a19h/index.m3u8
 #EXTINF:-1 tvg-name="Edgy TV" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",Edgy TV
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/49f275ac-7129-4492-93c0-854b3c3138f0/manifest.m3u8
 #EXTINF:-1 tvg-name="Edgy Urban" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",Edgy Urban
@@ -2224,10 +2224,10 @@ http://138.121.15.230:9002/EL-GOURMET/index.m3u8
 http://190.61.101.11:7050/play/a09s/index.m3u8?hls
 #EXTINF:-1 tvg-id="ElGourmet.ar@Panregional" tvg-name="El Gourmet" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b2/El_Gourmet_logo.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",El Gourmet
 http://38.250.174.39:8199/play/a01e/index.m3u8
-#EXTINF:-1 tvg-id="ElGourmet.ar@Panregional" tvg-name="El Gourmet" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b2/El_Gourmet_logo.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",El Gourmet
-https://cdnbarinas.tvzamora.com/elgourmet/index.m3u8
 #EXTINF:-1 tvg-id="ElGourmet.ar@Panregional" tvg-name="ElGourmet" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b2/El_Gourmet_logo.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",ElGourmet
 http://15.204.246.24:8080/ElGourmetHD/index.m3u8
+#EXTINF:-1 tvg-id="ElGourmet.ar@Panregional" tvg-name="El Gourmet" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b2/El_Gourmet_logo.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",El Gourmet
+https://cdnbarinas.tvzamora.com/elgourmet/index.m3u8
 #EXTINF:-1 tvg-id="PlutoTVElReinoInfantil.us@SD" tvg-name="El Reino Infantil" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",El Reino Infantil
 https://jmp2.uk/plu-5f4d3d06fb60d8000781fce8.m3u8
 #EXTINF:-1 tvg-id="El Trece (1080p)" tvg-name="ElTrece" x-bitrate="5350kbps" x-resolution="1920x1080" group-title="国际频道",ElTrece
@@ -2410,10 +2410,10 @@ http://190.93.224.42/FX/index.m3u8
 http://168.196.127.137:6001/play/a05u/index.m3u8
 #EXTINF:-1 tvg-id="FXLatinAmerica.us@Panregional" tvg-name="FX Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",FX Latin America
 http://38.250.174.39:8199/play/a03j/index.m3u8
-#EXTINF:-1 tvg-id="FXLatinAmerica.us@Panregional" tvg-name="FX Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" x-bitrate="4580kbps" x-resolution="1920x1080" group-title="国际频道",FX Latin America
-https://cdnbarinas.tvzamora.com/fx/index.m3u8
 #EXTINF:-1 tvg-id="FXLatinAmerica.us" tvg-name="FXLatinAmerica" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",FXLatinAmerica
 http://15.204.246.24:8080/FXHD/index.m3u8
+#EXTINF:-1 tvg-id="FXLatinAmerica.us@Panregional" tvg-name="FX Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" x-bitrate="4580kbps" x-resolution="1920x1080" group-title="国际频道",FX Latin America
+https://cdnbarinas.tvzamora.com/fx/index.m3u8
 #EXTINF:-1 tvg-id="fx_tv" tvg-name="FX TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/fx-tv-b13cf07a73ace766a527.png" x-bitrate="1270kbps" x-resolution="768x432" group-title="国际频道",FX TV
 https://tvsen3.aynaott.com/jTqkTE8W/index.m3u8
 #EXTINF:-1 tvg-name="Galanes" x-bitrate="4909kbps" x-resolution="1920x1080" group-title="国际频道",Galanes
@@ -2450,12 +2450,12 @@ http://138.121.15.230:9002/GOLDEN/index.m3u8
 http://168.196.127.137:6001/play/a06y/index.m3u8
 #EXTINF:-1 tvg-id="Golden.mx@Panregional" tvg-name="Golden" x-bitrate="4695kbps" x-resolution="1920x1080" group-title="国际频道",Golden
 http://181.224.200.5:2277/play/a0do/index.m3u8
+#EXTINF:-1 tvg-id="GoldenEdge.mx" tvg-name="Golden Edge" x-bitrate="6160kbps" x-resolution="1920x1080" group-title="国际频道",Golden Edge
+http://138.121.15.230:9002/GOLDEN-EDGE/index.m3u8
 #EXTINF:-1 tvg-id="GoldenEdge.mx@Panregional" tvg-name="Golden Edge" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",Golden Edge
 http://168.196.127.137:6001/play/a09p/index.m3u8
 #EXTINF:-1 tvg-id="GoldenEdge.mx@Panregional" tvg-name="Golden Edge" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",Golden Edge
 http://181.224.200.5:2277/play/a0bd/index.m3u8
-#EXTINF:-1 tvg-id="GoldenEdge.mx" tvg-name="Golden Edge" x-bitrate="6160kbps" x-resolution="1920x1080" group-title="国际频道",Golden Edge
-http://138.121.15.230:9002/GOLDEN-EDGE/index.m3u8
 #EXTINF:-1 tvg-name="GolfPass" x-bitrate="5253kbps" x-resolution="1920x1080" group-title="国际频道",GolfPass
 https://d2icntm6fhxrry.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="GospelTruthTV.us@SD" tvg-name="Gospel Truth TV" x-bitrate="4862kbps" x-resolution="1920x1080" group-title="国际频道",Gospel Truth TV
@@ -2478,10 +2478,10 @@ https://gtc.ottlive.co.in/gtcnews/index.m3u8
 https://gtc.ottlive.co.in/gtcpunjabi/index.m3u8
 #EXTINF:-1 tvg-id="GTCPunjabi.in@SD" tvg-name="GTCPunjabi" tvg-logo="https://media.thegtcnetwork.com/uploads/gtc-pujabin-s.jpg" x-bitrate="5920kbps" x-resolution="1920x1080" group-title="国际频道",GTCPunjabi
 https://cdn.ottlive.co.in/gtcpunjabi/index.m3u8
-#EXTINF:-1 tvg-id="GTCPunjabi.in@SD" tvg-name="GTC Punjabi" tvg-logo="https://media.thegtcnetwork.com/uploads/gtc-pujabin-s.jpg" x-bitrate="5060kbps" x-resolution="1920x1080" group-title="国际频道",GTC Punjabi
-https://neotv.ottlive.co.in/gtcpunjabi/index.m3u8
 #EXTINF:-1 tvg-id="GTCPunjabi.in@SD" tvg-name="GTC Punjabi" tvg-logo="https://media.thegtcnetwork.com/uploads/gtc-pujabin-s.jpg" x-bitrate="5920kbps" x-resolution="1920x1080" group-title="国际频道",GTC Punjabi
 https://gtcpunjabi.akamaized.net/gtcpunjabi/index.m3u8
+#EXTINF:-1 tvg-id="GTCPunjabi.in@SD" tvg-name="GTC Punjabi" tvg-logo="https://media.thegtcnetwork.com/uploads/gtc-pujabin-s.jpg" x-bitrate="5060kbps" x-resolution="1920x1080" group-title="国际频道",GTC Punjabi
+https://neotv.ottlive.co.in/gtcpunjabi/index.m3u8
 #EXTINF:-1 tvg-id="GuadalupeMedia.bz@SD" tvg-name="Guadalupe Media" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",Guadalupe Media
 https://guadalupemedia.com/nextgen/GUADALUPE_MEDIA/index.m3u8
 #EXTINF:-1 tvg-id="GustoTV.ca@SD" tvg-name="Gusto" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Gusto_TV.png" x-bitrate="6046kbps" x-resolution="1920x1080" group-title="国际频道",Gusto
@@ -2762,14 +2762,14 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d4724
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8
 #EXTINF:-1 tvg-name="MeatEater" x-bitrate="4909kbps" x-resolution="1920x1080" group-title="国际频道",MeatEater
 https://d7hbn1ntae5ib.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-id="Media9.in@SD" tvg-name="Media9" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Media9.png" x-bitrate="4540kbps" x-resolution="1920x1080" group-title="国际频道",Media9
-https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3a24ad7f-632f-47f2-acdd-6409bd2e9ec2/playlist.m3u8
 #EXTINF:-1 tvg-id="Media9 (1080p)" tvg-name="Media9" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Media9.png" x-bitrate="5472kbps" x-resolution="1920x1080" group-title="国际频道",Media9
 https://media9news.akamaized.net/media9/hls/media9tv.m3u8
-#EXTINF:-1 tvg-id="Mega.cl@SD" tvg-name="Mega" x-bitrate="4500kbps" x-resolution="1280x720" group-title="国际频道",Mega
-https://pantera1-100gb-cl-movistar.dps.live/mega/mega.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Media9.in@SD" tvg-name="Media9" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Media9.png" x-bitrate="4540kbps" x-resolution="1920x1080" group-title="国际频道",Media9
+https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3a24ad7f-632f-47f2-acdd-6409bd2e9ec2/playlist.m3u8
 #EXTINF:-1 tvg-id="Mega.cl" tvg-name="Mega" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",Mega
 http://186.33.57.100:8000/play/a1h4/index.m3u8
+#EXTINF:-1 tvg-id="Mega.cl@SD" tvg-name="Mega" x-bitrate="4500kbps" x-resolution="1280x720" group-title="国际频道",Mega
+https://pantera1-100gb-cl-movistar.dps.live/mega/mega.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Mega2.cl" tvg-name="Mega2" x-bitrate="8200kbps" x-resolution="1920x1080" group-title="国际频道",Mega2
 http://15.204.196.147:22880/MEGA2-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
 #EXTINF:-1 tvg-id="Mega2.cl@SD" tvg-name="Mega 2" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",Mega 2
@@ -2850,12 +2850,12 @@ http://181.78.12.119:16123/play/ch30
 http://15.204.246.24:8080/NatGeoHD/index.m3u8
 #EXTINF:-1 tvg-id="NatureTime.ca@AU" tvg-name="NatureTime" tvg-logo="https://naturetimetv.com/wp-content/uploads/2023/05/NatureTime_white_Primary.png" x-bitrate="6046kbps" x-resolution="1920x1080" group-title="国际频道",NatureTime
 https://amg00090-blueantllc-lovenatureau-samsungnz-r3iaz.amagi.tv/playlist/amg00090-blueantllc-lovenatureau-samsungnz/playlist.m3u8
+#EXTINF:-1 tvg-id="NatureTime.ca" tvg-name="NatureTime" tvg-logo="https://naturetimetv.com/wp-content/uploads/2023/05/NatureTime_white_Primary.png" x-bitrate="5252kbps" x-resolution="1920x1080" group-title="国际频道",NatureTime
+https://amg00090-amgnaturetimeemea-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="NatureTime.ca@SD" tvg-name="NatureTime" tvg-logo="https://naturetimetv.com/wp-content/uploads/2023/05/NatureTime_white_Primary.png" x-bitrate="4716kbps" x-resolution="1920x1080" group-title="国际频道",NatureTime
 https://amg00090-blueantmedia-naturetime-samsungse-axgcn.amagi.tv/playlist/amg00090-blueantmedia-naturetime-samsungse/playlist.m3u8
 #EXTINF:-1 tvg-id="custom.love-natural-xfim4" tvg-name="NatureTime" tvg-logo="https://naturetimetv.com/wp-content/uploads/2023/05/NatureTime_white_Primary.png" x-bitrate="4716kbps" x-resolution="1920x1080" group-title="国际频道",NatureTime
 https://bamusa-naturetime-emea-eng-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="NatureTime.ca" tvg-name="NatureTime" tvg-logo="https://naturetimetv.com/wp-content/uploads/2023/05/NatureTime_white_Primary.png" x-bitrate="5252kbps" x-resolution="1920x1080" group-title="国际频道",NatureTime
-https://amg00090-amgnaturetimeemea-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="NDTV.in@SD" tvg-name="NDTV" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Ndtv-logo-new.svg/1280px-Ndtv-logo-new.svg.png" x-bitrate="5882kbps" x-resolution="1920x1080" group-title="国际频道",NDTV
 https://web-ndtv24x7-us.akamaized.net/hls/live/2109282/ndtv24x7us/master.m3u8
 #EXTINF:-1 tvg-id="NDTV.in@SD" tvg-name="NDTV" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Ndtv-logo-new.svg/1280px-Ndtv-logo-new.svg.png" x-bitrate="5882kbps" x-resolution="1920x1080" group-title="国际频道",NDTV
@@ -3026,10 +3026,10 @@ https://amg01753-narrativeentert-popkids-lggb-xyy5k.amagi.tv/ts-eu-w1-n2/playlis
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01753-narrativeentert-popkids-lggb/playlist.m3u8
 #EXTINF:-1 tvg-id="Pop.uk@SD" tvg-name="Pop" x-bitrate="5903kbps" x-resolution="1920x1080" group-title="国际频道",Pop
 https://narrative-popkids-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="Pop.uk@SD" tvg-name="Pop" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",Pop
-https://rakutenaa-narrative-popkids-rakuten-uwrx0.amagi.tv/ts-eu-w1-n2/playlist/rakutenAA-narrative-popkids-rakuten/cb553d1e726c648b9dd43e6fd4ef41a8dd2406fc087a8d6933fb4b926bc10f41f8eda29ab30fb02b04940fa73f4e380d4d1a9a4ace0362d7b66aa9512a7d127f8adaf471d89c1617b2c11f5d7fe021414efc0e14d025522288a93c019738b3761d5cb95c3a1862cff90bfc7000c7800bda62218ba4dd7c387c0c5e820c5feda643a6fde90e43d038a4e21e1bc72560ddbc139d9773efd59202cd16e92aac50bfa1cabad21aadbcb032fd14dd370656367897944694cc53a4dfe80353f472204f1251f4a69da43f56e146474fc7fac5a9179979aa99378e646de16ae84e8023b578be1ba2e043a9a3bce04b454be2ae1f3575a4e1f9d9f9617ee437fda0a489212d9fbb4d2814cb20dc202a6e94adca40d2931095ec51efde68192bff9c448996b7979dd4e728892e90879ee03c465d5c16169062a19563cf2cd36c97c2122f5b5845aa9f27a0ecbb5b3e3836ecef5fd00024bdde9d8adc0b04d3651a489a06b33f54359b6436078f5cf89e2f53992a0b9c302fc450308945f4ac5e93cdbfb45663e584bf28906eeba635d6f314a06e396616aae2292d20261ec7eb64574513aa44e0c0f5f3631f09e885a594a6016f5661420a56d9888f719f9dff390d1fc521600a30431390078e39885904022b994b9ef85e25d44b7928b7f272595c35959ae58584d39a14ec25afa592382b286667b8250c256becbb8c52f84a22141d5b891d6145b21f000a80e7c8e18abf69cf915ba937700666c9f1034e1b2001097acac13a8f06b3ca48efca9a0498bdd4431ff856d300148defd869eee482c270029fae521515feb940e25603e225fd08d2ae1aaab15115232e545efd8d5bf14bbcd18ef8229e5ecb25672ab220ebc6a6d9b86752f4ae4b232336570271567a297ecbb0a4670f76a2ae26ed48f2ee5bbd541a243a4584c26a2887ec64239f3a7074a0aedfb4aecb1715cd61e67ccc7371c03d6907c0ee69b0f9d883fb837c6b10d5b7b249a99e9f88c8c2c25418610861c2930f0f0db24bf18814deb80e79fdb69ffcca6be51c8852ad8da527f033b2912e6cc4e09cfae848105a4a45c3c2f8f407deb21e370619b1f74f3bad84dda775fcebb23e2bfa5ac186264c8c1b507ec78dfc25e90a99c7180bc6a64a50e45513e0d6a7213fe905f301157cd3faa04d2dc8e22eb26cbadbce2e6dad293fc5667f408d5db4ae926a7cd3a4305552d93c218772b0e2886d75618b975f14125c1f340ed64b7d0dc51f498433bbc5c0924c01ab28a83e1eef608ae37e86912dccd2e5d08fc711448ed52e34d33ec6009a02c9fcaedd198572488b49b23b40a9f6fddde9fbe596e6f63f7839b766be2be957b8e78ab0540f2b5bff2e1a6b0bd53cc42a3f72b5e174c1866c49a7f8d626e2237564233511ec30b5bd12696402a8c75cbcfc4b43404d12c9e22f86329d642aa27656ba1368333e367360a5b6ec3aff08fd5690c65e29c0a4bc8307c68d1effbfa7d79b680fe373076f79bc96aeb0f16014fbb5a8b01449a2ca44b232541c0aa3fb837632e3e40502d987ac55989d42a639172b4ef3ad8f13ec5ea313cb7e7efb1af2de6c4c97c976583a812ca9df7c459949ff0a01e56684406dd91d6753563d867ac7580b602df17283f8fc1a4e748501c96a683cbbe3fe8da83f57220d440f54051271ce412dc5192c4bea132f9b368dc28fec6585ee428d299dfdb38d1521d8c5f0c5922e892fe19290d28ce7b0ae685d481cc8b3c606a42905c4fd69b10cf3fe3406ec17a28b7387405e60c7060763cb9661176182a37d8deb4fb16b8b1ebafa88e1cd6fc8dbb5022bbe5407f552c22990723e574fcd60ad882b27e3aee91ba46d4ef0e5a9bbc4fe41e5f3c126db4da0c79ab0a805aad763294685386e1b742329ec749c3f0e907ef142f95da37d23fb268f455e31e5a99e61f1e35b38447e03d75a92772652d22229293040d7c538a6de867c4771221a55e6da1bd1114dbb225451968722e9d6f7619553d59eb5f650295a7b34fd71385575d06b6f5d16bca7f5c7033bc63aca1e0ab39093e9790a218b9b58bb910461c1f1c626f73dd57de405a670124f089d5d571cbd176d3e631d7e739c4b27ef8ca396a52e2c6364b0cb38015abbf0a149bf386d7a45138130513026/17/1920x1080_5903040/index.m3u8
 #EXTINF:-1 tvg-id="Pop.uk" tvg-name="Pop" x-bitrate="5903kbps" x-resolution="1920x1080" group-title="国际频道",Pop
 https://amg01753-narrativeentert-popkids-samsunguk-yjjil.amagi.tv/playlist/amg01753-narrativeentert-popkids-samsunguk/playlist.m3u8
+#EXTINF:-1 tvg-id="Pop.uk@SD" tvg-name="Pop" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",Pop
+https://rakutenaa-narrative-popkids-rakuten-uwrx0.amagi.tv/ts-eu-w1-n2/playlist/rakutenAA-narrative-popkids-rakuten/cb553d1e726c648b9dd43e6fd4ef41a8dd2406fc087a8d6933fb4b926bc10f41f8eda29ab30fb02b04940fa73f4e380d4d1a9a4ace0362d7b66aa9512a7d127f8adaf471d89c1617b2c11f5d7fe021414efc0e14d025522288a93c019738b3761d5cb95c3a1862cff90bfc7000c7800bda62218ba4dd7c387c0c5e820c5feda643a6fde90e43d038a4e21e1bc72560ddbc139d9773efd59202cd16e92aac50bfa1cabad21aadbcb032fd14dd370656367897944694cc53a4dfe80353f472204f1251f4a69da43f56e146474fc7fac5a9179979aa99378e646de16ae84e8023b578be1ba2e043a9a3bce04b454be2ae1f3575a4e1f9d9f9617ee437fda0a489212d9fbb4d2814cb20dc202a6e94adca40d2931095ec51efde68192bff9c448996b7979dd4e728892e90879ee03c465d5c16169062a19563cf2cd36c97c2122f5b5845aa9f27a0ecbb5b3e3836ecef5fd00024bdde9d8adc0b04d3651a489a06b33f54359b6436078f5cf89e2f53992a0b9c302fc450308945f4ac5e93cdbfb45663e584bf28906eeba635d6f314a06e396616aae2292d20261ec7eb64574513aa44e0c0f5f3631f09e885a594a6016f5661420a56d9888f719f9dff390d1fc521600a30431390078e39885904022b994b9ef85e25d44b7928b7f272595c35959ae58584d39a14ec25afa592382b286667b8250c256becbb8c52f84a22141d5b891d6145b21f000a80e7c8e18abf69cf915ba937700666c9f1034e1b2001097acac13a8f06b3ca48efca9a0498bdd4431ff856d300148defd869eee482c270029fae521515feb940e25603e225fd08d2ae1aaab15115232e545efd8d5bf14bbcd18ef8229e5ecb25672ab220ebc6a6d9b86752f4ae4b232336570271567a297ecbb0a4670f76a2ae26ed48f2ee5bbd541a243a4584c26a2887ec64239f3a7074a0aedfb4aecb1715cd61e67ccc7371c03d6907c0ee69b0f9d883fb837c6b10d5b7b249a99e9f88c8c2c25418610861c2930f0f0db24bf18814deb80e79fdb69ffcca6be51c8852ad8da527f033b2912e6cc4e09cfae848105a4a45c3c2f8f407deb21e370619b1f74f3bad84dda775fcebb23e2bfa5ac186264c8c1b507ec78dfc25e90a99c7180bc6a64a50e45513e0d6a7213fe905f301157cd3faa04d2dc8e22eb26cbadbce2e6dad293fc5667f408d5db4ae926a7cd3a4305552d93c218772b0e2886d75618b975f14125c1f340ed64b7d0dc51f498433bbc5c0924c01ab28a83e1eef608ae37e86912dccd2e5d08fc711448ed52e34d33ec6009a02c9fcaedd198572488b49b23b40a9f6fddde9fbe596e6f63f7839b766be2be957b8e78ab0540f2b5bff2e1a6b0bd53cc42a3f72b5e174c1866c49a7f8d626e2237564233511ec30b5bd12696402a8c75cbcfc4b43404d12c9e22f86329d642aa27656ba1368333e367360a5b6ec3aff08fd5690c65e29c0a4bc8307c68d1effbfa7d79b680fe373076f79bc96aeb0f16014fbb5a8b01449a2ca44b232541c0aa3fb837632e3e40502d987ac55989d42a639172b4ef3ad8f13ec5ea313cb7e7efb1af2de6c4c97c976583a812ca9df7c459949ff0a01e56684406dd91d6753563d867ac7580b602df17283f8fc1a4e748501c96a683cbbe3fe8da83f57220d440f54051271ce412dc5192c4bea132f9b368dc28fec6585ee428d299dfdb38d1521d8c5f0c5922e892fe19290d28ce7b0ae685d481cc8b3c606a42905c4fd69b10cf3fe3406ec17a28b7387405e60c7060763cb9661176182a37d8deb4fb16b8b1ebafa88e1cd6fc8dbb5022bbe5407f552c22990723e574fcd60ad882b27e3aee91ba46d4ef0e5a9bbc4fe41e5f3c126db4da0c79ab0a805aad763294685386e1b742329ec749c3f0e907ef142f95da37d23fb268f455e31e5a99e61f1e35b38447e03d75a92772652d22229293040d7c538a6de867c4771221a55e6da1bd1114dbb225451968722e9d6f7619553d59eb5f650295a7b34fd71385575d06b6f5d16bca7f5c7033bc63aca1e0ab39093e9790a218b9b58bb910461c1f1c626f73dd57de405a670124f089d5d571cbd176d3e631d7e739c4b27ef8ca396a52e2c6364b0cb38015abbf0a149bf386d7a45138130513026/17/1920x1080_5903040/index.m3u8
 #EXTINF:-1 tvg-id="PowerNationTV.us@SD" tvg-name="PowerNation" x-bitrate="8048kbps" x-resolution="1920x1080" group-title="国际频道",PowerNation
 https://amg01258-raycomsports-powernationnz-samsungnz-q92ks.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="PowerNationTV.us" tvg-name="PowerNation TV" x-bitrate="8048kbps" x-resolution="1920x1080" group-title="国际频道",PowerNation TV
@@ -3148,10 +3148,10 @@ https://5e85d90130e77.streamlock.net/6006/6006/playlist.m3u8
 https://amg00654-itv-amg00654c24-samsung-gb-8890.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="RojaTV.in" tvg-name="Roja TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/roja-tv.png" x-bitrate="7250kbps" x-resolution="1920x1080" group-title="国际频道",Roja TV
 https://live.rojatv.cloud/rojatv/rojatv/index.m3u8
-#EXTINF:-1 tvg-id="Rozana Spokesman (1080p)" tvg-name="RozanaSpokesman" tvg-logo="https://www.rozanaspokesman.in/images/logospokesman.png" x-bitrate="6040kbps" x-resolution="1920x1080" group-title="国际频道",RozanaSpokesman
-https://live1.ottlive.co.in/spokesman/spokesman/index.m3u8
 #EXTINF:-1 tvg-id="RozanaSpokesman.in@SD" tvg-name="Rozana Spokesman" tvg-logo="https://www.rozanaspokesman.in/images/logospokesman.png" x-bitrate="6630kbps" x-resolution="1920x1080" group-title="国际频道",Rozana Spokesman
 https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3db47599-d666-4cfd-93a1-f424aa0f444f/index.m3u8
+#EXTINF:-1 tvg-id="Rozana Spokesman (1080p)" tvg-name="RozanaSpokesman" tvg-logo="https://www.rozanaspokesman.in/images/logospokesman.png" x-bitrate="6040kbps" x-resolution="1920x1080" group-title="国际频道",RozanaSpokesman
+https://live1.ottlive.co.in/spokesman/spokesman/index.m3u8
 #EXTINF:-1 tvg-id="RozanaSpokesman.in" tvg-name="Rozana Spokesman" tvg-logo="https://www.rozanaspokesman.in/images/logospokesman.png" x-bitrate="6390kbps" x-resolution="1920x1080" group-title="国际频道",Rozana Spokesman
 https://stream.ottlive.co.in/spokesman/index.m3u8
 #EXTINF:-1 tvg-id="RozanaSpokesman.in@SD" tvg-name="Rozana Spokesman" tvg-logo="https://www.rozanaspokesman.in/images/logospokesman.png" x-bitrate="6390kbps" x-resolution="1920x1080" group-title="国际频道",Rozana Spokesman
@@ -3242,10 +3242,10 @@ https://ktismaservers.in:3902/live/salvationtvlive.m3u8
 https://galaxyott.live/hls/sanaplus.m3u8
 #EXTINF:-1 tvg-id="SanaPlus.in@SD" tvg-name="SanaPlus" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sana-plus.png" x-bitrate="6140kbps" x-resolution="1920x1080" group-title="国际频道",SanaPlus
 https://mumbai-edge.smartplaytv.in/SanaPlusHD/index.m3u8
-#EXTINF:-1 tvg-id="Sanjha TV (1080p)" tvg-name="SanjhaTV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/fb64ab576dd7ed93942eaf11c3282afc.jpg" x-bitrate="4860kbps" x-resolution="1920x1080" group-title="国际频道",SanjhaTV
-https://livestream.unlimitedcdn.com/sanjhatv/index.m3u8
 #EXTINF:-1 tvg-id="SanjhaTV.in@SD" tvg-name="Sanjha TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/fb64ab576dd7ed93942eaf11c3282afc.jpg" x-bitrate="6190kbps" x-resolution="1920x1080" group-title="国际频道",Sanjha TV
 https://sanjhatv.kableone.com/sanjhatv/master.m3u8
+#EXTINF:-1 tvg-id="Sanjha TV (1080p)" tvg-name="SanjhaTV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/fb64ab576dd7ed93942eaf11c3282afc.jpg" x-bitrate="4860kbps" x-resolution="1920x1080" group-title="国际频道",SanjhaTV
+https://livestream.unlimitedcdn.com/sanjhatv/index.m3u8
 #EXTINF:-1 tvg-id="SankhyaTV.tt@SD" tvg-name="Sankhya TV" tvg-logo="https://i.ibb.co/Dgv6PvM/STV-NEW-LOGO-WITH-WHITE-SHADOW.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="国际频道",Sankhya TV
 https://5c59fd5680a05.streamlock.net/live/_definst_/ngrp:SANKHYATV.stream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="SansadTV1.in@HD" tvg-name="Sansad TV 1" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Sansad-TV-New-B-transparenti.png" x-bitrate="6338kbps" x-resolution="1920x1080" group-title="国际频道",Sansad TV 1
@@ -3362,14 +3362,14 @@ http://138.121.15.230:9002/STUDIO-UNIVERSAL/index.m3u8
 http://187.102.210.46/universo/index.m3u8
 #EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us@Panregional" tvg-name="Studio Universal Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",Studio Universal Latin America
 http://190.93.224.42/STUDIO-UNIVERSAL/index.m3u8
-#EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us@Panregional" tvg-name="Studio Universal Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png" x-bitrate="4540kbps" x-resolution="1920x1080" group-title="国际频道",Studio Universal Latin America
-https://cdnbarinas.tvzamora.com/studiouniversal/index.m3u8
 #EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us" tvg-name="StudioUniversalLatinAmerica" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",StudioUniversalLatinAmerica
 http://15.204.246.24:8080/StudioUniversalHD/index.m3u8
-#EXTINF:-1 tvg-id="SubinTV.in@SD" tvg-name="SubinTV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/subintvtamil.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",SubinTV
-https://stream.galaxyott.live/live/subintv/index.m3u8
+#EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us@Panregional" tvg-name="Studio Universal Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png" x-bitrate="4540kbps" x-resolution="1920x1080" group-title="国际频道",Studio Universal Latin America
+https://cdnbarinas.tvzamora.com/studiouniversal/index.m3u8
 #EXTINF:-1 tvg-id="SubinTV.in@SD" tvg-name="Subin TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/SUBIN-logo_2000_X_1125_Transpharent.png" x-bitrate="6910kbps" x-resolution="1920x1080" group-title="国际频道",Subin TV
 https://stream.ottlive.co.in/subintvtamil/index.m3u8
+#EXTINF:-1 tvg-id="SubinTV.in@SD" tvg-name="SubinTV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/subintvtamil.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",SubinTV
+https://stream.galaxyott.live/live/subintv/index.m3u8
 #EXTINF:-1 tvg-id="SUMtvLatino.us@SD" tvg-name="SUMtvLatino" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",SUMtvLatino
 https://bozztv.com/uni10rtmp/ssstv2-cdn/smil:ssstv2web.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="SUMtvLatino.us" tvg-name="SUMtv Latino" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",SUMtv Latino
@@ -3384,12 +3384,12 @@ https://player.mslivestream.net/telugu/5d076e5c3d34cb8bb08e54a4bb7e223e.sdp/play
 https://mumbai-edge.smartplaytv.in/SVBC/index.m3u8
 #EXTINF:-1 tvg-id="SyriaTV.sy@SD" tvg-name="Syria TV" tvg-logo="https://live.zbds.top/logo/叙利亚SyriaTV.png" x-bitrate="15375kbps" x-resolution="1920x1080" group-title="国际频道",Syria TV
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=6017
+#EXTINF:-1 tvg-id="SyriaTV.sy@SD" tvg-name="Syria TV" tvg-logo="https://live.zbds.top/logo/叙利亚SyriaTV.png" x-bitrate="15375kbps" x-resolution="1920x1080" group-title="国际频道",Syria TV
+https://qmcconnect.qa/api/StreamServices/arabictvsyria1/master.m3u8
 #EXTINF:-1 tvg-id="SyriaTV.sy@SD" tvg-name="Syria TV" tvg-logo="https://live.zbds.top/logo/叙利亚SyriaTV.png" x-bitrate="4968kbps" x-resolution="1920x1080" group-title="国际频道",Syria TV
 https://svs.itworkscdn.net/syriatvlive/syriatv.smil/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="SyriaTV.sy" tvg-name="SyriaTV" tvg-logo="https://live.zbds.top/logo/叙利亚SyriaTV.png" x-bitrate="4976kbps" x-resolution="1920x1080" group-title="国际频道",SyriaTV
 https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8
-#EXTINF:-1 tvg-id="SyriaTV.sy@SD" tvg-name="Syria TV" tvg-logo="https://live.zbds.top/logo/叙利亚SyriaTV.png" x-bitrate="15375kbps" x-resolution="1920x1080" group-title="国际频道",Syria TV
-https://qmcconnect.qa/api/StreamServices/arabictvsyria1/master.m3u8
 #EXTINF:-1 tvg-id="TabbarHits.in" tvg-name="Tabbar Hits" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tabbar-hits.png" x-bitrate="13580kbps" x-resolution="1920x1080" group-title="国际频道",Tabbar Hits
 https://server.thelegitpro.in/tabbarhits/tabbarhits/index.m3u8
 #EXTINF:-1 tvg-id="TabbarHits.in@SD" tvg-name="TabbarHits" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TABBAR_HITS/images/LOGO_HD/image.png" x-bitrate="6700kbps" x-resolution="1920x1080" group-title="国际频道",TabbarHits
@@ -3436,18 +3436,18 @@ https://copacotf.desdeparaguay.net/telefuturo/telefuturo_py_alta/playlist.m3u8
 http://190.93.224.42/TELEMUNDO/index.m3u8
 #EXTINF:-1 tvg-id="TelemundoInternacional.us@South" tvg-name="Telemundo Internacional" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",Telemundo Internacional
 http://168.196.127.137:6001/play/a05t/index.m3u8
-#EXTINF:-1 tvg-id="TelemundoInternacional.us" tvg-name="Telemundo Internacional" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",Telemundo Internacional
-https://cdnbarinas.tvzamora.com/telemundo/index.m3u8
 #EXTINF:-1 tvg-id="TelemundoInternacional.us@South" tvg-name="TelemundoInternacional" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",TelemundoInternacional
 http://138.121.15.230:9002/TELEMUNDO/index.m3u8
+#EXTINF:-1 tvg-id="TelemundoInternacional.us" tvg-name="Telemundo Internacional" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",Telemundo Internacional
+https://cdnbarinas.tvzamora.com/telemundo/index.m3u8
 #EXTINF:-1 tvg-id="Telepace4.it@SD" tvg-name="Telepace 4" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",Telepace 4
 https://j78dpr7nyq5r-hls-live.mariatvcdn.it/teleradiopace4/13d74f2cfe921bfbc262697203d47d8f.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="TelevisionTarapoto.pe" tvg-name="TelevisionTarapoto" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",TelevisionTarapoto
 http://45.5.57.58:8000/play/a038/index.m3u8
-#EXTINF:-1 tvg-id="TeluguOne.in@HD" tvg-name="TeluguOne" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/teluguone.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",TeluguOne
-https://teluguone-yupptv.vgcdn.net/v1/019be9e3f04d1ea55784338b5c3e89/019be9e4474415fc60e93459e1e808/teluguone_2500k.m3u8
 #EXTINF:-1 tvg-id="TeluguOne.in@HD" tvg-name="Telugu One" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN400058AF_20260311T004509SQUARE.png" x-bitrate="5965kbps" x-resolution="1920x1080" group-title="国际频道",Telugu One
 https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4eda1f4a-c0ee-4273-adfe-17afc51977fc/playlist.m3u8
+#EXTINF:-1 tvg-id="TeluguOne.in@HD" tvg-name="TeluguOne" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/teluguone.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",TeluguOne
+https://teluguone-yupptv.vgcdn.net/v1/019be9e3f04d1ea55784338b5c3e89/019be9e4474415fc60e93459e1e808/teluguone_2500k.m3u8
 #EXTINF:-1 tvg-id="custom.tencricket" tvg-name="Ten Cricket" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ten-cricket.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",Ten Cricket
 https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8
 #EXTINF:-1 tvg-id="TensionsTV.intl" tvg-name="Tensions TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tensions-tv-01b59f0a6efe8b0d2522.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",Tensions TV
@@ -3595,9 +3595,9 @@ http://190.93.224.42/TV-PERU/index.m3u8
 #EXTINF:-1 tvg-id="TVPeru.pe@SD" tvg-name="TV Peru" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",TV Peru
 http://38.250.174.39:8199/play/a03n/index.m3u8
 #EXTINF:-1 tvg-id="TVRI.id@HD" tvg-name="TVRI" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",TVRI
-https://ott-balancer.tvri.go.id/live/eds/Nasional/hls/Nasional.m3u8
-#EXTINF:-1 tvg-id="TVRI.id@HD" tvg-name="TVRI" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",TVRI
 http://202.150.172.59/TVRI/index.m3u8
+#EXTINF:-1 tvg-id="TVRI.id@HD" tvg-name="TVRI" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",TVRI
+https://ott-balancer.tvri.go.id/live/eds/Nasional/hls/Nasional.m3u8
 #EXTINF:-1 tvg-id="TVRMoldova.md@HD" tvg-name="TVR Moldova" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",TVR Moldova
 https://tvr-moldova.lg.mncdn.com/tvrmoldova/smil:tvrmoldova.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="UnchainedTV.intl" tvg-name="Unchained TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/unchained-tv-f197e989303df8595618.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",Unchained TV
@@ -3606,10 +3606,10 @@ https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e6
 http://138.121.15.230:9002/UNIVERSAL-CHANNEL/index.m3u8
 #EXTINF:-1 tvg-id="UniversalTVLatinAmerica.us@Panregional" tvg-name="Universal TV Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/960px-Universal_TV_logo.svg.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",Universal TV Latin America
 http://38.250.174.39:8199/play/a01f/index.m3u8
-#EXTINF:-1 tvg-id="UniversalTVLatinAmerica.us@Panregional" tvg-name="Universal TV Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/960px-Universal_TV_logo.svg.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",Universal TV Latin America
-https://cdnbarinas.tvzamora.com/universalchannel/index.m3u8
 #EXTINF:-1 tvg-id="UniversalTVLatinAmerica.us" tvg-name="UniversalTVLatinAmerica" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/960px-Universal_TV_logo.svg.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",UniversalTVLatinAmerica
 http://15.204.246.24:8080/UniversalHD/index.m3u8
+#EXTINF:-1 tvg-id="UniversalTVLatinAmerica.us@Panregional" tvg-name="Universal TV Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/960px-Universal_TV_logo.svg.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",Universal TV Latin America
+https://cdnbarinas.tvzamora.com/universalchannel/index.m3u8
 #EXTINF:-1 tvg-id="UnivisionLatinAmerica.mx@Panregional" tvg-name="UnivisionLatinAmerica" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png" x-bitrate="6120kbps" x-resolution="1920x1080" group-title="国际频道",UnivisionLatinAmerica
 http://138.121.15.230:9002/UNIVISION/index.m3u8
 #EXTINF:-1 tvg-id="UnivisionLatinAmerica.mx" tvg-name="Univision Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",Univision Latin America
@@ -3656,10 +3656,10 @@ https://amg00056-amg00056c14-rakuten-fr-3244.playouts.now.amagi.tv/playlist/amg0
 https://amg00056-amg00056c15-rakuten-it-3241.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="VICETV.us@SD" tvg-name="VICE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Vice_TV_logo.svg/960px-Vice_TV_logo.svg.png" x-bitrate="7619kbps" x-resolution="1920x1080" group-title="国际频道",VICE
 https://d1ocru52bkg5e9.cloudfront.net/VICE.m3u8
-#EXTINF:-1 tvg-id="VICETV.us@SD" tvg-name="VICE TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Vice_TV_logo.svg/960px-Vice_TV_logo.svg.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",VICE TV
-http://23.237.104.106:8080/USA_VICETV/index.m3u8
 #EXTINF:-1 tvg-id="VICETV.us@SD" tvg-name="Vice TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Vice_TV_logo.svg/960px-Vice_TV_logo.svg.png" x-bitrate="7619kbps" x-resolution="1920x1080" group-title="国际频道",Vice TV
 https://vicetv-vicefast1-firetv.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="VICETV.us@SD" tvg-name="VICE TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Vice_TV_logo.svg/960px-Vice_TV_logo.svg.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",VICE TV
+http://23.237.104.106:8080/USA_VICETV/index.m3u8
 #EXTINF:-1 tvg-name="Video Game Heroes" x-bitrate="6046kbps" x-resolution="1920x1080" group-title="国际频道",Video Game Heroes
 https://amg01076-amg01076c16-samsung-gb-4793.playouts.now.amagi.tv/playlist/amg01076-lightning-kcvideogameseng-samsunggb/playlist.m3u8
 #EXTINF:-1 tvg-id="ViiMEDIA.in@SD" tvg-name="Vii MEDIA" tvg-logo="https://yt3.googleusercontent.com/UYTVPDOHTs9b-v1h2pAUHC_e8I_QRTUITTutft_5hOGC2YLL2-jtgD0xaSWZGOfWjmXKjL3AexE=s1200" x-bitrate="4500kbps" x-resolution="1280x720" group-title="国际频道",Vii MEDIA
@@ -3774,12 +3774,12 @@ https://lotus.stingray.com/manifest/zenlife-zen001-montreal/samsungtvplus/master
 http://181.78.79.131:8000/play/a0sg
 #EXTINF:-1 tvg-id="ZooMoo.sg@SD" tvg-name="ZooMoo" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zoo-moo-b735c650d58c9dd89dce.png" x-bitrate="5931kbps" x-resolution="1920x1080" group-title="国际频道",ZooMoo
 https://d1bpufuvfayfg8.cloudfront.net/ZooMoo.m3u8
+#EXTINF:-1 tvg-id="ZooMoo.sg" tvg-name="ZooMoo" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zoo-moo-b735c650d58c9dd89dce.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",ZooMoo
+http://168.196.127.137:6001/play/a03k/index.m3u8
 #EXTINF:-1 tvg-id="ZooMoo.sg@SD" tvg-name="ZooMoo" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zoo-moo-b735c650d58c9dd89dce.png" x-bitrate="4716kbps" x-resolution="1920x1080" group-title="国际频道",ZooMoo
 https://zoomoo-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ZooMoo.sg" tvg-name="Zoo Moo" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zoo-moo-b735c650d58c9dd89dce.png" x-bitrate="4716kbps" x-resolution="1920x1080" group-title="国际频道",Zoo Moo
 https://amg01553-blueantmediaasi-zoomoonz-samsungnz-rdufn.amagi.tv/playlist/amg01553-blueantmediaasi-zoomoonz-samsungnz/playlist.m3u8
-#EXTINF:-1 tvg-id="ZooMoo.sg" tvg-name="ZooMoo" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zoo-moo-b735c650d58c9dd89dce.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",ZooMoo
-http://168.196.127.137:6001/play/a03k/index.m3u8
 #EXTINF:-1 tvg-id="CineFriki.es@SD" tvg-name="Zylo Cine Friki" x-bitrate="4716kbps" x-resolution="1920x1080" group-title="国际频道",Zylo Cine Friki
 https://zylo-cinefriki-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Army TV (1080p)" tvg-name="АрміяТБ" x-bitrate="4582kbps" x-resolution="1920x1080" group-title="其他频道",АрміяТБ
@@ -5922,20 +5922,6 @@ https://streaming.onnethn.com/LIFETIME/index.m3u8
 https://lifetv.mpks.sk/s.m3u8
 #EXTINF:-1 tvg-id="Life TV (Turkiye) (720p) [Not 24/7]" tvg-name="LifeTV(Turkiye)[Not24/7]" x-bitrate="4500kbps" x-resolution="1280x720" group-title="其他频道",LifeTV(Turkiye)[Not24/7]
 https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8
-#EXTINF:-1 tvg-id="LoveNatureenEspanol.us@SD" tvg-name="like Geck0) Chrome/102.0.0.0 Safari/537.37 group-title=Undefined,Love Nature en Espanol" x-bitrate="18000kbps" x-resolution="1920x1080" group-title="其他频道",like Geck0) Chrome/102.0.0.0 Safari/537.37 group-title=Undefined,Love Nature en Espanol
-https://bantel-cdn1.iptvperu.tv:1936/ZyphraCast/love-nature/chunks.m3u8
-#EXTINF:-1 tvg-id="DDIndia.in@SD" tvg-name="like Gecko) Chrome/147.0.0.0 Safari/537.36 group-title=General,DD India" tvg-logo="https://dtil.tmsimg.com/assets/s158251_ld_h15_aa.png?lock=720x540" x-bitrate="18000kbps" x-resolution="1920x1080" group-title="其他频道",like Gecko) Chrome/147.0.0.0 Safari/537.36 group-title=General,DD India
-https://fta.ektv.in/live/119/119_0.m3u8
-#EXTINF:-1 tvg-id="H2.bg@SD" tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.3 group-title=Documentary,H2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/500px-History2_logo_%282022%29.svg.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="其他频道",like Gecko) Chrome/149.0.0.0 Safari/537.3 group-title=Documentary,H2
-http://213.91.179.28:8000/play/a03r
-#EXTINF:-1 tvg-id="NationalGeographic.bg@SD" tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.3 group-title=Documentary,National Geographic (Bulgaria)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="其他频道",like Gecko) Chrome/149.0.0.0 Safari/537.3 group-title=Documentary,National Geographic (Bulgaria)
-http://213.91.179.28:8000/play/a0ct
-#EXTINF:-1 tvg-id="RTGint.ru@SD" tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.3 group-title=Travel,RTG int." x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",like Gecko) Chrome/149.0.0.0 Safari/537.3 group-title=Travel,RTG int.
-http://213.91.179.28:8000/play/a0bw
-#EXTINF:-1 tvg-id="RaiItalia.it@EuropeAfrica" tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.36 group-title=Undefined,Rai Italia" x-bitrate="5915kbps" x-resolution="1920x1080" group-title="其他频道",like Gecko) Chrome/149.0.0.0 Safari/537.36 group-title=Undefined,Rai Italia
-https://d3k8wzt41aflvx.cloudfront.net/RAIEU/Live.m3u8
-#EXTINF:-1 tvg-id="RaiItalia.it@Australia" tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.36 group-title=Undefined,Rai Italia Australia" x-bitrate="5915kbps" x-resolution="1920x1080" group-title="其他频道",like Gecko) Chrome/149.0.0.0 Safari/537.36 group-title=Undefined,Rai Italia Australia
-https://d3k8wzt41aflvx.cloudfront.net/RAIHD/Live.m3u8
 #EXTINF:-1 tvg-id="Limon TV (1080p) [Not 24/7]" tvg-name="LimonTV[Not24/7]" tvg-logo="https://i.ibb.co/rdpcv7C/1689421727166.jpg" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="其他频道",LimonTV[Not24/7]
 http://k4.usastreams.com/limontv1/limontv1/playlist.m3u8
 #EXTINF:-1 tvg-id="LiraTV.it" tvg-name="LiraTV" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="其他频道",LiraTV
@@ -6446,10 +6432,10 @@ https://stream-204968.castr.net/64e0c91d08bff3041638aee3/live_a16fa020f4c411f09d
 https://fms.nrwision.de/live/ngrp:livestreamHD.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="NSC9 News (1080p)" tvg-name="NSC9News" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/nsc9.png" x-bitrate="7270kbps" x-resolution="1920x1080" group-title="其他频道",NSC9News
 https://legitpro.co.in/nsc9/index.m3u8
-#EXTINF:-1 tvg-id="NSTV.co@SD" tvg-name="NSTV" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="其他频道",NSTV
-https://sistemastr.tropicalmoonmedia.com/live/2C7CA6CECC9B8F8C3A07315FDA110936/21.m3u8
 #EXTINF:-1 tvg-id="NSTV.co" tvg-name="NSTV" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="其他频道",NSTV
 http://138.186.23.7:22281/nstv/nstv/playlist.m3u8
+#EXTINF:-1 tvg-id="NSTV.co@SD" tvg-name="NSTV" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="其他频道",NSTV
+https://sistemastr.tropicalmoonmedia.com/live/2C7CA6CECC9B8F8C3A07315FDA110936/21.m3u8
 #EXTINF:-1 tvg-id="NTCTV.in@SD" tvg-name="NTCTV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ntvtamil.png" x-bitrate="4730kbps" x-resolution="1280x720" group-title="其他频道",NTCTV
 https://galaxyott.live/hls/ntv.m3u8
 #EXTINF:-1 tvg-id="NTDTV.us@East" tvg-name="NTD TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/NTD_Logo_with_symbol.svg/960px-NTD_Logo_with_symbol.svg.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="其他频道",NTD TV
@@ -7352,18 +7338,18 @@ http://euvia.cdn.ses-ps.com/HLS-Live/index.m3u8
 http://27.124.71.27/Sony_Aath/index.m3u8
 #EXTINF:-1 tvg-id="Sony Channel (Argentina) (1080p)" tvg-name="SonyChannel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="其他频道",SonyChannel
 http://138.121.15.230:9002/SONY/index.m3u8
-#EXTINF:-1 tvg-id="SonyChannelAndes.us@HD" tvg-name="SonyChannelAndes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="其他频道",SonyChannelAndes
-https://cdnbarinas.tvzamora.com/sony/index.m3u8
 #EXTINF:-1 tvg-id="SonyChannelAndes.us@SD" tvg-name="SonyChannelAndes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="其他频道",SonyChannelAndes
 http://15.204.246.24:8080/SonyHD/index.m3u8
+#EXTINF:-1 tvg-id="SonyChannelAndes.us@HD" tvg-name="SonyChannelAndes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="其他频道",SonyChannelAndes
+https://cdnbarinas.tvzamora.com/sony/index.m3u8
 #EXTINF:-1 tvg-id="SonyEntertainmentTelevision.in@HD" tvg-name="SonyEntertainmentTelevision" tvg-logo="https://dtil.tmsimg.com/assets/s159096_ld_h15_aa.png?lock=720x540" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="其他频道",SonyEntertainmentTelevision
 http://38.96.178.205/SONYHD/index.m3u8
 #EXTINF:-1 tvg-id="SonyKALHindi.us" tvg-name="SonyKALHindi" x-bitrate="4912kbps" x-resolution="1920x1080" group-title="其他频道",SonyKALHindi
 https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/spt_sonykal_1/lg_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us@SD" tvg-name="SonyMoviesLatinAmerica" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="其他频道",SonyMoviesLatinAmerica
-https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8
 #EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us@SD" tvg-name="SonyMoviesLatinAmerica" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-movies-latin-america-576p-bf6439568c.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="其他频道",SonyMoviesLatinAmerica
 http://15.204.246.24:8080/SonyMoviesHD/index.m3u8
+#EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us@SD" tvg-name="SonyMoviesLatinAmerica" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="其他频道",SonyMoviesLatinAmerica
+https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8
 #EXTINF:-1 tvg-id="SOSKanalPlus.rs" tvg-name="SOSKanalPlus" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="其他频道",SOSKanalPlus
 https://edge-rs-04.maksnet.tv/soskanalplus/soskanalplus.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="SouthParkButtersCollection.de" tvg-name="SouthPark:ButtersCollection" tvg-logo="https://images.pluto.tv/channels/646b14a0e94c3800082a8d3a/colorLogoPNG.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="其他频道",SouthPark:ButtersCollection

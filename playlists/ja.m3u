@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
+#EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz"
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/ja.m3u"
 #EXTINF:-1 tvg-name="スポコス汗だくSEX4本番！ 体育会系" x-bitrate="1000kbps" x-resolution="720x406" group-title="体育赛事",スポコス汗だくSEX4本番！ 体育会系
 https://vip2.slbfsl.com/20230328/dsFkEzQZ/index.m3u8
@@ -22,14 +22,14 @@ https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGN
 https://stream.zeno.fm/oaxp6mswcqltv
 #EXTINF:-1 tvg-id="NHKWorldJapan.jp@SD" tvg-name="NHK World-Japan" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/NHK_World_Transparent.png" x-bitrate="7003kbps" x-resolution="1920x1080" group-title="国际频道",NHK World-Japan
 https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
+#EXTINF:-1 tvg-id="NHKWorldJapan.jp@HD" tvg-name="NHK World-Japan" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NHK_World_Japan.png" x-bitrate="6365kbps" x-resolution="1920x1080" group-title="国际频道",NHK World-Japan
+https://freem3u.xyz/api/live/play.m3u8?vid=106
 #EXTINF:-1 tvg-id="NHKWorldJapan.jp@HD" tvg-name="NHK World-Japan" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/NHK_World_Transparent.png" x-bitrate="4250kbps" x-resolution="1280x720" group-title="国际频道",NHK World-Japan
 http://170.83.16.50/NHK_WORLD/index.m3u8
 #EXTINF:-1 tvg-id="NHKWorldJapan.jp@SD" tvg-name="NHK World-Japan" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NHK_World_Japan.png" x-bitrate="4540kbps" x-resolution="1920x1080" group-title="国际频道",NHK World-Japan
 https://cdn.pishow.tv/ott/live/455/master.m3u8
 #EXTINF:-1 tvg-id="NHKWorldJapan.jp@SD" tvg-name="NHKWorld-Japan" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/NHK_World_Transparent.png" x-bitrate="3572kbps" x-resolution="1280x720" group-title="国际频道",NHKWorld-Japan
 https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
-#EXTINF:-1 tvg-id="NHKWorldJapan.jp@HD" tvg-name="NHK World-Japan" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NHK_World_Japan.png" x-bitrate="6365kbps" x-resolution="1920x1080" group-title="国际频道",NHK World-Japan
-https://freem3u.xyz/api/live/play.m3u8?vid=106
 #EXTINF:-1 tvg-id="NHKWorldPremium.jp@SD" tvg-name="NHK World Premium" x-bitrate="4500kbps" x-resolution="1280x720" group-title="国际频道",NHK World Premium
 https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
 #EXTINF:-1 tvg-id="fastch_v2_pett1" tvg-name="ペットTV (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_pett1.png" x-bitrate="4732kbps" x-resolution="1920x1080" group-title="国际频道",Pet TV (ペットTV (FAST))
@@ -280,10 +280,10 @@ https://vip2.slbfsl.com/20230331/E4rKi9vD/index.m3u8
 https://vip2.slbfsl.com/20230324/xZR7ZVDa/index.m3u8
 #EXTINF:-1 tvg-name="東熱流3穴破壊カ" x-bitrate="2000kbps" x-resolution="1280x720" group-title="其他频道",東熱流3穴破壊カ
 https://vip2.slbfsl.com/20230308/gagzlQzc/index.m3u8
-#EXTINF:-1 tvg-name="橋本ありな" x-bitrate="600kbps" x-resolution="720x406" group-title="其他频道",橋本ありな
-https://cdn2.shayubf.com/20200226/LSQhQkj8/index.m3u8
 #EXTINF:-1 tvg-name="橋本ありな" x-bitrate="683kbps" x-resolution="1280x720" group-title="其他频道",橋本ありな
 https://cdn2.shayubf.com/20200303/fiEneQrm/index.m3u8
+#EXTINF:-1 tvg-name="橋本ありな" x-bitrate="600kbps" x-resolution="720x406" group-title="其他频道",橋本ありな
+https://cdn2.shayubf.com/20200226/LSQhQkj8/index.m3u8
 #EXTINF:-1 tvg-name="熱海旅館利用者夫婦をこっそり隠し撮り" x-bitrate="2000kbps" x-resolution="1280x720" group-title="其他频道",熱海旅館利用者夫婦をこっそり隠し撮り
 https://vip2.slbfsl.com/20230227/3qK0ayKK/index.m3u8
 #EXTINF:-1 tvg-name="豊満ムラム" x-bitrate="1000kbps" x-resolution="720x406" group-title="其他频道",豊満ムラム

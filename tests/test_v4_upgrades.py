@@ -1,0 +1,253 @@
+#!/usr/bin/env python3
+"""V4 Upgrades Test Suite: Zero-FFmpeg TS PAT/PMT/SDT/SPS Parser, Aliases, Blacklist, Stability EWMA, Lite/IPv6/31-Provinces & Portal."""
+
+from __future__ import annotations
+
+import asyncio
+import io
+import json
+import pathlib
+import sys
+import tempfile
+import tokenize
+import unittest
+import unittest.mock
+
+REPO_ROOT = pathlib.Path(__file__).resolve().parents[1]
+SCRIPTS_DIR = REPO_ROOT / "scripts"
+if str(SCRIPTS_DIR) not in sys.path:
+    sys.path.insert(0, str(SCRIPTS_DIR))
+
+import sync  # noqa: E402
+import v4_engine  # noqa: E402
+
+
+class _BitWriter:
+    def __init__(self) -> None:
+        self.bits: list[int] = []
+
+    def u(self, val: int, k: int) -> None:
+        for i in range(k - 1, -1, -1):
+            self.bits.append((val >> i) & 1)
+
+    def ue(self, val: int) -> None:
+        v = val + 1
+        bl = v.bit_length() - 1
+        for _ in range(bl):
+            self.bits.append(0)
+        self.u(v, bl + 1)
+
+    def to_rbsp_escaped(self) -> bytes:
+        while len(self.bits) % 8 != 0:
+            self.bits.append(0)
+        raw = bytearray()
+        for i in range(0, len(self.bits), 8):
+            b = 0
+            for bit in self.bits[i : i + 8]:
+                b = (b << 1) | bit
+            if len(raw) >= 2 and raw[-2] == 0 and raw[-1] == 0 and b <= 3:
+                raw.append(3)
+            raw.append(b)
+        return bytes(raw)
+
+
+def _build_h264_sps_1080p50() -> bytes:
+    """Build spec-compliant ITU-T H.264 High Profile 1920x1080@50fps SPS NAL unit (with frame cropping 1088->1080 & RBSP 0x000003 escape)."""
+    bw = _BitWriter()
+    bw.u(100, 8)   # profile_idc = 100 (High)
+    bw.u(0, 8)     # constraints (triggers 0x00 bytes to test RBSP emulation prevention!)
+    bw.u(42, 8)    # level_idc = 4.2
+    bw.ue(0)       # seq_parameter_set_id
+    bw.ue(1)       # chroma_format_idc = 1 (4:2:0)
+    bw.ue(0)       # bit_depth_luma_minus8
+    bw.ue(0)       # bit_depth_chroma_minus8
+    bw.u(0, 1)     # qpprime_y_zero_transform_bypass_flag
+    bw.u(0, 1)     # seq_scaling_matrix_present_flag
+    bw.ue(0)       # log2_max_frame_num_minus4
+    bw.ue(0)       # pic_order_cnt_type = 0
+    bw.ue(0)       # log2_max_pic_order_cnt_lsb_minus4
+    bw.ue(4)       # max_num_ref_frames
+    bw.u(0, 1)     # gaps_in_frame_num_value_allowed_flag
+    bw.ue(119)     # pic_width_in_mbs_minus1 -> 120 * 16 = 1920
+    bw.ue(67)      # pic_height_in_map_units_minus1 -> 68 * 16 = 1088
+    bw.u(1, 1)     # frame_mbs_only_flag = 1
+    bw.u(1, 1)     # direct_8x8_inference_flag
+    bw.u(1, 1)     # frame_cropping_flag = 1
+    bw.ue(0)       # crop_left
+    bw.ue(0)       # crop_right
+    bw.ue(0)       # crop_top
+    bw.ue(4)       # crop_bottom = 4 -> 1088 - 2*4 = 1080
+    bw.u(1, 1)     # vui_parameters_present_flag = 1
+    bw.u(0, 1)     # aspect_ratio_info_present_flag
+    bw.u(0, 1)     # overscan_info_present_flag
+    bw.u(0, 1)     # video_signal_type_present_flag
+    bw.u(0, 1)     # chroma_loc_info_present_flag
+    bw.u(1, 1)     # timing_info_present_flag = 1
+    bw.u(1000, 32) # num_units_in_tick = 1000
+    bw.u(100000, 32)  # time_scale = 100000 -> 100000 / (2 * 1000) = 50 fps
+    return b"\x00\x00\x00\x01\x67" + bw.to_rbsp_escaped()
+
+
+def _build_hevc_sps_4k() -> bytes:
+    """Build spec-compliant ITU-T H.265 Main10 3840x2160 SPS NAL unit."""
+    bw = _BitWriter()
+    bw.u(0, 4)     # sps_video_parameter_set_id
+    bw.u(0, 3)     # sps_max_sub_layers_minus1 = 0
+    bw.u(1, 1)     # sps_temporal_id_nesting_flag
+    bw.u(0, 32)    # profile_tier_level first 32 bits
+    bw.u(0, 32)    # next 32 bits
+    bw.u(150, 32)  # remaining 32 bits (96 bits total)
+    bw.ue(0)       # sps_seq_parameter_set_id
+    bw.ue(1)       # chroma_format_idc = 1 (4:2:0)
+    bw.ue(3840)    # pic_width_in_luma_samples
+    bw.ue(2160)    # pic_height_in_luma_samples
+    bw.u(0, 1)     # conformance_window_flag = 0
+    return b"\x00\x00\x00\x01\x42\x01" + bw.to_rbsp_escaped()
+
+
+def _ts_pkt(pid: int, payload: bytes, *, pusi: bool = True, cc: int = 0) -> bytes:
+    hdr = bytes([0x47, (0x40 if pusi else 0x00) | ((pid >> 8) & 0x1F), pid & 0xFF, 0x10 | (cc & 0x0F)])
+    body = payload[:184]
+    return hdr + body + (b"\xff" * (184 - len(body)))
+
+
+def _make_full_dvb_ts(*, service_name: str, stream_type: int, video_nal: bytes) -> bytes:
+    # 1. PAT (PID 0x0000 -> Program 1 -> PMT PID 0x0100)
+    pat_sec = bytearray([0x00, 0xB0, 13, 0x00, 0x01, 0xC1, 0x00, 0x00, 0x00, 0x01, 0xE1, 0x00, 0, 0, 0, 0])
+    # 2. PMT (PID 0x0100 -> Video Elementary PID 0x0101)
+    pmt_sec = bytearray([0x02, 0xB0, 18, 0x00, 0x01, 0xC1, 0x00, 0x00, 0xE1, 0x01, 0xF0, 0x00, stream_type, 0xE1, 0x01, 0xF0, 0x00, 0, 0, 0, 0])
+    # 3. SDT (PID 0x0011 -> table_id 0x42 -> service_descriptor 0x48 with UTF-8 prefix 0x15)
+    prov_b = b"CNTV"
+    name_b = b"\x15" + service_name.encode("utf-8")
+    desc = bytes([0x48, 3 + len(prov_b) + len(name_b), 0x01, len(prov_b)]) + prov_b + bytes([len(name_b)]) + name_b
+    dlen = len(desc)
+    sdt_body = bytes([0x00, 0x01, 0xFF, 0x00, 0x01, 0xFC, 0x80 | ((dlen >> 8) & 0x0F), dlen & 0xFF]) + desc + b"\x00\x00\x00\x00"
+    slen = 5 + len(sdt_body)
+    sdt_sec = bytes([0x42, 0xF0 | ((slen >> 8) & 0x0F), slen & 0xFF, 0x00, 0x01, 0xC1, 0x00, 0x00]) + sdt_body
+    # 4. Video PES on PID 0x0101
+    pes = b"\x00\x00\x01\xe0\x00\x00\x80\x80\x05\x21\x00\x01\x00\x01" + video_nal
+    return (
+        _ts_pkt(0x0000, b"\x00" + bytes(pat_sec))
+        + _ts_pkt(0x0100, b"\x00" + bytes(pmt_sec))
+        + _ts_pkt(0x0011, b"\x00" + sdt_sec)
+        + _ts_pkt(0x0101, pes, pusi=True, cc=1)
+        + _ts_pkt(0x0101, b"\xaa" * 184, pusi=False, cc=2) * 4
+    )
+
+
+class V4UpgradesTests(unittest.TestCase):
+    def test_v4_01_no_semicolons_in_v4_engine_and_self_epg_first(self) -> None:
+        src = (SCRIPTS_DIR / "v4_engine.py").read_text(encoding="utf-8")
+        semis = [t for t in tokenize.generate_tokens(io.StringIO(src).readline) if t.type == tokenize.OP and t.string == ";"]
+        self.assertEqual(len(semis), 0)
+        self.assertTrue(sync.DEFAULT_EPG_URL.startswith("https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,"))
+
+    def test_v4_02_mpeg_ts_pat_pmt_sdt_and_h264_hevc_sps_bitstream_parser(self) -> None:
+        ts_1080p50 = _make_full_dvb_ts(service_name="广东卫视高清", stream_type=0x1B, video_nal=_build_h264_sps_1080p50())
+        w, h, fps, codec, sdt_name = v4_engine.inspect_ts_bitstream(ts_1080p50)
+        self.assertEqual((w, h, fps, codec, sdt_name), (1920, 1080, 50, "H264", "广东卫视高清"))
+
+        ts_4k_hevc = _make_full_dvb_ts(service_name="CCTV-4K 超高清", stream_type=0x24, video_nal=_build_hevc_sps_4k())
+        w2, h2, _, codec2, sdt2 = v4_engine.inspect_ts_bitstream(ts_4k_hevc)
+        self.assertEqual((w2, h2, codec2, sdt2), (3840, 2160, "HEVC", "CCTV-4K 超高清"))
+
+        # Live raw TS probe automatically populates exact SPS resolution/FPS & SDT broadcast channel name!
+        async def _live_raw_ts_probe() -> None:
+            async def _handler(r: asyncio.StreamReader, w_sock: asyncio.StreamWriter) -> None:
+                try:
+                    await r.readuntil(b"\r\n\r\n")
+                    payload = ts_1080p50 * 3
+                    w_sock.write(f"HTTP/1.1 200 OK\r\nContent-Type: video/mp2t\r\nContent-Length: {len(payload)}\r\nConnection: close\r\n\r\n".encode() + payload)
+                    await w_sock.drain()
+                finally:
+                    w_sock.close()
+
+            srv = await asyncio.start_server(_handler, "127.0.0.1", 0)
+            port = srv.sockets[0].getsockname()[1]
+            orig_pub = sync.is_public_ip
+            sync.is_public_ip.cache_clear()
+            sync.is_invalid_or_private_stream.cache_clear()
+            sync._prep_http_url.cache_clear()
+            try:
+                with unittest.mock.patch.object(sync, "is_public_ip", side_effect=lambda ip: True if ip.strip("[]") == "127.0.0.1" else orig_pub(ip)):
+                    ent = sync.ChannelEntry("1001", f"http://127.0.0.1:{port}/udp/239.10.1.1:5000", "其他频道")
+                    ok = await sync.probe_streams_async([ent], timeout=2.0, concurrency=2, log_progress=False)
+                    self.assertEqual(len(ok), 1)
+                    self.assertEqual(ok[0].resolution, "1920x1080")
+                    self.assertEqual(ok[0].height, 1080)
+                    self.assertEqual(ok[0].fps, 50)
+                    self.assertEqual(ok[0].name, "广东卫视")
+                    self.assertEqual(ok[0].group, "卫视频道")
+            finally:
+                srv.close()
+                await srv.wait_closed()
+                sync.is_public_ip.cache_clear()
+                sync.is_invalid_or_private_stream.cache_clear()
+                sync._prep_http_url.cache_clear()
+
+        asyncio.run(_live_raw_ts_probe())
+
+    def test_v4_03_aliases_blacklist_and_stability_ewma_ranking(self) -> None:
+        self.assertEqual(sync.normalize_name("CCTV5PLUS"), "cctv5+")
+        self.assertEqual(sync.clean_channel_name("央视体育赛事"), "CCTV-5+")
+        self.assertEqual(sync.normalize_name("TVB翡翠台"), "翡翠台")
+        self.assertEqual(sync.clean_channel_name("无线翡翠台"), "翡翠台")
+        self.assertEqual(sync.clean_channel_name("凤凰卫视中文台"), "凤凰中文")
+        self.assertEqual(sync.clean_channel_name("旅游卫视"), "海南卫视")
+
+        # Poison placard / testcard URLs rejected immediately
+        self.assertTrue(sync.is_invalid_or_private_stream("http://203.0.113.50/live/placard.ts"))
+        self.assertTrue(sync.is_invalid_or_private_stream("http://203.0.113.50/live/testcard.m3u8"))
+        self.assertTrue(sync.is_invalid_or_private_stream("http://203.0.113.50/vod/offline.mp4"))
+
+        # Stability rolling 8-bit uptime mask + EWMA priority ranking
+        with tempfile.TemporaryDirectory() as td:
+            root = pathlib.Path(td)
+            u_stable = "http://203.0.113.80/cctv1_stable.m3u8"
+            u_new = "http://203.0.113.81/cctv1_new.m3u8"
+            id_stable = v4_engine.url_stability_id(u_stable)
+            st: dict[str, list[int]] = {}
+            for _ in range(6):
+                st = v4_engine.update_and_save_stability(root, st, {id_stable: 180})
+            loaded = v4_engine.load_stability_table(root)
+            self.assertEqual(loaded[id_stable][0], 0b00111111)
+            old_map = sync._STABILITY_MAP
+            try:
+                sync._STABILITY_MAP = loaded
+                e_stable = sync.ChannelEntry("CCTV-1", u_stable, "央视频道", latency_ms=200, bitrate_kbps=4000, height=1080)
+                e_new = sync.ChannelEntry("CCTV-1", u_new, "央视频道", latency_ms=150, bitrate_kbps=4000, height=1080)
+                # 6-cycle battle-tested stream beats 1-cycle slightly faster newcomer!
+                self.assertLess(sync._route_priority_key(e_stable), sync._route_priority_key(e_new))
+            finally:
+                sync._STABILITY_MAP = old_map
+
+    def test_v4_04_cn_lite_template_cn_ipv6_and_31_provincial_playlists(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            root = pathlib.Path(td)
+            entries = [
+                sync.ChannelEntry("广东卫视", "http://203.0.113.10/gd.m3u8", "卫视频道", bitrate_kbps=4500, height=1080),
+                sync.ChannelEntry("广州综合", "http://203.0.113.10/gz.m3u8", "地方频道", bitrate_kbps=2500, height=1080),
+                sync.ChannelEntry("湖南卫视", "http://[2409:8087:2001::10]/hn.m3u8", "卫视频道", bitrate_kbps=8000, height=1080),
+                sync.ChannelEntry("CCTV-1", "http://203.0.113.10/c1.m3u8", "央视频道", bitrate_kbps=8000, height=1080),
+                sync.ChannelEntry("翡翠台", "http://203.0.113.10/tvb.m3u8", "港澳台频道", bitrate_kbps=4000, height=1080),
+                sync.ChannelEntry("冷门轮播杂台99", "http://203.0.113.10/misc.m3u8", "影视剧场", bitrate_kbps=1500, height=720),
+            ]
+            pkg, _ = sync._package_subset(entries, max_per_channel=10, group_order=sync.GROUP_ORDER)
+            cats = sync.write_categorized_playlists(root, pkg, repo="QingYan1012/streamtv-sources", branch="main")
+            # 1. cn_lite contains only template channels in strict template order (CCTV-1 -> 湖南卫视 -> 广东卫视 -> 翡翠台), excluding misc!
+            self.assertEqual(cats["cn_lite"]["streams"], 4)
+            lite_parsed = sync.parse_playlist((root / "playlists" / "cn_lite.m3u").read_text(encoding="utf-8"))
+            self.assertEqual([e.name for e in lite_parsed], ["CCTV-1", "湖南卫视", "广东卫视", "翡翠台"])
+            # 2. cn_ipv6 isolates pure IPv6 stream while cn_ipv4 isolates IPv4 streams
+            self.assertEqual(cats["cn_ipv6"]["streams"], 1)
+            self.assertEqual(cats["cn_ipv4"]["streams"], 5)
+            # 3. Provincial sub-playlists generated under playlists/provinces/
+            provs = cats["provinces"]
+            self.assertEqual(provs["guangdong"]["streams"], 2)  # 广东卫视 + 广州综合
+            self.assertEqual(provs["hunan"]["streams"], 1)      # 湖南卫视
+            self.assertTrue((root / "playlists" / "provinces" / "guangdong.m3u").exists())
+            self.assertTrue((root / "playlists" / "provinces" / "guangdong.txt").exists())
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)

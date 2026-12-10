@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
+#EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz"
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/ko.m3u"
 #EXTINF:-1 tvg-name="tvN 어느날 우리집 현관으로 멸망이 들어왔다" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",tvN 어느날 우리집 현관으로 멸망이 들어왔다
 https://jmp2.uk/stvp-KRBC4500001A5
@@ -82,10 +82,10 @@ https://freem3u.xyz/api/live/play.m3u8?vid=111
 http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ArirangTV.kr@SD" tvg-name="Arirang TV" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/ArirangTV.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="国际频道",Arirang TV
 https://amdlive-ch03-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ArirangTV.kr@HD" tvg-name="Arirang TV" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/ArirangTV.png" x-bitrate="2365kbps" x-resolution="1920x1080" group-title="国际频道",Arirang TV
-https://dash3.antik.sk/live/test_arirang/playlist.m3u8
 #EXTINF:-1 tvg-id="Arirang TV" tvg-name="Arirang TV" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/ArirangTV.png" x-bitrate="4174kbps" x-resolution="1920x1080" group-title="国际频道",Arirang TV
 http://caonima.898757.xyz/l/vB34u-aMo4W3t1WqPV7mdQm6hl4coiFjYWrs1YPHAoP5fs_Z0SFNkvfpHPz2PpYm/index.m3u8
+#EXTINF:-1 tvg-id="ArirangTV.kr@HD" tvg-name="Arirang TV" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/ArirangTV.png" x-bitrate="2365kbps" x-resolution="1920x1080" group-title="国际频道",Arirang TV
+https://dash3.antik.sk/live/test_arirang/playlist.m3u8
 #EXTINF:-1 tvg-id="ArirangUN.kr@SD" tvg-name="Arirang UN" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",Arirang UN
 https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Arirang World TV" tvg-logo="https://raw.githubusercontent.com/sulthanpamenan/IPTV_Master/main/Logos/Entertainment/Arirang_TV.png" x-bitrate="2555kbps" x-resolution="1280x720" group-title="国际频道",Arirang World TV
@@ -118,10 +118,10 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-fm/3f36f7db6086acf058dc51
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mbc_masr/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="MBCPersia.ae" tvg-name="MBC Persia" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",MBC Persia
 https://hls.mbcpersia.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="MBCTV.in@SD" tvg-name="MBC TV" tvg-logo="https://dtil.tmsimg.com/assets/s135691_ld_h15_aa.png?lock=720x540" x-bitrate="1297kbps" x-resolution="720x576" group-title="国际频道",MBC TV
-https://fta.ektv.in/live/667/master.m3u8
 #EXTINF:-1 tvg-id="MBCTV.in@SD" tvg-name="MBC TV" tvg-logo="https://dtil.tmsimg.com/assets/s135691_ld_h15_aa.png?lock=720x540" x-bitrate="2520kbps" x-resolution="1280x720" group-title="国际频道",MBC TV
 https://samitaorigin.tangotv.in/MBCTV/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="MBCTV.in@SD" tvg-name="MBC TV" tvg-logo="https://dtil.tmsimg.com/assets/s135691_ld_h15_aa.png?lock=720x540" x-bitrate="1297kbps" x-resolution="720x576" group-title="国际频道",MBC TV
+https://fta.ektv.in/live/667/master.m3u8
 #EXTINF:-1 tvg-name="시연:p" tvg-logo="https://live.yang-1989.eu.org/logo/soop/joahe2" x-bitrate="8562kbps" x-resolution="1920x1080" group-title="国际频道",시연:p
 https://live.yang-1989.eu.org/soop/joahe2
 #EXTINF:-1 tvg-name="윤하:P" tvg-logo="https://live.yang-1989.eu.org/logo/soop/eukkzzang" x-bitrate="8385kbps" x-resolution="1920x1080" group-title="国际频道",윤하:P
@@ -200,10 +200,10 @@ https://huyazhibo.de5.net/?id=23863787
 http://kbs-dokdo.gscdn.com/dokdo_300/dokdo_300.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="韩国KCTV" tvg-name="韩国KCTV" x-bitrate="4056kbps" x-resolution="1920x1080" group-title="其他频道",韩国KCTV
 http://119.77.96.184:1935/chn21/chn21/chunklist_w252131137.m3u8
-#EXTINF:-1 tvg-name="韩国|KCTV" x-bitrate="3066kbps" x-resolution="1280x720" group-title="其他频道",韩国|KCTV
-http://8.138.7.223/tv/korea.php?id=13
 #EXTINF:-1 tvg-name="韩国|KCTV" x-bitrate="3379kbps" x-resolution="1280x720" group-title="其他频道",韩国|KCTV
 http://119.77.96.184:1935/chn05/chn05/chunklist_tvbox6.com.m3u8
+#EXTINF:-1 tvg-name="韩国|KCTV" x-bitrate="3066kbps" x-resolution="1280x720" group-title="其他频道",韩国|KCTV
+http://8.138.7.223/tv/korea.php?id=13
 #EXTINF:-1 tvg-name="韩国|KCTV 1" x-bitrate="3784kbps" x-resolution="1920x1080" group-title="其他频道",韩国|KCTV 1
 http://119.77.96.184:1935/chn21/chn21/chunklist_tvbox6.com.m3u8
 #EXTINF:-1 tvg-id="NBS.kr" tvg-name="韩国NBS农业广播" x-bitrate="2076kbps" x-resolution="1280x720" group-title="其他频道",韩国NBS农业广播

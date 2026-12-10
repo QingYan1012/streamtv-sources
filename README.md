@@ -2,6 +2,8 @@
 
 🌐 **语言 / Language**：[🇨🇳 简体中文](README.md) | [🇺🇸 English](README.en.md) | [🇯🇵 日本語](README.ja.md) | [🇰🇷 한국어](README.ko.md)
 
+🖥️ **在线可视化频道监控 · 31 省分省订阅 · 扫码推源 · M3U ⇄ TXT 转换工具箱**：**[https://qingyan1012.github.io/streamtv-sources/](https://qingyan1012.github.io/streamtv-sources/)**
+
 7×24 小时每 6 小时定期全网搜寻 **GitHub / GitLab / Codeberg / Gist 公开仓库与全网公开直播源 / TVBox 配置 / 导航索引页**，经异步 2-Hop 媒体段测活、筛选、去重并按**语言与国内频道类型**分流打包的开源自动化仓库。
 
 > [!IMPORTANT]
@@ -17,17 +19,19 @@
 
 | 分类 | 文件 | 可用源数量 | 说明 |
 | :--- | :--- | ---: | :--- |
-| 🌐 正常频道总表 | `live.m3u` / `live.txt` | **21,414** | 去重频道 `14,166` 个（高码率优先排序，已过滤 18+） |
-| 🇨🇳 中文 / 国内汇整 | `playlists/zh.m3u` / `cn.m3u` | **16,298** | 央视 + 地方 + 国内三方 |
-| 🇨🇳 国内高码率精选 | `playlists/cn_hq.m3u` / `cn_hq.txt` | **5,429** | 4K / 1080P / 50fps / ≥2.5Mbps 央视与国内高码源 |
-| 🇨🇳 国内纯 IPv4 源 | `playlists/cn_ipv4.m3u` / `cn_ipv4.txt` | **16,298** | 剔除纯 IPv6 与海外受限域名 |
+| 🌐 正常频道总表 | `live.m3u` / `live.txt` | **21,398** | 去重频道 `14,159` 个（高码率优先排序，已过滤 18+） |
+| ⚡ 电视盒子秒开精选 | `playlists/cn_lite.m3u` / `cn_lite.txt` | **330** | 国民核心台模板定序（央视+34省卫视+精选港澳台） |
+| 🇨🇳 中文 / 国内汇整 | `playlists/zh.m3u` / `cn.m3u` | **16,291** | 央视 + 地方 + 国内三方（含 31 省分省子表 `provinces/`） |
+| 🇨🇳 国内高码率精选 | `playlists/cn_hq.m3u` / `cn_hq.txt` | **5,360** | 4K / 1080P / 50fps / ≥2.5Mbps（SPS 比特流真分辨率校验） |
+| 🇨🇳 国内纯 IPv4 源 | `playlists/cn_ipv4.m3u` / `cn_ipv4.txt` | **16,291** | 剔除纯 IPv6 与海外受限域名 |
+| 🚀 国内纯 IPv6 高速源 | `playlists/cn_ipv6.m3u` / `cn_ipv6.txt` | **0** | 宽带/教育网/5G 原生 IPv6 骨干直连专享 |
 | 🇨🇳 央视频道 | `playlists/cn_cctv.m3u` | **851** | CCTV 全套 + 4K/8K + CGTN（高码率置顶：`691` 条） |
-| 🇨🇳 地方电视 | `playlists/cn_local.m3u` | **2,642** | 各省卫视 + 省市地方台 |
-| 🇨🇳 国内三方源 | `playlists/cn_third.m3u` | **12,805** | 港澳台 / 轮播影视 / 音乐 / 数字台 |
-| 🇺🇸 英语 | `playlists/en.m3u` | **581** | 海外英语频道 |
+| 🇨🇳 地方电视 | `playlists/cn_local.m3u` | **2,628** | 各省卫视 + 省市地方台 |
+| 🇨🇳 国内三方源 | `playlists/cn_third.m3u` | **12,812** | 港澳台 / 轮播影视 / 音乐 / 数字台 |
+| 🇺🇸 英语 | `playlists/en.m3u` | **579** | 海外英语频道 |
 | 🇯🇵 日语 | `playlists/ja.m3u` | **147** | 日本语频道 |
 | 🇰🇷 韩语 | `playlists/ko.m3u` | **112** | 韩国语频道 |
-| 🌐 其他多语种 | `playlists/multi.m3u` | **4,276** | 其他语种及国际频道 |
+| 🌐 其他多语种 | `playlists/multi.m3u` | **4,269** | 其他语种及国际频道 |
 | 📅 EPG 电子节目单 | `epg.xml.gz` / `epg_upstream.txt` | **110,000** | 全网自动搜寻 `38` 个有效源 · 覆盖 `1,339` 个频道 |
 | 🔞 18+ 独立源 | `adult.m3u` / `adult.txt` | **5,741** | 去重频道 `5,701` 个（单独隔离） |
 <!-- STATS_END -->
@@ -52,7 +56,11 @@
 
 ---
 
-## 二、国内源（汇整源 + 央视 / 地方 / 三方拆分）
+## 二、国内源（秒开精选 + 汇整源 + 双栈 + 31 省分省拆分）
+
+### ⚡ 电视盒子秒开精选（`cn_lite`：央视 + 34 省卫视 + 精选港澳台模板定序，零杂台）
+- ⚡ 国内推荐（M3U）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_lite.m3u`
+- ⚡ 国内推荐（TXT）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_lite.txt`
 
 ### 🇨🇳 国内汇整源（央视 + 卫视 + 地方 + 国内三方）
 - 🇨🇳 国内推荐（M3U）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn.m3u`
@@ -68,6 +76,15 @@
 - 🇨🇳 国内推荐（M3U）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_ipv4.m3u`
 - 🇨🇳 国内推荐（TXT）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_ipv4.txt`
 - 🇨🇳 GitHub 直连（M3U）：`https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_ipv4.m3u`
+
+### 🚀 国内纯 IPv6 高速源（家庭宽带 / 5G / 教育网骨干直连专享）
+- 🚀 国内推荐（M3U）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_ipv6.m3u`
+- 🚀 国内推荐（TXT）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_ipv6.txt`
+
+### 🗺️ 全国 31 省市独立分省源（`playlists/provinces/<省份拼音>.m3u` / `.txt`）
+- 📍 示例（广东）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/guangdong.m3u`
+- 📍 示例（浙江）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/zhejiang.m3u`
+- 📍 示例（北京 / 上海 / 江苏 / 山东 / 四川 / 湖南 / 湖北 ... 全 31 省）：可在 [在线监控门户](https://qingyan1012.github.io/streamtv-sources/) 一键检索与扫码复制。
 
 ### 🇨🇳 央视频道（CCTV 全套 + CGTN）
 - 🇨🇳 国内推荐（M3U）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_cctv.m3u`

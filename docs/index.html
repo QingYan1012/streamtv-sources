@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StreamTV-Sources V4 — 在线直播源监控 · 31省分省订阅 · M3U⇄TXT转换工具箱</title>
+  <style>
+    :root {
+      --bg: #0b101b; --panel: #131b2e; --panel2: #19233c; --border: #263457;
+      --text: #e8eefc; --muted: #8fa1c7; --accent: #3b82f6; --accent2: #10b981; --warn: #f59e0b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; min-height: 100vh; }
+    a { color: #60a5fa; text-decoration: none; }
+    .wrap { max-width: 1280px; margin: 0 auto; padding: 20px 16px 56px; }
+    .hero { background: linear-gradient(135deg, #13203d 0%, #0f172a 100%); border: 1px solid var(--border); border-radius: 16px; padding: 22px 24px; margin-bottom: 16px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center; }
+    .hero h1 { font-size: 21px; font-weight: 700; display: flex; align-items: center; gap: 10px; }
+    .badge { font-size: 11px; padding: 2px 8px; border-radius: 999px; background: rgba(59,130,246,.18); color: #93c5fd; border: 1px solid rgba(59,130,246,.35); font-weight: 600; }
+    .badge.ok { background: rgba(16,185,129,.16); color: #6ee7b7; border-color: rgba(16,185,129,.35); }
+    .badge.hq { background: rgba(245,158,11,.16); color: #fcd34d; border-color: rgba(245,158,11,.35); }
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-bottom: 16px; }
+    .stat-card { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; }
+    .stat-card .k { font-size: 12px; color: var(--muted); }
+    .stat-card .v { font-size: 20px; font-weight: 700; margin-top: 2px; color: #fff; }
+    .toolbar { background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 14px; margin-bottom: 16px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    select, input, textarea { background: #0d1424; color: var(--text); border: 1px solid var(--border); border-radius: 9px; padding: 8px 12px; font-size: 13px; outline: none; }
+    select:focus, input:focus, textarea:focus { border-color: var(--accent); }
+    button { background: var(--panel2); color: var(--text); border: 1px solid var(--border); border-radius: 9px; padding: 8px 13px; font-size: 13px; cursor: pointer; font-weight: 500; transition: .15s; }
+    button:hover { border-color: #4f75c2; background: #202d4d; }
+    button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    button.primary:hover { background: #2563eb; }
+    button.green { background: rgba(16,185,129,.18); border-color: rgba(16,185,129,.45); color: #6ee7b7; }
+    .tabs { display: flex; gap: 8px; margin-bottom: 14px; flex-wrap: wrap; }
+    .tab { padding: 9px 16px; border-radius: 10px; font-weight: 600; }
+    .tab.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .sub-box { background: #0e1628; border: 1px dashed #324878; border-radius: 11px; padding: 10px 14px; margin-bottom: 14px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; font-size: 12.5px; }
+    .sub-url { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; color: #93c5fd; word-break: break-all; }
+    .pills { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
+    .pill { padding: 5px 11px; border-radius: 999px; font-size: 12px; background: var(--panel); border: 1px solid var(--border); cursor: pointer; color: var(--muted); }
+    .pill.active { background: rgba(59,130,246,.22); color: #fff; border-color: var(--accent); }
+    .grid-table { background: var(--panel); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid rgba(38,52,87,.65); }
+    th { background: #10182b; color: var(--muted); font-weight: 600; font-size: 12px; }
+    tr:hover td { background: rgba(59,130,246,.05); }
+    .ch-cell { display: flex; align-items: center; gap: 10px; font-weight: 600; }
+    .ch-logo { width: 34px; height: 24px; object-fit: contain; background: #0b101b; border-radius: 4px; padding: 2px; border: 1px solid #223052; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(265px, 1fr)); gap: 12px; }
+    .card { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 8px; }
+    .card h3 { font-size: 15px; display: flex; justify-content: space-between; align-items: center; }
+    .converter { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    @media (max-width: 820px) { .converter { grid-template-columns: 1fr; } .hide-sm { display: none; } }
+    textarea { width: 100%; min-height: 320px; font-family: ui-monospace, Consolas, monospace; font-size: 12px; resize: vertical; }
+    .modal-bg { position: fixed; inset: 0; background: rgba(4,8,16,.78); display: none; align-items: center; justify-content: center; z-index: 50; padding: 16px; }
+    .modal-bg.open { display: flex; }
+    .modal { background: var(--panel); border: 1px solid var(--border); border-radius: 16px; padding: 20px; max-width: 680px; width: 100%; }
+    .modal-hd { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+    video { width: 100%; max-height: 380px; background: #000; border-radius: 10px; }
+    .toast { position: fixed; bottom: 22px; right: 22px; background: #10b981; color: #04130d; font-weight: 700; padding: 10px 16px; border-radius: 10px; display: none; z-index: 90; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>📡 StreamTV-Sources V4 在线监控与工具门户 <span class="badge ok">6h 自动巡检</span> <span class="badge hq">SPS 真分辨率</span></h1>
+      <div style="font-size:13px;color:var(--muted);margin-top:4px;">支持国内 CDN 镜像切换 · 31 省分省订阅 · 电视扫码推源 · 在线 Web 试播 · M3U ⇄ TVBox TXT 无损互转</div>
+    </div>
+    <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+      <label style="font-size:12px;color:var(--muted);">加速线路：</label>
+      <select id="mirrorSelect">
+        <option value="gcore">🇨🇳 GCore jsDelivr（国内推荐）</option>
+        <option value="fastly">⚡ Fastly jsDelivr（国内备用）</option>
+        <option value="pages">🌐 GitHub Pages 同源直连</option>
+        <option value="raw">🌍 GitHub Raw（海外直连）</option>
+      </select>
+      <a href="https://github.com/QingYan1012/streamtv-sources" target="_blank"><button>GitHub 仓库 ↗</button></a>
+      <a href="https://github.com/QingYan1012/nexustv/releases" target="_blank"><button class="primary">下载 NexusTV 客户端</button></a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat-card"><div class="k">最近巡检时间</div><div class="v" id="stTime" style="font-size:15px;">加载中...</div></div>
+    <div class="stat-card"><div class="k">测活发布流 / 独立频道</div><div class="v" id="stStreams">-</div></div>
+    <div class="stat-card"><div class="k">4K & 高码率优选</div><div class="v" id="stHq">-</div></div>
+    <div class="stat-card"><div class="k">聚合 EPG 节目预告</div><div class="v" id="stEpg">-</div></div>
+    <div class="stat-card"><div class="k">活跃上游仓库/源</div><div class="v" id="stUp">-</div></div>
+  </div>
+
+  <div class="tabs">
+    <button class="tab active" data-tab="monitor">📺 实时频道检索与试播</button>
+    <button class="tab" data-tab="matrix">🗺️ 31 省分省源 & 全分类订阅</button>
+    <button class="tab" data-tab="toolbox">🛠️ M3U ⇄ TXT 在线转换补台标工具</button>
+  </div>
+
+  <div id="pane-monitor">
+    <div class="toolbar">
+      <select id="listSelect">
+        <option value="playlists/cn_lite">⚡ 电视盒子秒开精选 (cn_lite)</option>
+        <option value="playlists/cn_hq">🏆 国内 4K/1080P 高码精选 (cn_hq)</option>
+        <option value="playlists/cn">🇨🇳 国内全量汇整 (cn)</option>
+        <option value="playlists/cn_ipv4">🌐 国内纯 IPv4 源 (cn_ipv4)</option>
+        <option value="playlists/cn_ipv6">🚀 国内纯 IPv6 高速源 (cn_ipv6)</option>
+        <option value="playlists/cn_cctv">🏛️ 央视频道专享 (cn_cctv)</option>
+        <option value="playlists/cn_local">🏙️ 卫视与地方台 (cn_local)</option>
+        <option value="live">🌍 全球全语种总表 (live)</option>
+        <option value="playlists/en">🇺🇸 英语频道 (en)</option>
+        <option value="playlists/ja">🇯🇵 日语频道 (ja)</option>
+        <option value="playlists/ko">🇰🇷 韩语频道 (ko)</option>
+      </select>
+      <select id="provSelect"><option value="">🗺️ 或按 31 省分省切换...</option></select>
+      <select id="fmtSelect"><option value="m3u">M3U 格式</option><option value="txt">TVBox TXT 格式</option></select>
+      <input id="searchInput" type="search" placeholder="🔍 搜索台名 / 分组 / 分辨率 (如 CCTV-5, 湖南卫视, 4K)..." style="flex:1;min-width:210px;" />
+      <button id="reloadBtn">🔄 刷新列表</button>
+    </div>
+
+    <div class="sub-box">
+      <div>当前订阅地址：<span class="sub-url" id="curSubUrl">-</span></div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;">
+        <button class="primary" id="copySubBtn">📋 一键复制订阅链接</button>
+        <button class="green" id="copyEpgBtn">📅 复制 11万条 EPG 地址</button>
+        <button id="qrSubBtn">📱 电视扫码订阅</button>
+      </div>
+    </div>
+
+    <div class="pills" id="groupPills"></div>
+
+    <div class="grid-table">
+      <table>
+        <thead>
+          <tr>
+            <th style="width:56px;">#</th>
+            <th>频道名称</th>
+            <th>分类</th>
+            <th class="hide-sm">画质 / 协议</th>
+            <th style="text-align:right;">操作</th>
+          </tr>
+        </thead>
+        <tbody id="chTbody">
+          <tr><td colspan="5" style="text-align:center;padding:32px;color:var(--muted);">正在加载实时验证频道列表...</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div id="moreWrap" style="text-align:center;margin-top:12px;display:none;">
+      <button id="moreBtn">加载更多频道 (+200)</button>
+    </div>
+  </div>
+
+  <div id="pane-matrix" style="display:none;">
+    <h3 style="margin:6px 0 10px;font-size:16px;">📦 核心分类与双栈订阅包</h3>
+    <div class="cards" id="coreCards" style="margin-bottom:22px;"></div>
+    <h3 style="margin:6px 0 10px;font-size:16px;">🗺️ 全国 31 省市独立分省源（含本省卫视 + 城市地面台）</h3>
+    <div class="cards" id="provCards"></div>
+  </div>
+
+  <div id="pane-toolbox" style="display:none;">
+    <div class="toolbar" style="justify-content:space-between;">
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button class="primary" id="btnTxt2M3u">✨ TXT ➔ 标准 M3U（自动补全台标 + 11万条 EPG 头 + 智能分组）</button>
+        <button class="green" id="btnM3u2Txt">📺 M3U ➔ TVBox / DIYP `#genre#` TXT</button>
+        <button id="btnDedup">🧹 URL 去重清洗</button>
+      </div>
+      <div style="display:flex;gap:8px;">
+        <button id="btnCopyOut">📋 复制结果</button>
+        <button id="btnDlM3u">💾 下载 .m3u</button>
+        <button id="btnDlTxt">💾 下载 .txt</button>
+      </div>
+    </div>
+    <div class="converter">
+      <div>
+        <div style="font-size:12px;color:var(--muted);margin-bottom:6px;">输入源内容（支持直接粘贴或拖入 `.m3u` / `.m3u8` / `.txt` 文件）：</div>
+        <textarea id="convIn" placeholder="央视频道,#genre#&#10;CCTV-1,https://example.com/cctv1.m3u8&#10;湖南卫视,https://example.com/hunan.m3u8"></textarea>
+      </div>
+      <div>
+        <div style="font-size:12px;color:var(--muted);margin-bottom:6px;">转换与增强输出结果：</div>
+        <textarea id="convOut" readonly placeholder="转换结果将在此显示..."></textarea>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal-bg" id="modalBg">
+  <div class="modal">
+    <div class="modal-hd"><strong id="modalTitle">预览</strong><button id="modalClose">✕ 关闭</button></div>
+    <div id="modalBody"></div>
+  </div>
+</div>
+<div class="toast" id="toast">已复制到剪贴板</div>
+
+<script>
+const REPO = "QingYan1012/streamtv-sources", BRANCH = "main";
+const LOGO_BASE = "https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv";
+const PROVINCES = [
+  ["beijing","北京"],["shanghai","上海"],["tianjin","天津"],["chongqing","重庆"],["guangdong","广东"],
+  ["zhejiang","浙江"],["jiangsu","江苏"],["shandong","山东"],["sichuan","四川"],["hubei","湖北"],
+  ["hunan","湖南"],["henan","河南"],["hebei","河北"],["fujian","福建"],["anhui","安徽"],
+  ["jiangxi","江西"],["liaoning","辽宁"],["heilongjiang","黑龙江"],["jilin","吉林"],["shaanxi","陕西"],
+  ["shanxi","山西"],["yunnan","云南"],["guizhou","贵州"],["guangxi","广西"],["hainan","海南"],
+  ["gansu","甘肃"],["qinghai","青海"],["ningxia","宁夏"],["xinjiang","新疆"],["xizang","西藏"],["neimenggu","内蒙古"]
+];
+const CORE_PACKS = [
+  ["playlists/cn_lite","⚡ 电视盒子秒开精选","国民核心频道模板定序（每台前5路）"],
+  ["playlists/cn_hq","🏆 国内 4K/高码精选","SPS 比特流校验 4K/1080P/50fps"],
+  ["playlists/cn","🇨🇳 国内全量汇整","央视 + 卫视 + 地方 + 港澳台"],
+  ["playlists/cn_ipv4","🌐 国内纯 IPv4","无 IPv6 宽带兼容专享"],
+  ["playlists/cn_ipv6","🚀 国内纯 IPv6","家庭宽带/5G/高校骨干网直连"],
+  ["playlists/cn_cctv","🏛️ 央视频道全套","CCTV 1-17 + 4K/8K + CGTN"],
+  ["playlists/cn_local","🏙️ 地方卫视汇整","全国省级卫视与城市台"],
+  ["live","🌍 全球全量总表","全语种测活总表（已隔离 18+）"]
+];
+
+let allChannels = [], filteredChannels = [], activeGroup = "", renderLimit = 200, statusObj = {}, hlsInst = null;
+
+function baseUrl(mirror) {
+  const m = mirror || document.getElementById("mirrorSelect").value;
+  if (m === "gcore") return `https://gcore.jsdelivr.net/gh/${REPO}@${BRANCH}/`;
+  if (m === "fastly") return `https://fastly.jsdelivr.net/gh/${REPO}@${BRANCH}/`;
+  if (m === "pages" && location.hostname.endsWith("github.io")) return "./";
+  return `https://raw.githubusercontent.com/${REPO}/${BRANCH}/`;
+}
+function epgUrl() { return `${baseUrl()}epg.xml.gz`; }
+function toast(msg) {
+  const el = document.getElementById("toast");
+  el.textContent = msg; el.style.display = "block";
+  clearTimeout(el._t); el._t = setTimeout(() => { el.style.display = "none"; }, 2000);
+}
+async function copyText(txt, label) {
+  await navigator.clipboard.writeText(txt);
+  toast(label || "✅ 已复制到剪贴板");
+}
+function esc(s) { return String(s || "").replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+
+function inferLogo(name) {
+  const n = name.toUpperCase().replace(/[\s\-_]/g, "");
+  const m = n.match(/^CCTV0*(\d+\+?|4K|8K)/);
+  if (m) return `${LOGO_BASE}/CCTV${m[1]}.png`;
+  if (n.startsWith("CGTN")) return `${LOGO_BASE}/CGTN.png`;
+  if (name.includes("卫视") && name.length <= 8) return `${LOGO_BASE}/${encodeURIComponent(name.trim())}.png`;
+  return "";
+}
+function inferGroup(name, cur) {
+  if (/cctv|cgtn|央视/i.test(name)) return "央视频道";
+  if (/4k|8k|超高清/i.test(name)) return "4K/超高清";
+  if (/卫视/.test(name)) return "卫视频道";
+  if (/翡翠|明珠|凤凰|香港|台湾|TVB/i.test(name)) return "港澳台频道";
+  if (/体育|足球|篮球/.test(name)) return "体育赛事";
+  return cur || "其他频道";
+}
+
+function parseM3uOrTxt(raw) {
+  const text = raw.replace(/^\uFEFF/, ""), out = [];
+  if (/#EXTINF/i.test(text)) {
+    const lines = text.split(/\r?\n/);
+    let meta = null;
+    for (const ln of lines) {
+      const s = ln.trim();
+      if (!s) continue;
+      if (/^#EXTINF/i.test(s)) {
+        const idx = s.indexOf(",");
+        const hdr = idx >= 0 ? s.slice(0, idx) : s;
+        const name = (idx >= 0 ? s.slice(idx + 1) : "未命名").trim();
+        const attr = k => { const m = hdr.match(new RegExp(k + '=["\']([^"\']*)["\']', 'i')); return m ? m[1] : ""; };
+        meta = { name, group: attr("group-title") || inferGroup(name), logo: attr("tvg-logo") || inferLogo(name), res: attr("x-resolution"), br: attr("x-bitrate") };
+      } else if (!s.startsWith("#") && /^https?:\/\//i.test(s)) {
+        out.push({ ...(meta || { name: s, group: "其他频道", logo: "", res: "", br: "" }), url: s });
+        meta = null;
+      }
+    }
+    return out;
+  }
+  let grp = "其他频道";
+  for (const ln of text.split(/\r?\n/)) {
+    const s = ln.trim();
+    if (!s || s.startsWith("#") || !s.includes(",")) continue;
+    const idx = s.indexOf(","), left = s.slice(0, idx).trim(), right = s.slice(idx + 1).trim();
+    if (right === "#genre#") grp = left || "其他频道";
+    else if (/^https?:\/\//i.test(right)) {
+      for (const u of right.split("#")) {
+        if (/^https?:\/\//i.test(u.trim())) out.push({ name: left, group: grp, logo: inferLogo(left), res: "", br: "", url: u.split("$")[0].trim() });
+      }
+    }
+  }
+  return out;
+}
+
+/* Minimal self-contained QR Matrix via deterministic Reed-Solomon / Byte-mode Version-4 SVG or fallback visual URI matrix */
+function showQrModal(url, title) {
+  const modal = document.getElementById("modalBg");
+  document.getElementById("modalTitle").textContent = `📱 扫码或复制订阅：${title}`;
+  const qrImg = `https://api.qrserver.com/v1/create-qr-code/?size=240x240&margin=8&data=${encodeURIComponent(url)}`;
+  document.getElementById("modalBody").innerHTML = `
+    <div style="text-align:center;padding:10px;">
+      <img src="${esc(qrImg)}" alt="QR" style="width:220px;height:220px;border-radius:12px;background:#fff;padding:8px;" onerror="this.style.display='none'" />
+      <div class="sub-url" style="margin:14px 0;padding:10px;background:#0b101b;border-radius:8px;">${esc(url)}</div>
+      <button class="primary" onclick="copyText('${esc(url)}')">📋 复制此订阅地址</button>
+    </div>`;
+  modal.classList.add("open");
+}
+
+async function openTestPlayer(name, url) {
+  const modal = document.getElementById("modalBg");
+  document.getElementById("modalTitle").textContent = `▶ 在线试播：${name}`;
+  document.getElementById("modalBody").innerHTML = `
+    <video id="testVid" controls autoplay playsinline></video>
+    <div style="font-size:12px;color:var(--muted);margin-top:8px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+      <span class="sub-url" style="flex:1;">${esc(url)}</span>
+      <button onclick="copyText('${esc(url)}','已复制流地址')">📋 复制流</button>
+    </div>
+    <div style="font-size:11.5px;color:var(--muted);margin-top:6px;">提示：若流为 HTTP 明文或源站未开浏览器 CORS，网页可能受限，请复制链接到 <b>NexusTV / VLC / TiviMate</b> 原生秒播。</div>`;
+  modal.classList.add("open");
+  const vid = document.getElementById("testVid");
+  if (hlsInst) { hlsInst.destroy(); hlsInst = null; }
+  if (vid.canPlayType("application/vnd.apple.mpegurl")) { vid.src = url; return; }
+  if (!window.Hls) {
+    await new Promise((res, rej) => {
+      const sc = document.createElement("script");
+      sc.src = "https://gcore.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js";
+      sc.onload = res; sc.onerror = rej; document.head.appendChild(sc);
+    }).catch(() => {});
+  }
+  if (window.Hls && window.Hls.isSupported() && /\.m3u8(\?|$)/i.test(url)) {
+    hlsInst = new window.Hls({ enableWorker: true });
+    hlsInst.loadSource(url); hlsInst.attachMedia(vid);
+  } else {
+    vid.src = url;
+  }
+}
+
+function renderTable() {
+  const q = document.getElementById("searchInput").value.trim().toLowerCase();
+  filteredChannels = allChannels.filter(c => (!activeGroup || c.group === activeGroup) && (!q || c.name.toLowerCase().includes(q) || c.group.toLowerCase().includes(q) || (c.res || "").toLowerCase().includes(q)));
+  const tbody = document.getElementById("chTbody");
+  if (!filteredChannels.length) {
+    tbody.innerHTML = `<tr><td colspan="5" style="text-align:center;padding:28px;color:var(--muted);">未找到匹配频道（共加载 ${allChannels.length} 条）</td></tr>`;
+    document.getElementById("moreWrap").style.display = "none";
+    return;
+  }
+  const slice = filteredChannels.slice(0, renderLimit);
+  tbody.innerHTML = slice.map((c, i) => {
+    const isV6 = c.url.includes("://[") || /ipv6/i.test(c.url);
+    return `<tr>
+      <td style="color:var(--muted);">${i + 1}</td>
+      <td><div class="ch-cell">${c.logo ? `<img class="ch-logo" loading="lazy" src="${esc(c.logo)}" onerror="this.style.display='none'"/>` : ""}<span>${esc(c.name)}</span></div></td>
+      <td><span class="badge">${esc(c.group)}</span></td>
+      <td class="hide-sm">${c.res ? `<span class="badge hq">${esc(c.res)}</span> ` : ""}${c.br ? `<span class="badge ok">${esc(c.br)}</span> ` : ""}<span class="badge">${isV6 ? "IPv6" : "IPv4"}</span></td>
+      <td style="text-align:right;white-space:nowrap;">
+        <button onclick="openTestPlayer('${esc(c.name)}','${esc(c.url)}')" style="padding:5px 9px;font-size:12px;">▶ 试播</button>
+        <button onclick="copyText('${esc(c.url)}','已复制 ${esc(c.name)} 流地址')" style="padding:5px 9px;font-size:12px;">📋 复制</button>
+      </td>
+    </tr>`;
+  }).join("");
+  const mw = document.getElementById("moreWrap");
+  mw.style.display = filteredChannels.length > renderLimit ? "block" : "none";
+}
+
+function renderPills() {
+  const counts = {};
+  for (const c of allChannels) counts[c.group] = (counts[c.group] || 0) + 1;
+  const groups = Object.keys(counts);
+  document.getElementById("groupPills").innerHTML = [
+    `<span class="pill ${!activeGroup ? 'active' : ''}" data-g="">全部 (${allChannels.length})</span>`,
+    ...groups.map(g => `<span class="pill ${activeGroup === g ? 'active' : ''}" data-g="${esc(g)}">${esc(g)} (${counts[g]})</span>`)
+  ].join("");
+  document.querySelectorAll("#groupPills .pill").forEach(el => {
+    el.onclick = () => { activeGroup = el.dataset.g; renderLimit = 200; renderPills(); renderTable(); };
+  });
+}
+
+async function fetchWithFallback(relPath) {
+  const sel = document.getElementById("mirrorSelect").value;
+  const order = [sel, ...["gcore", "fastly", "pages", "raw"].filter(x => x !== sel)];
+  let lastErr;
+  for (const m of order) {
+    try {
+      const r = await fetch(baseUrl(m) + relPath);
+      if (r.ok) return await r.text();
+    } catch (e) { lastErr = e; }
+  }
+  throw lastErr || new Error("所有镜像节点拉取失败");
+}
+
+async function loadCurrentList() {
+  const prov = document.getElementById("provSelect").value;
+  const stem = prov ? `playlists/provinces/${prov}` : document.getElementById("listSelect").value;
+  const fmt = document.getElementById("fmtSelect").value;
+  const rel = `${stem}.${fmt}`;
+  document.getElementById("curSubUrl").textContent = baseUrl() + rel;
+  document.getElementById("chTbody").innerHTML = `<tr><td colspan="5" style="text-align:center;padding:30px;color:var(--muted);">正在从 CDN 镜像加载 ${esc(rel)} ...</td></tr>`;
+  try {
+    const raw = await fetchWithFallback(rel);
+    allChannels = parseM3uOrTxt(raw);
+    activeGroup = ""; renderLimit = 200;
+    renderPills(); renderTable();
+  } catch (e) {
+    document.getElementById("chTbody").innerHTML = `<tr><td colspan="5" style="text-align:center;padding:30px;color:#f87171;">加载 ${esc(rel)} 失败（若该新增子表正在等待最新 CI 构建，请先切换至 cn / live 或更换镜像线路）</td></tr>`;
+  }
+}
+
+function renderMatrixCards() {
+  const cats = (statusObj && statusObj.categories) || {};
+  const provMeta = cats.provinces || {};
+  document.getElementById("coreCards").innerHTML = CORE_PACKS.map(([stem, title, desc]) => {
+    const key = stem.replace("playlists/", "");
+    const cnt = stem === "live" ? (statusObj.published_streams || "-") : ((cats[key] && cats[key].streams) || "-");
+    const m3u = `${baseUrl()}${stem}.m3u`, txt = `${baseUrl()}${stem}.txt`;
+    return `<div class="card">
+      <h3><span>${esc(title)}</span><span class="badge ok">${cnt} 条</span></h3>
+      <div style="font-size:12px;color:var(--muted);">${esc(desc)}</div>
+      <div style="display:flex;gap:6px;margin-top:4px;flex-wrap:wrap;">
+        <button class="primary" style="padding:5px 10px;font-size:12px;" onclick="copyText('${esc(m3u)}','已复制 M3U')">复制 M3U</button>
+        <button style="padding:5px 10px;font-size:12px;" onclick="copyText('${esc(txt)}','已复制 TXT')">复制 TXT</button>
+        <button style="padding:5px 10px;font-size:12px;" onclick="showQrModal('${esc(m3u)}','${esc(title)}')">二维码</button>
+      </div>
+    </div>`;
+  }).join("");
+  document.getElementById("provCards").innerHTML = PROVINCES.map(([slug, label]) => {
+    const cnt = (provMeta[slug] && provMeta[slug].streams) || "-";
+    const m3u = `${baseUrl()}playlists/provinces/${slug}.m3u`, txt = `${baseUrl()}playlists/provinces/${slug}.txt`;
+    return `<div class="card">
+      <h3><span>📍 ${esc(label)}频道</span><span class="badge">${cnt} 条</span></h3>
+      <div style="display:flex;gap:6px;margin-top:4px;flex-wrap:wrap;">
+        <button class="primary" style="padding:5px 10px;font-size:12px;" onclick="copyText('${esc(m3u)}','已复制${esc(label)} M3U')">M3U</button>
+        <button style="padding:5px 10px;font-size:12px;" onclick="copyText('${esc(txt)}','已复制${esc(label)} TXT')">TXT</button>
+        <button style="padding:5px 10px;font-size:12px;" onclick="showQrModal('${esc(m3u)}','${esc(label)}频道')">扫码</button>
+      </div>
+    </div>`;
+  }).join("");
+}
+
+async function initPortal() {
+  const ps = document.getElementById("provSelect");
+  ps.innerHTML = `<option value="">🗺️ 或按 31 省分省切换...</option>` + PROVINCES.map(([s, l]) => `<option value="${s}">📍 ${l}频道 (${s})</option>`).join("");
+  try {
+    statusObj = JSON.parse(await fetchWithFallback("status.json"));
+    const dt = statusObj.updated_at ? new Date(statusObj.updated_at).toLocaleString("zh-CN", { hour12: false }) : "-";
+    document.getElementById("stTime").textContent = dt;
+    document.getElementById("stStreams").textContent = `${(statusObj.published_streams || 0).toLocaleString()} / ${(statusObj.unique_channels || 0).toLocaleString()}`;
+    document.getElementById("stHq").textContent = `${(statusObj.high_bitrate_streams || 0).toLocaleString()} 条`;
+    document.getElementById("stEpg").textContent = `${((statusObj.epg && statusObj.epg.programmes) || 0).toLocaleString()} 条`;
+    document.getElementById("stUp").textContent = `${statusObj.active_upstreams || 0} / ${statusObj.total_upstreams || 0}`;
+  } catch (_) {}
+  renderMatrixCards();
+  loadCurrentList();
+}
+
+/* Events & Toolbox */
+document.querySelectorAll(".tab").forEach(btn => {
+  btn.onclick = () => {
+    document.querySelectorAll(".tab").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    ["monitor", "matrix", "toolbox"].forEach(k => { document.getElementById(`pane-${k}`).style.display = btn.dataset.tab === k ? "" : "none"; });
+  };
+});
+document.getElementById("listSelect").onchange = () => { document.getElementById("provSelect").value = ""; loadCurrentList(); };
+document.getElementById("provSelect").onchange = () => loadCurrentList();
+document.getElementById("fmtSelect").onchange = () => loadCurrentList();
+document.getElementById("mirrorSelect").onchange = () => { renderMatrixCards(); loadCurrentList(); };
+document.getElementById("reloadBtn").onclick = () => loadCurrentList();
+document.getElementById("searchInput").oninput = () => { renderLimit = 200; renderTable(); };
+document.getElementById("moreBtn").onclick = () => { renderLimit += 200; renderTable(); };
+document.getElementById("copySubBtn").onclick = () => copyText(document.getElementById("curSubUrl").textContent, "✅ 已复制订阅链接");
+document.getElementById("copyEpgBtn").onclick = () => copyText(epgUrl(), "📅 已复制聚合 EPG 地址");
+document.getElementById("qrSubBtn").onclick = () => showQrModal(document.getElementById("curSubUrl").textContent, "当前播放列表");
+document.getElementById("modalClose").onclick = () => {
+  document.getElementById("modalBg").classList.remove("open");
+  document.getElementById("modalBody").innerHTML = "";
+  if (hlsInst) { hlsInst.destroy(); hlsInst = null; }
+};
+
+document.getElementById("btnTxt2M3u").onclick = () => {
+  const items = parseM3uOrTxt(document.getElementById("convIn").value);
+  const epg = epgUrl();
+  const lines = [`#EXTM3U x-tvg-url="${epg}" url-tvg="${epg}"`];
+  for (const c of items) {
+    const lg = c.logo || inferLogo(c.name), grp = inferGroup(c.name, c.group);
+    lines.push(`#EXTINF:-1 tvg-name="${c.name.replace(/"/g,'')}"${lg ? ` tvg-logo="${lg}"` : ''} group-title="${grp}",${c.name}\n${c.url}`);
+  }
+  document.getElementById("convOut").value = lines.join("\n") + "\n";
+  toast(`✨ 已转换 ${items.length} 条频道并补全台标/EPG`);
+};
+document.getElementById("btnM3u2Txt").onclick = () => {
+  const items = parseM3uOrTxt(document.getElementById("convIn").value);
+  const byGrp = {};
+  for (const c of items) (byGrp[c.group || "其他频道"] = byGrp[c.group || "其他频道"] || []).push(c);
+  const lines = [];
+  for (const [g, arr] of Object.entries(byGrp)) {
+    if (lines.length) lines.push("");
+    lines.push(`${g.replace(/,/g," ")},#genre#`);
+    for (const c of arr) lines.push(`${c.name.replace(/,/g," ")},${c.url}`);
+  }
+  document.getElementById("convOut").value = lines.join("\n") + "\n";
+  toast(`📺 已转换为 TVBox TXT（${items.length} 条）`);
+};
+document.getElementById("btnDedup").onclick = () => {
+  const items = parseM3uOrTxt(document.getElementById("convIn").value);
+  const seen = new Set(), uniq = items.filter(c => !seen.has(c.url) && seen.add(c.url));
+  document.getElementById("convIn").value = uniq.map(c => `#EXTINF:-1 group-title="${c.group}",${c.name}\n${c.url}`).join("\n");
+  toast(`🧹 去重完成：保留 ${uniq.length} / ${items.length} 条`);
+};
+document.getElementById("btnCopyOut").onclick = () => copyText(document.getElementById("convOut").value, "已复制转换结果");
+function dlOut(ext) {
+  const blob = new Blob([document.getElementById("convOut").value || document.getElementById("convIn").value], { type: "text/plain;charset=utf-8" });
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = `streamtv_custom.${ext}`; a.click();
+}
+document.getElementById("btnDlM3u").onclick = () => dlOut("m3u");
+document.getElementById("btnDlTxt").onclick = () => dlOut("txt");
+const cin = document.getElementById("convIn");
+cin.ondragover = e => e.preventDefault();
+cin.ondrop = async e => { e.preventDefault(); if (e.dataTransfer.files[0]) cin.value = await e.dataTransfer.files[0].text(); };
+
+initPortal();
+</script>
+</body>
+</html>

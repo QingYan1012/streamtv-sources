@@ -1,0 +1,459 @@
+#!/usr/bin/env python3
+"""V4 Bitstream Inspector (MPEG-TS PAT/PMT/SDT + H.264/HEVC SPS), Alias/Blacklist/Stability & Provincial/Lite Packager."""
+from __future__ import annotations
+import collections, functools, json, pathlib, re, zlib
+
+TS_PKT, TS_SYNC = 188, 0x47
+
+PROVINCE_SPECS: tuple[tuple[str, str, re.Pattern[str]], ...] = tuple(
+    (slug, label, re.compile(pat))
+    for slug, label, pat in (
+        ("beijing", "北京", r"北京|brtv|btv|卡酷"),
+        ("shanghai", "上海", r"上海|东方卫视|东方影视|五星体育|炫动|纪实人文|第一财经"),
+        ("tianjin", "天津", r"天津"),
+        ("chongqing", "重庆", r"重庆"),
+        ("guangdong", "广东", r"广东|广州|深圳|珠江|大湾区|南方|嘉佳|佛山|东莞|汕头|珠海|惠州|中山|江门|湛江|茂名|梅州|潮州"),
+        ("zhejiang", "浙江", r"浙江|杭州|宁波|温州|嘉兴|湖州|绍兴|金华|台州|钱江|之江"),
+        ("jiangsu", "江苏", r"江苏|南京|无锡|徐州|常州|苏州|南通|扬州|镇江|泰州|优漫"),
+        ("shandong", "山东", r"山东|济南|青岛|烟台|潍坊|济宁|临沂|威海|齐鲁"),
+        ("sichuan", "四川", r"四川|成都|绵阳|泸州|德阳|宜宾|南充|康巴"),
+        ("hubei", "湖北", r"湖北|武汉|宜昌|襄阳|荆州|黄石|十堰"),
+        ("hunan", "湖南", r"湖南|长沙|株洲|湘潭|衡阳|岳阳|常德|金鹰|芒果|潇湘|茶频道|快乐垂钓"),
+        ("henan", "河南", r"河南|郑州|洛阳|开封|南阳|新乡|安阳|商丘"),
+        ("hebei", "河北", r"河北|石家庄|唐山|保定|邯郸|秦皇岛|沧州"),
+        ("fujian", "福建", r"福建|东南卫视|福州|厦门|泉州|漳州|莆田|海峡"),
+        ("anhui", "安徽", r"安徽|合肥|芜湖|蚌埠|马鞍山|安庆|阜阳"),
+        ("jiangxi", "江西", r"江西|南昌|九江|赣州|景德镇|宜春|上饶"),
+        ("liaoning", "辽宁", r"辽宁|沈阳|大连|鞍山|抚顺|锦州|营口"),
+        ("heilongjiang", "黑龙江", r"黑龙江|哈尔滨|齐齐哈尔|牡丹江|佳木斯|大庆"),
+        ("jilin", "吉林", r"吉林|长春|延边|四平|通化"),
+        ("shaanxi", "陕西", r"陕西|西安|宝鸡|咸阳|渭南|延安|榆林|农林卫视"),
+        ("shanxi", "山西", r"山西|太原|大同|长治|晋城|临汾|运城"),
+        ("yunnan", "云南", r"云南|昆明|曲靖|玉溪|大理|丽江|西双版纳"),
+        ("guizhou", "贵州", r"贵州|贵阳|遵义|六盘水|安顺|黔南"),
+        ("guangxi", "广西", r"广西|南宁|柳州|桂林|梧州|北海|玉林"),
+        ("hainan", "海南", r"海南|海口|三亚|三沙|旅游卫视"),
+        ("gansu", "甘肃", r"甘肃|兰州|天水|酒泉|张掖|敦煌"),
+        ("qinghai", "青海", r"青海|西宁|海东|安多"),
+        ("ningxia", "宁夏", r"宁夏|银川|石嘴山|吴忠"),
+        ("xinjiang", "新疆", r"新疆|乌鲁木齐|兵团|伊犁|喀什|克拉玛依"),
+        ("xizang", "西藏", r"西藏|拉萨|日喀则|林芝"),
+        ("neimenggu", "内蒙古", r"内蒙|呼和浩特|包头|鄂尔多斯|赤峰"),
+    )
+)
+
+DEFAULT_ALIASES: dict[str, tuple[str, str]] = {
+    "cctv5plus": ("cctv5+", "CCTV-5+"),
+    "央视体育赛事": ("cctv5+", "CCTV-5+"),
+    "cctv5体育赛事": ("cctv5+", "CCTV-5+"),
+    "cgtndocumentary": ("cgtn纪录", "CGTN纪录"),
+    "cgtn纪录频道": ("cgtn纪录", "CGTN纪录"),
+    "凤凰卫视中文": ("凤凰中文", "凤凰中文"),
+    "凤凰卫视中文台": ("凤凰中文", "凤凰中文"),
+    "phoenixchinese": ("凤凰中文", "凤凰中文"),
+    "凤凰卫视资讯": ("凤凰资讯", "凤凰资讯"),
+    "凤凰卫视资讯台": ("凤凰资讯", "凤凰资讯"),
+    "phoenixinfonews": ("凤凰资讯", "凤凰资讯"),
+    "凤凰卫视香港": ("凤凰香港", "凤凰香港"),
+    "凤凰卫视香港台": ("凤凰香港", "凤凰香港"),
+    "tvb翡翠": ("翡翠台", "翡翠台"),
+    "tvb翡翠台": ("翡翠台", "翡翠台"),
+    "无线翡翠": ("翡翠台", "翡翠台"),
+    "无线翡翠台": ("翡翠台", "翡翠台"),
+    "tvb明珠": ("明珠台", "明珠台"),
+    "tvb明珠台": ("明珠台", "明珠台"),
+    "无线明珠": ("明珠台", "明珠台"),
+    "无线明珠台": ("明珠台", "明珠台"),
+    "gdtv体育": ("广东体育", "广东体育"),
+    "广东体育频道": ("广东体育", "广东体育"),
+    "上海东方卫视": ("东方卫视", "东方卫视"),
+    "福建东南卫视": ("东南卫视", "东南卫视"),
+    "旅游卫视": ("海南卫视", "海南卫视"),
+    "南方卫视": ("大湾区卫视", "大湾区卫视"),
+    "广东南方卫视": ("大湾区卫视", "大湾区卫视"),
+    "btv北京卫视": ("北京卫视", "北京卫视"),
+    "brtv北京卫视": ("北京卫视", "北京卫视"),
+}
+
+DEFAULT_LITE_ORDER: tuple[str, ...] = (
+    "cctv1", "cctv2", "cctv3", "cctv4", "cctv5", "cctv5+", "cctv6", "cctv7", "cctv8", "cctv9",
+    "cctv10", "cctv11", "cctv12", "cctv13", "cctv14", "cctv15", "cctv16", "cctv17", "cctv4k", "cctv8k",
+    "cgtn", "cgtn纪录", "湖南卫视", "浙江卫视", "江苏卫视", "东方卫视", "北京卫视", "广东卫视", "深圳卫视", "山东卫视",
+    "四川卫视", "湖北卫视", "安徽卫视", "河南卫视", "天津卫视", "重庆卫视", "东南卫视", "江西卫视", "辽宁卫视", "黑龙江卫视",
+    "吉林卫视", "河北卫视", "山西卫视", "陕西卫视", "广西卫视", "云南卫视", "贵州卫视", "海南卫视", "甘肃卫视", "青海卫视",
+    "宁夏卫视", "新疆卫视", "西藏卫视", "内蒙古卫视", "大湾区卫视", "凤凰中文", "凤凰资讯", "凤凰香港", "翡翠台", "明珠台",
+    "广东体育", "五星体育", "金鹰卡通", "卡酷少儿", "嘉佳卡通", "第一财经",
+)
+
+_POISON_URL_RE = re.compile(r"/(?:placard|testcard|offline|expired|ban|copyright_block|error_loop)(?:[._/-]|$)", re.I)
+
+
+class _BitReader:
+    __slots__ = ("b", "n", "p")
+
+    def __init__(self, rbsp: bytes) -> None:
+        self.b, self.n, self.p = rbsp, len(rbsp) * 8, 0
+
+    def u(self, k: int) -> int:
+        if k <= 0 or self.p + k > self.n:
+            if k == 0:
+                return 0
+            raise EOFError
+        v = 0
+        for _ in range(k):
+            v = (v << 1) | ((self.b[self.p >> 3] >> (7 - (self.p & 7))) & 1)
+            self.p += 1
+        return v
+
+    def skip(self, k: int) -> None:
+        if self.p + k > self.n:
+            raise EOFError
+        self.p += k
+
+    def ue(self) -> int:
+        z = 0
+        while self.u(1) == 0:
+            z += 1
+            if z > 31:
+                raise ValueError
+        return ((1 << z) - 1 + self.u(z)) if z else 0
+
+    def se(self) -> int:
+        v = self.ue()
+        return ((v + 1) >> 1) if (v & 1) else -(v >> 1)
+
+
+def _unescape_rbsp(nal: bytes, limit: int = 160) -> bytes:
+    out, i, end = bytearray(), 0, min(len(nal), limit)
+    while i < end:
+        if i + 2 < end and nal[i] == 0 and nal[i + 1] == 0 and nal[i + 2] == 3:
+            out.append(0)
+            out.append(0)
+            i += 3
+        else:
+            out.append(nal[i])
+            i += 1
+    return bytes(out)
+
+
+def parse_h264_sps(nal_body: bytes) -> tuple[int, int, int]:
+    """Parse H.264 SPS RBSP (excluding 1B NAL header) -> (width, height, fps)."""
+    br = _BitReader(_unescape_rbsp(nal_body))
+    prof = br.u(8)
+    br.skip(16)
+    br.ue()
+    chroma = 1
+    if prof in (100, 110, 122, 244, 44, 83, 86, 118, 128, 138, 139, 134, 135):
+        chroma = br.ue()
+        if chroma == 3:
+            br.skip(1)
+        br.ue()
+        br.ue()
+        br.skip(1)
+        if br.u(1):
+            for idx in range(8 if chroma != 3 else 12):
+                if br.u(1):
+                    nxt, last = 8, 8
+                    for _ in range(16 if idx < 6 else 64):
+                        if nxt != 0:
+                            nxt = (last + br.se() + 256) % 256
+                        last = nxt if nxt != 0 else last
+    br.ue()
+    poc = br.ue()
+    if poc == 0:
+        br.ue()
+    elif poc == 1:
+        br.skip(1)
+        br.se()
+        br.se()
+        for _ in range(min(br.ue(), 256)):
+            br.se()
+    br.ue()
+    br.skip(1)
+    w_mbs, h_units, mbs_only = br.ue(), br.ue(), br.u(1)
+    if not mbs_only:
+        br.skip(1)
+    br.skip(1)
+    cl = cr = ct = cb = 0
+    if br.u(1):
+        cl, cr, ct, cb = br.ue(), br.ue(), br.ue(), br.ue()
+    sub_w = 1 if chroma in (0, 3) else 2
+    sub_h = (2 if chroma == 1 else 1) * (2 - mbs_only)
+    w = (w_mbs + 1) * 16 - sub_w * (cl + cr)
+    h = (2 - mbs_only) * (h_units + 1) * 16 - sub_h * (ct + cb)
+    if not (160 <= w <= 8192 and 120 <= h <= 4352 and (w & 1) == 0 and (h & 1) == 0):
+        return 0, 0, 0
+    fps = 0
+    try:
+        if br.u(1):
+            if br.u(1) and br.u(8) == 255:
+                br.skip(32)
+            if br.u(1):
+                br.skip(1)
+            if br.u(1):
+                br.skip(4)
+                if br.u(1):
+                    br.skip(24)
+            if br.u(1):
+                br.ue()
+                br.ue()
+            if br.u(1):
+                units, scale = br.u(32), br.u(32)
+                if units > 0 and scale > 0:
+                    rf = scale / (2.0 * units)
+                    if rf < 18.0 and (scale / units) <= 120.5:
+                        rf = scale / float(units)
+                    if 10.0 <= rf <= 120.5:
+                        fps = int(round(rf))
+    except (EOFError, ValueError):
+        pass
+    return w, h, fps
+
+
+def parse_hevc_sps(nal_body: bytes) -> tuple[int, int]:
+    """Parse H.265/HEVC SPS RBSP (excluding 2B NAL header) -> (width, height)."""
+    br = _BitReader(_unescape_rbsp(nal_body))
+    br.skip(4)
+    max_sub = br.u(3)
+    br.skip(1 + 96)
+    sub_flags = [(br.u(1), br.u(1)) for _ in range(max_sub)]
+    if max_sub > 0:
+        br.skip((8 - max_sub) * 2)
+    for pp, lp in sub_flags:
+        if pp:
+            br.skip(88)
+        if lp:
+            br.skip(8)
+    br.ue()
+    chroma = br.ue()
+    if chroma == 3:
+        br.skip(1)
+    w, h = br.ue(), br.ue()
+    if br.u(1):
+        wl, wr, wt, wb = br.ue(), br.ue(), br.ue(), br.ue()
+        w -= (2 if chroma in (1, 2) else 1) * (wl + wr)
+        h -= (2 if chroma == 1 else 1) * (wt + wb)
+    return (w, h) if (160 <= w <= 8192 and 120 <= h <= 4352 and (w & 1) == 0 and (h & 1) == 0) else (0, 0)
+
+
+def _decode_dvb_str(raw: bytes) -> str:
+    if not raw:
+        return ""
+    b = raw[1:] if raw[0] < 0x20 else raw
+    for enc in (("utf-8", "gb18030") if raw[0] == 0x15 else (("big5", "utf-8") if raw[0] == 0x14 else ("utf-8", "gb18030"))):
+        try:
+            return b.decode(enc).strip()
+        except UnicodeDecodeError:
+            continue
+    return b.decode("gb18030", errors="ignore").strip()
+
+
+def _parse_sdt_section(sec: bytes) -> str:
+    if len(sec) < 15 or sec[0] != 0x42:
+        return ""
+    slen = min(len(sec), 3 + (((sec[1] & 0x0F) << 8) | sec[2]) - 4)
+    pos = 11
+    while pos + 5 <= slen:
+        dlen = ((sec[pos + 3] & 0x0F) << 8) | sec[pos + 4]
+        dp, dend = pos + 5, min(slen, pos + 5 + dlen)
+        while dp + 2 <= dend:
+            tag, l0 = sec[dp], sec[dp + 1]
+            if tag == 0x48 and dp + 2 + l0 <= dend and l0 >= 3:
+                d = sec[dp + 2 : dp + 2 + l0]
+                np = 2 + d[1]
+                if np < len(d) and (nm := _decode_dvb_str(d[np + 1 : np + 1 + d[np]])):
+                    return nm
+            dp += 2 + l0
+        pos += 5 + dlen
+    return ""
+
+
+def _iter_nals(buf: bytes):
+    i, n = 0, len(buf) - 4
+    while i < n:
+        idx = buf.find(b"\x00\x00\x01", i)
+        if idx < 0:
+            break
+        nxt = buf.find(b"\x00\x00\x01", idx + 3)
+        end = nxt if nxt >= 0 else len(buf)
+        if idx + 3 < end:
+            yield buf[idx + 3 : min(end, idx + 180)]
+        i = idx + 3
+
+
+@functools.lru_cache(maxsize=256)
+def inspect_ts_bitstream(data: bytes) -> tuple[int, int, int, str, str]:
+    """Zero-FFmpeg MPEG-TS PAT/PMT/SDT + H.264/HEVC SPS parser -> (width, height, fps, codec, sdt_name)."""
+    n = len(data)
+    if n < TS_PKT * 3:
+        return 0, 0, 0, "", ""
+    sync = next((i for i in range(min(n - TS_PKT * 2, TS_PKT * 3)) if data[i] == TS_SYNC and data[i + TS_PKT] == TS_SYNC and data[i + TS_PKT * 2] == TS_SYNC), -1)
+    if sync < 0:
+        return 0, 0, 0, "", ""
+    pmt_pids: set[int] = set()
+    vid_codecs: dict[int, str] = {}
+    psi_bufs: dict[int, bytearray] = {}
+    pes_bufs: dict[int, bytearray] = collections.defaultdict(bytearray)
+    sdt_name = ""
+    for off in range(sync, min(n - TS_PKT + 1, sync + TS_PKT * 88), TS_PKT):
+        if data[off] != TS_SYNC:
+            break
+        pusi = bool(data[off + 1] & 0x40)
+        pid = ((data[off + 1] & 0x1F) << 8) | data[off + 2]
+        afc = (data[off + 3] >> 4) & 0x03
+        if pid == 0x1FFF or not (afc & 0x01):
+            continue
+        p = off + 4 + ((1 + data[off + 4]) if (afc & 0x02) else 0)
+        if p >= off + TS_PKT:
+            continue
+        pay = data[p : off + TS_PKT]
+        if pid == 0 or pid == 0x0011 or pid in pmt_pids:
+            if pusi:
+                ptr = pay[0]
+                psi_bufs[pid] = bytearray(pay[1 + ptr :])
+            elif pid in psi_bufs:
+                psi_bufs[pid].extend(pay)
+            sec = psi_bufs.get(pid)
+            if not sec or len(sec) < 8:
+                continue
+            need = 3 + (((sec[1] & 0x0F) << 8) | sec[2])
+            if len(sec) < need:
+                continue
+            if pid == 0 and sec[0] == 0x00:
+                for q in range(8, need - 4, 4):
+                    if ((sec[q] << 8) | sec[q + 1]) != 0:
+                        pmt_pids.add(((sec[q + 2] & 0x1F) << 8) | sec[q + 3])
+            elif pid == 0x0011 and not sdt_name:
+                sdt_name = _parse_sdt_section(bytes(sec[:need]))
+            elif pid in pmt_pids and sec[0] == 0x02 and need >= 16:
+                q = 12 + (((sec[10] & 0x0F) << 8) | sec[11])
+                while q + 5 <= need - 4:
+                    st, epid, ilen = sec[q], ((sec[q + 1] & 0x1F) << 8) | sec[q + 2], ((sec[q + 3] & 0x0F) << 8) | sec[q + 4]
+                    if st in (0x1B, 0x24, 0x02, 0x42):
+                        vid_codecs[epid] = "HEVC" if st == 0x24 else ("H264" if st == 0x1B else "MPEG2")
+                    q += 5 + ilen
+        elif len(pes_bufs[pid]) < 12288:
+            pes_bufs[pid].extend(pay)
+    codec = "HEVC" if "HEVC" in vid_codecs.values() else (next(iter(vid_codecs.values()), ""))
+    cand_pids = [*vid_codecs.keys(), *(k for k in pes_bufs if k not in vid_codecs)]
+    for cpid in cand_pids:
+        hint = vid_codecs.get(cpid, "")
+        for nal in _iter_nals(bytes(pes_bufs[cpid])):
+            b0 = nal[0]
+            if (b0 & 0x80) != 0:
+                continue
+            if hint != "H264" and len(nal) >= 8 and ((b0 >> 1) & 0x3F) == 33 and (nal[1] & 0x07) >= 1:
+                try:
+                    w, h = parse_hevc_sps(nal[2:])
+                    if w and h:
+                        return w, h, 0, "HEVC", sdt_name
+                except (EOFError, ValueError):
+                    pass
+            if hint != "HEVC" and len(nal) >= 6 and (b0 & 0x1F) == 7 and ((b0 >> 5) & 0x03) != 0:
+                try:
+                    w, h, fps = parse_h264_sps(nal[1:])
+                    if w and h:
+                        return w, h, fps, "H264", sdt_name
+                except (EOFError, ValueError):
+                    pass
+    return 0, 0, 0, codec, sdt_name
+
+
+def load_v4_rules(root: pathlib.Path) -> tuple[dict[str, tuple[str, str]], tuple[str, ...], tuple[str, ...], tuple[str, ...]]:
+    """Load optional sources/{alias,blacklist,whitelist,template_cn_lite}.txt merged with built-in defaults."""
+    sdir = root / "sources"
+    aliases = dict(DEFAULT_ALIASES)
+    if (ap := sdir / "alias.txt").exists():
+        for ln in ap.read_text(encoding="utf-8-sig", errors="replace").splitlines():
+            if (s := ln.strip()) and not s.startswith("#") and "," in s:
+                parts = [x.strip() for x in s.split(",") if x.strip()]
+                if len(parts) >= 2:
+                    canon_disp = parts[0]
+                    canon_key = re.sub(r"[\s\-_.()\[\]（）【】]+", "", canon_disp.lower())
+                    for al in parts:
+                        ak = re.sub(r"[\s\-_.()\[\]（）【】]+", "", al.lower())
+                        if ak:
+                            aliases[ak] = (canon_key, canon_disp)
+    bl = tuple(
+        s.lower()
+        for raw in ((sdir / "blacklist.txt").read_text(encoding="utf-8-sig", errors="replace").splitlines() if (sdir / "blacklist.txt").exists() else ())
+        if (s := raw.strip()) and not s.startswith("#")
+    )
+    wl = tuple(
+        s.lower()
+        for raw in ((sdir / "whitelist.txt").read_text(encoding="utf-8-sig", errors="replace").splitlines() if (sdir / "whitelist.txt").exists() else ())
+        if (s := raw.strip()) and not s.startswith("#")
+    )
+    lite_keys: list[str] = []
+    if (tp := sdir / "template_cn_lite.txt").exists():
+        for ln in tp.read_text(encoding="utf-8-sig", errors="replace").splitlines():
+            if (s := ln.strip()) and not s.startswith("#") and not s.endswith("#genre#"):
+                ch = s.split(",", 1)[1].strip() if "," in s else s
+                nk = re.sub(r"[\s\-_.()\[\]（）【】]+", "", ch.lower())
+                nk = aliases.get(nk, (nk, ch))[0]
+                if nk and nk not in lite_keys:
+                    lite_keys.append(nk)
+    return aliases, bl, wl, (tuple(lite_keys) if lite_keys else DEFAULT_LITE_ORDER)
+
+
+def is_blacklisted_url(url: str, extra_bl: tuple[str, ...] = ()) -> bool:
+    low = url.lower()
+    return bool(_POISON_URL_RE.search(low) or (extra_bl and any(b in low for b in extra_bl)))
+
+
+def url_stability_id(url: str) -> str:
+    return f"{zlib.crc32(url.encode('utf-8')) & 0xFFFFFFFF:08x}"
+
+
+def load_stability_table(root: pathlib.Path) -> dict[str, list[int]]:
+    p = root / "playlists" / ".stability.json"
+    if not p.exists():
+        return {}
+    try:
+        obj = json.loads(p.read_text(encoding="utf-8"))
+        return {str(k): [int(v[0]) & 0xFF, int(v[1])] for k, v in obj.items() if isinstance(v, list) and len(v) == 2} if isinstance(obj, dict) else {}
+    except Exception:  # noqa: BLE001
+        return {}
+
+
+def update_and_save_stability(root: pathlib.Path, prev: dict[str, list[int]], healthy_latencies: dict[str, int], *, cap: int = 36000) -> dict[str, list[int]]:
+    nxt: dict[str, list[int]] = {}
+    for uid, lat in healthy_latencies.items():
+        old = prev.get(uid)
+        mask = (((old[0] << 1) | 1) & 0xFF) if old else 1
+        ewma = int(old[1] * 0.6 + lat * 0.4) if old else lat
+        nxt[uid] = [mask, ewma]
+    for uid, old in prev.items():
+        if uid not in nxt and (m := (old[0] << 1) & 0xFF):
+            nxt[uid] = [m, old[1]]
+    if len(nxt) > cap:
+        nxt = dict(sorted(nxt.items(), key=lambda kv: (-kv[1][0].bit_count(), kv[1][1]))[:cap])
+    out_p = root / "playlists" / ".stability.json"
+    out_p.parent.mkdir(parents=True, exist_ok=True)
+    tmp = out_p.with_name(".stability.json.tmp")
+    tmp.write_text(json.dumps(nxt, separators=(",", ":")), encoding="utf-8")
+    tmp.replace(out_p)
+    return nxt
+
+
+def build_lite_and_provinces(
+    entries: list,
+    *,
+    norm_fn,
+    lite_order: tuple[str, ...] = DEFAULT_LITE_ORDER,
+    lite_per_ch: int = 5,
+) -> tuple[list, dict[str, tuple[str, list]]]:
+    """Build template-ordered cn_lite entries + 31 provincial sub-playlists from packaged normal entries."""
+    by_norm: dict[str, list] = collections.defaultdict(list)
+    prov_buckets: dict[str, list] = {slug: [] for slug, _, _ in PROVINCE_SPECS}
+    for e in entries:
+        nk = norm_fn(e.name)
+        if len(by_norm[nk]) < lite_per_ch:
+            by_norm[nk].append(e)
+        hay = f"{e.name} {e.group}".lower()
+        for slug, _, rx in PROVINCE_SPECS:
+            if rx.search(hay):
+                prov_buckets[slug].append(e)
+    lite = [e for nk in lite_order for e in by_norm.get(nk, ())]
+    provs = {slug: (label, prov_buckets[slug]) for slug, label, _ in PROVINCE_SPECS if prov_buckets[slug]}
+    return lite, provs

@@ -17,17 +17,19 @@
 
 | 분류 | 파일 | 수량 | 비고 |
 | :--- | :--- | ---: | :--- |
-| 🌐 전체 정상 채널 | `live.m3u` / `live.txt` | **21,414** | 중복 제거 `14,166`개 채널 (고화질 우선, 18+ 제외) |
-| 🇨🇳 중국어 (`zh` / `cn`) | `playlists/zh.m3u` / `cn.m3u` | **16,298** | CCTV + 지역 + 서드파티 |
-| 🇨🇳 중국 고비트레이트 엄선 | `playlists/cn_hq.m3u` / `cn_hq.txt` | **5,429** | 4K / 1080P / 50fps / >=2.5Mbps |
-| 🇨🇳 중국 국내 IPv4 전용 | `playlists/cn_ipv4.m3u` / `cn_ipv4.txt` | **16,298** | IPv6 제외 중국 내 접속 최적화 |
+| 🌐 전체 정상 채널 | `live.m3u` / `live.txt` | **21,398** | 중복 제거 `14,159`개 채널 (고화질 우선, 18+ 제외) |
+| ⚡ TV박스 초고속 엄선 | `playlists/cn_lite.m3u` / `cn_lite.txt` | **330** | 핵심 채널 템플릿 정렬 |
+| 🇨🇳 중국어 (`zh` / `cn`) | `playlists/zh.m3u` / `cn.m3u` | **16,291** | CCTV + 지역 + 31개 성별 목록 |
+| 🇨🇳 중국 고비트레이트 엄선 | `playlists/cn_hq.m3u` / `cn_hq.txt` | **5,360** | 4K / 1080P / 50fps / >=2.5Mbps |
+| 🇨🇳 중국 국내 IPv4 전용 | `playlists/cn_ipv4.m3u` / `cn_ipv4.txt` | **16,291** | IPv6 제외 중국 내 접속 최적화 |
+| 🚀 중국 국내 IPv6 전용 | `playlists/cn_ipv6.m3u` / `cn_ipv6.txt` | **0** | 네이티브 IPv6 고속 스트림 |
 | 🇨🇳 CCTV / CGTN | `playlists/cn_cctv.m3u` | **851** | CCTV 4K/8K 및 CGTN (고화질 `691`개) |
-| 🇨🇳 중국 지역 방송 | `playlists/cn_local.m3u` | **2,642** | 성별 위성 및 지역 채널 |
-| 🇨🇳 중국 서드파티 | `playlists/cn_third.m3u` | **12,805** | 홍콩/마카오/대만/영화/음악 |
-| 🇺🇸 영어 (`en`) | `playlists/en.m3u` | **581** | 영어 채널 |
+| 🇨🇳 중국 지역 방송 | `playlists/cn_local.m3u` | **2,628** | 성별 위성 및 지역 채널 |
+| 🇨🇳 중국 서드파티 | `playlists/cn_third.m3u` | **12,812** | 홍콩/마카오/대만/영화/음악 |
+| 🇺🇸 영어 (`en`) | `playlists/en.m3u` | **579** | 영어 채널 |
 | 🇯🇵 일본어 (`ja`) | `playlists/ja.m3u` | **147** | 일본어 채널 |
 | 🇰🇷 한국어 (`ko`) | `playlists/ko.m3u` | **112** | 한국어 채널 |
-| 🌐 기타 다국어 (`multi`) | `playlists/multi.m3u` | **4,276** | 기타 다국어 및 국제 채널 |
+| 🌐 기타 다국어 (`multi`) | `playlists/multi.m3u` | **4,269** | 기타 다국어 및 국제 채널 |
 | 📅 EPG 전자 편성표 | `epg.xml.gz` / `epg_upstream.txt` | **110,000** | 활성 EPG 소스 `38`개 · `1,339`개 채널 |
 | 🔞 18+ 분리 소스 | `adult.m3u` / `adult.txt` | **5,741** | 중복 제거 `5,701`개 채널 |
 <!-- STATS_END -->
