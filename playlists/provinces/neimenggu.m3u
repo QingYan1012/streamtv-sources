@@ -1,7 +1,5 @@
-#EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
+#EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/neimenggu.m3u"
-#EXTINF:-1 tvg-name="[BD]内蒙古卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/bd%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="4000kbps" x-resolution="1280x720" group-title="卫视频道",[BD]内蒙古卫视
-https://epg.pw/stream/257b62e44b49294fba69f1d5689725632ae7d24594234533f23ee7cc1cc49c63.m3u8
 #EXTINF:-1 tvg-name="内蒙古卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="9999kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视
 http://221.7.175.127:9901/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="9542kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视
@@ -14,47 +12,51 @@ http://222.71.55.147:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=0&authid=0
 http://121.57.88.206:898/hls/19/index.m3u8
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="5100kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视
 http://120.76.248.139/live/bfgd/4200000110.m3u8
-#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="3694kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视
-https://outlivecloud-cdn.ysp.cctv.cn/612B37C73E02A04C032A037EEF0AA87C686A5995274115A97E77C80F2EE1B6CC55CC96D0945F0977BDEC2A6BC38BEA9328E98BAB33F81AE1A2A3D36F38E27274EE8339E6653F47A3BF8A9082F302CDDA566D117C32FF6BB981EC2202130AE5F98453D66D69926670E28196A19AEE30A003F2FDAD31FEB03ACD5B2F587CBD4263BB52CA8BD5537CC45CC286A4F06BF7A32B8BA3C2859C8E7FF21EFD50E15011C1/2025561203.m3u8?from=player&svrtime=1796861839&pid=600190401&cdn=5401
-#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="8999kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视
+http://222.134.245.16:9901/tsfile/live/0109_1.m3u8
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="卫视频道",内蒙古卫视
 http://107.150.60.122/live/nmgws.m3u8
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="3791kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视
 http://192.151.150.154/live/nmgws.m3u8
-#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="3436kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视
-http://38.75.136.137:98/gslb/dsdqbv/nmgws.m3u8?auth=test20251009
-#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="3490kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视
-http://38.75.136.137:98/gslb/dsdqpub/nmgws.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="3477kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="3609kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视
 http://198.204.228.26/live/nmgws.m3u8
-#EXTINF:-1 tvg-name="内蒙古卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="3216kbps" x-resolution="1280x720" group-title="卫视频道",内蒙古卫视
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="3518kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视
+http://38.75.136.137:98/gslb/dsdqbv/nmgws.m3u8?auth=test20251009
+#EXTINF:-1 tvg-name="内蒙古卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="3216kbps" x-resolution="720x576" group-title="卫视频道",内蒙古卫视
 http://183.237.71.182:40000/hls/43/index.m3u8
-#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="3361kbps" x-resolution="720x576" group-title="卫视频道",内蒙古卫视
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="3381kbps" x-resolution="720x576" group-title="卫视频道",内蒙古卫视
 http://111.61.236.247:9081/hls/48/index.m3u8
-#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="3461kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="3518kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nmgws
-#EXTINF:-1 tvg-name="内蒙古卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="2758kbps" x-resolution="1280x720" group-title="卫视频道",内蒙古卫视
-http://120.238.84.45:9901/tsfile/live/1072_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="2752kbps" x-resolution="720x576" group-title="卫视频道",内蒙古卫视
 http://218.13.170.98:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="2726kbps" x-resolution="1280x720" group-title="卫视频道",内蒙古卫视
 http://114.241.110.52:85/tsfile/live/50/1050_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="2745kbps" x-resolution="1280x720" group-title="卫视频道",内蒙古卫视
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="2747kbps" x-resolution="1280x720" group-title="卫视频道",内蒙古卫视
 http://61.143.43.2:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="2760kbps" x-resolution="1280x720" group-title="卫视频道",内蒙古卫视
+http://120.198.86.186:9901/tsfile/live/1085_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="2749kbps" x-resolution="1280x720" group-title="卫视频道",内蒙古卫视
 http://118.193.115.2:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="2749kbps" x-resolution="1280x720" group-title="卫视频道",内蒙古卫视
+http://59.39.89.130:60901/tsfile/live/0125_21.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="内蒙卫视" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",内蒙卫视
 http://106.59.3.189:55555/rtp/239.200.200.57:8296
+#EXTINF:-1 tvg-name="呼和浩特足球" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="体育赛事",呼和浩特足球
+http://ddns.55682750.xyz:18888/udp/239.94.1.47:5140
 #EXTINF:-1 tvg-name="呼和浩特足球" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="体育赛事",呼和浩特足球
 http://s.zssss.eu.org:888/udp/239.94.1.47:5140
 #EXTINF:-1 tvg-name="呼和浩特足球" group-title="体育赛事",呼和浩特足球
 http://171.213.144.137:4022/udp/239.94.1.47:5140
 #EXTINF:-1 tvg-name="呼和浩特足球" group-title="体育赛事",呼和浩特足球
-http://ddns.55682750.xyz:18888/udp/239.94.1.47:5140
+http://xmzj.f3322.net:8188/udp/239.94.1.47:5140
+#EXTINF:-1 tvg-name="内蒙古少儿" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%B0%91%E5%84%BF.png" x-bitrate="2303kbps" x-resolution="1920x1080" group-title="少儿动画",内蒙古少儿
+http://123.115.202.110:5001/proxy/nmtv-kids.m3u8
 #EXTINF:-1 tvg-name="内蒙古少儿频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",内蒙古少儿频道
 http://123.179.60.191:4022/rtp/239.29.0.207:5000
 #EXTINF:-1 tvg-id="内蒙少儿" tvg-name="内蒙少儿" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙少儿.png" x-bitrate="13181kbps" x-resolution="1920x1080" group-title="少儿动画",内蒙少儿
 http://61.138.99.166:10080/hls/36/index.m3u8
-#EXTINF:-1 tvg-id="内蒙古少儿频道" tvg-name="内蒙少儿" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙少儿.png" x-bitrate="2289kbps" x-resolution="1920x1080" group-title="少儿动画",内蒙少儿
+#EXTINF:-1 tvg-id="内蒙少儿" tvg-name="内蒙少儿" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙少儿.png" x-bitrate="2289kbps" x-resolution="1920x1080" group-title="少儿动画",内蒙少儿
 http://play1-qk.nmtv.cn/live/1769652083789030.m3u8
 #EXTINF:-1 tvg-name="包头新闻综合" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%85%E5%A4%B4%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="新闻财经",包头新闻综合
 http://123.179.60.191:4022/rtp/239.29.0.111:5000
@@ -64,66 +66,90 @@ http://123.179.60.191:4022/rtp/239.29.0.13:5000
 http://123.179.60.191:4022/rtp/239.29.0.30:5000
 #EXTINF:-1 tvg-name="呼和浩特新闻综合" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%91%BC%E5%92%8C%E6%B5%A9%E7%89%B9%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" x-bitrate="4225kbps" x-resolution="480x270" group-title="新闻财经",呼和浩特新闻综合
 https://ltech.0471tv.org.cn:8088/xwzh/xinwenzonghe.m3u8
-#EXTINF:-1 tvg-id="呼和浩特新闻综合" tvg-name="呼和浩特新闻综合" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%91%BC%E5%92%8C%E6%B5%A9%E7%89%B9%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" x-bitrate="2213kbps" x-resolution="1920x1080" group-title="新闻财经",呼和浩特新闻综合
-http://play1-qk.nmtv.cn/live/1735545967595013.m3u8
 #EXTINF:-1 tvg-name="呼和浩特新闻综合广播 FM92.9" group-title="新闻财经",呼和浩特新闻综合广播 FM92.9
 http://ls.qingting.fm/live/2218711.m3u8
-#EXTINF:-1 tvg-name="内蒙古新闻综合" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="新闻财经",内蒙古新闻综合
-http://123.179.60.191:4022/rtp/239.29.0.208:5000
-#EXTINF:-1 tvg-id="内蒙古新闻综合" tvg-name="内蒙新闻" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/内蒙古新闻综合.png" x-bitrate="3419kbps" x-resolution="1920x1080" group-title="新闻财经",内蒙新闻
+#EXTINF:-1 tvg-id="nmals1" tvg-name="内蒙阿拉善新闻综合" tvg-logo="http://tb.91kds.cn/tb/nmals.jpg" x-bitrate="2301kbps" x-resolution="1920x1080" group-title="新闻财经",内蒙阿拉善新闻综合
+http://play1-qk.nmtv.cn/live/1735547046115053.m3u8
+#EXTINF:-1 tvg-id="nmbttv1" tvg-name="内蒙包头新闻综合" tvg-logo="http://tb.91kds.cn/tb/nmbttv.jpg" x-bitrate="2261kbps" x-resolution="1920x1080" group-title="新闻财经",内蒙包头新闻综合
+http://play1-qk.nmtv.cn/live/1735546150395017.m3u8
+#EXTINF:-1 tvg-id="nmbyne1" tvg-name="内蒙巴彦淖尔新闻综合" tvg-logo="http://tb.91kds.cn/tb/nmbyne.jpg" x-bitrate="2160kbps" x-resolution="1920x1080" group-title="新闻财经",内蒙巴彦淖尔新闻综合
+http://play1-qk.nmtv.cn/live/1735546423467029.m3u8
+#EXTINF:-1 tvg-id="nmetv1" tvg-name="内蒙鄂尔多斯新闻综合" tvg-logo="http://tb.91kds.cn/tb/nmetv.jpg" x-bitrate="2244kbps" x-resolution="1920x1080" group-title="新闻财经",内蒙鄂尔多斯新闻综合
+http://play1-qk.nmtv.cn/live/1735546299241021.m3u8
+#EXTINF:-1 tvg-id="nmhhht1" tvg-name="内蒙呼市新闻综合" tvg-logo="http://tb.91kds.cn/tb/nmhtv.jpg" x-bitrate="2213kbps" x-resolution="1920x1080" group-title="新闻财经",内蒙呼市新闻综合
+http://play1-qk.nmtv.cn/live/1735545967595013.m3u8
+#EXTINF:-1 tvg-id="nmtltv1" tvg-name="内蒙辽通新闻综合" tvg-logo="http://tb.91kds.cn/tb/nmtltv.jpg" x-bitrate="2218kbps" x-resolution="1920x1080" group-title="新闻财经",内蒙辽通新闻综合
+http://play1-qk.nmtv.cn/live/1735546745882037.m3u8
+#EXTINF:-1 tvg-id="nmwhtv1" tvg-name="内蒙乌海新闻综合" tvg-logo="http://tb.91kds.cn/tb/nmwhtv.jpg" x-bitrate="2198kbps" x-resolution="1920x1080" group-title="新闻财经",内蒙乌海新闻综合
+http://play1-qk.nmtv.cn/live/1735546358166026.m3u8
+#EXTINF:-1 tvg-id="nmwlcb1" tvg-name="内蒙乌兰察布新闻综合" tvg-logo="http://tb.91kds.cn/tb/nmwlcb.jpg" x-bitrate="2230kbps" x-resolution="1920x1080" group-title="新闻财经",内蒙乌兰察布新闻综合
+http://play1-qk.nmtv.cn/live/1735546836103043.m3u8
+#EXTINF:-1 tvg-id="nmxatv1" tvg-name="内蒙兴安盟新闻综合" tvg-logo="http://tb.91kds.cn/tb/nmxatv.jpg" x-bitrate="2225kbps" x-resolution="1920x1080" group-title="新闻财经",内蒙兴安盟新闻综合
+http://play1-qk.nmtv.cn/live/1735546886977046.m3u8
+#EXTINF:-1 tvg-id="内蒙古新闻综合" tvg-name="内蒙新闻" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/内蒙新闻.png" x-bitrate="3419kbps" x-resolution="1920x1080" group-title="新闻财经",内蒙新闻
 http://play1-qk.nmtv.cn/live/1769652054950003.m3u8
+#EXTINF:-1 tvg-name="赤峰影视娱乐" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B5%A4%E5%B3%B0%E5%BD%B1%E8%A7%86%E5%A8%B1%E4%B9%90.png" group-title="音乐综艺",赤峰影视娱乐
+http://123.179.60.191:4022/rtp/239.29.0.15:5000
+#EXTINF:-1 tvg-name="呼和浩特影视娱乐" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%91%BC%E5%92%8C%E6%B5%A9%E7%89%B9%E5%BD%B1%E8%A7%86%E5%A8%B1%E4%B9%90.png" x-bitrate="2122kbps" x-resolution="480x270" group-title="音乐综艺",呼和浩特影视娱乐
+https://ltech.0471tv.org.cn:8088/ysyl/yingshiyule.m3u8
 #EXTINF:-1 tvg-name="内蒙古经济生活" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古经济生活
 http://123.179.60.191:4022/rtp/239.29.0.212:5000
-#EXTINF:-1 tvg-name="内蒙古经济生活" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="2269kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古经济生活
+#EXTINF:-1 tvg-name="内蒙古经济生活" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="1882kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古经济生活
+http://123.115.202.110:5001/proxy/nmtv-economy-life.m3u8
+#EXTINF:-1 tvg-name="内蒙古经济生活" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="2947kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古经济生活
 http://play1-qk.nmtv.cn/live/1769652200508020.m3u8?id=nmjj&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1796607915&ev=20250113&sign=b4162cadcb6b83fbd1ea254fe0fd4e01
-#EXTINF:-1 tvg-name="内蒙古经济生活" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="2269kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古经济生活
+#EXTINF:-1 tvg-name="内蒙古经济生活" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="2947kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古经济生活
 http://play1-qk.nmtv.cn/live/1769652200508020.m3u8?id=nmjj&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1794180053&ev=20250113&sign=f60a56cfb4c6d7e80cf6a59e18019cc1
 #EXTINF:-1 tvg-name="内蒙古经济生活" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="2269kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古经济生活
 http://play1-qk.nmtv.cn/live/1769652200508020.m3u8?id=nmjj&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1795394636&ev=20250113&sign=56e94aca7f6b496630e063d860cae267
 #EXTINF:-1 tvg-name="内蒙古经济生活" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="2269kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古经济生活
-http://play1-qk.nmtv.cn/live/1769652200508020.m3u8?id=nmjj&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1796003437&ev=20250113&sign=91d5dcdf6f777f70d455e41d61ce3130
-#EXTINF:-1 tvg-name="内蒙古经济生活" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="2269kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古经济生活
 http://play1-qk.nmtv.cn/live/1769652200508020.m3u8?id=nmjj&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1794787347&ev=20250113&sign=2793f6bd625b851d321ab6a5a0d91811
+#EXTINF:-1 tvg-name="内蒙古经济生活" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="2269kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古经济生活
+http://play1-qk.nmtv.cn/live/1769652200508020.m3u8?id=nmjj&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1796003437&ev=20250113&sign=91d5dcdf6f777f70d455e41d61ce3130
+#EXTINF:-1 tvg-name="内蒙古文体娱乐" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E6%96%87%E4%BD%93%E5%A8%B1%E4%B9%90.png" x-bitrate="2285kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古文体娱乐
+http://123.115.202.110:5001/proxy/nmtv-culture-sports.m3u8
 #EXTINF:-1 tvg-name="内蒙古文体娱乐" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E6%96%87%E4%BD%93%E5%A8%B1%E4%B9%90.png" x-bitrate="2392kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古文体娱乐
 http://play1-qk.nmtv.cn/live/1769652136365000.m3u8?id=nmwt&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1796607914&ev=20250113&sign=c8b74e8d3eb1372dd1e42925671b3e8f
-#EXTINF:-1 tvg-name="内蒙古文体娱乐" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E6%96%87%E4%BD%93%E5%A8%B1%E4%B9%90.png" x-bitrate="2392kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古文体娱乐
-http://play1-qk.nmtv.cn/live/1769652136365000.m3u8?id=nmwt&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1796003436&ev=20250113&sign=4a5aa6d8084482f7aed42030c2275add
 #EXTINF:-1 tvg-name="内蒙古文体娱乐" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E6%96%87%E4%BD%93%E5%A8%B1%E4%B9%90.png" x-bitrate="2392kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古文体娱乐
 http://play1-qk.nmtv.cn/live/1769652136365000.m3u8?id=nmwt&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1794787346&ev=20250113&sign=1ae90f0b15d00ce8f960bc8d2e300db8
 #EXTINF:-1 tvg-name="内蒙古文体娱乐" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E6%96%87%E4%BD%93%E5%A8%B1%E4%B9%90.png" x-bitrate="2392kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古文体娱乐
 http://play1-qk.nmtv.cn/live/1769652136365000.m3u8?id=nmwt&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1795394635&ev=20250113&sign=2df134064a7b165062687f9e469755c0
 #EXTINF:-1 tvg-name="内蒙古文体娱乐" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E6%96%87%E4%BD%93%E5%A8%B1%E4%B9%90.png" x-bitrate="2392kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古文体娱乐
+http://play1-qk.nmtv.cn/live/1769652136365000.m3u8?id=nmwt&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1796003436&ev=20250113&sign=4a5aa6d8084482f7aed42030c2275add
+#EXTINF:-1 tvg-name="内蒙古文体娱乐" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E6%96%87%E4%BD%93%E5%A8%B1%E4%B9%90.png" x-bitrate="2392kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古文体娱乐
 http://play1-qk.nmtv.cn/live/1769652136365000.m3u8?id=nmwt&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1794180052&ev=20250113&sign=cb1b7650b1ad3c73cc8ca9b03ed2eefd
 #EXTINF:-1 tvg-name="内蒙古文体娱乐" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E6%96%87%E4%BD%93%E5%A8%B1%E4%B9%90.png" group-title="音乐综艺",内蒙古文体娱乐
 http://123.179.60.191:4022/rtp/239.29.0.211:5000
-#EXTINF:-1 tvg-name="[BD]内蒙古农牧" x-bitrate="4000kbps" x-resolution="1280x720" group-title="地方频道",[BD]内蒙古农牧
-https://epg.pw/stream/f426a12024c3d2a6271d7b4e1514b8da71aeef77a9033c211e1e49a8386a8668.m3u8
+#EXTINF:-1 tvg-id="nmwhtv2" tvg-name="内蒙乌海都市生活" tvg-logo="http://tb.91kds.cn/tb/nmwhtv.jpg" x-bitrate="3941kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙乌海都市生活
+http://live.wuhainews.org.cn/dssh/sd/live.m3u8
 #EXTINF:-1 tvg-name="内蒙古" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="2752kbps" x-resolution="1280x720" group-title="地方频道",内蒙古
 http://120.196.235.42:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="内蒙古-呼伦贝尔综合广播" x-bitrate="219kbps" group-title="地方频道",内蒙古-呼伦贝尔综合广播
+#EXTINF:-1 tvg-name="内蒙古" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="2758kbps" x-resolution="1280x720" group-title="地方频道",内蒙古
+http://120.238.84.45:9901/tsfile/live/1072_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="内蒙古-呼伦贝尔综合广播" x-bitrate="228kbps" group-title="地方频道",内蒙古-呼伦贝尔综合广播
 http://satellitepull.cnr.cn/live/wx32nmghlbehygb/playlist.m3u8
-#EXTINF:-1 tvg-name="内蒙古蒙语频道" group-title="地方频道",内蒙古蒙语频道
+#EXTINF:-1 tvg-name="内蒙古蒙语频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古蒙语频道
 http://123.179.60.191:4022/rtp/239.29.0.210:5000
+#EXTINF:-1 tvg-name="内蒙古农牧" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%86%9C%E7%89%A7.png" x-bitrate="1932kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古农牧
+http://123.115.202.110:5001/proxy/nmtv-agriculture.m3u8
 #EXTINF:-1 tvg-name="内蒙古农牧频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古农牧频道
 http://123.179.60.191:4022/rtp/239.29.0.209:5000
-#EXTINF:-1 tvg-name="内蒙经济" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙经济.png" x-bitrate="11488kbps" x-resolution="1920x1080" group-title="地方频道",内蒙经济
+#EXTINF:-1 tvg-id="nmwhtv1" tvg-name="内蒙古乌海" tvg-logo="http://tb.91kds.cn/tb/nmwhtv.jpg" x-bitrate="3026kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古乌海
+http://live.wuhainews.org.cn/xwzh/sd/live.m3u8
+#EXTINF:-1 tvg-name="内蒙经济" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙经济.png" x-bitrate="12130kbps" x-resolution="1920x1080" group-title="地方频道",内蒙经济
 http://61.138.99.166:10080/hls/34/index.m3u8
-#EXTINF:-1 tvg-id="内蒙古经济生活" tvg-name="内蒙经济" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙经济.png" x-bitrate="2722kbps" x-resolution="1920x1080" group-title="地方频道",内蒙经济
+#EXTINF:-1 tvg-id="内蒙经济" tvg-name="内蒙经济" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙经济.png" x-bitrate="2722kbps" x-resolution="1920x1080" group-title="地方频道",内蒙经济
 http://play1-qk.nmtv.cn/live/1769652200508020.m3u8
+#EXTINF:-1 tvg-name="内蒙卡秋" group-title="地方频道",内蒙卡秋
+http://1.14.124.206:35455/douyu/9067858
 #EXTINF:-1 tvg-id="内蒙农牧" tvg-name="内蒙农牧" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙农牧.png" x-bitrate="12377kbps" x-resolution="1920x1080" group-title="地方频道",内蒙农牧
 http://61.138.99.166:10080/hls/35/index.m3u8
-#EXTINF:-1 tvg-id="内蒙古农牧频道" tvg-name="内蒙农牧" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙农牧.png" x-bitrate="2863kbps" x-resolution="1920x1080" group-title="地方频道",内蒙农牧
-http://play1-qk.nmtv.cn/live/1769652168071023.m3u8
 #EXTINF:-1 tvg-id="内蒙文体" tvg-name="内蒙文体" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙文体.png" x-bitrate="12858kbps" x-resolution="1920x1080" group-title="地方频道",内蒙文体
 http://61.138.99.166:10080/hls/33/index.m3u8
-#EXTINF:-1 tvg-id="内蒙古文体娱乐" tvg-name="内蒙文体" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙文体.png" x-bitrate="2112kbps" x-resolution="1920x1080" group-title="地方频道",内蒙文体
+#EXTINF:-1 tvg-id="内蒙文体" tvg-name="内蒙文体" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙文体.png" x-bitrate="2112kbps" x-resolution="1920x1080" group-title="地方频道",内蒙文体
 http://play1-qk.nmtv.cn/live/1769652136365000.m3u8
-#EXTINF:-1 tvg-id="包头新闻综合" tvg-name="包头" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/包头新闻综合.png" x-bitrate="2261kbps" x-resolution="1920x1080" group-title="其他频道",包头
-http://play1-qk.nmtv.cn/live/1735546150395017.m3u8
-#EXTINF:-1 tvg-name="赤峰经济服务" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B5%A4%E5%B3%B0%E7%BB%8F%E6%B5%8E%E6%9C%8D%E5%8A%A1.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",赤峰经济服务
-http://123.179.60.191:4022/rtp/239.29.0.14:5000
-#EXTINF:-1 tvg-id="鄂尔多斯新闻综合" tvg-name="鄂尔多斯" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%84%82%E5%B0%94%E5%A4%9A%E6%96%AF.png" x-bitrate="2244kbps" x-resolution="1920x1080" group-title="其他频道",鄂尔多斯
-http://play1-qk.nmtv.cn/live/1735546299241021.m3u8
+#EXTINF:-1 tvg-id="nmxlgl1" tvg-name="内蒙锡林郭勒综合" tvg-logo="http://tb.91kds.cn/tb/nmxlgl.jpg" x-bitrate="2177kbps" x-resolution="1920x1080" group-title="地方频道",内蒙锡林郭勒综合
+http://play1-qk.nmtv.cn/live/1735546994821050.m3u8
 #EXTINF:-1 tvg-name="鄂尔多斯经济服务" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%84%82%E5%B0%94%E5%A4%9A%E6%96%AF%E7%BB%8F%E6%B5%8E%E6%9C%8D%E5%8A%A1.png" group-title="其他频道",鄂尔多斯经济服务
 http://123.179.60.191:4022/rtp/239.29.0.31:5000
 #EXTINF:-1 tvg-name="呼和浩特交通广播 FM107.4" group-title="其他频道",呼和浩特交通广播 FM107.4

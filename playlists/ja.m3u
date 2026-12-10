@@ -1,7 +1,5 @@
-#EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
+#EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/ja.m3u"
-#EXTINF:-1 tvg-name="ファミリー剧场" x-bitrate="4000kbps" x-resolution="1280x720" group-title="影视剧场",ファミリー剧场
-https://epg.pw/stream/6fc286d9de1e0d436af1e5c96b17d5eaf566317cb948fe42d07a782525460a65.m3u8
 #EXTINF:-1 tvg-id="CartoonNetwork.jp@HD" tvg-name="Cartoon Network (Japan)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" x-bitrate="2200kbps" x-resolution="1920x1080" group-title="少儿动画",Cartoon Network (Japan)
 http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
 #EXTINF:-1 tvg-id="DisneyChannel.jp@SD" tvg-name="Disney Channel (Japan)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" x-bitrate="2179kbps" x-resolution="1920x1080" group-title="少儿动画",Disney Channel (Japan)
@@ -26,35 +24,35 @@ https://ri.shinori.my.id/pxx.php?shk_cid=hdgd02
 https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
 #EXTINF:-1 tvg-id="NHKWorldJapan.jp@HD" tvg-name="NHK World-Japan" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NHK_World_Japan.png" x-bitrate="6365kbps" x-resolution="1920x1080" group-title="国际频道",NHK World-Japan
 https://freem3u.xyz/api/live/play.m3u8?vid=106
+#EXTINF:-1 tvg-id="NHKWorldJapan.jp@SD" tvg-name="NHK World-Japan" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/NHK_World_Transparent.png" x-bitrate="8673kbps" x-resolution="1920x1080" group-title="国际频道",NHK World-Japan
+https://fta.ektv.in/live/417/master.m3u8
 #EXTINF:-1 tvg-id="NHKWorldJapan.jp@HD" tvg-name="NHK World-Japan" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/NHK_World_Transparent.png" x-bitrate="4330kbps" x-resolution="1280x720" group-title="国际频道",NHK World-Japan
 http://170.83.16.50/NHK_WORLD/index.m3u8
 #EXTINF:-1 tvg-id="NHKWorldJapan.jp@SD" tvg-name="NHK World-Japan" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NHK_World_Japan.png" x-bitrate="4540kbps" x-resolution="1920x1080" group-title="国际频道",NHK World-Japan
 https://cdn.pishow.tv/ott/live/455/master.m3u8
-#EXTINF:-1 tvg-id="NHKWorldJapan.jp@SD" tvg-name="NHK World-Japan" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/NHK_World_Transparent.png" x-bitrate="3572kbps" x-resolution="1280x720" group-title="国际频道",NHK World-Japan
+#EXTINF:-1 tvg-id="NHKWorldJapan.jp@SD" tvg-name="NHKWorld-Japan" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/NHK_World_Transparent.png" x-bitrate="3572kbps" x-resolution="1280x720" group-title="国际频道",NHKWorld-Japan
 https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
-#EXTINF:-1 tvg-id="NHKWorldJapan.jp@SD" tvg-name="NHK World-Japan" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/NHK_World_Transparent.png" x-bitrate="3572kbps" x-resolution="1280x720" group-title="国际频道",NHK World-Japan
+#EXTINF:-1 tvg-id="NHKWorldJapan.jp@SD" tvg-name="NHK WORLD JAPAN" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/NHK_World_Transparent.png" x-bitrate="3572kbps" x-resolution="1280x720" group-title="国际频道",NHK WORLD JAPAN
 https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
 #EXTINF:-1 tvg-id="NHKWorldPremium.jp@SD" tvg-name="NHK World Premium" x-bitrate="4500kbps" x-resolution="1280x720" group-title="国际频道",NHK World Premium
 https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
-#EXTINF:-1 tvg-id="fastch_v2_pett1" tvg-name="ペットTV (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_pett1.png" x-bitrate="14081kbps" x-resolution="1920x1080" group-title="国际频道",Pet TV (ペットTV (FAST))
+#EXTINF:-1 tvg-id="fastch_v2_pett1" tvg-name="ペットTV (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_pett1.png" x-bitrate="19584kbps" x-resolution="1920x1080" group-title="国际频道",Pet TV (ペットTV (FAST))
 https://livetv.fastv.jp/channel_assembly/69551F080000E209AD09/master.m3u8
 #EXTINF:-1 tvg-id="QVC.jp@SD" tvg-name="QVC (Japan)" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="国际频道",QVC (Japan)
 https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8
-#EXTINF:-1 tvg-id="10770" tvg-name="日本 · NHK BSP" tvg-logo="https://tse2.mm.bing.net/th/id/OIP.GF1BNIW5A1bSLxpj5eJxbAAAAA?r=0&pid=Api&h=220&P=0" x-bitrate="1927kbps" x-resolution="1280x720" group-title="国际频道",日本 · NHK BSP
-https://cc.qquu.bid/nas2-wireless/alt-stream/live1154.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="ねっとりベロチュー、みっちりセックス～グチョグチョにしてほしい" x-bitrate="1000kbps" x-resolution="720x406" group-title="其他频道",ねっとりベロチュー、みっちりセックス～グチョグチョにしてほしい
 https://vip2.slbfsl.com/20230331/2cHwPFn3/index.m3u8
 #EXTINF:-1 tvg-name="みっちりセックス～たくさんキスしてほしい！" x-bitrate="1000kbps" x-resolution="720x406" group-title="其他频道",みっちりセックス～たくさんキスしてほしい！
 https://vip2.slbfsl.com/20230402/7Iu6ZYUO/index.m3u8
 #EXTINF:-1 tvg-id="ゴルフ" tvg-name="ゴルフ" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/ゴルフ.png" x-bitrate="4735kbps" x-resolution="1920x1080" group-title="其他频道",ゴルフ
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-fitness-cmaf1-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-name="サンテレビ" x-bitrate="4000kbps" x-resolution="1280x720" group-title="其他频道",サンテレビ
-https://epg.pw/stream/21cd4fc893b37878d0c96cc923c77b23d2e8e28911041aa9bb0ee1635b889cd7.m3u8
 #EXTINF:-1 tvg-id="ShopChannel.jp" tvg-name="ショップチャンネル" x-bitrate="3085kbps" x-resolution="1920x1080" group-title="其他频道",ショップチャンネル
 https://stream3.shopch.jp/httporiginlivech1/ch1.stream_1280p/chunklist.m3u8
 #EXTINF:-1 tvg-id="ShopChannel.jp" tvg-name="ショップチャンネル" x-bitrate="1658kbps" x-resolution="1280x720" group-title="其他频道",ショップチャンネル
 https://stream3.shopch.jp/httporiginlivech1/ch1.stream_800p/chunklist.m3u8
-#EXTINF:-1 tvg-id="10816" tvg-name="フジテレビ" x-bitrate="2175kbps" x-resolution="1920x1080" group-title="其他频道",フジテレビ
+#EXTINF:-1 tvg-name="ハロウィンコスでイカせてア?ゲ?ル！" x-bitrate="1000kbps" x-resolution="720x406" group-title="其他频道",ハロウィンコスでイカせてア?ゲ?ル！
+https://vip2.slbfsl.com/20230331/MxKvyGTt/index.m3u8
+#EXTINF:-1 tvg-id="10816" tvg-name="フジテレビ" x-bitrate="2182kbps" x-resolution="1920x1080" group-title="其他频道",フジテレビ
 https://ri.shinori.my.id/pxx.php?shk_cid=hdgd05
 #EXTINF:-1 tvg-name="フジテレビ" x-bitrate="4000kbps" x-resolution="1280x720" group-title="其他频道",フジテレビ
 https://epg.pw/stream/dd09f0d5f835cb5521caa5d049edc62353ffc5deecb058db0ad424d928d9405f.m3u8
@@ -102,24 +100,14 @@ https://vip2.slbfsl.com/20230330/zWEeijwb/index.m3u8
 https://ri.shinori.my.id/pxx.php?shk_cid=hdgd06
 #EXTINF:-1 tvg-name="朝日放送テレビ" x-bitrate="2173kbps" x-resolution="1920x1080" group-title="其他频道",朝日放送テレビ
 https://ri.shinori.my.id/pxx.php?shk_cid=gx02
-#EXTINF:-1 tvg-name="朝日放送テレビ" x-bitrate="4000kbps" x-resolution="1280x720" group-title="其他频道",朝日放送テレビ
-https://epg.pw/stream/2607822ba1f194115ab1e339915fc0c518f379d59a64c06a24a74833ef2b81f6.m3u8
 #EXTINF:-1 tvg-name="川原みのりエンドレスセックス" x-bitrate="596kbps" group-title="其他频道",川原みのりエンドレスセックス
 https://vip3.lbbf9.com/20220113/subsDqjy/1000kb/hls/index.m3u8
-#EXTINF:-1 tvg-name="钓りビジョン" x-bitrate="4000kbps" x-resolution="1280x720" group-title="其他频道",钓りビジョン
-https://epg.pw/stream/83534a1157dfd15901538e48a13c3ae032b2e4e52700f6ef9124b1d653d41565.m3u8
 #EXTINF:-1 tvg-name="东京ホパト1" x-bitrate="1000kbps" x-resolution="720x406" group-title="其他频道",东京ホパト1
 https://vip2.slbfsl.com/20230410/AItFaYor/index.m3u8
 #EXTINF:-1 tvg-id="东映" tvg-name="东映チャンネル" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东映チャンネル.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="其他频道",东映チャンネル
 https://epg.pw/stream/7c08c183610740794e0f39e158a44d85e6b400eea9eac7e2aaf09706f05bbf40.m3u8
-#EXTINF:-1 tvg-name="东映チャンネル/toeichannel" x-bitrate="4000kbps" x-resolution="1280x720" group-title="其他频道",东映チャンネル/toeichannel
-https://epg.pw/stream/7ce45ea3a73bd4f41a771025676708b7d1816d1d5f2f6c2070471360deb3ee82.m3u8
-#EXTINF:-1 tvg-name="地狱ヽ妖妖" tvg-logo="http://huyaimg.msstatic.com/avatar/1062/41/605e2cb27decc8fd6dbe2fc7779e49_180_135.jpg?1448346204" group-title="其他频道",地狱ヽ妖妖
-https://live.ottiptv.cc/huya/11352869
 #EXTINF:-1 tvg-name="地狱ヽ妖妖" tvg-logo="http://huyaimg.msstatic.com/avatar/1062/41/605e2cb27decc8fd6dbe2fc7779e49_180_135.jpg?1448346204" group-title="其他频道",地狱ヽ妖妖
 https://mursor.ottiptv.cc/huya/11352869
-#EXTINF:-1 tvg-name="テレビ大阪" x-bitrate="4000kbps" x-resolution="1280x720" group-title="其他频道",テレビ大阪
-https://epg.pw/stream/6113afb0683b88d6879aa8ab72033f8ef3f910670a616ec6cffcd3681aa39f49.m3u8
 #EXTINF:-1 tvg-name="積極的なオンナ" x-bitrate="1000kbps" x-resolution="720x406" group-title="其他频道",積極的なオンナ
 https://vip2.slbfsl.com/20230414/V7I2GGJi/index.m3u8
 #EXTINF:-1 tvg-name="FC2PPV-1200509 （モザイク有り）【素人×黒人３P×中出し】黒人チ○ポにヤミツキ！？２０歳の感度抜群素人娘に黒人ソルジャー達が巨根ぶちこみまくる" x-bitrate="1000kbps" x-resolution="720x406" group-title="其他频道",FC2PPV-1200509 （モザイク有り）【素人×黒人３P×中出し】黒人チ○ポにヤミツキ！？２０歳の感度抜群素人娘に黒人ソルジャー達が巨根ぶちこみまくる
@@ -138,8 +126,6 @@ https://vip1.slbfsl.com/20220818/6rQSDgrt/index.m3u8
 https://vip1.slbfsl.com/20220818/vTqNs56h/index.m3u8
 #EXTINF:-1 tvg-name="FC2PPV-1244441 （モザイク有り）爆乳Ｉcup美女のエロすぎるネココスで神パイズリ＆極ペロフェラでデカチン君たまらず悶絶口内発射！セクシーイチャイチャプロモ付きｗ" x-bitrate="1000kbps" x-resolution="720x406" group-title="其他频道",FC2PPV-1244441 （モザイク有り）爆乳Ｉcup美女のエロすぎるネココスで神パイズリ＆極ペロフェラでデカチン君たまらず悶絶口内発射！セクシーイチャイチャプロモ付きｗ
 https://vip1.slbfsl.com/20220818/Obb2y66S/index.m3u8
-#EXTINF:-1 tvg-name="FC2PPV-1260163 ☆初撮り☆完全顔出し☆スベスベお肌に最高の抱き心地?M気質のご奉仕大好きもかちゃんとラブラブエッチでたっぷりおま○こ汚してあげました！【ZIP付】" x-bitrate="1000kbps" x-resolution="720x406" group-title="其他频道",FC2PPV-1260163 ☆初撮り☆完全顔出し☆スベスベお肌に最高の抱き心地?M気質のご奉仕大好きもかちゃんとラブラブエッチでたっぷりおま○こ汚してあげました！【ZIP付】
-https://vip1.slbfsl.com/20220818/EwMuaeOp/index.m3u8
 #EXTINF:-1 tvg-name="FC2PPV-1265930 【初撮り】ムッチリGカップ 即イキツルマンもなちゃんと生ハメSEX" x-bitrate="1000kbps" x-resolution="720x406" group-title="其他频道",FC2PPV-1265930 【初撮り】ムッチリGカップ 即イキツルマンもなちゃんと生ハメSEX
 https://vip1.slbfsl.com/20220818/Como3C0x/index.m3u8
 #EXTINF:-1 tvg-name="FC2PPV-1266491 （モザイク有り） 個撮】五十路スレンダー美人奥様をナンパで捕獲。イケメン大好きなキツキツまんこ妻が細くしなやかな身体でザーメン搾り取る中出し不倫映像 まきさん" x-bitrate="1000kbps" x-resolution="720x406" group-title="其他频道",FC2PPV-1266491 （モザイク有り） 個撮】五十路スレンダー美人奥様をナンパで捕獲。イケメン大好きなキツキツまんこ妻が細くしなやかな身体でザーメン搾り取る中出し不倫映像 まきさん
@@ -156,12 +142,10 @@ https://vip1.slbfsl.com/20220818/07tQUXvq/index.m3u8
 https://vip1.slbfsl.com/20220818/RKzsnctE/index.m3u8
 #EXTINF:-1 tvg-name="FC2PPV-1273194 【個人撮影】秋田美人妻 片手を繋がれたまま交尾＆ローション交尾" x-bitrate="1000kbps" x-resolution="720x406" group-title="其他频道",FC2PPV-1273194 【個人撮影】秋田美人妻 片手を繋がれたまま交尾＆ローション交尾
 https://vip1.slbfsl.com/20220818/wF3gyrXp/index.m3u8
-#EXTINF:-1 tvg-name="FC2PPV-1273699 貸出し" x-bitrate="1000kbps" x-resolution="720x406" group-title="其他频道",FC2PPV-1273699 貸出し
-https://vip1.slbfsl.com/20220818/1PfbFWpI/index.m3u8
-#EXTINF:-1 tvg-id="FNNプライムオンライン" tvg-name="FNNプライムオンライン" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%97%A5%E6%9C%AC-FNN.png" x-bitrate="4813kbps" x-resolution="1920x1080" group-title="其他频道",FNNプライムオンライン
+#EXTINF:-1 tvg-id="rch_108" tvg-name="FNNプライムオンライン" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/105_fnn.png" x-bitrate="4813kbps" x-resolution="1920x1080" group-title="其他频道",FNNプライムオンライン
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news4-cmaf-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-name="歌谣ポップスチャンネル" x-bitrate="4000kbps" x-resolution="1280x720" group-title="其他频道",歌谣ポップスチャンネル
-https://epg.pw/stream/7ef52fec02638414068c2574305fbb9190223d7e3dd08e3a62db54558563f52c.m3u8
+#EXTINF:-1 tvg-name="もうっ！そんなにオッパイ攻められたらビクビクしちゃう" x-bitrate="1231kbps" x-resolution="720x406" group-title="其他频道",もうっ！そんなにオッパイ攻められたらビクビクしちゃう
+https://vip2.slbfsl.com/20230402/eBj27cKi/index.m3u8
 #EXTINF:-1 tvg-name="HAMESAMURAI0210 ２本入りサービスパック?期間限定配信ですVol.10" x-bitrate="1000kbps" x-resolution="720x406" group-title="其他频道",HAMESAMURAI0210 ２本入りサービスパック?期間限定配信ですVol.10
 https://vip1.slbfsl.com/20220818/MSCkJtkz/index.m3u8
 #EXTINF:-1 tvg-name="Heydouga 4017-PPV140-2 中国人留学生?桃花?–?これが日本のAVです！中国人留学生に涙の中出し○○連発！（国際情勢と本人の安全確保のため配信停止の可能性アリ）" x-bitrate="1000kbps" x-resolution="720x406" group-title="其他频道",Heydouga 4017-PPV140-2 中国人留学生?桃花?–?これが日本のAVです！中国人留学生に涙の中出し○○連発！（国際情勢と本人の安全確保のため配信停止の可能性アリ）
@@ -184,8 +168,6 @@ https://vip2.slbfsl.com/20230415/TV5VyE6L/index.m3u8
 https://vip1.slbfsl.com/20221105/8LCfwOeX/index.m3u8
 #EXTINF:-1 tvg-name="マン筋際立つぱっつぱつの競泳水着" x-bitrate="1000kbps" x-resolution="720x406" group-title="其他频道",マン筋際立つぱっつぱつの競泳水着
 https://vip2.slbfsl.com/20230402/5aJvcy0n/index.m3u8
-#EXTINF:-1 tvg-name="旅チャンネル" x-bitrate="4000kbps" x-resolution="1280x720" group-title="其他频道",旅チャンネル
-https://epg.pw/stream/6de27ffc8d1fb21cbbcfc28c2758d91b69adc720a12d680cde7ae126a430ea4b.m3u8
 #EXTINF:-1 tvg-name="流出版-いつでも挿れ放題な催眠" x-bitrate="1000kbps" x-resolution="720x406" group-title="其他频道",流出版-いつでも挿れ放題な催眠
 https://vip2.slbfsl.com/20230418/qGTTAU0e/index.m3u8
 #EXTINF:-1 tvg-id="ウェザーニュースLiVE" tvg-name="ウェザーニュースLiVE" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/ウェザーニュースLiVE.png" x-bitrate="5391kbps" x-resolution="1280x720" group-title="其他频道",ウェザーニュースLiVE
@@ -196,12 +178,10 @@ https://vip2.slbfsl.com/20230419/ld5D7chj/index.m3u8
 https://vip2.slbfsl.com/20230420/jTDzqNUh/index.m3u8
 #EXTINF:-1 tvg-name="美BODYに膣内暴発-Part2" x-bitrate="1000kbps" x-resolution="720x406" group-title="其他频道",美BODYに膣内暴発-Part2
 https://vip2.slbfsl.com/20230420/QxQzbTSd/index.m3u8
-#EXTINF:-1 tvg-id="MBSニュース" tvg-name="MBSニュース" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%97%A5%E6%9C%AC-MBS%E6%96%B0%E9%97%BB.png" x-bitrate="4515kbps" x-resolution="1920x1080" group-title="其他频道",MBSニュース
+#EXTINF:-1 tvg-id="rch_115" tvg-name="MBSニュース" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/106_mbs.png" x-bitrate="4515kbps" x-resolution="1920x1080" group-title="其他频道",MBSニュース
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news5-cmaf-rakutenjp/playlist.m3u8
 #EXTINF:-1 tvg-name="Mは目を開けますか" x-bitrate="1000kbps" x-resolution="720x406" group-title="其他频道",Mは目を開けますか
 https://vip2.slbfsl.com/20230323/8YoiYdFt/index.m3u8
-#EXTINF:-1 tvg-name="フジテレビnext" x-bitrate="4000kbps" x-resolution="1280x720" group-title="其他频道",フジテレビnext
-https://epg.pw/stream/db56c5ea9e671abeaae6f2f75042fd349b5d14fa289b971f8c1b77fceb365f31.m3u8
 #EXTINF:-1 tvg-name="NGR ―ナガサレ― 義弟に犯●れ初めての絶頂を知った嫁" x-bitrate="1000kbps" x-resolution="720x406" group-title="其他频道",NGR ―ナガサレ― 義弟に犯●れ初めての絶頂を知った嫁
 https://vip2.slbfsl.com/20230323/yGXNApUx/index.m3u8
 #EXTINF:-1 tvg-name="片桐えりりか" x-bitrate="1000kbps" x-resolution="720x406" group-title="其他频道",片桐えりりか
@@ -214,7 +194,7 @@ https://ri.shinori.my.id/pxx.php?shk_cid=hdgd03
 http://103.255.250.188:5002/cs27.m3u8?channel=zhongying&gid=cs27&token=guoziyun
 #EXTINF:-1 tvg-name="日本 · WOWOW プライム" x-bitrate="2180kbps" x-resolution="1920x1080" group-title="其他频道",日本 · WOWOW プライム
 http://103.255.250.188:5002/bs12.m3u8?channel=zhongying&gid=bs12&token=guoziyun
-#EXTINF:-1 tvg-name="日本 · WOWOW プラス" x-bitrate="2167kbps" x-resolution="1920x1080" group-title="其他频道",日本 · WOWOW プラス
+#EXTINF:-1 tvg-name="日本 · WOWOW プラス" x-bitrate="2168kbps" x-resolution="1920x1080" group-title="其他频道",日本 · WOWOW プラス
 http://103.255.250.188:5002/bs20.m3u8?channel=zhongying&gid=bs20&token=guoziyun
 #EXTINF:-1 tvg-id="日本映画専门" tvg-name="日本映画専门チャンネル" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/日本映画専门チャンネル.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="其他频道",日本映画専门チャンネル
 https://epg.pw/stream/4ac6d730dcafe4489bb717443135c990423085e6ebdc8253d61fa8dab568bc32.m3u8
@@ -224,30 +204,20 @@ http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs23&isp=10&b
 http://103.255.250.188:5002/cs20.m3u8?channel=zhongying&gid=cs20&token=guoziyun
 #EXTINF:-1 tvg-id="rch_47" tvg-name="日テレNEWS" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/104_ntvnews.png" x-bitrate="4722kbps" x-resolution="1920x1080" group-title="其他频道",日テレNEWS
 https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news1hlscmaf-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-name="时代剧専门チャンネル" x-bitrate="4000kbps" x-resolution="1280x720" group-title="其他频道",时代剧専门チャンネル
-https://epg.pw/stream/421bc8d08d73cfbf8ded12ef6cf7f0095e542b23545ade5c4946b51c7db009ef.m3u8
 #EXTINF:-1 tvg-id="10693" tvg-name="TBSテレビ" x-bitrate="2292kbps" x-resolution="1920x1080" group-title="其他频道",TBSテレビ
 https://ri.shinori.my.id/pxx.php?shk_cid=hdgd04
 #EXTINF:-1 tvg-id="TOKYO MX チャンネル" tvg-name="TOKYO MX チャンネル" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/TOKYO MX チャンネル.png" x-bitrate="7149kbps" x-resolution="1280x720" group-title="其他频道",TOKYO MX チャンネル
 https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/972b41fe8a694e51a874f3693d55031f/index.m3u8
-#EXTINF:-1 tvg-name="スペースシャワーtv" x-bitrate="4000kbps" x-resolution="1280x720" group-title="其他频道",スペースシャワーtv
-https://epg.pw/stream/df83cc377ee798acba6fb9b2e832f14cb99fd8d14f22907281c5d45d28a4fa8d.m3u8
+#EXTINF:-1 tvg-name="偷心大盗ヽ龍宝" tvg-logo="http://huyaimg.msstatic.com/avatar/1034/ad/52ee6b86d88cd6de2c12c6051a5ae6_180_135.jpg?1446036196" group-title="其他频道",偷心大盗ヽ龍宝
+https://mursor.ottiptv.cc/huya/11342386
 #EXTINF:-1 tvg-name="そらちゃんラストセックス＆童貞筆おろし" x-bitrate="1000kbps" x-resolution="720x406" group-title="其他频道",そらちゃんラストセックス＆童貞筆おろし
 https://vip2.slbfsl.com/20230329/RSbj5ghn/index.m3u8
 #EXTINF:-1 tvg-name="ケツの穴まで伸びきった剛毛マ○コをしつこいクンニとピストンで何度もイカせるSEX" x-bitrate="1000kbps" x-resolution="720x406" group-title="其他频道",ケツの穴まで伸びきった剛毛マ○コをしつこいクンニとピストンで何度もイカせるSEX
 https://vip2.slbfsl.com/20230326/yiLaD7IQ/index.m3u8
-#EXTINF:-1 tvg-name="チャンネル银河" x-bitrate="4000kbps" x-resolution="1280x720" group-title="其他频道",チャンネル银河
-https://epg.pw/stream/05c4e6284ec59f5fe76f32eb012ca712fbc94e6cd48c7853026e12227677be46.m3u8
 #EXTINF:-1 tvg-name="これは永久保存版！" x-bitrate="1000kbps" x-resolution="720x406" group-title="其他频道",これは永久保存版！
 https://vip2.slbfsl.com/20230327/B4CoUkSB/index.m3u8
-#EXTINF:-1 tvg-name="中に出すまで逃さない！1" x-bitrate="2000kbps" x-resolution="1280x720" group-title="其他频道",中に出すまで逃さない！1
-https://vip2.slbfsl.com/20230304/w3U5PLjp/index.m3u8
-#EXTINF:-1 tvg-name="最高のオンナと見つめ合って何度も求め合った一泊二日温泉旅行1" x-bitrate="2051kbps" x-resolution="1280x720" group-title="其他频道",最高のオンナと見つめ合って何度も求め合った一泊二日温泉旅行1
-https://vip2.slbfsl.com/20230304/O0wVziZX/index.m3u8
 #EXTINF:-1 tvg-name="エアロビクサーのいやらしい誘惑ティア" x-bitrate="1000kbps" x-resolution="720x406" group-title="其他频道",エアロビクサーのいやらしい誘惑ティア
 https://vip2.slbfsl.com/20230324/Vt3UwscY/index.m3u8
-#EXTINF:-1 tvg-name="読売テレビ" x-bitrate="4000kbps" x-resolution="1280x720" group-title="其他频道",読売テレビ
-https://epg.pw/stream/82716635696af9c42cd6955e94689655c2182cfdccc19c08bca79d4a5bdbc1f4.m3u8
 #EXTINF:-1 tvg-name="両穴を餌に誘惑してくる近所の奥さん" x-bitrate="1000kbps" x-resolution="720x406" group-title="其他频道",両穴を餌に誘惑してくる近所の奥さん
 https://vip2.slbfsl.com/20230418/etJ7qYBw/index.m3u8
 #EXTINF:-1 tvg-name="勞資ヽ尐爺" tvg-logo="http://huyaimg.msstatic.com/avatar/1051/da/f7ad34d0e4f05947169c68fd202d8c_180_135.jpg?1448267842" group-title="其他频道",勞資ヽ尐爺
@@ -270,5 +240,3 @@ https://cdn2.shayubf.com/20200226/LSQhQkj8/index.m3u8
 https://vip2.slbfsl.com/20230418/xYPhVUeJ/index.m3u8
 #EXTINF:-1 tvg-name="お釣り渡す時に手をぎゅっと握ってくれるコンビニ店員の子が" x-bitrate="1000kbps" x-resolution="720x406" group-title="其他频道",お釣り渡す時に手をぎゅっと握ってくれるコンビニ店員の子が
 https://vip2.slbfsl.com/20230325/AijPBr8B/index.m3u8
-#EXTINF:-1 tvg-name="関西テレビ" x-bitrate="4000kbps" x-resolution="1280x720" group-title="其他频道",関西テレビ
-https://epg.pw/stream/4e99bf0a8ce131f95d0acf60e33874114d295b5646ca38ad7d1b970a7df7245b.m3u8
