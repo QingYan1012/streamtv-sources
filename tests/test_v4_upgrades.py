@@ -248,6 +248,19 @@ class V4UpgradesTests(unittest.TestCase):
             self.assertTrue((root / "playlists" / "provinces" / "guangdong.m3u").exists())
             self.assertTrue((root / "playlists" / "provinces" / "guangdong.txt").exists())
 
+    def test_v4_05_scheduled_sync_workflow_watchdog_and_conflict_free_invariants(self) -> None:
+        wf = (REPO_ROOT / ".github" / "workflows" / "sync-sources.yml").read_text(encoding="utf-8")
+        pages_wf = (REPO_ROOT / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8")
+        # 1. Dual off-peak 6h primary cron + staggered +2.5h self-healing watchdog cron
+        self.assertIn("cron: '37 1,7,13,19 * * *'", wf)
+        self.assertIn("cron: '07 4,10,16,22 * * *'", wf)
+        # 2. Schedule & dispatch never blocked by actor guard; workflow keepalive + reset-author + conflict-free overlay present
+        self.assertIn("github.event_name == 'schedule'", wf)
+        self.assertIn("actions: write", wf)
+        self.assertIn("--reset-author", wf)
+        self.assertNotIn("git pull --rebase", wf)
+        self.assertIn("github.event.workflow_run.conclusion == 'success'", pages_wf)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
