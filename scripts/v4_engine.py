@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """V4 Bitstream Inspector (MPEG-TS PAT/PMT/SDT + H.264/HEVC SPS), Alias/Blacklist/Stability & Provincial/Lite Packager."""
 from __future__ import annotations
-import collections, functools, json, pathlib, re, zlib
+import collections, concurrent.futures, datetime as dt, functools, html, json, pathlib, re, urllib.request, zlib
 
 TS_PKT, TS_SYNC = 188, 0x47
 
@@ -457,3 +457,128 @@ def build_lite_and_provinces(
     lite = [e for nk in lite_order for e in by_norm.get(nk, ())]
     provs = {slug: (label, prov_buckets[slug]) for slug, label, _ in PROVINCE_SPECS if prov_buckets[slug]}
     return lite, provs
+
+
+YSP_OFFICIAL_PIDS: tuple[tuple[str, str], ...] = (
+    ("CCTV-1", "600001859"), ("CCTV-2", "600001800"), ("CCTV-3", "600001801"), ("CCTV-4", "600001814"),
+    ("CCTV-5", "600001818"), ("CCTV-5+", "600001817"), ("CCTV-6", "600108442"), ("CCTV-7", "600004092"),
+    ("CCTV-8", "600001803"), ("CCTV-9", "600004078"), ("CCTV-10", "600001805"), ("CCTV-11", "600001806"),
+    ("CCTV-12", "600001807"), ("CCTV-13", "600001811"), ("CCTV-14", "600001809"), ("CCTV-15", "600001815"),
+    ("CCTV-16", "600098637"), ("CCTV-17", "600001810"), ("CCTV-4K", "600002264"), ("CCTV-8K", "600156816"),
+    ("CGTN", "600014550"), ("CGTN法语", "600084704"), ("CGTN俄语", "600084758"), ("CGTN阿语", "600084782"),
+    ("CGTN西语", "600084744"), ("CGTN纪录", "600084781"), ("北京卫视", "600002309"), ("江苏卫视", "600002521"),
+    ("东方卫视", "600002483"), ("浙江卫视", "600002520"), ("湖南卫视", "600002475"), ("湖北卫视", "600002508"),
+    ("广东卫视", "600002485"), ("广西卫视", "600002509"), ("黑龙江卫视", "600002498"), ("海南卫视", "600002506"),
+    ("重庆卫视", "600002531"), ("深圳卫视", "600002481"), ("四川卫视", "600002516"), ("河南卫视", "600002525"),
+    ("东南卫视", "600002484"), ("贵州卫视", "600002490"), ("江西卫视", "600002503"), ("辽宁卫视", "600002505"),
+    ("安徽卫视", "600002532"), ("河北卫视", "600002493"), ("山东卫视", "600002513"), ("天津卫视", "600152137"),
+    ("吉林卫视", "600190405"), ("陕西卫视", "600190400"), ("甘肃卫视", "600190408"), ("宁夏卫视", "600190737"),
+    ("内蒙古卫视", "600190401"), ("云南卫视", "600190402"), ("山西卫视", "600190407"), ("青海卫视", "600190406"),
+    ("西藏卫视", "600190403"), ("新疆卫视", "600152138"), ("CETV-1", "600171827"),
+)
+
+
+def _read_varint(buf: bytes, pos: int, end: int) -> tuple[int, int]:
+    val, shift = 0, 0
+    while pos < end and shift <= 63:
+        b = buf[pos]
+        pos += 1
+        val |= (b & 0x7F) << shift
+        if not (b & 0x80):
+            return val, pos
+        shift += 7
+    raise ValueError("truncated varint")
+
+
+def decode_ysp_epg_protobuf(buf: bytes) -> list[tuple[str, int, int]]:
+    """Decode capi.yangshipin.cn/api/yspepg/program/{pid}/{YYYYMMDD} Protobuf -> [(title, start_sec, end_sec)]."""
+    out: list[tuple[str, int, int]] = []
+    pos, n = 0, len(buf)
+    try:
+        while pos < n:
+            key, pos = _read_varint(buf, pos, n)
+            field, wire = key >> 3, key & 7
+            if wire == 0:
+                _, pos = _read_varint(buf, pos, n)
+            elif wire == 1:
+                pos += 8
+            elif wire == 5:
+                pos += 4
+            elif wire == 2:
+                ln, pos = _read_varint(buf, pos, n)
+                sub_end = pos + ln
+                if sub_end > n:
+                    break
+                if field == 2:
+                    sp, title, st, et = pos, "", 0, 0
+                    while sp < sub_end:
+                        sk, sp = _read_varint(buf, sp, sub_end)
+                        sf, sw = sk >> 3, sk & 7
+                        if sw == 0:
+                            sv, sp = _read_varint(buf, sp, sub_end)
+                            if sf == 3:
+                                st = sv
+                            elif sf == 4:
+                                et = sv
+                        elif sw == 2:
+                            sl, sp = _read_varint(buf, sp, sub_end)
+                            if sp + sl > sub_end:
+                                break
+                            if sf == 2:
+                                title = buf[sp : sp + sl].decode("utf-8", errors="replace").strip()
+                            sp += sl
+                        elif sw == 1:
+                            sp += 8
+                        elif sw == 5:
+                            sp += 4
+                        else:
+                            break
+                    if title and st > 0 and et > st:
+                        out.append((title, st, et))
+                pos = sub_end
+            else:
+                break
+    except ValueError:
+        pass
+    return out
+
+
+def render_ysp_xmltv(items_by_channel: dict[str, list[tuple[str, int, int]]]) -> str:
+    cst = dt.timezone(dt.timedelta(hours=8))
+    lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<tv generator-info-name="ysp-official">']
+    for ch, progs in items_by_channel.items():
+        if not progs:
+            continue
+        ec = html.escape(ch, quote=True)
+        lines.append(f'<channel id="{ec}"><display-name>{ec}</display-name></channel>')
+        for title, st, et in progs:
+            s_str = dt.datetime.fromtimestamp(st, cst).strftime("%Y%m%d%H%M%S +0800")
+            e_str = dt.datetime.fromtimestamp(et, cst).strftime("%Y%m%d%H%M%S +0800")
+            lines.append(f'<programme start="{s_str}" stop="{e_str}" channel="{ec}"><title>{html.escape(title, quote=False)}</title></programme>')
+    lines.append("</tv>")
+    return "\n".join(lines)
+
+
+def fetch_ysp_official_xmltv(*, days: tuple[int, ...] = (0, 1), timeout: float = 4.0, workers: int = 12) -> str:
+    cst = dt.timezone(dt.timedelta(hours=8))
+    now_cst = dt.datetime.now(cst)
+    dates = [(now_cst + dt.timedelta(days=d)).strftime("%Y%m%d") for d in days]
+    opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))
+    hdrs = {"User-Agent": "Mozilla/5.0", "Referer": "https://www.yangshipin.cn/"}
+
+    def _one(task: tuple[str, str, str]) -> tuple[str, list[tuple[str, int, int]]]:
+        ch, pid, ymd = task
+        try:
+            req = urllib.request.Request(f"https://capi.yangshipin.cn/api/yspepg/program/{pid}/{ymd}", headers=hdrs)
+            with opener.open(req, timeout=timeout) as resp:
+                return ch, decode_ysp_epg_protobuf(resp.read(262144))
+        except Exception:  # noqa: BLE001
+            return ch, []
+
+    tasks = [(ch, pid, ymd) for ch, pid in YSP_OFFICIAL_PIDS for ymd in dates]
+    by_ch: dict[str, list[tuple[str, int, int]]] = collections.defaultdict(list)
+    with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as ex:
+        for ch, progs in ex.map(_one, tasks):
+            if progs:
+                by_ch[ch].extend(progs)
+    return render_ysp_xmltv(by_ch) if by_ch else ""

@@ -408,8 +408,8 @@ def sync_epg_bundle(root: Path, *, repo: str, branch: str, discovered_epg: list[
     epg_file, epg_gz_url, (manual_epg, auto_epg) = root / "epg_upstream.txt", f"https://gcore.jsdelivr.net/gh/{repo}@{branch}/epg.xml.gz", load_epg_sections(root / "epg_upstream.txt")
     if merge_only: return DEFAULT_EPG_URL, {"subscription_url": epg_gz_url, "active_sources": 0, "total_sources": len(manual_epg) + len(auto_epg), "channels": 0, "programmes": 0, "sources": []}, {}
     all_epg, manual_set, auto_set, now_min, ch_xml, matched_cids, seen_prog, epg_counts, prog_heap = dedupe_epg_urls([*manual_epg, *auto_epg, *discovered_epg], own_repo=repo)[:MAX_EPG_FEEDS], set(manual_epg), set(auto_epg), int(time.time() // 60) + dt.date(1970, 1, 1).toordinal() * 1440, {}, set(), set(), {}, []
-    w_min, w_max, want_ch = now_min - 1800, now_min + 5040, {normalize_name(x) for e in channels for x in (e.name, e.tvg_id, e.tvg_name) if x}
-    for u, xml in ((u0, x0) for u0, x0 in _stream_fetches(all_epg, workers=4, timeout=14.0, max_bytes=30 * 1024 * 1024) if x0 and "<programme" in x0):
+    w_min, w_max, want_ch, ysp_f = now_min - 1800, now_min + 5040, {normalize_name(x) for e in channels for x in (e.name, e.tvg_id, e.tvg_name) if x}, ((("https://capi.yangshipin.cn/api/yspepg", v4_engine.fetch_ysp_official_xmltv()),) if (all_epg and not all(eu.startswith(("http://127.", "http://localhost")) for eu in all_epg)) else ())
+    for u, xml in ((u0, x0) for u0, x0 in (*ysp_f, *_stream_fetches(all_epg, workers=4, timeout=14.0, max_bytes=30 * 1024 * 1024)) if x0 and "<programme" in x0):
         min_req, src_id_map, feed_progs = (1 if (u in manual_set or u in auto_set) else 10), {}, []
         for cm in _EPG_CH_RE.finditer(xml):
             raw_id, dns = cm[1].strip(), [d.strip() for d in _EPG_DISP_RE.findall(cm[0]) if d.strip() and "<" not in d]

@@ -276,6 +276,24 @@ class V4UpgradesTests(unittest.TestCase):
         self.assertNotIn("git pull --rebase", wf)
         self.assertIn("github.event.workflow_run.conclusion == 'success'", pages_wf)
 
+    def test_v4_06_yangshipin_protobuf_epg_decoder_and_xmltv_synthesis(self) -> None:
+        def _vi(v: int) -> bytes:
+            out = bytearray()
+            while v > 0x7F:
+                out.append((v & 0x7F) | 0x80)
+                v >>= 7
+            out.append(v)
+            return bytes(out)
+
+        title_b = "新闻联播".encode("utf-8")
+        item = b"\x12" + _vi(len(title_b)) + title_b + b"\x18" + _vi(1765533600) + b"\x20" + _vi(1765535400)
+        payload = b"\x08\xc8\x01\x12" + _vi(len(item)) + item
+        decoded = v4_engine.decode_ysp_epg_protobuf(payload)
+        self.assertEqual(decoded, [("新闻联播", 1765533600, 1765535400)])
+        xml = v4_engine.render_ysp_xmltv({"CCTV-1": decoded})
+        self.assertIn('<channel id="CCTV-1">', xml)
+        self.assertIn("<title>新闻联播</title>", xml)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
