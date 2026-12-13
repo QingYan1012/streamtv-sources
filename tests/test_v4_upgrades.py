@@ -294,6 +294,38 @@ class V4UpgradesTests(unittest.TestCase):
         self.assertIn('<channel id="CCTV-1">', xml)
         self.assertIn("<title>新闻联播</title>", xml)
 
+    def test_v4_07_epg_official_hermeticity_and_sub_hour_heartbeat_gate(self) -> None:
+        wf = (REPO_ROOT / ".github" / "workflows" / "sync-sources.yml").read_text(encoding="utf-8")
+        self.assertIn("cron: '23 * * * *'", wf)
+        self.assertIn("cron: '53 * * * *'", wf)
+        self.assertIn("ref: ${{ github.ref_name }}", wf)
+        self.assertIn("if age_h < 5.4:", wf)
+
+        now_ts = int(sync.time.time())
+        ysp_xml = v4_engine.render_ysp_xmltv({"CCTV-1": [("焦点访谈", now_ts, now_ts + 1800)]})
+        ext_xml = '<?xml version="1.0"?><tv><channel id="CCTV-2"><display-name>CCTV-2</display-name></channel><programme start="20261213120000 +0800" stop="20261213130000 +0800" channel="CCTV-2"><title>经济半小时</title></programme></tv>'
+        with tempfile.TemporaryDirectory() as td:
+            root = pathlib.Path(td)
+            sync.save_epg_sections(root / "epg_upstream.txt", ["https://epg.public-tv.org/feed.xml"], [])
+            with (
+                unittest.mock.patch.object(sync, "_safe_fetch", return_value=ext_xml),
+                unittest.mock.patch.object(v4_engine, "fetch_ysp_official_xmltv", return_value=ysp_xml) as m_ysp,
+            ):
+                _, meta_hermetic, _ = sync.sync_epg_bundle(
+                    root, repo="QingYan1012/streamtv-sources", branch="main",
+                    discovered_epg=[], channels=[], prev_streaks={},
+                )
+                self.assertEqual(m_ysp.call_count, 0)
+                self.assertEqual(meta_hermetic["programmes"], 1)
+
+                hdr_epg, meta_prod, _ = sync.sync_epg_bundle(
+                    root, repo="QingYan1012/streamtv-sources", branch="main",
+                    discovered_epg=[], channels=[], prev_streaks={}, include_official=True,
+                )
+                self.assertEqual(m_ysp.call_count, 1)
+                self.assertEqual(meta_prod["programmes"], 2)
+                self.assertNotIn("yangshipin.cn", hdr_epg)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

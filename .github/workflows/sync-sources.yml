@@ -15,8 +15,11 @@ on:
   schedule:
     # Primary 6-hour cadence at off-peak UTC hours (Beijing 09:37, 15:37, 21:37, 03:37) to avoid :00/06/12/18 UTC cron queue drops
     - cron: '37 1,7,13,19 * * *'
-    # Staggered +2.5h self-healing watchdog: exits in 2s when primary succeeded (<4.8h old), runs full sync if primary was dropped/failed
+    # Staggered +2.5h self-healing watchdog: exits in 2s when primary succeeded, runs full sync if primary was dropped/failed
     - cron: '07 4,10,16,22 * * *'
+    # 30-minute off-peak self-healing heartbeats (:23 & :53): immune to multi-slot GitHub cron drops, exits in ~3s while status.json < 5.4h old
+    - cron: '23 * * * *'
+    - cron: '53 * * * *'
   workflow_dispatch:
     inputs:
       discover:
@@ -55,6 +58,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
+          ref: ${{ github.ref_name }}
           fetch-depth: 2
 
       - name: Evaluate 6-hour cadence, watchdog self-heal gate & workflow keepalive
@@ -75,12 +79,10 @@ jobs:
               try:
                   ts = dt.datetime.fromisoformat(json.loads(st_file.read_text(encoding="utf-8"))["updated_at"])
                   age_h = (dt.datetime.now(dt.timezone.utc) - ts.astimezone(dt.timezone.utc)).total_seconds() / 3600.0
-                  if cron == "07 4,10,16,22 * * *" and age_h < 4.8:
-                      should_run, reason = False, f"watchdog healthy: last sync {age_h:.2f}h ago (<4.8h)"
-                  elif cron == "37 1,7,13,19 * * *" and age_h < 1.2:
-                      should_run, reason = False, f"recent sync {age_h:.2f}h ago (<1.2h)"
+                  if age_h < 5.4:
+                      should_run, reason = False, f"cadence healthy ({cron}): last sync {age_h:.2f}h ago (<5.4h)"
                   else:
-                      reason = f"due sync ({cron}): last sync {age_h:.2f}h ago"
+                      reason = f"due 6h sync ({cron}): last sync {age_h:.2f}h ago (>=5.4h)"
               except Exception as exc:
                   reason = f"status parse fallback ({exc})"
           print(f"[schedule-gate] should_run={should_run} ({reason})")
