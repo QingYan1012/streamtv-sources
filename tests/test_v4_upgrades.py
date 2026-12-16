@@ -345,6 +345,9 @@ class V4UpgradesTests(unittest.TestCase):
         self.assertEqual([e.url for e in pkg[:2]], ["http://203.0.113.10/live/qinghai.m3u8", "https://piccpndali.v.myalicdn.com/audio/qinghai_2.m3u8"])
         # Fake 4K audio stream must NOT be marked high-bitrate for cn_hq.m3u
         self.assertFalse(sync.is_high_bitrate_entry(entries[0]))
+        # Unified station logo base must use domestic-reachable GCore jsDelivr mirror
+        self.assertEqual(sync._UNIFIED_LOGO_BASE, "https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv")
+        self.assertEqual(sync.unified_logo_for("CCTV-1"), "https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV1.png")
 
 
 if __name__ == "__main__":
