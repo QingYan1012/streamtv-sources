@@ -326,6 +326,26 @@ class V4UpgradesTests(unittest.TestCase):
                 self.assertEqual(meta_prod["programmes"], 2)
                 self.assertNotIn("yangshipin.cn", hdr_epg)
 
+    def test_v4_08_audio_companion_channels_and_routes_ordered_last(self) -> None:
+        self.assertTrue(v4_engine.is_audio_stream("安徽卫视伴音", "卫视频道", "http://203.0.113.1/a.m3u8"))
+        self.assertTrue(v4_engine.is_audio_stream("青海卫视", "卫视频道", "https://piccpndali.v.myalicdn.com/audio/qinghai_2.m3u8"))
+        self.assertFalse(v4_engine.is_audio_stream("广东广播电视台珠江", "地方频道", "http://203.0.113.1/zj.m3u8"))
+
+        entries = [
+            sync.ChannelEntry("安徽卫视伴音", "https://piccpndali.v.myalicdn.com/audio/anhui_2.m3u8", "卫视频道", bitrate_kbps=18000, height=2160, latency_ms=40),
+            sync.ChannelEntry("青海卫视", "https://piccpndali.v.myalicdn.com/audio/qinghai_2.m3u8", "卫视频道", bitrate_kbps=156, latency_ms=30),
+            sync.ChannelEntry("青海卫视", "http://203.0.113.10/live/qinghai.m3u8", "卫视频道", bitrate_kbps=4000, height=1080, latency_ms=520),
+            sync.ChannelEntry("延边卫视", "http://satellitepull.cnr.cn/live/wxybws/playlist.m3u8", "卫视频道", bitrate_kbps=192, latency_ms=45),
+            sync.ChannelEntry("浙江卫视", "http://203.0.113.10/live/zj.m3u8", "卫视频道", bitrate_kbps=8000, height=1080, latency_ms=180),
+        ]
+        pkg, _ = sync._package_subset(entries, max_per_channel=20, group_order=sync.GROUP_ORDER)
+        # Video channels (青海卫视, 浙江卫视) first; pure-audio & 伴音 channels (安徽卫视伴音, 延边卫视) strictly at the end!
+        self.assertEqual([e.name for e in pkg], ["青海卫视", "青海卫视", "浙江卫视", "安徽卫视伴音", "延边卫视"])
+        # Inside 青海卫视, video route must come first and /audio/ companion route last!
+        self.assertEqual([e.url for e in pkg[:2]], ["http://203.0.113.10/live/qinghai.m3u8", "https://piccpndali.v.myalicdn.com/audio/qinghai_2.m3u8"])
+        # Fake 4K audio stream must NOT be marked high-bitrate for cn_hq.m3u
+        self.assertFalse(sync.is_high_bitrate_entry(entries[0]))
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

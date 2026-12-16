@@ -401,6 +401,15 @@ def is_blacklisted_url(url: str, extra_bl: tuple[str, ...] = ()) -> bool:
     return bool(_POISON_URL_RE.search(low) or (extra_bl and any(b in low for b in extra_bl)))
 
 
+_AUDIO_NAME_RE = re.compile(r"伴音|半音|广播(?!电视)|电台|纯音频|音频版|(?<!美国)(?<!德国)(?<!俄罗斯)之声|(?:^|[^a-z0-9])(?:fm|am)\s*\d{2,4}(?:\.\d)?(?:[^a-z0-9]|$)", re.I)
+_AUDIO_URL_RE = re.compile(r"/audio/|satellitepull\.cnr\.cn|ngcdn\d*\.cnr\.cn|sk\.cri\.cn|qingting\.fm|xmcdn\.com|ajmide\.com|lizhi\.fm|radiolive|audiolive|sdradio|taiwan-radio\.tw|uforadio\.com|anison\.fm|/fm\d{2,4}[._/]", re.I)
+
+
+@functools.lru_cache(maxsize=65536)
+def is_audio_stream(name: str, group: str = "", url: str = "") -> bool:
+    return bool(_AUDIO_NAME_RE.search(name) or (group and _AUDIO_NAME_RE.search(group)) or (url and _AUDIO_URL_RE.search(url)))
+
+
 def url_stability_id(url: str) -> str:
     return f"{zlib.crc32(url.encode('utf-8')) & 0xFFFFFFFF:08x}"
 
@@ -448,14 +457,14 @@ def build_lite_and_provinces(
     prov_buckets: dict[str, list] = {slug: [] for slug, _, _ in PROVINCE_SPECS}
     for e in entries:
         nk = norm_fn(e.name)
-        if len(by_norm[nk]) < lite_per_ch:
+        if not is_audio_stream(e.name, e.group, e.url) and len(by_norm[nk]) < lite_per_ch:
             by_norm[nk].append(e)
         hay = f"{e.name} {e.group}".lower()
         for slug, _, rx in PROVINCE_SPECS:
             if rx.search(hay):
                 prov_buckets[slug].append(e)
     lite = [e for nk in lite_order for e in by_norm.get(nk, ())]
-    provs = {slug: (label, prov_buckets[slug]) for slug, label, _ in PROVINCE_SPECS if prov_buckets[slug]}
+    provs = {slug: (label, sorted(prov_buckets[slug], key=lambda x: is_audio_stream(x.name, x.group, x.url))) for slug, label, _ in PROVINCE_SPECS if prov_buckets[slug]}
     return lite, provs
 
 
