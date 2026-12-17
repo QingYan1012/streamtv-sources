@@ -361,6 +361,7 @@ def inspect_ts_bitstream(data: bytes) -> tuple[int, int, int, str, str]:
 
 def load_v4_rules(root: pathlib.Path) -> tuple[dict[str, tuple[str, str]], tuple[str, ...], tuple[str, ...], tuple[str, ...]]:
     """Load optional sources/{alias,blacklist,whitelist,template_cn_lite}.txt merged with built-in defaults."""
+    reset_vote_state()
     sdir = root / "sources"
     aliases = dict(DEFAULT_ALIASES)
     if (ap := sdir / "alias.txt").exists():
@@ -408,6 +409,208 @@ _AUDIO_URL_RE = re.compile(r"/audio/|satellitepull\.cnr\.cn|ngcdn\d*\.cnr\.cn|sk
 @functools.lru_cache(maxsize=65536)
 def is_audio_stream(name: str, group: str = "", url: str = "") -> bool:
     return bool(_AUDIO_NAME_RE.search(name) or (group and _AUDIO_NAME_RE.search(group)) or (url and _AUDIO_URL_RE.search(url)))
+
+
+_VALID_CCTV_IDS = frozenset({*(str(i) for i in range(1, 18)), "5+", "4k", "8k"})
+_CC_TV_US_RE = re.compile(r"^cc[\s\-_]+tv\b", re.I)
+_CCTV_UHD_ANY_RE = re.compile(r"(?:^|[\s\[\]()（）【】\-_])cctv[\s\-_]*(4k|8k)(?![0-9a-z])", re.I)
+_CCTV_STRIP_RE = re.compile(r"[\(\[（【][^)\]）】]*[\)\]）】]|\b(?:8k|4k|uhd|fhd|hd|sd|2160p|1080[pi]|720[pi]|576[pi]|[56]0fps|hevc|h\.?26[45]|ipv[46])\b|超高清|高清|超清|标清|高码", re.I)
+_CCTV_EXACT_RE = re.compile(r"^cctv0*(\d{1,2}\+?)(plus)?(?:综合|财经|综艺|中文国际|亚洲|欧洲|美洲|体育赛事|体育|电影|国防军事|军事农业|电视剧|纪录|科教|戏曲|社会与法|新闻|少儿|音乐|奥林匹克|农业农村)?(?:频道|台)?$")
+_URL_CCTV_SLUG_RE = re.compile(r"(?<![a-z0-9])cctv[-_]?0*(\d{1,2}\+?|[48]k)(plus)?(?=$|[^a-z0-9]|hd|sd|fhd|uhd|gq|bq|live|m3u8)")
+_GENERIC_SDT_RE = re.compile(r"^(?:service|program|channel|stream|ch|tv|prog|enc|live|hls|iptv|test|av|hd|sd|uhd|ffmpeg|lavf)[\s\-_]*\d*$", re.I)
+_ZH_HAS_RE = re.compile(r"[\u4e00-\u9fff]")
+_SAT_NAME_RE = re.compile(r"([\u4e00-\u9fff]{2,5})卫视")
+_SAT_PROV_ALIASES = {"东方": "上海", "上海东方": "上海", "东南": "福建", "福建东南": "福建", "旅游": "海南", "大湾区": "广东", "南方": "广东", "广东南方": "广东", "农林": "陕西", "陕西农林": "陕西", "兵团": "新疆", "延边": "吉林", "康巴": "四川", "安多": "青海", "厦门": "厦门", "深圳": "深圳"}
+_PROVINCE_NAMES = ("北京", "上海", "天津", "重庆", "广东", "广州", "深圳", "浙江", "江苏", "山东", "四川", "湖北", "湖南", "河南", "河北", "福建", "福州", "厦门", "安徽", "江西", "辽宁", "黑龙江", "吉林", "陕西", "山西", "云南", "贵州", "广西", "海南", "内蒙古", "宁夏", "甘肃", "青海", "新疆", "西藏")
+_OFFICIAL_DOMAIN_PROVS: tuple[tuple[str, str], ...] = (
+    ("cztv.com", "浙江"), ("cztvcloud.com", "浙江"), ("gztv.com", "广州"), ("gdtv.cn", "广东"),
+    ("zohi.tv", "福州"), ("jlntv.cn", "吉林"), ("hebtv.com", "河北"), ("iqilu.com", "山东"),
+    ("hndt.com", "河南"), ("vojs.cn", "江苏"), ("jstv.com", "江苏"), ("rbc.cn", "北京"),
+    ("btime.com", "北京"), ("kankanews.com", "上海"), ("sctv.com", "四川"), ("ysxtv.cn", "营山"),
+    ("cbg.cn", "重庆"), ("hbtv.com.cn", "湖北"), ("hljtv.com", "黑龙江"), ("jxntv.cn", "江西"),
+    ("ahtv.cn", "安徽"), ("yntv.cn", "云南"), ("gzstv.com", "贵州"), ("hnntv.cn", "海南"),
+    ("nmtv.cn", "内蒙古"), ("sxrtv.com", "山西"), ("sxtvs.com", "陕西"),
+)
+_MULTI_TENANT_HOSTS = ("jsdelivr.net", "githubusercontent.com", "myalicdn.com", "miguvideo.com", "cctv.cn", "cctvplus.com", "jdshipin.com", "ottiptv.cc")
+_URL_VOTES: dict[str, collections.Counter[str]] = {}
+_URL_VOTED_SRCS: dict[str, set[str]] = {}
+
+
+def reset_vote_state() -> None:
+    _URL_VOTES.clear()
+    _URL_VOTED_SRCS.clear()
+    is_mismatched_channel_url.cache_clear()
+
+
+def split_extinf(inf_body: str) -> tuple[str, str]:
+    if '"' not in inf_body and "'" not in inf_body:
+        meta, _, tail = inf_body.partition(",")
+        return meta, tail
+    q = ""
+    for i, ch in enumerate(inf_body):
+        if q:
+            if ch == q:
+                q = ""
+        elif ch in ('"', "'"):
+            q = ch
+        elif ch == ",":
+            return inf_body[:i], inf_body[i + 1 :]
+    return inf_body, ""
+
+
+@functools.lru_cache(maxsize=32768)
+def extract_cctv_id(name: str) -> str:
+    t = name.strip()
+    if not t or _CC_TV_US_RE.match(t) or is_audio_stream(t):
+        return ""
+    if mu := _CCTV_UHD_ANY_RE.search(t):
+        return mu[1].lower()
+    comp = re.sub(r"[\s\-_.()\[\]（）【】·:：,，]+", "", _CCTV_STRIP_RE.sub(" ", t).lower())
+    if m := _CCTV_EXACT_RE.match(comp):
+        cid = m[1] + ("+" if m[2] and not m[1].endswith("+") else "")
+        return cid if cid in _VALID_CCTV_IDS else ""
+    return ""
+
+
+@functools.lru_cache(maxsize=32768)
+def extract_sat_province(name: str) -> str:
+    if m := _SAT_NAME_RE.search(name):
+        raw = m[1]
+        if raw in _SAT_PROV_ALIASES:
+            return _SAT_PROV_ALIASES[raw]
+        for p in _PROVINCE_NAMES:
+            if raw.startswith(p) or raw.endswith(p):
+                return p
+        return raw
+    return ""
+
+
+@functools.lru_cache(maxsize=65536)
+def is_mismatched_channel_url(name: str, url: str) -> bool:
+    if not name or not url:
+        return False
+    low_n, low_u = name.lower(), url.lower()
+    if "239.253.254.89:8000" in low_u and "天津" not in low_n:
+        return True
+    if ("id=rthk" in low_u or "/rthk" in low_u) and not any(k in low_n for k in ("rthk", "港台", "香港电台")):
+        return True
+    if "/gfjs." in low_u and not any(k in low_n for k in ("cctv", "国防", "军事")):
+        return True
+    want_cctv = extract_cctv_id(name)
+    if want_cctv:
+        for um in _URL_CCTV_SLUG_RE.finditer(low_u):
+            got = um[1] + ("+" if um[2] and not um[1].endswith("+") else "")
+            if got in _VALID_CCTV_IDS and got != want_cctv:
+                return True
+    p = low_u.find("://")
+    host = (low_u[p + 3 :] if p >= 0 else low_u).split("/", 1)[0].split(":", 1)[0]
+    for dom, dom_prov in _OFFICIAL_DOMAIN_PROVS:
+        if host == dom or host.endswith("." + dom):
+            if want_cctv or low_n.startswith("cgtn") or "央视" in low_n:
+                return True
+            if (sat_prov := extract_sat_province(name)) and sat_prov != dom_prov:
+                return True
+            break
+    return False
+
+
+def reconcile_sdt_channel(claimed_name: str, sdt_name: str) -> str:
+    s = sdt_name.strip()
+    if len(s) < 2 or s.isdigit() or _GENERIC_SDT_RE.match(s):
+        return ""
+    cl = claimed_name.strip()
+    if not cl or cl.startswith(("http://", "https://")) or cl.isdigit() or cl.lower().startswith(("unknown", "stream", "channel")):
+        return s
+    c_cctv, s_cctv = extract_cctv_id(cl), extract_cctv_id(s)
+    if s_cctv and c_cctv != s_cctv:
+        return f"CCTV-{s_cctv.upper()}"
+    c_sat, s_sat = extract_sat_province(cl), extract_sat_province(s)
+    if s_sat and c_sat != s_sat:
+        return s
+    if c_cctv and _ZH_HAS_RE.search(s) and not any(k in s.lower() for k in ("cctv", "cgtn", "央视", "中央")):
+        return s
+    if c_sat and _ZH_HAS_RE.search(s):
+        for p in _PROVINCE_NAMES:
+            if s.startswith(p) and p != c_sat:
+                return s
+    return ""
+
+
+def vote_and_reconcile_entry(ex, inc, infer_grp_fn) -> None:
+    u = ex.url
+    srcs = _URL_VOTED_SRCS.get(u)
+    if srcs is None:
+        srcs = set()
+        _URL_VOTED_SRCS[u] = srcs
+        cnt = collections.Counter()
+        _URL_VOTES[u] = cnt
+        if ex.name:
+            cnt[ex.name] += 1
+            if ex.source_url:
+                srcs.add(ex.source_url)
+    else:
+        cnt = _URL_VOTES[u]
+    inc_src = inc.source_url or f"__anon_{len(srcs)}"
+    if inc_src not in srcs and inc.name:
+        srcs.add(inc_src)
+        cnt[inc.name] += 1
+    if len(cnt) > 1:
+        best = max(cnt.items(), key=lambda kv: (kv[1] + (0.6 if _ZH_HAS_RE.search(kv[0]) else 0.0), len(kv[0])))[0]
+        if best != ex.name and (cnt[best] > cnt[ex.name] or (_ZH_HAS_RE.search(best) and not _ZH_HAS_RE.search(ex.name))):
+            ex.name = best
+            ex.group = infer_grp_fn(best, inc.group or ex.group)
+
+
+def filter_playlist_anomalies(entries: list) -> list:
+    if len(entries) < 4:
+        return entries
+    seen_gw_cctv: dict[tuple[str, str], str] = {}
+    cctv_ids = [extract_cctv_id(e.name) for e in entries]
+    for i, cid in enumerate(cctv_ids):
+        if not cid:
+            continue
+        u = entries[i].url
+        p = u.find("://")
+        gw = (u[p + 3 :] if p >= 0 else u).split("/", 1)[0]
+        prev_ok = i > 0 and (bool(cctv_ids[i - 1]) or entries[i - 1].group == "央视频道")
+        next_ok = i + 1 < len(entries) and (bool(cctv_ids[i + 1]) or entries[i + 1].group == "央视频道")
+        if (prev_ok or next_ok) and (gw, cid) not in seen_gw_cctv:
+            seen_gw_cctv[(gw, cid)] = u
+    if not seen_gw_cctv:
+        return entries
+    out = []
+    for i, e in enumerate(entries):
+        cid = cctv_ids[i]
+        if cid:
+            p = e.url.find("://")
+            gw = (e.url[p + 3 :] if p >= 0 else e.url).split("/", 1)[0]
+            first_u = seen_gw_cctv.get((gw, cid))
+            if first_u and first_u != e.url:
+                prev_c = i > 0 and bool(cctv_ids[i - 1])
+                next_c = i + 1 < len(entries) and bool(cctv_ids[i + 1])
+                if not prev_c and not next_c:
+                    continue
+        out.append(e)
+    return out
+
+
+def prioritize_diverse_hosts(sorted_routes: list) -> list:
+    if len(sorted_routes) <= 2:
+        return sorted_routes
+    vid_p1, vid_p2, aud_all = [], [], []
+    seen_hosts: set[str] = set()
+    for r in sorted_routes:
+        if is_audio_stream(r.name, r.group, r.url):
+            aud_all.append(r)
+            continue
+        p = r.url.find("://")
+        host = (r.url[p + 3 :] if p >= 0 else r.url).split("/", 1)[0].rsplit(":", 1)[0] if "]" not in r.url else (r.url[p + 3 :] if p >= 0 else r.url).split("/", 1)[0].split("]", 1)[0] + "]"
+        if any(host.endswith(m) for m in _MULTI_TENANT_HOSTS) or host not in seen_hosts:
+            seen_hosts.add(host)
+            vid_p1.append(r)
+        else:
+            vid_p2.append(r)
+    return [*vid_p1, *vid_p2, *aud_all]
 
 
 def url_stability_id(url: str) -> str:

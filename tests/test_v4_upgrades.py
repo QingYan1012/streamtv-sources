@@ -349,6 +349,62 @@ class V4UpgradesTests(unittest.TestCase):
         self.assertEqual(sync._UNIFIED_LOGO_BASE, "https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv")
         self.assertEqual(sync.unified_logo_for("CCTV-1"), "https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV1.png")
 
+    def test_v4_09_anti_cross_channel_hijacking_sdt_consensus_and_domain_lock(self) -> None:
+        v4_engine.reset_vote_state()
+        sync.normalize_name.cache_clear()
+        sync.clean_channel_name.cache_clear()
+        sync._parse_m3u_pair.cache_clear()
+        sync._parse_m3u_chunk.cache_clear()
+
+        # 1. Prefix-safe CCTV-4K / CCTV-8K normalization (never collapses into CCTV-4 / CCTV-8 / CCTV)
+        self.assertEqual(sync.normalize_name("[HD] CCTV-4K"), "cctv4k")
+        self.assertEqual(sync.clean_channel_name("[UHD] CCTV-8K"), "CCTV-8K")
+        self.assertEqual(sync.normalize_name("CCTV-1 4K"), "cctv1")
+
+        # 2. URL slug, RTHK relay, Shandong Unicom .89 (天津卫视), and Official Broadcaster Domain Locks
+        self.assertTrue(v4_engine.is_mismatched_channel_url("CCTV-1", "http://39.77.159.206:4002/rtp/239.253.254.89:8000"))
+        self.assertFalse(v4_engine.is_mismatched_channel_url("天津卫视", "http://39.77.159.206:4002/rtp/239.253.254.89:8000"))
+        self.assertTrue(v4_engine.is_mismatched_channel_url("CCTV-1", "http://php.jdshipin.com/TVOD/iptv.php?id=rthk33"))
+        self.assertTrue(v4_engine.is_mismatched_channel_url("CCTV-4", "http://192.151.150.154/live/cctv4k.m3u8"))
+        self.assertTrue(v4_engine.is_mismatched_channel_url("CCTV-8", "http://198.204.228.26/live/cctv8k.m3u8"))
+        self.assertTrue(v4_engine.is_mismatched_channel_url("内蒙古卫视", "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8"))
+        self.assertTrue(v4_engine.is_mismatched_channel_url("东南卫视", "http://live.zohi.tv/video/s10001-fztv-3/index.m3u8"))
+        self.assertFalse(v4_engine.is_mismatched_channel_url("之江纪录", "https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8"))
+        self.assertFalse(v4_engine.is_mismatched_channel_url("东方卫视", "https://live.kankanews.com/dfws/1080p.m3u8"))
+
+        # 3. Live MPEG-TS DVB SDT hardware service-name cross-channel auto-reconciliation
+        self.assertEqual(v4_engine.reconcile_sdt_channel("CCTV-1", "Service01"), "")
+        self.assertEqual(v4_engine.reconcile_sdt_channel("CCTV-1", "天津卫视"), "天津卫视")
+        self.assertEqual(v4_engine.reconcile_sdt_channel("CCTV-1", "CCTV-2财经"), "CCTV-2")
+
+        # 4. Quoted comma in #EXTINF User-Agent + out-of-band duplicate gateway anomaly + multi-upstream consensus
+        quoted_m3u = (
+            '#EXTM3U\n'
+            '#EXTINF:-1 http-user-agent="Mozilla/5.0 (KHTML, like Gecko) Chrome/120.0" group-title="国际频道",BFM Business\n'
+            'http://203.0.113.55/bfm.m3u8\n'
+        )
+        p_q = sync.parse_playlist(quoted_m3u)
+        self.assertEqual(len(p_q), 1)
+        self.assertEqual(p_q[0].name, "BFM Business")
+
+        anom_txt = (
+            "央视频道,#genre#\n"
+            "CCTV-1综合,http://203.0.113.99:4002/rtp/239.253.254.77:8000\n"
+            "CCTV-2财经,http://203.0.113.99:4002/rtp/239.253.254.232:8000\n"
+            "卫视频道,#genre#\n"
+            "四川卫视,http://203.0.113.99:4002/rtp/239.253.254.180:8000\n"
+            "CCTV-1综合,http://203.0.113.99:4002/rtp/239.253.254.199:8000\n"
+            "金鹰卡通,http://203.0.113.99:4002/rtp/239.253.254.117:8000\n"
+        )
+        p_anom = sync.parse_playlist(anom_txt)
+        self.assertEqual([e.url.rsplit(".", 1)[-1] for e in p_anom], ["77:8000", "232:8000", "180:8000", "117:8000"])
+
+        by_u: dict[str, sync.ChannelEntry] = {}
+        sync.ingest_playlist("#EXTM3U\n#EXTINF:-1,山西卫视\nhttp://1.1.1.77/bc1.m3u8\n", by_u, source_url="https://bad.org/1.m3u")
+        sync.ingest_playlist("#EXTM3U\n#EXTINF:-1,白城新闻综合\nhttp://1.1.1.77/bc1.m3u8\n", by_u, source_url="https://good1.org/1.m3u")
+        sync.ingest_playlist("#EXTM3U\n#EXTINF:-1,白城新闻综合\nhttp://1.1.1.77/bc1.m3u8\n", by_u, source_url="https://good2.org/1.m3u")
+        self.assertEqual(by_u["http://1.1.1.77/bc1.m3u8"].name, "白城新闻综合")
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
