@@ -1,248 +1,220 @@
 #EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/jiangxi.m3u"
-#EXTINF:-1 tvg-name="[BD]江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/bd%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="4000kbps" x-resolution="1280x720" group-title="卫视频道",[BD]江西卫视
-https://epg.pw/stream/712a9501771f77767d38d69d884e87056ee0cb44e57bb3f4e75f50d3d0ab05fb.m3u8
 #EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="13890kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视
 http://221.7.175.154:8445/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="卫视频道",江西卫视
+http://180.165.58.191:4022/rtp/233.18.204.234:5140
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="10966kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视
+http://222.89.19.39:808/hls/43/index.m3u8
 #EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="8822kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视
 http://218.104.239.114:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="8801kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视
 http://114.241.110.52:85/tsfile/live/37/1037_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="8801kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视
-http://118.193.115.2:9901/tsfile/live/0138_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="8801kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视
 http://221.221.137.78:8000/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="116" tvg-name="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="8290kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="8290kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视
 http://222.223.41.27:8888/hls/38/index.m3u8
-#EXTINF:-1 tvg-id="64" tvg-name="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视
-http://124.165.232.26:8083/rtp/226.0.2.54:8344
-#EXTINF:-1 tvg-id="67" tvg-name="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视
-http://61.145.188.90:50055/udp/239.77.1.219:5146
-#EXTINF:-1 tvg-id="71" tvg-name="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视
+http://124.165.232.26:8084/rtp/226.0.2.54:8344
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视
+http://123.117.173.7:8118/rtp/239.3.1.123:8164
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视
 http://60.30.67.45:8834/rtp/225.1.2.29:5002
-#EXTINF:-1 tvg-id="149" tvg-name="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视
-http://112.109.206.234:9999/rtp/239.255.40.18:8208
-#EXTINF:-1 tvg-id="161" tvg-name="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="5107kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视
-http://120.237.39.10:9901/tsfile/live/1061_1.m3u8?key=txiptv&playlive=1&down=1
-#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="10719kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视
-http://222.89.19.39:808/hls/43/index.m3u8
-#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="8310kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="8302kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视
 http://222.169.85.8:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="8021kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="8041kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视
 http://45.192.97.170:8880/play/1688.m3u8
-#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6931kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视
-http://221.7.49.226:50085/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jxwshd
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="5109kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视
+http://120.237.39.10:9901/tsfile/live/1061_1.m3u8?key=txiptv&playlive=1&down=1
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="10878kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视
+http://120.211.62.180:8000/hls/31/index.m3u8
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="8624kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视
+http://61.136.172.236:9901/tsfile/live/0138_1.m3u8
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视
+http://home.amucn.net:8800/rtp/239.49.8.111:8000
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="5291kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视
+http://by4.nty.tv189.cn/live/tm-ysjxws-4000k.m3u8
 #EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视
 http://173.208.212.130:8181/1080p/jxwshd.m3u8
-#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="3638kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视
-http://204.12.221.218:8181/3m1080p/jxws.m3u8
-#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="3798kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视
-http://192.151.150.154/live/jxwshd.m3u8
-#EXTINF:-1 tvg-id="84" tvg-name="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="3583kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jxwshd
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="4086kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视
 http://204.12.221.218:8181/3m1080p/jxwshd.m3u8
-#EXTINF:-1 tvg-id="100" tvg-name="江西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" x-bitrate="8803kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视咪咕
-http://59.39.89.130:60901/tsfile/live/0125_10.m3u8
-#EXTINF:-1 tvg-id="117" tvg-name="江西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" x-bitrate="8000kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视咪咕
+#EXTINF:-1 tvg-name="💚江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%F0%9F%92%9A%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6933kbps" x-resolution="1920x1080" group-title="卫视频道",💚江西卫视
+http://221.7.49.226:50085/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="162" tvg-name="江西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" x-bitrate="8040kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视咪咕
 http://60.16.0.36:5757/hls/34/index.m3u8
-#EXTINF:-1 tvg-id="112" tvg-name="江西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视咪咕
-http://114.254.87.167:7777/rtp/239.3.1.123:8164
-#EXTINF:-1 tvg-id="68" tvg-name="江西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" x-resolution="1920x1080" group-title="卫视频道",江西卫视咪咕
-http://123.117.173.7:8118/rtp/239.3.1.123:8164
-#EXTINF:-1 tvg-id="96" tvg-name="江西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" x-bitrate="3640kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视咪咕
-http://62.210.89.250:24696/?id=0c474d640500f80a
-#EXTINF:-1 tvg-id="97" tvg-name="江西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" x-bitrate="3712kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视咪咕
-http://62.210.89.250:24696/?id=1142e0c9cb284365
-#EXTINF:-1 tvg-id="114" tvg-name="江西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视咪咕
-http://home.amucn.net:8800/rtp/239.49.8.111:8000
-#EXTINF:-1 tvg-id="85" tvg-name="江西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" x-bitrate="3659kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视咪咕
-http://sagrad.org:8181/3m1080p/jxwshd.m3u8
-#EXTINF:-1 tvg-id="69" tvg-name="江西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" group-title="卫视频道",江西卫视咪咕
-http://124.165.232.26:8082/rtp/226.0.2.54:8344
-#EXTINF:-1 tvg-id="63" tvg-name="江西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" group-title="卫视频道",江西卫视咪咕
-http://183.222.15.202:4321/rtp/239.11.0.42:5140
-#EXTINF:-1 tvg-id="21" tvg-name="江西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" group-title="卫视频道",江西卫视咪咕
-http://123.118.61.80:8686/rtp/239.3.1.123:8164
-#EXTINF:-1 tvg-id="70" tvg-name="江西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" group-title="卫视频道",江西卫视咪咕
-http://124.165.232.26:8084/rtp/226.0.2.54:8344
-#EXTINF:-1 tvg-id="64" tvg-name="江西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" group-title="卫视频道",江西卫视咪咕
-http://61.145.188.90:60033/udp/239.77.1.219:5146
-#EXTINF:-1 tvg-id="50" tvg-name="江西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" group-title="卫视频道",江西卫视咪咕
-http://106.59.3.189:55555/udp/239.200.201.79:8876
-#EXTINF:-1 tvg-id="7" tvg-name="江西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" group-title="卫视频道",江西卫视咪咕
-http://220.169.100.41:10087/udp/239.76.252.225:9000
-#EXTINF:-1 tvg-id="8" tvg-name="江西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" group-title="卫视频道",江西卫视咪咕
-http://220.169.100.41:10087/udp/239.76.245.225:1234
-#EXTINF:-1 tvg-id="98" tvg-name="江西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视咪咕
+#EXTINF:-1 tvg-id="53" tvg-name="江西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" group-title="卫视频道",江西卫视咪咕
+http://180.154.73.187:58888/rtp/233.18.204.95:5140
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" x-resolution="720x576" group-title="卫视频道",江西卫视咪咕
+http://116.228.170.214:9003/hls/30/index.m3u8
+#EXTINF:-1 tvg-id="145" tvg-name="江西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视咪咕
 http://221.220.135.189:8168/rtp/239.3.1.123:8164
-#EXTINF:-1 tvg-id="100" tvg-name="江西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" x-resolution="1920x1080" group-title="卫视频道",江西卫视咪咕
-http://123.122.185.25:6688/rtp/239.3.1.123:8164
-#EXTINF:-1 tvg-id="71" tvg-name="江西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" group-title="卫视频道",江西卫视咪咕
-http://60.30.67.44:8834/rtp/225.1.2.29:5002
-#EXTINF:-1 tvg-id="16" tvg-name="江西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" group-title="卫视频道",江西卫视咪咕
-http://59.174.161.9:4022/rtp/239.69.1.126:10394
+#EXTINF:-1 tvg-id="144" tvg-name="江西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" x-bitrate="3607kbps" x-resolution="1920x1080" group-title="卫视频道",江西卫视咪咕
+http://62.210.89.250:24696/?id=1142e0c9cb284365
+#EXTINF:-1 tvg-name="江西卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",江西卫视4K
+http://180.154.73.87:58888/rtp/233.18.204.234:5140
+#EXTINF:-1 tvg-name="江西卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",江西卫视4K
+http://180.154.73.187:58888/rtp/233.18.204.234:5140
+#EXTINF:-1 tvg-name="江西卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",江西卫视4K
+http://180.165.56.206:4022/rtp/233.18.204.234:5140
+#EXTINF:-1 tvg-name="江西卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",江西卫视4K
+http://180.165.47.217:4022/rtp/233.18.204.234:5140
+#EXTINF:-1 tvg-name="江西卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",江西卫视4K
+http://180.165.22.192:4022/rtp/233.18.204.234:5140
 #EXTINF:-1 tvg-name="江西卫视4k" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",江西卫视4k
 http://www.smilehome.top:4022/rtp/225.0.4.117:7980
 #EXTINF:-1 tvg-name="江西少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%B0%91%E5%84%BF.png" x-bitrate="8500kbps" x-resolution="1920x1080" group-title="少儿动画",江西少儿
 http://115.150.63.77:85/tsfile/live/1062_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="江西少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%B0%91%E5%84%BF.png" x-bitrate="2345kbps" x-resolution="1280x720" group-title="少儿动画",江西少儿
+http://173.208.212.130:8181/720p/jxtv6.m3u8
+#EXTINF:-1 tvg-name="江西少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%B0%91%E5%84%BF.png" x-bitrate="2345kbps" x-resolution="1280x720" group-title="少儿动画",江西少儿
+http://sagrad.org:8181/3m1080p/jxtv6.m3u8
+#EXTINF:-1 tvg-name="江西少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%B0%91%E5%84%BF.png" x-bitrate="1452kbps" x-resolution="1280x720" group-title="少儿动画",江西少儿
+http://38.75.136.137:98/gslb/dsdqpub/jxtv6.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="江西少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%B0%91%E5%84%BF.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="少儿动画",江西少儿
 http://173.208.212.130:8181/1080p/jxtv6.m3u8
-#EXTINF:-1 tvg-name="江西少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%B0%91%E5%84%BF.png" x-bitrate="2139kbps" x-resolution="1280x720" group-title="少儿动画",江西少儿
-http://173.208.212.130:8181/720p/jxtv6.m3u8
-#EXTINF:-1 tvg-name="江西少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%B0%91%E5%84%BF.png" x-bitrate="2139kbps" x-resolution="1280x720" group-title="少儿动画",江西少儿
-http://sagrad.org:8181/3m1080p/jxtv6.m3u8
-#EXTINF:-1 tvg-name="江西少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%B0%91%E5%84%BF.png" x-bitrate="8200kbps" x-resolution="1280x720" group-title="少儿动画",江西少儿
-http://8.138.7.223/so/tool/live/20261205082215_00007.m3u8
-#EXTINF:-1 tvg-id="江西少儿家庭" tvg-name="江西少儿家庭" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西少儿家庭.png" x-bitrate="2012kbps" x-resolution="1280x720" group-title="少儿动画",江西少儿家庭
-http://192.151.150.154/live/jxtv6.m3u8
-#EXTINF:-1 tvg-id="江西少儿家庭" tvg-name="江西少儿家庭" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西少儿家庭.png" x-bitrate="2118kbps" x-resolution="1280x720" group-title="少儿动画",江西少儿家庭
+#EXTINF:-1 tvg-id="江西少儿家庭" tvg-name="江西少儿频道" tvg-logo="https://epg.112114.xyz/logo/江西少儿家庭.png" x-bitrate="2134kbps" x-resolution="1280x720" group-title="少儿动画",江西少儿家庭
 http://107.150.60.122/live/jxtv6.m3u8
 #EXTINF:-1 tvg-id="江西少儿家庭" tvg-name="江西少儿家庭" tvg-logo="https://epg.112114.xyz/logo/江西少儿家庭.png" x-bitrate="2012kbps" x-resolution="1280x720" group-title="少儿动画",江西少儿家庭
 http://198.204.228.26/live/jxtv6.m3u8
+#EXTINF:-1 tvg-id="江西少儿家庭" tvg-name="江西少儿家庭" tvg-logo="https://epg.112114.xyz/logo/江西少儿家庭.png" x-bitrate="2012kbps" x-resolution="1280x720" group-title="少儿动画",江西少儿家庭
+http://192.151.150.154/live/jxtv6.m3u8
+#EXTINF:-1 tvg-name="江西少儿频道" group-title="少儿动画",江西少儿频道
+http://106.5.101.198:4022/udp/239.252.219.113:5140
 #EXTINF:-1 tvg-id="赣州新闻" tvg-name="赣州新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%B5%A3%E5%B7%9E%E6%96%B0%E9%97%BB.png" x-bitrate="8997kbps" x-resolution="1920x1080" group-title="新闻财经",赣州新闻
 http://115.150.63.77:9902/tsfile/live/0001_50.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="赣州新闻综合" tvg-name="赣州新闻综合" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/赣州新闻综合.png" x-bitrate="1320kbps" x-resolution="1920x1080" group-title="新闻财经",赣州新闻综合
+#EXTINF:-1 tvg-id="赣州新闻综合" tvg-name="赣州新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/赣州新闻综合.png" x-bitrate="1320kbps" x-resolution="1920x1080" group-title="新闻财经",赣州新闻综合
 https://p8.vzan.com/slowlive/951727839795873617/live.m3u8?zbid=983533065&tpid=1396076621
-#EXTINF:-1 tvg-id="德兴新闻综合" tvg-name="江西德兴新闻综合" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/德兴新闻综合.png" x-bitrate="4524kbps" x-resolution="1920x1080" group-title="新闻财经",江西德兴新闻综合
-http://218.64.164.152:5021/live_hls/2/playlist.m3u8
 #EXTINF:-1 tvg-name="江西丰城新闻综合" x-bitrate="4412kbps" x-resolution="1920x1080" group-title="新闻财经",江西丰城新闻综合
 https://play-sh13.quklive.com/live/1753663315049013.m3u8?auth_key=2078289279-0a5d6fc5967248dfafee7fa442d5503a-0-3b9dc4c709fc2f111eb141a77bd1170c
 #EXTINF:-1 tvg-id="江西新闻" tvg-name="江西新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E6%96%B0%E9%97%BB.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="新闻财经",江西新闻
 http://173.208.212.130:8181/1080p/jxtv7.m3u8
-#EXTINF:-1 tvg-id="江西新闻" tvg-name="江西新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E6%96%B0%E9%97%BB.png" x-bitrate="1738kbps" x-resolution="1280x720" group-title="新闻财经",江西新闻
-http://107.150.60.122/live/jxtv7.m3u8
-#EXTINF:-1 tvg-id="江西新闻" tvg-name="江西新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E6%96%B0%E9%97%BB.png" x-bitrate="1738kbps" x-resolution="1280x720" group-title="新闻财经",江西新闻
-http://192.151.150.154/live/jxtv7.m3u8
-#EXTINF:-1 tvg-id="江西新闻" tvg-name="江西新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E6%96%B0%E9%97%BB.png" x-bitrate="1738kbps" x-resolution="1280x720" group-title="新闻财经",江西新闻
-http://38.75.136.137:98/gslb/dsdqbv/jxtv7.m3u8?auth=test20251009
-#EXTINF:-1 tvg-id="江西新闻" tvg-name="江西新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E6%96%B0%E9%97%BB.png" x-bitrate="1738kbps" x-resolution="1280x720" group-title="新闻财经",江西新闻
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jxtv7
-#EXTINF:-1 tvg-id="江西新闻" tvg-name="江西新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E6%96%B0%E9%97%BB.png" x-bitrate="1993kbps" x-resolution="1280x720" group-title="新闻财经",江西新闻
-http://38.75.136.137:98/gslb/dsdqpub/jxtv7.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="江西新闻" tvg-name="江西新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E6%96%B0%E9%97%BB.png" x-bitrate="2009kbps" x-resolution="1280x720" group-title="新闻财经",江西新闻
-http://sagrad.org:8181/3m1080p/jxtv7.m3u8
 #EXTINF:-1 tvg-id="江西新闻" tvg-name="江西新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E6%96%B0%E9%97%BB.png" x-bitrate="1913kbps" x-resolution="1280x720" group-title="新闻财经",江西新闻
 http://204.12.221.218:8181/3m1080p/jxtv7.m3u8
-#EXTINF:-1 tvg-id="江西新闻" tvg-name="江西新闻频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%9F%E8%A5%BF%E6%96%B0%E9%97%BB.png" x-bitrate="2009kbps" x-resolution="1280x720" group-title="新闻财经",江西新闻频道
+#EXTINF:-1 tvg-id="江西新闻" tvg-name="江西新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E6%96%B0%E9%97%BB.png" x-bitrate="1738kbps" x-resolution="1280x720" group-title="新闻财经",江西新闻
+http://38.75.136.137:98/gslb/dsdqbv/jxtv7.m3u8?auth=test20251009
+#EXTINF:-1 tvg-id="江西新闻" tvg-name="江西新闻频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E6%96%B0%E9%97%BB.png" x-bitrate="1663kbps" x-resolution="1280x720" group-title="新闻财经",江西新闻
+http://107.150.60.122/live/jxtv7.m3u8
+#EXTINF:-1 tvg-id="江西新闻" tvg-name="江西新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E6%96%B0%E9%97%BB.png" x-bitrate="2009kbps" x-resolution="1280x720" group-title="新闻财经",江西新闻
+http://sagrad.org:8181/3m1080p/jxtv7.m3u8
+#EXTINF:-1 tvg-id="江西新闻" tvg-name="江西新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E6%96%B0%E9%97%BB.png" x-bitrate="1738kbps" x-resolution="1280x720" group-title="新闻财经",江西新闻
+http://192.151.150.154/live/jxtv7.m3u8
+#EXTINF:-1 tvg-id="江西新闻" tvg-name="江西新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E6%96%B0%E9%97%BB.png" x-bitrate="1720kbps" x-resolution="1280x720" group-title="新闻财经",江西新闻
 http://173.208.212.130:8181/720p/jxtv7.m3u8
 #EXTINF:-1 tvg-id="江西新闻" tvg-name="江西新闻频道" tvg-logo="https://raw.githubusercontent.com/XinMan939/iptv-api/master/config/logo/江西新闻.png" x-bitrate="1738kbps" x-resolution="1280x720" group-title="新闻财经",江西新闻频道
 http://198.204.228.26/live/jxtv7.m3u8
+#EXTINF:-1 tvg-name="江西新闻频道" tvg-logo="https://raw.githubusercontent.com/XinMan939/iptv-api/master/config/logo/江西新闻.png" group-title="新闻财经",江西新闻频道
+http://106.5.101.198:4022/udp/239.252.220.100:5140
 #EXTINF:-1 tvg-name="江西玉山新闻综合" x-bitrate="1905kbps" x-resolution="1920x1080" group-title="新闻财经",江西玉山新闻综合
 http://play-a2.quklive.com/live/1744269699236128.m3u8
-#EXTINF:-1 tvg-id="上饶新闻综合" tvg-name="上饶新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/上饶新闻综合.png" x-bitrate="3160kbps" x-resolution="1920x1080" group-title="新闻财经",上饶新闻综合
+#EXTINF:-1 tvg-id="上饶新闻综合" tvg-name="上饶新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/上饶新闻综合.png" x-bitrate="3128kbps" x-resolution="1920x1080" group-title="新闻财经",上饶新闻综合
 https://hls.quklive.com/live/play-sh-21.quklive.com/1758679893354090.m3u8?auth_key=2074041197-de7f47f4c71546efbd32c81488e7b369-0-e12da583e94c06189c5d3123f72d8270
 #EXTINF:-1 tvg-id="赣州经济生活" tvg-name="赣州经济生活" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/赣州经济生活.png" x-bitrate="1380kbps" x-resolution="1920x1080" group-title="音乐综艺",赣州经济生活
 https://p8.vzan.com/slowlive/756309254992270892/live.m3u8?zbid=983533065&tpid=421338742
-#EXTINF:-1 tvg-id="江西经济生活" tvg-name="江西经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="1843kbps" x-resolution="1280x720" group-title="音乐综艺",江西经济生活
-http://198.204.228.26/live/jxtv3.m3u8
 #EXTINF:-1 tvg-name="江西经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="音乐综艺",江西经济生活
 http://173.208.212.130:8181/1080p/jxtv3.m3u8
-#EXTINF:-1 tvg-id="江西经济生活" tvg-name="江西经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="1667kbps" x-resolution="1280x720" group-title="音乐综艺",江西经济生活
-http://192.151.150.154/live/jxtv3.m3u8
-#EXTINF:-1 tvg-id="江西经济生活" tvg-name="江西经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="1626kbps" x-resolution="1280x720" group-title="音乐综艺",江西经济生活
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jxtv3
-#EXTINF:-1 tvg-id="江西经济生活" tvg-name="江西经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="1667kbps" x-resolution="1280x720" group-title="音乐综艺",江西经济生活
-http://38.75.136.137:98/gslb/dsdqbv/jxtv3.m3u8?auth=test20251009
-#EXTINF:-1 tvg-id="江西经济生活" tvg-name="江西经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="1626kbps" x-resolution="1280x720" group-title="音乐综艺",江西经济生活
-http://107.150.60.122/live/jxtv3.m3u8
-#EXTINF:-1 tvg-id="江西经济生活" tvg-name="江西经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="1626kbps" x-resolution="1280x720" group-title="音乐综艺",江西经济生活
+#EXTINF:-1 tvg-id="江西经济生活" tvg-name="江西经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="2062kbps" x-resolution="1280x720" group-title="音乐综艺",江西经济生活
 http://38.75.136.137:98/gslb/dsdqpub/jxtv3.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="江西经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="1366kbps" x-resolution="1280x720" group-title="音乐综艺",江西经济生活
-http://173.208.212.130:8181/720p/jxtv3.m3u8
-#EXTINF:-1 tvg-id="江西经济生活" tvg-name="江西经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="1680kbps" group-title="音乐综艺",江西经济生活
-http://115.150.63.77:85/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="江西经济生活" tvg-name="江西经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="1659kbps" x-resolution="1280x720" group-title="音乐综艺",江西经济生活
+#EXTINF:-1 tvg-id="江西经济生活" tvg-name="江西经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="1682kbps" x-resolution="1280x720" group-title="音乐综艺",江西经济生活
+http://198.204.228.26/live/jxtv3.m3u8
+#EXTINF:-1 tvg-id="江西经济生活" tvg-name="江西经济" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="1769kbps" x-resolution="1280x720" group-title="音乐综艺",江西经济生活
+http://192.151.150.154/live/jxtv3.m3u8
+#EXTINF:-1 tvg-id="江西经济生活" tvg-name="江西经济" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="1626kbps" x-resolution="1280x720" group-title="音乐综艺",江西经济生活
+http://107.150.60.122/live/jxtv3.m3u8
+#EXTINF:-1 tvg-id="江西经济生活" tvg-name="江西经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="1995kbps" x-resolution="1280x720" group-title="音乐综艺",江西经济生活
 http://sagrad.org:8181/3m1080p/jxtv3.m3u8
-#EXTINF:-1 tvg-id="江西经济生活" tvg-name="江西经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="8200kbps" x-resolution="1280x720" group-title="音乐综艺",江西经济生活
-http://8.138.7.223/so/tool/live/20261205081826_00030.m3u8
-#EXTINF:-1 tvg-id="上饶经济旅游" tvg-name="上饶经济旅游" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/上饶经济旅游.png" x-bitrate="3150kbps" x-resolution="1920x1080" group-title="音乐综艺",上饶经济旅游
-https://hls.quklive.com/live/play-sh-21.quklive.com/1758679936307088.m3u8?auth_key=2074041375-f7420661d0514d3ca7f389cb109e9562-0-beb32b269e29632e1e8d831f168de50a
-#EXTINF:-1 tvg-name="上饶经济旅游频道[1920*1080]" x-bitrate="3204kbps" x-resolution="1920x1080" group-title="音乐综艺",上饶经济旅游频道[1920*1080]
+#EXTINF:-1 tvg-name="江西经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="1684kbps" x-resolution="1920x1080" group-title="音乐综艺",江西经济生活
+http://115.150.63.77:85/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="江西经济生活" tvg-name="江西经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="1572kbps" x-resolution="1280x720" group-title="音乐综艺",江西经济生活
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jxtv3
+#EXTINF:-1 tvg-id="江西经济生活" tvg-name="江西经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="1385kbps" x-resolution="1280x720" group-title="音乐综艺",江西经济生活
+http://38.75.136.137:98/gslb/dsdqbv/jxtv3.m3u8?auth=test20251009
+#EXTINF:-1 tvg-name="江西经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="1381kbps" x-resolution="1280x720" group-title="音乐综艺",江西经济生活
+http://173.208.212.130:8181/720p/jxtv3.m3u8
+#EXTINF:-1 tvg-name="上饶经济旅游频道[1920*1080]" x-bitrate="3272kbps" x-resolution="1920x1080" group-title="音乐综艺",上饶经济旅游频道[1920*1080]
 http://hls.quklive.com/live/play-sh-21.quklive.com/1758679936307088.m3u8?auth_key=2079617536-ebdadda3459e4ffbad4899a77d78551c-0-e123b1d1dd2ccc62a65941dda465eb1f
+#EXTINF:-1 tvg-id="赣州教育" tvg-name="赣州教育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%B5%A3%E5%B7%9E%E6%95%99%E8%82%B2.png" x-bitrate="9007kbps" x-resolution="1920x1080" group-title="地方频道",赣州教育
+http://115.150.63.77:9902/tsfile/live/0001_52.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="江西定南综合频道" x-bitrate="1072kbps" x-resolution="1280x720" group-title="地方频道",江西定南综合频道
 http://play-sh13.quklive.com/live/1762136155495343.m3u8?auth_key=2077496271-c46d3a24f8c647e9bce8ab5282c718b0-0-860d2c359f24e71c3d33cbb07fbbf120
 #EXTINF:-1 tvg-id="江西都市" tvg-name="江西都市" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E9%83%BD%E5%B8%82.png" x-bitrate="2062kbps" x-resolution="1280x720" group-title="地方频道",江西都市
 http://204.12.221.218:8181/3m1080p/jxtv2.m3u8
-#EXTINF:-1 tvg-id="江西都市" tvg-name="江西都市" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E9%83%BD%E5%B8%82.png" x-bitrate="1644kbps" x-resolution="1280x720" group-title="地方频道",江西都市
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jxtv2
-#EXTINF:-1 tvg-id="江西都市" tvg-name="江西都市" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西都市.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="地方频道",江西都市
-http://173.208.212.130:8181/1080p/jxtv2.m3u8
-#EXTINF:-1 tvg-id="江西都市" tvg-name="江西都市" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西都市.png" x-bitrate="2062kbps" x-resolution="1280x720" group-title="地方频道",江西都市
-http://192.151.150.154/live/jxtv2.m3u8
-#EXTINF:-1 tvg-id="江西都市" tvg-name="江西都市" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E9%83%BD%E5%B8%82.png" x-bitrate="1634kbps" x-resolution="1280x720" group-title="地方频道",江西都市
-http://38.75.136.137:98/gslb/dsdqbv/jxtv2.m3u8?auth=test20251009
-#EXTINF:-1 tvg-id="江西都市" tvg-name="江西都市" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西都市.png" x-bitrate="1449kbps" x-resolution="1280x720" group-title="地方频道",江西都市
-http://173.208.212.130:8181/720p/jxtv2.m3u8
-#EXTINF:-1 tvg-id="江西都市" tvg-name="江西都市" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E9%83%BD%E5%B8%82.png" x-bitrate="1452kbps" group-title="地方频道",江西都市
-http://115.150.63.77:85/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="江西都市" tvg-name="江西都市" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西都市.png" x-bitrate="1728kbps" x-resolution="1280x720" group-title="地方频道",江西都市
 http://sagrad.org:8181/3m1080p/jxtv2.m3u8
-#EXTINF:-1 tvg-id="江西都市" tvg-name="江西都市" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西都市.png" x-bitrate="2062kbps" x-resolution="1280x720" group-title="地方频道",江西都市
+#EXTINF:-1 tvg-id="江西都市" tvg-name="江西都市频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西都市.png" x-bitrate="2062kbps" x-resolution="1280x720" group-title="地方频道",江西都市
+http://192.151.150.154/live/jxtv2.m3u8
+#EXTINF:-1 tvg-id="江西都市" tvg-name="江西都市" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E9%83%BD%E5%B8%82.png" x-bitrate="1994kbps" x-resolution="1280x720" group-title="地方频道",江西都市
+http://38.75.136.137:98/gslb/dsdqbv/jxtv2.m3u8?auth=test20251009
+#EXTINF:-1 tvg-id="江西都市" tvg-name="江西都市频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西都市.png" x-bitrate="1531kbps" x-resolution="1280x720" group-title="地方频道",江西都市
 http://107.150.60.122/live/jxtv2.m3u8
-#EXTINF:-1 tvg-id="江西都市" tvg-name="江西都市" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E9%83%BD%E5%B8%82.png" x-bitrate="8200kbps" x-resolution="1280x720" group-title="地方频道",江西都市
-http://8.138.7.223/so/tool/live/20261205081826_00029.m3u8
-#EXTINF:-1 tvg-id="江西都市" tvg-name="江西都市频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E9%83%BD%E5%B8%82.png" x-bitrate="2062kbps" x-resolution="1280x720" group-title="地方频道",江西都市频道
+#EXTINF:-1 tvg-name="江西都市" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E9%83%BD%E5%B8%82.png" x-bitrate="1400kbps" x-resolution="1280x720" group-title="地方频道",江西都市
+http://173.208.212.130:8181/720p/jxtv2.m3u8
+#EXTINF:-1 tvg-id="江西都市" tvg-name="江西都市" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E9%83%BD%E5%B8%82.png" x-bitrate="1452kbps" x-resolution="720x576" group-title="地方频道",江西都市
+http://115.150.63.77:85/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="江西都市" tvg-name="江西都市" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E9%83%BD%E5%B8%82.png" x-bitrate="1416kbps" x-resolution="1280x720" group-title="地方频道",江西都市
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jxtv2
+#EXTINF:-1 tvg-id="江西都市" tvg-name="江西都市" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西都市.png" x-bitrate="1784kbps" x-resolution="1280x720" group-title="地方频道",江西都市
 http://38.75.136.137:98/gslb/dsdqpub/jxtv2.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="江西公共" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西公共农业.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="地方频道",江西公共
-http://173.208.212.130:8181/1080p/jxtv5.m3u8
-#EXTINF:-1 tvg-name="江西公共" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西公共农业.png" x-bitrate="2253kbps" x-resolution="1280x720" group-title="地方频道",江西公共
-http://198.204.228.26/live/jxtv5.m3u8
+#EXTINF:-1 tvg-id="江西都市" tvg-name="江西都市" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西都市.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="地方频道",江西都市
+http://173.208.212.130:8181/1080p/jxtv2.m3u8
+#EXTINF:-1 tvg-name="江西都市频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",江西都市频道
+http://106.5.101.198:4022/udp/239.252.220.238:5140
 #EXTINF:-1 tvg-name="江西公共" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西公共农业.png" x-bitrate="2253kbps" x-resolution="1280x720" group-title="地方频道",江西公共
 http://204.12.221.218:8181/3m1080p/jxtv5.m3u8
-#EXTINF:-1 tvg-name="江西公共" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西公共农业.png" x-bitrate="2184kbps" x-resolution="1280x720" group-title="地方频道",江西公共
-http://38.75.136.137:98/gslb/dsdqpub/jxtv5.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="江西公共" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西公共农业.png" x-bitrate="2152kbps" x-resolution="1280x720" group-title="地方频道",江西公共
-http://173.208.212.130:8181/720p/jxtv5.m3u8
-#EXTINF:-1 tvg-name="江西公共" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西公共农业.png" x-bitrate="1355kbps" x-resolution="1280x720" group-title="地方频道",江西公共
-http://38.75.136.137:98/gslb/dsdqbv/jxtv5.m3u8?auth=test20251009
-#EXTINF:-1 tvg-name="江西公共" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西公共农业.png" x-bitrate="1476kbps" x-resolution="1280x720" group-title="地方频道",江西公共
-http://107.150.60.122/live/jxtv5.m3u8
 #EXTINF:-1 tvg-name="江西公共" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西公共农业.png" x-bitrate="2228kbps" x-resolution="1280x720" group-title="地方频道",江西公共
 http://sagrad.org:8181/3m1080p/jxtv5.m3u8
-#EXTINF:-1 tvg-id="江西公共农业" tvg-name="江西公共农业" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西公共农业.png" x-bitrate="2228kbps" x-resolution="1280x720" group-title="地方频道",江西公共农业
+#EXTINF:-1 tvg-id="江西公共农业" tvg-name="江西公共农业" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西公共农业.png" x-bitrate="2236kbps" x-resolution="1280x720" group-title="地方频道",江西公共农业
+http://38.75.136.137:98/gslb/dsdqbv/jxtv5.m3u8?auth=test20251009
+#EXTINF:-1 tvg-id="江西公共农业" tvg-name="江西公共" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西公共农业.png" x-bitrate="2228kbps" x-resolution="1280x720" group-title="地方频道",江西公共农业
 http://192.151.150.154/live/jxtv5.m3u8
-#EXTINF:-1 tvg-id="江西公共农业" tvg-name="江西公共农业" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E5%85%AC%E5%85%B1%E5%86%9C%E4%B8%9A.png" x-bitrate="1478kbps" x-resolution="720x576" group-title="地方频道",江西公共农业
+#EXTINF:-1 tvg-id="江西公共农业" tvg-name="江西公共农业" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E5%85%AC%E5%85%B1%E5%86%9C%E4%B8%9A.png" x-bitrate="2253kbps" x-resolution="1280x720" group-title="地方频道",江西公共农业
+http://198.204.228.26/live/jxtv5.m3u8
+#EXTINF:-1 tvg-id="江西公共农业" tvg-name="江西公共农业" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西公共农业.png" x-bitrate="1680kbps" x-resolution="720x576" group-title="地方频道",江西公共农业
 http://115.150.63.77:85/tsfile/live/1034_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="江西公共农业" tvg-name="江西公共农业" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E5%85%AC%E5%85%B1%E5%86%9C%E4%B8%9A.png" x-bitrate="1476kbps" x-resolution="1280x720" group-title="地方频道",江西公共农业
+http://107.150.60.122/live/jxtv5.m3u8
+#EXTINF:-1 tvg-id="江西公共农业" tvg-name="江西公共农业" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西公共农业.png" x-bitrate="1456kbps" x-resolution="1280x720" group-title="地方频道",江西公共农业
+http://173.208.212.130:8181/720p/jxtv5.m3u8
+#EXTINF:-1 tvg-name="江西公共农业" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E5%85%AC%E5%85%B1%E5%86%9C%E4%B8%9A.png" x-bitrate="566kbps" x-resolution="1280x720" group-title="地方频道",江西公共农业
+http://38.75.136.137:98/gslb/dsdqpub/jxtv5.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="江西公共农业" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E5%85%AC%E5%85%B1%E5%86%9C%E4%B8%9A.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="地方频道",江西公共农业
+http://173.208.212.130:8181/1080p/jxtv5.m3u8
+#EXTINF:-1 tvg-name="江西教育频道" group-title="地方频道",江西教育频道
+http://106.5.101.198:4022/udp/239.252.219.115:5140
 #EXTINF:-1 tvg-name="江西乐安综合频道" x-bitrate="440kbps" x-resolution="720x480" group-title="地方频道",江西乐安综合频道
 http://play-a2.quklive.com/live/1752744744088073.m3u8
-#EXTINF:-1 tvg-name="江西南康综合频道" x-bitrate="2329kbps" x-resolution="1920x1080" group-title="地方频道",江西南康综合频道
+#EXTINF:-1 tvg-name="江西南康综合频道" x-bitrate="2330kbps" x-resolution="1920x1080" group-title="地方频道",江西南康综合频道
 http://play-a2.quklive.com/live/1758525653004384.m3u8
 #EXTINF:-1 tvg-name="江西瑞金综合频道" x-bitrate="1991kbps" x-resolution="1920x1080" group-title="地方频道",江西瑞金综合频道
 http://play-a2.quklive.com/live/1760408109205119.m3u8
-#EXTINF:-1 tvg-name="江西陶瓷" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",江西陶瓷
-http://183.162.205.235:4022/rtp/238.1.78.157:7128
-#EXTINF:-1 tvg-name="江西陶瓷" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",江西陶瓷
+#EXTINF:-1 tvg-name="江西陶瓷" group-title="地方频道",江西陶瓷
+http://124.112.188.208:4022/rtp/238.1.78.157:7128
+#EXTINF:-1 tvg-name="江西陶瓷" group-title="地方频道",江西陶瓷
 http://168250.xyz:1111/rtp/239.5.1.45:5000
 #EXTINF:-1 tvg-name="江西信丰综合频道" x-bitrate="2160kbps" x-resolution="1920x1080" group-title="地方频道",江西信丰综合频道
 http://play-a2.quklive.com/live/1761874123034214.m3u8
-#EXTINF:-1 tvg-name="江西宜春公共" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/宜春综合.png" x-bitrate="1814kbps" x-resolution="960x576" group-title="地方频道",江西宜春公共
-http://liveds-yc.newsyc.com/two/sd/live.m3u8
-#EXTINF:-1 tvg-name="江西宜春综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/宜春综合.png" x-bitrate="1471kbps" x-resolution="960x576" group-title="地方频道",江西宜春综合
-http://liveds-yc.newsyc.com/wetef/sd/live.m3u8
 #EXTINF:-1 tvg-name="江西移动电视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西移动电视.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="地方频道",江西移动电视
 http://173.208.212.130:8181/1080p/jxtv8.m3u8
-#EXTINF:-1 tvg-id="江西移动电视" tvg-name="江西移动电视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E7%A7%BB%E5%8A%A8%E7%94%B5%E8%A7%86.png" x-bitrate="2190kbps" x-resolution="1280x720" group-title="地方频道",江西移动电视
-http://204.12.221.218:8181/3m1080p/jxtv8.m3u8
-#EXTINF:-1 tvg-id="江西移动电视" tvg-name="江西移动电视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西移动电视.png" x-bitrate="2241kbps" x-resolution="1280x720" group-title="地方频道",江西移动电视
-http://173.208.212.130:8181/720p/jxtv8.m3u8
-#EXTINF:-1 tvg-id="江西移动电视" tvg-name="江西移动电视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E7%A7%BB%E5%8A%A8%E7%94%B5%E8%A7%86.png" x-bitrate="2249kbps" x-resolution="1280x720" group-title="地方频道",江西移动电视
-http://192.151.150.154/live/jxtv8.m3u8
-#EXTINF:-1 tvg-id="江西移动电视" tvg-name="江西移动电视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E7%A7%BB%E5%8A%A8%E7%94%B5%E8%A7%86.png" x-bitrate="2086kbps" x-resolution="1280x720" group-title="地方频道",江西移动电视
-http://198.204.228.26/live/jxtv8.m3u8
-#EXTINF:-1 tvg-id="江西移动电视" tvg-name="江西移动电视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E7%A7%BB%E5%8A%A8%E7%94%B5%E8%A7%86.png" x-bitrate="2156kbps" x-resolution="1280x720" group-title="地方频道",江西移动电视
-http://38.75.136.137:98/gslb/dsdqpub/jxtv8.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="江西移动电视" tvg-name="江西移动电视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E7%A7%BB%E5%8A%A8%E7%94%B5%E8%A7%86.png" x-bitrate="1850kbps" x-resolution="1280x720" group-title="地方频道",江西移动电视
-http://107.150.60.122/live/jxtv8.m3u8
-#EXTINF:-1 tvg-id="江西移动电视" tvg-name="江西移动电视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西移动电视.png" x-bitrate="1010kbps" x-resolution="1280x720" group-title="地方频道",江西移动电视
+#EXTINF:-1 tvg-id="江西移动电视" tvg-name="江西移动电视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西移动电视.png" x-bitrate="2127kbps" x-resolution="1280x720" group-title="地方频道",江西移动电视
 http://38.75.136.137:98/gslb/dsdqbv/jxtv8.m3u8?auth=test20251009
-#EXTINF:-1 tvg-name="江西章贡综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/章贡综合.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",江西章贡综合
+#EXTINF:-1 tvg-id="江西移动电视" tvg-name="江西移动电视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西移动电视.png" x-bitrate="2190kbps" x-resolution="1280x720" group-title="地方频道",江西移动电视
+http://204.12.221.218:8181/3m1080p/jxtv8.m3u8
+#EXTINF:-1 tvg-id="江西移动电视" tvg-name="江西移动电视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西移动电视.png" x-bitrate="2181kbps" x-resolution="1280x720" group-title="地方频道",江西移动电视
+http://107.150.60.122/live/jxtv8.m3u8
+#EXTINF:-1 tvg-id="江西移动电视" tvg-name="江西移动电视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E7%A7%BB%E5%8A%A8%E7%94%B5%E8%A7%86.png" x-bitrate="2181kbps" x-resolution="1280x720" group-title="地方频道",江西移动电视
+http://198.204.228.26/live/jxtv8.m3u8
+#EXTINF:-1 tvg-id="江西移动电视" tvg-name="江西移动电视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西移动电视.png" x-bitrate="2249kbps" x-resolution="1280x720" group-title="地方频道",江西移动电视
+http://192.151.150.154/live/jxtv8.m3u8
+#EXTINF:-1 tvg-id="江西移动电视" tvg-name="江西移动电视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江西移动电视.png" x-bitrate="2127kbps" x-resolution="1280x720" group-title="地方频道",江西移动电视
+http://173.208.212.130:8181/720p/jxtv8.m3u8
+#EXTINF:-1 tvg-id="江西移动电视" tvg-name="江西移动电视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E7%A7%BB%E5%8A%A8%E7%94%B5%E8%A7%86.png" x-bitrate="1895kbps" x-resolution="1280x720" group-title="地方频道",江西移动电视
+http://38.75.136.137:98/gslb/dsdqpub/jxtv8.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="章贡区综合频道[1920*1080]" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/章贡综合.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",江西章贡综合
 http://218.95.14.41:8000/hls/stream0.m3u8
-#EXTINF:-1 tvg-id="赣州教育" tvg-name="赣州教育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%B5%A3%E5%B7%9E%E6%95%99%E8%82%B2.png" x-bitrate="8995kbps" x-resolution="1920x1080" group-title="其他频道",赣州教育
-http://115.150.63.77:9902/tsfile/live/0001_52.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="景德镇综合" tvg-name="景德镇综合" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/景德镇综合.png" x-bitrate="1213kbps" x-resolution="1280x720" group-title="其他频道",景德镇综合
 https://play-sh.quklive.com/live/1784769813731138.m3u8
-#EXTINF:-1 tvg-name="南昌航空大学[1280*720]" x-bitrate="1862kbps" x-resolution="1280x720" group-title="其他频道",南昌航空大学[1280*720]
-http://iptv.nchu.edu.cn/hls/nchuhd.m3u8
-#EXTINF:-1 tvg-name="上饶综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/上饶综合.png" x-bitrate="3207kbps" x-resolution="1920x1080" group-title="其他频道",上饶综合
+#EXTINF:-1 tvg-name="上饶新闻综合频道[1920*1080]" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/上饶综合.png" x-bitrate="3047kbps" x-resolution="1920x1080" group-title="其他频道",上饶综合
 http://hls.quklive.com/live/play-sh-21.quklive.com/1758679893354090.m3u8?auth_key=2079617060-d88f59f738b64d69b58ac542b98edc52-0-af8b48e2d891ba488c9878f25460e7e5
+#EXTINF:-1 tvg-id="167" tvg-name="江西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" x-bitrate="233kbps" group-title="卫视频道",江西卫视咪咕
+http://satellitepull.cnr.cn/live/wx32jiangxws/playlist.m3u8

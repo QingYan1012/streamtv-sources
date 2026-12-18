@@ -1,217 +1,223 @@
 #EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/fujian.m3u"
-#EXTINF:-1 tvg-name="[BD]东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/bd%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4000kbps" x-resolution="1280x720" group-title="卫视频道",[BD]东南卫视
-https://epg.pw/stream/d3a633f9603e282ecb78c53b3220a5cc6d4ae302a789711407a0794bc0c79c00.m3u8
-#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="9111kbps" x-resolution="1920x1080" group-title="卫视频道",东南卫视
-http://118.122.144.115:8888/newlive/live/hls/20/live.m3u8
+#EXTINF:-1 tvg-name="泉州一套" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B3%89%E5%B7%9E%E4%B8%80%E5%A5%97.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",泉州一套
+http://112.109.206.234:9999/rtp/239.255.40.172:8208
+#EXTINF:-1 tvg-name="CHN| 海峡卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/chn%7C%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" x-resolution="704x480" group-title="卫视频道",CHN| 海峡卫视
+http://mag.trexlive.me/play/live.php?extension=ts&mac=00:1A:79:00:3D:60&stream=156424
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="10406kbps" x-resolution="1920x1080" group-title="卫视频道",东南卫视
+http://106.46.169.202:9000/hls/36/index.m3u8
 #EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8809kbps" x-resolution="1920x1080" group-title="卫视频道",东南卫视
 http://120.238.84.45:9901/tsfile/live/1065_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="10200kbps" x-resolution="1920x1080" group-title="卫视频道",东南卫视
-http://106.46.169.202:9000/hls/36/index.m3u8
-#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="7985kbps" x-resolution="1920x1080" group-title="卫视频道",东南卫视
-http://27.129.145.110:4433/hls/27/index.m3u8
-#EXTINF:-1 tvg-id="135" tvg-name="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",东南卫视
-http://112.109.206.234:9999/rtp/239.255.40.203:8208
-#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8761kbps" x-resolution="1920x1080" group-title="卫视频道",东南卫视
-http://61.136.172.236:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="155" tvg-name="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8826kbps" x-resolution="1920x1080" group-title="卫视频道",东南卫视
+#EXTINF:-1 tvg-id="158" tvg-name="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8849kbps" x-resolution="1920x1080" group-title="卫视频道",东南卫视
 http://45.192.97.170:8880/play/1603.m3u8
-#EXTINF:-1 tvg-name="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",东南卫视
-http://home.amucn.net:8800/rtp/239.49.8.112:8000
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="7973kbps" x-resolution="1920x1080" group-title="卫视频道",东南卫视
+http://27.129.145.110:4433/hls/27/index.m3u8
+#EXTINF:-1 tvg-id="177" tvg-name="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",东南卫视
+http://112.109.206.234:9999/rtp/239.255.40.203:8208
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8796kbps" x-resolution="1920x1080" group-title="卫视频道",东南卫视
+http://114.241.110.52:85/tsfile/live/43/1043_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-id="196" tvg-name="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8285kbps" x-resolution="1920x1080" group-title="卫视频道",东南卫视
+http://111.61.236.247:9081/hls/42/index.m3u8
+#EXTINF:-1 tvg-id="83" tvg-name="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",东南卫视
+http://27.223.9.202:4001/rtp/239.253.254.105:8000
 #EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",东南卫视
-http://www.huijie5421.cn:8800/rtp/239.49.8.112:8000
-#EXTINF:-1 tvg-id="108" tvg-name="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",东南卫视
-http://173.208.212.130:8181/1080p/dnws.m3u8
+http://60.4.28.14:8077/rtp/239.253.92.201:6146
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",东南卫视
+http://121.10.7.16:4000/udp/239.77.1.104:5146
+#EXTINF:-1 tvg-id="19" tvg-name="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",东南卫视
+http://14.154.194.175:8188/udp/239.77.1.104:5146
+#EXTINF:-1 tvg-id="23" tvg-name="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",东南卫视
+http://124.64.217.222:8686/rtp/239.3.1.156:8148
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",东南卫视
+http://171.8.192.184:8800/rtp/239.16.20.82:10820
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",东南卫视
+http://home.amucn.net:8800/rtp/239.49.8.112:8000
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",东南卫视
+http://107.150.60.122/live/dnwshd.m3u8
 #EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",东南卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dnwshd
-#EXTINF:-1 tvg-id="73" tvg-name="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",东南卫视
-http://107.150.60.122/live/dnwshd.m3u8
+#EXTINF:-1 tvg-id="162" tvg-name="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",东南卫视
+http://173.208.212.130:8181/1080p/dnws.m3u8
 #EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="3706kbps" x-resolution="1920x1080" group-title="卫视频道",东南卫视
 http://204.12.221.218:8181/3m1080p/dnwshd.m3u8
-#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="3648kbps" x-resolution="1920x1080" group-title="卫视频道",东南卫视
-http://173.208.212.130:8181/720p/dnwshd.m3u8
-#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="3824kbps" x-resolution="1920x1080" group-title="卫视频道",东南卫视
-http://204.12.221.218:8181/3m1080p/dnws.m3u8
 #EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="3777kbps" x-resolution="1920x1080" group-title="卫视频道",东南卫视
 http://192.151.150.154/live/dnwshd.m3u8
-#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="3683kbps" x-resolution="1920x1080" group-title="卫视频道",东南卫视
-http://198.204.228.26/live/dnwshd.m3u8
-#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="3619kbps" x-resolution="1920x1080" group-title="卫视频道",东南卫视
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="3642kbps" x-resolution="1920x1080" group-title="卫视频道",东南卫视
 http://38.75.136.137:98/gslb/dsdqpub/dnwshd.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="3683kbps" x-resolution="1920x1080" group-title="卫视频道",东南卫视
-http://45.192.97.170:8880/play/1854.m3u8
-#EXTINF:-1 tvg-id="81" tvg-name="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="3278kbps" x-resolution="1920x1080" group-title="卫视频道",东南卫视
-http://38.75.136.137:98/gslb/dsdqbv/dnwshd.m3u8?auth=test20251009
-#EXTINF:-1 tvg-name="东南卫视HD" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86hd.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",东南卫视HD
-http://106.111.244.12:58099/rtp/239.49.8.112:8000
-#EXTINF:-1 tvg-name="海峡卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" x-bitrate="8401kbps" x-resolution="1920x1080" group-title="卫视频道",海峡卫视
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视HD" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86hd.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",东南卫视HD
+http://222.92.158.110:9889/rtp/239.49.8.112:8000
+#EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" x-bitrate="9121kbps" x-resolution="1920x1080" group-title="卫视频道",海峡卫视
+http://120.40.39.246:352/newlive/live/hls/27/live.m3u8
+#EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" x-bitrate="9133kbps" x-resolution="1920x1080" group-title="卫视频道",海峡卫视
+http://118.122.144.115:8888/newlive/live/hls/27/live.m3u8
+#EXTINF:-1 tvg-name="海峡卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" x-bitrate="8403kbps" x-resolution="1920x1080" group-title="卫视频道",海峡卫视
 http://218.104.239.114:9901/tsfile/live/0150_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" x-bitrate="8200kbps" x-resolution="1920x1080" group-title="卫视频道",海峡卫视
 http://8.138.7.223/tv/hxws.m3u8
 #EXTINF:-1 tvg-name="海峡卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",海峡卫视
 http://112.109.206.234:9999/rtp/239.255.40.157:8208
-#EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" x-bitrate="8401kbps" x-resolution="1920x1080" group-title="卫视频道",海峡卫视
-http://218.104.239.114:9901/tsfile/live/0150_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" x-bitrate="9042kbps" x-resolution="1920x1080" group-title="卫视频道",海峡卫视
-http://118.122.144.115:8888/newlive/live/hls/27/live.m3u8
-#EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" x-bitrate="6894kbps" x-resolution="1920x1080" group-title="卫视频道",海峡卫视
-http://120.40.39.246:352/newlive/live/hls/27/live.m3u8
+#EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" x-bitrate="9181kbps" x-resolution="1920x1080" group-title="卫视频道",海峡卫视
+http://61.162.52.6:8088/newlive/live/hls/27/live.m3u8
+#EXTINF:-1 tvg-name="海峡卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",海峡卫视
+http://woc.iiiya.cn:18888/rtp/239.61.2.151:8894
 #EXTINF:-1 tvg-name="海峡卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",海峡卫视
 http://remote.jackye.site:8000/rtp/239.61.2.151:8894
-#EXTINF:-1 tvg-id="hxws" tvg-name="海峡卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" x-bitrate="4289kbps" x-resolution="1920x1080" group-title="卫视频道",海峡卫视
-http://38.75.136.137:98/gslb/dsdqbv/hxws.m3u8?auth=test20251009
 #EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" x-bitrate="4289kbps" x-resolution="1920x1080" group-title="卫视频道",海峡卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hxws
-#EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" x-bitrate="4289kbps" x-resolution="1920x1080" group-title="卫视频道",海峡卫视
-http://107.150.60.122/live/hxws.m3u8
 #EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" x-bitrate="4078kbps" x-resolution="1280x720" group-title="卫视频道",海峡卫视
 http://198.204.228.26/live/hxws.m3u8
 #EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" x-bitrate="4289kbps" x-resolution="1920x1080" group-title="卫视频道",海峡卫视
 http://192.151.150.154/live/hxws.m3u8
-#EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" x-bitrate="2746kbps" x-resolution="720x576" group-title="卫视频道",海峡卫视
-http://183.250.156.180:9999/newlive/live/hls/27/live.m3u8
-#EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" x-bitrate="2803kbps" x-resolution="1280x720" group-title="卫视频道",海峡卫视
+#EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" x-bitrate="4289kbps" x-resolution="1920x1080" group-title="卫视频道",海峡卫视
+http://38.75.136.137:98/gslb/dsdqbv/hxws.m3u8?auth=test20251009
+#EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" x-bitrate="4289kbps" x-resolution="1920x1080" group-title="卫视频道",海峡卫视
+http://107.150.60.122/live/hxws.m3u8
+#EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" x-bitrate="2803kbps" x-resolution="720x576" group-title="卫视频道",海峡卫视
 http://113.206.73.74:8089/newlive/live/hls/27/live.m3u8
-#EXTINF:-1 tvg-name="海峡卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" x-bitrate="4021kbps" x-resolution="1920x1080" group-title="卫视频道",海峡卫视
-http://by4.nty.tv189.cn/live/tm-xphxws-4000k.m3u8
-#EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" x-bitrate="1000kbps" x-resolution="640x360" group-title="卫视频道",海峡卫视
-http://cdn5.163189.xyz/163189/hxws
-#EXTINF:-1 tvg-name="海峡卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",海峡卫视
-http://woc.iiiya.cn:18888/rtp/239.61.2.151:8894
 #EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" x-bitrate="2797kbps" x-resolution="720x576" group-title="卫视频道",海峡卫视
 http://113.206.56.128:8089/newlive/live/hls/27/live.m3u8
 #EXTINF:-1 tvg-name="海峡卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" x-bitrate="4716kbps" x-resolution="640x360" group-title="卫视频道",海峡卫视
 https://cdn.qd.je/163189.php?id=hxws
-#EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" x-bitrate="1852kbps" x-resolution="864x576" group-title="卫视频道",海峡卫视
-http://8.138.7.223/tv/xxqg1.php?id=hxws
-#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" x-bitrate="9133kbps" x-resolution="1920x1080" group-title="卫视频道",厦门卫视
+#EXTINF:-1 tvg-name="海峡卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" x-bitrate="4289kbps" x-resolution="1920x1080" group-title="卫视频道",海峡卫视
+http://by4.nty.tv189.cn/live/tm-xphxws-4000k.m3u8
+#EXTINF:-1 tvg-name="海峡卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",海峡卫视
+http://110.81.123.66:5000/rtp/239.61.2.151:8894
+#EXTINF:-1 tvg-name="福建海峡卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" x-bitrate="1000kbps" x-resolution="640x360" group-title="卫视频道",海峡卫视
+http://cdn5.163189.xyz/163189/hxws
+#EXTINF:-1 tvg-name="海峡卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" x-bitrate="1000kbps" x-resolution="640x360" group-title="卫视频道",海峡卫视
+https://10.fast.hidns.vip/163189/hxws/
+#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" x-bitrate="9220kbps" x-resolution="1920x1080" group-title="卫视频道",厦门卫视
+http://118.122.144.115:8888/newlive/live/hls/28/live.m3u8
+#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" x-bitrate="9085kbps" x-resolution="1920x1080" group-title="卫视频道",厦门卫视
 http://221.226.51.220:50081/newlive/live/hls/28/live.m3u8
-#EXTINF:-1 tvg-name="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" x-bitrate="7882kbps" x-resolution="1920x1080" group-title="卫视频道",厦门卫视
+#EXTINF:-1 tvg-name="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" x-bitrate="7874kbps" x-resolution="1920x1080" group-title="卫视频道",厦门卫视
 http://219.147.200.6:12080/newlive/live/hls/28/live.m3u8
 #EXTINF:-1 tvg-name="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="卫视频道",厦门卫视
-http://221.220.135.189:8168/rtp/239.3.1.143:4120
-#EXTINF:-1 tvg-name="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",厦门卫视
 http://112.109.206.234:9999/rtp/239.255.40.28:8208
-#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" x-bitrate="6904kbps" x-resolution="1920x1080" group-title="卫视频道",厦门卫视
-http://120.40.39.246:352/newlive/live/hls/28/live.m3u8
-#EXTINF:-1 tvg-name="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" x-bitrate="6887kbps" x-resolution="1920x1080" group-title="卫视频道",厦门卫视
-http://183.250.156.180:9999/newlive/live/hls/28/live.m3u8
-#EXTINF:-1 tvg-name="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",厦门卫视
-http://ddns.55682750.xyz:18888/udp/239.94.0.104:5140
-#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" x-bitrate="4211kbps" x-resolution="720x576" group-title="卫视频道",厦门卫视
-http://198.204.228.26/live/xmws.m3u8
-#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" x-bitrate="4251kbps" x-resolution="720x576" group-title="卫视频道",厦门卫视
-http://192.151.150.154/live/xmws.m3u8
-#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" x-bitrate="4283kbps" x-resolution="720x576" group-title="卫视频道",厦门卫视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xmws
-#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" x-bitrate="4283kbps" x-resolution="720x576" group-title="卫视频道",厦门卫视
-http://38.75.136.137:98/gslb/dsdqpub/xmws.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" x-bitrate="4176kbps" x-resolution="720x576" group-title="卫视频道",厦门卫视
-http://107.150.60.122/live/xmws.m3u8
-#EXTINF:-1 tvg-name="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" x-bitrate="3292kbps" x-resolution="720x576" group-title="卫视频道",厦门卫视
-http://183.237.71.182:40000/hls/57/index.m3u8
-#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" x-bitrate="2739kbps" x-resolution="720x576" group-title="卫视频道",厦门卫视
-http://120.198.86.186:9901/tsfile/live/1093_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" x-bitrate="2739kbps" x-resolution="720x576" group-title="卫视频道",厦门卫视
-http://118.193.115.2:9901/tsfile/live/0129_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" x-bitrate="2800kbps" x-resolution="1920x1080" group-title="卫视频道",厦门卫视
-http://112.123.243.37:50085/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" x-bitrate="3249kbps" x-resolution="720x576" group-title="卫视频道",厦门卫视
-http://183.11.239.36:808/hls/17/index.m3u8
-#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" x-bitrate="4558kbps" x-resolution="1920x1080" group-title="卫视频道",厦门卫视
-http://125.42.150.191:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",厦门卫视
+#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",厦门卫视
 http://123.117.173.7:8118/rtp/239.3.1.143:4120
-#EXTINF:-1 tvg-name="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",厦门卫视
-http://123.118.61.80:8686/rtp/239.3.1.143:4120
-#EXTINF:-1 tvg-id="福建少儿" tvg-name="福建少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" x-bitrate="9115kbps" x-resolution="1920x1080" group-title="少儿动画",福建少儿
-http://120.40.39.246:352/newlive/live/hls/26/live.m3u8
-#EXTINF:-1 tvg-id="福建少儿" tvg-name="福建少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" x-bitrate="6906kbps" x-resolution="1920x1080" group-title="少儿动画",福建少儿
+#EXTINF:-1 tvg-name="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",厦门卫视
+http://113.58.6.149:8188/rtp/239.254.96.152:8122
+#EXTINF:-1 tvg-name="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="卫视频道",厦门卫视
+http://221.220.135.189:8168/rtp/239.3.1.143:4120
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" x-bitrate="6905kbps" x-resolution="1920x1080" group-title="卫视频道",厦门卫视
+http://58.56.162.102:4466/newlive/live/hls/28/live.m3u8
+#EXTINF:-1 tvg-name="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="卫视频道",厦门卫视
+http://175.164.188.203:8188/rtp/232.0.0.160:1234
+#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" x-bitrate="6910kbps" x-resolution="1920x1080" group-title="卫视频道",厦门卫视
+http://120.40.39.246:352/newlive/live/hls/28/live.m3u8
+#EXTINF:-1 tvg-name="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",厦门卫视
+http://123.112.210.241:4022/rtp/239.3.1.143:4120
+#EXTINF:-1 tvg-name="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",厦门卫视
+http://119.6.178.139:8188/rtp/239.0.0.194:5140
+#EXTINF:-1 tvg-name="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",厦门卫视
+http://124.64.217.222:8686/rtp/239.3.1.143:4120
+#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" x-bitrate="8200kbps" x-resolution="720x576" group-title="卫视频道",厦门卫视
+http://8.138.7.223/so/tool/live/20261201111421_00019.m3u8
+#EXTINF:-1 tvg-name="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",厦门卫视
+http://171.213.171.223:4022/udp/239.94.0.104:5140
+#EXTINF:-1 tvg-name="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",厦门卫视
+http://171.213.136.163:8188/udp/239.94.0.104:5140
+#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" x-bitrate="4236kbps" x-resolution="720x576" group-title="卫视频道",厦门卫视
+http://198.204.228.26/live/xmws.m3u8
+#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" x-bitrate="4189kbps" x-resolution="720x576" group-title="卫视频道",厦门卫视
+http://192.151.150.154/live/xmws.m3u8
+#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" x-bitrate="4169kbps" x-resolution="720x576" group-title="卫视频道",厦门卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xmws
+#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" x-bitrate="4112kbps" x-resolution="720x576" group-title="卫视频道",厦门卫视
+http://38.75.136.137:98/gslb/dsdqpub/xmws.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="福建少儿" tvg-name="福建少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" x-bitrate="9255kbps" x-resolution="1920x1080" group-title="少儿动画",福建少儿
 http://118.122.144.115:8888/newlive/live/hls/26/live.m3u8
-#EXTINF:-1 tvg-name="福建少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",福建少儿
+#EXTINF:-1 tvg-id="福建少儿" tvg-name="福建少儿频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",福建少儿
+http://112.109.206.234:9999/rtp/239.255.40.156:8208
+#EXTINF:-1 tvg-id="福建少儿" tvg-name="福建少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" x-bitrate="6902kbps" x-resolution="1920x1080" group-title="少儿动画",福建少儿
+http://61.162.52.6:8088/newlive/live/hls/26/live.m3u8
+#EXTINF:-1 tvg-name="福建少儿频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",福建少儿
 http://woc.iiiya.cn:18888/rtp/239.61.2.9:8048
 #EXTINF:-1 tvg-id="福建少儿" tvg-name="福建少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" x-bitrate="3428kbps" x-resolution="1280x720" group-title="少儿动画",福建少儿
 http://38.75.136.137:98/gslb/dsdqbv/fjse.m3u8?auth=test20251009
-#EXTINF:-1 tvg-id="福建少儿" tvg-name="福建少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="少儿动画",福建少儿
-http://173.208.212.130:8181/1080p/fjse.m3u8
-#EXTINF:-1 tvg-id="福建少儿" tvg-name="福建少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" x-bitrate="2736kbps" x-resolution="1280x720" group-title="少儿动画",福建少儿
-http://113.206.73.74:8089/newlive/live/hls/26/live.m3u8
-#EXTINF:-1 tvg-id="福建少儿" tvg-name="福建少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" x-bitrate="2423kbps" x-resolution="1280x720" group-title="少儿动画",福建少儿
-http://173.208.212.130:8181/720p/fjse.m3u8
-#EXTINF:-1 tvg-id="福建少儿" tvg-name="福建少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" x-bitrate="2391kbps" x-resolution="1280x720" group-title="少儿动画",福建少儿
+#EXTINF:-1 tvg-id="福建少儿" tvg-name="福建少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" x-bitrate="2597kbps" x-resolution="1280x720" group-title="少儿动画",福建少儿
 http://198.204.228.26/live/fjse.m3u8
-#EXTINF:-1 tvg-id="福建少儿" tvg-name="福建少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" x-bitrate="1900kbps" x-resolution="1280x720" group-title="少儿动画",福建少儿
-http://38.75.136.137:98/gslb/dsdqpub/fjse.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="福建少儿" tvg-name="福建少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" x-bitrate="1900kbps" x-resolution="1280x720" group-title="少儿动画",福建少儿
-http://192.151.150.154/live/fjse.m3u8
+#EXTINF:-1 tvg-id="福建少儿" tvg-name="福建少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" x-bitrate="2960kbps" x-resolution="1280x720" group-title="少儿动画",福建少儿
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fjse
+#EXTINF:-1 tvg-id="福建少儿" tvg-name="福建少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" x-bitrate="2787kbps" x-resolution="720x576" group-title="少儿动画",福建少儿
+http://113.206.73.74:8089/newlive/live/hls/26/live.m3u8
+#EXTINF:-1 tvg-id="福建少儿" tvg-name="福建少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" x-bitrate="2824kbps" x-resolution="720x576" group-title="少儿动画",福建少儿
+http://113.206.56.128:8089/newlive/live/hls/26/live.m3u8
+#EXTINF:-1 tvg-id="福建少儿" tvg-name="福建少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" x-bitrate="2338kbps" x-resolution="1280x720" group-title="少儿动画",福建少儿
+http://173.208.212.130:8181/720p/fjse.m3u8
+#EXTINF:-1 tvg-id="福建少儿" tvg-name="福建少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" x-bitrate="1458kbps" x-resolution="1280x720" group-title="少儿动画",福建少儿
+http://107.150.60.122/live/fjse.m3u8
 #EXTINF:-1 tvg-id="福建少儿" tvg-name="福建少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" x-bitrate="2423kbps" x-resolution="1280x720" group-title="少儿动画",福建少儿
 http://sagrad.org:8181/3m1080p/fjse.m3u8
-#EXTINF:-1 tvg-id="福建少儿" tvg-name="福建少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" x-bitrate="2262kbps" x-resolution="1280x720" group-title="少儿动画",福建少儿
-http://107.150.60.122/live/fjse.m3u8
-#EXTINF:-1 tvg-id="福建少儿" tvg-name="福建少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" x-bitrate="1639kbps" x-resolution="1280x720" group-title="少儿动画",福建少儿
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fjse
-#EXTINF:-1 tvg-name="福建少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" x-bitrate="8318kbps" x-resolution="1920x1080" group-title="少儿动画",福建少儿
-https://live.264788.xyz/channel/fujianshaoer?streamid=e835a9456b847a72e1a0b8d64b585300&livekey=01Wb5np1hlaEHIqzycTLCJUqaTsaFfzWCiQfw
-#EXTINF:-1 tvg-name="福建少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" x-bitrate="8318kbps" x-resolution="1920x1080" group-title="少儿动画",福建少儿
-https://live.264788.xyz/channel/fujianshaoer?streamid=98ccc174671e43f0e307e3445e59e2b5&livekey=01Wb5np1hlaEHIqzycTLCJUqaTsaFfzWCiQfw
+#EXTINF:-1 tvg-id="586897" tvg-name="福建少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" x-bitrate="7985kbps" x-resolution="1920x1080" group-title="少儿动画",福建少儿
+http://183.250.156.180:9999/newlive/live/hls/26/live.m3u8
+#EXTINF:-1 tvg-id="福建少儿" tvg-name="福建少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" x-bitrate="2813kbps" x-resolution="1280x720" group-title="少儿动画",福建少儿
+http://192.151.150.154/live/fjse.m3u8
+#EXTINF:-1 tvg-id="福建少儿" tvg-name="福建少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" x-bitrate="1458kbps" x-resolution="1280x720" group-title="少儿动画",福建少儿
+http://38.75.136.137:98/gslb/dsdqpub/fjse.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="福建少儿" tvg-name="福建少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="少儿动画",福建少儿
+http://173.208.212.130:8181/1080p/fjse.m3u8
 #EXTINF:-1 tvg-name="福建少儿频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/福建少儿.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",福建少儿频道
 http://remote.jackye.site:8000/rtp/239.61.2.9:8048
-#EXTINF:-1 tvg-name="福建少儿频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/福建少儿.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",福建少儿频道
-http://112.109.206.234:9999/rtp/239.255.40.156:8208
+#EXTINF:-1 tvg-name="福建少儿频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",福建少儿频道
+http://110.81.123.66:5000/rtp/239.61.2.9:8048
 #EXTINF:-1 tvg-id="福州少儿" tvg-name="福州少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%B7%9E%E5%B0%91%E5%84%BF.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="少儿动画",福州少儿
 http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
-#EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%96%B0%E9%97%BB.png" x-bitrate="9015kbps" x-resolution="1920x1080" group-title="新闻财经",福建新闻
-http://183.250.156.180:9999/newlive/live/hls/22/live.m3u8
+#EXTINF:-1 tvg-name="福州少儿[1920*1080]" x-bitrate="439kbps" x-resolution="1920x1080" group-title="少儿动画",福州少儿[1920*1080]
+https://live.zohi.tv/video/s10001-fztv-4/index.m3u8
+#EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%96%B0%E9%97%BB.png" x-bitrate="9121kbps" x-resolution="1920x1080" group-title="新闻财经",福建新闻
+http://118.122.144.115:8888/newlive/live/hls/22/live.m3u8
 #EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%96%B0%E9%97%BB.png" x-bitrate="8844kbps" x-resolution="1920x1080" group-title="新闻财经",福建新闻
 http://120.40.39.246:352/newlive/live/hls/18/live.m3u8
-#EXTINF:-1 tvg-name="福建新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%96%B0%E9%97%BB.png" x-bitrate="8470kbps" x-resolution="1920x1080" group-title="新闻财经",福建新闻
+#EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%96%B0%E9%97%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",福建新闻
+http://112.109.206.234:9999/rtp/239.255.40.151:8208
+#EXTINF:-1 tvg-id="586563" tvg-name="福建新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%96%B0%E9%97%BB.png" x-bitrate="8772kbps" x-resolution="1920x1080" group-title="新闻财经",福建新闻
+http://183.250.156.180:9999/newlive/live/hls/22/live.m3u8
+#EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%96%B0%E9%97%BB.png" x-bitrate="8468kbps" x-resolution="1920x1080" group-title="新闻财经",福建新闻
 http://110.80.17.38:9999/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%96%B0%E9%97%BB.png" x-bitrate="6900kbps" x-resolution="1920x1080" group-title="新闻财经",福建新闻
-http://120.40.39.246:352/newlive/live/hls/22/live.m3u8
-#EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%96%B0%E9%97%BB.png" x-bitrate="6891kbps" x-resolution="1920x1080" group-title="新闻财经",福建新闻
-http://118.122.144.115:8888/newlive/live/hls/22/live.m3u8
-#EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%96%B0%E9%97%BB.png" x-bitrate="3590kbps" x-resolution="1280x720" group-title="新闻财经",福建新闻
-http://198.204.228.26/live/fjxw.m3u8
-#EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%96%B0%E9%97%BB.png" x-bitrate="3590kbps" x-resolution="1280x720" group-title="新闻财经",福建新闻
-http://38.75.136.137:98/gslb/dsdqbv/fjxw.m3u8?auth=test20251009
-#EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%96%B0%E9%97%BB.png" x-bitrate="2587kbps" x-resolution="1280x720" group-title="新闻财经",福建新闻
-http://192.151.150.154/live/fjxw.m3u8
-#EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%96%B0%E9%97%BB.png" x-bitrate="2701kbps" x-resolution="1280x720" group-title="新闻财经",福建新闻
-http://38.75.136.137:98/gslb/dsdqpub/fjxw.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%96%B0%E9%97%BB.png" x-bitrate="9111kbps" x-resolution="1920x1080" group-title="新闻财经",福建新闻
+http://61.162.52.6:8088/newlive/live/hls/22/live.m3u8
 #EXTINF:-1 tvg-name="福建新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%96%B0%E9%97%BB.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="新闻财经",福建新闻
 http://173.208.212.130:8181/1080p/fjxw.m3u8
-#EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%96%B0%E9%97%BB.png" x-bitrate="2543kbps" x-resolution="1280x720" group-title="新闻财经",福建新闻
-http://173.208.212.130:8181/720p/fjxw.m3u8
-#EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%96%B0%E9%97%BB.png" x-bitrate="2714kbps" x-resolution="1280x720" group-title="新闻财经",福建新闻
-http://113.206.73.74:8089/newlive/live/hls/22/live.m3u8
 #EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%96%B0%E9%97%BB.png" x-bitrate="3590kbps" x-resolution="1280x720" group-title="新闻财经",福建新闻
-http://sagrad.org:8181/3m1080p/fjxw.m3u8
-#EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%96%B0%E9%97%BB.png" x-bitrate="2191kbps" x-resolution="1280x720" group-title="新闻财经",福建新闻
-http://204.12.221.218:8181/3m1080p/fjxw.m3u8
-#EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%96%B0%E9%97%BB.png" x-bitrate="2191kbps" x-resolution="1280x720" group-title="新闻财经",福建新闻
-http://107.150.60.122/live/fjxw.m3u8
-#EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%96%B0%E9%97%BB.png" x-bitrate="2191kbps" x-resolution="1280x720" group-title="新闻财经",福建新闻
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fjxw
+http://38.75.136.137:98/gslb/dsdqbv/fjxw.m3u8?auth=test20251009
+#EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%96%B0%E9%97%BB.png" x-bitrate="3590kbps" x-resolution="1280x720" group-title="新闻财经",福建新闻
+http://198.204.228.26/live/fjxw.m3u8
+#EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%96%B0%E9%97%BB.png" x-bitrate="2694kbps" x-resolution="1280x720" group-title="新闻财经",福建新闻
+http://192.151.150.154/live/fjxw.m3u8
 #EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%96%B0%E9%97%BB.png" x-bitrate="2871kbps" x-resolution="720x576" group-title="新闻财经",福建新闻
 http://113.206.56.128:8089/newlive/live/hls/22/live.m3u8
-#EXTINF:-1 tvg-name="福建新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%96%B0%E9%97%BB.png" x-bitrate="8267kbps" x-resolution="1920x1080" group-title="新闻财经",福建新闻
-https://live.264788.xyz/channel/fujianxinwen?streamid=1d7a4e8614e13d43791f381297047a1a&livekey=01Wb5np1hlaEHIqzycTLCJUqaTsaFfzWCiQfw
+#EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%96%B0%E9%97%BB.png" x-bitrate="2785kbps" x-resolution="720x576" group-title="新闻财经",福建新闻
+http://113.206.73.74:8089/newlive/live/hls/22/live.m3u8
+#EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%96%B0%E9%97%BB.png" x-bitrate="2664kbps" x-resolution="1280x720" group-title="新闻财经",福建新闻
+http://107.150.60.122/live/fjxw.m3u8
+#EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%96%B0%E9%97%BB.png" x-bitrate="3590kbps" x-resolution="1280x720" group-title="新闻财经",福建新闻
+http://sagrad.org:8181/3m1080p/fjxw.m3u8
+#EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%96%B0%E9%97%BB.png" x-bitrate="2223kbps" x-resolution="1280x720" group-title="新闻财经",福建新闻
+http://204.12.221.218:8181/3m1080p/fjxw.m3u8
+#EXTINF:-1 tvg-name="福建新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%96%B0%E9%97%BB.png" x-bitrate="4526kbps" x-resolution="1920x1080" group-title="新闻财经",福建新闻
+https://iptv-search.com/live/fav/m7Ec15Afw0fF34u6jmT4YytC5QcwJvpO/34fddd9f
+#EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%96%B0%E9%97%BB.png" x-bitrate="2223kbps" x-resolution="1280x720" group-title="新闻财经",福建新闻
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fjxw
+#EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%96%B0%E9%97%BB.png" x-bitrate="2196kbps" x-resolution="1280x720" group-title="新闻财经",福建新闻
+http://173.208.212.130:8181/720p/fjxw.m3u8
+#EXTINF:-1 tvg-name="福建新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%96%B0%E9%97%BB.png" x-bitrate="4401kbps" x-resolution="1920x1080" group-title="新闻财经",福建新闻
+https://iptv-search.com/live/fav/cKtoYCo2p4TEcs6LTEG0oki2wdn7gfNN/34fddd9f
 #EXTINF:-1 tvg-name="福建新闻频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/福建综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",福建新闻频道
-http://112.109.206.234:9999/rtp/239.255.40.151:8208
+http://110.81.123.66:5000/rtp/239.61.2.4:8018
 #EXTINF:-1 tvg-name="福建新闻频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/福建综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",福建新闻频道
 http://remote.jackye.site:8000/rtp/239.61.2.4:8018
 #EXTINF:-1 tvg-name="福建新闻频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/福建综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",福建新闻频道
 http://woc.iiiya.cn:18888/rtp/239.61.2.4:8018
-#EXTINF:-1 tvg-id="福建新闻综合" tvg-name="福建新闻综合" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/福建新闻综合.png" x-bitrate="8468kbps" x-resolution="1920x1080" group-title="新闻财经",福建新闻综合
-http://218.104.239.114:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="福州新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%B7%9E%E6%96%B0%E9%97%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",福州新闻
-http://remote.jackye.site:8000/rtp/239.61.5.97:1025
-#EXTINF:-1 tvg-name="福州新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%B7%9E%E6%96%B0%E9%97%BB.png" x-bitrate="5365kbps" x-resolution="1920x1080" group-title="新闻财经",福州新闻
-https://live.zohi.tv/video/s10001-fztv-1/index.m3u8
-#EXTINF:-1 tvg-name="福州新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%B7%9E%E6%96%B0%E9%97%BB.png" group-title="新闻财经",福州新闻
-http://woc.iiiya.cn:18888/rtp/239.61.5.97:1025
 #EXTINF:-1 tvg-name="福州新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%B7%9E%E6%96%B0%E9%97%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",福州新闻
 http://112.109.206.234:9999/rtp/239.255.40.170:8208
+#EXTINF:-1 tvg-name="福州新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%B7%9E%E6%96%B0%E9%97%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",福州新闻
+http://woc.iiiya.cn:18888/rtp/239.61.5.97:1025
+#EXTINF:-1 tvg-name="福州新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%B7%9E%E6%96%B0%E9%97%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",福州新闻
+http://remote.jackye.site:8000/rtp/239.61.5.97:1025
+#EXTINF:-1 tvg-name="福州新闻综合" x-bitrate="8200kbps" x-resolution="1920x1080" group-title="新闻财经",福州新闻综合
+http://8.138.7.223/so/tool/live/20261205081917_00026.m3u8
 #EXTINF:-1 tvg-name="莆田新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%8E%86%E7%94%B0%E6%96%B0%E9%97%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",莆田新闻
 http://112.109.206.234:9999/rtp/239.255.40.140:8208
 #EXTINF:-1 tvg-name="莆田新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%8E%86%E7%94%B0%E6%96%B0%E9%97%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",莆田新闻
@@ -225,133 +231,147 @@ http://remote.jackye.site:8000/rtp/239.61.5.98:1025
 #EXTINF:-1 tvg-name="漳州新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%BC%B3%E5%B7%9E%E6%96%B0%E9%97%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",漳州新闻
 http://112.109.206.234:9999/rtp/239.255.40.173:8208
 #EXTINF:-1 tvg-name="漳州新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%BC%B3%E5%B7%9E%E6%96%B0%E9%97%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",漳州新闻
-http://remote.jackye.site:8000/rtp/239.61.5.91:1025
-#EXTINF:-1 tvg-name="漳州新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%BC%B3%E5%B7%9E%E6%96%B0%E9%97%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",漳州新闻
 http://woc.iiiya.cn:18888/rtp/239.61.5.91:1025
 #EXTINF:-1 tvg-name="漳州新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%BC%B3%E5%B7%9E%E6%96%B0%E9%97%BB.png" group-title="新闻财经",漳州新闻
 http://e1.woc.iiiya.cn:18888/rtp/239.61.5.91:1025
-#EXTINF:-1 tvg-id="福建经济生活" tvg-name="福建经济生活" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E7%A6%8F%E5%BB%BA%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="6894kbps" x-resolution="1920x1080" group-title="音乐综艺",福建经济生活
-http://120.40.39.246:352/newlive/live/hls/25/live.m3u8
-#EXTINF:-1 tvg-id="福建经济生活" tvg-name="福建经济生活" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E7%A6%8F%E5%BB%BA%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="6899kbps" x-resolution="1920x1080" group-title="音乐综艺",福建经济生活
-http://118.122.144.115:8888/newlive/live/hls/25/live.m3u8
-#EXTINF:-1 tvg-id="福建经济生活" tvg-name="福建经济生活" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E7%A6%8F%E5%BB%BA%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="2818kbps" x-resolution="720x576" group-title="音乐综艺",福建经济生活
+#EXTINF:-1 tvg-name="漳州新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%BC%B3%E5%B7%9E%E6%96%B0%E9%97%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",漳州新闻
+http://remote.jackye.site:8000/rtp/239.61.5.91:1025
+#EXTINF:-1 tvg-id="福建经济生活" tvg-name="福建经济生活" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E7%A6%8F%E5%BB%BA%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="9218kbps" x-resolution="1920x1080" group-title="音乐综艺",福建经济生活
+http://61.162.52.6:8088/newlive/live/hls/25/live.m3u8
+#EXTINF:-1 tvg-id="福建经济生活" tvg-name="福建经济生活" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E7%A6%8F%E5%BB%BA%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="2844kbps" x-resolution="720x576" group-title="音乐综艺",福建经济生活
 http://113.206.73.74:8089/newlive/live/hls/25/live.m3u8
-#EXTINF:-1 tvg-name="福建旅游" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%97%85%E6%B8%B8.png" x-bitrate="8487kbps" x-resolution="1920x1080" group-title="音乐综艺",福建旅游
-http://110.80.17.38:9999/tsfile/live/0138_1.m3u8
+#EXTINF:-1 tvg-id="福建经济生活" tvg-name="福建经济生活" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E7%A6%8F%E5%BB%BA%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="2753kbps" x-resolution="720x576" group-title="音乐综艺",福建经济生活
+http://113.206.56.128:8089/newlive/live/hls/25/live.m3u8
+#EXTINF:-1 tvg-id="福建经济生活" tvg-name="福建经济生活" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E7%A6%8F%E5%BB%BA%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="6903kbps" x-resolution="1920x1080" group-title="音乐综艺",福建经济生活
+http://118.122.144.115:8888/newlive/live/hls/25/live.m3u8
 #EXTINF:-1 tvg-id="福建旅游" tvg-name="福建旅游" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%97%85%E6%B8%B8.png" x-bitrate="9385kbps" x-resolution="1920x1080" group-title="音乐综艺",福建旅游
 http://120.40.39.246:352/newlive/live/hls/24/live.m3u8
-#EXTINF:-1 tvg-id="福建旅游" tvg-name="福建旅游" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%97%85%E6%B8%B8.png" x-bitrate="8935kbps" x-resolution="1920x1080" group-title="音乐综艺",福建旅游
+#EXTINF:-1 tvg-id="福建旅游" tvg-name="福建旅游" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%97%85%E6%B8%B8.png" x-bitrate="9129kbps" x-resolution="1920x1080" group-title="音乐综艺",福建旅游
 http://118.122.144.115:8888/newlive/live/hls/24/live.m3u8
+#EXTINF:-1 tvg-name="福建旅游" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%97%85%E6%B8%B8.png" x-bitrate="8487kbps" x-resolution="1920x1080" group-title="音乐综艺",福建旅游
+http://110.80.17.38:9999/tsfile/live/0138_1.m3u8
+#EXTINF:-1 tvg-id="福建旅游" tvg-name="福建旅游频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%97%85%E6%B8%B8.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",福建旅游
+http://112.109.206.234:9999/rtp/239.255.40.153:8208
+#EXTINF:-1 tvg-name="福建少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%97%85%E6%B8%B8.png" x-bitrate="8993kbps" x-resolution="1920x1080" group-title="音乐综艺",福建旅游
+http://183.250.156.180:9999/newlive/live/hls/24/live.m3u8
+#EXTINF:-1 tvg-id="福建旅游" tvg-name="福建旅游" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%97%85%E6%B8%B8.png" x-bitrate="6915kbps" x-resolution="1920x1080" group-title="音乐综艺",福建旅游
+http://61.162.52.6:8088/newlive/live/hls/24/live.m3u8
 #EXTINF:-1 tvg-name="福建旅游" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%97%85%E6%B8%B8.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",福建旅游
 http://e1.woc.iiiya.cn:18888/rtp/239.61.2.6:8030
-#EXTINF:-1 tvg-id="福建旅游" tvg-name="福建旅游" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%97%85%E6%B8%B8.png" x-bitrate="2722kbps" x-resolution="720x576" group-title="音乐综艺",福建旅游
-http://113.206.73.74:8089/newlive/live/hls/24/live.m3u8
-#EXTINF:-1 tvg-name="福建旅游" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%97%85%E6%B8%B8.png" x-bitrate="9015kbps" x-resolution="1920x1080" group-title="音乐综艺",福建旅游
-http://183.250.156.180:9999/newlive/live/hls/24/live.m3u8
-#EXTINF:-1 tvg-id="福建旅游" tvg-name="福建旅游" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%97%85%E6%B8%B8.png" x-bitrate="2790kbps" x-resolution="720x576" group-title="音乐综艺",福建旅游
+#EXTINF:-1 tvg-id="福建旅游" tvg-name="福建旅游" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%97%85%E6%B8%B8.png" x-bitrate="2812kbps" x-resolution="720x576" group-title="音乐综艺",福建旅游
 http://113.206.56.128:8089/newlive/live/hls/24/live.m3u8
-#EXTINF:-1 tvg-name="福建旅游频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/福建旅游.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",福建旅游频道
-http://112.109.206.234:9999/rtp/239.255.40.153:8208
-#EXTINF:-1 tvg-name="福建旅游频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/福建旅游.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",福建旅游频道
-http://remote.jackye.site:8000/rtp/239.61.2.6:8030
+#EXTINF:-1 tvg-id="福建旅游" tvg-name="福建旅游" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%97%85%E6%B8%B8.png" x-bitrate="2801kbps" x-resolution="720x576" group-title="音乐综艺",福建旅游
+http://113.206.73.74:8089/newlive/live/hls/24/live.m3u8
+#EXTINF:-1 tvg-name="福建旅游" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%97%85%E6%B8%B8.png" x-bitrate="8472kbps" x-resolution="1920x1080" group-title="音乐综艺",福建旅游
+http://110.80.17.38:9999/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="福建旅游频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/福建旅游.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",福建旅游频道
 http://woc.iiiya.cn:18888/rtp/239.61.2.6:8030
-#EXTINF:-1 tvg-name="福州生活[1920*1080]" x-bitrate="439kbps" x-resolution="1920x1080" group-title="音乐综艺",福州生活[1920*1080]
+#EXTINF:-1 tvg-name="福建旅游频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/福建旅游.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",福建旅游频道
+http://remote.jackye.site:8000/rtp/239.61.2.6:8030
+#EXTINF:-1 tvg-name="福建旅游频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/福建旅游.png" group-title="音乐综艺",福建旅游频道
+http://110.81.123.66:5000/rtp/239.61.2.6:8030
+#EXTINF:-1 tvg-name="福州生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%B7%9E%E7%94%9F%E6%B4%BB.png" x-bitrate="8200kbps" x-resolution="1920x1080" group-title="音乐综艺",福州生活
+http://8.138.7.223/so/tool/live/20261205081917_00027.m3u8
+#EXTINF:-1 tvg-id="福州生活" tvg-name="福州生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%B7%9E%E7%94%9F%E6%B4%BB.png" x-bitrate="6442kbps" x-resolution="1920x1080" group-title="音乐综艺",福州生活
+http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
+#EXTINF:-1 tvg-name="福州生活[1920*1080]" x-bitrate="5295kbps" x-resolution="1920x1080" group-title="音乐综艺",福州生活[1920*1080]
 https://live.zohi.tv/video/s10001-fztv-3/index.m3u8
-#EXTINF:-1 tvg-id="福建东南" tvg-name="福建东南" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/福建东南.png" x-bitrate="8683kbps" x-resolution="1920x1080" group-title="地方频道",福建东南
-http://1.197.250.223:9901/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="福建电视剧" tvg-name="福建电视剧" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%94%B5%E8%A7%86%E5%89%A7.png" x-bitrate="9131kbps" x-resolution="1920x1080" group-title="地方频道",福建电视剧
-http://120.40.39.246:352/newlive/live/hls/23/live.m3u8
-#EXTINF:-1 tvg-id="福建电视剧" tvg-name="福建电视剧" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%94%B5%E8%A7%86%E5%89%A7.png" x-bitrate="6887kbps" x-resolution="1920x1080" group-title="地方频道",福建电视剧
+#EXTINF:-1 tvg-id="福建东南" tvg-name="福建东南" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/福建东南.png" x-bitrate="8670kbps" x-resolution="1920x1080" group-title="地方频道",福建东南
+http://1.197.250.91:9901/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="福建电视剧" tvg-name="福建电视剧" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%94%B5%E8%A7%86%E5%89%A7.png" x-bitrate="6913kbps" x-resolution="1920x1080" group-title="地方频道",福建电视剧
 http://118.122.144.115:8888/newlive/live/hls/23/live.m3u8
+#EXTINF:-1 tvg-name="福建电视剧" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%94%B5%E8%A7%86%E5%89%A7.png" x-bitrate="8747kbps" x-resolution="1920x1080" group-title="地方频道",福建电视剧
+http://183.250.156.180:9999/newlive/live/hls/23/live.m3u8
+#EXTINF:-1 tvg-id="福建电视剧" tvg-name="福建电视剧" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%94%B5%E8%A7%86%E5%89%A7.png" x-bitrate="9032kbps" x-resolution="1920x1080" group-title="地方频道",福建电视剧
+http://61.162.52.6:8088/newlive/live/hls/23/live.m3u8
 #EXTINF:-1 tvg-id="福建电视剧" tvg-name="福建电视剧" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%94%B5%E8%A7%86%E5%89%A7.png" x-bitrate="3665kbps" x-resolution="1280x720" group-title="地方频道",福建电视剧
 http://204.12.221.218:8181/3m1080p/fjds.m3u8
-#EXTINF:-1 tvg-id="福建电视剧" tvg-name="福建电视剧" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%94%B5%E8%A7%86%E5%89%A7.png" x-bitrate="3665kbps" x-resolution="1280x720" group-title="地方频道",福建电视剧
-http://173.208.212.130:8181/720p/fjds.m3u8
-#EXTINF:-1 tvg-id="福建电视剧" tvg-name="福建电视剧" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%94%B5%E8%A7%86%E5%89%A7.png" x-bitrate="2673kbps" x-resolution="1280x720" group-title="地方频道",福建电视剧
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fjds
-#EXTINF:-1 tvg-id="福建电视剧" tvg-name="福建电视剧" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%94%B5%E8%A7%86%E5%89%A7.png" x-bitrate="2786kbps" x-resolution="1280x720" group-title="地方频道",福建电视剧
-http://38.75.136.137:98/gslb/dsdqbv/fjds.m3u8?auth=test20251009
-#EXTINF:-1 tvg-id="福建电视剧" tvg-name="福建电视剧" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%94%B5%E8%A7%86%E5%89%A7.png" x-bitrate="2356kbps" x-resolution="1280x720" group-title="地方频道",福建电视剧
-http://192.151.150.154/live/fjds.m3u8
-#EXTINF:-1 tvg-id="福建电视剧" tvg-name="福建电视剧" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%94%B5%E8%A7%86%E5%89%A7.png" x-bitrate="2131kbps" x-resolution="1280x720" group-title="地方频道",福建电视剧
-http://107.150.60.122/live/fjds.m3u8
-#EXTINF:-1 tvg-id="福建电视剧" tvg-name="福建电视剧" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%94%B5%E8%A7%86%E5%89%A7.png" x-bitrate="1681kbps" x-resolution="1280x720" group-title="地方频道",福建电视剧
-http://38.75.136.137:98/gslb/dsdqpub/fjds.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="福建电视剧" tvg-name="福建电视剧" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%94%B5%E8%A7%86%E5%89%A7.png" x-bitrate="2184kbps" x-resolution="720x576" group-title="地方频道",福建电视剧
-http://113.206.56.128:8089/newlive/live/hls/23/live.m3u8
-#EXTINF:-1 tvg-id="福建电视剧" tvg-name="福建电视剧" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%94%B5%E8%A7%86%E5%89%A7.png" x-bitrate="2183kbps" x-resolution="720x576" group-title="地方频道",福建电视剧
-http://113.206.73.74:8089/newlive/live/hls/23/live.m3u8
-#EXTINF:-1 tvg-id="福建电视剧" tvg-name="福建电视剧" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%94%B5%E8%A7%86%E5%89%A7.png" x-bitrate="1681kbps" x-resolution="1280x720" group-title="地方频道",福建电视剧
-http://sagrad.org:8181/3m1080p/fjds.m3u8
-#EXTINF:-1 tvg-id="福建电视剧" tvg-name="福建电视剧" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%94%B5%E8%A7%86%E5%89%A7.png" x-bitrate="8973kbps" x-resolution="1920x1080" group-title="地方频道",福建电视剧
-http://183.250.156.180:9999/newlive/live/hls/23/live.m3u8
-#EXTINF:-1 tvg-id="福建电视剧" tvg-name="福建电视剧" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%94%B5%E8%A7%86%E5%89%A7.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="地方频道",福建电视剧
-http://173.208.212.130:8181/1080p/fjds.m3u8
 #EXTINF:-1 tvg-id="福建电视剧" tvg-name="福建电视剧" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%94%B5%E8%A7%86%E5%89%A7.png" x-bitrate="2673kbps" x-resolution="1280x720" group-title="地方频道",福建电视剧
 http://198.204.228.26/live/fjds.m3u8
+#EXTINF:-1 tvg-id="福建电视剧" tvg-name="福建电视剧" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%94%B5%E8%A7%86%E5%89%A7.png" x-bitrate="2194kbps" x-resolution="720x576" group-title="地方频道",福建电视剧
+http://113.206.73.74:8089/newlive/live/hls/23/live.m3u8
+#EXTINF:-1 tvg-id="福建电视剧" tvg-name="福建电视剧" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%94%B5%E8%A7%86%E5%89%A7.png" x-bitrate="2369kbps" x-resolution="1280x720" group-title="地方频道",福建电视剧
+http://38.75.136.137:98/gslb/dsdqpub/fjds.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="福建电视剧" tvg-name="福建电视剧" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%94%B5%E8%A7%86%E5%89%A7.png" x-bitrate="1732kbps" x-resolution="1280x720" group-title="地方频道",福建电视剧
+http://173.208.212.130:8181/720p/fjds.m3u8
+#EXTINF:-1 tvg-id="福建电视剧" tvg-name="福建电视剧" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%94%B5%E8%A7%86%E5%89%A7.png" x-bitrate="1732kbps" x-resolution="1280x720" group-title="地方频道",福建电视剧
+http://107.150.60.122/live/fjds.m3u8
+#EXTINF:-1 tvg-id="福建电视剧" tvg-name="福建电视剧" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%94%B5%E8%A7%86%E5%89%A7.png" x-bitrate="1774kbps" x-resolution="1280x720" group-title="地方频道",福建电视剧
+http://sagrad.org:8181/3m1080p/fjds.m3u8
+#EXTINF:-1 tvg-id="福建电视剧" tvg-name="福建电视剧" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%94%B5%E8%A7%86%E5%89%A7.png" x-bitrate="2194kbps" x-resolution="720x576" group-title="地方频道",福建电视剧
+http://113.206.56.128:8089/newlive/live/hls/23/live.m3u8
+#EXTINF:-1 tvg-id="福建电视剧" tvg-name="福建电视剧" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%94%B5%E8%A7%86%E5%89%A7.png" x-bitrate="2369kbps" x-resolution="1280x720" group-title="地方频道",福建电视剧
+http://192.151.150.154/live/fjds.m3u8
+#EXTINF:-1 tvg-id="福建电视剧" tvg-name="福建电视剧" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%94%B5%E8%A7%86%E5%89%A7.png" x-bitrate="2369kbps" x-resolution="1280x720" group-title="地方频道",福建电视剧
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fjds
+#EXTINF:-1 tvg-id="福建电视剧" tvg-name="福建电视剧" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%94%B5%E8%A7%86%E5%89%A7.png" x-bitrate="3115kbps" x-resolution="1280x720" group-title="地方频道",福建电视剧
+http://38.75.136.137:98/gslb/dsdqbv/fjds.m3u8?auth=test20251009
+#EXTINF:-1 tvg-id="福建电视剧" tvg-name="福建电视剧" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%94%B5%E8%A7%86%E5%89%A7.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="地方频道",福建电视剧
+http://173.208.212.130:8181/1080p/fjds.m3u8
 #EXTINF:-1 tvg-id="福建经济" tvg-name="福建经济" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%BB%8F%E6%B5%8E.png" x-bitrate="8503kbps" x-resolution="1920x1080" group-title="地方频道",福建经济
 http://183.250.156.180:9999/newlive/live/hls/25/live.m3u8
-#EXTINF:-1 tvg-name="福建教育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%95%99%E8%82%B2.png" x-bitrate="1778kbps" x-resolution="1280x720" group-title="地方频道",福建教育
-http://198.204.228.26/live/fjjy.m3u8
-#EXTINF:-1 tvg-name="福建教育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%95%99%E8%82%B2.png" x-bitrate="1778kbps" x-resolution="1280x720" group-title="地方频道",福建教育
-http://192.151.150.154/live/fjjy.m3u8
-#EXTINF:-1 tvg-name="福建教育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%95%99%E8%82%B2.png" x-bitrate="1778kbps" x-resolution="1280x720" group-title="地方频道",福建教育
-http://107.150.60.122/live/fjjy.m3u8
-#EXTINF:-1 tvg-name="福建教育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%95%99%E8%82%B2.png" x-bitrate="1778kbps" x-resolution="1280x720" group-title="地方频道",福建教育
+#EXTINF:-1 tvg-name="福建教育频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%95%99%E8%82%B2.png" x-bitrate="3698kbps" x-resolution="1280x720" group-title="地方频道",福建教育
 http://38.75.136.137:98/gslb/dsdqbv/fjjy.m3u8?auth=test20251009
-#EXTINF:-1 tvg-name="福建教育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%95%99%E8%82%B2.png" x-bitrate="1002kbps" x-resolution="1280x720" group-title="地方频道",福建教育
-http://204.12.221.218:8181/3m1080p/fjjy.m3u8
-#EXTINF:-1 tvg-name="福建教育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%95%99%E8%82%B2.png" x-bitrate="1014kbps" x-resolution="1280x720" group-title="地方频道",福建教育
-http://173.208.212.130:8181/720p/fjjy.m3u8
-#EXTINF:-1 tvg-name="福建教育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%95%99%E8%82%B2.png" x-bitrate="1014kbps" x-resolution="1280x720" group-title="地方频道",福建教育
-http://sagrad.org:8181/3m1080p/fjjy.m3u8
-#EXTINF:-1 tvg-id="福建教育" tvg-name="福建教育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%95%99%E8%82%B2.png" x-bitrate="1335kbps" x-resolution="1280x720" group-title="地方频道",福建教育
+#EXTINF:-1 tvg-name="福建教育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%95%99%E8%82%B2.png" x-bitrate="3774kbps" x-resolution="1280x720" group-title="地方频道",福建教育
+http://198.204.228.26/live/fjjy.m3u8
+#EXTINF:-1 tvg-name="福建教育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%95%99%E8%82%B2.png" x-bitrate="3774kbps" x-resolution="1280x720" group-title="地方频道",福建教育
+http://192.151.150.154/live/fjjy.m3u8
+#EXTINF:-1 tvg-name="福建教育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%95%99%E8%82%B2.png" x-bitrate="3774kbps" x-resolution="1280x720" group-title="地方频道",福建教育
+http://107.150.60.122/live/fjjy.m3u8
+#EXTINF:-1 tvg-id="福建教育" tvg-name="福建教育频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%95%99%E8%82%B2.png" x-bitrate="3698kbps" x-resolution="1280x720" group-title="地方频道",福建教育
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fjjy
-#EXTINF:-1 tvg-name="福建教育频道" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%95%99%E8%82%B2.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",福建教育频道
-http://remote.jackye.site:8000/rtp/239.61.2.173:9026
-#EXTINF:-1 tvg-name="福建教育频道" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%95%99%E8%82%B2.png" group-title="地方频道",福建教育频道
-http://woc.iiiya.cn:18888/rtp/239.61.2.173:9026
+#EXTINF:-1 tvg-name="福建教育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%95%99%E8%82%B2.png" x-bitrate="3259kbps" x-resolution="1280x720" group-title="地方频道",福建教育
+http://204.12.221.218:8181/3m1080p/fjjy.m3u8
+#EXTINF:-1 tvg-name="福建教育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%95%99%E8%82%B2.png" x-bitrate="3062kbps" x-resolution="1280x720" group-title="地方频道",福建教育
+http://173.208.212.130:8181/720p/fjjy.m3u8
 #EXTINF:-1 tvg-name="福建教育频道" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%95%99%E8%82%B2.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",福建教育频道
 http://112.109.206.234:9999/rtp/239.255.40.106:8208
+#EXTINF:-1 tvg-name="福建教育频道" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%95%99%E8%82%B2.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",福建教育频道
+http://woc.iiiya.cn:18888/rtp/239.61.2.173:9026
+#EXTINF:-1 tvg-name="福建教育频道" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%95%99%E8%82%B2.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",福建教育频道
+http://remote.jackye.site:8000/rtp/239.61.2.173:9026
+#EXTINF:-1 tvg-name="福建教育频道" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%95%99%E8%82%B2.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",福建教育频道
+http://110.81.123.66:5000/rtp/239.61.2.173:9026
 #EXTINF:-1 tvg-name="福建骚妻李丽背着老公偷情多次自拍手机遗失外泄" x-bitrate="1000kbps" x-resolution="720x406" group-title="地方频道",福建骚妻李丽背着老公偷情多次自拍手机遗失外泄
 https://vip2.slbfsl.com/20230322/lLd5XCff/index.m3u8
+#EXTINF:-1 tvg-id="福建乡村振兴" tvg-name="福建乡村振兴" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E7%A6%8F%E5%BB%BA%E4%B9%A1%E6%9D%91%E6%8C%AF%E5%85%B4.png" x-bitrate="9214kbps" x-resolution="1920x1080" group-title="地方频道",福建乡村振兴
+http://120.40.39.246:352/newlive/live/hls/21/live.m3u8
+#EXTINF:-1 tvg-id="福建乡村振兴" tvg-name="福建乡村振兴" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E7%A6%8F%E5%BB%BA%E4%B9%A1%E6%9D%91%E6%8C%AF%E5%85%B4.png" x-bitrate="2783kbps" x-resolution="720x576" group-title="地方频道",福建乡村振兴
+http://113.206.73.74:8089/newlive/live/hls/21/live.m3u8
+#EXTINF:-1 tvg-id="福建乡村振兴" tvg-name="福建乡村振兴" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E7%A6%8F%E5%BB%BA%E4%B9%A1%E6%9D%91%E6%8C%AF%E5%85%B4.png" x-bitrate="2783kbps" x-resolution="720x576" group-title="地方频道",福建乡村振兴
+http://113.206.56.128:8089/newlive/live/hls/21/live.m3u8
 #EXTINF:-1 tvg-name="福建乡村振兴" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E7%A6%8F%E5%BB%BA%E4%B9%A1%E6%9D%91%E6%8C%AF%E5%85%B4.png" x-bitrate="11853kbps" x-resolution="1920x1080" group-title="地方频道",福建乡村振兴
 http://183.250.156.180:9999/newlive/live/hls/21/live.m3u8
-#EXTINF:-1 tvg-id="福建乡村振兴" tvg-name="福建乡村振兴" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E7%A6%8F%E5%BB%BA%E4%B9%A1%E6%9D%91%E6%8C%AF%E5%85%B4.png" x-bitrate="9104kbps" x-resolution="1920x1080" group-title="地方频道",福建乡村振兴
-http://118.122.144.115:8888/newlive/live/hls/21/live.m3u8
-#EXTINF:-1 tvg-id="福建乡村振兴" tvg-name="福建乡村振兴" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E7%A6%8F%E5%BB%BA%E4%B9%A1%E6%9D%91%E6%8C%AF%E5%85%B4.png" x-bitrate="6897kbps" x-resolution="1920x1080" group-title="地方频道",福建乡村振兴
-http://120.40.39.246:352/newlive/live/hls/21/live.m3u8
-#EXTINF:-1 tvg-id="福建乡村振兴" tvg-name="福建乡村振兴" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E7%A6%8F%E5%BB%BA%E4%B9%A1%E6%9D%91%E6%8C%AF%E5%85%B4.png" x-bitrate="2759kbps" x-resolution="1280x720" group-title="地方频道",福建乡村振兴
-http://113.206.73.74:8089/newlive/live/hls/21/live.m3u8
-#EXTINF:-1 tvg-id="福建综合" tvg-name="福建综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%BB%BC%E5%90%88.png" x-bitrate="9189kbps" x-resolution="1920x1080" group-title="地方频道",福建综合
-http://183.250.156.180:9999/newlive/live/hls/19/live.m3u8
 #EXTINF:-1 tvg-id="福建综合" tvg-name="福建综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%BB%BC%E5%90%88.png" x-bitrate="11664kbps" x-resolution="1920x1080" group-title="地方频道",福建综合
 http://120.40.39.246:352/newlive/live/hls/19/live.m3u8
-#EXTINF:-1 tvg-id="福建综合" tvg-name="福建综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%BB%BC%E5%90%88.png" x-bitrate="6909kbps" x-resolution="1920x1080" group-title="地方频道",福建综合
+#EXTINF:-1 tvg-id="福建综合" tvg-name="福建综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%BB%BC%E5%90%88.png" x-bitrate="9179kbps" x-resolution="1920x1080" group-title="地方频道",福建综合
 http://118.122.144.115:8888/newlive/live/hls/19/live.m3u8
-#EXTINF:-1 tvg-id="福建综合" tvg-name="福建综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%BB%BC%E5%90%88.png" x-bitrate="2642kbps" x-resolution="1280x720" group-title="地方频道",福建综合
-http://204.12.221.218:8181/3m1080p/fjzh.m3u8
+#EXTINF:-1 tvg-id="福建综合" tvg-name="福建新闻频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%BB%BC%E5%90%88.png" x-bitrate="8470kbps" x-resolution="1920x1080" group-title="地方频道",福建综合
+http://218.104.239.114:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="福建综合" tvg-name="福建综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%BB%BC%E5%90%88.png" x-bitrate="9074kbps" x-resolution="1920x1080" group-title="地方频道",福建综合
+http://61.162.52.6:8088/newlive/live/hls/19/live.m3u8
 #EXTINF:-1 tvg-id="福建综合" tvg-name="福建综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%BB%BC%E5%90%88.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="地方频道",福建综合
 http://173.208.212.130:8181/1080p/fjzh.m3u8
-#EXTINF:-1 tvg-id="福建综合" tvg-name="福建综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%BB%BC%E5%90%88.png" x-bitrate="2730kbps" x-resolution="720x576" group-title="地方频道",福建综合
+#EXTINF:-1 tvg-id="福建综合" tvg-name="福建综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%BB%BC%E5%90%88.png" x-bitrate="2642kbps" x-resolution="1280x720" group-title="地方频道",福建综合
+http://204.12.221.218:8181/3m1080p/fjzh.m3u8
+#EXTINF:-1 tvg-id="福建综合" tvg-name="福建综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%BB%BC%E5%90%88.png" x-bitrate="2773kbps" x-resolution="720x576" group-title="地方频道",福建综合
 http://113.206.73.74:8089/newlive/live/hls/19/live.m3u8
-#EXTINF:-1 tvg-name="福建综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%BB%BC%E5%90%88.png" x-bitrate="2371kbps" x-resolution="1280x720" group-title="地方频道",福建综合
-http://198.204.228.26/live/fjzh.m3u8
-#EXTINF:-1 tvg-id="福建综合" tvg-name="福建综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%BB%BC%E5%90%88.png" x-bitrate="2292kbps" x-resolution="1280x720" group-title="地方频道",福建综合
-http://38.75.136.137:98/gslb/dsdqbv/fjzh.m3u8?auth=test20251009
+#EXTINF:-1 tvg-id="福建综合" tvg-name="福建综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%BB%BC%E5%90%88.png" x-bitrate="2754kbps" x-resolution="720x576" group-title="地方频道",福建综合
+http://113.206.56.128:8089/newlive/live/hls/19/live.m3u8
 #EXTINF:-1 tvg-id="福建综合" tvg-name="福建综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%BB%BC%E5%90%88.png" x-bitrate="2292kbps" x-resolution="1280x720" group-title="地方频道",福建综合
 http://192.151.150.154/live/fjzh.m3u8
 #EXTINF:-1 tvg-name="福建综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%BB%BC%E5%90%88.png" x-bitrate="2371kbps" x-resolution="1280x720" group-title="地方频道",福建综合
 http://38.75.136.137:98/gslb/dsdqpub/fjzh.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="福建综合" tvg-name="福建综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%BB%BC%E5%90%88.png" x-bitrate="1702kbps" x-resolution="1280x720" group-title="地方频道",福建综合
-http://173.208.212.130:8181/720p/fjzh.m3u8
+#EXTINF:-1 tvg-id="福建综合" tvg-name="福建综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%BB%BC%E5%90%88.png" x-bitrate="2371kbps" x-resolution="1280x720" group-title="地方频道",福建综合
+http://198.204.228.26/live/fjzh.m3u8
 #EXTINF:-1 tvg-id="福建综合" tvg-name="福建综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%BB%BC%E5%90%88.png" x-bitrate="1702kbps" x-resolution="1280x720" group-title="地方频道",福建综合
 http://sagrad.org:8181/3m1080p/fjzh.m3u8
-#EXTINF:-1 tvg-id="福建综合" tvg-name="福建综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%BB%BC%E5%90%88.png" x-bitrate="2642kbps" x-resolution="1280x720" group-title="地方频道",福建综合
+#EXTINF:-1 tvg-id="福建综合" tvg-name="福建综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%BB%BC%E5%90%88.png" x-bitrate="9189kbps" x-resolution="1920x1080" group-title="地方频道",福建综合
+http://183.250.156.180:9999/newlive/live/hls/19/live.m3u8
+#EXTINF:-1 tvg-id="福建综合" tvg-name="福建综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%BB%BC%E5%90%88.png" x-bitrate="1922kbps" x-resolution="1280x720" group-title="地方频道",福建综合
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fjzh
-#EXTINF:-1 tvg-id="16" tvg-name="福建综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%BB%BC%E5%90%88.png" x-bitrate="4551kbps" x-resolution="1920x1080" group-title="地方频道",福建综合
-http://8.138.7.223/tv/fjtv1.php?id=fjzh
+#EXTINF:-1 tvg-id="福建综合" tvg-name="福建综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%BB%BC%E5%90%88.png" x-bitrate="1649kbps" x-resolution="1280x720" group-title="地方频道",福建综合
+http://173.208.212.130:8181/720p/fjzh.m3u8
 #EXTINF:-1 tvg-name="福建综合频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",福建综合频道
 http://112.109.206.234:9999/rtp/239.255.40.202:8208
 #EXTINF:-1 tvg-name="福建综合频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",福建综合频道
@@ -359,32 +379,38 @@ http://woc.iiiya.cn:18888/rtp/239.61.3.4:9542
 #EXTINF:-1 tvg-name="福建综合频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",福建综合频道
 http://remote.jackye.site:8000/rtp/239.61.3.4:9542
 #EXTINF:-1 tvg-name="福建综合频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",福建综合频道
+http://110.81.123.66:5000/rtp/239.61.3.4:9542
+#EXTINF:-1 tvg-name="福建综合频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",福建综合频道
 http://112.109.206.234:9999/rtp/239.255.40.148:8208
 #EXTINF:-1 tvg-name="厦门是咱的所圄" x-bitrate="3200kbps" x-resolution="1280x720" group-title="地方频道",厦门是咱的所圄
 https://alimov2.a.kwimgs.com/upic/2021/09/20/08/BMjAyMTA5MjAwODE0NTBfMTQzMzExODU4XzU3NDc5NTQ2MjMwXzJfMw==_b_B3196a1e0118f96ed9f483431011857f5.mp4
 #EXTINF:-1 tvg-name="厦门一套" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/厦门一套.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",厦门一套
 http://112.109.206.234:9999/rtp/239.255.40.171:8208
+#EXTINF:-1 tvg-name="福州1" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%B7%9E%E6%96%B0%E9%97%BB.png" x-bitrate="6014kbps" x-resolution="1920x1080" group-title="其他频道",福州1
+https://live.zohi.tv/video/s10001-fztv-1/index.m3u8
 #EXTINF:-1 tvg-name="梦回泉州湾~余欢" x-bitrate="3200kbps" x-resolution="1280x720" group-title="其他频道",梦回泉州湾~余欢
 https://txmov2.a.kwimgs.com/upic/2021/04/04/12/BMjAyMTA0MDQxMjM3MzNfMTQzMzExODU4XzQ3MjAxMTUyNDUyXzJfMw==_b_B723779793ee516498dd95d8893669a94.mp4
-#EXTINF:-1 tvg-name="泉州综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/泉州综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",泉州综合
-http://112.109.206.234:9999/rtp/239.255.40.172:8208
 #EXTINF:-1 tvg-name="泉州综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/泉州综合.png" group-title="其他频道",泉州综合
 http://e1.woc.iiiya.cn:18888/rtp/239.61.5.98:1025
-#EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%96%B0%E9%97%BB.png" x-bitrate="235kbps" group-title="新闻财经",福建新闻
+#EXTINF:-1 tvg-name="福建新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%96%B0%E9%97%BB.png" x-bitrate="235kbps" group-title="新闻财经",福建新闻
 https://satellitepull.cnr.cn/live/wx32fjxwgb/playlist.m3u8
-#EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%96%B0%E9%97%BB.png" group-title="新闻财经",福建新闻
-http://live.xmcdn.com/live/792/64.m3u8
-#EXTINF:-1 tvg-name="福州新闻广播" x-bitrate="294kbps" x-resolution="1920x1080" group-title="新闻财经",福州新闻广播
+#EXTINF:-1 tvg-name="福建新闻广播" x-bitrate="227kbps" group-title="新闻财经",福建新闻广播
+http://45.192.97.170:8880/play/1381.m3u8
+#EXTINF:-1 tvg-name="福州新闻广播" x-bitrate="289kbps" group-title="新闻财经",福州新闻广播
 http://live.zohi.tv/audio/s10001-FM944/index.m3u8
 #EXTINF:-1 tvg-name="厦门新闻广播0*0][0*0]" group-title="新闻财经",厦门新闻广播0*0][0*0]
 http://ls.qingting.fm/live/1737.m3u8
-#EXTINF:-1 tvg-name="厦门音乐广播0*0][0*0]" group-title="音乐综艺",厦门音乐广播0*0][0*0]
+#EXTINF:-1 tvg-name="厦门音乐广播" group-title="音乐综艺",厦门音乐广播0*0][0*0]
 http://ls.qingting.fm/live/1739.m3u8
-#EXTINF:-1 tvg-id="福建经济" tvg-name="福建经济" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%BB%8F%E6%B5%8E.png" group-title="地方频道",福建经济
+#EXTINF:-1 tvg-name="福建经视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%BB%8F%E6%B5%8E.png" group-title="地方频道",福建经济
 http://live.xmcdn.com/live/789/64.m3u8
-#EXTINF:-1 tvg-name="福州交通之声" tvg-logo="https://live.fanmingming.com/radio/福州交通广播.png" x-bitrate="288kbps" group-title="地方频道",福州交通之声
+#EXTINF:-1 tvg-id="福建经济" tvg-name="福建经济" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E7%BB%8F%E6%B5%8E.png" x-bitrate="227kbps" x-resolution="1920x1080" group-title="地方频道",福建经济
+http://satellitepull.cnr.cn/live/wx32fjdnjjgb/playlist.m3u8
+#EXTINF:-1 tvg-name="福建东南广播" x-bitrate="236kbps" group-title="地方频道",福建东南广播
+http://45.192.97.170:8880/play/1214.m3u8
+#EXTINF:-1 tvg-name="福州交通之声" x-bitrate="288kbps" group-title="地方频道",福州交通之声
 http://live.zohi.tv/audio/s10001-FM876/index.m3u8
-#EXTINF:-1 tvg-name="福州左海之声" tvg-logo="https://live.fanmingming.com/radio/福州左海之声.png" x-bitrate="290kbps" x-resolution="1920x1080" group-title="地方频道",福州左海之声
+#EXTINF:-1 tvg-name="福州左海之声" x-bitrate="292kbps" group-title="地方频道",福州左海之声
 http://live.zohi.tv/audio/s10001-FM901/index.m3u8
 #EXTINF:-1 tvg-name="福州影视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%B7%9E%E5%BD%B1%E8%A7%86.png" group-title="其他频道",福州影视
 http://ls.qingting.fm/live/4911.m3u8
