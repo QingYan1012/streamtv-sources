@@ -1,0 +1,8 @@
+services:
+  streamtv-sources:
+    build: .
+    image: streamtv-sources:local
+    container_name: streamtv-sources
+    ports:
+      - "8080:80"
+    restart: unless-stopped
