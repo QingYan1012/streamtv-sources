@@ -69,7 +69,8 @@
     <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
       <label style="font-size:12px;color:var(--muted);">加速线路：</label>
       <select id="mirrorSelect">
-        <option value="gcore">🇨🇳 GCore jsDelivr（国内推荐）</option>
+        <option value="local">🐳 本地 / Docker 同源</option>
+        <option value="gcore" selected>🇨🇳 GCore jsDelivr（国内推荐）</option>
         <option value="fastly">⚡ Fastly jsDelivr（国内备用）</option>
         <option value="pages">🌐 GitHub Pages 同源直连</option>
         <option value="raw">🌍 GitHub Raw（海外直连）</option>
@@ -213,6 +214,7 @@ let allChannels = [], filteredChannels = [], activeGroup = "", renderLimit = 200
 
 function baseUrl(mirror) {
   const m = mirror || document.getElementById("mirrorSelect").value;
+  if (m === "local") return "./";
   if (m === "gcore") return `https://gcore.jsdelivr.net/gh/${REPO}@${BRANCH}/`;
   if (m === "fastly") return `https://fastly.jsdelivr.net/gh/${REPO}@${BRANCH}/`;
   if (m === "pages" && location.hostname.endsWith("github.io")) return "./";
@@ -368,7 +370,7 @@ function renderPills() {
 
 async function fetchWithFallback(relPath) {
   const sel = document.getElementById("mirrorSelect").value;
-  const order = [sel, ...["gcore", "fastly", "pages", "raw"].filter(x => x !== sel)];
+  const order = [sel, ...["local", "gcore", "fastly", "pages", "raw"].filter(x => x !== sel)];
   let lastErr;
   for (const m of order) {
     try {
@@ -428,6 +430,11 @@ function renderMatrixCards() {
 }
 
 async function initPortal() {
+  const host = location.hostname;
+  const onGithubPages = host === "qingyan1012.github.io" || host.endsWith(".github.io");
+  if (location.protocol.startsWith("http") && !onGithubPages) {
+    document.getElementById("mirrorSelect").value = "local";
+  }
   const ps = document.getElementById("provSelect");
   ps.innerHTML = `<option value="">🗺️ 或按 31 省分省切换...</option>` + PROVINCES.map(([s, l]) => `<option value="${s}">📍 ${l}频道 (${s})</option>`).join("");
   try {
