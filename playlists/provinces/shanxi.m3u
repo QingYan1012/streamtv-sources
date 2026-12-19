@@ -1,210 +1,228 @@
 #EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/shanxi.m3u"
-#EXTINF:-1 tvg-name="晋城文化生活" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/晋城文化生活.png" x-bitrate="3076kbps" x-resolution="1920x1080" group-title="央视频道",晋城公共
-http://live.jinnews.com.cn/ggpd/playlist.m3u8
-#EXTINF:-1 tvg-id="晋城文化生活" tvg-name="晋城公共" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%99%8B%E5%9F%8E%E5%85%AC%E5%85%B1.png" x-bitrate="2103kbps" x-resolution="1920x1080" group-title="央视频道",晋城公共
+#EXTINF:-1 tvg-name="大同教育" tvg-logo="https://live.fanmingming.cn/tv/大同教育.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",大同教育
+http://124.165.232.26:8085/rtp/226.0.2.232:9772
+#EXTINF:-1 tvg-name="大同教育" tvg-logo="https://live.fanmingming.cn/tv/大同教育.png" x-resolution="1920x1080" group-title="央视频道",大同教育
+http://183.184.46.165:8001/rtp/226.0.2.232:9772
+#EXTINF:-1 tvg-name="大同教育" tvg-logo="https://live.fanmingming.cn/tv/大同教育.png" group-title="央视频道",大同教育
+http://118.79.113.114:6000/rtp/226.0.2.232:9772
+#EXTINF:-1 tvg-name="大同教育" tvg-logo="https://live.fanmingming.cn/tv/大同教育.png" group-title="央视频道",大同教育
+http://118.79.114.19:6000/rtp/226.0.2.232:9772
+#EXTINF:-1 tvg-id="大同教育" tvg-name="大同教育" tvg-logo="https://live.fanmingming.cn/tv/大同教育.png" group-title="央视频道",大同教育
+http://124.165.232.26:8082/rtp/226.0.2.232:9772
+#EXTINF:-1 tvg-name="晋城文化" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/晋城公共.png" x-bitrate="2696kbps" x-resolution="1920x1080" group-title="央视频道",晋城公共
+http://live.jinnews.com.cn/ggpd/sd/live.m3u8?zshanxd
+#EXTINF:-1 tvg-id="晋城文化生活" tvg-name="晋城公共" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/晋城文化生活.png" x-bitrate="2860kbps" x-resolution="1920x1080" group-title="央视频道",晋城公共
 http://live.jinnews.com.cn/ggpd/sd/live.m3u8
-#EXTINF:-1 tvg-name="太原2" tvg-logo="https://live.fanmingming.cn/tv/太原2.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",太原2
+#EXTINF:-1 tvg-name="晋城文化生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%99%8B%E5%9F%8E%E5%85%AC%E5%85%B1.png" x-bitrate="2106kbps" x-resolution="1920x1080" group-title="央视频道",晋城公共
+http://live.jinnews.com.cn/ggpd/playlist.m3u8
+#EXTINF:-1 tvg-name="太原1" tvg-logo="https://live.fanmingming.cn/tv/太原1.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",太原1
+http://124.165.232.26:8082/rtp/226.0.2.201:9520
+#EXTINF:-1 tvg-name="太原1" tvg-logo="https://live.fanmingming.cn/tv/太原1.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",太原1
+http://118.79.114.19:6000/rtp/226.0.2.201:9520
+#EXTINF:-1 tvg-name="太原1" tvg-logo="https://live.fanmingming.cn/tv/太原1.png" group-title="央视频道",太原1
+http://118.79.113.114:6000/rtp/226.0.2.201:9520
+#EXTINF:-1 tvg-id="太原1" tvg-name="太原1" tvg-logo="https://live.fanmingming.cn/tv/太原1.png" group-title="央视频道",太原1
+http://124.165.232.26:8083/rtp/226.0.2.201:9520
+#EXTINF:-1 tvg-name="太原2" tvg-logo="https://live.fanmingming.cn/tv/太原2.png" group-title="央视频道",太原2
 http://118.79.113.114:6000/rtp/226.0.2.202:9528
+#EXTINF:-1 tvg-id="太原2" tvg-name="太原2" tvg-logo="https://live.fanmingming.cn/tv/太原2.png" group-title="央视频道",太原2
+http://124.165.232.26:8084/rtp/226.0.2.202:9528
+#EXTINF:-1 tvg-name="太原2" tvg-logo="https://live.fanmingming.cn/tv/太原2.png" group-title="央视频道",太原2
+http://118.79.114.19:6000/rtp/226.0.2.202:9528
 #EXTINF:-1 tvg-id="太原2" tvg-name="太原2" tvg-logo="https://live.fanmingming.cn/tv/太原2.png" group-title="央视频道",太原2
 http://124.165.232.26:8082/rtp/226.0.2.202:9528
 #EXTINF:-1 tvg-id="太原2" tvg-name="太原2" tvg-logo="https://live.fanmingming.cn/tv/太原2.png" group-title="央视频道",太原2
-http://124.165.232.26:8084/rtp/226.0.2.202:9528
-#EXTINF:-1 tvg-name="太原3" tvg-logo="https://live.fanmingming.cn/tv/太原3.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",太原3
-http://118.79.113.114:6000/rtp/226.0.2.203:9536
+http://124.165.232.26:8083/rtp/226.0.2.202:9528
 #EXTINF:-1 tvg-id="太原3" tvg-name="太原3" tvg-logo="https://live.fanmingming.cn/tv/太原3.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",太原3
 http://124.165.232.26:8082/rtp/226.0.2.203:9536
 #EXTINF:-1 tvg-name="太原3" tvg-logo="https://live.fanmingming.cn/tv/太原3.png" group-title="央视频道",太原3
-http://183.184.46.165:8001/rtp/226.0.2.203:9536
-#EXTINF:-1 tvg-id="太原3" tvg-name="太原3" tvg-logo="https://live.fanmingming.cn/tv/太原3.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",太原3
-http://124.165.232.26:8085/rtp/226.0.2.203:9536
+http://118.79.113.114:6000/rtp/226.0.2.203:9536
+#EXTINF:-1 tvg-name="太原3" tvg-logo="https://live.fanmingming.cn/tv/太原3.png" group-title="央视频道",太原3
+http://118.79.114.19:6000/rtp/226.0.2.203:9536
 #EXTINF:-1 tvg-id="太原3" tvg-name="太原3" tvg-logo="https://live.fanmingming.cn/tv/太原3.png" group-title="央视频道",太原3
 http://124.165.232.26:8084/rtp/226.0.2.203:9536
-#EXTINF:-1 tvg-id="太原教育" tvg-name="太原教育" tvg-logo="https://live.fanmingming.cn/tv/太原教育.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",太原教育
-http://124.165.232.26:8085/rtp/226.0.2.206:9560
+#EXTINF:-1 tvg-id="太原3" tvg-name="太原3" tvg-logo="https://live.fanmingming.cn/tv/太原3.png" group-title="央视频道",太原3
+http://124.165.232.26:8083/rtp/226.0.2.203:9536
 #EXTINF:-1 tvg-name="太原教育" tvg-logo="https://live.fanmingming.cn/tv/太原教育.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",太原教育
+http://118.79.114.19:6000/rtp/226.0.2.206:9560
+#EXTINF:-1 tvg-name="太原教育" tvg-logo="https://live.fanmingming.cn/tv/太原教育.png" group-title="央视频道",太原教育
 http://118.79.113.114:6000/rtp/226.0.2.206:9560
 #EXTINF:-1 tvg-id="太原教育" tvg-name="太原教育" tvg-logo="https://live.fanmingming.cn/tv/太原教育.png" x-resolution="720x576" group-title="央视频道",太原教育
 http://124.165.232.26:8082/rtp/226.0.2.206:9560
 #EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="13589kbps" x-resolution="1920x1080" group-title="卫视频道",山西卫视
 http://221.7.175.154:8445/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="10842kbps" x-resolution="1920x1080" group-title="卫视频道",山西卫视
+#EXTINF:-1 tvg-id="81" tvg-name="山西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="10842kbps" x-resolution="1920x1080" group-title="卫视频道",山西卫视
 http://222.89.19.39:808/hls/56/index.m3u8
-#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="8302kbps" x-resolution="1920x1080" group-title="卫视频道",山西卫视
-http://222.169.85.8:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="8103kbps" x-resolution="1920x1080" group-title="卫视频道",山西卫视
-http://45.192.97.170:8880/play/1689.m3u8
-#EXTINF:-1 tvg-id="27" tvg-name="山西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",山西卫视
-http://180.154.73.187:58888/rtp/233.18.204.211:5140
-#EXTINF:-1 tvg-id="48" tvg-name="山西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",山西卫视
+#EXTINF:-1 tvg-id="53" tvg-name="山西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",山西卫视
 http://183.184.46.165:8001/rtp/226.0.2.152:9128
-#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",山西卫视
-http://124.165.232.26:8085/rtp/226.0.2.152:9128
-#EXTINF:-1 tvg-id="105" tvg-name="山西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",山西卫视
-http://223.10.167.56:8459/udp/239.1.1.1:8001
-#EXTINF:-1 tvg-id="66" tvg-name="山西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",山西卫视
+#EXTINF:-1 tvg-id="61" tvg-name="山西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",山西卫视
 http://124.235.218.154:8800/rtp/239.37.0.52:5540
-#EXTINF:-1 tvg-id="106" tvg-name="山西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",山西卫视
-http://180.165.47.217:4022/rtp/233.18.204.211:5140
-#EXTINF:-1 tvg-id="137" tvg-name="山西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",山西卫视
+#EXTINF:-1 tvg-id="100" tvg-name="山西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",山西卫视
+http://223.8.183.65:8066/udp/239.1.1.1:8001
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="9949kbps" x-resolution="1920x1080" group-title="卫视频道",山西卫视
+http://120.76.248.139/live/bfgd/4200000109.m3u8
+#EXTINF:-1 tvg-id="14" tvg-name="山西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",山西卫视
 http://171.213.171.223:4022/udp/239.94.0.93:5140
-#EXTINF:-1 tvg-id="16" tvg-name="山西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",山西卫视
-http://171.213.136.163:8188/udp/239.94.0.93:5140
-#EXTINF:-1 tvg-id="65" tvg-name="山西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",山西卫视
-http://112.66.98.40:4022/rtp/239.253.64.31:5140
-#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",山西卫视
+#EXTINF:-1 tvg-id="11" tvg-name="山西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",山西卫视
+http://123.112.210.241:4022/rtp/239.3.1.42:8172
+#EXTINF:-1 tvg-id="66" tvg-name="山西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",山西卫视
 http://1.56.158.197:4022/rtp/229.58.190.89:5000
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",山西卫视
+http://192.151.150.154/live/sxwshd.m3u8
 #EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",山西卫视
 http://173.208.212.130:8181/1080p/sxwshd.m3u8
 #EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",山西卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sxwshd
-#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",山西卫视
-http://192.151.150.154/live/sxwshd.m3u8
-#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="4007kbps" x-resolution="1920x1080" group-title="卫视频道",山西卫视
+#EXTINF:-1 tvg-id="86" tvg-name="山西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="4007kbps" x-resolution="1920x1080" group-title="卫视频道",山西卫视
 http://204.12.221.218:8181/3m1080p/sxws.m3u8
-#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="4007kbps" x-resolution="1920x1080" group-title="卫视频道",山西卫视
+#EXTINF:-1 tvg-id="87" tvg-name="山西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="4007kbps" x-resolution="1920x1080" group-title="卫视频道",山西卫视
 http://198.204.228.26/live/sxwshd.m3u8
 #EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="3924kbps" x-resolution="1920x1080" group-title="卫视频道",山西卫视
 http://38.75.136.137:98/gslb/dsdqbv/sxwshd.m3u8?auth=test20251009
-#EXTINF:-1 tvg-id="晋城新闻" tvg-name="晋城新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%99%8B%E5%9F%8E%E6%96%B0%E9%97%BB.png" x-bitrate="2023kbps" x-resolution="1920x1080" group-title="新闻财经",晋城新闻
-http://live.jinnews.com.cn/xwzh/sd/live.m3u8
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="3806kbps" x-resolution="1920x1080" group-title="卫视频道",山西卫视
+http://112.99.193.34:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="171" tvg-name="山西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="3363kbps" x-resolution="720x576" group-title="卫视频道",山西卫视
+http://111.61.236.247:9081/hls/47/index.m3u8
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="2807kbps" x-resolution="1280x720" group-title="卫视频道",山西卫视
+http://112.92.129.96:9898/hls/59/index.m3u8
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="2636kbps" x-resolution="1280x720" group-title="卫视频道",山西卫视
+http://36.136.38.87:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",山西卫视
+http://107.150.60.122/live/sxwshd.m3u8
 #EXTINF:-1 tvg-name="晋城综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/晋城新闻.png" x-bitrate="1582kbps" x-resolution="1920x1080" group-title="新闻财经",晋城新闻
 http://live.jinnews.com.cn/xwzh/sd/live.m3u8?zshanxd
+#EXTINF:-1 tvg-id="晋城新闻" tvg-name="晋城新闻" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/晋城新闻.png" x-bitrate="2023kbps" x-resolution="1920x1080" group-title="新闻财经",晋城新闻
+http://live.jinnews.com.cn/xwzh/sd/live.m3u8
 #EXTINF:-1 tvg-name="晋城新闻综合" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%99%8B%E5%9F%8E%E6%96%B0%E9%97%BB.png" x-bitrate="2224kbps" x-resolution="1920x1080" group-title="新闻财经",晋城新闻
 http://live.jinnews.com.cn/xwzh/playlist.m3u8
+#EXTINF:-1 tvg-id="山西社会与法治" tvg-name="山西社会与法治" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95%E6%B2%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",山西社会与法治
+http://124.165.232.26:8082/rtp/226.0.2.238:9816
 #EXTINF:-1 tvg-id="山西社会与法治" tvg-name="山西社会与法治" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95%E6%B2%BB.png" x-bitrate="5020kbps" x-resolution="1920x1080" group-title="新闻财经",山西社会与法治
 http://113.26.251.182:8009/hls/22/index.m3u8
 #EXTINF:-1 tvg-name="山西社会与法治" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95%E6%B2%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",山西社会与法治
-http://223.10.167.56:8459/udp/239.1.1.5:8005
-#EXTINF:-1 tvg-name="山西社会与法治" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95%E6%B2%BB.png" group-title="新闻财经",山西社会与法治
-http://183.184.46.165:8001/rtp/226.0.2.238:9816
-#EXTINF:-1 tvg-id="山西社会与法治" tvg-name="山西社会与法治" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95%E6%B2%BB.png" group-title="新闻财经",山西社会与法治
-http://124.165.232.26:8082/rtp/226.0.2.238:9816
-#EXTINF:-1 tvg-name="山西社会与法治" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95%E6%B2%BB.png" group-title="新闻财经",山西社会与法治
-http://223.8.183.65:8066/udp/239.1.1.5:8005
+http://118.79.114.19:6000/rtp/226.0.2.238:9816
 #EXTINF:-1 tvg-name="山西社会与法治" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95%E6%B2%BB.png" group-title="新闻财经",山西社会与法治
 http://118.79.113.114:6000/rtp/226.0.2.238:9816
-#EXTINF:-1 tvg-name="山西社会与法治" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95%E6%B2%BB.png" x-bitrate="8200kbps" x-resolution="1280x720" group-title="新闻财经",山西社会与法治
-http://8.138.7.223/so/tool/live/20261205081408_00021.m3u8
+#EXTINF:-1 tvg-name="山西社会与法治" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95%E6%B2%BB.png" group-title="新闻财经",山西社会与法治
+http://183.184.46.165:8001/rtp/226.0.2.15:8032
+#EXTINF:-1 tvg-id="山西社会与法治" tvg-name="山西社会与法治" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95%E6%B2%BB.png" group-title="新闻财经",山西社会与法治
+http://124.165.232.26:8083/rtp/226.0.2.238:9816
+#EXTINF:-1 tvg-name="山西社会与法治" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95%E6%B2%BB.png" group-title="新闻财经",山西社会与法治
+http://118.79.113.114:6000/rtp/226.0.2.15:8032
+#EXTINF:-1 tvg-name="山西社会与法治" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95%E6%B2%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",山西社会与法治
+http://183.184.46.165:8001/rtp/226.0.2.238:9816
 #EXTINF:-1 tvg-id="山西文体生活" tvg-name="山西文体生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E6%96%87%E4%BD%93%E7%94%9F%E6%B4%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",山西文体生活
-http://124.165.232.26:8085/rtp/226.0.2.16:8040
+http://124.165.232.26:8082/rtp/226.0.2.16:8040
 #EXTINF:-1 tvg-name="山西文体生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E6%96%87%E4%BD%93%E7%94%9F%E6%B4%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",山西文体生活
-http://223.8.183.65:8066/udp/239.1.1.6:8006
-#EXTINF:-1 tvg-name="山西文体生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E6%96%87%E4%BD%93%E7%94%9F%E6%B4%BB.png" group-title="音乐综艺",山西文体生活
-http://223.10.167.56:8459/udp/239.1.1.6:8006
-#EXTINF:-1 tvg-name="山西文体生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E6%96%87%E4%BD%93%E7%94%9F%E6%B4%BB.png" group-title="音乐综艺",山西文体生活
 http://118.79.113.114:6000/rtp/226.0.2.16:8040
-#EXTINF:-1 tvg-name="山西文体生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E6%96%87%E4%BD%93%E7%94%9F%E6%B4%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",山西文体生活
-http://183.184.46.165:8001/rtp/226.0.2.16:8040
+#EXTINF:-1 tvg-id="山西文体生活" tvg-name="山西文体生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E6%96%87%E4%BD%93%E7%94%9F%E6%B4%BB.png" x-bitrate="4816kbps" x-resolution="1920x1080" group-title="音乐综艺",山西文体生活
+http://113.26.251.182:8009/hls/23/index.m3u8
+#EXTINF:-1 tvg-name="山西文体生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E6%96%87%E4%BD%93%E7%94%9F%E6%B4%BB.png" group-title="音乐综艺",山西文体生活
+http://118.79.114.19:6000/rtp/226.0.2.16:8040
+#EXTINF:-1 tvg-name="山西文体生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E6%96%87%E4%BD%93%E7%94%9F%E6%B4%BB.png" group-title="音乐综艺",山西文体生活
+http://183.184.46.165:8001/rtp/226.0.2.190:9432
 #EXTINF:-1 tvg-name="山西文体生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E6%96%87%E4%BD%93%E7%94%9F%E6%B4%BB.png" x-bitrate="8200kbps" x-resolution="1280x720" group-title="音乐综艺",山西文体生活
 http://8.138.7.223/so/tool/live/20261205081408_00022.m3u8
-#EXTINF:-1 tvg-id="山西文体生活" tvg-name="山西文体生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E6%96%87%E4%BD%93%E7%94%9F%E6%B4%BB.png" x-bitrate="4744kbps" x-resolution="1920x1080" group-title="音乐综艺",山西文体生活
-http://113.26.251.182:8009/hls/23/index.m3u8
+#EXTINF:-1 tvg-id="山西文体生活" tvg-name="山西文体生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E6%96%87%E4%BD%93%E7%94%9F%E6%B4%BB.png" group-title="音乐综艺",山西文体生活
+http://124.165.232.26:8083/rtp/226.0.2.16:8040
+#EXTINF:-1 tvg-name="山西文体生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E6%96%87%E4%BD%93%E7%94%9F%E6%B4%BB.png" group-title="音乐综艺",山西文体生活
+http://118.79.113.114:6000/rtp/226.0.2.190:9432
 #EXTINF:-1 tvg-name="山西文体生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E6%96%87%E4%BD%93%E7%94%9F%E6%B4%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",山西文体生活
-http://124.165.232.26:8084/rtp/226.0.2.16:8040
+http://183.184.46.165:8001/rtp/226.0.2.16:8040
 #EXTINF:-1 tvg-id="544364" tvg-name="山西文体生活频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山西文体生活.png" x-bitrate="4940kbps" x-resolution="1920x1080" group-title="音乐综艺",山西文体生活频道
 http://www.zyxrmt.cn:8009/hls/23/index.m3u8
-#EXTINF:-1 tvg-id="山西公共" tvg-name="山西公共" x-bitrate="8536kbps" x-resolution="1920x1080" group-title="地方频道",山西公共
+#EXTINF:-1 tvg-id="山西公共" tvg-name="山西公共" x-bitrate="8533kbps" x-resolution="1920x1080" group-title="地方频道",山西公共
 http://113.25.252.226:9901/tsfile/live/1045_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="山西黄河" tvg-name="山西黄河" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E9%BB%84%E6%B2%B3.png" group-title="地方频道",山西黄河
+#EXTINF:-1 tvg-id="山西黄河" tvg-name="山西黄河频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E9%BB%84%E6%B2%B3.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山西黄河频道
 http://124.165.232.26:8082/rtp/226.0.2.235:9792
-#EXTINF:-1 tvg-name="山西黄河频道" tvg-logo="https://live.fanmingming.cn/tv/山西黄河.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山西黄河频道
+#EXTINF:-1 tvg-name="山西黄河频道" tvg-logo="https://live.fanmingming.cn/tv/山西黄河.png" x-resolution="1920x1080" group-title="地方频道",山西黄河频道
 http://118.79.113.114:6000/rtp/226.0.2.235:9792
-#EXTINF:-1 tvg-id="山西黄河" tvg-name="山西黄河频道" tvg-logo="https://live.fanmingming.cn/tv/山西黄河.png" group-title="地方频道",山西黄河频道
-http://124.165.232.26:8085/rtp/226.0.2.235:9792
 #EXTINF:-1 tvg-name="山西黄河频道" tvg-logo="https://live.fanmingming.cn/tv/山西黄河.png" group-title="地方频道",山西黄河频道
 http://183.184.46.165:8001/rtp/226.0.2.235:9792
-#EXTINF:-1 tvg-name="山西经济与科技" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/山西经济与科技.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山西经济与科技
-http://223.10.167.56:8459/udp/239.1.1.3:8003
+#EXTINF:-1 tvg-name="山西黄河频道" tvg-logo="https://live.fanmingming.cn/tv/山西黄河.png" group-title="地方频道",山西黄河频道
+http://118.79.114.19:6000/rtp/226.0.2.235:9792
+#EXTINF:-1 tvg-name="山西黄河频道" tvg-logo="https://live.fanmingming.cn/tv/山西黄河.png" group-title="地方频道",山西黄河频道
+http://118.79.113.114:6000/rtp/226.0.2.12:8008
+#EXTINF:-1 tvg-id="山西黄河" tvg-name="山西黄河频道" tvg-logo="https://live.fanmingming.cn/tv/山西黄河.png" group-title="地方频道",山西黄河频道
+http://124.165.232.26:8083/rtp/226.0.2.235:9792
+#EXTINF:-1 tvg-name="山西黄河频道" tvg-logo="https://live.fanmingming.cn/tv/山西黄河.png" group-title="地方频道",山西黄河频道
+http://183.184.46.165:8001/rtp/226.0.2.12:8008
 #EXTINF:-1 tvg-id="山西经济与科技" tvg-name="山西经济与科技" tvg-logo="https://live.fanmingming.cn/tv/山西经济与科技.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山西经济与科技
-http://124.165.232.26:8085/rtp/226.0.2.236:9800
+http://124.165.232.26:8082/rtp/226.0.2.236:9800
+#EXTINF:-1 tvg-name="山西经济与科技" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/山西经济与科技.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山西经济与科技
+http://118.79.113.114:6000/rtp/226.0.2.236:9800
 #EXTINF:-1 tvg-id="山西经济与科技" tvg-name="山西经济与科技" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/山西经济与科技.png" x-bitrate="4928kbps" x-resolution="1920x1080" group-title="地方频道",山西经济与科技
 http://113.26.251.182:8009/hls/20/index.m3u8
-#EXTINF:-1 tvg-name="山西经济与科技" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/山西经济与科技.png" group-title="地方频道",山西经济与科技
-http://223.8.183.65:8066/udp/239.1.1.3:8003
-#EXTINF:-1 tvg-name="山西经济与科技" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/山西经济与科技.png" group-title="地方频道",山西经济与科技
-http://118.79.113.114:6000/rtp/226.0.2.236:9800
+#EXTINF:-1 tvg-name="山西经济与科技" tvg-logo="https://live.fanmingming.cn/tv/山西经济与科技.png" group-title="地方频道",山西经济与科技
+http://183.184.46.165:8001/rtp/226.0.2.13:8016
 #EXTINF:-1 tvg-name="山西经济与科技" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/山西经济与科技.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山西经济与科技
-http://183.184.46.165:8001/rtp/226.0.2.236:9800
+http://118.79.114.19:6000/rtp/226.0.2.236:9800
 #EXTINF:-1 tvg-id="山西经济与科技" tvg-name="山西经济与科技" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/山西经济与科技.png" x-bitrate="8200kbps" x-resolution="1280x720" group-title="地方频道",山西经济与科技
 http://8.138.7.223/so/tool/live/20261205081408_00019.m3u8
-#EXTINF:-1 tvg-name="山西经济与科技" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/山西经济与科技.png" group-title="地方频道",山西经济与科技
+#EXTINF:-1 tvg-id="山西经济与科技" tvg-name="山西经济与科技" tvg-logo="https://live.fanmingming.cn/tv/山西经济与科技.png" group-title="地方频道",山西经济与科技
 http://124.165.232.26:8084/rtp/226.0.2.236:9800
-#EXTINF:-1 tvg-name="山西书画频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山西书画频道
-http://xmzj.f3322.net:8188/udp/239.94.1.163:5140
-#EXTINF:-1 tvg-name="山西书画频道" group-title="地方频道",山西书画频道
-http://171.213.239.150:8188/udp/239.94.1.163:5140
-#EXTINF:-1 tvg-name="山西书画频道" x-resolution="720x576" group-title="地方频道",山西书画频道
-http://171.213.220.186:4000/udp/239.94.1.163:5140
-#EXTINF:-1 tvg-name="山西书画频道" group-title="地方频道",山西书画频道
-http://ddns.55682750.xyz:18888/udp/239.94.1.163:5140
-#EXTINF:-1 tvg-name="山西书画频道" x-resolution="720x576" group-title="地方频道",山西书画频道
+#EXTINF:-1 tvg-name="山西经济与科技" tvg-logo="https://live.fanmingming.cn/tv/山西经济与科技.png" group-title="地方频道",山西经济与科技
+http://118.79.113.114:6000/rtp/226.0.2.13:8016
+#EXTINF:-1 tvg-name="山西经济与科技" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/山西经济与科技.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山西经济与科技
+http://183.184.46.165:8001/rtp/226.0.2.236:9800
+#EXTINF:-1 tvg-name="山西书画频道" x-bitrate="6500kbps" x-resolution="720x576" group-title="地方频道",山西书画频道
 http://s.zssss.eu.org:888/udp/239.94.1.163:5140
+#EXTINF:-1 tvg-name="山西书画频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山西书画频道
+http://pp.ydcb.top:40000/udp/239.94.1.163:5140
+#EXTINF:-1 tvg-name="山西书画频道" group-title="地方频道",山西书画频道
+http://171.213.147.128:4022/udp/239.94.1.163:5140
+#EXTINF:-1 tvg-name="山西书画频道" group-title="地方频道",山西书画频道
+http://171.213.216.94:8188/udp/239.94.1.163:5140
+#EXTINF:-1 tvg-name="山西书画频道" x-bitrate="6500kbps" x-resolution="720x576" group-title="地方频道",山西书画频道
+http://171.213.220.186:4000/udp/239.94.1.163:5140
 #EXTINF:-1 tvg-name="山西摄影频道" group-title="地方频道",山西摄影频道
-http://183.236.43.98:4111/udp/239.77.1.194:5146
+http://113.104.186.124:7088/udp/239.77.1.194:5146
 #EXTINF:-1 tvg-name="山西摄影频道" group-title="地方频道",山西摄影频道
-http://www.tyio.cc:8188/udp/239.77.1.194:5146
+http://14.154.194.175:8188/udp/239.77.1.194:5146
 #EXTINF:-1 tvg-name="山西摄影频道" group-title="地方频道",山西摄影频道
-http://liqn.mycloudnas.com:8188/udp/239.77.1.194:5146
+http://116.23.98.192:7188/udp/239.77.1.194:5146
 #EXTINF:-1 tvg-name="山西摄影频道" group-title="地方频道",山西摄影频道
 http://yanshifen.top:8889/udp/239.77.1.194:5146
+#EXTINF:-1 tvg-name="山西摄影频道" group-title="地方频道",山西摄影频道
+http://nas.xxika.net:8188/udp/239.77.1.194:5146
 #EXTINF:-1 tvg-id="sxycwx1" tvg-name="闻喜综合频道[768*576]" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/闻喜综合.png" x-bitrate="8515kbps" x-resolution="1920x1080" group-title="地方频道",山西闻喜综合
 https://www.wxhcgbds.com:8081/channelTv/WXTV_1.m3u8
-#EXTINF:-1 tvg-name="山西影视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%BD%B1%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山西影视
-http://223.8.183.65:8066/udp/239.1.1.4:8004
+#EXTINF:-1 tvg-id="山西影视" tvg-name="山西影视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%BD%B1%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山西影视
+http://124.165.232.26:8084/rtp/226.0.2.237:9808
 #EXTINF:-1 tvg-id="山西影视" tvg-name="山西影视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%BD%B1%E8%A7%86.png" x-bitrate="4873kbps" x-resolution="1920x1080" group-title="地方频道",山西影视
 http://113.26.251.182:8009/hls/21/index.m3u8
-#EXTINF:-1 tvg-name="山西影视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%BD%B1%E8%A7%86.png" group-title="地方频道",山西影视
-http://223.10.167.56:8459/udp/239.1.1.4:8004
 #EXTINF:-1 tvg-name="山西影视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E8%A5%BF%E5%BD%B1%E8%A7%86.png" x-bitrate="8200kbps" x-resolution="1280x720" group-title="地方频道",山西影视
 http://8.138.7.223/so/tool/live/20261205081408_00020.m3u8
+#EXTINF:-1 tvg-id="山西影视" tvg-name="山西影视频道" tvg-logo="https://live.fanmingming.cn/tv/山西影视.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山西影视频道
+http://124.165.232.26:8082/rtp/226.0.2.237:9808
 #EXTINF:-1 tvg-name="山西影视频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山西影视.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山西影视频道
-http://124.165.232.26:8084/rtp/226.0.2.237:9808
+http://118.79.114.19:6000/rtp/226.0.2.237:9808
+#EXTINF:-1 tvg-name="山西影视频道" tvg-logo="https://live.fanmingming.cn/tv/山西影视.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山西影视频道
+http://118.79.113.114:6000/rtp/226.0.2.14:8024
 #EXTINF:-1 tvg-id="539646" tvg-name="山西影视频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山西影视.png" x-bitrate="4978kbps" x-resolution="1920x1080" group-title="地方频道",山西影视频道
 http://www.zyxrmt.cn:8009/hls/21/index.m3u8
 #EXTINF:-1 tvg-name="山西影视频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山西影视.png" group-title="地方频道",山西影视频道
 http://183.184.46.165:8001/rtp/226.0.2.237:9808
-#EXTINF:-1 tvg-name="山西影视频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山西影视.png" group-title="地方频道",山西影视频道
+#EXTINF:-1 tvg-name="山西影视频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山西影视.png" x-resolution="1920x1080" group-title="地方频道",山西影视频道
 http://118.79.113.114:6000/rtp/226.0.2.237:9808
-#EXTINF:-1 tvg-name="大同教育" tvg-logo="https://live.fanmingming.cn/tv/大同教育.png" group-title="其他频道",大同教育
-http://118.79.113.114:6000/rtp/226.0.2.232:9772
-#EXTINF:-1 tvg-id="大同教育" tvg-name="大同教育" tvg-logo="https://live.fanmingming.cn/tv/大同教育.png" group-title="其他频道",大同教育
-http://124.165.232.26:8082/rtp/226.0.2.232:9772
-#EXTINF:-1 tvg-name="大同教育" tvg-logo="https://live.fanmingming.cn/tv/大同教育.png" group-title="其他频道",大同教育
-http://183.184.46.165:8001/rtp/226.0.2.232:9772
 #EXTINF:-1 tvg-id="方大同精选33首" tvg-name="方大同精选33首(1小时)" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/方大同精选33首.png" group-title="其他频道",方大同精选33首
 https://www.iesdouyin.com/aweme/v1/playwm/?line=0&logo_name=aweme_diversion_search&ratio=720p&video_id=v0300fg10000cv2nd2nog65v744ae6i0
-#EXTINF:-1 tvg-name="太原1" tvg-logo="https://live.fanmingming.cn/tv/太原1.png" group-title="其他频道",太原1
-http://183.184.46.165:8001/rtp/226.0.2.201:9520
-#EXTINF:-1 tvg-id="太原1" tvg-name="太原1" tvg-logo="https://live.fanmingming.cn/tv/太原1.png" group-title="其他频道",太原1
-http://124.165.232.26:8082/rtp/226.0.2.201:9520
-#EXTINF:-1 tvg-name="太原1" tvg-logo="https://live.fanmingming.cn/tv/太原1.png" group-title="其他频道",太原1
-http://118.79.113.114:6000/rtp/226.0.2.201:9520
-#EXTINF:-1 tvg-name="运城1台" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",运城1台
-http://223.10.167.56:8459/udp/239.1.1.123:8123
+#EXTINF:-1 tvg-name="太原佰乐购" group-title="其他频道",太原佰乐购
+http://118.79.113.114:6000/rtp/226.0.2.215:9632
 #EXTINF:-1 tvg-name="运城1台" group-title="其他频道",运城1台
 http://223.8.183.65:8066/udp/239.1.1.123:8123
-#EXTINF:-1 tvg-name="运城2台" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",运城2台
-http://223.10.167.56:8459/udp/239.1.1.124:8124
 #EXTINF:-1 tvg-name="运城2台" group-title="其他频道",运城2台
 http://223.8.183.65:8066/udp/239.1.1.124:8124
 #EXTINF:-1 tvg-name="临汾音乐广播" group-title="音乐综艺",临汾音乐广播
 http://live.xmcdn.com/live/2516/64.m3u8
-#EXTINF:-1 tvg-name="山西健康之声" group-title="地方频道",山西健康之声
-http://live.xmcdn.com/live/2736/64.m3u8
-#EXTINF:-1 tvg-name="山西-临汾综合广播" group-title="地方频道",山西-临汾综合广播
-http://live.xmcdn.com/live/2514/64.m3u8
+#EXTINF:-1 tvg-name="山西-TaiyuanMusicRadio" group-title="音乐综艺",太原音乐广播FM102.6[0*0]
+http://ls.qingting.fm/live/1185.m3u8
 #EXTINF:-1 tvg-name="山西-ShansiMusicRadio" group-title="地方频道",山西-ShansiMusicRadio
 http://ls.qingting.fm/live/4932.m3u8
 #EXTINF:-1 tvg-name="山西-TaiyuanEconomicsRadio" group-title="地方频道",山西-TaiyuanEconomicsRadio
 http://ls.qingting.fm/live/4018.m3u8
-#EXTINF:-1 tvg-name="山西-TaiyuanMusicRadio" group-title="地方频道",山西-TaiyuanMusicRadio
-http://ls.qingting.fm/live/1185.m3u8
 #EXTINF:-1 tvg-name="山西-TaiyuanTrafficRadio" group-title="地方频道",山西-TaiyuanTrafficRadio
 http://ls.qingting.fm/live/4900.m3u8
-#EXTINF:-1 tvg-name="山西-运城文艺广播" group-title="地方频道",山西-运城文艺广播
-http://live.xmcdn.com/live/1251/64.m3u8
-#EXTINF:-1 tvg-name="山西-运城综合广播" group-title="地方频道",山西-运城综合广播
-http://live.xmcdn.com/live/1252/64.m3u8
 #EXTINF:-1 tvg-name="临汾交通文艺广播" group-title="其他频道",临汾交通文艺广播
 http://live.xmcdn.com/live/2515/64.m3u8
