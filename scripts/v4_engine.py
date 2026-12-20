@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """V4 Bitstream Inspector (MPEG-TS PAT/PMT/SDT + H.264/HEVC SPS), Alias/Blacklist/Stability & Provincial/Lite Packager."""
 from __future__ import annotations
+import asyncio, multiprocessing, os, time, urllib.parse
 import collections, concurrent.futures, datetime as dt, functools, html, json, pathlib, re, urllib.request, zlib
 
 TS_PKT, TS_SYNC = 188, 0x47
@@ -741,7 +742,7 @@ def load_stability_table(root: pathlib.Path) -> dict[str, list[int]]:
         return {}
 
 
-def update_and_save_stability(root: pathlib.Path, prev: dict[str, list[int]], healthy_latencies: dict[str, int], *, cap: int = 36000) -> dict[str, list[int]]:
+def update_and_save_stability(root: pathlib.Path, prev: dict[str, list[int]], healthy_latencies: dict[str, int], *, cap: int = 36000, checked=None) -> dict[str, list[int]]:
     nxt: dict[str, list[int]] = {}
     for uid, lat in healthy_latencies.items():
         old = prev.get(uid)
@@ -749,10 +750,12 @@ def update_and_save_stability(root: pathlib.Path, prev: dict[str, list[int]], he
         ewma = int(old[1] * 0.6 + lat * 0.4) if old else lat
         nxt[uid] = [mask, ewma]
     for uid, old in prev.items():
-        if uid not in nxt and (m := (old[0] << 1) & 0xFF):
+        if checked is not None and uid not in checked and uid not in nxt:
+            nxt[uid] = old
+        elif uid not in nxt and (m := (old[0] << 1) & 0xFF):
             nxt[uid] = [m, old[1]]
     if len(nxt) > cap:
-        nxt = dict(sorted(nxt.items(), key=lambda kv: (-kv[1][0].bit_count(), kv[1][1]))[:cap])
+        nxt = dict(sorted(nxt.items(), key=lambda kv: (kv[0] not in healthy_latencies, -kv[1][0].bit_count(), kv[1][1]))[:cap])
     out_p = root / "playlists" / ".stability.json"
     out_p.parent.mkdir(parents=True, exist_ok=True)
     tmp = out_p.with_name(".stability.json.tmp")
@@ -907,3 +910,152 @@ def fetch_ysp_official_xmltv(*, days: tuple[int, ...] = (0, 1), timeout: float =
             if progs:
                 by_ch[ch].extend(progs)
     return render_ysp_xmltv(by_ch) if by_ch else ""
+
+
+def is_stable(mask: int) -> bool:
+    # The last two runs succeeded, with at least four hits in eight runs.
+    return (mask & 3) == 3 and mask.bit_count() >= 4
+
+
+def probe_order(entries, history_map, quality_tier, normalize, bucket=None):
+    ordered = sorted(entries, key=lambda e: (quality_tier(e), -len(e.source_urls or ()), -e.bitrate_kbps))
+    proven, other = collections.deque(), collections.deque()
+    for entry in ordered:
+        history = history_map.get(url_stability_id(entry.url))
+        (proven if history and is_stable(history[0]) else other).append(entry)
+    # Prefer an additional host to another path on the same host.
+    def host_key(e):
+        return normalize(e.name), urllib.parse.urlsplit(e.url).hostname
+
+    seen = {host_key(e) for e in proven}
+    backups, repeats = collections.deque(), []
+    for entry in other:
+        key = host_key(entry)
+        (repeats if key in seen else backups).append(entry)
+        seen.add(key)
+    if bucket:
+        backups = collections.deque(sorted(backups, key=lambda e: bucket(e) not in ("cctv", "local")))
+    backups.extend(repeats)
+    other = backups
+    while proven and other:
+        for _ in range(min(3, len(proven))):
+            yield proven.popleft()
+        yield other.popleft()
+    yield from proven
+    yield from other
+
+
+def channel_health(entries, history_map, profile):
+    hosts = collections.defaultdict(set)
+    stable = set()
+    for e in entries:
+        channel = profile(e.name)[0]
+        host = urllib.parse.urlsplit(e.url).hostname
+        channel_hosts = hosts[channel]
+        if host:
+            channel_hosts.add(host)
+        if is_stable(history_map.get(url_stability_id(e.url), (0,))[0]):
+            stable.add(channel)
+    total = len(hosts)
+    multi = sum(len(h) >= 2 for h in hosts.values())
+    return {"channels": total, "stable_channels": len(stable), "multi_host_channels": multi,
+            "stable_pct": percent(len(stable), total), "multi_host_pct": percent(multi, total)}
+
+
+def percent(count, total):
+    return round(100 * count / total, 2) if total else 0.0
+
+
+class ProbeBudget:
+    def __init__(self, deadline, retry_limit=0):
+        self.deadline = deadline
+        self.started = 0
+        self.retry_limit = retry_limit
+        self.timeouts = []
+
+    def start(self):
+        if time.monotonic() >= self.deadline:
+            return False
+        self.started += 1
+        return True
+
+
+def failed_probe(entry, exc, budget):
+    if (budget and isinstance(exc, TimeoutError) and str(exc) != "dead host"
+            and len(budget.timeouts) < budget.retry_limit):
+        budget.timeouts.append(entry.url)
+    return entry, False
+
+
+def _run_partition(task):
+    import copy
+    entries, probe, timeout, workers, deadline, retry_cap, base = task
+    # Stop issuing requests early enough to finish the last in-flight HLS chain.
+    cutoff = deadline - 2 * timeout
+    budget = ProbeBudget(cutoff, retry_cap)
+    retry = ProbeBudget(cutoff)
+
+    async def scan():
+        async def batch(items, counter):
+            if not items or time.monotonic() >= cutoff:
+                return []
+            return await probe([copy.copy(e) for e in items], timeout=timeout,
+                               concurrency=workers, budget=counter)
+
+        passed = await batch(entries[:base], budget)
+        timed_out = set(budget.timeouts)
+        recovered = await batch([e for e in entries[:base] if e.url in timed_out], retry)
+        passed.extend(recovered)
+        budget.retry_limit = 0
+        passed.extend(await batch(entries[base:], budget))
+        return passed, len(recovered)
+
+    passed, recovered = asyncio.run(scan())
+    return passed, budget.started, retry.started, recovered
+
+
+def run_probes(entries, probe, timeout, workers, deadline):
+    """Keep the original host affinity and count each distinct URL only once."""
+    queued = len(entries)
+    count = min(4, os.cpu_count() or 1, max(1, workers // 16)) if queued >= 1024 else 1
+    parts = [[] for _ in range(count)]
+    bases = [0] * count
+    for i, e in enumerate(entries):
+        host = urllib.parse.urlsplit(e.url).netloc
+        index = zlib.adler32(host.encode()) % count
+        parts[index].append(e)
+        if i < 78_000:
+            bases[index] += 1
+    active = max(1, sum(bool(part) for part in parts))
+    tasks = [(part, probe, timeout, max(16, workers // active), deadline, 600 // active, base)
+             for part, base in zip(parts, bases) if part]
+    if len(tasks) > 1:
+        with concurrent.futures.ProcessPoolExecutor(
+                max_workers=active, mp_context=multiprocessing.get_context("spawn")) as executor:
+            results = list(executor.map(_run_partition, tasks))
+    else:
+        results = list(map(_run_partition, tasks))
+    passed = []
+    checked = set()
+    attempts = recovered = 0
+    for task, (ok, started, retries, saved) in zip(tasks, results):
+        passed.extend(ok)
+        checked.update(e.url for e in task[0][:started])
+        attempts += retries
+        recovered += saved
+    entries[:] = [e for e in entries if e.url in checked]
+    stats = {"probe_queued": queued, "probe_passed": len(passed),
+             "probe_pass_pct": percent(len(passed), len(entries)),
+             "probe_deferred": queued - len(entries), "probe_retries": attempts,
+             "probe_recovered": recovered}
+    print("[probe]", stats, flush=True)
+    return passed, stats
+
+
+def abnormal_result(normal, previous, stats):
+    # Compare with the last normal publication, excluding adult and duplicate routes.
+    previous_count = previous.get("published_streams", 0)
+    if not isinstance(previous_count, int):
+        previous_count = 0
+    return (normal < max(50, previous_count * 0.5)
+            or stats["probe_queued"] - stats["probe_deferred"] < min(78_000, stats["probe_queued"]))

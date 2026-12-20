@@ -149,6 +149,7 @@
 
   <div id="pane-matrix" style="display:none;">
     <h3 style="margin:6px 0 10px;font-size:16px;">📦 核心分类与双栈订阅包</h3>
+    <div id="regionSummary" style="line-height:1.8;margin:0 0 14px;white-space:pre-line"></div>
     <div class="cards" id="coreCards" style="margin-bottom:22px;"></div>
     <h3 style="margin:6px 0 10px;font-size:16px;">🗺️ 全国 31 省市独立分省源（含本省卫视 + 城市地面台）</h3>
     <div class="cards" id="provCards"></div>
@@ -401,7 +402,24 @@ async function loadCurrentList() {
 function renderMatrixCards() {
   const cats = (statusObj && statusObj.categories) || {};
   const provMeta = cats.provinces || {};
-  document.getElementById("coreCards").innerHTML = CORE_PACKS.map(([stem, title, desc]) => {
+  const states = statusObj.regions || {};
+  const titles = {domestic:"国内节点", overseas:"海外节点", global:"双区交集"};
+  document.getElementById("regionSummary").textContent = Object.entries(titles).map(([key, label]) => {
+    const info = states[key];
+    if (!info || !info.checked_at) return label + " · 暂无检测结果";
+    const date = new Date(info.checked_at).toLocaleString("zh-CN", {hour12:false, timeZone:"Asia/Shanghai"});
+    const rate = info.checked ? " · 通过 " + info.passed + "/" + info.checked + "（" + info.pass_pct + "%）" : "";
+    const frames = info.sample?.attempts ? " · 解码抽测 " + info.sample.decoded + "/" + info.sample.attempts : "";
+    return label + (info.state === "ready" ? " · 本轮已更新" : " · 沿用上轮结果") + rate + frames + " · 北京时间 " + date;
+  }).join("\n");
+  const regional = [
+    ["playlists/domestic","国内优选","国内节点实测，包含各语种频道"],
+    ["playlists/overseas","海外优选","海外节点实测，包含各语种频道"],
+    ["playlists/global","双区通用","同一轮两个节点均通过的地址"],
+    ["playlists/domestic_hq","国内高清","国内节点通过的高清或高码率线路"],
+    ["playlists/overseas_hq","海外高清","海外节点通过的高清或高码率线路"]
+  ].filter(([stem]) => cats[stem.slice(10)]?.streams > 0);
+  document.getElementById("coreCards").innerHTML = [...regional, ...CORE_PACKS].map(([stem, title, desc]) => {
     const key = stem.replace("playlists/", "");
     const cnt = stem === "live" ? (statusObj.published_streams || "-") : ((cats[key] && cats[key].streams) || "-");
     const m3u = `${baseUrl()}${stem}.m3u`, txt = `${baseUrl()}${stem}.txt`;

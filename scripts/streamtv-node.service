@@ -1,0 +1,24 @@
+[Unit]
+Description=StreamTV regional playback checks
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=streamtv
+Group=streamtv
+WorkingDirectory=/opt/streamtv
+EnvironmentFile=/etc/streamtv-node.env
+Environment=GH_CONFIG_DIR=/var/lib/streamtv/gh
+StateDirectory=streamtv
+ExecStart=/usr/bin/python3 -B -u /opt/streamtv/scripts/regional.py node --workers 64
+Restart=on-failure
+RestartSec=45
+PrivateTmp=true
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

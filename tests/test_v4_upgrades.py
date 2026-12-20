@@ -350,7 +350,8 @@ class V4UpgradesTests(unittest.TestCase):
         self.assertIn("cron: '23 * * * *'", wf)
         self.assertIn("cron: '53 * * * *'", wf)
         self.assertIn("ref: ${{ github.ref_name }}", wf)
-        self.assertIn("if age_h < 5.4:", wf)
+        self.assertIn("python3 scripts/release_slot.py gate", wf)
+        self.assertIn("cron: '37 0,6,12,18 * * *'", wf)
 
         now_ts = int(sync.time.time())
         ysp_xml = v4_engine.render_ysp_xmltv({"CCTV-1": [("焦点访谈", now_ts, now_ts + 1800)]})
@@ -455,6 +456,36 @@ class V4UpgradesTests(unittest.TestCase):
         sync.ingest_playlist("#EXTM3U\n#EXTINF:-1,白城新闻综合\nhttp://1.1.1.77/bc1.m3u8\n", by_u, source_url="https://good1.org/1.m3u")
         sync.ingest_playlist("#EXTM3U\n#EXTINF:-1,白城新闻综合\nhttp://1.1.1.77/bc1.m3u8\n", by_u, source_url="https://good2.org/1.m3u")
         self.assertEqual(by_u["http://1.1.1.77/bc1.m3u8"].name, "白城新闻综合")
+
+
+
+class ChannelHealthTests(unittest.TestCase):
+    def setUp(self):
+        self.routes = [sync.ChannelEntry("CCTV1", f"https://a.example/{i}", "央视频道", latency_ms=400)
+                       for i in range(5)]
+        self.backup = sync.ChannelEntry("CCTV1", "https://b.example/stream", "央视频道", latency_ms=400)
+        self.history = {v4_engine.url_stability_id(e.url): [15, 400] for e in self.routes[:4]}
+
+    def test_probe_order(self):
+        items = self.routes + [self.backup]
+        order = list(v4_engine.probe_order(items, self.history, lambda e: 0, sync.normalize_name))
+        self.assertEqual(order, self.routes[:3] + [self.backup] + self.routes[3:])
+        self.assertEqual(list(v4_engine.probe_order(items, {}, lambda e: 0, sync.normalize_name)),
+                         [items[0], self.backup] + items[1:5])
+
+    def test_history_and_ranking(self):
+        self.assertFalse(v4_engine.is_stable(254))
+        self.assertFalse(v4_engine.is_stable(7))
+        self.assertTrue(v4_engine.is_stable(15))
+        self.backup.bitrate_kbps = 20000
+        with unittest.mock.patch.object(sync, "_STABILITY_MAP", self.history):
+            self.assertLess(sync._route_priority_key(self.routes[0]), sync._route_priority_key(self.backup))
+
+    def test_channel_counts(self):
+        summary = v4_engine.channel_health(self.routes, self.history, sync._channel_profile)
+        self.assertEqual(summary, dict(channels=1, stable_channels=1, multi_host_channels=0, stable_pct=100, multi_host_pct=0))
+        self.assertEqual(v4_engine.channel_health(self.routes + [self.backup], self.history,
+                                                  sync._channel_profile)["multi_host_channels"], 1)
 
 
 if __name__ == "__main__":

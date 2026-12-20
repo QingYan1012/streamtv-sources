@@ -4,7 +4,9 @@ on:
   push:
     branches: [main]
     paths:
+      - 'scripts/release_slot.py'
       - 'scripts/sync.py'
+      - 'scripts/regional.py'
       - 'scripts/v4_engine.py'
       - 'sources/**'
       - 'seed.m3u'
@@ -13,11 +15,12 @@ on:
       - 'index_pages.txt'
       - '.github/workflows/sync-sources.yml'
   schedule:
-    # Primary 6-hour cadence at off-peak UTC hours (Beijing 09:37, 15:37, 21:37, 03:37) to avoid :00/06/12/18 UTC cron queue drops
+    # Prepare one hour early. The release-time trigger also recovers missed builds.
+    - cron: '37 0,6,12,18 * * *'
     - cron: '37 1,7,13,19 * * *'
     # Staggered +2.5h self-healing watchdog: exits in 2s when primary succeeded, runs full sync if primary was dropped/failed
     - cron: '07 4,10,16,22 * * *'
-    # 30-minute off-peak self-healing heartbeats (:23 & :53): immune to multi-slot GitHub cron drops, exits in ~3s while status.json < 5.4h old
+    # 30-minute off-peak self-healing heartbeats (:23 & :53): immune to multi-slot GitHub cron drops, exits in ~3s when the current slot is complete
     - cron: '23 * * * *'
     - cron: '53 * * * *'
   workflow_dispatch:
@@ -50,7 +53,13 @@ env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: 'true'
 
 jobs:
-  sync:
+  prepare:
+    outputs:
+      slot: ${{ steps.gate.outputs.slot }}
+      base: ${{ steps.gate.outputs.base }}
+    permissions:
+      actions: write
+      contents: read
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     timeout-minutes: 45
@@ -65,108 +74,104 @@ jobs:
         id: gate
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          EVENT_NAME: ${{ github.event_name }}
-          CRON_EXPR: ${{ github.event.schedule }}
         run: |
           gh api -X PUT "repos/${GITHUB_REPOSITORY}/actions/workflows/sync-sources.yml/enable" >/dev/null 2>&1 || true
           gh api -X PUT "repos/${GITHUB_REPOSITORY}/actions/workflows/pages.yml/enable" >/dev/null 2>&1 || true
-          python3 - <<'PY'
-          import datetime as dt, json, os, pathlib
-          ev, cron = os.environ.get("EVENT_NAME", ""), os.environ.get("CRON_EXPR", "")
-          should_run, reason = True, f"event={ev} cron={cron or 'n/a'}"
-          st_file = pathlib.Path("status.json")
-          if ev == "schedule" and st_file.exists():
-              try:
-                  ts = dt.datetime.fromisoformat(json.loads(st_file.read_text(encoding="utf-8"))["updated_at"])
-                  age_h = (dt.datetime.now(dt.timezone.utc) - ts.astimezone(dt.timezone.utc)).total_seconds() / 3600.0
-                  if age_h < 5.4:
-                      should_run, reason = False, f"cadence healthy ({cron}): last sync {age_h:.2f}h ago (<5.4h)"
-                  else:
-                      reason = f"due 6h sync ({cron}): last sync {age_h:.2f}h ago (>=5.4h)"
-              except Exception as exc:
-                  reason = f"status parse fallback ({exc})"
-          print(f"[schedule-gate] should_run={should_run} ({reason})")
-          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as fh:
-              fh.write(f"should_run={'true' if should_run else 'false'}\n")
-          PY
+          python3 scripts/release_slot.py gate
+          echo "base=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
       - name: Set up Python
-        if: steps.gate.outputs.should_run == 'true'
+        if: steps.gate.outputs.slot != ''
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
 
       - name: Run unit, security & discovery test suite
-        if: steps.gate.outputs.should_run == 'true'
+        if: steps.gate.outputs.slot != ''
         run: python -m unittest discover -s tests -v
 
       - name: Global discover (GitHub/GitLab/Codeberg/Gist/Web/Index), 2-hop probe & package
-        if: steps.gate.outputs.should_run == 'true'
+        if: steps.gate.outputs.slot != ''
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REGION_REPO: ${{ vars.REGION_REPO }}
+          REGION_TOKEN: ${{ secrets.REGION_TOKEN }}
+          STREAMTV_JOB: ${{ github.run_id }}-${{ github.run_attempt }}
+          INPUT_WORKERS: ${{ inputs.workers || '320' }}
+          INPUT_MAX: ${{ inputs.max_auto_upstreams || '300' }}
         run: |
           DISC_FLAG="--discover"
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.discover }}" = "false" ]; then
             DISC_FLAG=""
           fi
-          python -u scripts/sync.py \
+          python -u scripts/regional.py prepare \
             --root . \
             --repo "${{ github.repository }}" \
             --branch "${{ github.ref_name }}" \
-            --workers "${{ inputs.workers || '320' }}" \
+            --workers "$INPUT_WORKERS" \
             --max-per-channel 20 \
-            --max-auto-upstreams "${{ inputs.max_auto_upstreams || '300' }}" \
+            --max-auto-upstreams "$INPUT_MAX" \
             --timeout 2.6 \
             ${DISC_FLAG}
 
-      - name: Commit, conflict-free push updated playlists/READMEs & purge CDN cache
-        if: steps.gate.outputs.should_run == 'true'
+      - name: Package all outputs including hidden stability data
+        if: steps.gate.outputs.slot != ''
         run: |
+          tar -cf "$RUNNER_TEMP/release.tar" upstream.txt epg_upstream.txt epg.xml.gz index_pages.txt live.m3u live.txt adult.m3u adult.txt status.json playlists
+      - uses: actions/upload-artifact@v4
+        if: steps.gate.outputs.slot != ''
+        with:
+          name: release-${{ steps.gate.outputs.slot }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/release.tar
+          retention-days: 1
+          if-no-files-found: error
+
+  publish:
+    needs: prepare
+    if: needs.prepare.outputs.slot != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    permissions:
+      contents: write
+    env:
+      SLOT: ${{ needs.prepare.outputs.slot }}
+      BASE: ${{ needs.prepare.outputs.base }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.prepare.outputs.base }}
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: release-${{ needs.prepare.outputs.slot }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}
+      - name: Stage the verified bundle and wait for the release slot
+        run: |
+          cp status.json "$RUNNER_TEMP/previous.json"
+          git rm -rq -- playlists
+          tar -xf "$RUNNER_TEMP/release.tar"
+          python scripts/release_slot.py wait "$SLOT"
+      - name: Publish only if the branch still matches the prepared revision
+        run: |
+          python scripts/release_slot.py stamp "$SLOT" "$RUNNER_TEMP/previous.json"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          TRACKED_OUT="upstream.txt epg_upstream.txt epg.xml.gz index_pages.txt live.m3u live.txt adult.m3u adult.txt status.json playlists"
-          git add ${TRACKED_OUT} README.md README.en.md README.ja.md README.ko.md
-          if git diff --cached --quiet; then
-            echo "No source changes."
-            exit 0
-          fi
-          MSG="chore(sync): auto-discover public repos/sources/epg, verify playlists & update README"
-          SNAP="/tmp/_streamtv_sync_out"
-          rm -rf "${SNAP}" && mkdir -p "${SNAP}"
-          cp -a ${TRACKED_OUT} "${SNAP}/"
-
-          pushed=0
+          git add upstream.txt epg_upstream.txt epg.xml.gz index_pages.txt live.m3u live.txt adult.m3u adult.txt status.json playlists README*.md
+          MSG="chore(sync): publish verified playlists for slot $SLOT"
           if [ "$(git log -1 --format='%an')" = "github-actions[bot]" ]; then
-            git commit --amend --reset-author -m "${MSG}"
-            git push --force-with-lease origin "HEAD:${{ github.ref_name }}" && pushed=1 || pushed=0
+            git commit --amend --reset-author -m "$MSG"
           else
-            git commit -m "${MSG}"
-            git push origin "HEAD:${{ github.ref_name }}" && pushed=1 || pushed=0
+            git commit -m "$MSG"
           fi
-
-          if [ "${pushed}" -eq 0 ]; then
-            echo "[sync] Remote branch advanced during probing; applying conflict-free artifact overlay onto latest origin/${{ github.ref_name }}..."
-            git fetch --depth=2 origin "${{ github.ref_name }}"
-            git checkout -B "${{ github.ref_name }}" "origin/${{ github.ref_name }}"
-            rm -rf playlists && cp -a "${SNAP}/." ./
-            python -c "import json, pathlib, sys; sys.path.insert(0, 'scripts'); import sync; r = pathlib.Path('.'); sync._update_readmes(r, json.loads((r / 'status.json').read_text(encoding='utf-8')))"
-            git add ${TRACKED_OUT} README.md README.en.md README.ja.md README.ko.md
-            if ! git diff --cached --quiet; then
-              if [ "$(git log -1 --format='%an')" = "github-actions[bot]" ]; then
-                git commit --amend --reset-author -m "${MSG}"
-                git push --force-with-lease origin "HEAD:${{ github.ref_name }}"
-              else
-                git commit -m "${MSG}"
-                git push origin "HEAD:${{ github.ref_name }}"
-              fi
-            fi
-          fi
-          rm -rf "${SNAP}"
+          git push --force-with-lease="refs/heads/$GITHUB_REF_NAME:$BASE" origin "HEAD:refs/heads/$GITHUB_REF_NAME"
 
           for f in live.m3u live.txt adult.m3u adult.txt epg.xml.gz epg_upstream.txt status.json upstream.txt index_pages.txt; do
             curl -fsS "https://purge.jsdelivr.net/gh/${{ github.repository }}@${{ github.ref_name }}/${f}" >/dev/null || true
           done
-          for k in cn cn_lite cn_hq cn_ipv4 cn_ipv6 cn_cctv cn_local cn_third zh en ja ko multi; do
+          for k in domestic domestic_hq overseas overseas_hq global cn cn_lite cn_hq cn_ipv4 cn_ipv6 cn_cctv cn_local cn_third zh en ja ko multi; do
             curl -fsS "https://purge.jsdelivr.net/gh/${{ github.repository }}@${{ github.ref_name }}/playlists/${k}.m3u" >/dev/null || true
             curl -fsS "https://purge.jsdelivr.net/gh/${{ github.repository }}@${{ github.ref_name }}/playlists/${k}.txt" >/dev/null || true
           done
