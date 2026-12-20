@@ -236,6 +236,57 @@ class V4UpgradesTests(unittest.TestCase):
             finally:
                 sync._STABILITY_MAP = old_map
 
+        # Recent consecutive successes rank ahead of a faster/higher-bitrate newcomer.
+        self.assertEqual(v4_engine.consecutive_success_count(0b00111111), 6)
+        self.assertEqual(v4_engine.consecutive_success_count(0b00111110), 0)
+        streak_map = {
+            v4_engine.url_stability_id("http://203.0.113.86/steady.m3u8"): [0b00011111, 900],
+            v4_engine.url_stability_id("http://203.0.113.87/flashy.m3u8"): [0b00000001, 200],
+        }
+        routes = [
+            sync.ChannelEntry("CCTV-1", "http://203.0.113.87/flashy.m3u8", "央视频道", latency_ms=180, bitrate_kbps=9000, height=1080),
+            sync.ChannelEntry("CCTV-1", "http://203.0.113.86/steady.m3u8", "央视频道", latency_ms=860, bitrate_kbps=4000, height=720),
+        ]
+        promoted = v4_engine.promote_consecutive_success_route(routes, streak_map)
+        self.assertEqual(promoted[0].url, "http://203.0.113.86/steady.m3u8")
+        same = v4_engine.promote_consecutive_success_route(promoted, streak_map)
+        self.assertEqual([e.url for e in same], [e.url for e in promoted])
+
+        healthy_one = [sync.ChannelEntry("SpareTV", "http://203.0.113.10/only.m3u8", "其他频道")]
+        leftovers = {
+            "sparetv": [
+                sync.ChannelEntry("SpareTV", "http://203.0.113.11/bak.m3u8", "其他频道", bitrate_kbps=2000),
+                sync.ChannelEntry("SpareTV", "http://203.0.113.12/bak2.m3u8", "其他频道", bitrate_kbps=1800),
+            ],
+            "cctv1": [sync.ChannelEntry("CCTV-1", "http://203.0.113.13/c1.m3u8", "央视频道")],
+        }
+        healthy_multi = [
+            sync.ChannelEntry("CCTV-1", "http://203.0.113.14/a.m3u8", "央视频道"),
+            sync.ChannelEntry("CCTV-1", "http://203.0.113.15/b.m3u8", "央视频道"),
+        ]
+        picked = v4_engine.select_backup_probe_entries(
+            [*healthy_one, *healthy_multi],
+            leftovers,
+            name_fn=sync.normalize_name,
+            adult_fn=sync.is_adult_entry,
+            stability_map={},
+            prev_single={"sparetv"},
+            per_channel=6,
+            cap=10,
+        )
+        self.assertEqual({e.url for e in picked}, {"http://203.0.113.11/bak.m3u8", "http://203.0.113.12/bak2.m3u8"})
+        adult_left = {"xxxchannel": [sync.ChannelEntry("XXX Channel", "http://203.0.113.16/x.m3u8", "其他频道", is_adult=True)]}
+        self.assertEqual(
+            v4_engine.select_backup_probe_entries(
+                [sync.ChannelEntry("XXX Channel", "http://203.0.113.17/x0.m3u8", "其他频道", is_adult=True)],
+                adult_left,
+                name_fn=sync.normalize_name,
+                adult_fn=sync.is_adult_entry,
+                stability_map={},
+            ),
+            [],
+        )
+
     def test_v4_04_cn_lite_template_cn_ipv6_and_31_provincial_playlists(self) -> None:
         with tempfile.TemporaryDirectory() as td:
             root = pathlib.Path(td)
