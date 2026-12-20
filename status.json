@@ -400,7 +400,8 @@
       "sample": {
         "attempts": 0,
         "decoded": 0
-      }
+      },
+      "candidates": 99461
     },
     "domestic": {
       "state": "ready",
@@ -411,7 +412,8 @@
       "sample": {
         "decoded": 0,
         "attempts": 6
-      }
+      },
+      "candidates": 99461
     },
     "global": {
       "state": "ready",
@@ -419,5 +421,14 @@
     }
   },
   "prepared_at": "2026-12-20T13:11:23.002285+00:00",
-  "release_slot": "2026-12-20T13:37:00+00:00"
+  "release_slot": "2026-12-20T13:37:00+00:00",
+  "stages": {
+    "collection": "2026-12-20T12:49:47+00:00",
+    "probe": "2026-12-20T12:57:57+00:00",
+    "package": "2026-12-20T13:23:00+00:00"
+  },
+  "changes": {
+    "added": 6980,
+    "removed": 2664
+  }
 }

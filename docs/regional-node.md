@@ -66,7 +66,7 @@ sudo journalctl -u streamtv-node -f
 
 ## 4. 验收与运行边界
 
-北京时间 02:37、08:37、14:37、20:37 计划开始准备。目标发布时刻为 03:37、09:37、15:37、21:37。任务排队、网络和 CDN 缓存可能造成延迟。准备任务上限 45 分钟，发布任务单独等待目标时间，等待占用运行器时间。国内检测最多约 25 分钟，协调器从启动起等待本轮结果最多约 37 分钟，单次传输可能略超时。首次没有国内结果时只发布海外包。国内缺席或通过数跌至上次一半以下时保留已有国内和双区数据，监控标为沿用上轮。不同步修改现有 live 订阅。
+北京时间 02:37、08:37、14:37、20:37 计划开始准备。目标发布时刻为 03:37、09:37、15:37、21:37。任务排队、网络和 CDN 缓存可能造成延迟。准备任务上限 45 分钟，发布任务单独等待目标时间，等待占用运行器时间。国内检测最多约 25 分钟，协调器从启动起等待本轮结果最多约 39 分钟，单次传输可能略超时。网络错误时，交换操作在 65 秒内最多尝试三次，原始候选清单不会因重试重新生成。每个准备时段的第 45 分钟会再次检查本轮任务，执行中的任务不会被取消，已完成的轮次会跳过。首次没有国内结果时只发布海外包。国内缺席或通过数跌至上次一半以下时保留已有国内和双区数据，监控标为沿用上轮。不同步修改现有 live 订阅。
 
 核对 status.json 的 regions.domestic 和 regions.overseas。state 为 ready 表示该轮结果已采用，stale 表示沿用上轮，unavailable 表示从未取得可发布结果。checked 与 passed 统计实际入测和通过的普通地址，非全部采集数。每区最多再抽 6 条用 FFmpeg 解码 3 帧，sample 作为诊断，不表示逐条完整解码。高码率或高清判定沿用仓库规则。每区的订阅都可能含国内外节目，地区表示检测网络。
 
@@ -81,3 +81,11 @@ sudo journalctl -u streamtv-node -f
 每个文件均生成 .m3u 和 .txt。首轮未发布前没有有效的新订阅链接。可在门户「核心分类与双栈订阅包」复制地址。
 
 参考 [GitHub CLI 上传附件](https://cli.github.com/manual/gh_release_upload)、[GitHub CLI 下载附件](https://cli.github.com/manual/gh_release_download)、[GitHub 附件 API 权限](https://docs.github.com/en/rest/releases/assets)、[阿里云实例规格](https://help.aliyun.com/zh/simple-application-server/product-overview/instance-families/) 和 [网络限制](https://help.aliyun.com/zh/simple-application-server/product-overview/limits)。
+
+## 5. 看板与发布记录
+
+每轮发布时根据主订阅和 status.json 生成四种语言的本地图表。节点检测覆盖率按本轮实测数除以分配给该节点的候选数计算。沿用旧结果时会保留原检测时间。数据时效为发布时间减去上次成功检测时间，不是实时心跳。
+
+最近七次记录按可核验的正式快照比较主表 URL。临时参数变化也算一次移除和一次新增。历史窗口保留最近 30 个北京时间自然日。早期历史从可用提交回填，无法核对的日期不补值。
+
+二维码直接编码正式的 M3U 地址。日常更新不需要额外依赖。如迁移仓库，先核对 scripts/subscription_qr.py 中的 BASE 和 scripts/readme_stats.py 中的 CDN，再安装 segno==1.6.6 并运行 python scripts/subscription_qr.py。发布前请重新扫码验证。验证分支会隐藏指向正式环境的二维码。

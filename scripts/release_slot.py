@@ -44,13 +44,18 @@ def main():
         return
     if sys.argv[1] != "stamp":
         raise ValueError("Unknown command")
+    import dashboard
     import sync
     old = json.loads(Path(sys.argv[3]).read_text(encoding="utf-8"))
     status = json.loads(path.read_text(encoding="utf-8"))
     status["prepared_at"] = status["updated_at"]
     status["updated_at"] = publish_time(slot, time.time(), old)
     status["release_slot"] = dt.datetime.fromtimestamp(slot, dt.timezone.utc).isoformat()
+    previous = Path(sys.argv[3]).with_name("previous.m3u")
+    if previous.is_file():
+        status["changes"] = dashboard.changes(previous, Path("live.m3u"))
     path.write_text(json.dumps(status, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    dashboard.build(Path("."), status)
     sync._update_readmes(Path("."), status)
 
 

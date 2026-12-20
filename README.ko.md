@@ -1,3 +1,5 @@
+<a name="top"></a>
+
 [![StreamTV](docs/dashboard/banner.svg)](https://qingyan1012.github.io/streamtv-sources/)
 
 <p align="center"><strong>전 세계 실시간 TV와 편성표 · 두 지역 검사 · 하루 네 번 업데이트</strong></p>
@@ -6,20 +8,22 @@
 
 [![Actions](https://github.com/QingYan1012/streamtv-sources/actions/workflows/sync-sources.yml/badge.svg?branch=main)](https://github.com/QingYan1012/streamtv-sources/actions/workflows/sync-sources.yml) ![M3U and TXT](https://img.shields.io/badge/M3U%20%2B%20TXT-XMLTV-13795b) [![MIT](https://img.shields.io/badge/License-MIT-3659a6)](LICENSE) [![Stars](https://img.shields.io/github/stars/QingYan1012/streamtv-sources?style=flat&color=f1b84b)](https://github.com/QingYan1012/streamtv-sources/stargazers) [![Forks](https://img.shields.io/github/forks/QingYan1012/streamtv-sources?style=flat&color=9b82fc)](https://github.com/QingYan1012/streamtv-sources/forks) [![Last commit](https://img.shields.io/github/last-commit/QingYan1012/streamtv-sources?label=Git&color=139885)](https://github.com/QingYan1012/streamtv-sources/commits/main/)
 
-[모니터링 및 QR 코드](https://qingyan1012.github.io/streamtv-sources/)　·　[구독](#subscribe)　·　[검사 결과](#health)　·　[분류](#catalog)　·　[사용법](#players)　·　[설치](#setup)　·　[업데이트 기록](https://github.com/QingYan1012/streamtv-sources/actions/workflows/sync-sources.yml)
+[모니터링 및 QR 코드](https://qingyan1012.github.io/streamtv-sources/)　·　[구독](#subscribe)　·　[검사 결과](#health)　·　[게시 이력](#history)　·　[분류](#catalog)　·　[사용법](#players)　·　[설치](#setup)　·　[업데이트 기록](https://github.com/QingYan1012/streamtv-sources/actions/workflows/sync-sources.yml)
 
 <!-- STATS_START -->
-![스트림·채널·고비트레이트·활성 소스](docs/dashboard/overview-ko.svg)
+<picture><source media="(max-width: 600px)" srcset="docs/dashboard/compact-ko.svg"><img src="docs/dashboard/overview-ko.svg" alt="스트림·채널·고비트레이트·활성 소스"></picture>
 
 **업데이트**　2026-12-20 21:37 (UTC+8)　·　**16,494** 개 채널　·　**29,370** 개 스트림
 
 <a name="subscribe"></a>
 
-## 📡 빠른 구독
+## ![구독 및 QR 코드](docs/dashboard/part-1-ko.svg)
+
+**빠른 구독 · M3U**　[TV 박스](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_lite.m3u)　/　[모바일](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/domestic.m3u)　/　[해외](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas.m3u)　/　[여행](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/global.m3u)　/　[HD](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/domestic_hq.m3u)
 
 M3U 링크를 복사해 플레이어에 등록하세요. 지원하는 TV 박스에서는 TXT도 사용할 수 있습니다. CDN 갱신이 늦으면 GitHub Raw를 사용하세요.
 
-가정용 TV는 TV 박스 추천 목록으로 시작하세요. 두 지역 공통 목록에는 같은 회차에 양쪽 검사를 통과한 주소만 포함됩니다. HD는 더 넓은 대역폭이 필요합니다.
+휴대폰에서는 현재 네트워크에 맞는 지역을 선택하세요. 여행 중에는 양쪽 검사를 통과한 공통 목록을, 대역폭이 넉넉할 때는 HD를 권장합니다.
 
 | 재생목록 | 스트림 | CDN | GitHub Raw |
 |---|---:|---|---|
@@ -30,6 +34,18 @@ M3U 링크를 복사해 플레이어에 등록하세요. 지원하는 TV 박스�
 | 전체 채널 | 29,370 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/live.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/live.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/live.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/live.txt) |
 | 중국 본토 HD | 1,034 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/domestic_hq.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/domestic_hq.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/domestic_hq.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/domestic_hq.txt) |
 | 해외 HD | 16,623 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas_hq.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas_hq.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_hq.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_hq.txt) |
+
+<details>
+<summary>M3U QR 코드 · 누르면 확대</summary>
+
+<table>
+<tr><td align="center"><a href="docs/qr/domestic.png"><img src="docs/qr/domestic.png" width="144" alt="domestic M3U"></a><br>중국 본토용</td><td align="center"><a href="docs/qr/overseas.png"><img src="docs/qr/overseas.png" width="144" alt="overseas M3U"></a><br>중국 본토 외 지역용</td></tr>
+<tr><td align="center"><a href="docs/qr/global.png"><img src="docs/qr/global.png" width="144" alt="global M3U"></a><br>두 지역 공통</td><td align="center"><a href="docs/qr/cn_lite.png"><img src="docs/qr/cn_lite.png" width="144" alt="cn_lite M3U"></a><br>TV 박스 추천</td></tr>
+<tr><td align="center"><a href="docs/qr/live.png"><img src="docs/qr/live.png" width="144" alt="live M3U"></a><br>전체 채널</td><td align="center"><a href="docs/qr/domestic_hq.png"><img src="docs/qr/domestic_hq.png" width="144" alt="domestic_hq M3U"></a><br>중국 본토 HD</td></tr>
+<tr><td align="center"><a href="docs/qr/overseas_hq.png"><img src="docs/qr/overseas_hq.png" width="144" alt="overseas_hq M3U"></a><br>해외 HD</td></tr>
+</table>
+
+</details>
 
 <details>
 <summary>주소 복사 및 미러</summary>
@@ -85,24 +101,50 @@ https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overse
 
 </details>
 
+[↑ 맨 위로](#top)
+
 <a name="health"></a>
 
-## 📶 지역별 검사
+## ![노드 및 상태](docs/dashboard/part-2-ko.svg)
 
 ![지역별 통과율](docs/dashboard/nodes-ko.svg)
 
-| 노드 | 상태 | 통과 / 검사 | 통과율 | 디코딩 성공 / 표본 | 검사 시각 (UTC+8) |
-|---|---|---:|---:|---:|---|
-| 중국 본토 | 🟢 갱신됨 | 3,296 / 99,461 | 3.31% | 0 / 6 | 2026-12-20 21:19 |
-| 해외 | 🟢 갱신됨 | 33,688 / 99,461 | 33.87% | — | 2026-12-20 21:10 |
+| 지표 | 중국 본토 | 해외 |
+|---|---:|---:|
+| 상태 | 🟢 갱신됨 | 🟢 갱신됨 |
+| 검사 (UTC+8) | 2026-12-20 21:19 | 2026-12-20 21:10 |
+| 통과 / 검사 | 3,296 / 99,461 | 33,688 / 99,461 |
+| 통과율 | 3.31% | 33.87% |
+| 검사 범위 | 100.00% | 100.00% |
+| 디코딩 성공 / 표본 | 0 / 6 | — |
 
 미디어 데이터 검사와 별도로 FFmpeg가 세 프레임을 디코딩하는지 표본 검사합니다. 대시는 데이터 없음, 노란색은 이전 결과를 뜻합니다.
+
+![채널 안정성과 검사 범위](docs/dashboard/health-ko.svg)
+
+앞의 두 항목은 안정적인 경로 또는 여러 호스트가 있는 채널 비율입니다. 전체는 고유 URL 수, 각 노드는 배정된 후보 수가 기준입니다.
 
 ### 7일 및 30일 · 검사한 URL 대비 중복 제거 후 정상 스트림 비율 · 34.17%
 
 ![7일 및 30일 · 검사한 URL 대비 중복 제거 후 정상 스트림 비율](docs/dashboard/trends-ko.svg)
 
 점 하나는 게시 한 회차입니다. 전체 분류의 중복 제거 후 정상 스트림 수를 검사한 URL 수로 나눈 값입니다. 빈 구간은 기록이 없습니다. [JSON](docs/dashboard/history.json)
+
+<a name="history"></a>
+
+### 최근 게시 7회
+
+| 게시 (UTC+8) | 스트림 | 추가 / 제외 | 정상 비율 |
+|---|---:|---:|---:|
+| 12-20 21:37 | 29,370 | +6,980 / −2,664 | 34.17% (-6.30 pp) |
+| 12-20 18:19 | 25,054 | +3,242 / −3,741 | 40.47% (+0.86 pp) |
+| 12-20 10:43 | 25,553 | +3,401 / −3,889 | 39.61% (-2.90 pp) |
+| 12-20 06:04 | 26,041 | +5,923 / −5,677 | 42.50% (+2.31 pp) |
+| 12-19 04:46 | 25,795 | +8,744 / −5,579 | 40.19% (+2.95 pp) |
+| 12-17 04:12 | 22,630 | +4,374 / −4,597 | 37.24% (+0.18 pp) |
+| 12-16 12:22 | 22,853 | +2,716 / −3,221 | 37.06% (-0.73 pp) |
+
+임시 매개변수를 포함한 전체 URL을 비교합니다. pp는 퍼센트포인트입니다.
 
 <details>
 <summary>수집 통계 및 미러</summary>
@@ -115,9 +157,15 @@ Fastly · [M3U](https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@main
 
 </details>
 
+[↑ 맨 위로](#top)
+
 <a name="catalog"></a>
 
-## 🗂️ 채널 분류
+## ![채널 및 지역](docs/dashboard/part-3-ko.svg)
+
+![그룹 및 언어별 스트림 비율](docs/dashboard/distribution-ko.svg)
+
+왼쪽은 그룹별, 오른쪽은 언어별 스트림 수입니다. 채널마다 경로가 여러 개일 수 있습니다. 국제는 콘텐츠 분류입니다.
 
 | 재생목록 | 스트림 | CDN | GitHub Raw |
 |---|---:|---|---|
@@ -161,11 +209,24 @@ Fastly · [M3U](https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@main
 | 성인 전용 (18+) | 4,996 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/adult.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/adult.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/adult.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/adult.txt) |
 
 </details>
+
+[↑ 맨 위로](#top)
 <!-- STATS_END -->
 
 <a name="players"></a>
 
-## 📺 플레이어 사용법
+## ![플레이어 및 편성표](docs/dashboard/part-4-ko.svg)
+
+### 플레이어 선택
+
+**Windows / macOS**　[VLC](https://www.videolan.org/vlc/)에서 네트워크 스트림으로 M3U 주소를 여세요. 첫 항목이 재생되면 재생목록에서 채널을 전환하세요.
+
+**Android TV**　[Kodi](https://kodi.tv/download/android/)에서 [IPTV Simple Client](https://kodi.wiki/view/Add-on:IPTV_Simple_Client)를 활성화하고 M3U 주소와 아래 XMLTV 주소를 등록하세요.
+
+**iPhone / iPad**　[VLC](https://apps.apple.com/app/id650377962)에서 네트워크 주소를 시험하세요. 편성표는 M3U와 XMLTV를 모두 지원하는 앱을 이용하세요.
+
+<details>
+<summary>구독 추가 및 자동 갱신</summary>
 
 위 표에서 링크를 복사하세요. 자동으로 갱신하려면 네트워크 재생목록으로 등록하세요. 내려받은 파일에는 저장 시점의 내용만 있습니다.
 
@@ -175,7 +236,9 @@ Fastly · [M3U](https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@main
 
 **PC**　M3U 지원 플레이어의 네트워크 스트림에 URL을 입력하세요. 재생목록에서 채널을 바꿀 수 있으며 같은 이름은 보통 다른 경로입니다.
 
-## 🗓️ 전자 편성표 · EPG
+</details>
+
+### 🗓️ 전자 편성표 · EPG
 
 플레이어의 편성표 설정에 아래 XMLTV 주소를 붙여 넣으세요. 지원하는 플레이어는 M3U 헤더에서도 편성표를 불러옵니다.
 
@@ -185,7 +248,13 @@ https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz
 
 [GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/epg.xml.gz) · [Fastly](https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz) · [편성표 출처](epg_upstream.txt)
 
-## 🛰️ 업데이트 일정
+[↑ 맨 위로](#top)
+
+## ![동기화 및 게시](docs/dashboard/part-5-ko.svg)
+
+![UTC+8](docs/dashboard/timeline-ko.svg)
+
+위 그림은 직전 회차의 실제 시각, 아래 표는 예정 시각입니다. 기록이 없으면 대시로 표시합니다.
 
 하루 네 번, 게시 한 시간 전부터 준비합니다. 아래는 베이징 시간(UTC+8)입니다. 대기열이나 네트워크, 캐시 상태에 따라 반영이 늦어질 수 있습니다.
 
@@ -224,7 +293,9 @@ flowchart TD
 
 <a name="setup"></a>
 
-## 🛠️ 설치 및 문제 해결
+[↑ 맨 위로](#top)
+
+## ![설치 및 지원](docs/dashboard/part-6-ko.svg)
 
 [Windows 및 Linux 노드(중국어)](docs/regional-node.md)　·　[Docker 포털(중국어)](docs/docker.md)
 
@@ -244,13 +315,23 @@ docker compose up -d --build
 <details>
 <summary>검은 화면, 끊김 또는 갱신 지연이 발생하면?</summary>
 
-1. 화면이 나오지 않으면 같은 채널의 다른 주소를 시도하세요. IPv6를 지원하지 않으면 IPv4를 선택하세요.
-2. 끊김이 잦으면 낮은 비트레이트를 선택하세요. 지역과 네트워크에 따라 재생 상태가 다를 수 있습니다.
-3. 노드의 검사 시각을 확인하고 플레이어 캐시를 갱신하거나 GitHub Raw로 전환하세요.
+**검은 화면 또는 403**　새로 고침 후 같은 채널의 다른 호스트를 시도하고 오류가 난 그룹과 시각을 기록하세요.
+
+**버퍼링**　일반 화질로 전환한 후 여러 경로가 계속 끊기면 유선 연결에서 확인하세요.
+
+**편성표 누락**　XMLTV 주소와 시간대를 확인하세요. 일부 채널만 누락되면 tvg-id와 편성표의 채널 ID를 비교하세요.
+
+**IPv6 연결 실패**　기기, 라우터, 통신사가 모두 IPv6를 지원할 때까지 IPv4 목록을 사용하세요.
+
+**지역 제한**　현재 지역에 맞는 목록을 선택하세요. 두 지역에서 성공해도 모든 회선에서 보장되지는 않습니다. 현지에서 허가된 소스를 이용하세요.
+
+**갱신 지연**　게시 시각과 검사 시각을 확인하세요. URL 등록 여부와 앱 캐시를 확인하고 같은 행의 GitHub Raw를 사용하세요.
 
 </details>
 
 ## 🤝 기여하기
+
+[★ Star](https://github.com/QingYan1012/streamtv-sources)　·　[⑂ Fork](https://github.com/QingYan1012/streamtv-sources/fork)　·　[문제 신고](https://github.com/QingYan1012/streamtv-sources/issues/new)　·　[Pull requests](https://github.com/QingYan1012/streamtv-sources/pulls)
 
 재생 오류나 잘못 연결된 채널은 [Issues](https://github.com/QingYan1012/streamtv-sources/issues)에 채널명, 목록, 지역, 통신사, 확인 시각과 함께 알려 주세요. 인증 정보가 담긴 URL은 공개하지 마세요. 변경 사항을 제출하기 전에 아래 테스트를 실행하세요.
 
@@ -265,3 +346,5 @@ python -m unittest discover -s tests -v
 > - 모든 자료와 채널 링크는 인터넷 공개 리소스에서 수집되었으며 학습 및 테스트 연구 목적으로만 사용해야 합니다(상업적 이용 금지).
 > - 스트리밍 미디어 파일은 저장하지 않습니다. 저작권 침해 삭제 문의는 **chuxinbengui@gmail.com** 으로 연락해 주세요.
 > - **[MIT License](LICENSE)** 로 오픈소스 공개됩니다.
+
+[↑ 맨 위로](#top)

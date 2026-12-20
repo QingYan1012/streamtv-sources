@@ -1,3 +1,5 @@
+<a name="top"></a>
+
 [![StreamTV](docs/dashboard/banner.svg)](https://qingyan1012.github.io/streamtv-sources/)
 
 <p align="center"><strong>全球直播源与电子节目单 · 双节点检测 · 每日四次更新</strong></p>
@@ -6,20 +8,22 @@
 
 [![Actions](https://github.com/QingYan1012/streamtv-sources/actions/workflows/sync-sources.yml/badge.svg?branch=main)](https://github.com/QingYan1012/streamtv-sources/actions/workflows/sync-sources.yml) ![M3U and TXT](https://img.shields.io/badge/M3U%20%2B%20TXT-XMLTV-13795b) [![MIT](https://img.shields.io/badge/License-MIT-3659a6)](LICENSE) [![Stars](https://img.shields.io/github/stars/QingYan1012/streamtv-sources?style=flat&color=f1b84b)](https://github.com/QingYan1012/streamtv-sources/stargazers) [![Forks](https://img.shields.io/github/forks/QingYan1012/streamtv-sources?style=flat&color=9b82fc)](https://github.com/QingYan1012/streamtv-sources/forks) [![Last commit](https://img.shields.io/github/last-commit/QingYan1012/streamtv-sources?label=Git&color=139885)](https://github.com/QingYan1012/streamtv-sources/commits/main/)
 
-[在线监控与扫码](https://qingyan1012.github.io/streamtv-sources/)　·　[快速订阅](#subscribe)　·　[检测结果](#health)　·　[频道分类](#catalog)　·　[使用教程](#players)　·　[部署指南](#setup)　·　[更新记录](https://github.com/QingYan1012/streamtv-sources/actions/workflows/sync-sources.yml)
+[在线监控与扫码](https://qingyan1012.github.io/streamtv-sources/)　·　[快速订阅](#subscribe)　·　[检测结果](#health)　·　[七轮日志](#history)　·　[频道分类](#catalog)　·　[使用教程](#players)　·　[部署指南](#setup)　·　[更新记录](https://github.com/QingYan1012/streamtv-sources/actions/workflows/sync-sources.yml)
 
 <!-- STATS_START -->
-![线路、频道、高码率线路与活跃上游](docs/dashboard/overview-zh.svg)
+<picture><source media="(max-width: 600px)" srcset="docs/dashboard/compact-zh.svg"><img src="docs/dashboard/overview-zh.svg" alt="线路、频道、高码率线路与活跃上游"></picture>
 
 **更新于**　2026-12-20 21:37 (UTC+8)　·　**16,494** 个频道　·　**29,370** 条线路
 
 <a name="subscribe"></a>
 
-## 📡 快速订阅
+## ![订阅与扫码](docs/dashboard/part-1-zh.svg)
+
+**快速订阅 · M3U**　[客厅电视](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_lite.m3u)　/　[手机与平板](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/domestic.m3u)　/　[海外网络](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas.m3u)　/　[跨区使用](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/global.m3u)　/　[高清大屏](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/domestic_hq.m3u)
 
 复制 M3U 链接到播放器的「网络订阅」。电视盒子也可选 TXT。CDN 更新较慢时试用 GitHub Raw。
 
-**家庭电视**优先选电视盒子精选。**跨区使用**可选双区通用，它只保留同一轮两端都通过的地址。高清列表适合带宽充足的网络。
+手机按当前网络选国内或海外。出行时可先试双区通用，它只收录同轮两端都通过的地址。带宽充足时再选对应的高清包。
 
 | 订阅 | 线路 | CDN | GitHub Raw |
 |---|---:|---|---|
@@ -30,6 +34,18 @@
 | 全部频道 | 29,370 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/live.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/live.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/live.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/live.txt) |
 | 国内高清 | 1,034 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/domestic_hq.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/domestic_hq.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/domestic_hq.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/domestic_hq.txt) |
 | 海外高清 | 16,623 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas_hq.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas_hq.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_hq.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_hq.txt) |
+
+<details>
+<summary>扫码导入 M3U · 点图放大</summary>
+
+<table>
+<tr><td align="center"><a href="docs/qr/domestic.png"><img src="docs/qr/domestic.png" width="144" alt="domestic M3U"></a><br>国内网络优选</td><td align="center"><a href="docs/qr/overseas.png"><img src="docs/qr/overseas.png" width="144" alt="overseas M3U"></a><br>海外网络优选</td></tr>
+<tr><td align="center"><a href="docs/qr/global.png"><img src="docs/qr/global.png" width="144" alt="global M3U"></a><br>双区通用</td><td align="center"><a href="docs/qr/cn_lite.png"><img src="docs/qr/cn_lite.png" width="144" alt="cn_lite M3U"></a><br>电视盒子精选</td></tr>
+<tr><td align="center"><a href="docs/qr/live.png"><img src="docs/qr/live.png" width="144" alt="live M3U"></a><br>全部频道</td><td align="center"><a href="docs/qr/domestic_hq.png"><img src="docs/qr/domestic_hq.png" width="144" alt="domestic_hq M3U"></a><br>国内高清</td></tr>
+<tr><td align="center"><a href="docs/qr/overseas_hq.png"><img src="docs/qr/overseas_hq.png" width="144" alt="overseas_hq M3U"></a><br>海外高清</td></tr>
+</table>
+
+</details>
 
 <details>
 <summary>完整地址与备用镜像</summary>
@@ -85,24 +101,50 @@ https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overse
 
 </details>
 
+[↑ 返回顶部](#top)
+
 <a name="health"></a>
 
-## 📶 双节点检测
+## ![节点与健康度](docs/dashboard/part-2-zh.svg)
 
 ![两地探测通过率](docs/dashboard/nodes-zh.svg)
 
-| 节点 | 状态 | 通过 / 实测 | 探测通过率 | 解码抽测 | 检测时间 (UTC+8) |
-|---|---|---:|---:|---:|---|
-| 国内 | 🟢 本轮已更新 | 3,296 / 99,461 | 3.31% | 0 / 6 | 2026-12-20 21:19 |
-| 海外 | 🟢 本轮已更新 | 33,688 / 99,461 | 33.87% | — | 2026-12-20 21:10 |
+| 指标 | 国内 | 海外 |
+|---|---:|---:|
+| 状态 | 🟢 本轮已更新 | 🟢 本轮已更新 |
+| 检测时间 (UTC+8) | 2026-12-20 21:19 | 2026-12-20 21:10 |
+| 通过 / 实测 | 3,296 / 99,461 | 33,688 / 99,461 |
+| 探测通过率 | 3.31% | 33.87% |
+| 检测覆盖 | 100.00% | 100.00% |
+| 解码抽测 | 0 / 6 | — |
 
 节点会检查线路能否返回媒体数据，再用 FFmpeg 抽测部分线路能否解出三帧。横线表示暂无数据，黄色表示沿用上轮结果。
+
+![稳定频道、多主机备选与全量检测覆盖率](docs/dashboard/health-zh.svg)
+
+前两项按主表频道计算，分别统计有稳定线路和有不同主机备选的频道。全量覆盖率按实测地址占全部去重地址的比例计算。节点覆盖率只比较分给该节点的候选地址。
 
 ### 近 7 天与 30 天 · 去重后健康线路占比 · 34.17%
 
 ![近 7 天与 30 天 · 去重后健康线路占比](docs/dashboard/trends-zh.svg)
 
 一个点代表一次发布。全量测活通过且去重的线路数除以实测地址数，包含独立分区。空白处没有记录。 [JSON](docs/dashboard/history.json)
+
+<a name="history"></a>
+
+### 最近七次正式发布
+
+| 发布 (UTC+8) | 主表线路 | 新增 / 移除 | 健康占比 |
+|---|---:|---:|---:|
+| 12-20 21:37 | 29,370 | +6,980 / −2,664 | 34.17% (-6.30 pp) |
+| 12-20 18:19 | 25,054 | +3,242 / −3,741 | 40.47% (+0.86 pp) |
+| 12-20 10:43 | 25,553 | +3,401 / −3,889 | 39.61% (-2.90 pp) |
+| 12-20 06:04 | 26,041 | +5,923 / −5,677 | 42.50% (+2.31 pp) |
+| 12-19 04:46 | 25,795 | +8,744 / −5,579 | 40.19% (+2.95 pp) |
+| 12-17 04:12 | 22,630 | +4,374 / −4,597 | 37.24% (+0.18 pp) |
+| 12-16 12:22 | 22,853 | +2,716 / −3,221 | 37.06% (-0.73 pp) |
+
+按主表播放地址比较，临时参数变化也会计入。pp 表示百分点。
 
 <details>
 <summary>采集统计与备用线路</summary>
@@ -115,9 +157,15 @@ Fastly · [M3U](https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@main
 
 </details>
 
+[↑ 返回顶部](#top)
+
 <a name="catalog"></a>
 
-## 🗂️ 频道分类
+## ![频道与地区](docs/dashboard/part-3-zh.svg)
+
+![主表线路分组与语言占比](docs/dashboard/distribution-zh.svg)
+
+左图按主表分组字段计数，右图按语言列表统计。同一频道可有多条线路，国际分组不代表检测节点所在地。
 
 | 订阅 | 线路 | CDN | GitHub Raw |
 |---|---:|---|---|
@@ -161,11 +209,24 @@ Fastly · [M3U](https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@main
 | 成人频道（18+） | 4,996 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/adult.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/adult.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/adult.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/adult.txt) |
 
 </details>
+
+[↑ 返回顶部](#top)
 <!-- STATS_END -->
 
 <a name="players"></a>
 
-## 📺 播放器使用指南
+## ![播放器与节目单](docs/dashboard/part-4-zh.svg)
+
+### 选播放器
+
+**Windows / macOS**　用 [VLC](https://www.videolan.org/vlc/) 试播。打开网络串流，粘贴 M3U 地址。若只播放第一条，打开播放列表面板切换频道。
+
+**Android TV**　安装 [Kodi](https://kodi.tv/download/android/)，启用 [IPTV Simple Client](https://kodi.wiki/view/Add-on:IPTV_Simple_Client)。用 M3U 网络地址配置频道，再把下方 XMLTV 地址填入节目单设置。
+
+**iPhone / iPad**　用 [VLC](https://apps.apple.com/app/id650377962) 打开网络地址试播。日常看节目单时，选择支持 M3U 与 XMLTV 的客户端。
+
+<details>
+<summary>导入订阅与自动刷新</summary>
 
 先在上方表格复制链接。想保留自动更新，请在播放器中添加网络订阅。下载到本地的文件只包含下载时的内容。
 
@@ -175,7 +236,9 @@ Fastly · [M3U](https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@main
 
 **电脑**　在支持 M3U 的播放器中打开网络串流，粘贴订阅地址。打开播放列表面板切换频道，同名频道通常代表不同线路。
 
-## 🗓️ 电子节目单 · EPG
+</details>
+
+### 🗓️ 电子节目单 · EPG
 
 在播放器的节目单设置中粘贴下方 XMLTV 地址。使用 M3U 时，支持自动读取的播放器会从文件头加载节目单。
 
@@ -185,7 +248,13 @@ https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz
 
 [GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/epg.xml.gz) · [Fastly](https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz) · [节目单来源](epg_upstream.txt)
 
-## 🛰️ 更新与检测
+[↑ 返回顶部](#top)
+
+## ![同步与发布](docs/dashboard/part-5-zh.svg)
+
+![UTC+8](docs/dashboard/timeline-zh.svg)
+
+上图记录最近一轮的实际时间。下表为计划时间，缺失的记录显示为横线。
 
 每天四轮，以下均为北京时间（UTC+8）。采集提前一小时启动。排队、网络异常或缓存可能推迟可见时间。
 
@@ -224,7 +293,9 @@ flowchart TD
 
 <a name="setup"></a>
 
-## 🛠️ 部署与常见问题
+[↑ 返回顶部](#top)
+
+## ![部署与支持](docs/dashboard/part-6-zh.svg)
 
 [Windows 国内节点与 Linux 云服务器](docs/regional-node.md)　·　[Docker 自托管门户](docs/docker.md)
 
@@ -244,13 +315,23 @@ docker compose up -d --build
 <details>
 <summary>黑屏、卡顿或订阅没有更新？</summary>
 
-1. 黑屏时换同一频道的备用线路。网络不支持 IPv6 时，优先试用中文 IPv4 订阅。
-2. 卡顿时切换到普通画质或电视盒子精选。探测通过不保证在所有地区都能持续播放。
-3. 列表未更新时，先检查节点时间，再刷新播放器缓存或换用 GitHub Raw。
+**黑屏或 403**　刷新订阅后试同频道的另一台主机。仅一条失败时请记录该线路所在分组和失败时间。
+
+**持续缓冲**　先从高清包切换到普通列表。若同频道多条线路都卡顿，换用有线网络再测试。
+
+**节目单为空**　检查 XMLTV 地址和播放器时区。若只缺部分频道，核对 M3U 的 tvg-id 是否能匹配节目单。
+
+**IPv6 不通**　优先使用中文 IPv4 列表。确认设备、路由器及运营商均已提供 IPv6 后，再试 IPv6 专区。
+
+**地区限制**　按实际网络选择国内或海外包。双区均通过也无法保证所有运营商可播，请使用所在地区获授权的来源。
+
+**订阅过期或未更新**　核对发布时间及节点时间。确认添加的是网络订阅，清理播放器缓存，再试同一行 GitHub Raw 地址。
 
 </details>
 
 ## 🤝 参与维护
+
+[★ Star](https://github.com/QingYan1012/streamtv-sources)　·　[⑂ Fork](https://github.com/QingYan1012/streamtv-sources/fork)　·　[反馈问题](https://github.com/QingYan1012/streamtv-sources/issues/new)　·　[Pull requests](https://github.com/QingYan1012/streamtv-sources/pulls)
 
 遇到失效或错台，请在 [Issues](https://github.com/QingYan1012/streamtv-sources/issues) 提供频道名、订阅分类、所在地区、运营商及测试时间。请勿公开含访问凭据的链接。提交规则或脚本改动前，请运行下方测试。
 
@@ -265,3 +346,5 @@ python -m unittest discover -s tests -v
 > - 本仓库所有资料、订阅地址及频道内容均收集整理自互联网公开资源，仅供个人学习交流与测试研究使用，严禁用于任何商业用途。
 > - 本项目不存储、不托管任何音视频流媒体文件；如有内容涉及侵权，请联系 **chuxinbengui@gmail.com**，核实后将第一时间删除。
 > - 本仓库全部脚本与配置基于 **[MIT License](LICENSE)** 开源。
+
+[↑ 返回顶部](#top)

@@ -17,10 +17,12 @@ on:
   schedule:
     # Prepare one hour early. The release-time trigger also recovers missed builds.
     - cron: '37 0,6,12,18 * * *'
+    # Check the same slot again after eight minutes if the first trigger was delayed.
+    - cron: '45 0,6,12,18 * * *'
     - cron: '37 1,7,13,19 * * *'
     # Staggered +2.5h self-healing watchdog: exits in 2s when primary succeeded, runs full sync if primary was dropped/failed
     - cron: '07 4,10,16,22 * * *'
-    # 30-minute off-peak self-healing heartbeats (:23 & :53): immune to multi-slot GitHub cron drops, exits in ~3s when the current slot is complete
+    # Half-hour fallback checks exit when the current slot is complete.
     - cron: '23 * * * *'
     - cron: '53 * * * *'
   workflow_dispatch:
@@ -90,6 +92,14 @@ jobs:
         if: steps.gate.outputs.slot != ''
         run: python -m unittest discover -s tests -v
 
+      - name: Ensure FFmpeg is available for overseas samples
+        if: steps.gate.outputs.slot != ''
+        run: |
+          if ! command -v ffmpeg >/dev/null; then
+            timeout 90s sudo bash -ec 'apt-get -qq update && apt-get -qq install -y --no-install-recommends ffmpeg' ||
+              echo "::warning::FFmpeg installation failed or timed out. Continuing with media checks."
+          fi
+
       - name: Global discover (GitHub/GitLab/Codeberg/Gist/Web/Index), 2-hop probe & package
         if: steps.gate.outputs.slot != ''
         env:
@@ -151,13 +161,13 @@ jobs:
       - name: Stage the verified bundle and wait for the release slot
         run: |
           cp status.json "$RUNNER_TEMP/previous.json"
+          cp live.m3u "$RUNNER_TEMP/previous.m3u"
           git rm -rq -- playlists
           tar -xf "$RUNNER_TEMP/release.tar"
           python scripts/release_slot.py wait "$SLOT"
       - name: Publish only if the branch still matches the prepared revision
         run: |
           python scripts/release_slot.py stamp "$SLOT" "$RUNNER_TEMP/previous.json"
-          python scripts/dashboard.py
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add upstream.txt epg_upstream.txt epg.xml.gz index_pages.txt live.m3u live.txt adult.m3u adult.txt status.json playlists docs/dashboard README*.md

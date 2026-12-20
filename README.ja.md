@@ -1,3 +1,5 @@
+<a name="top"></a>
+
 [![StreamTV](docs/dashboard/banner.svg)](https://qingyan1012.github.io/streamtv-sources/)
 
 <p align="center"><strong>世界のライブ放送と番組表 · 2 拠点で検査 · 毎日 4 回更新</strong></p>
@@ -6,20 +8,22 @@
 
 [![Actions](https://github.com/QingYan1012/streamtv-sources/actions/workflows/sync-sources.yml/badge.svg?branch=main)](https://github.com/QingYan1012/streamtv-sources/actions/workflows/sync-sources.yml) ![M3U and TXT](https://img.shields.io/badge/M3U%20%2B%20TXT-XMLTV-13795b) [![MIT](https://img.shields.io/badge/License-MIT-3659a6)](LICENSE) [![Stars](https://img.shields.io/github/stars/QingYan1012/streamtv-sources?style=flat&color=f1b84b)](https://github.com/QingYan1012/streamtv-sources/stargazers) [![Forks](https://img.shields.io/github/forks/QingYan1012/streamtv-sources?style=flat&color=9b82fc)](https://github.com/QingYan1012/streamtv-sources/forks) [![Last commit](https://img.shields.io/github/last-commit/QingYan1012/streamtv-sources?label=Git&color=139885)](https://github.com/QingYan1012/streamtv-sources/commits/main/)
 
-[モニター・QR コード](https://qingyan1012.github.io/streamtv-sources/)　·　[視聴する](#subscribe)　·　[検査結果](#health)　·　[分類](#catalog)　·　[視聴ガイド](#players)　·　[導入](#setup)　·　[更新履歴](https://github.com/QingYan1012/streamtv-sources/actions/workflows/sync-sources.yml)
+[モニター・QR コード](https://qingyan1012.github.io/streamtv-sources/)　·　[視聴する](#subscribe)　·　[検査結果](#health)　·　[公開履歴](#history)　·　[分類](#catalog)　·　[視聴ガイド](#players)　·　[導入](#setup)　·　[更新履歴](https://github.com/QingYan1012/streamtv-sources/actions/workflows/sync-sources.yml)
 
 <!-- STATS_START -->
-![配信数・チャンネル・高ビットレート・取得元](docs/dashboard/overview-ja.svg)
+<picture><source media="(max-width: 600px)" srcset="docs/dashboard/compact-ja.svg"><img src="docs/dashboard/overview-ja.svg" alt="配信数・チャンネル・高ビットレート・取得元"></picture>
 
 **更新**　2026-12-20 21:37 (UTC+8)　·　**16,494** チャンネル　·　**29,370** 配信
 
 <a name="subscribe"></a>
 
-## 📡 すぐに視聴
+## ![視聴と QR コード](docs/dashboard/part-1-ja.svg)
+
+**すぐに視聴 · M3U**　[テレビ](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_lite.m3u)　/　[スマホ](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/domestic.m3u)　/　[海外](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas.m3u)　/　[旅行](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/global.m3u)　/　[高画質](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/domestic_hq.m3u)
 
 M3U のリンクをプレーヤーに登録します。対応機器では TXT も使えます。CDN の反映が遅い場合は GitHub Raw をお試しください。
 
-テレビでは厳選リスト、地域をまたいで使う場合は同じ回に両方で確認できた両地域対応を選びます。HD には十分な帯域が必要です。
+スマホでは接続地域に合わせて選びます。旅行中は両地域で同時期に確認したリスト、回線に余裕があれば HD を選びます。
 
 | プレイリスト | 配信数 | CDN | GitHub Raw |
 |---|---:|---|---|
@@ -30,6 +34,18 @@ M3U のリンクをプレーヤーに登録します。対応機器では TXT �
 | 全チャンネル | 29,370 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/live.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/live.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/live.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/live.txt) |
 | 中国本土向け HD | 1,034 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/domestic_hq.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/domestic_hq.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/domestic_hq.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/domestic_hq.txt) |
 | 海外向け HD | 16,623 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas_hq.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas_hq.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_hq.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_hq.txt) |
+
+<details>
+<summary>M3U 読み取り・クリックで拡大</summary>
+
+<table>
+<tr><td align="center"><a href="docs/qr/domestic.png"><img src="docs/qr/domestic.png" width="144" alt="domestic M3U"></a><br>中国本土向け</td><td align="center"><a href="docs/qr/overseas.png"><img src="docs/qr/overseas.png" width="144" alt="overseas M3U"></a><br>中国本土以外向け</td></tr>
+<tr><td align="center"><a href="docs/qr/global.png"><img src="docs/qr/global.png" width="144" alt="global M3U"></a><br>両地域対応</td><td align="center"><a href="docs/qr/cn_lite.png"><img src="docs/qr/cn_lite.png" width="144" alt="cn_lite M3U"></a><br>テレビ向け厳選</td></tr>
+<tr><td align="center"><a href="docs/qr/live.png"><img src="docs/qr/live.png" width="144" alt="live M3U"></a><br>全チャンネル</td><td align="center"><a href="docs/qr/domestic_hq.png"><img src="docs/qr/domestic_hq.png" width="144" alt="domestic_hq M3U"></a><br>中国本土向け HD</td></tr>
+<tr><td align="center"><a href="docs/qr/overseas_hq.png"><img src="docs/qr/overseas_hq.png" width="144" alt="overseas_hq M3U"></a><br>海外向け HD</td></tr>
+</table>
+
+</details>
 
 <details>
 <summary>URL とミラー</summary>
@@ -85,24 +101,50 @@ https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overse
 
 </details>
 
+[↑ ページ上部へ](#top)
+
 <a name="health"></a>
 
-## 📶 地域別の検査
+## ![測定拠点と稼働状況](docs/dashboard/part-2-ja.svg)
 
 ![地域別通過率](docs/dashboard/nodes-ja.svg)
 
-| 測定拠点 | 状態 | 通過 / 検査 | 通過率 | デコード成功 / 標本 | 検査日時 (UTC+8) |
-|---|---|---:|---:|---:|---|
-| 中国本土 | 🟢 更新済み | 3,296 / 99,461 | 3.31% | 0 / 6 | 2026-12-20 21:19 |
-| 海外 | 🟢 更新済み | 33,688 / 99,461 | 33.87% | — | 2026-12-20 21:10 |
+| 項目 | 中国本土 | 海外 |
+|---|---:|---:|
+| 状態 | 🟢 更新済み | 🟢 更新済み |
+| 検査 (UTC+8) | 2026-12-20 21:19 | 2026-12-20 21:10 |
+| 通過 / 検査 | 3,296 / 99,461 | 33,688 / 99,461 |
+| 通過率 | 3.31% | 33.87% |
+| 検査率 | 100.00% | 100.00% |
+| デコード成功 / 標本 | 0 / 6 | — |
 
 配信データの検査とは別に、FFmpeg で 3 フレームを復号できるか抜き取り検査します。横線はデータなし、黄色は前回分です。
+
+![安定性と検査率](docs/dashboard/health-ja.svg)
+
+最初の 2 項目は安定した配信先または複数ホストを持つ局の割合です。全体は重複除外後の URL、拠点別は各候補数が分母です。
 
 ### 7 日・30 日間の検査済み URL に対する重複除外後の正常配信の割合 · 34.17%
 
 ![7 日・30 日間の検査済み URL に対する重複除外後の正常配信の割合](docs/dashboard/trends-ja.svg)
 
 各点は公開 1 回分です。全区分の正常配信数を重複除外後に検査した URL 数で割ります。空白は記録なしです。 [JSON](docs/dashboard/history.json)
+
+<a name="history"></a>
+
+### 直近 7 回の公開
+
+| 公開 (UTC+8) | 配信 | 追加 / 削除 | 正常率 |
+|---|---:|---:|---:|
+| 12-20 21:37 | 29,370 | +6,980 / −2,664 | 34.17% (-6.30 pp) |
+| 12-20 18:19 | 25,054 | +3,242 / −3,741 | 40.47% (+0.86 pp) |
+| 12-20 10:43 | 25,553 | +3,401 / −3,889 | 39.61% (-2.90 pp) |
+| 12-20 06:04 | 26,041 | +5,923 / −5,677 | 42.50% (+2.31 pp) |
+| 12-19 04:46 | 25,795 | +8,744 / −5,579 | 40.19% (+2.95 pp) |
+| 12-17 04:12 | 22,630 | +4,374 / −4,597 | 37.24% (+0.18 pp) |
+| 12-16 12:22 | 22,853 | +2,716 / −3,221 | 37.06% (-0.73 pp) |
+
+一時パラメータを含む URL で比較します。pp はパーセントポイントです。
 
 <details>
 <summary>収集統計とミラー</summary>
@@ -115,9 +157,15 @@ Fastly · [M3U](https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@main
 
 </details>
 
+[↑ ページ上部へ](#top)
+
 <a name="catalog"></a>
 
-## 🗂️ チャンネル一覧
+## ![チャンネルと地域](docs/dashboard/part-3-ja.svg)
+
+![配信と使用言語の内訳](docs/dashboard/distribution-ja.svg)
+
+左は配信グループ別、右は言語別の内訳です。同じ局に複数の配信があります。国際は番組分類です。
 
 | プレイリスト | 配信数 | CDN | GitHub Raw |
 |---|---:|---|---|
@@ -161,11 +209,24 @@ Fastly · [M3U](https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@main
 | 成人向け（18+） | 4,996 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/adult.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/adult.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/adult.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/adult.txt) |
 
 </details>
+
+[↑ ページ上部へ](#top)
 <!-- STATS_END -->
 
 <a name="players"></a>
 
-## 📺 プレーヤー設定
+## ![プレーヤーと番組表](docs/dashboard/part-4-ja.svg)
+
+### プレーヤーの選び方
+
+**Windows / macOS**　[VLC](https://www.videolan.org/vlc/) のネットワーク再生で M3U URL を開きます。先頭の項目が再生されたら、一覧からチャンネルを切り替えます。
+
+**Android TV**　[Kodi](https://kodi.tv/download/android/) の [IPTV Simple Client](https://kodi.wiki/view/Add-on:IPTV_Simple_Client) を有効にし、M3U URL と下記の XMLTV URL を設定します。
+
+**iPhone / iPad**　[VLC](https://apps.apple.com/app/id650377962) で URL を再生します。番組表には M3U と XMLTV の両方に対応するアプリを選びます。
+
+<details>
+<summary>登録と自動更新</summary>
 
 上の表からリンクをコピーし、自動更新にはネットワークの再生リストとして登録します。ダウンロードしたファイルは保存時点の内容です。
 
@@ -175,7 +236,9 @@ Fastly · [M3U](https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@main
 
 **パソコン**　M3U 対応プレーヤーのネットワーク再生で URL を入力します。一覧からチャンネルを切り替えます。同名の項目は別の配信先です。
 
-## 🗓️ 電子番組表 · EPG
+</details>
+
+### 🗓️ 電子番組表 · EPG
 
 プレーヤーの番組表設定に次の XMLTV URL を貼り付けます。対応プレーヤーでは M3U のヘッダーからも読み込めます。
 
@@ -185,7 +248,13 @@ https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz
 
 [GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/epg.xml.gz) · [Fastly](https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz) · [番組表の取得元](epg_upstream.txt)
 
-## 🛰️ 更新スケジュール
+[↑ ページ上部へ](#top)
+
+## ![更新と公開](docs/dashboard/part-5-ja.svg)
+
+![UTC+8](docs/dashboard/timeline-ja.svg)
+
+上図は直近の実績、下表は予定です。記録がない時刻は横線で表示します。
 
 毎日 4 回、公開の 1 時間前から準備します。時刻は北京時間（UTC+8）です。混雑や通信障害、キャッシュにより反映が遅れることがあります。
 
@@ -224,7 +293,9 @@ flowchart TD
 
 <a name="setup"></a>
 
-## 🛠️ 導入とよくある質問
+[↑ ページ上部へ](#top)
+
+## ![導入とサポート](docs/dashboard/part-6-ja.svg)
 
 [Windows・Linux の検査拠点（中国語）](docs/regional-node.md)　·　[Docker での配信（中国語）](docs/docker.md)
 
@@ -244,13 +315,23 @@ docker compose up -d --build
 <details>
 <summary>映像が出ない、途切れる、更新されない場合</summary>
 
-1. 映像が出ない場合、同じチャンネルの別の配信先を試します。IPv6 非対応の回線では IPv4 を選びます。
-2. 途切れる場合は低ビットレートの配信先を選びます。視聴環境や地域によって再生状況が変わります。
-3. 検査時刻を確認し、キャッシュを更新するか GitHub Raw に切り替えます。
+**画面が映らない・403**　更新後に同じ局の別ホストを試し、不具合がある分類と時刻を記録します。
+
+**途切れ**　通常画質のリストに切り替え、複数の配信先で途切れる場合は有線回線でも試します。
+
+**番組表が空**　XMLTV URL とタイムゾーンを確認し、一部の局だけ欠ける場合は tvg-id と番組表の ID を照合します。
+
+**IPv6 非対応**　端末・ルーター・通信事業者の IPv6 対応を確認するまでは IPv4 を使用します。
+
+**地域制限**　地域に合うリストを選びます。両拠点で成功しても全回線での再生を保証できません。利用地域で許諾された配信をお使いください。
+
+**更新されない**　公開時刻と検査時刻を確認し、URL 登録を確認してからキャッシュを消去し、同じ行の GitHub Raw を試します。
 
 </details>
 
 ## 🤝 メンテナンスへの参加
+
+[★ Star](https://github.com/QingYan1012/streamtv-sources)　·　[⑂ Fork](https://github.com/QingYan1012/streamtv-sources/fork)　·　[問題を報告](https://github.com/QingYan1012/streamtv-sources/issues/new)　·　[Pull requests](https://github.com/QingYan1012/streamtv-sources/pulls)
 
 配信停止や誤ったチャンネルは[Issues](https://github.com/QingYan1012/streamtv-sources/issues)に局名、リスト、地域、回線事業者、確認日時を添えて報告してください。認証情報を含む URL は公開しないでください。変更前に以下のテストを実行します。
 
@@ -265,3 +346,5 @@ python -m unittest discover -s tests -v
 > - 本リポジトリの情報はすべてインターネット上の公開リソースから収集したものであり、学習・研究・テスト目的に限ります（商用利用禁止）。
 > - ストリームデータは一切保存していません。著作権に関する削除要請は **chuxinbengui@gmail.com** までご連絡ください。
 > - **[MIT License](LICENSE)** の下で公開されています。
+
+[↑ ページ上部へ](#top)

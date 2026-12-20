@@ -41,9 +41,25 @@ def relay(repo, path, upload=False, previous=None):
     if not re.fullmatch(r"[A-Za-z0-9_-]+/[A-Za-z0-9_.-]+", repo) or not os.getenv("REGION_TOKEN"):
         raise ValueError("Configure REGION_REPO and REGION_TOKEN")
     env = dict(os.environ, GH_TOKEN=os.environ["REGION_TOKEN"], GH_PROMPT_DISABLED="1", GH_HOST="github.com")
+    end = time.monotonic() + 65
+
     def gh(*args):
-        return subprocess.check_output(["gh", *args], env=env, timeout=45, stderr=subprocess.DEVNULL)
-    if gh("repo", "view", repo, "--json", "isPrivate", "--jq", ".isPrivate").strip() != b"true":
+        # Retry only the failed transfer or lookup, never the whole probe batch.
+        for pause in (0, 2, 5):
+            if pause:
+                time.sleep(pause)
+            remaining = end - time.monotonic()
+            if remaining <= 0:
+                raise TimeoutError("Relay budget exhausted")
+            try:
+                return subprocess.check_output(["gh", *args], env=env,
+                                               timeout=min(45, remaining), stderr=subprocess.DEVNULL)
+            except (subprocess.CalledProcessError, subprocess.TimeoutExpired):
+                if pause == 5:
+                    raise
+                print("Retrying GitHub relay operation", flush=True)
+
+    if gh("api", f"repos/{repo}", "--jq", ".private").strip() != b"true":
         raise ValueError("Private relay required")
     if upload:
         gh("release", "upload", "streamtv-node", str(path), "-R", repo, "--clobber")
@@ -145,6 +161,14 @@ def node_once(repo, workers, last, folder):
     if not re.fullmatch(r"[0-9]+-[0-9]+", job) or not 0 <= time.time()-request["time"] <= 1800:
         return asset
     stamp = hashlib.sha256(path.read_bytes()).hexdigest()
+    # A failed upload leaves the completed batch in this process's temporary folder.
+    response = folder / RESPONSE
+    if response.exists():
+        saved = load(response)
+        if saved.get("id") == job and saved.get("digest") == stamp:
+            relay(repo, response, True)
+            print("Domestic node", job, "recovered upload", len(saved["hits"]), flush=True)
+            return asset
     items = candidates(request)
     seconds = min(1500, request["time"] + 1740 - time.time())
     if seconds < 30:
@@ -229,7 +253,7 @@ def package(root, status, rows, hits, history, region):
         sync._STABILITY_MAP = prev
 
 
-def combine(root, previous, rows, foreign, domestic=None):
+def combine(root, previous, rows, foreign, domestic=None, *, stages=None):
     path = root / "status.json"
     status = json.loads(path.read_text(encoding="utf8"))
     states = status["regions"] = {}
@@ -249,7 +273,7 @@ def combine(root, previous, rows, foreign, domestic=None):
         package(root, status, rows, hits, history, name)
         valid[name] = (hits, history)
         states[name] = {"state": "ready", "checked_at": timestamp(data["time"]),
-                        "checked": len(data["checked"]), "passed": len(hits),
+                        "candidates": len(rows), "checked": len(data["checked"]), "passed": len(hits),
                         "pass_pct": engine.percent(len(hits), len(data["checked"])),
                         "sample": data.get("sample", {})}
     if len(valid) == 2:
@@ -263,6 +287,8 @@ def combine(root, previous, rows, foreign, domestic=None):
     else:
         old = previous.get("regions", {}).get("global", {})
         states["global"] = {**old, "state": "stale" if old.get("checked_at") else "unavailable"}
+    if stages:
+        status["stages"] = {**stages, "package": timestamp(time.time())}
     path.write_text(json.dumps(status, ensure_ascii=False, indent=2)+"\n", encoding="utf8")
 
 
@@ -290,7 +316,8 @@ def prepare():
     root = Path.cwd()
     previous = json.loads((root/"status.json").read_text(encoding="utf8"))
     repo = os.getenv("REGION_REPO")
-    until = time.monotonic() + 37*60
+    started = timestamp(time.time())
+    until = time.monotonic() + 39*60
     with tempfile.TemporaryDirectory() as tmp:
         folder = Path(tmp)
         env = dict(os.environ, STREAMTV_STAGE=tmp)
@@ -312,7 +339,8 @@ def prepare():
         foreign = load(folder / "overseas.gz")
         foreign["sample"] = asyncio.run(decode_sample(rows, foreign["hits"]))
         domestic = receive(repo, folder, rows, until) if sent else None
-        combine(root, previous, rows, foreign, domestic)
+        stages = {"collection": started, "probe": timestamp(load(folder / REQUEST)["time"])}
+        combine(root, previous, rows, foreign, domestic, stages=stages)
 
 
 if __name__ == "__main__":

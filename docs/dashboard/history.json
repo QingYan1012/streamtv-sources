@@ -1,17 +1,418 @@
 [
   {
+    "time": "2026-11-29T13:33:46.091012+08:00",
+    "healthy": 536,
+    "scanned": 922,
+    "published_streams": 517,
+    "unique_channels": 444,
+    "commit": "5b63debac9cc8bbef0ed5d5d337bb5d864e66cd8"
+  },
+  {
+    "time": "2026-11-29T14:01:09.889766+08:00",
+    "healthy": 3539,
+    "scanned": 4855,
+    "published_streams": 3335,
+    "unique_channels": 3059,
+    "commit": "a35e37832d1448c8f92f04cc8015ffb19dd87b59"
+  },
+  {
+    "time": "2026-11-29T14:44:40.417784+08:00",
+    "healthy": 6683,
+    "scanned": 9118,
+    "published_streams": 6298,
+    "unique_channels": 5997,
+    "commit": "50d8d515eb488f8aade86372044359e94c97135c"
+  },
+  {
+    "time": "2026-11-30T02:50:54.845129+08:00",
+    "healthy": 9366,
+    "scanned": 12651,
+    "published_streams": 8649,
+    "unique_channels": 8188,
+    "commit": "90aa4878d8f6a014d2aa75e297af431a958e4b2c"
+  },
+  {
+    "time": "2026-11-30T10:14:52.549557+08:00",
+    "healthy": 30769,
+    "scanned": 50457,
+    "published_streams": 29391,
+    "unique_channels": 26831,
+    "commit": "ee441a517c37de9a2a2edd4c3acd043b9b3c92e0"
+  },
+  {
+    "time": "2026-11-30T11:18:53.607473+08:00",
+    "healthy": 30653,
+    "scanned": 50516,
+    "published_streams": 14069,
+    "unique_channels": 11513,
+    "commit": "0a2225b9686a2702476d070173c22073be0344c3"
+  },
+  {
+    "time": "2026-11-30T12:20:57.318408+08:00",
+    "healthy": 30702,
+    "scanned": 50489,
+    "published_streams": 14090,
+    "unique_channels": 11524,
+    "commit": "63f1c4c6b1d950a5da723bf8178afeedc667dc30"
+  },
+  {
+    "time": "2026-11-30T16:16:04.635487+08:00",
+    "healthy": 34154,
+    "scanned": 57595,
+    "published_streams": 14499,
+    "unique_channels": 11736,
+    "commit": "0dd152aaaa50cc9386de521552400e7ba9c2ee3f"
+  },
+  {
+    "time": "2026-11-30T20:15:53.419240+08:00",
+    "healthy": 35050,
+    "scanned": 64369,
+    "published_streams": 16740,
+    "unique_channels": 12477,
+    "commit": "ccf314d25a1e738cce96120948a92cfc7c2e9255"
+  },
+  {
+    "time": "2026-11-30T22:37:35.356599+08:00",
+    "healthy": 45404,
+    "scanned": 89268,
+    "published_streams": 24468,
+    "unique_channels": 18011,
+    "commit": "8d2174e75cf39357b1d28278002691663a80cbc3"
+  },
+  {
+    "time": "2026-12-01T11:15:52.786008+08:00",
+    "healthy": 45532,
+    "scanned": 89398,
+    "published_streams": 24669,
+    "unique_channels": 18210,
+    "commit": "828a7150186983e027c75fa3268fb4aa7370b396"
+  },
+  {
+    "time": "2026-12-01T16:35:34.284801+08:00",
+    "healthy": 46795,
+    "scanned": 92232,
+    "published_streams": 25547,
+    "unique_channels": 18953,
+    "commit": "a62956d03740d9fe37dd62698435288e183f8c89"
+  },
+  {
+    "time": "2026-12-02T07:33:48.885375+08:00",
+    "healthy": 48135,
+    "scanned": 94434,
+    "published_streams": 26257,
+    "unique_channels": 19646,
+    "commit": "c2d3821198c3c403e2767d5ff4a061967a986449"
+  },
+  {
+    "time": "2026-12-03T06:27:19.151919+08:00",
+    "healthy": 50824,
+    "scanned": 95636,
+    "published_streams": 28093,
+    "unique_channels": 21044,
+    "commit": "ce07797a7d0e27b657d59ec266f312da73c21ef0"
+  },
+  {
+    "time": "2026-12-04T05:52:54.090886+08:00",
+    "healthy": 43276,
+    "scanned": 85942,
+    "published_streams": 23192,
+    "unique_channels": 17387,
+    "active_upstreams": 111,
+    "commit": "916b5d43afabf97077d892cba4300e77ea87dbe2"
+  },
+  {
+    "time": "2026-12-04T19:21:50.555430+08:00",
+    "healthy": 26872,
+    "scanned": 60376,
+    "published_streams": 20530,
+    "unique_channels": 15508,
+    "high_bitrate_streams": 14819,
+    "active_upstreams": 126,
+    "commit": "03d4cf59bc74b89bf479b380c808a9a5daf5e8dd"
+  },
+  {
+    "time": "2026-12-05T05:12:42.612530+08:00",
+    "healthy": 26740,
+    "scanned": 60372,
+    "published_streams": 20412,
+    "unique_channels": 15398,
+    "high_bitrate_streams": 14977,
+    "active_upstreams": 127,
+    "commit": "a1c87679f11e39dc5400ab34e3f002ef86cd55dd"
+  },
+  {
+    "time": "2026-12-05T11:54:38.722326+08:00",
+    "healthy": 26752,
+    "scanned": 58002,
+    "published_streams": 20429,
+    "unique_channels": 15390,
+    "high_bitrate_streams": 15009,
+    "active_upstreams": 128,
+    "commit": "81c4381f50f6bd08e0afcd8b391e16d71b2366a2"
+  },
+  {
+    "time": "2026-12-05T21:03:54.096219+08:00",
+    "healthy": 25770,
+    "scanned": 59265,
+    "published_streams": 19402,
+    "unique_channels": 14704,
+    "high_bitrate_streams": 10593,
+    "active_upstreams": 126,
+    "commit": "09770948e15e91a9b8f870d33c786d833cb7024a"
+  },
+  {
+    "time": "2026-12-05T21:37:25.331569+08:00",
+    "healthy": 25344,
+    "scanned": 59292,
+    "published_streams": 19088,
+    "unique_channels": 14523,
+    "high_bitrate_streams": 11455,
+    "active_upstreams": 129,
+    "commit": "9377ebbf1eb3311a0486ccba7914e91736358cec"
+  },
+  {
+    "time": "2026-12-06T11:27:36.706977+08:00",
+    "healthy": 25455,
+    "scanned": 58655,
+    "published_streams": 19043,
+    "unique_channels": 14374,
+    "high_bitrate_streams": 11389,
+    "active_upstreams": 129,
+    "commit": "d5cc0a2cf46c2d81900193f5214e56db185c03c1"
+  },
+  {
+    "time": "2026-12-06T15:33:58.749829+08:00",
+    "healthy": 26349,
+    "scanned": 62154,
+    "published_streams": 19834,
+    "unique_channels": 14981,
+    "high_bitrate_streams": 10854,
+    "active_upstreams": 182,
+    "commit": "9a1aa9e00515f52d267b106eda5f512f8e2f8b52"
+  },
+  {
+    "time": "2026-12-06T21:53:54.888631+08:00",
+    "healthy": 29166,
+    "scanned": 72252,
+    "published_streams": 22692,
+    "unique_channels": 16943,
+    "high_bitrate_streams": 12609,
+    "active_upstreams": 213,
+    "commit": "e7582af95020c4acf35b78e390dfc1ac598795bb"
+  },
+  {
+    "time": "2026-12-07T06:10:25.577129+08:00",
+    "healthy": 29758,
+    "scanned": 74959,
+    "published_streams": 23260,
+    "unique_channels": 17355,
+    "high_bitrate_streams": 13024,
+    "active_upstreams": 246,
+    "commit": "44c20c9ba43c9a0ee09c0b8df88023bf1e3acd15"
+  },
+  {
+    "time": "2026-12-07T14:31:27.341311+08:00",
+    "healthy": 30667,
+    "scanned": 78000,
+    "published_streams": 24126,
+    "unique_channels": 17019,
+    "high_bitrate_streams": 15061,
+    "active_upstreams": 263,
+    "commit": "2134e79ee2c4da53718fd71a7290edabe1b39996"
+  },
+  {
+    "time": "2026-12-07T17:19:26.559676+08:00",
+    "healthy": 35121,
+    "scanned": 78000,
+    "published_streams": 28568,
+    "unique_channels": 18621,
+    "high_bitrate_streams": 15988,
+    "active_upstreams": 277,
+    "commit": "08891050a2ae9cffbf39bd0caca6ab3e597beee3"
+  },
+  {
+    "time": "2026-12-07T23:54:32.467227+08:00",
+    "healthy": 35362,
+    "scanned": 78000,
+    "published_streams": 28769,
+    "unique_channels": 18577,
+    "high_bitrate_streams": 17133,
+    "active_upstreams": 295,
+    "commit": "ece08c1c06ecc732f870009c7796d151b5501400"
+  },
+  {
+    "time": "2026-12-08T13:22:47.675958+08:00",
+    "healthy": 34127,
+    "scanned": 78000,
+    "published_streams": 27645,
+    "unique_channels": 18165,
+    "high_bitrate_streams": 16705,
+    "active_upstreams": 309,
+    "commit": "69b32620e05840b0a0e715af11767dff8f28c1a7"
+  },
+  {
+    "time": "2026-12-09T20:02:36.840543+08:00",
+    "healthy": 28002,
+    "scanned": 78000,
+    "published_streams": 21414,
+    "unique_channels": 14166,
+    "high_bitrate_streams": 10413,
+    "active_upstreams": 315,
+    "commit": "b1e51b7d5b278cb036d8f609d853debf41c62660"
+  },
+  {
+    "time": "2026-12-10T11:40:32.506529+08:00",
+    "healthy": 28870,
+    "scanned": 78000,
+    "published_streams": 22802,
+    "unique_channels": 14888,
+    "high_bitrate_streams": 13183,
+    "active_upstreams": 320,
+    "commit": "9658f79a84776db4f4f7dada200674350106695d"
+  },
+  {
+    "time": "2026-12-10T12:20:01.051052+08:00",
+    "healthy": 27541,
+    "scanned": 78000,
+    "published_streams": 21470,
+    "unique_channels": 13647,
+    "high_bitrate_streams": 12400,
+    "active_upstreams": 321,
+    "commit": "b0a860ed9a9e682c829e01ae865cf05964dc3d0a"
+  },
+  {
+    "time": "2026-12-10T15:04:31.897945+08:00",
+    "healthy": 28091,
+    "scanned": 78000,
+    "published_streams": 22092,
+    "unique_channels": 14039,
+    "high_bitrate_streams": 12790,
+    "active_upstreams": 319,
+    "commit": "83fcb0fb2476c4093be92714ed8075524ab383bc"
+  },
+  {
+    "time": "2026-12-12T18:31:46.758840+08:00",
+    "healthy": 28261,
+    "scanned": 78000,
+    "published_streams": 22583,
+    "unique_channels": 14146,
+    "high_bitrate_streams": 14613,
+    "active_upstreams": 319,
+    "changes": {
+      "added": 6181,
+      "removed": 5690
+    },
+    "commit": "1aca4d094620f0170ce7a595e474590095878bd3"
+  },
+  {
+    "time": "2026-12-16T08:14:34.151142+08:00",
+    "healthy": 29476,
+    "scanned": 78000,
+    "published_streams": 23358,
+    "unique_channels": 14827,
+    "high_bitrate_streams": 15356,
+    "active_upstreams": 322,
+    "changes": {
+      "added": 6886,
+      "removed": 6111
+    },
+    "commit": "4d1434c1fa429ecd858d762254c0ab844148e0f9"
+  },
+  {
+    "time": "2026-12-16T12:22:05.032093+08:00",
+    "healthy": 28906,
+    "scanned": 78000,
+    "published_streams": 22853,
+    "unique_channels": 14621,
+    "high_bitrate_streams": 15132,
+    "active_upstreams": 320,
+    "changes": {
+      "added": 2716,
+      "removed": 3221
+    },
+    "commit": "56e1d83fa8dbc3de33344394c0b4d62ab37f1aff"
+  },
+  {
+    "time": "2026-12-17T04:12:36.257275+08:00",
+    "healthy": 29045,
+    "scanned": 78000,
+    "published_streams": 22630,
+    "unique_channels": 14173,
+    "high_bitrate_streams": 15072,
+    "active_upstreams": 319,
+    "changes": {
+      "added": 4374,
+      "removed": 4597
+    },
+    "commit": "21f264263c5879f1d7efa2a9ca908d7d43082b1a"
+  },
+  {
+    "time": "2026-12-19T04:46:52.250512+08:00",
+    "healthy": 31347,
+    "scanned": 78000,
+    "published_streams": 25795,
+    "unique_channels": 14488,
+    "high_bitrate_streams": 16398,
+    "active_upstreams": 318,
+    "changes": {
+      "added": 8744,
+      "removed": 5579
+    },
+    "commit": "c1d09f84bb42bc376a3e7d2957251a2fdf987beb"
+  },
+  {
+    "time": "2026-12-20T06:04:13.566967+08:00",
+    "healthy": 33151,
+    "scanned": 78000,
+    "published_streams": 26041,
+    "unique_channels": 14322,
+    "high_bitrate_streams": 17152,
+    "active_upstreams": 317,
+    "changes": {
+      "added": 5923,
+      "removed": 5677
+    },
+    "commit": "5dd8747334c739ea3815c07e79e380d1403994d3"
+  },
+  {
     "time": "2026-12-20T10:43:10.551753+08:00",
     "healthy": 30892,
-    "scanned": 78000
+    "scanned": 78000,
+    "published_streams": 25553,
+    "unique_channels": 14010,
+    "high_bitrate_streams": 17382,
+    "active_upstreams": 320,
+    "changes": {
+      "added": 3401,
+      "removed": 3889
+    },
+    "commit": "08dca4b1d0eafb2cd64571e0da5751cd265377d8"
   },
   {
     "time": "2026-12-20T18:19:57.903819+08:00",
     "healthy": 31564,
-    "scanned": 78000
+    "scanned": 78000,
+    "published_streams": 25054,
+    "unique_channels": 14130,
+    "high_bitrate_streams": 17095,
+    "active_upstreams": 319,
+    "changes": {
+      "added": 3242,
+      "removed": 3741
+    },
+    "commit": "bd0d170bb345e24d0dd297180540cad9d5f4c975"
   },
   {
     "time": "2026-12-20T21:37:00.246621+08:00",
     "healthy": 36721,
-    "scanned": 107461
+    "scanned": 107461,
+    "published_streams": 29370,
+    "unique_channels": 16494,
+    "high_bitrate_streams": 17856,
+    "active_upstreams": 321,
+    "changes": {
+      "added": 6980,
+      "removed": 2664
+    }
   }
 ]

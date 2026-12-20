@@ -1,3 +1,5 @@
+<a name="top"></a>
+
 [![StreamTV](docs/dashboard/banner.svg)](https://qingyan1012.github.io/streamtv-sources/)
 
 <p align="center"><strong>Live TV and programme guides · Two regions · Four releases a day</strong></p>
@@ -6,20 +8,22 @@
 
 [![Actions](https://github.com/QingYan1012/streamtv-sources/actions/workflows/sync-sources.yml/badge.svg?branch=main)](https://github.com/QingYan1012/streamtv-sources/actions/workflows/sync-sources.yml) ![M3U and TXT](https://img.shields.io/badge/M3U%20%2B%20TXT-XMLTV-13795b) [![MIT](https://img.shields.io/badge/License-MIT-3659a6)](LICENSE) [![Stars](https://img.shields.io/github/stars/QingYan1012/streamtv-sources?style=flat&color=f1b84b)](https://github.com/QingYan1012/streamtv-sources/stargazers) [![Forks](https://img.shields.io/github/forks/QingYan1012/streamtv-sources?style=flat&color=9b82fc)](https://github.com/QingYan1012/streamtv-sources/forks) [![Last commit](https://img.shields.io/github/last-commit/QingYan1012/streamtv-sources?label=Git&color=139885)](https://github.com/QingYan1012/streamtv-sources/commits/main/)
 
-[Monitor & QR codes](https://qingyan1012.github.io/streamtv-sources/)　·　[Subscribe](#subscribe)　·　[Health](#health)　·　[Directory](#catalog)　·　[Player guide](#players)　·　[Setup](#setup)　·　[History](https://github.com/QingYan1012/streamtv-sources/actions/workflows/sync-sources.yml)
+[Monitor & QR codes](https://qingyan1012.github.io/streamtv-sources/)　·　[Subscribe](#subscribe)　·　[Health](#health)　·　[Release log](#history)　·　[Directory](#catalog)　·　[Player guide](#players)　·　[Setup](#setup)　·　[History](https://github.com/QingYan1012/streamtv-sources/actions/workflows/sync-sources.yml)
 
 <!-- STATS_START -->
-![Streams, channels, high bitrate and active sources](docs/dashboard/overview-en.svg)
+<picture><source media="(max-width: 600px)" srcset="docs/dashboard/compact-en.svg"><img src="docs/dashboard/overview-en.svg" alt="Streams, channels, high bitrate and active sources"></picture>
 
 **Updated**　2026-12-20 21:37 (UTC+8)　·　**16,494** channels　·　**29,370** streams
 
 <a name="subscribe"></a>
 
-## 📡 Quick subscriptions
+## ![Subscriptions & QR codes](docs/dashboard/part-1-en.svg)
+
+**Quick subscriptions · M3U**　[TV box](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_lite.m3u)　/　[Mobile](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/domestic.m3u)　/　[Overseas](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas.m3u)　/　[Travel](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/global.m3u)　/　[HD](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/domestic_hq.m3u)
 
 Copy an M3U link into your player. Choose TXT for compatible TV boxes. Try GitHub Raw if the CDN is out of date.
 
-For a living-room TV, try TV box essentials. For travel, choose Both regions, which lists URLs checked successfully on both networks in the same run. HD feeds need more bandwidth.
+On mobile, choose your current region. For travel, use the shared feed verified on both networks in one run. HD requires more bandwidth.
 
 | Playlist | Streams | CDN | GitHub Raw |
 |---|---:|---|---|
@@ -30,6 +34,18 @@ For a living-room TV, try TV box essentials. For travel, choose Both regions, wh
 | All channels | 29,370 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/live.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/live.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/live.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/live.txt) |
 | Mainland China · HD | 1,034 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/domestic_hq.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/domestic_hq.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/domestic_hq.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/domestic_hq.txt) |
 | Overseas · HD | 16,623 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas_hq.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas_hq.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_hq.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_hq.txt) |
+
+<details>
+<summary>Scan an M3U code · Click to enlarge</summary>
+
+<table>
+<tr><td align="center"><a href="docs/qr/domestic.png"><img src="docs/qr/domestic.png" width="144" alt="domestic M3U"></a><br>Mainland China</td><td align="center"><a href="docs/qr/overseas.png"><img src="docs/qr/overseas.png" width="144" alt="overseas M3U"></a><br>Outside mainland China</td></tr>
+<tr><td align="center"><a href="docs/qr/global.png"><img src="docs/qr/global.png" width="144" alt="global M3U"></a><br>Both regions</td><td align="center"><a href="docs/qr/cn_lite.png"><img src="docs/qr/cn_lite.png" width="144" alt="cn_lite M3U"></a><br>TV box essentials</td></tr>
+<tr><td align="center"><a href="docs/qr/live.png"><img src="docs/qr/live.png" width="144" alt="live M3U"></a><br>All channels</td><td align="center"><a href="docs/qr/domestic_hq.png"><img src="docs/qr/domestic_hq.png" width="144" alt="domestic_hq M3U"></a><br>Mainland China · HD</td></tr>
+<tr><td align="center"><a href="docs/qr/overseas_hq.png"><img src="docs/qr/overseas_hq.png" width="144" alt="overseas_hq M3U"></a><br>Overseas · HD</td></tr>
+</table>
+
+</details>
 
 <details>
 <summary>Copyable URLs and mirrors</summary>
@@ -85,24 +101,50 @@ https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overse
 
 </details>
 
+[↑ Back to top](#top)
+
 <a name="health"></a>
 
-## 📶 Regional checks
+## ![Nodes & health](docs/dashboard/part-2-en.svg)
 
 ![Regional pass rates](docs/dashboard/nodes-en.svg)
 
-| Node | Status | Passed / tested | Pass rate | Decoded / sampled | Checked (UTC+8) |
-|---|---|---:|---:|---:|---|
-| Mainland China | 🟢 Updated | 3,296 / 99,461 | 3.31% | 0 / 6 | 2026-12-20 21:19 |
-| Overseas | 🟢 Updated | 33,688 / 99,461 | 33.87% | — | 2026-12-20 21:10 |
+| Metric | Mainland China | Overseas |
+|---|---:|---:|
+| Status | 🟢 Updated | 🟢 Updated |
+| Checked (UTC+8) | 2026-12-20 21:19 | 2026-12-20 21:10 |
+| Passed / tested | 3,296 / 99,461 | 33,688 / 99,461 |
+| Pass rate | 3.31% | 33.87% |
+| Coverage | 100.00% | 100.00% |
+| Decoded / sampled | 0 / 6 | — |
 
 Probes check media data. A decode sample passes when FFmpeg produces three frames. A dash means no data. Yellow marks retained results.
+
+![Channel reliability and coverage](docs/dashboard/health-en.svg)
+
+The first two gauges count channels with a stable route or alternate hosts. Overall coverage uses all unique URLs. Each node uses its assigned candidates.
 
 ### 7 and 30 days · Unique healthy streams per URL tested · 34.17%
 
 ![7 and 30 days · Unique healthy streams per URL tested](docs/dashboard/trends-en.svg)
 
 Each point is one release. Unique healthy streams across all sections are divided by URLs tested. Blank periods have no records. [JSON](docs/dashboard/history.json)
+
+<a name="history"></a>
+
+### Last seven releases
+
+| Release (UTC+8) | Streams | Added / removed | Health |
+|---|---:|---:|---:|
+| 12-20 21:37 | 29,370 | +6,980 / −2,664 | 34.17% (-6.30 pp) |
+| 12-20 18:19 | 25,054 | +3,242 / −3,741 | 40.47% (+0.86 pp) |
+| 12-20 10:43 | 25,553 | +3,401 / −3,889 | 39.61% (-2.90 pp) |
+| 12-20 06:04 | 26,041 | +5,923 / −5,677 | 42.50% (+2.31 pp) |
+| 12-19 04:46 | 25,795 | +8,744 / −5,579 | 40.19% (+2.95 pp) |
+| 12-17 04:12 | 22,630 | +4,374 / −4,597 | 37.24% (+0.18 pp) |
+| 12-16 12:22 | 22,853 | +2,716 / −3,221 | 37.06% (-0.73 pp) |
+
+URLs are compared exactly, including temporary parameters. pp means percentage points.
 
 <details>
 <summary>Collection details and mirrors</summary>
@@ -115,9 +157,15 @@ Fastly · [M3U](https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@main
 
 </details>
 
+[↑ Back to top](#top)
+
 <a name="catalog"></a>
 
-## 🗂️ Channel directory
+## ![Channels & regions](docs/dashboard/part-3-en.svg)
+
+![Stream counts and language distribution](docs/dashboard/distribution-en.svg)
+
+Left: streams by playlist group. Right: language breakdown. A channel can have multiple streams. International is a content group, not a probe location.
 
 | Playlist | Streams | CDN | GitHub Raw |
 |---|---:|---|---|
@@ -161,11 +209,24 @@ Fastly · [M3U](https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@main
 | Adult channels (18+) | 4,996 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/adult.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/adult.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/adult.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/adult.txt) |
 
 </details>
+
+[↑ Back to top](#top)
 <!-- STATS_END -->
 
 <a name="players"></a>
 
-## 📺 Player guide
+## ![Players & TV guide](docs/dashboard/part-4-en.svg)
+
+### Choose a player
+
+**Windows / macOS**　Open the M3U URL as a network stream in [VLC](https://www.videolan.org/vlc/). If only the first entry starts, use the playlist pane to switch channels.
+
+**Android TV**　Install [Kodi](https://kodi.tv/download/android/) and enable [IPTV Simple Client](https://kodi.wiki/view/Add-on:IPTV_Simple_Client). Set the M3U URL for channels and the XMLTV URL below for the guide.
+
+**iPhone / iPad**　Test the network URL in [VLC](https://apps.apple.com/app/id650377962). For a full programme guide, choose an app supporting M3U and XMLTV.
+
+<details>
+<summary>Import and refresh</summary>
 
 Copy a link from the table above. Add it as a remote playlist for automatic refresh. Downloaded files are snapshots.
 
@@ -175,7 +236,9 @@ Copy a link from the table above. Add it as a remote playlist for automatic refr
 
 **Desktop**　Open a network stream in an M3U-compatible player. Paste the URL and open the playlist pane to switch channels. Repeated names usually indicate alternate routes.
 
-## 🗓️ Programme guide · EPG
+</details>
+
+### 🗓️ Programme guide · EPG
 
 Paste this XMLTV URL into the guide settings. Compatible players can also read the guide URL from the M3U header.
 
@@ -185,7 +248,13 @@ https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz
 
 [GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/epg.xml.gz) · [Fastly](https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz) · [EPG sources](epg_upstream.txt)
 
-## 🛰️ Update schedule
+[↑ Back to top](#top)
+
+## ![Sync & publication](docs/dashboard/part-5-en.svg)
+
+![UTC+8](docs/dashboard/timeline-en.svg)
+
+The timeline shows actual times from the last release. The schedule is below. Dashes indicate missing measurements.
 
 Four runs per day in Beijing time (UTC+8). Preparation starts one hour before publication. Queues, network errors and caching may delay availability.
 
@@ -224,7 +293,9 @@ We collect URLs from public repositories, indexes and upstream lists. Both nodes
 
 <a name="setup"></a>
 
-## 🛠️ Setup and troubleshooting
+[↑ Back to top](#top)
+
+## ![Setup & support](docs/dashboard/part-6-en.svg)
 
 [Windows and Linux nodes (Chinese)](docs/regional-node.md)　·　[Docker portal (Chinese)](docs/docker.md)
 
@@ -244,13 +315,23 @@ Open the [local portal](http://localhost:8080/). The container serves a snapshot
 <details>
 <summary>No picture, buffering or outdated playlists?</summary>
 
-1. For a blank screen, try another route for the same channel. Choose IPv4 if your network lacks IPv6.
-2. For buffering, try a lower bitrate or the TV box list. Availability varies by network and region.
-3. Check the node timestamp, refresh the player cache or switch to GitHub Raw.
+**Blank screen or 403**　Refresh and try the same channel on another host. Record its group and failure time if only one route fails.
+
+**Buffering**　Try the standard feed instead of HD. If several routes stall, retest over Ethernet.
+
+**Empty guide**　Check the XMLTV URL and time zone. For missing individual listings, match the M3U tvg-id against XMLTV channel IDs.
+
+**No IPv6 connectivity**　Use the IPv4 list until the device, router and provider all support IPv6.
+
+**Regional availability**　Choose the list for your connection. Two successful probes do not cover every provider. Use sources licensed for your location.
+
+**Outdated subscription**　Check the release and node times. Confirm a URL was saved, clear the player cache, then try the GitHub Raw link in the same row.
 
 </details>
 
 ## 🤝 Contributing
+
+[★ Star](https://github.com/QingYan1012/streamtv-sources)　·　[⑂ Fork](https://github.com/QingYan1012/streamtv-sources/fork)　·　[Report an issue](https://github.com/QingYan1012/streamtv-sources/issues/new)　·　[Pull requests](https://github.com/QingYan1012/streamtv-sources/pulls)
 
 Report unavailable or mislabeled channels in [Issues](https://github.com/QingYan1012/streamtv-sources/issues) with the channel, playlist, region, ISP and test time. Omit URLs containing credentials. Run the tests below before submitting changes.
 
@@ -265,3 +346,5 @@ python -m unittest discover -s tests -v
 > - All playlists and channel links are collected from public internet resources for educational, research, and testing purposes only. Commercial use is strictly prohibited.
 > - This repository does not host or store any media streams. For copyright or takedown requests, please contact **chuxinbengui@gmail.com** and we will remove the content promptly.
 > - Open-sourced under the **[MIT License](LICENSE)**.
+
+[↑ Back to top](#top)
