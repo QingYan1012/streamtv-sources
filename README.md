@@ -1,160 +1,164 @@
-# streamtv-sources
+<h1 align="center">StreamTV</h1>
+<p align="center">全球直播源与电子节目单</p>
 
-🌐 **语言 / Language**：[🇨🇳 简体中文](README.md) | [🇺🇸 English](README.en.md) | [🇯🇵 日本語](README.ja.md) | [🇰🇷 한국어](README.ko.md)
+[简体中文](README.md)　·　[English](README.en.md)　·　[日本語](README.ja.md)　·　[한국어](README.ko.md)
 
-🖥️ **在线可视化频道监控 · 31 省分省订阅 · 扫码推源 · M3U ⇄ TXT 转换工具箱**：**[https://qingyan1012.github.io/streamtv-sources/](https://qingyan1012.github.io/streamtv-sources/)**
+[![Actions](https://github.com/QingYan1012/streamtv-sources/actions/workflows/sync-sources.yml/badge.svg?branch=main)](https://github.com/QingYan1012/streamtv-sources/actions/workflows/sync-sources.yml) ![M3U and TXT](https://img.shields.io/badge/M3U%20%2B%20TXT-XMLTV-13795b) [![MIT](https://img.shields.io/badge/License-MIT-3659a6)](LICENSE)
 
-7×24 小时每 6 小时定期全网搜寻 **GitHub / GitLab / Codeberg / Gist 公开仓库与全网公开直播源 / TVBox 配置 / 导航索引页**，经异步 2-Hop 媒体段测活、筛选、去重并按**语言与国内频道类型**分流打包的开源自动化仓库。
-
-> [!IMPORTANT]
-> **免责声明与开源协议**：
-> - 本仓库所有资料、订阅地址及频道内容均收集整理自互联网公开资源，仅供个人学习交流与测试研究使用，严禁用于任何商业用途。
-> - 本项目不存储、不托管任何音视频流媒体文件；如有内容涉及侵权，请联系 **chuxinbengui@gmail.com**，核实后将第一时间删除。
-> - 本仓库全部脚本与配置基于 **MIT License** 开源。
+[在线监控与扫码](https://qingyan1012.github.io/streamtv-sources/)　·　[快速订阅](#subscribe)　·　[检测结果](#health)　·　[频道分类](#catalog)　·　[部署指南](#setup)　·　[更新记录](https://github.com/QingYan1012/streamtv-sources/actions/workflows/sync-sources.yml)
 
 <!-- STATS_START -->
-## 可用订阅源数量汇总
+<a name="subscribe"></a>
 
-> 最近更新：`2026-12-20 10:43 UTC+8`（`2026-12-20 02:43 UTC`） ｜ 活跃上游：`320/327` 个 ｜ 原始采集：`737,440` 条 ｜ URL去重：`203,349` 条 ｜ 去重已测：`78,000` 条 ｜ 未入测队列：`125,349` 条 ｜ 测活通过：`30,892` 条 ｜ 高码率优选：`17,382` 条（央视高码 `2,260` 条）
+## 快速订阅
 
-| 分类 | 文件 | 可用源数量 | 说明 |
-| :--- | :--- | ---: | :--- |
-| 🌐 正常频道总表 | `live.m3u` / `live.txt` | **25,553** | 去重频道 `14,010` 个（高码率优先排序，已过滤 18+） |
-| ⚡ 电视盒子秒开精选 | `playlists/cn_lite.m3u` / `cn_lite.txt` | **1,291** | 国民核心台模板定序（央视+34省卫视+精选港澳台） |
-| 🇨🇳 中文 / 国内汇整 | `playlists/zh.m3u` / `cn.m3u` | **19,698** | 央视 + 地方 + 国内三方（含 31 省分省子表 `provinces/`） |
-| 🇨🇳 国内高码率精选 | `playlists/cn_hq.m3u` / `cn_hq.txt` | **11,635** | 4K / 1080P / 50fps / ≥2.5Mbps（SPS 比特流真分辨率校验） |
-| 🇨🇳 国内纯 IPv4 源 | `playlists/cn_ipv4.m3u` / `cn_ipv4.txt` | **19,697** | 剔除纯 IPv6 与海外受限域名 |
-| 🚀 国内纯 IPv6 高速源 | `playlists/cn_ipv6.m3u` / `cn_ipv6.txt` | **1,564** | 宽带/教育网/5G 原生 IPv6 骨干直连专享 |
-| 🇨🇳 央视频道 | `playlists/cn_cctv.m3u` | **3,270** | CCTV 全套 + 4K/8K + CGTN（高码率置顶：`2,260` 条） |
-| 🇨🇳 地方电视 | `playlists/cn_local.m3u` | **3,393** | 各省卫视 + 省市地方台 |
-| 🇨🇳 国内三方源 | `playlists/cn_third.m3u` | **13,034** | 港澳台 / 轮播影视 / 音乐 / 数字台 |
-| 🇺🇸 英语 | `playlists/en.m3u` | **1,062** | 海外英语频道 |
-| 🇯🇵 日语 | `playlists/ja.m3u` | **118** | 日本语频道 |
-| 🇰🇷 韩语 | `playlists/ko.m3u` | **261** | 韩国语频道 |
-| 🌐 其他多语种 | `playlists/multi.m3u` | **4,414** | 其他语种及国际频道 |
-| 📅 EPG 电子节目单 | `epg.xml.gz` / `epg_upstream.txt` | **110,000** | 全网自动搜寻 `43` 个有效源 · 覆盖 `1,353` 个频道 |
-| 🔞 18+ 独立源 | `adult.m3u` / `adult.txt` | **3,539** | 去重频道 `3,477` 个（单独隔离） |
+更新于 **2026-12-20 18:19** (UTC+8)　·　**14,130** 个频道　·　**25,054** 条线路
+
+复制 M3U 链接到播放器的「网络订阅」。电视盒子也可选 TXT。CDN 更新较慢时试用 GitHub Raw。
+
+| 订阅 | 线路 | CDN | GitHub Raw |
+|---|---:|---|---|
+| 电视盒子精选 | 1,291 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_lite.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_lite.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_lite.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_lite.txt) |
+| 全部频道 | 25,054 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/live.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/live.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/live.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/live.txt) |
+
+*待发布 · 国内网络优选 / 海外网络优选 / 双区通用 / 国内高清 / 海外高清*
+
+按网络选订阅，按语言选分类。双区通用仅收录同轮两端都通过的地址。
+
+<a name="health"></a>
+
+## 节点检测
+
+| 节点 | 状态 | 通过 / 实测 | 探测通过率 | 解码抽测 | 检测时间 (UTC+8) |
+|---|---|---:|---:|---:|---|
+| 国内 | ⚪ 暂无结果 | — | — | — | — |
+| 海外 | ⚪ 暂无结果 | — | — | — | — |
+
+节点会检查线路能否返回媒体数据，再用 FFmpeg 抽测部分线路能否解出三帧。横线表示暂无数据，黄色表示沿用上轮结果。
+
+<details>
+<summary>采集统计与备用线路</summary>
+
+URL去重：`204,530` 条 · 去重已测：`78,000` 条 · 未入测队列：`126,530` 条
+
+活跃上游 319/327 · 采集 739,748 · 测活后去重 31,564 · 高码率 17,095 · 节目数 110,000
+
+Fastly · [M3U](https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/live.m3u) · [TXT](https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/live.txt) · [EPG](https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz) · [status.json](status.json)
+
+</details>
+
+<a name="catalog"></a>
+
+## 频道分类
+
+| 订阅 | 线路 | CDN | GitHub Raw |
+|---|---:|---|---|
+| 国内频道汇总 | 19,213 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn.txt) |
+| 央视与 CGTN | 2,838 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_cctv.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_cctv.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_cctv.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_cctv.txt) |
+| 卫视与地方台 | 3,247 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_local.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_local.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_local.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_local.txt) |
+| 其他中文频道 | 13,128 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_third.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_third.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_third.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_third.txt) |
+| 中文高清与高码率 | 11,343 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_hq.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_hq.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_hq.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_hq.txt) |
+| 中文 IPv4 | 19,213 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_ipv4.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_ipv4.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_ipv4.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_ipv4.txt) |
+| 中文 IPv6 | 1,564 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_ipv6.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_ipv6.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_ipv6.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_ipv6.txt) |
+| 中文 | 19,214 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/zh.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/zh.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/zh.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/zh.txt) |
+| 英语 | 1,053 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/en.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/en.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/en.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/en.txt) |
+| 日语 | 109 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/ja.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/ja.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/ja.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/ja.txt) |
+| 韩语 | 277 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/ko.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/ko.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/ko.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/ko.txt) |
+| 其他语言 | 4,401 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/multi.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/multi.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/multi.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/multi.txt) |
+
+<details>
+<summary>按省份订阅 · 31 (M3U / TXT)</summary>
+
+- [安徽 · anhui](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/anhui.m3u) [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/anhui.txt)
+- [北京 · beijing](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/beijing.m3u) [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/beijing.txt)
+- [重庆 · chongqing](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/chongqing.m3u) [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/chongqing.txt)
+- [福建 · fujian](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/fujian.m3u) [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/fujian.txt)
+- [甘肃 · gansu](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/gansu.m3u) [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/gansu.txt)
+- [广东 · guangdong](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/guangdong.m3u) [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/guangdong.txt)
+- [广西 · guangxi](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/guangxi.m3u) [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/guangxi.txt)
+- [贵州 · guizhou](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/guizhou.m3u) [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/guizhou.txt)
+- [海南 · hainan](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/hainan.m3u) [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/hainan.txt)
+- [河北 · hebei](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/hebei.m3u) [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/hebei.txt)
+- [黑龙江 · heilongjiang](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/heilongjiang.m3u) [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/heilongjiang.txt)
+- [河南 · henan](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/henan.m3u) [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/henan.txt)
+- [湖北 · hubei](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/hubei.m3u) [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/hubei.txt)
+- [湖南 · hunan](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/hunan.m3u) [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/hunan.txt)
+- [江苏 · jiangsu](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/jiangsu.m3u) [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/jiangsu.txt)
+- [江西 · jiangxi](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/jiangxi.m3u) [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/jiangxi.txt)
+- [吉林 · jilin](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/jilin.m3u) [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/jilin.txt)
+- [辽宁 · liaoning](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/liaoning.m3u) [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/liaoning.txt)
+- [内蒙古 · neimenggu](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/neimenggu.m3u) [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/neimenggu.txt)
+- [宁夏 · ningxia](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/ningxia.m3u) [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/ningxia.txt)
+- [青海 · qinghai](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/qinghai.m3u) [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/qinghai.txt)
+- [陕西 · shaanxi](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/shaanxi.m3u) [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/shaanxi.txt)
+- [山东 · shandong](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/shandong.m3u) [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/shandong.txt)
+- [上海 · shanghai](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/shanghai.m3u) [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/shanghai.txt)
+- [山西 · shanxi](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/shanxi.m3u) [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/shanxi.txt)
+- [四川 · sichuan](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/sichuan.m3u) [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/sichuan.txt)
+- [天津 · tianjin](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/tianjin.m3u) [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/tianjin.txt)
+- [新疆 · xinjiang](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/xinjiang.m3u) [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/xinjiang.txt)
+- [西藏 · xizang](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/xizang.m3u) [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/xizang.txt)
+- [云南 · yunnan](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/yunnan.m3u) [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/yunnan.txt)
+- [浙江 · zhejiang](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/zhejiang.m3u) [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/zhejiang.txt)
+
+</details>
+
+<details>
+<summary>🔞 成人频道（18+）</summary>
+
+| 订阅 | 线路 | CDN | GitHub Raw |
+|---|---:|---|---|
+| 成人频道（18+） | 4,996 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/adult.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/adult.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/adult.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/adult.txt) |
+
+</details>
 <!-- STATS_END -->
 
----
+## 电子节目单 · EPG
 
-## 一、全量总表
+在播放器的节目单设置中粘贴下方 XMLTV 地址。使用 M3U 时，支持自动读取的播放器会从文件头加载节目单。
 
-### 🌐 正常频道总表（已严格过滤 18+ 内容）
-- 🌐 国内推荐（jsDelivr GCore M3U）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/live.m3u`
-- 🌐 国内备用（jsDelivr Fastly M3U）：`https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/live.m3u`
-- 🌐 海外直连（GitHub Raw M3U）：`https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/live.m3u`
-- 🌐 国内推荐（TXT 格式）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/live.txt`
-- 🌐 国内备用（TXT 格式）：`https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/live.txt`
-- 🌐 海外直连（TXT 格式）：`https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/live.txt`
+```text
+https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz
+```
 
-### 🔞 18+ 独立订阅源（按需单独订阅）
-- 🔞 国内推荐（M3U 格式）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/adult.m3u`
-- 🔞 国内备用（M3U 格式）：`https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/adult.m3u`
-- 🔞 海外直连（M3U 格式）：`https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/adult.m3u`
-- 🔞 国内推荐（TXT 格式）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/adult.txt`
+[GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/epg.xml.gz) · [Fastly](https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz) · [节目单来源](epg_upstream.txt)
 
----
+## 更新与检测
 
-## 二、国内源（秒开精选 + 汇整源 + 双栈 + 31 省分省拆分）
+每天四轮，以下均为北京时间（UTC+8）。采集提前一小时启动。排队、网络异常或缓存可能推迟可见时间。
 
-### ⚡ 电视盒子秒开精选（`cn_lite`：央视 + 34 省卫视 + 精选港澳台模板定序，零杂台）
-- ⚡ 国内推荐（M3U）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_lite.m3u`
-- ⚡ 国内推荐（TXT）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_lite.txt`
+| 阶段 | ① | ② | ③ | ④ |
+|---|---|---|---|---|
+| 开始采集 | 02:37 | 08:37 | 14:37 | 20:37 |
+| 计划发布 | 03:37 | 09:37 | 15:37 | 21:37 |
 
-### 🇨🇳 国内汇整源（央视 + 卫视 + 地方 + 国内三方）
-- 🇨🇳 国内推荐（M3U）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn.m3u`
-- 🇨🇳 国内推荐（TXT）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn.txt`
-- 🇨🇳 GitHub 直连（M3U）：`https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn.m3u`
+<details>
+<summary>双节点如何筛选线路</summary>
 
-### 🇨🇳 国内高码率精选源（4K / 1080P / 50fps / ≥2.5Mbps 央视与卫视）
-- 🇨🇳 国内推荐（M3U）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_hq.m3u`
-- 🇨🇳 国内推荐（TXT）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_hq.txt`
-- 🇨🇳 GitHub 直连（M3U）：`https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_hq.m3u`
+```mermaid
+flowchart TD
+    A["采集并去重"] --> B["国内节点"]
+    A --> C["GitHub Actions"]
+    B --> D["domestic / domestic_hq"]
+    C --> E["overseas / overseas_hq"]
+    B --> F["global"]
+    C --> F
+```
 
-### 🇨🇳 国内纯 IPv4 汇整源（无 IPv6 环境专享）
-- 🇨🇳 国内推荐（M3U）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_ipv4.m3u`
-- 🇨🇳 国内推荐（TXT）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_ipv4.txt`
-- 🇨🇳 GitHub 直连（M3U）：`https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_ipv4.m3u`
+从公开仓库、索引页和上游列表采集地址。两端独立检查媒体分片，按延迟和近期稳定性选择线路。国内节点缺席时，保留已有国内与双区订阅。首次没有结果时不显示对应链接。
 
-### 🚀 国内纯 IPv6 高速源（家庭宽带 / 5G / 教育网骨干直连专享）
-- 🚀 国内推荐（M3U）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_ipv6.m3u`
-- 🚀 国内推荐（TXT）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_ipv6.txt`
+[upstream.txt](upstream.txt) · [status.json](status.json) · [GitHub Actions](https://github.com/QingYan1012/streamtv-sources/actions/workflows/sync-sources.yml)
 
-### 🗺️ 全国 31 省市独立分省源（`playlists/provinces/<省份拼音>.m3u` / `.txt`）
-- 📍 示例（广东）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/guangdong.m3u`
-- 📍 示例（浙江）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/zhejiang.m3u`
-- 📍 示例（北京 / 上海 / 江苏 / 山东 / 四川 / 湖南 / 湖北 ... 全 31 省）：可在 [在线监控门户](https://qingyan1012.github.io/streamtv-sources/) 一键检索与扫码复制。
+</details>
 
-### 🇨🇳 央视频道（CCTV 全套 + CGTN）
-- 🇨🇳 国内推荐（M3U）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_cctv.m3u`
-- 🇨🇳 国内推荐（TXT）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_cctv.txt`
-- 🇨🇳 GitHub 直连（M3U）：`https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_cctv.m3u`
+<a name="setup"></a>
 
-### 🇨🇳 地方电视（各省卫视 + 省市地方台）
-- 🇨🇳 国内推荐（M3U）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_local.m3u`
-- 🇨🇳 国内推荐（TXT）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_local.txt`
-- 🇨🇳 GitHub 直连（M3U）：`https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_local.m3u`
+## 部署与常见问题
 
-### 🇨🇳 国内三方源（港澳台 / 轮播影视 / 音乐 / 数字台）
-- 🇨🇳 国内推荐（M3U）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_third.m3u`
-- 🇨🇳 国内推荐（TXT）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_third.txt`
-- 🇨🇳 GitHub 直连（M3U）：`https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_third.m3u`
+[Windows 国内节点与 Linux 云服务器](docs/regional-node.md)　·　[Docker 自托管门户](docs/docker.md)
 
----
-
-## 三、多语言分类订阅源（国外源优先 GitHub 仓库托管）
-
-### 🇨🇳 中文（zh）
-- 🇨🇳 GitHub 仓库直连（M3U）：`https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/zh.m3u`
-- 🇨🇳 国内镜像（GCore M3U）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/zh.m3u`
-- 🇨🇳 TXT 格式：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/zh.txt`
-
-### 🇺🇸 英语（en）
-- 🇺🇸 GitHub 仓库直连（M3U）：`https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/en.m3u`
-- 🇺🇸 国内镜像（GCore M3U）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/en.m3u`
-- 🇺🇸 TXT 格式：`https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/en.txt`
-
-### 🇯🇵 日语（ja）
-- 🇯🇵 GitHub 仓库直连（M3U）：`https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/ja.m3u`
-- 🇯🇵 国内镜像（GCore M3U）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/ja.m3u`
-- 🇯🇵 TXT 格式：`https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/ja.txt`
-
-### 🇰🇷 韩语（ko）
-- 🇰🇷 GitHub 仓库直连（M3U）：`https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/ko.m3u`
-- 🇰🇷 国内镜像（GCore M3U）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/ko.m3u`
-- 🇰🇷 TXT 格式：`https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/ko.txt`
-
-### 🌐 其他多语种（multi）
-- 🌐 GitHub 仓库直连（M3U）：`https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/multi.m3u`
-- 🌐 国内镜像（GCore M3U）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/multi.m3u`
-- 🌐 TXT 格式：`https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/multi.txt`
-
----
-
-## 四、EPG 电子节目单全网聚合源
-
-- 📅 国内推荐（jsDelivr GCore XMLTV.gz）：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz`
-- 📅 国内备用（jsDelivr Fastly XMLTV.gz）：`https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz`
-- 📅 海外直连（GitHub Raw XMLTV.gz）：`https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/epg.xml.gz`
-- 📅 全网自动收录 EPG 上游清单：`https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg_upstream.txt`
-
----
-
-## 五、7×24h 定期全网公开库、直播源与 EPG 搜寻机制
-
-本仓库通过 GitHub Actions 每 **6 小时**（`23 */6 * * *`）自动执行全网公开源及 EPG 节目单搜寻与存活淘汰闭环：
-1. **多代码托管平台公开库扫描**：并发检索 **GitHub**（仓库最新更新 + 高星双榜、代码内容搜索、Topics 专题）、**GitLab 公共项目 API**、**Codeberg 开源仓库 API** 及 **GitHub Public Gists** 中的 `.m3u` / `.m3u8` / `.txt`、TVBox `lives`/`epg` JSON 配置及 `.xml` / `.xml.gz` 节目单。
-2. **全网搜索引擎与公开导航页历寻**：并发查询 Bing RSS 与 DuckDuckGo 搜索结果，深度遍历 `index_pages.txt` 中的公开直播源导航站，并自动从全部上游 M3U 头部提取 `x-tvg-url` / `url-tvg` 节目单节点。
-3. **2-Hop 实流与 XMLTV 核验及优胜劣汰**：新发现的直播源须通过真实 MPEG-TS / fMP4 媒体分片抽检写入 `upstream.txt`（择优保留前 **300 个**高产公开源）；新发现的 EPG 源须通过有效 `<programme>` 节目块核验写入 `epg_upstream.txt`，并按在播频道优先去重合并打包为 `epg.xml.gz`，连续 2 轮失效自动剔除。
-
----
-
-## 🐳 Docker 部署
-
-本仓库支持用 Docker 自托管订阅文件和在线门户。镜像使用 Nginx 提供与 GitHub Pages 相同的静态内容：门户首页、`live.m3u` / `live.txt`、分类订阅、31 省分省源和 `epg.xml.gz`。
-
-需要本机已安装 Docker，以及 Docker Compose。
+<details>
+<summary>如何在本机查看门户？</summary>
 
 ```bash
 git clone https://github.com/QingYan1012/streamtv-sources.git
@@ -162,52 +166,23 @@ cd streamtv-sources
 docker compose up -d --build
 ```
 
-启动后访问：
+打开 [本地门户](http://localhost:8080/)。容器提供构建时的文件快照。更新仓库后重新构建即可刷新。
 
-| 用途 | 地址 |
-| :--- | :--- |
-| 在线门户 | http://localhost:8080/ |
-| 全量订阅 | http://localhost:8080/live.m3u |
-| 电视盒子秒开精选 | http://localhost:8080/playlists/cn_lite.m3u |
-| EPG 节目单 | http://localhost:8080/epg.xml.gz |
+</details>
 
-门户在 `localhost`、局域网地址或自有域名下打开时，会默认使用「本地 / Docker 同源」，直接读取这个容器里的文件。GitHub Pages 上的默认线路不变。
+<details>
+<summary>黑屏、卡顿或订阅没有更新？</summary>
 
-如果 8080 端口已被占用，把 `docker-compose.yml` 里的 `"8080:80"` 改成其他宿主机端口，例如 `"18080:80"`。
+1. 黑屏时换同一频道的备用线路。网络不支持 IPv6 时，优先试用中文 IPv4 订阅。
+2. 卡顿时切换到普通画质或电视盒子精选。探测通过不保证在所有地区都能持续播放。
+3. 列表未更新时，先检查节点时间，再刷新播放器缓存或换用 GitHub Raw。
 
-停止服务：
-
-```bash
-docker compose down
-```
-
-### 🤖 支持 AI Agent 一键部署
-
-可以把下面的提示词整段复制，发给 Cursor、ChatGPT、Gemini、Claude 等 AI Agent，由它完成 Docker 部署并回报访问地址。
-
-**一键部署提示词（整段复制）：**
-
-```text
-请帮我用 Docker 一键部署这个仓库的订阅源和在线门户。
-
-仓库：https://github.com/QingYan1012/streamtv-sources
-
-请按仓库里的 Docker 文件操作，不要改仓库可见性，也不要改订阅内容：
-1. 克隆 https://github.com/QingYan1012/streamtv-sources.git ，进入 streamtv-sources。
-2. 确认本机已安装 Docker 和 Docker Compose。如果没有安装，先告诉我缺什么，不要擅自改系统以外的无关配置。
-3. 在仓库根目录执行：docker compose up -d --build
-4. 如果 8080 端口已被占用，改用空闲端口，并告诉我实际端口。
-5. 验证下面地址可以打开：
-   - http://localhost:8080/
-   - http://localhost:8080/live.m3u
-   - http://localhost:8080/playlists/cn_lite.m3u
-   - http://localhost:8080/epg.xml.gz
-6. 打开门户后，确认加速线路是「本地 / Docker 同源」，页面能列出频道。
-7. 最后告诉我：容器是否在运行、实际访问地址、上述文件是否返回成功，以及停止命令 docker compose down。
-```
+</details>
 
 ---
 
-## 开源许可
-
-本项目采用 [MIT License](LICENSE) 开源。
+> [!IMPORTANT]
+> **免责声明与开源协议**：
+> - 本仓库所有资料、订阅地址及频道内容均收集整理自互联网公开资源，仅供个人学习交流与测试研究使用，严禁用于任何商业用途。
+> - 本项目不存储、不托管任何音视频流媒体文件；如有内容涉及侵权，请联系 **chuxinbengui@gmail.com**，核实后将第一时间删除。
+> - 本仓库全部脚本与配置基于 **[MIT License](LICENSE)** 开源。
