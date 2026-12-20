@@ -157,9 +157,10 @@ jobs:
       - name: Publish only if the branch still matches the prepared revision
         run: |
           python scripts/release_slot.py stamp "$SLOT" "$RUNNER_TEMP/previous.json"
+          python scripts/dashboard.py
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add upstream.txt epg_upstream.txt epg.xml.gz index_pages.txt live.m3u live.txt adult.m3u adult.txt status.json playlists README*.md
+          git add upstream.txt epg_upstream.txt epg.xml.gz index_pages.txt live.m3u live.txt adult.m3u adult.txt status.json playlists docs/dashboard README*.md
           MSG="chore(sync): publish verified playlists for slot $SLOT"
           if [ "$(git log -1 --format='%an')" = "github-actions[bot]" ]; then
             git commit --amend --reset-author -m "$MSG"

@@ -38,6 +38,17 @@ def stamp(value):
         return "—"
 
 
+AREAS = (
+    ("华北|North China|華北|화북", "beijing tianjin hebei shanxi neimenggu"),
+    ("东北|Northeast|東北|동북", "liaoning jilin heilongjiang"),
+    ("华东|East China|華東|화동", "shanghai jiangsu zhejiang anhui fujian jiangxi shandong"),
+    ("华中|Central China|華中|화중", "henan hubei hunan"),
+    ("华南|South China|華南|화남", "guangdong guangxi hainan"),
+    ("西南|Southwest|西南|서남", "chongqing sichuan guizhou yunnan xizang"),
+    ("西北|Northwest|西北|서북", "shaanxi gansu qinghai ningxia xinjiang"),
+)
+
+
 def render(root: Path, status: dict, index: int) -> str:
     def t(text):
         return text.split("|")[index]
@@ -86,11 +97,29 @@ def render(root: Path, status: dict, index: int) -> str:
     channels = t("个频道|channels|チャンネル|개 채널")
     streams = t("条线路|streams|配信|개 스트림")
     intro = t("复制 M3U 链接到播放器的「网络订阅」。电视盒子也可选 TXT。CDN 更新较慢时试用 GitHub Raw。|Copy an M3U link into your player. Choose TXT for compatible TV boxes. Try GitHub Raw if the CDN is out of date.|M3U のリンクをプレーヤーに登録します。対応機器では TXT も使えます。CDN の反映が遅い場合は GitHub Raw をお試しください。|M3U 링크를 복사해 플레이어에 등록하세요. 지원하는 TV 박스에서는 TXT도 사용할 수 있습니다. CDN 갱신이 늦으면 GitHub Raw를 사용하세요.")
-    lines = ['<a name="subscribe"></a>', "## " + title,
-             f"{summary} **{stamp(status.get('updated_at'))}** (UTC+8)　·　**{count('unique_channels')}** {channels}　·　**{count('published_streams')}** {streams}",
-             intro, table(("cn_lite", "live", "domestic", "overseas", "global", "domestic_hq", "overseas_hq")),
-             t("按网络选订阅，按语言选分类。双区通用仅收录同轮两端都通过的地址。|Choose a region for your connection or a category for a language. The shared playlist includes only URLs that passed both probes in the same run.|視聴環境に合わせて地域を選び、言語は下の分類から選びます。両地域対応は同じ回に両方で確認できた URL のみです。|네트워크에 따라 지역을 선택하고 언어는 아래 분류에서 선택하세요. 두 지역 공통 목록에는 같은 회차에 양쪽 검사를 통과한 주소만 포함됩니다."),
-             '<a name="health"></a>', "## " + t("节点检测|Regional checks|地域別の検査|지역별 검사")]
+    lang = ("zh", "en", "ja", "ko")[index]
+    def image(key, alt):
+        return f"![{alt}](docs/dashboard/{key}-{lang}.svg)"
+
+    overview = t("线路、频道、高码率线路与活跃上游|Streams, channels, high bitrate and active sources|配信数・チャンネル・高ビットレート・取得元|스트림·채널·고비트레이트·활성 소스")
+    label = t("完整地址与备用镜像|Copyable URLs and mirrors|URL とミラー|주소 복사 및 미러")
+    featured = ("domestic", "overseas", "global", "cn_lite", "live", "domestic_hq", "overseas_hq")
+    copies = []
+    for key in featured:
+        stem = "live" if key == "live" else "playlists/" + key
+        if key != "live" and not cats.get(key, {}).get("streams"):
+            continue
+        if not all((root / (stem + ext)).is_file() for ext in (".m3u", ".txt")):
+            continue
+        copies.append(f"**{t(LABELS[key])}** · {links(stem, fast)} (Fastly)")
+        copies.append("```text\n" + "\n".join(f"{base}/{stem}.{ext}" for ext in ("m3u", "txt")) + "\n```")
+    lines = [image("overview", overview),
+             f"**{summary}**　{stamp(status.get('updated_at'))} (UTC+8)　·　**{count('unique_channels')}** {channels}　·　**{count('published_streams')}** {streams}",
+             '<a name="subscribe"></a>', "## 📡 " + title, intro,
+             t("**家庭电视**优先选电视盒子精选。**跨区使用**可选双区通用，它只保留同一轮两端都通过的地址。高清列表适合带宽充足的网络。|For a living-room TV, try TV box essentials. For travel, choose Both regions, which lists URLs checked successfully on both networks in the same run. HD feeds need more bandwidth.|テレビでは厳選リスト、地域をまたいで使う場合は同じ回に両方で確認できた両地域対応を選びます。HD には十分な帯域が必要です。|가정용 TV는 TV 박스 추천 목록으로 시작하세요. 두 지역 공통 목록에는 같은 회차에 양쪽 검사를 통과한 주소만 포함됩니다. HD는 더 넓은 대역폭이 필요합니다."),
+             table(featured), f"<details>\n<summary>{label}</summary>", *copies, "</details>",
+             '<a name="health"></a>', "## 📶 " + t("双节点检测|Regional checks|地域別の検査|지역별 검사"),
+             image("nodes", t("两地探测通过率|Regional pass rates|地域別通過率|지역별 통과율"))]
     nodes = ["| " + " | ".join(t(s) for s in (
         "节点|Node|測定拠点|노드", "状态|Status|状態|상태", "通过 / 实测|Passed / tested|通過 / 検査|통과 / 검사",
         "探测通过率|Pass rate|通過率|통과율", "解码抽测|Decoded / sampled|デコード成功 / 標本|디코딩 성공 / 표본",
@@ -107,6 +136,11 @@ def render(root: Path, status: dict, index: int) -> str:
         rate = f"{passed / checked:.2%}" if checked else "—"
         nodes.append(f"| {t(name)} | {state} | {totals} | {rate} | {result} | {stamp(data.get('checked_at'))} |")
     lines.extend(["\n".join(nodes), t("节点会检查线路能否返回媒体数据，再用 FFmpeg 抽测部分线路能否解出三帧。横线表示暂无数据，黄色表示沿用上轮结果。|Probes check media data. A decode sample passes when FFmpeg produces three frames. A dash means no data. Yellow marks retained results.|配信データの検査とは別に、FFmpeg で 3 フレームを復号できるか抜き取り検査します。横線はデータなし、黄色は前回分です。|미디어 데이터 검사와 별도로 FFmpeg가 세 프레임을 디코딩하는지 표본 검사합니다. 대시는 데이터 없음, 노란색은 이전 결과를 뜻합니다.")])
+    trend_label = t("近 7 天与 30 天 · 去重后健康线路占比|7 and 30 days · Unique healthy streams per URL tested|7 日・30 日間の検査済み URL に対する重複除外後の正常配信の割合|7일 및 30일 · 검사한 URL 대비 중복 제거 후 정상 스트림 비율")
+    ratio = status.get("healthy_streams", 0) / status["total_scanned"] if status.get("total_scanned") else None
+    latest = f" · {ratio:.2%}" if ratio is not None else ""
+    lines.extend(["### " + trend_label + latest, image("trends", trend_label),
+                  t("一个点代表一次发布。全量测活通过且去重的线路数除以实测地址数，包含独立分区。空白处没有记录。|Each point is one release. Unique healthy streams across all sections are divided by URLs tested. Blank periods have no records.|各点は公開 1 回分です。全区分の正常配信数を重複除外後に検査した URL 数で割ります。空白は記録なしです。|점 하나는 게시 한 회차입니다. 전체 분류의 중복 제거 후 정상 스트림 수를 검사한 URL 수로 나눈 값입니다. 빈 구간은 기록이 없습니다.") + " [JSON](docs/dashboard/history.json)"])
     stats = (f"URL去重：`{count('url_unique')}` 条 · 去重已测：`{count('total_scanned')}` 条 · 未入测队列：`{count('unqueued_unique')}` 条",
              f"URL-unique: `{count('url_unique')}` · Scanned: `{count('total_scanned')}` · Unqueued: `{count('unqueued_unique')}`",
              f"重複除外後 {count('url_unique')} · 検査済み {count('total_scanned')} · 未検査 {count('unqueued_unique')}",
@@ -118,15 +152,24 @@ def render(root: Path, status: dict, index: int) -> str:
                ("节目数|Programmes|番組数|프로그램", f"{epg.get('programmes', 0):,}")]
     lines.extend([f"<details>\n<summary>{details}</summary>", stats, " · ".join(f"{t(k)} {v}" for k,v in metrics),
                   "Fastly · " + links("live", fast) + f" · [EPG]({fast}/epg.xml.gz) · [status.json](status.json)", "</details>",
-                  '<a name="catalog"></a>', "## " + t("频道分类|Channel directory|チャンネル一覧|채널 분류"),
+                  '<a name="catalog"></a>', "## 🗂️ " + t("频道分类|Channel directory|チャンネル一覧|채널 분류"),
                   table(("cn","cn_cctv","cn_local","cn_third","cn_hq","cn_ipv4","cn_ipv6","zh","en","ja","ko","multi"))])
     provinces = cats.get("provinces", {})
-    names = [f"[{info['label']} · {slug}]({base}/playlists/provinces/{slug}.m3u) [TXT]({base}/playlists/provinces/{slug}.txt)"
-             for slug, info in sorted(provinces.items()) if info.get("streams") and all(
-                 (root / "playlists" / "provinces" / (slug + ext)).is_file() for ext in (".m3u", ".txt"))]
-    if names:
+    groups = []
+    total = 0
+    for area, slugs in AREAS:
+        names = []
+        for slug in slugs.split():
+            info = provinces.get(slug, {})
+            stem = f"playlists/provinces/{slug}"
+            if info.get("streams") and all((root / (stem + ext)).is_file() for ext in (".m3u", ".txt")):
+                name = info["label"] if not index else f"{info['label']} · {slug.title()}"
+                names.append(f"[{name}]({base}/{stem}.m3u) [TXT]({base}/{stem}.txt)")
+        if names:
+            groups.append(f"**{t(area)}**　" + "　/　".join(names))
+            total += len(names)
+    if groups:
         caption = t("按省份订阅|Provincial playlists|省・地域別|성·지역별 구독")
-        lines.extend([f"<details>\n<summary>{caption} · {len(names)} (M3U / TXT)</summary>",
-                      "\n".join("- " + name for name in names), "</details>"])
+        lines.extend([f"<details>\n<summary>🗺️ {caption} · {total} (M3U / TXT)</summary>", *groups, "</details>"])
     lines.extend(["<details>\n<summary>🔞 " + t(LABELS["adult"]) + "</summary>", table(("adult",)), "</details>"])
     return "<!-- STATS_START -->\n" + "\n\n".join(lines) + "\n<!-- STATS_END -->"
