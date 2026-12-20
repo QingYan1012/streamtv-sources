@@ -308,9 +308,18 @@ class SyncEngineTests(unittest.TestCase):
             root = pathlib.Path(td)
             for fn in ("README.md", "README.en.md", "README.ja.md", "README.ko.md"):
                 (root / fn).write_text(r"Header \1\n<!-- STATS_START -->old<!-- STATS_END -->\nFooter", encoding="utf-8")
-            sync._update_readmes(root, {"updated_at": r"invalid\1date", "published_streams": 128, "unique_channels": 64})
-            self.assertIn("**128**", (root / "README.md").read_text(encoding="utf-8"))
+            sync._update_readmes(root, {"updated_at": r"invalid\1date", "published_streams": 128, "unique_channels": 64, "raw_collected": 731240, "url_unique": 204041, "total_scanned": 78000, "unqueued_unique": 126041, "healthy_streams": 33151})
+            zh_readme = (root / "README.md").read_text(encoding="utf-8")
+            self.assertIn("**128**", zh_readme)
             self.assertIn("**128**", (root / "README.ja.md").read_text(encoding="utf-8"))
+            self.assertIn("去重已测：`78,000` 条", zh_readme)
+            self.assertNotIn("去重待测", zh_readme)
+            self.assertIn("URL去重：`204,041` 条", zh_readme)
+            self.assertIn("未入测队列：`126,041` 条", zh_readme)
+            en_readme = (root / "README.en.md").read_text(encoding="utf-8")
+            self.assertIn("Scanned: `78,000`", en_readme)
+            self.assertIn("URL-unique: `204,041`", en_readme)
+            self.assertIn("Unqueued: `126,041`", en_readme)
 
     def test_07_live_async_2hop_tls_keepalive_chunked_and_ssrf_redirect(self) -> None:
         srv = _LocalHlsServer(use_tls=True, seg_size_packets=3400)
@@ -366,6 +375,11 @@ class SyncEngineTests(unittest.TestCase):
             st = json.loads((root / "status.json").read_text(encoding="utf-8"))
             self.assertEqual(st["published_streams"], 1)
             self.assertEqual(st["cctv_high_bitrate_streams"], 1)
+            self.assertEqual(st["url_unique"], 1)
+            self.assertEqual(st["total_scanned"], 1)
+            self.assertEqual(st["unqueued_unique"], 0)
+            self.assertIn("去重已测：`1` 条", (root / "README.md").read_text(encoding="utf-8"))
+            self.assertNotIn("去重待测", (root / "README.md").read_text(encoding="utf-8"))
 
             # Circuit breaker: existing live.m3u > 10KB and 0 healthy streams must abort with exit code 1
             big_content = "#EXTM3U\n" + ("#EXTINF:-1,CCTV-1\nhttp://1.1.1.1/a.m3u8\n" * 400)

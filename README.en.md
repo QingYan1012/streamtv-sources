@@ -13,7 +13,7 @@ Automated 24/7 IPTV source aggregator (every 6 hours) that searches **GitHub, Gi
 <!-- STATS_START -->
 ## Available Streams Summary
 
-> Last Updated: `2026-12-19 22:04 UTC` (`2026-12-20 06:04 UTC+8`) | Active Sources: `317/327` | Collected: `731,240` | Scanned: `78,000` | Healthy: `33,151` | High-Bitrate: `17,152` (CCTV HQ `1,981`)
+> Last Updated: `2026-12-19 22:04 UTC` (`2026-12-20 06:04 UTC+8`) | Active Sources: `317/327` | Collected: `731,240` | URL-unique: `204,041` | Scanned: `78,000` | Unqueued: `126,041` | Healthy: `33,151` | High-Bitrate: `17,152` (CCTV HQ `1,981`)
 
 | Category | File | Streams | Notes |
 | :--- | :--- | ---: | :--- |
