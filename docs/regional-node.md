@@ -1,0 +1,83 @@
+# StreamTV 国内检测节点
+
+先使用 Windows。国内电脑和云服务器二选一，同一时刻只运行一个国内节点。脚本不需要主仓库写入权限，不开放入站服务。以下部署命令仅供批准上线后执行。
+
+## 1. 为两个节点配置私有交换仓库
+
+1. 创建单独的 GitHub 私有仓库，例如 OWNER/streamtv-relay，初始化 README，不放代码和其他资料。创建一个标签为 streamtv-node 的普通可更新 Release。不要开启不可变发布。也可以在拥有该私有仓库权限的终端运行以下命令。
+
+   ```sh
+   gh release create streamtv-node -R OWNER/streamtv-relay --title "StreamTV data" --notes "Private data exchange"
+   ```
+
+2. 为节点和主仓库各准备一枚不同的细粒度 GitHub 令牌。各自只选上述私有交换仓库，授予 Contents 读写权限，设置到期日。不要给令牌主仓库写权限，不要把令牌写入代码、命令行、聊天或版本库。
+3. 在主仓库 Settings → Secrets and variables → Actions 配置变量 REGION_REPO（值为 OWNER/streamtv-relay）和密钥 REGION_TOKEN（主仓库侧的交换令牌）。国内节点用自己的令牌。仅将经过审核的代码合入受信任的默认分支。
+4. 将完整补丁应用于主仓库对应版本，再按授权发布。脚本与工作流应同时更新。若主仓库已经应用旧版补丁，先合并差异，避免重复应用。补丁以 08dca4b 为基线。
+5. 交换文件为 candidates.json.gz 和 domestic.json.gz，更新时覆盖同名附件。候选文件含原始播放地址，可能带临时参数，应限制私有仓库成员。回传文件仅含本轮标识、候选编号、检测指标、时间和清单摘要。节点不下载执行源码。节点与 Actions 须能访问 GitHub API 和 Release 附件。
+
+## 2. Windows 本机
+
+解压整个节点包，保留 scripts 目录。安装 Python 3.12、GitHub CLI 和受支持的 FFmpeg，确保 python、gh 和 ffmpeg 可通过 PATH 找到。在解压目录打开 PowerShell。
+
+```powershell
+python --version
+gh --version
+ffmpeg -version
+.\scripts\start-node.ps1 -Repo OWNER/streamtv-relay -Workers 64
+```
+
+按提示输入节点令牌。脚本只在当前进程环境中临时使用它，不自动保存凭证或注册开机任务。首次应在交换仓库已有候选文件后启动。加 -Once 可以只检查一次。常驻模式每 90 秒检查一次附件编号，未变化则不重复下载。按 Ctrl+C 停止。电脑需要在准备时段保持唤醒，关机或睡眠期间无法检测。监控页面在成功发布后显示实际检测时间，不提供实时心跳。
+
+使用 Python 直连套接字检测。关闭全局 VPN 或透明代理，确认实际出口位于中国大陆。若 GitHub 访问依赖代理，仅为 GitHub CLI 配置网络。程序不会自行判定真实出口国家。海外标签代表 GitHub 托管运行器的网络，地区可能变化。两个节点共同使用采集端已入队的非成人候选，采集端未入队的地址和部分 IPv6 地址不会传送。
+
+## 3. 云服务器替代本机
+
+优先试用中国内地、普通 BGP、2 核 4 GiB 的 Ubuntu 24.04 LTS 实例。先验证能访问交换仓库并下载附件。不要把云机房结果当作家庭宽带结果。若需要原生 IPv6，另选支持公网 IPv6 的实例与网络。无需为检测程序开放入站端口，管理入口仅对管理员开放。确认供应商允许计划中的合法媒体可用性检测，控制并发及流量，初期可把服务命令改为 --workers 32。
+
+将节点包解压到服务器的临时工作目录。以下命令面向全新主机，使用已有服务器前请先备份同名文件。
+
+```sh
+sudo apt-get update
+sudo apt-get install -y python3 gh ffmpeg ca-certificates
+sudo useradd --system --user-group --home-dir /var/lib/streamtv --shell /usr/sbin/nologin streamtv
+sudo install -d /opt/streamtv/scripts
+sudo install -m 0644 scripts/*.py /opt/streamtv/scripts/
+sudo install -m 0644 scripts/streamtv-node.service /etc/systemd/system/
+sudo install -m 0600 /dev/null /etc/streamtv-node.env
+sudoedit /etc/streamtv-node.env
+```
+
+在受保护的环境文件中填写以下两行，替换占位符。
+
+```ini
+REGION_REPO=OWNER/streamtv-relay
+REGION_TOKEN=REPLACE_LOCALLY
+```
+
+切换前停止 Windows 节点。检查本机 gh 版本支持 gh release download、gh release upload --clobber 和 gh api --jq。
+
+```sh
+sudo systemctl daemon-reload
+sudo systemctl enable --now streamtv-node
+sudo journalctl -u streamtv-node -f
+```
+
+回退时运行 sudo systemctl disable --now streamtv-node，再启动 Windows 节点。若环境不再使用，撤销相应令牌。
+
+## 4. 验收与运行边界
+
+北京时间 02:37、08:37、14:37、20:37 计划开始准备。目标发布时刻为 03:37、09:37、15:37、21:37。任务排队、网络和 CDN 缓存可能造成延迟。准备任务上限 45 分钟，发布任务单独等待目标时间，等待占用运行器时间。国内检测最多约 25 分钟，协调器从启动起等待本轮结果最多约 37 分钟，单次传输可能略超时。首次没有国内结果时只发布海外包。国内缺席或通过数跌至上次一半以下时保留已有国内和双区数据，监控标为沿用上轮。不同步修改现有 live 订阅。
+
+核对 status.json 的 regions.domestic 和 regions.overseas。state 为 ready 表示该轮结果已采用，stale 表示沿用上轮，unavailable 表示从未取得可发布结果。checked 与 passed 统计实际入测和通过的普通地址，非全部采集数。每区最多再抽 6 条用 FFmpeg 解码 3 帧，sample 作为诊断，不表示逐条完整解码。高码率或高清判定沿用仓库规则。每区的订阅都可能含国内外节目，地区表示检测网络。
+
+| 文件名（位于 playlists/） | 规则 |
+|---|---|
+| domestic | 国内节点优选 |
+| overseas | 海外运行器优选 |
+| global | 同一轮同一候选地址在两端均通过，按较慢一端延迟排序 |
+| domestic_hq | 国内通过的高清或高码率线路 |
+| overseas_hq | 海外通过的高清或高码率线路 |
+
+每个文件均生成 .m3u 和 .txt。首轮未发布前没有有效的新订阅链接。可在门户「核心分类与双栈订阅包」复制地址。
+
+参考 [GitHub CLI 上传附件](https://cli.github.com/manual/gh_release_upload)、[GitHub CLI 下载附件](https://cli.github.com/manual/gh_release_download)、[GitHub 附件 API 权限](https://docs.github.com/en/rest/releases/assets)、[阿里云实例规格](https://help.aliyun.com/zh/simple-application-server/product-overview/instance-families/) 和 [网络限制](https://help.aliyun.com/zh/simple-application-server/product-overview/limits)。
