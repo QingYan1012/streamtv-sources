@@ -35,6 +35,8 @@ M3U のリンクをプレーヤーに登録します。対応機器では TXT �
 | 中国本土向け HD 🟡 | 1,034 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/domestic_hq.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/domestic_hq.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/domestic_hq.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/domestic_hq.txt) |
 | 海外向け HD | 16,528 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas_hq.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas_hq.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_hq.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_hq.txt) |
 
+*未配信 · 中国本土・安定版 🟡 / 海外・安定版 / 両地域・安定版 🟡*
+
 <details>
 <summary>M3U 読み取り・クリックで拡大</summary>
 
@@ -134,7 +136,7 @@ https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overse
 
 ### 直近 7 回の公開
 
-| 公開 (UTC+8) | 配信 | 追加 / 削除 | 正常率 |
+| 公開 (UTC+8) | 配信 | 追加 / 削除 | 候補採用率 |
 |---|---:|---:|---:|
 | 12-21 04:37 | 29,415 | +4,718 / −4,673 | 34.32% (+0.15 pp) |
 | 12-20 21:37 | 29,370 | +6,980 / −2,664 | 34.17% (-6.30 pp) |
@@ -145,6 +147,23 @@ https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overse
 | 12-17 04:12 | 22,630 | +4,374 / −4,597 | 37.24% (+0.18 pp) |
 
 一時パラメータを含む URL で比較します。pp はパーセントポイントです。
+
+### 再検査と安定性
+
+> ⚠️ 国内結果なし。接続と送信を確認してください · 前回検査 2026-12-20 21:19
+
+海外からの再検査 **—** · URL 維持率 **84.09%** · 公開遅延 **3638 s**
+
+候補率は別枠を含み、再生率とは異なります。下表は当回有効なノードの通常 URL 検査で集計します。
+
+30 日の記録 · 国内結果取得 **50.0% (1/2)** · 定刻公開（遅延 60 秒未満） **50.0% (1/2)**
+
+| ノード | 7d | 30d | 隔離 |
+|---|---:|---:|---:|
+| 中国本土向け | — | — | — |
+| 中国本土以外向け | — | — | — |
+
+安定版は今回合格、7 日で 3 回以上かつ 80% 以上、30 日で 70% 以上。導入時から集計。
 
 <details>
 <summary>収集統計とミラー</summary>

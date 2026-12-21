@@ -35,6 +35,8 @@ On mobile, choose your current region. For travel, use the shared feed verified 
 | Mainland China · HD 🟡 | 1,034 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/domestic_hq.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/domestic_hq.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/domestic_hq.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/domestic_hq.txt) |
 | Overseas · HD | 16,528 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas_hq.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas_hq.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_hq.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_hq.txt) |
 
+*Not yet available · Mainland stable 🟡 / Overseas stable / Both regions stable 🟡*
+
 <details>
 <summary>Scan an M3U code · Click to enlarge</summary>
 
@@ -134,7 +136,7 @@ Each point is one release. Unique healthy streams across all sections are divide
 
 ### Last seven releases
 
-| Release (UTC+8) | Streams | Added / removed | Health |
+| Release (UTC+8) | Streams | Added / removed | Candidate yield |
 |---|---:|---:|---:|
 | 12-21 04:37 | 29,415 | +4,718 / −4,673 | 34.32% (+0.15 pp) |
 | 12-20 21:37 | 29,370 | +6,980 / −2,664 | 34.17% (-6.30 pp) |
@@ -145,6 +147,23 @@ Each point is one release. Unique healthy streams across all sections are divide
 | 12-17 04:12 | 22,630 | +4,374 / −4,597 | 37.24% (+0.18 pp) |
 
 URLs are compared exactly, including temporary parameters. pp means percentage points.
+
+### Playback and reliability
+
+> ⚠️ No current domestic result. Check node availability and delivery. · Last check 2026-12-20 21:19
+
+Main feed overseas retest **—** · URL retention **84.09%** · Release delay **3638 s**
+
+Candidate yield includes separate feeds. It does not measure playback. Rolling rates use regular URL checks from current nodes.
+
+Recorded releases in 30 days · Domestic delivery **50.0% (1/2)** · On time (<60 s late) **50.0% (1/2)**
+
+| Node | 7d | 30d | Quarantine |
+|---|---:|---:|---:|
+| Mainland China | — | — | — |
+| Outside mainland China | — | — | — |
+
+Stable feeds require a current pass, ≥3 tests in 7 days with ≥80% passes, and ≥70% in 30 days. Tracking starts at rollout.
 
 <details>
 <summary>Collection details and mirrors</summary>

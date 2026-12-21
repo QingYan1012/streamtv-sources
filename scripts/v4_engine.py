@@ -859,6 +859,7 @@ class ProbeBudget:
         self.started = 0
         self.retry_limit = retry_limit
         self.timeouts = []
+        self.failures = collections.Counter()
 
     def start(self):
         if time.monotonic() >= self.deadline:
@@ -868,37 +869,74 @@ class ProbeBudget:
 
 
 def failed_probe(entry, exc, budget):
-    if (budget and isinstance(exc, TimeoutError) and str(exc) != "dead host"
-            and len(budget.timeouts) < budget.retry_limit):
-        budget.timeouts.append(entry.url)
+    import socket
+    if budget:
+        kind = ("host_skip" if str(exc) == "dead host" else
+                "timeout" if isinstance(exc, TimeoutError) else
+                "dns" if isinstance(exc, socket.gaierror) else
+                "network" if isinstance(exc, OSError) else "other")
+        budget.failures[kind] += 1
+        if kind in ("timeout", "network", "dns") and len(budget.timeouts) < budget.retry_limit:
+            budget.timeouts.append(entry.url)
+    return entry, False
+
+
+def rejected(entry, budget, kind):
+    if budget:
+        budget.failures[kind] += 1
     return entry, False
 
 
 def _run_partition(task):
     import copy
-    entries, probe, timeout, workers, deadline, retry_cap, base = task
-    # Stop issuing requests early enough to finish the last in-flight HLS chain.
+    entries, probe, timeout, workers, deadline, retry_cap = task
     cutoff = deadline - 2 * timeout
     budget = ProbeBudget(cutoff, retry_cap)
-    retry = ProbeBudget(cutoff)
+    retry = ProbeBudget(cutoff - 6)
 
     async def scan():
-        async def batch(items, counter):
-            if not items or time.monotonic() >= cutoff:
-                return []
-            return await probe([copy.copy(e) for e in items], timeout=timeout,
-                               concurrency=workers, budget=counter)
-
-        passed = await batch(entries[:base], budget)
-        timed_out = set(budget.timeouts)
-        recovered = await batch([e for e in entries[:base] if e.url in timed_out], retry)
-        passed.extend(recovered)
-        budget.retry_limit = 0
-        passed.extend(await batch(entries[base:], budget))
-        return passed, len(recovered)
+        passed = []
+        recovered = 0
+        speed = workers
+        size = max(512, workers * 32)
+        for pos in range(0, len(entries), size):
+            if time.monotonic() >= cutoff:
+                break
+            chunk = entries[pos:pos+size]
+            before = budget.started
+            budget.timeouts.clear()
+            found = await probe([copy.copy(e) for e in chunk], timeout=timeout,
+                                concurrency=speed, budget=budget)
+            passed.extend(found)
+            n = budget.started - before
+            if not n:
+                break
+            anomalous = n >= 128 and len(found) < n * .005
+            if anomalous:
+                speed = max(workers // 2, 1)
+            elif len(found) >= n * .04:
+                speed = min(workers, speed + max(1, workers // 4))
+            left = max(0, retry_cap - retry.started)
+            if left and retry.deadline > time.monotonic() and (anomalous or budget.timeouts):
+                if anomalous:
+                    await asyncio.sleep(1)
+                seen = {e.url for e in found}
+                slow = set(budget.timeouts)
+                candidates = [e for e in chunk[:n] if e.url not in seen and
+                              (e.url in slow or anomalous)]
+                limit = min(left, max(4, n // (20 if anomalous else 60)))
+                if candidates:
+                    sample = candidates[::max(1, len(candidates)//limit)][:limit]
+                    extra = await probe([copy.copy(e) for e in sample], timeout=6,
+                                        concurrency=max(2, speed//2), budget=retry)
+                    passed.extend(extra)
+                    recovered += len(extra)
+            if n < len(chunk):
+                break
+        return passed, recovered
 
     passed, recovered = asyncio.run(scan())
-    return passed, budget.started, retry.started, recovered
+    return passed, budget.started, retry.started, recovered, budget.failures
 
 
 def run_probes(entries, probe, timeout, workers, deadline):
@@ -906,16 +944,13 @@ def run_probes(entries, probe, timeout, workers, deadline):
     queued = len(entries)
     count = min(4, os.cpu_count() or 1, max(1, workers // 16)) if queued >= 1024 else 1
     parts = [[] for _ in range(count)]
-    bases = [0] * count
-    for i, e in enumerate(entries):
+    for e in entries:
         host = urllib.parse.urlsplit(e.url).netloc
         index = zlib.adler32(host.encode()) % count
         parts[index].append(e)
-        if i < 78_000:
-            bases[index] += 1
     active = max(1, sum(bool(part) for part in parts))
-    tasks = [(part, probe, timeout, max(16, workers // active), deadline, 600 // active, base)
-             for part, base in zip(parts, bases) if part]
+    tasks = [(part, probe, timeout, max(16, workers // active), deadline, max(1, min(2400, max(600, queued // 50)) // active))
+             for part in parts if part]
     if len(tasks) > 1:
         with concurrent.futures.ProcessPoolExecutor(
                 max_workers=active, mp_context=multiprocessing.get_context("spawn")) as executor:
@@ -925,8 +960,10 @@ def run_probes(entries, probe, timeout, workers, deadline):
     passed = []
     checked = set()
     attempts = recovered = 0
-    for task, (ok, started, retries, saved) in zip(tasks, results):
+    failures = collections.Counter()
+    for task, (ok, started, retries, saved, errors) in zip(tasks, results):
         passed.extend(ok)
+        failures.update(errors)
         checked.update(e.url for e in task[0][:started])
         attempts += retries
         recovered += saved
@@ -934,7 +971,7 @@ def run_probes(entries, probe, timeout, workers, deadline):
     stats = {"probe_queued": queued, "probe_passed": len(passed),
              "probe_pass_pct": percent(len(passed), len(entries)),
              "probe_deferred": queued - len(entries), "probe_retries": attempts,
-             "probe_recovered": recovered}
+             "probe_recovered": recovered, "probe_failures": dict(failures)}
     print("[probe]", stats, flush=True)
     return passed, stats
 

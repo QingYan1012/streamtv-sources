@@ -35,7 +35,7 @@ on:
       workers:
         description: 'Async 2-hop probing concurrency'
         required: false
-        default: '320'
+        default: '256'
         type: string
       max_auto_upstreams:
         description: 'Max yield-ranked auto-discovered upstreams retained'
@@ -106,8 +106,9 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REGION_REPO: ${{ vars.REGION_REPO }}
           REGION_TOKEN: ${{ secrets.REGION_TOKEN }}
+          STREAMTV_SLOT: ${{ steps.gate.outputs.slot }}
           STREAMTV_JOB: ${{ github.run_id }}-${{ github.run_attempt }}
-          INPUT_WORKERS: ${{ inputs.workers || '320' }}
+          INPUT_WORKERS: ${{ inputs.workers || '256' }}
           INPUT_MAX: ${{ inputs.max_auto_upstreams || '300' }}
         run: |
           DISC_FLAG="--discover"
@@ -121,7 +122,7 @@ jobs:
             --workers "$INPUT_WORKERS" \
             --max-per-channel 20 \
             --max-auto-upstreams "$INPUT_MAX" \
-            --timeout 2.6 \
+            --timeout 3.0 \
             ${DISC_FLAG}
 
       - name: Package all outputs including hidden stability data

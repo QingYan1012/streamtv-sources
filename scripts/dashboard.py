@@ -23,6 +23,10 @@ def history(old, status):
     if scanned and "healthy_streams" in status:
         item = points.setdefault(now.isoformat(), {})
         item.update(time=now.isoformat(), healthy=status["healthy_streams"], scanned=scanned)
+        if status.get("release_slot"):
+            item["delay"] = max(0, int((now - dt(status["release_slot"])).total_seconds()))
+        if status.get("regions", {}).get("domestic", {}).get("state"):
+            item["domestic_ready"] = status["regions"]["domestic"]["state"] == "ready"
         for key in ("published_streams", "unique_channels", "high_bitrate_streams", "active_upstreams", "changes"):
             if key in status:
                 item[key] = status[key]

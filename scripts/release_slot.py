@@ -54,6 +54,9 @@ def main():
     previous = Path(sys.argv[3]).with_name("previous.m3u")
     if previous.is_file():
         status["changes"] = dashboard.changes(previous, Path("live.m3u"))
+    status["lag_seconds"] = max(0, int(dt.datetime.fromisoformat(status["updated_at"]).timestamp()-slot))
+    if "changes" in status and old.get("published_streams"):
+        status["retention_pct"] = round(100*(1-status["changes"]["removed"]/old["published_streams"]),2)
     path.write_text(json.dumps(status, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     dashboard.build(Path("."), status)
     sync._update_readmes(Path("."), status)

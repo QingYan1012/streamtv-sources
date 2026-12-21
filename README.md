@@ -35,6 +35,8 @@
 | 国内高清 🟡 | 1,034 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/domestic_hq.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/domestic_hq.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/domestic_hq.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/domestic_hq.txt) |
 | 海外高清 | 16,528 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas_hq.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas_hq.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_hq.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_hq.txt) |
 
+*待发布 · 国内稳定版 🟡 / 海外稳定版 / 双区稳定版 🟡*
+
 <details>
 <summary>扫码导入 M3U · 点图放大</summary>
 
@@ -124,9 +126,9 @@ https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overse
 
 前两项按主表频道计算，分别统计有稳定线路和有不同主机备选的频道。全量覆盖率按实测地址占全部去重地址的比例计算。节点覆盖率只比较分给该节点的候选地址。
 
-### 近 7 天与 30 天 · 去重后健康线路占比 · 34.32%
+### 近 7 天与 30 天 · 候选通过率（去重后） · 34.32%
 
-![近 7 天与 30 天 · 去重后健康线路占比](docs/dashboard/trends-zh.svg)
+![近 7 天与 30 天 · 候选通过率（去重后）](docs/dashboard/trends-zh.svg)
 
 一个点代表一次发布。全量测活通过且去重的线路数除以实测地址数，包含独立分区。空白处没有记录。 [JSON](docs/dashboard/history.json)
 
@@ -134,7 +136,7 @@ https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overse
 
 ### 最近七次正式发布
 
-| 发布 (UTC+8) | 主表线路 | 新增 / 移除 | 健康占比 |
+| 发布 (UTC+8) | 主表线路 | 新增 / 移除 | 候选通过率（去重后） |
 |---|---:|---:|---:|
 | 12-21 04:37 | 29,415 | +4,718 / −4,673 | 34.32% (+0.15 pp) |
 | 12-20 21:37 | 29,370 | +6,980 / −2,664 | 34.17% (-6.30 pp) |
@@ -145,6 +147,23 @@ https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overse
 | 12-17 04:12 | 22,630 | +4,374 / −4,597 | 37.24% (+0.18 pp) |
 
 按主表播放地址比较，临时参数变化也会计入。pp 表示百分点。
+
+### 订阅复测与稳定性
+
+> ⚠️ 未收到本轮有效国内结果，节点可能离线或回传超时 · 上次检测 2026-12-20 21:19
+
+主表海外复测 **—** · 原地址保留 **84.09%** · 发布延迟 **3638 s**
+
+候选通过率包含独立分区，不能代表订阅播放成功率。下表只统计本轮有效节点的普通线路，时间窗口按实测次数加权。
+
+近 30 天有记录的发布 · 国内有效回传 **50.0% (1/2)** · 准时发布（延迟 <60 秒） **50.0% (1/2)**
+
+| 节点 | 7d | 30d | 隔离线路 |
+|---|---:|---:|---:|
+| 国内网络优选 | — | — | — |
+| 海外网络优选 | — | — | — |
+
+稳定版仅收录本轮通过、近 7 天至少实测 3 次且通过率 ≥80%、近 30 天通过率 ≥70% 的线路。数据从功能上线开始累积。
 
 <details>
 <summary>采集统计与备用线路</summary>

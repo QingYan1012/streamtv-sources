@@ -11,7 +11,7 @@ WorkingDirectory=/opt/streamtv
 EnvironmentFile=/etc/streamtv-node.env
 Environment=GH_CONFIG_DIR=/var/lib/streamtv/gh
 StateDirectory=streamtv
-ExecStart=/usr/bin/python3 -B -u /opt/streamtv/scripts/regional.py node --workers 64
+ExecStart=/usr/bin/python3 -B -u /opt/streamtv/scripts/regional.py node --workers 32
 Restart=on-failure
 RestartSec=45
 PrivateTmp=true

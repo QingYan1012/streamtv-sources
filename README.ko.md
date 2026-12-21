@@ -35,6 +35,8 @@ M3U 링크를 복사해 플레이어에 등록하세요. 지원하는 TV 박스�
 | 중국 본토 HD 🟡 | 1,034 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/domestic_hq.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/domestic_hq.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/domestic_hq.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/domestic_hq.txt) |
 | 해외 HD | 16,528 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas_hq.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas_hq.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_hq.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_hq.txt) |
 
+*아직 제공되지 않음 · 중국 안정판 🟡 / 해외 안정판 / 양 지역 안정판 🟡*
+
 <details>
 <summary>M3U QR 코드 · 누르면 확대</summary>
 
@@ -134,7 +136,7 @@ https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overse
 
 ### 최근 게시 7회
 
-| 게시 (UTC+8) | 스트림 | 추가 / 제외 | 정상 비율 |
+| 게시 (UTC+8) | 스트림 | 추가 / 제외 | 후보 통과율 |
 |---|---:|---:|---:|
 | 12-21 04:37 | 29,415 | +4,718 / −4,673 | 34.32% (+0.15 pp) |
 | 12-20 21:37 | 29,370 | +6,980 / −2,664 | 34.17% (-6.30 pp) |
@@ -145,6 +147,23 @@ https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overse
 | 12-17 04:12 | 22,630 | +4,374 / −4,597 | 37.24% (+0.18 pp) |
 
 임시 매개변수를 포함한 전체 URL을 비교합니다. pp는 퍼센트포인트입니다.
+
+### 재검사 및 안정성
+
+> ⚠️ 국내 결과 없음. 연결 및 전송 확인 · 마지막 검사 2026-12-20 21:19
+
+메인 해외 재검사 **—** · 주소 유지율 **84.09%** · 배포 지연 **3638 s**
+
+후보 비율에는 별도 목록이 포함되며 재생률과 다릅니다. 현재 결과가 있는 노드의 일반 검사 기준입니다.
+
+30일간 기록 · 국내 수신 **50.0% (1/2)** · 정시 배포 (지연 60초 미만) **50.0% (1/2)**
+
+| 노드 | 7d | 30d | 격리 |
+|---|---:|---:|---:|
+| 중국 본토용 | — | — | — |
+| 중국 본토 외 지역용 | — | — | — |
+
+안정판은 이번 검사 통과, 7일 3회 이상 및 80% 이상, 30일 70% 이상이 필요합니다. 도입일부터 집계합니다.
 
 <details>
 <summary>수집 통계 및 미러</summary>

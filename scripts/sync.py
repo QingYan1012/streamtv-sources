@@ -248,27 +248,27 @@ class AsyncHttpPool:
         while len(buf) < max_bytes and (piece := await r.read(min(8192, max_bytes - len(buf)))): buf.extend(piece)
         return bytes(buf), False
 async def _probe_one_async(entry: ChannelEntry, pool: AsyncHttpPool, timeout: float, budget=None) -> tuple[ChannelEntry, bool]:
-    if "[not 24/7]" in (low_n := entry.name.lower()) or "[geo-blocked]" in low_n: return entry, False
+    if "[not 24/7]" in (low_n := entry.name.lower()) or "[geo-blocked]" in low_n: return v4_engine.rejected(entry, budget, "media")
     entry._tok, entry._m3u, entry._txt, started, cur_url, seg_dur, resolved_first = 0, "", "", time.monotonic(), entry.url, 0.0, ""
     try:
         async with asyncio.timeout(timeout * 1.9):
             for hop in range(3):
                 t0, (status, hdrs, chunk, final_u) = time.monotonic(), await pool.fetch(cur_url, timeout=timeout, max_bytes=12288 if hop > 0 else 16384, use_range=(hop > 0 and not cur_url.lower().split("?", 1)[0].endswith((".m3u8", ".m3u"))), shared=(hop > 0))
                 dt0, resolved_first = max(0.005, time.monotonic() - t0), (final_u if hop == 0 else resolved_first)
-                if not (200 <= status < 300) or not chunk: return entry, False
+                if not (200 <= status < 300) or not chunk: return v4_engine.rejected(entry, budget, "http" if status >= 400 else "empty")
                 if chunk.lstrip(b"\xef\xbb\xbf \t\r\n")[:7].upper() == b"#EXTM3U":
-                    if hop == 2 or not (res_t := _select_best_hls_target(chunk.decode("utf-8-sig", errors="ignore"), final_u))[0]: return entry, False
+                    if hop == 2 or not (res_t := _select_best_hls_target(chunk.decode("utf-8-sig", errors="ignore"), final_u))[0]: return v4_engine.rejected(entry, budget, "media")
                     entry.bitrate_kbps, entry.height, entry.fps, entry.resolution, cur_url, seg_dur = max(entry.bitrate_kbps, res_t[2]), max(entry.height, res_t[3]), max(entry.fps, res_t[4]), (entry.resolution or res_t[5]), (res_t[0] or ""), res_t[1]
                 else:
-                    if not (ok_h := _inspect_media_chunk(chunk, hdrs.get("content-type", "")))[0] or (ok_h[5] and _is_ad_str(ok_h[5])): return entry, False
+                    if not (ok_h := _inspect_media_chunk(chunk, hdrs.get("content-type", "")))[0] or (ok_h[5] and _is_ad_str(ok_h[5])): return v4_engine.rejected(entry, budget, "media")
                     if ok_h[2] > 0 and ok_h[3] > 0: entry.height, entry.fps, entry.resolution = max(entry.height, ok_h[3]), max(entry.fps, ok_h[4]), f"{ok_h[2]}x{ok_h[3]}"
                     if ok_h[5] and (sdt_fix := v4_engine.reconcile_sdt_channel(entry.name, ok_h[5])): entry.name, entry.group = (sn := clean_channel_name(sdt_fix)), infer_group(sn, entry.group)
                     if hop > 0 and seg_dur >= 0.4 and (tb := _parse_total_segment_bytes(hdrs)) >= 4096 and 120 <= (est := int((tb * 8) / (seg_dur * 1000.0))) <= 120_000: entry.bitrate_kbps = max(entry.bitrate_kbps, est)
                     if ok_h[1]: entry.bitrate_kbps, (entry.height, entry.resolution) = max(entry.bitrate_kbps, 6500 if hop == 0 else entry.bitrate_kbps), ((1080, entry.resolution or "1920x1080") if entry.height < 1080 else (entry.height, entry.resolution))
                     elif hop == 0 and len(chunk) >= 12288 and dt0 < 0.08 and entry.bitrate_kbps == 0: entry.bitrate_kbps = 3200
                     break
-            else: return entry, False
-        if v4_engine.is_mismatched_channel_url(entry.name, res_u := (normalize_stream_url(resolved_first or entry.url) or entry.url)): return entry, False
+            else: return v4_engine.rejected(entry, budget, "media")
+        if v4_engine.is_mismatched_channel_url(entry.name, res_u := (normalize_stream_url(resolved_first or entry.url) or entry.url)): return v4_engine.rejected(entry, budget, "media")
         (setattr(entry, "height", hit_q[0]), setattr(entry, "resolution", entry.resolution or hit_q[1])) if (hit_q := next(((mh, dr) for mk, mh, dr in ((18000, 2160, "3840x2160"), (3500, 1080, "1920x1080"), (2000, 720, "1920x1080" if entry.height >= 1080 else "1280x720")) if entry.bitrate_kbps >= mk and (entry.height < mh if mh >= 1080 else entry.height == 0)), None)) else None
         return setattr(entry, "resolved_url", res_u) or setattr(entry, "latency_ms", int((time.monotonic() - started) * 1000)) or (entry, True)
     except (Exception, asyncio.CancelledError) as exc: return v4_engine.failed_probe(entry, exc, budget)  # noqa: BLE001
@@ -401,7 +401,7 @@ def _load_marked_sections(file_path: Path, marker: str, clean_fn: object) -> tup
     return (cm := clean_fn(manual)), [u for u in clean_fn(auto) if u not in set(cm)]  # type: ignore[operator]
 load_upstream_sections, load_index_sections, load_epg_sections = (lambda p: _load_marked_sections(p, DISCOVERY_MARKER, dedupe_upstream_urls)), (lambda p: _load_marked_sections(p, INDEX_DISCOVERY_MARKER, _clean_page_urls)), (lambda p: _load_marked_sections(p, EPG_DISCOVERY_MARKER, dedupe_epg_urls))
 save_upstream_sections, save_index_sections, save_epg_sections = (lambda p, m, a: _save_marked_sections(p, "# 每行一个上游直播源地址（支持 M3U / M3U8 / TXT 格式，# 开头为注释）", DISCOVERY_MARKER, m, a, dedupe_upstream_urls)), (lambda p, m, a: _save_marked_sections(p, "# 非 GitHub 仓库的公开直播源索引页、论坛或导航站（每行一个 URL）", INDEX_DISCOVERY_MARKER, m, a, _clean_page_urls)), (lambda p, m, a: _save_marked_sections(p, "# 每行一个上游 EPG 电子节目单地址（支持 XMLTV .xml / .xml.gz 格式，# 开头为注释）", EPG_DISCOVERY_MARKER, m, a, dedupe_epg_urls))
-_retain_with_grace = lambda cands, manual_set, auto_set, counts, prev_streaks, cap: (ns := {}, sorted([u for u in cands if u not in manual_set and (counts.get(u, 0) > 0 or (u in auto_set and (st := prev_streaks.get(u, 0) + 1) < 2 and ns.setdefault(u, st) < 2))], key=lambda u: (-counts.get(u, 0), u not in auto_set))[:cap], ns)[1:]
+_retain_with_grace = lambda cands, manual_set, auto_set, counts, prev_streaks, cap: (ns := {}, sorted([u for u in cands if u not in manual_set and (counts.get(u, 0) > 0 or (u in auto_set and (st := prev_streaks.get(u, 0) + 1) < 2 and ns.setdefault(u, st) < 2))], key=lambda u: (-regional.source_score(u, counts.get(u, 0)), u not in auto_set))[:cap], ns)[1:]
 _xml_esc, _day_tz_base = (lambda s: s.replace("&amp;", "&").replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;")), functools.lru_cache(512)(lambda ymd, tz: _try(lambda: dt.date(int(ymd[:4]), int(ymd[4:6]), int(ymd[6:8])).toordinal() * 1440 - ((int(tz[1:3]) * 60 + int(tz[3:5])) * (-1 if tz[0] == "-" else 1) if (len(tz) == 5 and tz[0] in "+-" and tz[1:].isdigit()) else 0), 0, ValueError))
 _xmltv_utc_min = lambda ts: 0 if (len(s := ts.strip()) < 12 or not s[:12].isascii() or not s[:12].isdigit()) else _day_tz_base(s[:8], (s[14:].strip() if len(s) > 14 else s[12:].strip())[:5]) + int(s[8:10]) * 60 + int(s[10:12])
 def sync_epg_bundle(root: Path, *, repo: str, branch: str, discovered_epg: list[str], channels: list[ChannelEntry], prev_streaks: dict[str, int], merge_only: bool = False, max_auto_epg: int = 80, include_official: bool = False) -> tuple[str, dict[str, object], dict[str, int]]:
@@ -441,7 +441,7 @@ def _update_readmes(root: Path, status: dict) -> None:
 _can_connect_v6 = lambda: any(_try(lambda h=host: (s := socket.create_connection((h, 443), timeout=0.8), s.close(), True)[2], False, OSError) for host in ("2400:3200::1", "2606:4700:4700::1111"))
 def main() -> int:
     global _ACTIVE_ALIASES, _EXTRA_BL, _EXTRA_WL, _LITE_ORDER, _STABILITY_MAP
-    deadline, ap = time.monotonic() + 32 * 60, argparse.ArgumentParser(description="High-throughput async IPTV & EPG aggregator, prober & packager.")
+    deadline, ap = regional.deadline(32 * 60, 150), argparse.ArgumentParser(description="High-throughput async IPTV & EPG aggregator, prober & packager.")
     [ap.add_argument(flag, **kw) for flag, kw in (("--root", {"default": "."}), ("--repo", {"default": "QingYan1012/streamtv-sources"}), ("--branch", {"default": "main"}), ("--discover", {"action": "store_true"}), ("--merge-only", {"action": "store_true"}), ("--timeout", {"type": float, "default": 2.6}), ("--workers", {"type": int, "default": 192}), ("--max-per-channel", {"type": int, "default": 20}), ("--max-auto-upstreams", {"type": int, "default": 300}))]
     root, upstream_file, idx_file, status_file, by_url, seen_chunks = Path((args := ap.parse_args()).root), Path(args.root) / "upstream.txt", Path(args.root) / "index_pages.txt", Path(args.root) / "status.json", {}, {}
     (_ACTIVE_ALIASES, _EXTRA_BL, _EXTRA_WL, _LITE_ORDER), _STABILITY_MAP, _, _, _ = v4_engine.load_v4_rules(root), v4_engine.load_stability_table(root), normalize_name.cache_clear(), clean_channel_name.cache_clear(), is_invalid_or_private_stream.cache_clear()
@@ -468,7 +468,7 @@ def main() -> int:
         valid_auto = [u for u in dict.fromkeys([*auto_urls, *discovered]) if u in valid_auto_set]
     seen_chunks.clear(), _PL_TPL_CACHE.clear(), _PKG_CACHE.clear(), _RENDER_FAST.clear(), _parse_m3u_chunk.cache_clear(), _parse_m3u_pair.cache_clear(), infer_hint_quality.cache_clear()
     has_v6, url_unique_n, b_cap, c_cap, ad_q, ov_q, per_ch, unique_entries, v6_fb = (args.merge_only or _can_connect_v6()), len(by_url), max(48, args.max_per_channel * 3), max(80, args.max_per_channel * 5), 0, 0, {}, [], []
-    for e in v4_engine.probe_order(by_url.values(), _STABILITY_MAP, _quality_tier, normalize_name, classify_cn_bucket):
+    for e in regional.order(root, by_url.values(), _STABILITY_MAP, _quality_tier, normalize_name, classify_cn_bucket):
         adlt, nch, asian = (ad0 := is_adult_entry(e)), (nc0 := normalize_name(e.name)), (not ad0 and classify_language(e) in ("zh", "ja", "ko"))
         if not has_v6 and "://[" in e.url and not adlt and classify_language(e) == "zh" and len(v6_fb) < 3600: v6_fb.append(e)
         elif len(unique_entries) < MAX_PROBE_QUEUE and (has_v6 or "://[" not in e.url) and (not adlt or ad_q < MAX_SIDE_QUEUE) and (adlt or asian or ov_q < MAX_SIDE_QUEUE) and (cnt := per_ch.get((adlt, nch), 0)) < (c_cap if (not adlt and (e.group in ("央视频道", "卫视频道", "4K/超高清") or nch.startswith("cctv"))) else b_cap):

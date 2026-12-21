@@ -1,7 +1,7 @@
 [CmdletBinding()]
 param(
     [Parameter(Mandatory)][ValidatePattern('^[A-Za-z0-9_-]+/[A-Za-z0-9_.-]+$')][string]$Repo,
-    [ValidateRange(16,256)][int]$Workers = 64,
+    [ValidateRange(16,256)][int]$Workers = 32,
     [switch]$Once
 )
 $ErrorActionPreference = "Stop"

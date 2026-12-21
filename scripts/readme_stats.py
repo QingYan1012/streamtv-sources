@@ -12,6 +12,9 @@ CDN = "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main"
 FAST = "https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@main"
 RAW = "https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main"
 LABELS = {
+    "domestic_stable": "国内稳定版|Mainland stable|中国本土・安定版|중국 안정판",
+    "overseas_stable": "海外稳定版|Overseas stable|海外・安定版|해외 안정판",
+    "global_stable": "双区稳定版|Both regions stable|両地域・安定版|양 지역 안정판",
     "live": "全部频道|All channels|全チャンネル|전체 채널",
     "cn_lite": "电视盒子精选|TV box essentials|テレビ向け厳選|TV 박스 추천",
     "domestic": "国内网络优选|Mainland China|中国本土向け|중국 본토용",
@@ -60,7 +63,7 @@ def logbook(root, t):
     points = json.loads(file.read_text(encoding="utf8"))
     rows = ["| " + " | ".join([t("发布 (UTC+8)|Release (UTC+8)|公開 (UTC+8)|게시 (UTC+8)"),
             t("主表线路|Streams|配信|스트림"), t("新增 / 移除|Added / removed|追加 / 削除|추가 / 제외"),
-            t("健康占比|Health|正常率|정상 비율")]) + " |", "|---|---:|---:|---:|"]
+            t("候选通过率（去重后）|Candidate yield|候補採用率|후보 통과율")]) + " |", "|---|---:|---:|---:|"]
     for i in range(len(points)-1, max(-1, len(points)-8), -1):
         point = points[i]
         n = point.get("published_streams")
@@ -120,7 +123,7 @@ def render(root: Path, status: dict, index: int) -> str:
             stem = key if key in ("live", "adult") else "playlists/" + key
             meta = status if key == "live" else status.get("adult", {}) if key == "adult" else cats.get(key, {})
             total = meta.get("streams", meta.get("published_streams", 0))
-            region = key.removesuffix("_hq")
+            region = key.removesuffix("_hq").removesuffix("_stable")
             state = regions.get(region, {}).get("state")
             label = t(LABELS[key])
             if state == "stale":
@@ -145,7 +148,7 @@ def render(root: Path, status: dict, index: int) -> str:
 
     overview = t("线路、频道、高码率线路与活跃上游|Streams, channels, high bitrate and active sources|配信数・チャンネル・高ビットレート・取得元|스트림·채널·고비트레이트·활성 소스")
     label = t("完整地址与备用镜像|Copyable URLs and mirrors|URL とミラー|주소 복사 및 미러")
-    featured = ("domestic", "overseas", "global", "cn_lite", "live", "domestic_hq", "overseas_hq")
+    featured = ("domestic", "overseas", "global", "cn_lite", "live", "domestic_hq", "overseas_hq", "domestic_stable", "overseas_stable", "global_stable")
     copies = []
     available = []
     for key in featured:
@@ -204,12 +207,13 @@ def render(root: Path, status: dict, index: int) -> str:
     lines.extend(["\n".join(nodes), t("节点会检查线路能否返回媒体数据，再用 FFmpeg 抽测部分线路能否解出三帧。横线表示暂无数据，黄色表示沿用上轮结果。|Probes check media data. A decode sample passes when FFmpeg produces three frames. A dash means no data. Yellow marks retained results.|配信データの検査とは別に、FFmpeg で 3 フレームを復号できるか抜き取り検査します。横線はデータなし、黄色は前回分です。|미디어 데이터 검사와 별도로 FFmpeg가 세 프레임을 디코딩하는지 표본 검사합니다. 대시는 데이터 없음, 노란색은 이전 결과를 뜻합니다.")])
     lines.extend([image("health", t("稳定频道、多主机备选与全量检测覆盖率|Channel reliability and coverage|安定性と検査率|채널 안정성과 검사 범위")),
                   t("前两项按主表频道计算，分别统计有稳定线路和有不同主机备选的频道。全量覆盖率按实测地址占全部去重地址的比例计算。节点覆盖率只比较分给该节点的候选地址。|The first two gauges count channels with a stable route or alternate hosts. Overall coverage uses all unique URLs. Each node uses its assigned candidates.|最初の 2 項目は安定した配信先または複数ホストを持つ局の割合です。全体は重複除外後の URL、拠点別は各候補数が分母です。|앞의 두 항목은 안정적인 경로 또는 여러 호스트가 있는 채널 비율입니다. 전체는 고유 URL 수, 각 노드는 배정된 후보 수가 기준입니다.")])
-    trend_label = t("近 7 天与 30 天 · 去重后健康线路占比|7 and 30 days · Unique healthy streams per URL tested|7 日・30 日間の検査済み URL に対する重複除外後の正常配信の割合|7일 및 30일 · 검사한 URL 대비 중복 제거 후 정상 스트림 비율")
+    trend_label = t("近 7 天与 30 天 · 候选通过率（去重后）|7 and 30 days · Unique healthy streams per URL tested|7 日・30 日間の検査済み URL に対する重複除外後の正常配信の割合|7일 및 30일 · 검사한 URL 대비 중복 제거 후 정상 스트림 비율")
     ratio = status.get("healthy_streams", 0) / status["total_scanned"] if status.get("total_scanned") else None
     latest = f" · {ratio:.2%}" if ratio is not None else ""
     lines.extend(["### " + trend_label + latest, image("trends", trend_label),
                   t("一个点代表一次发布。全量测活通过且去重的线路数除以实测地址数，包含独立分区。空白处没有记录。|Each point is one release. Unique healthy streams across all sections are divided by URLs tested. Blank periods have no records.|各点は公開 1 回分です。全区分の正常配信数を重複除外後に検査した URL 数で割ります。空白は記録なしです。|점 하나는 게시 한 회차입니다. 전체 분류의 중복 제거 후 정상 스트림 수를 검사한 URL 수로 나눈 값입니다. 빈 구간은 기록이 없습니다.") + " [JSON](docs/dashboard/history.json)"])
     lines.extend(logbook(root, t))
+    lines.extend(quality(status, t, root))
     stats = (f"URL去重：`{count('url_unique')}` 条 · 去重已测：`{count('total_scanned')}` 条 · 未入测队列：`{count('unqueued_unique')}` 条",
              f"URL-unique: `{count('url_unique')}` · Scanned: `{count('total_scanned')}` · Unqueued: `{count('unqueued_unique')}`",
              f"重複除外後 {count('url_unique')} · 検査済み {count('total_scanned')} · 未検査 {count('unqueued_unique')}",
@@ -245,3 +249,45 @@ def render(root: Path, status: dict, index: int) -> str:
     lines.extend(["<details>\n<summary>🔞 " + t(LABELS["adult"]) + "</summary>", table(("adult",)), "</details>"])
     lines.append(top)
     return "<!-- STATS_START -->\n" + "\n\n".join(lines) + "\n<!-- STATS_END -->"
+
+
+def quality(status, t, root=None):
+    def rate(data, field="passed"):
+        n = data.get("checked", 0)
+        return f"{data[field]/n:.1%} ({data[field]:,}/{n:,})" if n else "—"
+
+    regions = status.get("regions", {})
+    local = regions.get("domestic", {})
+    result = ["### "+t("订阅复测与稳定性|Playback and reliability|再検査と安定性|재검사 및 안정성")]
+    if local.get("state") != "ready":
+        alert = {"rejected":"国内回传未达质量门槛|Domestic result rejected|国内結果が基準未満|국내 결과 기준 미달",
+                 "send_failed":"候选发送失败|Relay unavailable|送信失敗|전송 실패"}.get(status.get("domestic_alert"),
+                 "未收到本轮有效国内结果，节点可能离线或回传超时|No current domestic result. Check node availability and delivery.|国内結果なし。接続と送信を確認してください|국내 결과 없음. 연결 및 전송 확인")
+        result.append("> ⚠️ "+t(alert)+" · "+t("上次检测|Last check|前回検査|마지막 검사")+" "+stamp(local.get("checked_at")))
+    previous = status.get("published_streams",0) - status.get("changes",{}).get("added",0)
+    old = previous + status.get("changes",{}).get("removed",0)
+    retained = f"{previous/old:.2%}" if old and "changes" in status else "—"
+    lag = "—"
+    if status.get("release_slot"):
+        lag = str(max(0,int((datetime.fromisoformat(status["updated_at"])-datetime.fromisoformat(status["release_slot"])).total_seconds())))+" s"
+    result.append(t("主表海外复测|Main feed overseas retest|海外からの再検査|메인 해외 재검사")+" **"+rate(status.get("retest",{}))+"** · "+
+                  t("原地址保留|URL retention|URL 維持率|주소 유지율")+" **"+retained+"** · "+
+                  t("发布延迟|Release delay|公開遅延|배포 지연")+" **"+lag+"**")
+    result.append(t("候选通过率包含独立分区，不能代表订阅播放成功率。下表只统计本轮有效节点的普通线路，时间窗口按实测次数加权。|Candidate yield includes separate feeds. It does not measure playback. Rolling rates use regular URL checks from current nodes.|候補率は別枠を含み、再生率とは異なります。下表は当回有効なノードの通常 URL 検査で集計します。|후보 비율에는 별도 목록이 포함되며 재생률과 다릅니다. 현재 결과가 있는 노드의 일반 검사 기준입니다."))
+    history = root / "docs/dashboard/history.json" if root else None
+    if history and history.exists():
+        points = json.loads(history.read_bytes())
+        delays = [p["delay"] for p in points if "delay" in p]
+        ready = [p["domestic_ready"] for p in points if "domestic_ready" in p]
+        if delays or ready:
+            result.append(t("近 30 天有记录的发布 · 国内有效回传|Recorded releases in 30 days · Domestic delivery|30 日の記録 · 国内結果取得|30일간 기록 · 국내 수신")+" **"+
+                          rate(dict(checked=len(ready),passed=sum(ready)))+"** · "+
+                          t("准时发布（延迟 <60 秒）|On time (<60 s late)|定刻公開（遅延 60 秒未満）|정시 배포 (지연 60초 미만)")+" **"+
+                          rate(dict(checked=len(delays),passed=sum(x<60 for x in delays)))+"**")
+    table = ["| "+t("节点|Node|ノード|노드")+" | 7d | 30d | "+t("隔离线路|Quarantine|隔離|격리")+" |","|---|---:|---:|---:|"]
+    for key in ("domestic","overseas"):
+        node = regions.get(key,{})
+        data = node.get("rolling",{}) if node.get("state") == "ready" else {}
+        table.append(f"| {t(LABELS[key])} | {rate(data.get('7',{}))} | {rate(data.get('30',{}))} | {data.get('quarantined','—')} |")
+    result.extend(["\n".join(table),t("稳定版仅收录本轮通过、近 7 天至少实测 3 次且通过率 ≥80%、近 30 天通过率 ≥70% 的线路。数据从功能上线开始累积。|Stable feeds require a current pass, ≥3 tests in 7 days with ≥80% passes, and ≥70% in 30 days. Tracking starts at rollout.|安定版は今回合格、7 日で 3 回以上かつ 80% 以上、30 日で 70% 以上。導入時から集計。|안정판은 이번 검사 통과, 7일 3회 이상 및 80% 이상, 30일 70% 이상이 필요합니다. 도입일부터 집계합니다.")])
+    return result
