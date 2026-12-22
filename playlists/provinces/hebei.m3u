@@ -1,113 +1,213 @@
 #EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/hebei.m3u"
+#EXTINF:-1 tvg-name="保定电视台" tvg-logo="https://live.fanmingming.cn/tv/保定.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",保定电视台
+http://117.9.44.129:8188/rtp/225.1.1.83:5002
 #EXTINF:-1 tvg-name="保定电视台" tvg-logo="https://live.fanmingming.cn/tv/保定.png" group-title="央视频道",保定电视台
-http://117.8.140.103:8834/rtp/225.1.1.83:5002
+http://111.167.224.156:4022/rtp/225.1.1.83:5002
 #EXTINF:-1 tvg-name="保定电视台" tvg-logo="https://live.fanmingming.cn/tv/保定.png" group-title="央视频道",保定电视台
 http://117.9.45.217:4022/rtp/225.1.1.83:5002
-#EXTINF:-1 tvg-id="保定" tvg-name="保定电视台" tvg-logo="https://live.fanmingming.cn/tv/保定.png" group-title="央视频道",保定电视台
+#EXTINF:-1 tvg-id="保定" tvg-name="保定电视台" tvg-logo="https://live.fanmingming.cn/tv/保定.png" x-resolution="720x576" group-title="央视频道",保定电视台
 http://60.30.67.44:8834/rtp/225.1.1.83:5002
-#EXTINF:-1 tvg-name="保定电视台" tvg-logo="https://live.fanmingming.cn/tv/保定.png" group-title="央视频道",保定电视台
-http://117.9.44.129:8188/rtp/225.1.1.83:5002
-#EXTINF:-1 tvg-name="石家庄城市服务" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",石家庄城市服务
-http://121.29.90.151:7077/rtp/239.253.92.94:8121
-#EXTINF:-1 tvg-name="石家庄城市服务" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",石家庄城市服务
-http://202.99.136.208:8188/rtp/239.253.92.94:8121
-#EXTINF:-1 tvg-name="石家庄城市服务" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",石家庄城市服务
-http://120.0.59.192:8188/rtp/239.253.92.94:8121
-#EXTINF:-1 tvg-name="石家庄城市服务" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",石家庄城市服务
-http://lghome.haitun99.com:4022/rtp/239.254.200.30:6000
-#EXTINF:-1 tvg-name="石家庄城市服务" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",石家庄城市服务
-http://111.227.173.10:4022/rtp/239.254.200.30:6000
-#EXTINF:-1 tvg-name="石家庄城市服务" group-title="央视频道",石家庄城市服务
-http://111.227.202.189:4022/rtp/239.254.200.30:6000
-#EXTINF:-1 tvg-name="石家庄城市服务" group-title="央视频道",石家庄城市服务
-http://emby.xlangnan.cn:8189/rtp/239.254.200.30:6000
-#EXTINF:-1 tvg-name="石家庄城市服务" x-bitrate="2286kbps" x-resolution="1920x1080" group-title="央视频道",石家庄城市服务
-https://live.sjzntv.cn/rftlive/0060c91216b1474aaefacdf48dac0d17/0060c91216b1474aaefacdf48dac0d17.m3u8
-#EXTINF:-1 tvg-name="石家庄城市服务" group-title="央视频道",石家庄城市服务
-http://60.4.28.142:4000/rtp/239.253.92.94:8121
+#EXTINF:-1 tvg-id="保定" tvg-name="保定电视台" tvg-logo="https://live.fanmingming.cn/tv/保定.png" x-resolution="720x576" group-title="央视频道",保定电视台
+http://60.30.67.45:8834/rtp/225.1.1.83:5002
+#EXTINF:-1 tvg-name="沧州公共" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/沧州新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",沧州公共
+http://120.0.49.216:9999/rtp/239.253.92.122:6016
+#EXTINF:-1 tvg-name="沧州公共频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/沧州新闻.png" group-title="央视频道",沧州公共
+http://202.99.136.208:8188/rtp/239.253.92.122:6016
+#EXTINF:-1 tvg-name="沧州公共频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/沧州新闻.png" group-title="央视频道",沧州公共
+http://60.4.28.142:4000/rtp/239.253.92.122:6016
+#EXTINF:-1 tvg-name="沧州公共" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/沧州新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",沧州公共
+http://121.29.90.151:7077/rtp/239.253.92.122:6016
+#EXTINF:-1 tvg-name="邯郸公共频道" tvg-logo="https://live.fanmingming.cn/tv/邯郸公共频道.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",邯郸公共频道
+http://111.226.232.87:10010/rtp/239.254.200.154:6000
+#EXTINF:-1 tvg-name="邯郸公共频道" tvg-logo="https://live.fanmingming.cn/tv/邯郸公共频道.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",邯郸公共频道
+http://111.227.202.189:4022/rtp/239.254.200.154:6000
+#EXTINF:-1 tvg-name="邯郸公共频道" tvg-logo="https://live.fanmingming.cn/tv/邯郸公共频道.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",邯郸公共频道
+http://lghome.haitun99.com:4022/rtp/239.254.200.154:6000
+#EXTINF:-1 tvg-name="邯郸公共频道" tvg-logo="https://live.fanmingming.cn/tv/邯郸公共频道.png" group-title="央视频道",邯郸公共频道
+http://202.99.136.208:8188/rtp/239.253.93.12:6165
+#EXTINF:-1 tvg-name="邯郸公共频道" tvg-logo="https://live.fanmingming.cn/tv/邯郸公共频道.png" group-title="央视频道",邯郸公共频道
+http://60.4.28.38:8077/rtp/239.253.93.12:6165
+#EXTINF:-1 tvg-name="邯郸公共频道" tvg-logo="https://live.fanmingming.cn/tv/邯郸公共频道.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",邯郸公共频道
+http://emby.xlangnan.cn:8189/rtp/239.254.200.154:6000
+#EXTINF:-1 tvg-name="邯郸公共频道" tvg-logo="https://live.fanmingming.cn/tv/邯郸公共频道.png" group-title="央视频道",邯郸公共频道
+http://120.0.49.216:9999/rtp/239.253.93.12:6165
+#EXTINF:-1 tvg-id="邯郸公共频道" tvg-name="邯郸公共频道" tvg-logo="https://tb.zbds.top/logo/邯郸公共频道.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="央视频道",邯郸公共频道
+https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-name="邯郸公共频道" tvg-logo="https://live.fanmingming.cn/tv/邯郸公共频道.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",邯郸公共频道
+http://111.227.173.10:4022/rtp/239.254.200.154:6000
+#EXTINF:-1 tvg-name="邯郸科技教育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/邯郸科技教育.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",邯郸科技教育
+http://120.0.49.216:9999/rtp/239.253.93.13:6166
+#EXTINF:-1 tvg-name="邯郸科技教育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/邯郸科技教育.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",邯郸科技教育
+http://121.29.90.151:7077/rtp/239.253.93.13:6166
+#EXTINF:-1 tvg-name="邯郸科技教育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/邯郸科技教育.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",邯郸科技教育
+http://202.99.136.208:8188/rtp/239.253.93.13:6166
+#EXTINF:-1 tvg-name="邯郸科技教育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/邯郸科技教育.png" group-title="央视频道",邯郸科技教育
+http://111.227.202.189:4022/rtp/239.254.200.155:6000
+#EXTINF:-1 tvg-name="邯郸科技教育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%82%AF%E9%83%B8%E7%A7%91%E6%8A%80%E6%95%99%E8%82%B2.png" x-bitrate="1541kbps" x-resolution="1920x1080" group-title="央视频道",邯郸科技教育
+http://8.138.7.223/tv/heb.php?id=0402
+#EXTINF:-1 tvg-id="邯郸科技教育" tvg-name="邯郸科技教育" tvg-logo="https://tb.zbds.top/logo/邯郸科技教育.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="央视频道",邯郸科技教育
+https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-name="邯郸科技教育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/邯郸科技教育.png" group-title="央视频道",邯郸科技教育
+http://60.4.28.142:4000/rtp/239.253.93.13:6166
+#EXTINF:-1 tvg-name="邯郸科技教育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/邯郸科技教育.png" group-title="央视频道",邯郸科技教育
+http://106.8.17.2:14258/rtp/239.254.200.155:6000
+#EXTINF:-1 tvg-name="邯郸科技教育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/邯郸科技教育.png" group-title="央视频道",邯郸科技教育
+http://lghome.haitun99.com:4022/rtp/239.254.200.155:6000
+#EXTINF:-1 tvg-name="邯郸科技教育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/邯郸科技教育.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",邯郸科技教育
+http://111.226.232.87:10010/rtp/239.254.200.155:6000
+#EXTINF:-1 tvg-name="邯郸科技教育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/邯郸科技教育.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",邯郸科技教育
+http://60.4.28.38:8077/rtp/239.253.93.13:6166
+#EXTINF:-1 tvg-id="邯郸科技教育" tvg-name="邯郸科技教育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%82%AF%E9%83%B8%E7%A7%91%E6%8A%80%E6%95%99%E8%82%B2.png" x-bitrate="734kbps" x-resolution="1920x1080" group-title="央视频道",邯郸科技教育
+https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8?zhebd
+#EXTINF:-1 tvg-name="秦皇岛公共频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/秦皇岛新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",秦皇岛公共频道
+http://111.227.202.189:4022/rtp/239.254.200.40:6000
+#EXTINF:-1 tvg-name="秦皇岛公共频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/秦皇岛新闻.png" group-title="央视频道",秦皇岛公共频道
+http://120.0.49.216:9999/rtp/239.253.92.53:6022
+#EXTINF:-1 tvg-name="秦皇岛公共频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/秦皇岛新闻.png" group-title="央视频道",秦皇岛公共频道
+http://106.8.17.2:14258/rtp/239.254.200.40:6000
+#EXTINF:-1 tvg-name="秦皇岛公共频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/秦皇岛新闻.png" group-title="央视频道",秦皇岛公共频道
+http://121.29.90.151:7077/rtp/239.253.92.53:6022
+#EXTINF:-1 tvg-name="秦皇岛公共频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/秦皇岛新闻.png" group-title="央视频道",秦皇岛公共频道
+http://60.4.28.38:8077/rtp/239.253.92.53:6022
+#EXTINF:-1 tvg-name="秦皇岛公共频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/秦皇岛新闻.png" group-title="央视频道",秦皇岛公共频道
+http://60.4.28.142:4000/rtp/239.253.92.53:6022
+#EXTINF:-1 tvg-name="秦皇岛公共频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/秦皇岛新闻.png" group-title="央视频道",秦皇岛公共频道
+http://lghome.haitun99.com:4022/rtp/239.254.200.40:6000
+#EXTINF:-1 tvg-name="秦皇岛公共频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/秦皇岛新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",秦皇岛公共频道
+http://202.99.136.208:8188/rtp/239.253.92.53:6022
+#EXTINF:-1 tvg-name="秦皇岛公共频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/秦皇岛新闻.png" group-title="央视频道",秦皇岛公共频道
+http://emby.xlangnan.cn:8189/rtp/239.254.200.40:6000
+#EXTINF:-1 tvg-name="秦皇岛公共频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/秦皇岛新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",秦皇岛公共频道
+http://111.226.232.87:10010/rtp/239.254.200.40:6000
+#EXTINF:-1 tvg-name="唐山公共频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" group-title="央视频道",唐山公共频道
+http://202.99.136.208:8188/rtp/239.253.92.128:6028
+#EXTINF:-1 tvg-name="唐山公共频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",唐山公共频道
+http://60.4.28.38:8077/rtp/239.253.92.128:6028
+#EXTINF:-1 tvg-name="唐山公共频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",唐山公共频道
+http://120.0.49.216:9999/rtp/239.253.92.128:6028
+#EXTINF:-1 tvg-name="唐山公共频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" group-title="央视频道",唐山公共频道
+http://111.227.202.189:4022/rtp/239.254.200.169:6000
+#EXTINF:-1 tvg-name="唐山公共频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" group-title="央视频道",唐山公共频道
+http://106.8.17.2:14258/rtp/239.254.200.169:6000
+#EXTINF:-1 tvg-name="唐山公共频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",唐山公共频道
+http://111.226.232.87:10010/rtp/239.254.200.169:6000
+#EXTINF:-1 tvg-name="唐山公共频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" group-title="央视频道",唐山公共频道
+http://60.4.28.142:4000/rtp/239.253.92.128:6028
+#EXTINF:-1 tvg-name="唐山影视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",唐山影视频道
+http://111.227.173.10:4022/rtp/239.254.200.168:6000
+#EXTINF:-1 tvg-name="唐山影视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",唐山影视频道
+http://111.227.202.189:4022/rtp/239.254.200.168:6000
+#EXTINF:-1 tvg-name="唐山影视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" group-title="央视频道",唐山影视频道
+http://106.8.17.2:14258/rtp/239.254.200.168:6000
+#EXTINF:-1 tvg-name="唐山影视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" group-title="央视频道",唐山影视频道
+http://60.4.28.38:8077/rtp/239.253.92.127:6027
+#EXTINF:-1 tvg-name="唐山影视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",唐山影视频道
+http://202.99.136.208:8188/rtp/239.253.92.127:6027
+#EXTINF:-1 tvg-name="唐山影视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",唐山影视频道
+http://120.0.49.216:9999/rtp/239.253.92.127:6027
+#EXTINF:-1 tvg-name="唐山影视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",唐山影视频道
+http://lghome.haitun99.com:4022/rtp/239.254.200.168:6000
+#EXTINF:-1 tvg-name="唐山影视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" group-title="央视频道",唐山影视频道
+http://60.4.28.142:4000/rtp/239.253.92.127:6027
+#EXTINF:-1 tvg-name="唐山影视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="央视频道",唐山影视频道
+http://111.226.232.87:10010/rtp/239.254.200.168:6000
+#EXTINF:-1 tvg-name="唐山影视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" x-resolution="1920x1080" group-title="央视频道",唐山影视频道
+http://121.29.90.151:7077/rtp/239.253.92.127:6027
+#EXTINF:-1 tvg-name="[BD]河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/bd%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4000kbps" x-resolution="1280x720" group-title="卫视频道",[BD]河北卫视
+https://epg.pw/stream/3d72ae947c8d574411b9d26bc49ef1b6e8c2c5bf3a55c97df0b37f0af5080a99.m3u8
 #EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="13823kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
 http://221.7.175.154:8445/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="10421kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
-http://120.211.62.180:8000/hls/19/index.m3u8
-#EXTINF:-1 tvg-id="135" tvg-name="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="9304kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="9306kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
+http://221.221.137.78:8000/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="117" tvg-name="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="9302kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
 http://45.192.97.170:8880/play/1598.m3u8
-#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
-http://123.117.173.7:8118/rtp/239.3.1.148:8072
-#EXTINF:-1 tvg-id="130" tvg-name="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8800kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
-http://112.123.243.37:50085/tsfile/live/0018_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8132kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8268kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
 http://222.223.41.27:8888/hls/16/index.m3u8
-#EXTINF:-1 tvg-id="60" tvg-name="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
-http://117.8.140.103:8834/rtp/225.1.2.27:5002
+#EXTINF:-1 tvg-id="179" tvg-name="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
+http://39.77.156.13:4002/rtp/239.253.254.112:8000
 #EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
-http://home.amucn.net:8800/rtp/239.49.8.114:8000
-#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
-http://38.75.136.137:98/gslb/dsdqpub/hewshd.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="3847kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hewshd
-#EXTINF:-1 tvg-id="98" tvg-name="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
+http://39.77.161.195:4002/rtp/239.253.254.112:8000
+#EXTINF:-1 tvg-id="99" tvg-name="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
+http://39.77.160.41:4002/rtp/239.253.254.112:8000
+#EXTINF:-1 tvg-id="178" tvg-name="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
 http://27.223.9.202:4001/rtp/239.253.254.112:8000
-#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="3454kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
+#EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="10726kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
+http://120.211.62.180:8000/hls/19/index.m3u8
+#EXTINF:-1 tvg-id="185" tvg-name="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
+http://202.99.136.208:8188/rtp/239.253.92.154:6011
+#EXTINF:-1 tvg-id="172" tvg-name="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
+http://171.213.222.162:8188/udp/239.94.0.86:5140
+#EXTINF:-1 tvg-id="156" tvg-name="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
+http://219.139.231.220:8989/rtp/239.254.96.113:9616
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
+http://111.122.65.130:4000/rtp/238.255.2.77:5999
+#EXTINF:-1 tvg-id="157" tvg-name="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
+http://59.173.123.164:8001/rtp/239.254.96.113:9616
+#EXTINF:-1 tvg-id="102" tvg-name="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
+http://27.223.171.91:4000/rtp/239.253.254.112:8000
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="3598kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
 http://107.150.60.122/live/hewshd.m3u8
-#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="2600kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
-http://124.90.45.52:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="2596kbps" x-resolution="1280x720" group-title="卫视频道",河北卫视
-http://36.136.38.87:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="2272kbps" x-resolution="960x540" group-title="卫视频道",河北卫视
-http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8
-#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="2341kbps" x-resolution="960x540" group-title="卫视频道",河北卫视
-https://tv.pull.hebtv.com/jishi/weishipindao.m3u8?t=1854721069&k=ca557faf4d869ca5959ee951a3da2817
-#EXTINF:-1 tvg-id="35" tvg-name="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
-http://171.213.216.94:8188/udp/239.94.0.86:5140
-#EXTINF:-1 tvg-id="70" tvg-name="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
-http://111.226.232.87:10010/rtp/239.254.200.174:6000
-#EXTINF:-1 tvg-id="55" tvg-name="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
-http://110.81.123.66:5000/rtp/239.61.2.57:8336
-#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="10544kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
-http://222.89.19.120:808/hls/42/index.m3u8
-#EXTINF:-1 tvg-id="539695" tvg-name="💚河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%F0%9F%92%9A%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="2296kbps" x-resolution="960x540" group-title="卫视频道",💚河北卫视
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="2757kbps" x-resolution="720x576" group-title="卫视频道",河北卫视
+http://60.13.52.236:65500/newlive/live/hls/34/live.m3u8
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="3484kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
+http://38.75.136.137:98/gslb/dsdqpub/hewshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视
+http://home.amucn.net:8800/rtp/239.49.8.114:8000
+#EXTINF:-1 tvg-id="21" tvg-name="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",河北卫视
+http://219.139.230.37:8989/rtp/239.254.96.113:9616
+#EXTINF:-1 tvg-id="539695" tvg-name="💚河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%F0%9F%92%9A%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="2362kbps" x-resolution="960x540" group-title="卫视频道",💚河北卫视
 http://tv.pull.hebtv.com/jishi/weishipindao.m3u8?t=1893427200&k=590149d139a9820d4a4e5c89383199b1
-#EXTINF:-1 tvg-name="💚河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%F0%9F%92%9A%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="2436kbps" x-resolution="960x540" group-title="卫视频道",💚河北卫视
+#EXTINF:-1 tvg-name="💚河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%F0%9F%92%9A%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" x-bitrate="2245kbps" x-resolution="960x540" group-title="卫视频道",💚河北卫视
 https://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8
+#EXTINF:-1 tvg-name="河北卫视HD" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86hd.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",河北卫视HD
+http://222.92.94.26:9889/rtp/239.49.8.114:8000
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视SD" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86sd.png" group-title="卫视频道",河北卫视SD
+http://171.127.249.58:8085/rtp/226.0.2.65:8432
 #EXTINF:-1 tvg-id="河北4K" tvg-name="河北4K" tvg-logo="https://static.188766.xyz/logo/sparkssssssssss/epg/logo/纯享4K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",河北4K
 https://event.pull.hebtv.com/live/live101.m3u8?token=19c3a8c4bc14e15a9c73ba6684d78456
 #EXTINF:-1 tvg-name="河北4K" tvg-logo="https://static.188766.xyz/logo/sparkssssssssss/epg/logo/纯享4K.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",河北4K
 http://8.138.7.223/tv/heb.php?id=0000
-#EXTINF:-1 tvg-id="河北少儿" tvg-name="河北少儿" tvg-logo="https://live.fanmingming.cn/tv/河北少儿.png" x-bitrate="1420kbps" x-resolution="960x540" group-title="少儿动画",河北少儿
-http://1.94.31.214/php/hebei.php?id=sekj
-#EXTINF:-1 tvg-name="河北少儿" tvg-logo="https://live.fanmingming.cn/tv/河北少儿.png" x-bitrate="8666kbps" x-resolution="1920x1080" group-title="少儿动画",河北少儿
+#EXTINF:-1 tvg-name="河北少儿" tvg-logo="https://live.fanmingming.cn/tv/河北少儿.png" x-bitrate="8675kbps" x-resolution="1920x1080" group-title="少儿动画",河北少儿
 http://121.19.134.146:808/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="河北少儿" tvg-name="河北少儿" tvg-logo="https://live.fanmingming.cn/tv/河北少儿.png" x-bitrate="1446kbps" x-resolution="960x540" group-title="少儿动画",河北少儿
+http://1.94.31.214/php/hebei.php?id=sekj
 #EXTINF:-1 tvg-name="河北少儿" tvg-logo="https://live.fanmingming.cn/tv/河北少儿.png" group-title="少儿动画",河北少儿
 http://www.sjwyp.com:4022/rtp/239.254.200.21:6000
+#EXTINF:-1 tvg-name="河北少儿" tvg-logo="https://live.fanmingming.cn/tv/河北少儿.png" x-bitrate="1268kbps" x-resolution="960x540" group-title="少儿动画",河北少儿
+http://8.138.7.223/tv/heb.php?id=00052
+#EXTINF:-1 tvg-id="河北少儿科教" tvg-name="河北少儿科教" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河北少儿科教.png" x-bitrate="8687kbps" x-resolution="1920x1080" group-title="少儿动画",河北少儿科教
+http://121.19.134.70:808/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="河北少儿科教" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河北少儿科教.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",河北少儿科教
+http://120.0.49.216:9999/rtp/239.253.92.174:6004
+#EXTINF:-1 tvg-name="河北少儿科教" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河北少儿科教.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",河北少儿科教
+http://60.4.28.142:4000/rtp/239.253.92.174:6004
 #EXTINF:-1 tvg-name="河北少儿科教" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河北少儿科教.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",河北少儿科教
 http://121.29.90.151:7077/rtp/239.253.92.174:6004
 #EXTINF:-1 tvg-name="河北少儿科教" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河北少儿科教.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",河北少儿科教
+http://202.99.136.208:8188/rtp/239.253.92.174:6004
+#EXTINF:-1 tvg-name="河北少儿科教" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河北少儿科教.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",河北少儿科教
 http://111.226.232.87:10010/rtp/239.254.200.21:6000
 #EXTINF:-1 tvg-name="河北少儿科教" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河北少儿科教.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",河北少儿科教
-http://120.0.59.192:8188/rtp/239.253.92.174:6004
-#EXTINF:-1 tvg-name="河北少儿科教" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河北少儿科教.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",河北少儿科教
-http://202.99.136.208:8188/rtp/239.253.92.174:6004
-#EXTINF:-1 tvg-name="河北少儿科教" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/河北少儿科教.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",河北少儿科教
-http://www.160606.xyz:10010/rtp/239.254.200.21:6000
-#EXTINF:-1 tvg-id="河北少儿科教" tvg-name="河北少儿科教" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河北少儿科教.png" x-bitrate="2990kbps" x-resolution="960x540" group-title="少儿动画",河北少儿科教
-http://tv.pull.hebtv.com/jishi/shaoerkejiao.m3u8?t=1893427200&k=d4a455b288ebbc0f53903f4750372b0f
-#EXTINF:-1 tvg-name="河北少儿科教" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河北少儿科教.png" group-title="少儿动画",河北少儿科教
-http://120.0.49.216:9999/rtp/239.253.92.174:6004
-#EXTINF:-1 tvg-name="河北少儿科教" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河北少儿科教.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",河北少儿科教
 http://111.227.202.189:4022/rtp/239.254.200.21:6000
-#EXTINF:-1 tvg-name="河北少儿科教" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河北少儿科教.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",河北少儿科教
-http://60.4.28.14:8077/rtp/239.253.92.174:6004
-#EXTINF:-1 tvg-name="河北少儿科教" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河北少儿科教.png" group-title="少儿动画",河北少儿科教
-http://60.4.28.142:4000/rtp/239.253.92.174:6004
-#EXTINF:-1 tvg-id="586902" tvg-name="河北少儿科教" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河北少儿科教.png" x-bitrate="8687kbps" x-resolution="1920x1080" group-title="少儿动画",河北少儿科教
-http://121.19.134.70:808/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="河北少儿科教" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/河北少儿科教.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",河北少儿科教
-http://emby.xlangnan.cn:8189/rtp/239.254.200.21:6000
 #EXTINF:-1 tvg-name="河北少儿科教" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河北少儿科教.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",河北少儿科教
 http://lghome.haitun99.com:4022/rtp/239.254.200.21:6000
+#EXTINF:-1 tvg-name="河北少儿科教" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/河北少儿科教.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",河北少儿科教
+http://www.160606.xyz:10010/rtp/239.254.200.21:6000
+#EXTINF:-1 tvg-id="河北少儿科教" tvg-name="河北少儿" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河北少儿科教.png" x-bitrate="3311kbps" x-resolution="960x540" group-title="少儿动画",河北少儿科教
+http://tv.pull.hebtv.com/jishi/shaoerkejiao.m3u8?t=1893427200&k=d4a455b288ebbc0f53903f4750372b0f
+#EXTINF:-1 tvg-name="河北少儿科教" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河北少儿科教.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",河北少儿科教
+http://106.8.17.2:14258/rtp/239.254.200.21:6000
 #EXTINF:-1 tvg-name="河北少儿科教" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河北少儿科教.png" group-title="少儿动画",河北少儿科教
 http://111.227.173.10:4022/rtp/239.254.200.21:6000
+#EXTINF:-1 tvg-name="河北少儿科教" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/河北少儿科教.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",河北少儿科教
+http://emby.xlangnan.cn:8189/rtp/239.254.200.21:6000
+#EXTINF:-1 tvg-name="河北少儿科教" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河北少儿科教.png" x-bitrate="908kbps" x-resolution="960x540" group-title="少儿动画",河北少儿科教
+https://www.nettvpro.xyz/hls/hebei.php?id=hbse
+#EXTINF:-1 tvg-name="河北少儿科教频道" x-bitrate="8799kbps" x-resolution="1920x1080" group-title="少儿动画",河北少儿科教频道
+http://113.90.154.189:9901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="保定新闻综合" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/保定新闻综合.png" x-bitrate="8472kbps" x-resolution="1920x1080" group-title="新闻财经",保定新闻综合
+http://121.19.134.146:808/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="保定新闻综合" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/保定新闻综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",保定新闻综合
 http://emby.xlangnan.cn:8189/rtp/239.254.200.144:6000
 #EXTINF:-1 tvg-name="保定新闻综合" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/保定新闻综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",保定新闻综合
@@ -118,538 +218,430 @@ http://120.0.49.216:9999/rtp/239.253.93.2:6153
 http://202.99.136.208:8188/rtp/239.253.93.2:6153
 #EXTINF:-1 tvg-name="保定新闻综合" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/保定新闻综合.png" group-title="新闻财经",保定新闻综合
 http://106.8.17.2:14258/rtp/239.254.200.144:6000
-#EXTINF:-1 tvg-name="保定新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/保定新闻.png" group-title="新闻财经",保定新闻综合
-http://60.4.28.14:8077/rtp/239.253.93.2:6153
-#EXTINF:-1 tvg-id="保定新闻综合" tvg-name="保定新闻综合" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/保定新闻综合.png" x-bitrate="8477kbps" x-resolution="1920x1080" group-title="新闻财经",保定新闻综合
+#EXTINF:-1 tvg-name="保定新闻综合" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/保定新闻综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",保定新闻综合
+http://111.227.202.189:4022/rtp/239.254.200.144:6000
+#EXTINF:-1 tvg-name="保定新闻综合" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/保定新闻综合.png" group-title="新闻财经",保定新闻综合
+http://60.4.28.142:4000/rtp/239.253.93.2:6153
+#EXTINF:-1 tvg-id="保定新闻综合" tvg-name="保定新闻综合" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/保定新闻综合.png" x-bitrate="8479kbps" x-resolution="1920x1080" group-title="新闻财经",保定新闻综合
 http://121.19.134.70:808/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="保定新闻综合" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/保定新闻综合.png" group-title="新闻财经",保定新闻综合
-http://120.0.59.192:8188/rtp/239.253.93.2:6153
-#EXTINF:-1 tvg-name="保定新闻综合" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/保定新闻综合.png" x-bitrate="8458kbps" x-resolution="1920x1080" group-title="新闻财经",保定新闻综合
-http://121.19.134.146:808/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="保定新闻综合" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/保定新闻综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",保定新闻综合
-http://121.29.90.151:7077/rtp/239.253.93.2:6153
-#EXTINF:-1 tvg-name="保定新闻综合" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/保定新闻综合.png" group-title="新闻财经",保定新闻综合
-http://111.227.173.10:4022/rtp/239.254.200.144:6000
-#EXTINF:-1 tvg-name="保定新闻综合" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/保定新闻综合.png" group-title="新闻财经",保定新闻综合
-http://111.227.202.189:4022/rtp/239.254.200.144:6000
+http://111.226.232.87:10010/rtp/239.254.200.144:6000
+#EXTINF:-1 tvg-name="沧州新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/沧州新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",沧州新闻综合
+http://60.4.28.142:4000/rtp/239.253.92.121:6015
 #EXTINF:-1 tvg-name="沧州新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/沧州新闻.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="新闻财经",沧州新闻综合
 http://lghome.haitun99.com:4022/rtp/239.254.200.42:6000
 #EXTINF:-1 tvg-name="沧州新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/沧州新闻.png" group-title="新闻财经",沧州新闻综合
-http://121.29.90.151:7077/rtp/239.253.92.121:6015
+http://emby.xlangnan.cn:8189/rtp/239.254.200.42:6000
+#EXTINF:-1 tvg-name="沧州新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/沧州新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",沧州新闻综合
+http://111.226.232.87:10010/rtp/239.254.200.42:6000
+#EXTINF:-1 tvg-name="沧州新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/沧州新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",沧州新闻综合
+http://111.227.202.189:4022/rtp/239.254.200.42:6000
 #EXTINF:-1 tvg-name="沧州新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/沧州新闻.png" group-title="新闻财经",沧州新闻综合
 http://106.8.17.2:14258/rtp/239.254.200.42:6000
 #EXTINF:-1 tvg-name="沧州新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/沧州新闻.png" group-title="新闻财经",沧州新闻综合
+http://60.4.28.38:8077/rtp/239.253.92.121:6015
+#EXTINF:-1 tvg-name="沧州新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/沧州新闻.png" group-title="新闻财经",沧州新闻综合
 http://111.227.173.10:4022/rtp/239.254.200.42:6000
-#EXTINF:-1 tvg-name="沧州新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/沧州新闻.png" group-title="新闻财经",沧州新闻综合
-http://emby.xlangnan.cn:8189/rtp/239.254.200.42:6000
-#EXTINF:-1 tvg-name="沧州新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/沧州新闻.png" group-title="新闻财经",沧州新闻综合
+#EXTINF:-1 tvg-name="沧州新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/沧州新闻.png" x-resolution="720x576" group-title="新闻财经",沧州新闻综合
 http://202.99.136.208:8188/rtp/239.253.92.121:6015
 #EXTINF:-1 tvg-name="沧州新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/沧州新闻.png" group-title="新闻财经",沧州新闻综合
-http://60.4.28.14:8077/rtp/239.253.92.121:6015
-#EXTINF:-1 tvg-name="沧州新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/沧州新闻.png" group-title="新闻财经",沧州新闻综合
-http://111.226.232.87:10010/rtp/239.254.200.42:6000
+http://120.0.49.216:9999/rtp/239.253.92.121:6015
 #EXTINF:-1 tvg-id="邯郸新闻综合" tvg-name="邯郸新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/邯郸新闻.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="新闻财经",邯郸新闻
 https://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8
-#EXTINF:-1 tvg-id="邯郸新闻综合" tvg-name="邯郸新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%82%AF%E9%83%B8%E6%96%B0%E9%97%BB.png" x-bitrate="2250kbps" x-resolution="1920x1080" group-title="新闻财经",邯郸新闻
+#EXTINF:-1 tvg-id="邯郸新闻综合" tvg-name="邯郸新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%82%AF%E9%83%B8%E6%96%B0%E9%97%BB.png" x-bitrate="959kbps" x-resolution="1920x1080" group-title="新闻财经",邯郸新闻
 http://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-name="邯郸新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/邯郸新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",邯郸新闻综合
-http://emby.xlangnan.cn:8189/rtp/239.254.200.153:6000
+http://111.227.202.189:4022/rtp/239.254.200.153:6000
+#EXTINF:-1 tvg-name="邯郸新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/邯郸新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",邯郸新闻综合
+http://60.4.28.142:4000/rtp/239.253.93.11:6164
 #EXTINF:-1 tvg-name="邯郸新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/邯郸新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",邯郸新闻综合
 http://lghome.haitun99.com:4022/rtp/239.254.200.153:6000
-#EXTINF:-1 tvg-name="邯郸新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/邯郸新闻.png" x-resolution="1920x1080" group-title="新闻财经",邯郸新闻综合
+#EXTINF:-1 tvg-name="邯郸新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/邯郸新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",邯郸新闻综合
+http://emby.xlangnan.cn:8189/rtp/239.254.200.153:6000
+#EXTINF:-1 tvg-name="邯郸新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/邯郸新闻.png" group-title="新闻财经",邯郸新闻综合
 http://202.99.136.208:8188/rtp/239.253.93.11:6164
 #EXTINF:-1 tvg-name="邯郸新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/邯郸新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",邯郸新闻综合
-http://111.227.202.189:4022/rtp/239.254.200.153:6000
-#EXTINF:-1 tvg-name="邯郸新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/邯郸新闻.png" group-title="新闻财经",邯郸新闻综合
-http://121.29.90.151:7077/rtp/239.253.93.11:6164
+http://106.8.17.2:14258/rtp/239.254.200.153:6000
 #EXTINF:-1 tvg-name="邯郸新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/邯郸新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",邯郸新闻综合
 http://111.226.232.87:10010/rtp/239.254.200.153:6000
 #EXTINF:-1 tvg-name="邯郸新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/邯郸新闻.png" group-title="新闻财经",邯郸新闻综合
-http://111.227.173.10:4022/rtp/239.254.200.153:6000
-#EXTINF:-1 tvg-name="邯郸新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/邯郸新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",邯郸新闻综合
-http://60.4.28.142:4000/rtp/239.253.93.11:6164
-#EXTINF:-1 tvg-name="秦皇岛新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/秦皇岛新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",秦皇岛新闻综合
-http://120.0.59.192:8188/rtp/239.253.92.52:6021
-#EXTINF:-1 tvg-name="秦皇岛新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/秦皇岛新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",秦皇岛新闻综合
-http://emby.xlangnan.cn:8189/rtp/239.254.200.39:6000
-#EXTINF:-1 tvg-name="秦皇岛新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/秦皇岛新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",秦皇岛新闻综合
-http://111.227.173.10:4022/rtp/239.254.200.39:6000
-#EXTINF:-1 tvg-name="秦皇岛新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/秦皇岛新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",秦皇岛新闻综合
-http://111.226.232.87:10010/rtp/239.254.200.39:6000
-#EXTINF:-1 tvg-name="秦皇岛新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/秦皇岛新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",秦皇岛新闻综合
-http://lghome.haitun99.com:4022/rtp/239.254.200.39:6000
-#EXTINF:-1 tvg-name="秦皇岛新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/秦皇岛新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",秦皇岛新闻综合
-http://121.29.90.151:7077/rtp/239.253.92.52:6021
+http://60.4.28.38:8077/rtp/239.253.93.11:6164
+#EXTINF:-1 tvg-name="邯郸新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/邯郸新闻.png" group-title="新闻财经",邯郸新闻综合
+http://120.0.49.216:9999/rtp/239.253.93.11:6164
+#EXTINF:-1 tvg-name="邯郸新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/邯郸新闻.png" group-title="新闻财经",邯郸新闻综合
+http://121.29.90.151:7077/rtp/239.253.93.11:6164
 #EXTINF:-1 tvg-name="秦皇岛新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/秦皇岛新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",秦皇岛新闻综合
 http://111.227.202.189:4022/rtp/239.254.200.39:6000
 #EXTINF:-1 tvg-name="秦皇岛新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/秦皇岛新闻.png" group-title="新闻财经",秦皇岛新闻综合
-http://60.4.28.142:4000/rtp/239.253.92.52:6021
-#EXTINF:-1 tvg-name="石家庄新闻" x-bitrate="8666kbps" x-resolution="1920x1080" group-title="新闻财经",石家庄新闻
+http://202.99.136.208:8188/rtp/239.253.92.52:6021
+#EXTINF:-1 tvg-name="秦皇岛新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/秦皇岛新闻.png" group-title="新闻财经",秦皇岛新闻综合
+http://121.29.90.151:7077/rtp/239.253.92.52:6021
+#EXTINF:-1 tvg-name="秦皇岛新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/秦皇岛新闻.png" group-title="新闻财经",秦皇岛新闻综合
+http://lghome.haitun99.com:4022/rtp/239.254.200.39:6000
+#EXTINF:-1 tvg-name="秦皇岛新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/秦皇岛新闻.png" group-title="新闻财经",秦皇岛新闻综合
+http://60.4.28.38:8077/rtp/239.253.92.52:6021
+#EXTINF:-1 tvg-name="秦皇岛新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/秦皇岛新闻.png" group-title="新闻财经",秦皇岛新闻综合
+http://106.8.17.2:14258/rtp/239.254.200.39:6000
+#EXTINF:-1 tvg-name="秦皇岛新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/秦皇岛新闻.png" group-title="新闻财经",秦皇岛新闻综合
+http://emby.xlangnan.cn:8189/rtp/239.254.200.39:6000
+#EXTINF:-1 tvg-name="秦皇岛新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/秦皇岛新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",秦皇岛新闻综合
+http://111.226.232.87:10010/rtp/239.254.200.39:6000
+#EXTINF:-1 tvg-name="秦皇岛新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/秦皇岛新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",秦皇岛新闻综合
+http://120.0.49.216:9999/rtp/239.253.92.52:6021
+#EXTINF:-1 tvg-name="石家庄新闻" x-bitrate="8668kbps" x-resolution="1920x1080" group-title="新闻财经",石家庄新闻
 http://121.19.134.146:808/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="石家庄新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/石家庄新闻综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",石家庄新闻综合
+http://111.227.202.189:4022/rtp/239.254.200.157:6000
 #EXTINF:-1 tvg-name="石家庄新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/石家庄新闻综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",石家庄新闻综合
 http://121.29.90.151:7077/rtp/239.253.92.149:6035
 #EXTINF:-1 tvg-name="石家庄新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/石家庄新闻综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",石家庄新闻综合
-http://111.226.232.87:10010/rtp/239.254.200.157:6000
+http://120.0.49.216:9999/rtp/239.253.92.149:6035
 #EXTINF:-1 tvg-name="石家庄新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/石家庄新闻综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",石家庄新闻综合
-http://120.0.59.192:8188/rtp/239.253.92.149:6035
-#EXTINF:-1 tvg-name="石家庄新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/石家庄新闻综合.png" x-resolution="1920x1080" group-title="新闻财经",石家庄新闻综合
+http://lghome.haitun99.com:4022/rtp/239.254.200.157:6000
+#EXTINF:-1 tvg-name="石家庄新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/石家庄新闻综合.png" group-title="新闻财经",石家庄新闻综合
+http://111.226.232.87:10010/rtp/239.254.200.157:6000
+#EXTINF:-1 tvg-name="石家庄新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/石家庄新闻综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",石家庄新闻综合
 http://emby.xlangnan.cn:8189/rtp/239.254.200.157:6000
 #EXTINF:-1 tvg-name="石家庄新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/石家庄新闻综合.png" group-title="新闻财经",石家庄新闻综合
 http://202.99.136.208:8188/rtp/239.253.92.149:6035
 #EXTINF:-1 tvg-name="石家庄新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/石家庄新闻综合.png" group-title="新闻财经",石家庄新闻综合
-http://lghome.haitun99.com:4022/rtp/239.254.200.157:6000
-#EXTINF:-1 tvg-name="石家庄新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/石家庄新闻综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",石家庄新闻综合
-http://111.227.173.10:4022/rtp/239.254.200.157:6000
-#EXTINF:-1 tvg-name="石家庄新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/石家庄新闻综合.png" group-title="新闻财经",石家庄新闻综合
-http://111.227.202.189:4022/rtp/239.254.200.157:6000
-#EXTINF:-1 tvg-name="石家庄新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/石家庄新闻综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",石家庄新闻综合
-http://120.0.49.216:9999/rtp/239.253.92.149:6035
-#EXTINF:-1 tvg-id="586681" tvg-name="石家庄新闻综合" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E7%9F%B3%E5%AE%B6%E5%BA%84%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" x-bitrate="2248kbps" x-resolution="1920x1080" group-title="新闻财经",石家庄新闻综合
-https://live.sjzntv.cn/rftlive/809631088acd4294b547de1b96bb0001/809631088acd4294b547de1b96bb0001.m3u8
-#EXTINF:-1 tvg-name="石家庄新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/石家庄新闻.png" group-title="新闻财经",石家庄新闻综合
-http://60.4.28.14:8077/rtp/239.253.92.149:6035
-#EXTINF:-1 tvg-name="唐山新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",唐山新闻综合
-http://121.29.90.151:7077/rtp/239.253.92.245:6089
-#EXTINF:-1 tvg-name="唐山新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",唐山新闻综合
-http://120.0.59.192:8188/rtp/239.253.92.245:6089
+http://60.4.28.142:4000/rtp/239.253.92.149:6035
+#EXTINF:-1 tvg-name="石家庄新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/石家庄新闻综合.png" x-bitrate="2275kbps" x-resolution="1920x1080" group-title="新闻财经",石家庄新闻综合
+http://206.187.210.30/sf/yt.php?l=1&type=play&id=hesjz1
+#EXTINF:-1 tvg-name="唐山新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" group-title="新闻财经",唐山新闻综合
+http://120.0.49.216:9999/rtp/239.253.92.245:6089
 #EXTINF:-1 tvg-name="唐山新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" group-title="新闻财经",唐山新闻综合
 http://202.99.136.208:8188/rtp/239.253.92.245:6089
 #EXTINF:-1 tvg-name="唐山新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" group-title="新闻财经",唐山新闻综合
-http://emby.xlangnan.cn:8189/rtp/239.254.200.166:6000
+http://lghome.haitun99.com:4022/rtp/239.254.200.166:6000
 #EXTINF:-1 tvg-name="唐山新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",唐山新闻综合
-http://111.226.232.87:10010/rtp/239.254.200.166:6000
-#EXTINF:-1 tvg-name="唐山新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" group-title="新闻财经",唐山新闻综合
 http://111.227.202.189:4022/rtp/239.254.200.166:6000
 #EXTINF:-1 tvg-name="唐山新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" group-title="新闻财经",唐山新闻综合
-http://lghome.haitun99.com:4022/rtp/239.254.200.166:6000
+http://60.4.28.38:8077/rtp/239.253.92.245:6089
 #EXTINF:-1 tvg-name="唐山新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" group-title="新闻财经",唐山新闻综合
 http://111.227.173.10:4022/rtp/239.254.200.166:6000
-#EXTINF:-1 tvg-name="唐山新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" group-title="新闻财经",唐山新闻综合
-http://60.4.28.14:8077/rtp/239.253.92.245:6089
+#EXTINF:-1 tvg-name="唐山新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",唐山新闻综合
+http://111.226.232.87:10010/rtp/239.254.200.166:6000
+#EXTINF:-1 tvg-name="唐山新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",唐山新闻综合
+http://emby.xlangnan.cn:8189/rtp/239.254.200.166:6000
+#EXTINF:-1 tvg-name="唐山新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",唐山新闻综合
+http://60.4.28.142:4000/rtp/239.253.92.245:6089
 #EXTINF:-1 tvg-name="保定生活健康" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/保定生活健康.png" x-bitrate="8803kbps" x-resolution="1920x1080" group-title="音乐综艺",保定生活健康
 http://113.90.154.189:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="保定生活健康" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/保定生活健康.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",保定生活健康
-http://121.29.90.151:7077/rtp/239.253.93.5:6158
-#EXTINF:-1 tvg-name="保定生活健康" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/保定生活健康.png" group-title="音乐综艺",保定生活健康
-http://lghome.haitun99.com:4022/rtp/239.254.200.146:6000
-#EXTINF:-1 tvg-name="保定生活健康" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/保定生活健康.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",保定生活健康
-http://111.226.232.87:10010/rtp/239.254.200.146:6000
-#EXTINF:-1 tvg-name="保定生活健康" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/保定生活健康.png" group-title="音乐综艺",保定生活健康
-http://111.227.202.189:4022/rtp/239.254.200.146:6000
-#EXTINF:-1 tvg-name="保定生活健康" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/保定生活健康.png" group-title="音乐综艺",保定生活健康
-http://202.99.136.208:8188/rtp/239.253.93.5:6158
-#EXTINF:-1 tvg-name="保定生活健康" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/保定生活健康.png" x-bitrate="8496kbps" x-resolution="1920x1080" group-title="音乐综艺",保定生活健康
+#EXTINF:-1 tvg-id="保定生活健康" tvg-name="保定生活健康" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/保定生活健康.png" x-bitrate="8496kbps" x-resolution="1920x1080" group-title="音乐综艺",保定生活健康
 http://121.19.134.70:808/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="保定生活健康" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/保定生活健康.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",保定生活健康
-http://emby.xlangnan.cn:8189/rtp/239.254.200.146:6000
-#EXTINF:-1 tvg-name="保定生活健康" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/保定生活健康.png" group-title="音乐综艺",保定生活健康
+http://111.227.202.189:4022/rtp/239.254.200.146:6000
+#EXTINF:-1 tvg-name="保定生活健康" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/保定生活健康.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",保定生活健康
 http://120.0.49.216:9999/rtp/239.253.93.5:6158
-#EXTINF:-1 tvg-name="保定生活健康" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/保定新闻.png" group-title="音乐综艺",保定生活健康
-http://60.4.28.14:8077/rtp/239.253.93.5:6158
+#EXTINF:-1 tvg-name="保定生活健康" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/保定生活健康.png" group-title="音乐综艺",保定生活健康
+http://121.29.90.151:7077/rtp/239.253.93.5:6158
+#EXTINF:-1 tvg-name="保定生活健康" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/保定生活健康.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",保定生活健康
+http://106.8.17.2:14258/rtp/239.254.200.146:6000
+#EXTINF:-1 tvg-name="保定生活健康" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/保定生活健康.png" group-title="音乐综艺",保定生活健康
+http://202.99.136.208:8188/rtp/239.253.93.5:6158
+#EXTINF:-1 tvg-name="保定生活健康" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/保定生活健康.png" group-title="音乐综艺",保定生活健康
+http://emby.xlangnan.cn:8189/rtp/239.254.200.146:6000
+#EXTINF:-1 tvg-name="保定生活健康" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/保定生活健康.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",保定生活健康
+http://111.226.232.87:10010/rtp/239.254.200.146:6000
+#EXTINF:-1 tvg-name="保定生活健康" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/保定生活健康.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",保定生活健康
+http://lghome.haitun99.com:4022/rtp/239.254.200.146:6000
+#EXTINF:-1 tvg-name="[BD]石家庄生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E7%9F%B3%E5%AE%B6%E5%BA%84%E7%94%9F%E6%B4%BB.png" x-bitrate="4000kbps" x-resolution="1280x720" group-title="音乐综艺",[BD]石家庄生活
+https://epg.pw/stream/cffc2aeb9da2add783bece701928bba09e0aa6afa064920d83b61d00fe965843.m3u8
+#EXTINF:-1 tvg-name="[BD]石家庄娱乐" x-bitrate="4000kbps" x-resolution="1280x720" group-title="音乐综艺",[BD]石家庄娱乐
+https://epg.pw/stream/4c86087cb1626c031ddc9c33a0a944e63e22e4ed9958b44c4e4ef220f4914523.m3u8
 #EXTINF:-1 tvg-name="保定文化娱乐" x-bitrate="8460kbps" x-resolution="1920x1080" group-title="音乐综艺",保定文化娱乐
 http://121.19.134.146:808/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="沧州影视娱乐" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/沧州新闻.png" group-title="音乐综艺",沧州影视娱乐
-http://lghome.haitun99.com:4022/rtp/239.254.200.44:6000
-#EXTINF:-1 tvg-name="沧州影视娱乐" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/沧州新闻.png" group-title="音乐综艺",沧州影视娱乐
-http://120.0.59.192:8188/rtp/239.253.92.123:6017
-#EXTINF:-1 tvg-name="沧州影视娱乐" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/沧州新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",沧州影视娱乐
-http://emby.xlangnan.cn:8189/rtp/239.254.200.44:6000
-#EXTINF:-1 tvg-name="沧州影视娱乐" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/沧州新闻.png" group-title="音乐综艺",沧州影视娱乐
 http://120.0.49.216:9999/rtp/239.253.92.123:6017
 #EXTINF:-1 tvg-name="沧州影视娱乐" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/沧州新闻.png" group-title="音乐综艺",沧州影视娱乐
+http://lghome.haitun99.com:4022/rtp/239.254.200.44:6000
+#EXTINF:-1 tvg-name="沧州影视娱乐" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/沧州新闻.png" group-title="音乐综艺",沧州影视娱乐
+http://121.29.90.151:7077/rtp/239.253.92.123:6017
+#EXTINF:-1 tvg-name="沧州影视娱乐" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/沧州新闻.png" group-title="音乐综艺",沧州影视娱乐
+http://emby.xlangnan.cn:8189/rtp/239.254.200.44:6000
+#EXTINF:-1 tvg-name="沧州影视娱乐" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/沧州新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",沧州影视娱乐
 http://202.99.136.208:8188/rtp/239.253.92.123:6017
+#EXTINF:-1 tvg-name="沧州影视娱乐" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/沧州新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",沧州影视娱乐
+http://60.4.28.142:4000/rtp/239.253.92.123:6017
 #EXTINF:-1 tvg-name="沧州影视娱乐" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/沧州新闻.png" group-title="音乐综艺",沧州影视娱乐
 http://111.226.232.87:10010/rtp/239.254.200.44:6000
-#EXTINF:-1 tvg-name="沧州影视娱乐" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/沧州新闻.png" group-title="音乐综艺",沧州影视娱乐
-http://60.4.28.14:8077/rtp/239.253.92.123:6017
 #EXTINF:-1 tvg-name="河北经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8C%97%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",河北经济生活
 http://202.99.136.208:8188/rtp/239.253.92.171:6001
 #EXTINF:-1 tvg-name="河北经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8C%97%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",河北经济生活
-http://121.29.90.151:7077/rtp/239.253.92.171:6001
-#EXTINF:-1 tvg-name="河北经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8C%97%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",河北经济生活
-http://120.0.49.216:9999/rtp/239.253.92.171:6001
-#EXTINF:-1 tvg-name="河北经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8C%97%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",河北经济生活
-http://120.0.59.192:8188/rtp/239.253.92.171:6001
-#EXTINF:-1 tvg-name="河北经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8C%97%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",河北经济生活
-http://emby.xlangnan.cn:8189/rtp/239.254.200.18:6000
-#EXTINF:-1 tvg-name="河北经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8C%97%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-resolution="1920x1080" group-title="音乐综艺",河北经济生活
-http://111.227.202.189:4022/rtp/239.254.200.18:6000
-#EXTINF:-1 tvg-name="河北经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8C%97%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-resolution="1920x1080" group-title="音乐综艺",河北经济生活
-http://lghome.haitun99.com:4022/rtp/239.254.200.18:6000
-#EXTINF:-1 tvg-name="河北经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8C%97%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" group-title="音乐综艺",河北经济生活
-http://111.227.173.10:4022/rtp/239.254.200.18:6000
-#EXTINF:-1 tvg-name="河北经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8C%97%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" group-title="音乐综艺",河北经济生活
 http://60.4.28.142:4000/rtp/239.253.92.171:6001
 #EXTINF:-1 tvg-name="河北经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8C%97%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",河北经济生活
 http://www.160606.xyz:10010/rtp/239.254.200.18:6000
+#EXTINF:-1 tvg-name="河北经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8C%97%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",河北经济生活
+http://lghome.haitun99.com:4022/rtp/239.254.200.18:6000
+#EXTINF:-1 tvg-name="河北经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8C%97%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",河北经济生活
+http://emby.xlangnan.cn:8189/rtp/239.254.200.18:6000
+#EXTINF:-1 tvg-id="河北经济生活" tvg-name="河北经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8C%97%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="8668kbps" x-resolution="1920x1080" group-title="音乐综艺",河北经济生活
+http://121.19.134.70:808/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="河北经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8C%97%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" group-title="音乐综艺",河北经济生活
+http://60.4.28.38:8077/rtp/239.253.92.171:6001
+#EXTINF:-1 tvg-name="河北经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8C%97%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" group-title="音乐综艺",河北经济生活
+http://120.0.49.216:9999/rtp/239.253.92.171:6001
+#EXTINF:-1 tvg-name="河北经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8C%97%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" group-title="音乐综艺",河北经济生活
+http://111.227.173.10:4022/rtp/239.254.200.18:6000
+#EXTINF:-1 tvg-name="河北经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8C%97%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" group-title="音乐综艺",河北经济生活
+http://111.227.202.189:4022/rtp/239.254.200.18:6000
 #EXTINF:-1 tvg-id="292" tvg-name="河北经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8C%97%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="1475kbps" x-resolution="960x540" group-title="音乐综艺",河北经济生活
 http://tv.pull.hebtv.com/jishi/jingjishenghuo.m3u8?t=1893427200&k=ad907331c90d847d7e7ae51764d8a09a
-#EXTINF:-1 tvg-name="河北经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8C%97%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" group-title="音乐综艺",河北经济生活
-http://60.4.28.14:8077/rtp/239.253.92.171:6001
-#EXTINF:-1 tvg-id="292" tvg-name="河北经济生活频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8C%97%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="10815kbps" x-resolution="1920x1080" group-title="音乐综艺",河北经济生活频道
+#EXTINF:-1 tvg-name="河北经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8C%97%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",河北经济生活
+http://111.226.232.87:10010/rtp/239.254.200.18:6000
+#EXTINF:-1 tvg-name="河北经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8C%97%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="2183kbps" x-resolution="960x540" group-title="音乐综艺",河北经济生活
+https://www.nettvpro.xyz/hls/hebei.php?id=hbjj
+#EXTINF:-1 tvg-id="292" tvg-name="河北经济生活频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8C%97%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="10961kbps" x-resolution="1920x1080" group-title="音乐综艺",河北经济生活频道
 http://43.143.254.239:36326/hls/20/index.m3u8
+#EXTINF:-1 tvg-name="石家庄文化娱乐" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",石家庄文化娱乐
+http://120.0.49.216:9999/rtp/239.253.92.93:8120
+#EXTINF:-1 tvg-name="石家庄文化娱乐" group-title="音乐综艺",石家庄文化娱乐
+http://60.4.28.38:8077/rtp/239.253.92.93:8120
+#EXTINF:-1 tvg-name="石家庄文化娱乐" group-title="音乐综艺",石家庄文化娱乐
+http://111.227.202.189:4022/rtp/239.254.200.29:6000
 #EXTINF:-1 tvg-name="石家庄文化娱乐" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",石家庄文化娱乐
 http://202.99.136.208:8188/rtp/239.253.92.93:8120
 #EXTINF:-1 tvg-name="石家庄文化娱乐" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",石家庄文化娱乐
-http://120.0.49.216:9999/rtp/239.253.92.93:8120
-#EXTINF:-1 tvg-name="石家庄文化娱乐" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",石家庄文化娱乐
-http://121.29.90.151:7077/rtp/239.253.92.93:8120
-#EXTINF:-1 tvg-name="石家庄文化娱乐" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",石家庄文化娱乐
 http://lghome.haitun99.com:4022/rtp/239.254.200.29:6000
 #EXTINF:-1 tvg-name="石家庄文化娱乐" group-title="音乐综艺",石家庄文化娱乐
-http://emby.xlangnan.cn:8189/rtp/239.254.200.29:6000
-#EXTINF:-1 tvg-name="石家庄文化娱乐" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",石家庄文化娱乐
-http://111.227.202.189:4022/rtp/239.254.200.29:6000
-#EXTINF:-1 tvg-name="石家庄文化娱乐" group-title="音乐综艺",石家庄文化娱乐
-http://111.227.173.10:4022/rtp/239.254.200.29:6000
-#EXTINF:-1 tvg-name="石家庄文化娱乐" group-title="音乐综艺",石家庄文化娱乐
-http://60.4.28.14:8077/rtp/239.253.92.93:8120
+http://60.4.28.142:4000/rtp/239.253.92.93:8120
+#EXTINF:-1 tvg-name="石家庄文化娱乐" x-bitrate="2247kbps" x-resolution="1920x1080" group-title="音乐综艺",石家庄文化娱乐
+https://live.sjzntv.cn/rftlive/849ad206f7744df093416f1f546d370a/849ad206f7744df093416f1f546d370a.m3u8
 #EXTINF:-1 tvg-name="石家庄文化娱乐" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",石家庄文化娱乐
 http://111.226.232.87:10010/rtp/239.254.200.29:6000
-#EXTINF:-1 tvg-name="石家庄文化娱乐" x-bitrate="2327kbps" x-resolution="1920x1080" group-title="音乐综艺",石家庄文化娱乐
-https://live.sjzntv.cn/rftlive/849ad206f7744df093416f1f546d370a/849ad206f7744df093416f1f546d370a.m3u8
-#EXTINF:-1 tvg-name="石家庄文化娱乐" group-title="音乐综艺",石家庄文化娱乐
-http://120.0.59.192:8188/rtp/239.253.92.93:8120
+#EXTINF:-1 tvg-name="石家庄文化娱乐" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",石家庄文化娱乐
+http://emby.xlangnan.cn:8189/rtp/239.254.200.29:6000
+#EXTINF:-1 tvg-name="唐山生活服务" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" x-resolution="1920x1080" group-title="音乐综艺",唐山生活服务
+http://111.227.202.189:4022/rtp/239.254.200.167:6000
+#EXTINF:-1 tvg-name="唐山生活服务" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",唐山生活服务
+http://111.227.173.10:4022/rtp/239.254.200.167:6000
 #EXTINF:-1 tvg-name="唐山生活服务" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",唐山生活服务
 http://202.99.136.208:8188/rtp/239.253.92.126:6026
 #EXTINF:-1 tvg-name="唐山生活服务" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",唐山生活服务
 http://120.0.49.216:9999/rtp/239.253.92.126:6026
 #EXTINF:-1 tvg-name="唐山生活服务" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",唐山生活服务
-http://emby.xlangnan.cn:8189/rtp/239.254.200.167:6000
-#EXTINF:-1 tvg-name="唐山生活服务" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" x-resolution="1920x1080" group-title="音乐综艺",唐山生活服务
-http://111.227.202.189:4022/rtp/239.254.200.167:6000
-#EXTINF:-1 tvg-name="唐山生活服务" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" x-resolution="1920x1080" group-title="音乐综艺",唐山生活服务
-http://111.227.173.10:4022/rtp/239.254.200.167:6000
-#EXTINF:-1 tvg-name="唐山生活服务" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" group-title="音乐综艺",唐山生活服务
-http://60.4.28.14:8077/rtp/239.253.92.126:6026
-#EXTINF:-1 tvg-name="唐山生活服务" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",唐山生活服务
 http://lghome.haitun99.com:4022/rtp/239.254.200.167:6000
 #EXTINF:-1 tvg-name="唐山生活服务" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" group-title="音乐综艺",唐山生活服务
-http://120.0.59.192:8188/rtp/239.253.92.126:6026
-#EXTINF:-1 tvg-name="唐山生活服务" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" group-title="音乐综艺",唐山生活服务
-http://60.4.28.142:4000/rtp/239.253.92.126:6026
-#EXTINF:-1 tvg-name="被义父RAPE后的清纯-河北彩伽" x-bitrate="1203kbps" x-resolution="1280x720" group-title="地方频道",被义父RAPE后的清纯-河北彩伽
-https://t33.cdn2020.com/video/m3u8/2024/10/05/fc4b9c78/index.m3u8
-#EXTINF:-1 tvg-name="错过末班车住进后辈家里-河北彩花" x-bitrate="801kbps" x-resolution="1280x720" group-title="地方频道",错过末班车住进后辈家里-河北彩花
-https://t33.cdn2020.com/video/m3u8/2024/08/09/5e7090d3/index.m3u8
-#EXTINF:-1 tvg-name="当红花旦的十种绚丽风格表演尝试-河北彩花" x-bitrate="874kbps" x-resolution="1280x720" group-title="地方频道",当红花旦的十种绚丽风格表演尝试-河北彩花
-https://t33.cdn2020.com/video/m3u8/2024/08/20/77d894ae/index.m3u8
-#EXTINF:-1 tvg-name="俘虏你的最高峰沙龙-河北彩花" x-bitrate="1156kbps" x-resolution="1280x720" group-title="地方频道",俘虏你的最高峰沙龙-河北彩花
-https://t33.cdn2020.com/video/m3u8/2024/08/25/c6dbf491/index.m3u8
-#EXTINF:-1 tvg-name="河北大美河北[1080*1920]" x-bitrate="6330kbps" x-resolution="1080x1920" group-title="地方频道",河北大美河北[1080*1920]
+http://111.226.232.87:10010/rtp/239.254.200.167:6000
+#EXTINF:-1 tvg-name="唐山生活服务" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",唐山生活服务
+http://121.29.90.151:7077/rtp/239.253.92.126:6026
+#EXTINF:-1 tvg-name="河北大美河北[1080*1920]" x-bitrate="6197kbps" x-resolution="1080x1920" group-title="地方频道",河北大美河北[1080*1920]
 https://event.pull.hebtv.com/live/live104.m3u8
-#EXTINF:-1 tvg-name="河北大美河北[1080*1920]" x-bitrate="3940kbps" x-resolution="1080x1920" group-title="地方频道",河北大美河北[1080*1920]
+#EXTINF:-1 tvg-name="河北大美河北[1080*1920]" x-bitrate="4529kbps" x-resolution="1080x1920" group-title="地方频道",河北大美河北[1080*1920]
 https://event.pull.hebtv.com/live/live102.m3u8
-#EXTINF:-1 tvg-name="河北大美河北[1920*1080]" x-bitrate="6855kbps" x-resolution="1920x1080" group-title="地方频道",河北大美河北[1920*1080]
+#EXTINF:-1 tvg-name="河北大美河北[1920*1080]" x-bitrate="6868kbps" x-resolution="1920x1080" group-title="地方频道",河北大美河北[1920*1080]
 https://event.pull.hebtv.com/live/live103.m3u8
-#EXTINF:-1 tvg-name="河北大美河北[1920*1080]" x-bitrate="4465kbps" x-resolution="1920x1080" group-title="地方频道",河北大美河北[1920*1080]
+#EXTINF:-1 tvg-name="河北大美河北[1920*1080]" x-bitrate="4406kbps" x-resolution="1920x1080" group-title="地方频道",河北大美河北[1920*1080]
 https://event.pull.hebtv.com/live/live100.m3u8
-#EXTINF:-1 tvg-name="河北大美河北[1920*1080]" x-bitrate="4416kbps" x-resolution="1920x1080" group-title="地方频道",河北大美河北[1920*1080]
+#EXTINF:-1 tvg-name="河北大美河北[1920*1080]" x-bitrate="3676kbps" x-resolution="1920x1080" group-title="地方频道",河北大美河北[1920*1080]
 https://event.pull.hebtv.com/live/live106.m3u8
-#EXTINF:-1 tvg-name="河北大美河北[1920*1080]" x-bitrate="3872kbps" x-resolution="1920x1080" group-title="地方频道",河北大美河北[1920*1080]
+#EXTINF:-1 tvg-name="河北大美河北[1920*1080]" x-bitrate="3869kbps" x-resolution="1920x1080" group-title="地方频道",河北大美河北[1920*1080]
 https://event.pull.hebtv.com/live/live105.m3u8
-#EXTINF:-1 tvg-id="河北都市" tvg-name="河北都市频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B2%B3%E5%8C%97%E9%83%BD%E5%B8%82.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河北都市
-http://60.4.28.14:8077/rtp/239.253.92.172:6002
-#EXTINF:-1 tvg-name="河北都市" tvg-logo="https://epg.112114.xyz/logo/河北都市.png" x-bitrate="10710kbps" x-resolution="1920x1080" group-title="地方频道",河北都市
-http://cx.li13313000882.cn:24280/hls/50/index.m3u8
-#EXTINF:-1 tvg-id="570479" tvg-name="河北都市" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河北都市.png" x-bitrate="1378kbps" x-resolution="960x540" group-title="地方频道",河北都市
-http://tv.pull.hebtv.com/jishi/dushipindao.m3u8?t=1893427200&k=49867ab5d80a7564abaf8ee18868992f
-#EXTINF:-1 tvg-id="河北都市" tvg-name="河北都市" tvg-logo="河北都市.png" x-bitrate="10868kbps" x-resolution="1920x1080" group-title="地方频道",河北都市
-http://121.19.134.246:808/hls/21/index.m3u8
-#EXTINF:-1 tvg-id="586914" tvg-name="河北都市" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B2%B3%E5%8C%97%E9%83%BD%E5%B8%82.png" x-bitrate="8685kbps" x-resolution="1920x1080" group-title="地方频道",河北都市
+#EXTINF:-1 tvg-id="河北都市" tvg-name="河北都市" tvg-logo="https://epg.112114.xyz/logo/河北都市.png" x-bitrate="8685kbps" x-resolution="1920x1080" group-title="地方频道",河北都市
 http://121.19.134.70:808/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="河北都市" tvg-name="河北都市" tvg-logo="https://live.fanmingming.cn/tv/河北都市.png" x-bitrate="1451kbps" x-resolution="960x540" group-title="地方频道",河北都市
-http://1.94.31.214/php/hebei.php?id=hbds
-#EXTINF:-1 tvg-name="河北都市" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B2%B3%E5%8C%97%E9%83%BD%E5%B8%82.png" x-bitrate="1365kbps" x-resolution="960x540" group-title="地方频道",河北都市
-http://8.138.7.223/tv/heb.php?id=00032
-#EXTINF:-1 tvg-id="河北都市" tvg-name="河北农民" tvg-logo="https://epg.112114.xyz/logo/河北都市.png" x-bitrate="205kbps" group-title="地方频道",河北都市
-https://radio.pull.hebtv.com/live/hebnczx.m3u8
-#EXTINF:-1 tvg-name="河北都市" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B2%B3%E5%8C%97%E9%83%BD%E5%B8%82.png" x-bitrate="8687kbps" x-resolution="1920x1080" group-title="地方频道",河北都市
+#EXTINF:-1 tvg-name="河北都市" tvg-logo="https://epg.112114.xyz/logo/河北都市.png" x-bitrate="10949kbps" x-resolution="1920x1080" group-title="地方频道",河北都市
+http://cx.li13313000882.cn:24280/hls/50/index.m3u8
+#EXTINF:-1 tvg-name="河北都市" tvg-logo="https://epg.112114.xyz/logo/河北都市.png" x-bitrate="8698kbps" x-resolution="1920x1080" group-title="地方频道",河北都市
 http://121.19.134.146:808/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="河北都市" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河北都市.png" x-bitrate="1378kbps" x-resolution="960x540" group-title="地方频道",河北都市
+#EXTINF:-1 tvg-id="河北都市" tvg-name="河北都市" tvg-logo="河北都市.png" x-bitrate="10679kbps" x-resolution="1920x1080" group-title="地方频道",河北都市
+http://121.19.134.246:808/hls/21/index.m3u8
+#EXTINF:-1 tvg-id="570479" tvg-name="河北都市" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河北都市.png" x-bitrate="1112kbps" x-resolution="960x540" group-title="地方频道",河北都市
+http://tv.pull.hebtv.com/jishi/dushipindao.m3u8?t=1893427200&k=49867ab5d80a7564abaf8ee18868992f
+#EXTINF:-1 tvg-id="河北都市" tvg-name="河北都市" tvg-logo="https://live.fanmingming.cn/tv/河北都市.png" x-bitrate="1382kbps" x-resolution="960x540" group-title="地方频道",河北都市
+http://1.94.31.214/php/hebei.php?id=hbds
+#EXTINF:-1 tvg-name="河北都市" tvg-logo="河北都市.png" x-bitrate="8200kbps" x-resolution="960x540" group-title="地方频道",河北都市
+http://8.138.7.223/so/tool/live/20261205081545_00006.m3u8
+#EXTINF:-1 tvg-id="河北都市" tvg-name="河北农民" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B2%B3%E5%8C%97%E5%86%9C%E6%B0%91.png" x-bitrate="206kbps" x-resolution="1920x1080" group-title="地方频道",河北都市
+https://radio.pull.hebtv.com/live/hebnczx.m3u8
+#EXTINF:-1 tvg-name="河北都市" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河北都市.png" x-bitrate="1202kbps" x-resolution="960x540" group-title="地方频道",河北都市
 https://tv.pull.hebtv.com/jishi/dushipindao.m3u8?t=1854721069&k=50ffb8a4f5bdbdec2e065070270be4f7
+#EXTINF:-1 tvg-id="河北都市" tvg-name="河北都市" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B2%B3%E5%8C%97%E9%83%BD%E5%B8%82.png" x-bitrate="1392kbps" x-resolution="960x540" group-title="地方频道",河北都市
+http://8.138.7.223/tv/heb.php?id=00032
+#EXTINF:-1 tvg-id="河北都市" tvg-name="河北都市" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河北都市.png" x-bitrate="204kbps" group-title="地方频道",河北都市
+http://radio.pull.hebtv.com/live/hebnczx.m3u8
 #EXTINF:-1 tvg-name="河北都市频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B2%B3%E5%8C%97%E9%83%BD%E5%B8%82.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河北都市频道
 http://202.99.136.208:8188/rtp/239.253.92.172:6002
 #EXTINF:-1 tvg-name="河北都市频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B2%B3%E5%8C%97%E9%83%BD%E5%B8%82.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河北都市频道
-http://120.0.49.216:9999/rtp/239.253.92.172:6002
-#EXTINF:-1 tvg-name="河北都市频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B2%B3%E5%8C%97%E9%83%BD%E5%B8%82.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河北都市频道
-http://121.29.90.151:7077/rtp/239.253.92.172:6002
-#EXTINF:-1 tvg-name="河北都市频道" tvg-logo="https://simlive.github.io/tvlogo/img/Hebei2.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河北都市频道
-http://www.160606.xyz:10010/rtp/239.254.200.19:6000
-#EXTINF:-1 tvg-name="河北都市频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B2%B3%E5%8C%97%E9%83%BD%E5%B8%82.png" group-title="地方频道",河北都市频道
 http://60.4.28.142:4000/rtp/239.253.92.172:6002
+#EXTINF:-1 tvg-name="河北都市频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B2%B3%E5%8C%97%E9%83%BD%E5%B8%82.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河北都市频道
+http://120.0.49.216:9999/rtp/239.253.92.172:6002
 #EXTINF:-1 tvg-name="河北都市频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B2%B3%E5%8C%97%E9%83%BD%E5%B8%82.png" group-title="地方频道",河北都市频道
-http://120.0.59.192:8188/rtp/239.253.92.172:6002
-#EXTINF:-1 tvg-name="河北都市频道" tvg-logo="https://simlive.github.io/tvlogo/img/Hebei2.png" group-title="地方频道",河北都市频道
-http://emby.xlangnan.cn:8189/rtp/239.254.200.19:6000
-#EXTINF:-1 tvg-name="河北都市频道" tvg-logo="https://simlive.github.io/tvlogo/img/Hebei2.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河北都市频道
-http://111.226.232.87:10010/rtp/239.254.200.19:6000
+http://60.4.28.38:8077/rtp/239.253.92.172:6002
 #EXTINF:-1 tvg-name="河北都市频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B2%B3%E5%8C%97%E9%83%BD%E5%B8%82.png" group-title="地方频道",河北都市频道
 http://111.227.202.189:4022/rtp/239.254.200.19:6000
 #EXTINF:-1 tvg-name="河北都市频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B2%B3%E5%8C%97%E9%83%BD%E5%B8%82.png" group-title="地方频道",河北都市频道
-http://111.227.173.10:4022/rtp/239.254.200.19:6000
+http://111.226.232.87:10010/rtp/239.254.200.19:6000
+#EXTINF:-1 tvg-name="河北都市频道" tvg-logo="https://simlive.github.io/tvlogo/img/Hebei2.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河北都市频道
+http://www.160606.xyz:10010/rtp/239.254.200.19:6000
+#EXTINF:-1 tvg-name="河北都市频道" tvg-logo="https://simlive.github.io/tvlogo/img/Hebei2.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河北都市频道
+http://emby.xlangnan.cn:8189/rtp/239.254.200.19:6000
+#EXTINF:-1 tvg-name="河北都市频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B2%B3%E5%8C%97%E9%83%BD%E5%B8%82.png" group-title="地方频道",河北都市频道
+http://121.29.90.151:7077/rtp/239.253.92.172:6002
+#EXTINF:-1 tvg-name="河北都市频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B2%B3%E5%8C%97%E9%83%BD%E5%B8%82.png" x-bitrate="2350kbps" x-resolution="960x540" group-title="地方频道",河北都市频道
+http://45.192.97.170:8880/play/6324.m3u8
+#EXTINF:-1 tvg-name="河北都市频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B2%B3%E5%8C%97%E9%83%BD%E5%B8%82.png" x-bitrate="1118kbps" x-resolution="960x540" group-title="地方频道",河北都市频道
+https://www.nettvpro.xyz/hls/hebei.php?id=hbds
+#EXTINF:-1 tvg-name="河北都市频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B2%B3%E5%8C%97%E9%83%BD%E5%B8%82.png" x-bitrate="1316kbps" x-resolution="960x540" group-title="地方频道",河北都市频道
+http://45.192.97.170:8880/play/6323.m3u8
 #EXTINF:-1 tvg-id="河北公共" tvg-name="河北公共" tvg-logo="https://live.fanmingming.cn/tv/河北公共.png" x-bitrate="11101kbps" x-resolution="1920x1080" group-title="地方频道",河北公共
 http://121.19.134.246:808/hls/24/index.m3u8
-#EXTINF:-1 tvg-id="河北公共" tvg-name="河北公共" tvg-logo="https://live.fanmingming.cn/tv/河北公共.png" x-bitrate="1212kbps" x-resolution="960x540" group-title="地方频道",河北公共
+#EXTINF:-1 tvg-id="河北公共" tvg-name="河北公共" tvg-logo="https://live.fanmingming.cn/tv/河北公共.png" x-bitrate="786kbps" x-resolution="960x540" group-title="地方频道",河北公共
 http://1.94.31.214/php/hebei.php?id=hbgg
-#EXTINF:-1 tvg-name="河北公共" tvg-logo="https://live.fanmingming.cn/tv/河北公共.png" x-bitrate="1305kbps" x-resolution="960x540" group-title="地方频道",河北公共
-http://8.138.7.223/tv/heb.php?id=00062
 #EXTINF:-1 tvg-id="河北经济" tvg-name="河北经济" tvg-logo="https://live.fanmingming.cn/tv/河北经济.png" x-bitrate="10925kbps" x-resolution="1920x1080" group-title="地方频道",河北经济
 http://121.19.134.246:808/hls/20/index.m3u8
-#EXTINF:-1 tvg-name="河北经济" tvg-logo="https://live.fanmingming.cn/tv/河北经济.png" x-bitrate="8672kbps" x-resolution="1920x1080" group-title="地方频道",河北经济
-http://121.19.134.146:808/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="河北经济" tvg-name="河北经济" tvg-logo="https://live.fanmingming.cn/tv/河北经济.png" x-bitrate="1461kbps" x-resolution="960x540" group-title="地方频道",河北经济
+#EXTINF:-1 tvg-id="河北经济" tvg-name="河北经济" tvg-logo="https://live.fanmingming.cn/tv/河北经济.png" x-bitrate="699kbps" x-resolution="960x540" group-title="地方频道",河北经济
 http://1.94.31.214/php/hebei.php?id=jjsh
-#EXTINF:-1 tvg-name="河北经济" tvg-logo="https://live.fanmingming.cn/tv/河北经济.png" x-bitrate="1278kbps" x-resolution="960x540" group-title="地方频道",河北经济
-http://8.138.7.223/tv/heb.php?id=00022
-#EXTINF:-1 tvg-id="河北农民" tvg-name="河北农民" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/河北农民.png" x-bitrate="11478kbps" x-resolution="1920x1080" group-title="地方频道",河北农民
-http://121.19.134.246:808/hls/25/index.m3u8
+#EXTINF:-1 tvg-name="河北经济" tvg-logo="https://live.fanmingming.cn/tv/河北经济.png" x-bitrate="8689kbps" x-resolution="1920x1080" group-title="地方频道",河北经济
+http://121.19.134.146:808/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="河北农民" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河北农民.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河北农民
 http://111.227.202.189:4022/rtp/239.254.200.23:6000
-#EXTINF:-1 tvg-name="河北农民" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河北农民.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河北农民
-http://emby.xlangnan.cn:8189/rtp/239.254.200.23:6000
-#EXTINF:-1 tvg-id="544351" tvg-name="河北农民" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B2%B3%E5%8C%97%E5%86%9C%E6%B0%91.png" x-bitrate="2399kbps" x-resolution="1280x720" group-title="地方频道",河北农民
-http://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8?zhebd
-#EXTINF:-1 tvg-name="河北农民" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河北农民.png" group-title="地方频道",河北农民
-http://111.227.173.10:4022/rtp/239.254.200.23:6000
-#EXTINF:-1 tvg-name="河北农民" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/河北农民.png" x-bitrate="4000kbps" x-resolution="1280x720" group-title="地方频道",河北农民
-https://epg.pw/stream/77d583a3ce92e660a3aae8d721e57456356ecb45396a4f4c979738dc2832bfd1.m3u8
+#EXTINF:-1 tvg-id="河北农民" tvg-name="河北农民" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/河北农民.png" x-bitrate="11120kbps" x-resolution="1920x1080" group-title="地方频道",河北农民
+http://121.19.134.246:808/hls/25/index.m3u8
 #EXTINF:-1 tvg-name="河北农民" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/河北农民.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河北农民
 http://www.160606.xyz:10010/rtp/239.254.200.23:6000
+#EXTINF:-1 tvg-name="河北农民" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河北农民.png" group-title="地方频道",河北农民
+http://111.226.232.87:10010/rtp/239.254.200.23:6000
+#EXTINF:-1 tvg-name="河北农民" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河北农民.png" x-bitrate="4000kbps" x-resolution="1280x720" group-title="地方频道",河北农民
+https://epg.pw/stream/77d583a3ce92e660a3aae8d721e57456356ecb45396a4f4c979738dc2832bfd1.m3u8
+#EXTINF:-1 tvg-id="544351" tvg-name="河北农民" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河北农民.png" x-bitrate="2326kbps" x-resolution="1280x720" group-title="地方频道",河北农民
+http://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8?zhebd
+#EXTINF:-1 tvg-name="河北农民" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河北农民.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河北农民
+http://emby.xlangnan.cn:8189/rtp/239.254.200.23:6000
 #EXTINF:-1 tvg-id="河北农民" tvg-name="河北农民" tvg-logo="https://live.fanmingming.cn/tv/河北农民.png" x-bitrate="1422kbps" x-resolution="960x540" group-title="地方频道",河北农民
 http://1.94.31.214/php/hebei.php?id=nmpd
-#EXTINF:-1 tvg-id="河北农民" tvg-name="河北农民" tvg-logo="https://www.xn--rgv465a.top/tvlogo/河北农民.png" x-bitrate="2399kbps" x-resolution="1280x720" group-title="地方频道",河北农民
+#EXTINF:-1 tvg-id="河北农民" tvg-name="河北农民" tvg-logo="https://www.xn--rgv465a.top/tvlogo/河北农民.png" x-bitrate="2370kbps" x-resolution="1280x720" group-title="地方频道",河北农民
 https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8?zhebd
-#EXTINF:-1 tvg-id="544351" tvg-name="河北农民频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/河北农民.png" x-bitrate="10645kbps" x-resolution="1920x1080" group-title="地方频道",河北农民频道
+#EXTINF:-1 tvg-id="544351" tvg-name="河北农民频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/河北农民.png" x-bitrate="10926kbps" x-resolution="1920x1080" group-title="地方频道",河北农民频道
 http://43.143.254.239:36326/hls/25/index.m3u8
-#EXTINF:-1 tvg-name="河北三民" x-bitrate="1145kbps" x-resolution="960x540" group-title="地方频道",河北三民
+#EXTINF:-1 tvg-name="河北三民" x-bitrate="1299kbps" x-resolution="960x540" group-title="地方频道",河北三民
 http://8.138.7.223/tv/heb.php?id=00072
-#EXTINF:-1 tvg-id="三农" tvg-name="三农" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/三农.png" x-bitrate="1448kbps" x-resolution="960x540" group-title="地方频道",河北三农
-http://tv.pull.hebtv.com/jishi/nongminpindao.m3u8?t=1893427200&k=f07ae1d5be12d118d136be90e032bfce
-#EXTINF:-1 tvg-name="河北三农" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/三农.png" x-bitrate="8670kbps" x-resolution="1920x1080" group-title="地方频道",河北三农
+#EXTINF:-1 tvg-name="河北三农" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/三农.png" x-bitrate="8698kbps" x-resolution="1920x1080" group-title="地方频道",河北三农
 http://121.19.134.146:808/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="河北三农" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/三农.png" x-bitrate="8666kbps" x-resolution="1920x1080" group-title="地方频道",河北三农
+#EXTINF:-1 tvg-id="河北三农" tvg-name="河北三农" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E6%B2%B3%E5%8C%97%E4%B8%89%E5%86%9C.png" x-bitrate="8685kbps" x-resolution="1920x1080" group-title="地方频道",河北三农
 http://121.19.134.70:808/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="河北三农" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/jamsluuuuu/iptv/main/logos/%E6%B2%B3%E5%8C%97%E4%B8%89%E5%86%9C.png" x-bitrate="8799kbps" x-resolution="1920x1080" group-title="地方频道",河北三农
+http://113.90.154.189:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="三农" tvg-name="河北三农频道" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/三农.png" x-bitrate="1258kbps" x-resolution="960x540" group-title="地方频道",河北三农
+http://tv.pull.hebtv.com/jishi/nongminpindao.m3u8?t=1893427200&k=f07ae1d5be12d118d136be90e032bfce
 #EXTINF:-1 tvg-name="河北三农频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河北三农频道
 http://121.29.90.151:7077/rtp/239.253.92.176:6006
 #EXTINF:-1 tvg-name="河北三农频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河北三农频道
-http://120.0.59.192:8188/rtp/239.253.92.176:6006
+http://60.4.28.142:4000/rtp/239.253.92.176:6006
+#EXTINF:-1 tvg-name="河北三农频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河北三农频道
+http://202.99.136.208:8188/rtp/239.253.92.176:6006
 #EXTINF:-1 tvg-name="河北三农频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河北三农频道
 http://120.0.49.216:9999/rtp/239.253.92.176:6006
 #EXTINF:-1 tvg-name="河北三农频道" group-title="地方频道",河北三农频道
-http://202.99.136.208:8188/rtp/239.253.92.176:6006
-#EXTINF:-1 tvg-name="河北三农频道" group-title="地方频道",河北三农频道
-http://60.4.28.142:4000/rtp/239.253.92.176:6006
-#EXTINF:-1 tvg-name="河北三农频道" group-title="地方频道",河北三农频道
-http://60.4.28.14:8077/rtp/239.253.92.176:6006
-#EXTINF:-1 tvg-id="河北影视" tvg-name="河北影视" tvg-logo="https://live.fanmingming.cn/tv/河北影视.png" x-bitrate="10920kbps" x-resolution="1920x1080" group-title="地方频道",河北影视
+http://60.4.28.38:8077/rtp/239.253.92.176:6006
+#EXTINF:-1 tvg-id="河北影视" tvg-name="河北影视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B2%B3%E5%8C%97%E5%BD%B1%E8%A7%86.png" x-bitrate="10488kbps" x-resolution="1920x1080" group-title="地方频道",河北影视
 http://121.19.134.246:808/hls/22/index.m3u8
-#EXTINF:-1 tvg-name="河北影视" tvg-logo="https://live.fanmingming.cn/tv/河北影视.png" x-bitrate="4000kbps" x-resolution="1280x720" group-title="地方频道",河北影视
+#EXTINF:-1 tvg-id="586930" tvg-name="河北影视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B2%B3%E5%8C%97%E5%BD%B1%E8%A7%86.png" x-bitrate="4000kbps" x-resolution="1280x720" group-title="地方频道",河北影视
 https://epg.pw/stream/f927788e08949e5333ad97affc4fb4b9649bef97948e0794f1ec0936054bd8c3.m3u8
-#EXTINF:-1 tvg-id="河北影视" tvg-name="河北影视" tvg-logo="https://live.fanmingming.cn/tv/河北影视.png" x-bitrate="2629kbps" x-resolution="960x540" group-title="地方频道",河北影视
+#EXTINF:-1 tvg-name="河北影视" tvg-logo="https://live.fanmingming.cn/tv/河北影视.png" x-bitrate="8666kbps" x-resolution="1920x1080" group-title="地方频道",河北影视
+http://121.19.134.146:808/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="河北影视" tvg-name="河北影视" tvg-logo="https://live.fanmingming.cn/tv/河北影视.png" x-bitrate="3108kbps" x-resolution="960x540" group-title="地方频道",河北影视
 http://1.94.31.214/php/hebei.php?id=hbys
-#EXTINF:-1 tvg-name="河北影视" tvg-logo="https://live.fanmingming.cn/tv/河北影视.png" x-bitrate="2627kbps" x-resolution="960x540" group-title="地方频道",河北影视
-http://8.138.7.223/tv/heb.php?id=00042
-#EXTINF:-1 tvg-name="河北影视剧" x-bitrate="4000kbps" x-resolution="1280x720" group-title="地方频道",河北影视剧
-https://epg.pw/stream/c052b9f414bbbf9c00616f9184da6d11fa730d903171e2ae8d1ef1b80538f600.m3u8
-#EXTINF:-1 tvg-name="河北影视剧" x-bitrate="1435kbps" x-resolution="960x540" group-title="地方频道",河北影视剧
+#EXTINF:-1 tvg-id="河北影视剧" tvg-name="河北影视剧" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E6%B2%B3%E5%8C%97%E5%BD%B1%E8%A7%86%E5%89%A7.png" x-bitrate="8691kbps" x-resolution="1920x1080" group-title="地方频道",河北影视剧
+http://121.19.134.70:808/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="河北影视剧" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/河北影视剧.png" x-bitrate="1435kbps" x-resolution="960x540" group-title="地方频道",河北影视剧
 http://tv.pull.hebtv.com/jishi/yingshijupindao.m3u8?t=1893427200&k=2bbbb53c494c02c044ed8805c541df4e
+#EXTINF:-1 tvg-name="河北影视剧" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/河北影视剧.png" x-bitrate="4000kbps" x-resolution="1280x720" group-title="地方频道",河北影视剧
+https://epg.pw/stream/c052b9f414bbbf9c00616f9184da6d11fa730d903171e2ae8d1ef1b80538f600.m3u8
 #EXTINF:-1 tvg-name="河北影视剧频道" tvg-logo="https://simlive.github.io/tvlogo/img/Hebei3.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河北影视剧频道
 http://202.99.136.208:8188/rtp/239.253.92.173:6003
 #EXTINF:-1 tvg-name="河北影视剧频道" tvg-logo="https://simlive.github.io/tvlogo/img/Hebei3.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河北影视剧频道
 http://120.0.49.216:9999/rtp/239.253.92.173:6003
 #EXTINF:-1 tvg-name="河北影视剧频道" tvg-logo="https://simlive.github.io/tvlogo/img/Hebei3.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河北影视剧频道
-http://111.226.232.87:10010/rtp/239.254.200.20:6000
-#EXTINF:-1 tvg-name="河北影视剧频道" tvg-logo="https://simlive.github.io/tvlogo/img/Hebei3.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河北影视剧频道
 http://121.29.90.151:7077/rtp/239.253.92.173:6003
 #EXTINF:-1 tvg-name="河北影视剧频道" tvg-logo="https://simlive.github.io/tvlogo/img/Hebei3.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河北影视剧频道
-http://60.4.28.142:4000/rtp/239.253.92.173:6003
-#EXTINF:-1 tvg-name="河北影视剧频道" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/河北影视剧.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河北影视剧频道
-http://120.0.59.192:8188/rtp/239.253.92.173:6003
+http://111.227.202.189:4022/rtp/239.254.200.20:6000
 #EXTINF:-1 tvg-name="河北影视剧频道" tvg-logo="https://simlive.github.io/tvlogo/img/Hebei3.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河北影视剧频道
 http://emby.xlangnan.cn:8189/rtp/239.254.200.20:6000
 #EXTINF:-1 tvg-name="河北影视剧频道" tvg-logo="https://simlive.github.io/tvlogo/img/Hebei3.png" group-title="地方频道",河北影视剧频道
-http://60.4.28.14:8077/rtp/239.253.92.173:6003
+http://60.4.28.38:8077/rtp/239.253.92.173:6003
 #EXTINF:-1 tvg-name="河北影视剧频道" tvg-logo="https://simlive.github.io/tvlogo/img/Hebei3.png" group-title="地方频道",河北影视剧频道
 http://111.227.173.10:4022/rtp/239.254.200.20:6000
-#EXTINF:-1 tvg-name="河北影视剧频道" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/河北影视剧.png" group-title="地方频道",河北影视剧频道
-http://111.227.202.189:4022/rtp/239.254.200.20:6000
-#EXTINF:-1 tvg-name="河北影视剧频道" tvg-logo="https://simlive.github.io/tvlogo/img/Hebei3.png" group-title="地方频道",河北影视剧频道
-http://lghome.haitun99.com:4022/rtp/239.254.200.20:6000
-#EXTINF:-1 tvg-id="河北影视剧" tvg-name="河北影视剧频道" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/河北影视剧.png" x-bitrate="8689kbps" x-resolution="1920x1080" group-title="地方频道",河北影视剧频道
-http://121.19.134.70:808/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="河北影视剧频道" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/河北影视剧.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河北影视剧频道
+http://106.8.17.2:14258/rtp/239.254.200.20:6000
 #EXTINF:-1 tvg-name="河北影视剧频道" tvg-logo="https://simlive.github.io/tvlogo/img/Hebei3.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河北影视剧频道
 http://www.160606.xyz:10010/rtp/239.254.200.20:6000
-#EXTINF:-1 tvg-name="邯郸公共" tvg-logo="https://epg.112114.xyz/logo/邯郸公共.png" x-bitrate="8687kbps" x-resolution="1920x1080" group-title="地方频道",邯郸公共
+#EXTINF:-1 tvg-name="河北影视剧频道" tvg-logo="https://simlive.github.io/tvlogo/img/Hebei3.png" x-bitrate="1297kbps" x-resolution="960x540" group-title="地方频道",河北影视剧频道
+http://45.192.97.170:8880/play/6325.m3u8
+#EXTINF:-1 tvg-name="河北影视剧频道" tvg-logo="https://simlive.github.io/tvlogo/img/Hebei3.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",河北影视剧频道
+http://111.226.232.87:10010/rtp/239.254.200.20:6000
+#EXTINF:-1 tvg-name="河北影视剧频道" tvg-logo="https://simlive.github.io/tvlogo/img/Hebei3.png" x-bitrate="1086kbps" x-resolution="960x540" group-title="地方频道",河北影视剧频道
+http://45.192.97.170:8880/play/6326.m3u8
+#EXTINF:-1 tvg-name="邯郸公共" tvg-logo="https://epg.112114.xyz/logo/邯郸公共.png" x-bitrate="8979kbps" x-resolution="1920x1080" group-title="地方频道",邯郸公共
 http://cx.li13313000882.cn:24280/hls/56/index.m3u8
-#EXTINF:-1 tvg-name="邯郸公共" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%82%AF%E9%83%B8%E5%85%AC%E5%85%B1.png" x-bitrate="3087kbps" x-resolution="1920x1080" group-title="地方频道",邯郸公共
-http://8.138.7.223/tv/heb.php?id=0403
-#EXTINF:-1 tvg-name="邯郸公共" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/邯郸公共.png" x-bitrate="3087kbps" x-resolution="1920x1080" group-title="地方频道",邯郸公共
+#EXTINF:-1 tvg-name="邯郸公共" tvg-logo="https://epg.112114.xyz/logo/邯郸公共.png" x-bitrate="1756kbps" x-resolution="1920x1080" group-title="地方频道",邯郸公共
+http://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-id="邯郸公共" tvg-name="邯郸公共频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/邯郸公共.png" x-bitrate="1271kbps" x-resolution="1920x1080" group-title="地方频道",邯郸公共
 https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8?zhebd
-#EXTINF:-1 tvg-id="邯郸公共" tvg-name="邯郸公共频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/邯郸新闻.png" group-title="地方频道",邯郸公共
-http://60.4.28.14:8077/rtp/239.253.93.12:6165
-#EXTINF:-1 tvg-id="邯郸公共频道" tvg-name="邯郸公共频道" tvg-logo="https://tb.zbds.top/logo/邯郸公共频道.png" x-bitrate="3783kbps" x-resolution="1920x1080" group-title="地方频道",邯郸公共频道
-https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8
-#EXTINF:-1 tvg-name="邯郸公共频道" tvg-logo="https://tb.zbds.top/logo/邯郸公共频道.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",邯郸公共频道
-http://121.29.90.151:7077/rtp/239.253.93.12:6165
-#EXTINF:-1 tvg-name="邯郸公共频道" tvg-logo="https://live.fanmingming.cn/tv/邯郸公共频道.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",邯郸公共频道
-http://111.227.202.189:4022/rtp/239.254.200.154:6000
-#EXTINF:-1 tvg-name="邯郸公共频道" tvg-logo="https://live.fanmingming.cn/tv/邯郸公共频道.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",邯郸公共频道
-http://120.0.49.216:9999/rtp/239.253.93.12:6165
-#EXTINF:-1 tvg-name="邯郸公共频道" tvg-logo="https://live.fanmingming.cn/tv/邯郸公共频道.png" group-title="地方频道",邯郸公共频道
-http://202.99.136.208:8188/rtp/239.253.93.12:6165
-#EXTINF:-1 tvg-name="邯郸公共频道" tvg-logo="https://tb.zbds.top/logo/邯郸公共频道.png" group-title="地方频道",邯郸公共频道
-http://60.4.28.142:4000/rtp/239.253.93.12:6165
-#EXTINF:-1 tvg-name="邯郸公共频道" tvg-logo="https://tb.zbds.top/logo/邯郸公共频道.png" group-title="地方频道",邯郸公共频道
-http://lghome.haitun99.com:4022/rtp/239.254.200.154:6000
-#EXTINF:-1 tvg-name="邯郸公共频道" tvg-logo="https://live.fanmingming.cn/tv/邯郸公共频道.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",邯郸公共频道
-http://111.226.232.87:10010/rtp/239.254.200.154:6000
-#EXTINF:-1 tvg-name="邯郸公共频道" tvg-logo="https://tb.zbds.top/logo/邯郸公共频道.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",邯郸公共频道
-http://emby.xlangnan.cn:8189/rtp/239.254.200.154:6000
-#EXTINF:-1 tvg-name="邯郸公共频道" tvg-logo="https://live.fanmingming.cn/tv/邯郸公共频道.png" group-title="地方频道",邯郸公共频道
-http://111.227.173.10:4022/rtp/239.254.200.154:6000
-#EXTINF:-1 tvg-name="邯郸科技教育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/邯郸科技教育.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",邯郸科技教育
-http://202.99.136.208:8188/rtp/239.253.93.13:6166
-#EXTINF:-1 tvg-name="邯郸科技教育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/邯郸科技教育.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",邯郸科技教育
-http://111.226.232.87:10010/rtp/239.254.200.155:6000
-#EXTINF:-1 tvg-name="邯郸科技教育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/邯郸科技教育.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",邯郸科技教育
-http://121.29.90.151:7077/rtp/239.253.93.13:6166
-#EXTINF:-1 tvg-id="邯郸科技教育" tvg-name="邯郸科技教育" tvg-logo="https://tb.zbds.top/logo/邯郸科技教育.png" x-bitrate="2136kbps" x-resolution="1920x1080" group-title="地方频道",邯郸科技教育
-https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8
-#EXTINF:-1 tvg-name="邯郸科技教育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/邯郸科技教育.png" group-title="地方频道",邯郸科技教育
-http://lghome.haitun99.com:4022/rtp/239.254.200.155:6000
-#EXTINF:-1 tvg-id="邯郸科技教育" tvg-name="邯郸科技教育" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/邯郸新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",邯郸科技教育
-http://60.4.28.14:8077/rtp/239.253.93.13:6166
-#EXTINF:-1 tvg-name="邯郸科技教育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/邯郸科技教育.png" group-title="地方频道",邯郸科技教育
-http://111.227.202.189:4022/rtp/239.254.200.155:6000
-#EXTINF:-1 tvg-name="邯郸科技教育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/邯郸科技教育.png" group-title="地方频道",邯郸科技教育
-http://120.0.49.216:9999/rtp/239.253.93.13:6166
-#EXTINF:-1 tvg-name="邯郸科技教育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/邯郸科技教育.png" group-title="地方频道",邯郸科技教育
-http://111.227.173.10:4022/rtp/239.254.200.155:6000
-#EXTINF:-1 tvg-name="邯郸科技教育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/邯郸科技教育.png" group-title="地方频道",邯郸科技教育
-http://emby.xlangnan.cn:8189/rtp/239.254.200.155:6000
-#EXTINF:-1 tvg-id="邯郸科技教育" tvg-name="邯郸科技教育" tvg-logo="https://epg.112114.xyz/logo/河北｜邯郸科教.png" x-bitrate="2049kbps" x-resolution="1920x1080" group-title="地方频道",邯郸科技教育
-https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8?zhebd
-#EXTINF:-1 tvg-name="邯郸科技教育" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/邯郸科技教育.png" x-bitrate="431kbps" x-resolution="1920x1080" group-title="地方频道",邯郸科技教育
-http://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8
-#EXTINF:-1 tvg-name="和最的数年后的再会-河北彩花" x-bitrate="938kbps" x-resolution="1280x720" group-title="地方频道",和最的数年后的再会-河北彩花
-https://t33.cdn2020.com/video/m3u8/2024/08/16/32d238d1/index.m3u8
-#EXTINF:-1 tvg-name="睛彩河北" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",睛彩河北
-http://121.29.90.151:7077/rtp/239.253.92.104:6221
-#EXTINF:-1 tvg-name="睛彩河北" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",睛彩河北
-http://120.0.59.192:8188/rtp/239.253.92.104:6221
-#EXTINF:-1 tvg-name="睛彩河北" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",睛彩河北
-http://lghome.haitun99.com:4022/rtp/239.254.200.27:6000
-#EXTINF:-1 tvg-name="睛彩河北" group-title="地方频道",睛彩河北
-http://202.99.136.208:8188/rtp/239.253.92.104:6221
-#EXTINF:-1 tvg-name="睛彩河北" group-title="地方频道",睛彩河北
-http://106.8.17.2:14258/rtp/239.254.200.27:6000
-#EXTINF:-1 tvg-name="睛彩河北" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",睛彩河北
-http://111.227.202.189:4022/rtp/239.254.200.27:6000
 #EXTINF:-1 tvg-name="睛彩河北" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",睛彩河北
 http://60.4.28.142:4000/rtp/239.253.92.104:6221
-#EXTINF:-1 tvg-name="睛彩河北" group-title="地方频道",睛彩河北
-http://111.227.173.10:4022/rtp/239.254.200.27:6000
-#EXTINF:-1 tvg-name="睛彩河北" group-title="地方频道",睛彩河北
-http://60.4.28.14:8077/rtp/239.253.92.104:6221
 #EXTINF:-1 tvg-name="睛彩河北" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",睛彩河北
 http://111.226.232.87:10010/rtp/239.254.200.27:6000
 #EXTINF:-1 tvg-name="睛彩河北" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",睛彩河北
+http://120.0.49.216:9999/rtp/239.253.92.104:6221
+#EXTINF:-1 tvg-name="睛彩河北" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",睛彩河北
+http://202.99.136.208:8188/rtp/239.253.92.104:6221
+#EXTINF:-1 tvg-name="睛彩河北" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",睛彩河北
 http://emby.xlangnan.cn:8189/rtp/239.254.200.27:6000
-#EXTINF:-1 tvg-name="交融体浓密SEX-河北彩花" x-bitrate="1240kbps" x-resolution="1280x720" group-title="地方频道",交融体浓密SEX-河北彩花
-https://t33.cdn2020.com/video/m3u8/2024/08/22/da231a4c/index.m3u8
-#EXTINF:-1 tvg-name="即使了10发-河北彩花" x-bitrate="767kbps" x-resolution="1280x720" group-title="地方频道",即使了10发-河北彩花
-https://t33.cdn2020.com/video/m3u8/2024/08/31/a07da20d/index.m3u8
+#EXTINF:-1 tvg-name="睛彩河北" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",睛彩河北
+http://lghome.haitun99.com:4022/rtp/239.254.200.27:6000
+#EXTINF:-1 tvg-name="睛彩河北" group-title="地方频道",睛彩河北
+http://60.4.28.38:8077/rtp/239.253.92.104:6221
+#EXTINF:-1 tvg-name="睛彩河北" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",睛彩河北
+http://111.227.202.189:4022/rtp/239.254.200.27:6000
+#EXTINF:-1 tvg-name="睛彩河北" group-title="地方频道",睛彩河北
+http://121.29.90.151:7077/rtp/239.253.92.104:6221
 #EXTINF:-1 tvg-name="交颜-河北彩花" x-bitrate="1051kbps" x-resolution="1280x720" group-title="地方频道",交颜-河北彩花
 https://t33.cdn2020.com/video/m3u8/2024/05/19/0ff5d3ce/index.m3u8
-#EXTINF:-1 tvg-name="沦为电车痴汉的俘虏-河北彩花" x-bitrate="1000kbps" x-resolution="1280x720" group-title="地方频道",沦为电车痴汉的俘虏-河北彩花
-https://t33.cdn2020.com/video/m3u8/2024/07/27/1e9f9214/index.m3u8
 #EXTINF:-1 tvg-name="美家庭教师-河北彩花" x-bitrate="1225kbps" x-resolution="1280x720" group-title="地方频道",美家庭教师-河北彩花
 https://t33.cdn2020.com/video/m3u8/2024/08/30/f2bac841/index.m3u8
-#EXTINF:-1 tvg-name="浓厚唾交-河北彩花" x-bitrate="1203kbps" x-resolution="1280x720" group-title="地方频道",浓厚唾交-河北彩花
-https://t33.cdn2020.com/video/m3u8/2024/08/19/f19fa66a/index.m3u8
-#EXTINF:-1 tvg-name="生初次到达高的另一侧-河北彩花" x-bitrate="1410kbps" x-resolution="1280x720" group-title="地方频道",生初次到达高的另一侧-河北彩花
-https://t33.cdn2020.com/video/m3u8/2024/08/10/b796027d/index.m3u8
-#EXTINF:-1 tvg-name="深情接吻和深情的交-河北彩花" x-bitrate="994kbps" x-resolution="1280x720" group-title="地方频道",深情接吻和深情的交-河北彩花
-https://t33.cdn2020.com/video/m3u8/2024/08/28/39139d87/index.m3u8
-#EXTINF:-1 tvg-name="身体荡抽动-河北彩花" x-bitrate="925kbps" x-resolution="1280x720" group-title="地方频道",身体荡抽动-河北彩花
-https://t33.cdn2020.com/video/m3u8/2024/09/07/cb37db21/index.m3u8
-#EXTINF:-1 tvg-name="素颜SEX纪录片-河北彩花" x-bitrate="388kbps" x-resolution="1280x720" group-title="地方频道",素颜SEX纪录片-河北彩花
-https://t33.cdn2020.com/video/m3u8/2024/08/30/3156d1ec/index.m3u8
-#EXTINF:-1 tvg-name="袖中忽见洮河北" tvg-logo="https://huyaimg.msstatic.com/avatar/1044/e0/a0c587be606cc16597f8664ffd608c_180_135.jpg?1646813769" group-title="地方频道",袖中忽见洮河北
-https://lunbo.ottiptv.cc/huya/26355788
 #EXTINF:-1 tvg-name="袖中忽见洮河北" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/袖中忽见洮河北.png" group-title="地方频道",袖中忽见洮河北
 https://www.goodiptv.club/huya/26355788
-#EXTINF:-1 tvg-name="用可笑容征服所有-河北彩花" x-bitrate="926kbps" x-resolution="1280x720" group-title="地方频道",用可笑容征服所有-河北彩花
-https://t33.cdn2020.com/video/m3u8/2024/09/22/293244f2/index.m3u8
-#EXTINF:-1 tvg-name="一月禁欲苦难耐-河北彩花" x-bitrate="1140kbps" x-resolution="1280x720" group-title="地方频道",一月禁欲苦难耐-河北彩花
-https://t33.cdn2020.com/video/m3u8/2024/08/25/29c4bbfe/index.m3u8
-#EXTINF:-1 tvg-name="与友最好的朋友-河北彩花" x-bitrate="1529kbps" x-resolution="1280x720" group-title="地方频道",与友最好的朋友-河北彩花
-https://t33.cdn2020.com/video/m3u8/2024/05/19/58c1dab6/index.m3u8
-#EXTINF:-1 tvg-name="一整月密著跟拍-河北彩花" x-bitrate="886kbps" x-resolution="1280x720" group-title="地方频道",一整月密著跟拍-河北彩花
-https://t33.cdn2020.com/video/m3u8/2024/08/27/d0ca8afb/index.m3u8
-#EXTINF:-1 tvg-name="啜啜的荡护士-河北彩花" x-bitrate="1206kbps" x-resolution="1280x720" group-title="地方频道",啜啜的荡护士-河北彩花
-https://t33.cdn2020.com/video/m3u8/2024/03/12/a5be4776/index.m3u8
-#EXTINF:-1 tvg-name="沧州公共" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/沧州新闻.png" group-title="其他频道",沧州公共
-http://202.99.136.208:8188/rtp/239.253.92.122:6016
-#EXTINF:-1 tvg-name="沧州公共" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/沧州新闻.png" group-title="其他频道",沧州公共
-http://120.0.59.192:8188/rtp/239.253.92.122:6016
+#EXTINF:-1 tvg-name="袖中忽见洮河北" tvg-logo="https://huyaimg.msstatic.com/avatar/1044/e0/a0c587be606cc16597f8664ffd608c_180_135.jpg?1646813769" group-title="地方频道",袖中忽见洮河北
+https://lunbo.ottiptv.cc/huya/26355788
+#EXTINF:-1 tvg-name="靓彩河北" x-bitrate="8502kbps" x-resolution="1920x1080" group-title="地方频道",靓彩河北
+http://121.19.134.146:808/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="沧州公共频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",沧州公共频道
+http://111.226.232.87:10010/rtp/239.254.200.43:6000
 #EXTINF:-1 tvg-name="沧州公共频道" group-title="其他频道",沧州公共频道
-http://lghome.haitun99.com:4022/rtp/239.254.200.43:6000
+http://111.227.202.189:4022/rtp/239.254.200.43:6000
 #EXTINF:-1 tvg-name="沧州公共频道" group-title="其他频道",沧州公共频道
 http://emby.xlangnan.cn:8189/rtp/239.254.200.43:6000
 #EXTINF:-1 tvg-name="沧州公共频道" group-title="其他频道",沧州公共频道
-http://111.227.173.10:4022/rtp/239.254.200.43:6000
-#EXTINF:-1 tvg-name="秦皇岛" x-bitrate="8001kbps" x-resolution="1920x1080" group-title="其他频道",秦皇岛
+http://lghome.haitun99.com:4022/rtp/239.254.200.43:6000
+#EXTINF:-1 tvg-name="秦皇岛" x-bitrate="8013kbps" x-resolution="1920x1080" group-title="其他频道",秦皇岛
 http://121.19.134.146:808/tsfile/live/1039_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="秦皇岛公共频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/秦皇岛新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",秦皇岛公共频道
-http://202.99.136.208:8188/rtp/239.253.92.53:6022
-#EXTINF:-1 tvg-name="秦皇岛公共频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/秦皇岛新闻.png" group-title="其他频道",秦皇岛公共频道
-http://lghome.haitun99.com:4022/rtp/239.254.200.40:6000
-#EXTINF:-1 tvg-name="秦皇岛公共频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/秦皇岛新闻.png" group-title="其他频道",秦皇岛公共频道
-http://111.227.173.10:4022/rtp/239.254.200.40:6000
-#EXTINF:-1 tvg-name="秦皇岛公共频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/秦皇岛新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",秦皇岛公共频道
-http://111.227.202.189:4022/rtp/239.254.200.40:6000
-#EXTINF:-1 tvg-name="秦皇岛公共频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/秦皇岛新闻.png" group-title="其他频道",秦皇岛公共频道
-http://emby.xlangnan.cn:8189/rtp/239.254.200.40:6000
-#EXTINF:-1 tvg-name="唐山公共频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" group-title="其他频道",唐山公共频道
-http://120.0.49.216:9999/rtp/239.253.92.128:6028
-#EXTINF:-1 tvg-name="唐山公共频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" group-title="其他频道",唐山公共频道
-http://202.99.136.208:8188/rtp/239.253.92.128:6028
-#EXTINF:-1 tvg-name="唐山公共频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" group-title="其他频道",唐山公共频道
-http://60.4.28.142:4000/rtp/239.253.92.128:6028
-#EXTINF:-1 tvg-name="唐山公共频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" group-title="其他频道",唐山公共频道
-http://lghome.haitun99.com:4022/rtp/239.254.200.169:6000
-#EXTINF:-1 tvg-name="唐山公共频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",唐山公共频道
-http://111.226.232.87:10010/rtp/239.254.200.169:6000
-#EXTINF:-1 tvg-name="唐山公共频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",唐山公共频道
-http://121.29.90.151:7077/rtp/239.253.92.128:6028
-#EXTINF:-1 tvg-name="唐山公共频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" group-title="其他频道",唐山公共频道
-http://111.227.202.189:4022/rtp/239.254.200.169:6000
-#EXTINF:-1 tvg-name="唐山公共频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" group-title="其他频道",唐山公共频道
-http://111.227.173.10:4022/rtp/239.254.200.169:6000
-#EXTINF:-1 tvg-name="唐山公共频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" group-title="其他频道",唐山公共频道
-http://emby.xlangnan.cn:8189/rtp/239.254.200.169:6000
-#EXTINF:-1 tvg-name="唐山影视" x-bitrate="8220kbps" x-resolution="1920x1080" group-title="其他频道",唐山影视
+#EXTINF:-1 tvg-name="石家庄城市服务" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",石家庄城市服务
+http://202.99.136.208:8188/rtp/239.253.92.94:8121
+#EXTINF:-1 tvg-name="石家庄城市服务" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",石家庄城市服务
+http://106.8.17.2:14258/rtp/239.254.200.30:6000
+#EXTINF:-1 tvg-name="石家庄城市服务" group-title="其他频道",石家庄城市服务
+http://111.227.202.189:4022/rtp/239.254.200.30:6000
+#EXTINF:-1 tvg-name="石家庄城市服务" group-title="其他频道",石家庄城市服务
+http://120.0.49.216:9999/rtp/239.253.92.94:8121
+#EXTINF:-1 tvg-name="石家庄城市服务" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",石家庄城市服务
+http://111.226.232.87:10010/rtp/239.254.200.30:6000
+#EXTINF:-1 tvg-name="石家庄城市服务" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",石家庄城市服务
+http://60.4.28.142:4000/rtp/239.253.92.94:8121
+#EXTINF:-1 tvg-name="石家庄城市服务" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",石家庄城市服务
+http://lghome.haitun99.com:4022/rtp/239.254.200.30:6000
+#EXTINF:-1 tvg-name="石家庄城市服务" group-title="其他频道",石家庄城市服务
+http://111.227.173.10:4022/rtp/239.254.200.30:6000
+#EXTINF:-1 tvg-name="石家庄城市服务" x-bitrate="2335kbps" x-resolution="1920x1080" group-title="其他频道",石家庄城市服务
+https://live.sjzntv.cn/rftlive/0060c91216b1474aaefacdf48dac0d17/0060c91216b1474aaefacdf48dac0d17.m3u8
+#EXTINF:-1 tvg-name="[BD]石家庄都市" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E7%9F%B3%E5%AE%B6%E5%BA%84%E9%83%BD%E5%B8%82.png" x-bitrate="4000kbps" x-resolution="1280x720" group-title="其他频道",石家庄都市
+https://epg.pw/stream/05aa42fbc9d722e77cf7250a2f50f9ec5e485e92fef15182116acfeb636af4f1.m3u8
+#EXTINF:-1 tvg-name="唐山影视" x-bitrate="8222kbps" x-resolution="1920x1080" group-title="其他频道",唐山影视
 http://121.19.134.146:808/tsfile/live/1035_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="唐山影视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",唐山影视频道
-http://202.99.136.208:8188/rtp/239.253.92.127:6027
-#EXTINF:-1 tvg-name="唐山影视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",唐山影视频道
-http://111.227.173.10:4022/rtp/239.254.200.168:6000
-#EXTINF:-1 tvg-name="唐山影视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" group-title="其他频道",唐山影视频道
-http://lghome.haitun99.com:4022/rtp/239.254.200.168:6000
-#EXTINF:-1 tvg-name="唐山影视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",唐山影视频道
-http://emby.xlangnan.cn:8189/rtp/239.254.200.168:6000
-#EXTINF:-1 tvg-name="唐山影视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",唐山影视频道
-http://111.226.232.87:10010/rtp/239.254.200.168:6000
-#EXTINF:-1 tvg-name="唐山影视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",唐山影视频道
-http://111.227.202.189:4022/rtp/239.254.200.168:6000
-#EXTINF:-1 tvg-name="唐山影视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",唐山影视频道
-http://121.29.90.151:7077/rtp/239.253.92.127:6027
-#EXTINF:-1 tvg-name="唐山影视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/唐山新闻.png" group-title="其他频道",唐山影视频道
-http://60.4.28.142:4000/rtp/239.253.92.127:6027
-#EXTINF:-1 tvg-name="保定新闻广播" group-title="新闻财经",保定新闻广播
+#EXTINF:-1 tvg-name="保定新闻广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/保定新闻广播.png" group-title="新闻财经",保定新闻广播
 http://live.xmcdn.com/live/516/64.m3u8
+#EXTINF:-1 tvg-name="河北生活广播" x-bitrate="230kbps" x-resolution="1920x1080" group-title="音乐综艺",河北生活广播
+http://satellitepull.cnr.cn/live/wxhebshgb/playlist.m3u8
 #EXTINF:-1 tvg-name="秦皇岛音乐健康广播" group-title="音乐综艺",秦皇岛音乐健康广播
 http://live.xmcdn.com/live/522/64.m3u8
 #EXTINF:-1 tvg-name="希望-河北旅游广播HopeiTravelRadio" group-title="音乐综艺",希望-河北旅游广播HopeiTravelRadio
@@ -658,12 +650,20 @@ http://ls.qingting.fm/live/1651.m3u8
 http://live.xmcdn.com/live/494/64.m3u8
 #EXTINF:-1 tvg-name="河北经济" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/河北经济.png" group-title="地方频道",河北经济
 http://ls.qingting.fm/live/4546579.m3u8
-#EXTINF:-1 tvg-name="河北农民" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/河北农民.png" x-resolution="1920x1080" group-title="地方频道",河北农民
-http://ls.qingting.fm/live/1650/64k.m3u8
 #EXTINF:-1 tvg-id="河北农民" tvg-name="河北农民" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河北农民.png" group-title="地方频道",河北农民
 http://ls.qingting.fm/live/1650.m3u8
+#EXTINF:-1 tvg-name="河北农民" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B2%B3%E5%8C%97%E5%86%9C%E6%B0%91.png" x-resolution="1920x1080" group-title="地方频道",河北农民
+http://ls.qingting.fm/live/1650/64k.m3u8
 #EXTINF:-1 tvg-id="河北农民" tvg-name="河北农民" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河北农民.png" x-resolution="1920x1080" group-title="地方频道",河北农民
 https://ls.qingting.fm/live/1650/64k.m3u8
+#EXTINF:-1 tvg-name="河北经济广播" x-bitrate="224kbps" group-title="地方频道",河北经济广播
+http://45.192.97.170:8880/play/1379.m3u8
+#EXTINF:-1 tvg-name="河北交通广播" x-bitrate="236kbps" group-title="地方频道",河北交通广播
+http://45.192.97.170:8880/play/1378.m3u8
+#EXTINF:-1 tvg-name="河北文艺广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/河北文艺广播.png" x-bitrate="231kbps" x-resolution="1920x1080" group-title="地方频道",河北文艺广播
+http://45.192.97.170:8880/play/1376.m3u8
+#EXTINF:-1 tvg-name="河北综合广播" x-bitrate="234kbps" x-resolution="1920x1080" group-title="地方频道",河北综合广播
+http://45.192.97.170:8880/play/1377.m3u8
 #EXTINF:-1 tvg-name="希望-河北私家车广播" group-title="地方频道",希望-河北私家车广播
 http://ls.qingting.fm/live/4868.m3u8
 #EXTINF:-1 tvg-name="保定交通广播" group-title="其他频道",保定交通广播
