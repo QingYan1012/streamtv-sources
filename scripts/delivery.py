@@ -7,6 +7,8 @@ import os
 from pathlib import Path
 import subprocess
 import time
+import sys
+import smart
 from urllib.parse import quote
 
 
@@ -62,11 +64,59 @@ def verify(root, repo, branch, *, delays=(8,30,60), budget=530, fetch=request, p
     return {"total":len(expected),"failures":failures}
 
 
+def alternatives(root, report, repo, branch, fetch=request, *, only=None, budget=180):
+    urls = smart.bases(repo,branch)
+    end = time.monotonic()+budget
+    results = report.setdefault("alternatives",{})
+    def probe(name):
+        expected = hashlib.sha256((root/name).read_bytes()).digest()
+        target = {}
+        for key in (("raw","fastly") if name in report["failures"] else ("fastly",)):
+            if time.monotonic() >= end:
+                continue
+            try:
+                target[key] = hashlib.sha256(fetch(urls[key]+"/"+quote(name))).digest()==expected
+            except (OSError,subprocess.SubprocessError):
+                target[key] = False
+        return name,target
+    with concurrent.futures.ThreadPoolExecutor(6) as workers:
+        names = sorted(files(root) if only is None else only,key=lambda n:n not in report["failures"])
+        results.update(workers.map(probe,names))
+
+
+def recheck(root, report, repo, branch, fetch=request):
+    urls = smart.bases(repo,branch)
+    pending = set(report["failures"]) & set(files(root))
+    def recovered(name):
+        try:
+            return fetch(urls["gcore"]+"/"+quote(name)) == (root/name).read_bytes()
+        except (OSError,subprocess.SubprocessError):
+            return False
+    names = sorted(pending)
+    with concurrent.futures.ThreadPoolExecutor(6) as pool:
+        for name,ok in zip(names,pool.map(recovered,names)):
+            if ok:
+                report["failures"].pop(name)
+    missing = {name for name,item in report.get("alternatives",{}).items() if not item.get("fastly")}
+    alternatives(root, report, repo, branch, fetch, only=(missing | pending) & set(files(root)))
+
+
 def main():
     import sync
     root = Path(".")
     status = json.loads(Path("status.json").read_bytes())
-    report = verify(root,os.environ["GITHUB_REPOSITORY"],os.environ["GITHUB_REF_NAME"])
+    repo,branch = os.environ["GITHUB_REPOSITORY"],os.environ["GITHUB_REF_NAME"]
+    if "--recheck" in sys.argv:
+        report = smart.current(root,status)
+        if not report:
+            return
+        before = json.dumps(report,sort_keys=True)
+        recheck(root,report,repo,branch)
+        if before == json.dumps(report,sort_keys=True):
+            return
+    else:
+        report = verify(root,repo,branch,budget=390)
+        alternatives(root,report,repo,branch)
     report.update(release=status["updated_at"],checked_at=dt.datetime.now(dt.timezone.utc).isoformat())
     target = root/"docs/dashboard/delivery.json"
     target.write_text(json.dumps(report,indent=2,ensure_ascii=False)+chr(10),encoding="utf8")

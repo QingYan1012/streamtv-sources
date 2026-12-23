@@ -73,14 +73,14 @@ class MonitorTests(unittest.TestCase):
             self.assertTrue((ROOT/'docs/qr'/(key+'.png')).read_bytes().startswith(b'\x89PNG'))
         with tempfile.TemporaryDirectory() as td:
             root = Path(td)
-            (root/'docs/qr').mkdir(parents=True)
+            (root/'docs/qr/raw').mkdir(parents=True)
             (root/'playlists').mkdir()
-            (root/'docs/qr/domestic.png').touch()
+            (root/'docs/qr/raw/domestic.png').touch()
             data = dict(categories={'domestic':dict(streams=1)})
             self.assertNotIn('domestic.png', readme_stats.render(root,data,0))
             for ext in ('m3u','txt'):
                 (root/'playlists'/('domestic.'+ext)).touch()
-            self.assertIn('domestic.png',readme_stats.render(root,data,0))
+            self.assertIn('docs/qr/raw/domestic.png',readme_stats.render(root,data,0))
             data['subscription_url']='https://gcore.jsdelivr.net/gh/other/fork@main/live.m3u'
             self.assertNotIn('domestic.png',readme_stats.render(root,data,0))
 

@@ -108,3 +108,12 @@ sudo journalctl -u streamtv-node -f
 完成海外复测后查询本轮候选附件的下载次数。如果仍为零，最多再等待 65 秒。查询失败时正常轮次仍按原预算等待。下载计数可能延迟，未领取告警只表示未观察到下载。下一轮继续发送候选，已暂停的本机任务不会被远程启动。
 
 发布后从仓库枚举所有 M3U、TXT 和节目单等文件，向 jsDelivr 请求刷新，并将 Gcore 端点返回的内容与正式文件逐一比对。未通过的文件最多尝试三轮。结果写入 docs/dashboard/delivery.json，mismatch 表示内容不同，unavailable 表示请求失败，pending 表示预算内未完成。只代表检查当时、检查节点所在网络的响应。等待同步时可用 README 中的 GitHub Raw 备用地址。
+
+
+## 固定订阅与镜像选择
+
+建议在播放器中一次性导入 [固定主表](https://qingyan1012.github.io/streamtv-sources/smart/live.m3u)。固定入口由 GitHub Pages 直接提供文件，无需播放器执行脚本。路径在原文件名之前加上 `smart/`，例如 `smart/playlists/overseas.txt` 或 `smart/epg.xml.gz`。每次门户成功部署时从正式产物重建，M3U 中的刷新地址与仓库节目单指向固定入口，频道播放地址保持原样。Pages 自身不可用时，请从仓库首页复制当前推荐直链。
+
+四语 README、快捷链接和推荐二维码分别按 M3U、TXT 和节目单选择镜像。Gcore 与发布文件一致时优先使用。内容不符时先用 GitHub Raw，再用校验通过的 Fastly，最后使用 Pages。没有当前轮次结果时暂用 Raw。主任务在非发布时段复查未同步的文件，确认恢复后更新推荐链接。播放器中已经保存的第三方直链不会自行变更。
+
+门户自动模式按 routes.json 的文件摘要校验当前加载的播放列表，在请求失败、超时或摘要不一致时尝试下一条线路。手动选择仍可用。备用镜像的校验只反映检查节点当时的结果。

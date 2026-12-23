@@ -4,6 +4,7 @@ from pathlib import Path
 import re
 import json
 
+import smart
 import dashboard
 import readme_panels
 
@@ -81,12 +82,14 @@ def logbook(root, t):
             "\n".join(rows), t("按主表播放地址比较，临时参数变化也会计入。pp 表示百分点。|URLs are compared exactly, including temporary parameters. pp means percentage points.|一時パラメータを含む URL で比較します。pp はパーセントポイントです。|임시 매개변수를 포함한 전체 URL을 비교합니다. pp는 퍼센트포인트입니다.")]
 
 
-def qr_gallery(root, available, t):
+def qr_gallery(root, available, t, provider):
     cards = []
     for key in available:
-        src = f"docs/qr/{key}.png"
+        name = ("live" if key=="live" else "playlists/"+key)+".m3u"
+        mirror = provider(name)
+        src = f"docs/qr/{key}.png" if mirror=="gcore" else f"docs/qr/{mirror}/{key}.png"
         if (root / src).is_file():
-            cards.append(f'<td align="center"><a href="{src}"><img src="{src}" width="144" alt="{key} M3U"></a><br>{t(LABELS[key])}</td>')
+            cards.append(f'<td align="center"><a href="{src}"><img src="{src}" width="144" alt="{key} M3U"></a><br>{t(LABELS[key])} · {smart.NAMES[mirror]}</td>')
     if not cards:
         return []
     title = t("扫码导入 M3U · 点图放大|Scan an M3U code · Click to enlarge|M3U 読み取り・クリックで拡大|M3U QR 코드 · 누르면 확대")
@@ -106,8 +109,20 @@ def render(root: Path, status: dict, index: int) -> str:
         base = CDN
     repo, branch = base.split("/gh/", 1)[1].rsplit("@", 1)
     raw = f"https://raw.githubusercontent.com/{repo}/{branch}"
-    fast = base.replace("gcore.jsdelivr.net", "fastly.jsdelivr.net")
 
+    report = smart.current(root,status)
+    hosts = smart.bases(repo,branch)
+    def provider(name, rank=0):
+        choices = smart.order(report,name)
+        return choices[rank] if rank < len(choices) else "smart"
+    def url(name,rank=0):
+        return hosts[provider(name,rank)]+"/"+name
+    def direct(stem, rank=0):
+        return " · ".join(f"[{ext.upper()} · {smart.NAMES[provider(stem+'.'+ext,rank)]}]({url(stem+'.'+ext,rank)})" for ext in ("m3u","txt"))
+    epg_links = ["[Pages]("+hosts["smart"]+"/epg.xml.gz)"]
+    for key in smart.order(report,"epg.xml.gz"):
+        if key != "smart":
+            epg_links.append(f"[{smart.NAMES[key]}]({hosts[key]}/epg.xml.gz)")
     def count(key):
         return f"{status.get(key, 0):,}"
 
@@ -117,7 +132,10 @@ def render(root: Path, status: dict, index: int) -> str:
     def table(keys):
         head = t("订阅|Playlist|プレイリスト|재생목록")
         number = t("线路|Streams|配信数|스트림")
-        result = [f"| {head} | {number} | CDN | GitHub Raw |", "|---|---:|---|---|"]
+        fixed = t("固定入口|Fixed URL|固定 URL|고정 주소")
+        preferred = t("当前推荐|Recommended|推奨|추천")
+        backup = t("备用|Backup|予備|예비")
+        result = [f"| {head} | {number} | {fixed} | {preferred} | {backup} |", "|---|---:|---|---|---|"]
         missing = []
         for key in keys:
             stem = key if key in ("live", "adult") else "playlists/" + key
@@ -131,7 +149,7 @@ def render(root: Path, status: dict, index: int) -> str:
             if not total or not all((root / (stem + ext)).is_file() for ext in (".m3u", ".txt")):
                 missing.append(label)
             else:
-                result.append(f"| {label} | {total:,} | {links(stem, base)} | {links(stem, raw)} |")
+                result.append(f"| {label} | {total:,} | {links(stem, hosts['smart'])} | {direct(stem)} | {direct(stem,1)} |")
         if missing:
             note = t("待发布|Not yet available|未配信|아직 제공되지 않음")
             result.extend(["", f"*{note} · " + " / ".join(missing) + "*"])
@@ -158,8 +176,8 @@ def render(root: Path, status: dict, index: int) -> str:
         if not all((root / (stem + ext)).is_file() for ext in (".m3u", ".txt")):
             continue
         available.append(key)
-        copies.append(f"**{t(LABELS[key])}** · {links(stem, fast)} (Fastly)")
-        copies.append("```text\n" + "\n".join(f"{base}/{stem}.{ext}" for ext in ("m3u", "txt")) + "\n```")
+        copies.append(f"**{t(LABELS[key])}** · {direct(stem,1)}")
+        copies.append("```text\n" + "\n".join(url(stem+"."+ext) for ext in ("m3u", "txt")) + "\n```")
     def section(num):
         return "## " + image(f"part-{num}", t(readme_panels.TITLES[num-1]))
 
@@ -173,14 +191,16 @@ def render(root: Path, status: dict, index: int) -> str:
     for device, key in picks:
         if key in available:
             path = "live" if key == "live" else "playlists/" + key
-            shortcuts.append(f"[{device}]({base}/{path}.m3u)")
+            shortcuts.append(f"[{device}]({url(path+'.m3u')})")
     compact = (f'<picture><source media="(max-width: 600px)" srcset="docs/dashboard/compact-{lang}.svg">'
                f'<img src="docs/dashboard/overview-{lang}.svg" alt="{overview}"></picture>')
     lines = [compact,
              f"**{summary}**　{stamp(status.get('updated_at'))} (UTC+8)　·　**{count('unique_channels')}** {channels}　·　**{count('published_streams')}** {streams}",
              '<a name="subscribe"></a>', section(1), "**" + title + " · M3U**　" + "　/　".join(shortcuts), intro,
              t("手机按当前网络选国内或海外。出行时可先试双区通用，它只收录同轮两端都通过的地址。带宽充足时再选对应的高清包。|On mobile, choose your current region. For travel, use the shared feed verified on both networks in one run. HD requires more bandwidth.|スマホでは接続地域に合わせて選びます。旅行中は両地域で同時期に確認したリスト、回線に余裕があれば HD を選びます。|휴대폰에서는 현재 네트워크에 맞는 지역을 선택하세요. 여행 중에는 양쪽 검사를 통과한 공통 목록을, 대역폭이 넉넉할 때는 HD를 권장합니다."),
-             table(featured), *(qr_gallery(root, available, t) if base == CDN else []),
+             t("长期订阅请复制固定入口。它随正式发布更新，可直接导入播放器。快捷链接和二维码跟随逐文件校验结果。|Use a fixed URL for automatic playlist updates. Shortcuts and QR codes follow per-file checks.|長期利用には公開ごとに更新される固定 URL を登録してください。リンクと QR はファイル別の検査結果に従います。|자동 갱신은 고정 주소를 사용하세요. 바로가기와 QR은 파일별 검사 결과를 따릅니다."),
+             "**EPG** · " + " · ".join(epg_links),
+             table(featured), *(qr_gallery(root, available, t, provider) if base == CDN else []),
              f"<details>\n<summary>{label}</summary>", *copies, "</details>", top,
              '<a name="health"></a>', section(2),
              image("nodes", t("两地探测通过率|Regional pass rates|地域別通過率|지역별 통과율"))]
@@ -225,7 +245,7 @@ def render(root: Path, status: dict, index: int) -> str:
                ("高码率|High bitrate|高ビットレート|고비트레이트", count("high_bitrate_streams")),
                ("节目数|Programmes|番組数|프로그램", f"{epg.get('programmes', 0):,}")]
     lines.extend([f"<details>\n<summary>{details}</summary>", stats, " · ".join(f"{t(k)} {v}" for k,v in metrics),
-                  "Fastly · " + links("live", fast) + f" · [EPG]({fast}/epg.xml.gz) · [status.json](status.json)", "</details>",
+                  direct("live",1) + f" · [EPG]({url('epg.xml.gz',1)}) · [status.json](status.json)", "</details>",
                   top, '<a name="catalog"></a>', section(3),
                   image("distribution", t("主表线路分组与语言占比|Stream counts and language distribution|配信と使用言語の内訳|그룹 및 언어별 스트림 비율")),
                   t("左图按主表分组字段计数，右图按语言列表统计。同一频道可有多条线路，国际分组不代表检测节点所在地。|Left: streams by playlist group. Right: language breakdown. A channel can have multiple streams. International is a content group, not a probe location.|左は配信グループ別、右は言語別の内訳です。同じ局に複数の配信があります。国際は番組分類です。|왼쪽은 그룹별, 오른쪽은 언어별 스트림 수입니다. 채널마다 경로가 여러 개일 수 있습니다. 국제는 콘텐츠 분류입니다."),
@@ -240,7 +260,7 @@ def render(root: Path, status: dict, index: int) -> str:
             stem = f"playlists/provinces/{slug}"
             if info.get("streams") and all((root / (stem + ext)).is_file() for ext in (".m3u", ".txt")):
                 name = info["label"] if not index else f"{info['label']} · {slug.title()}"
-                names.append(f"[{name}]({base}/{stem}.m3u) [TXT]({base}/{stem}.txt)")
+                names.append(f"[{name}]({url(stem+'.m3u')}) [TXT]({url(stem+'.txt')}) · [Pages M3U]({hosts['smart']}/{stem}.m3u)")
         if names:
             groups.append(f"**{t(area)}**　" + "　/　".join(names))
             total += len(names)
@@ -308,8 +328,10 @@ def delivery(root,status,t,raw):
     total = data["total"]
     result = [f"**Gcore CDN** · {total-len(issues)}/{total} {label} · {checked} UTC+8 · [JSON](docs/dashboard/delivery.json)"]
     if issues:
-        result.append("> ⚠️ "+t("部分文件未同步或无法核验，请使用 GitHub Raw。|Some files differ or could not be verified. Use GitHub Raw.|未同期または確認不能。GitHub Raw を利用してください。|동기화 지연 또는 확인 불가. GitHub Raw를 이용하세요."))
-        links = ["- ["+name+"]("+raw+"/"+name+")" for name in issues if not name.startswith("adult.")]
+        result.append("> ⚠️ "+t("以下文件已切换到备用线路，恢复同步后自动切回。|These files use fallback mirrors until Gcore matches again.|同期確認まで代替リンクに切り替えています。|동기화 확인 시까지 대체 경로를 사용합니다."))
+        host = smart.bases()
+        links = ["- " + name + " · " + " / ".join("["+smart.NAMES[k]+"]("+(raw if k=="raw" else host[k])+"/"+name+")"
+                 for k in smart.order(data,name)) for name in issues if not name.startswith("adult.")]
         if links:
-            result.extend(["<details><summary>GitHub Raw · "+str(len(links))+"</summary>",chr(10).join(links),"</details>"])
+            result.extend(["<details><summary>Raw / Fastly / Pages · "+str(len(links))+"</summary>",chr(10).join(links),"</details>"])
     return result

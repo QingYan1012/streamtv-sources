@@ -70,7 +70,9 @@
       <label style="font-size:12px;color:var(--muted);">加速线路：</label>
       <select id="mirrorSelect">
         <option value="local">🐳 本地 / Docker 同源</option>
-        <option value="gcore" selected>🇨🇳 GCore jsDelivr（国内推荐）</option>
+        <option value="auto" selected>自动 · 按文件选择</option>
+        <option value="smart">固定入口 · Pages</option>
+        <option value="gcore">🇨🇳 GCore jsDelivr（国内推荐）</option>
         <option value="fastly">⚡ Fastly jsDelivr（国内备用）</option>
         <option value="pages">🌐 GitHub Pages 同源直连</option>
         <option value="raw">🌍 GitHub Raw（海外直连）</option>
@@ -116,8 +118,11 @@
     </div>
 
     <div class="sub-box">
+      <div id="routeStatus" style="color:var(--muted);font-size:13px;margin-bottom:6px" aria-live="polite">正在核对订阅版本…</div>
       <div>当前订阅地址：<span class="sub-url" id="curSubUrl">-</span></div>
       <div style="display:flex;gap:6px;flex-wrap:wrap;">
+        <button id="copyFixed">复制固定入口</button>
+        <button id="copyBackup">复制备用</button>
         <button class="primary" id="copySubBtn">📋 一键复制订阅链接</button>
         <button class="green" id="copyEpgBtn">📅 复制 11万条 EPG 地址</button>
         <button id="qrSubBtn">📱 电视扫码订阅</button>
@@ -213,15 +218,30 @@ const CORE_PACKS = [
 
 let allChannels = [], filteredChannels = [], activeGroup = "", renderLimit = 200, statusObj = {}, hlsInst = null;
 
+const fixedBase = "https://qingyan1012.github.io/streamtv-sources/smart/";
+const names = {gcore:"Gcore", raw:"GitHub Raw", fastly:"Fastly", smart:"固定入口", pages:"Pages", local:"本地"};
+let routes = {}, currentPath = "", requestId = 0;
+const overrides = new Map();
+function providers(path) {
+  const selected = document.getElementById("mirrorSelect").value;
+  const preferred = routes[path]?.order?.filter(m=>["gcore","raw","fastly","smart"].includes(m)) || ["raw","smart"];
+  return [...new Set([selected==="auto" ? overrides.get(path) : selected,...preferred,"smart"].filter(Boolean))];
+}
+function address(path,rank=0) {
+  const m = providers(path)[rank] || "smart";
+  return new URL(baseUrl(m)+path, location.href).href;
+}
 function baseUrl(mirror) {
   const m = mirror || document.getElementById("mirrorSelect").value;
+  if (m === "smart") return fixedBase;
+  if (m === "pages") return "https://qingyan1012.github.io/streamtv-sources/";
   if (m === "local") return "./";
   if (m === "gcore") return `https://gcore.jsdelivr.net/gh/${REPO}@${BRANCH}/`;
   if (m === "fastly") return `https://fastly.jsdelivr.net/gh/${REPO}@${BRANCH}/`;
   if (m === "pages" && location.hostname.endsWith("github.io")) return "./";
   return `https://raw.githubusercontent.com/${REPO}/${BRANCH}/`;
 }
-function epgUrl() { return `${baseUrl()}epg.xml.gz`; }
+function epgUrl() { return address("epg.xml.gz"); }
 function toast(msg) {
   const el = document.getElementById("toast");
   el.textContent = msg; el.style.display = "block";
@@ -370,16 +390,36 @@ function renderPills() {
 }
 
 async function fetchWithFallback(relPath) {
-  const sel = document.getElementById("mirrorSelect").value;
-  const order = [sel, ...["local", "gcore", "fastly", "pages", "raw"].filter(x => x !== sel)];
+  const auto = document.getElementById("mirrorSelect").value === "auto";
   let lastErr;
-  for (const m of order) {
+  for (const m of providers(relPath)) {
     try {
-      const r = await fetch(baseUrl(m) + relPath);
-      if (r.ok) return await r.text();
-    } catch (e) { lastErr = e; }
+      const url = new URL(baseUrl(m)+relPath,location.href).href;
+      const response = await fetch(url,{cache:"no-store",signal:AbortSignal.timeout(15000)});
+      if (!response.ok) continue;
+      const bytes = await response.arrayBuffer();
+      const expected = routes[relPath]?.[m==="smart" ? "smart":"sha256"];
+      if (auto && expected && globalThis.crypto?.subtle) {
+        const digest = new Uint8Array(await crypto.subtle.digest("SHA-256",bytes));
+        if (Array.from(digest,b=>b.toString(16).padStart(2,"0")).join("") !== expected) continue;
+      }
+      const text = new TextDecoder().decode(bytes);
+      if (relPath.endsWith(".json")) JSON.parse(text);
+      if (relPath.endsWith(".m3u") && !text.trimStart().startsWith("#EXTM3U")) continue;
+      if (relPath.endsWith(".txt") && /^\s*</.test(text)) continue;
+      return {text,url,m};
+    } catch(e) { lastErr=e; }
   }
-  throw lastErr || new Error("所有镜像节点拉取失败");
+  throw lastErr || new Error("无可用镜像");
+}
+
+function showRoute(path,provider) {
+  const backup = providers(path).find(m=>m!==provider);
+  const button = document.getElementById("copyBackup");
+  button.disabled = !backup;
+  button.onclick = backup ? ()=>copyText(new URL(baseUrl(backup)+path,location.href).href) : null;
+  document.getElementById("routeStatus").textContent = "当前 " + names[provider] +
+    (backup ? " · 备用 " + names[backup] : "") + " · 长期订阅建议复制固定入口";
 }
 
 async function loadCurrentList() {
@@ -387,14 +427,24 @@ async function loadCurrentList() {
   const stem = prov ? `playlists/provinces/${prov}` : document.getElementById("listSelect").value;
   const fmt = document.getElementById("fmtSelect").value;
   const rel = `${stem}.${fmt}`;
-  document.getElementById("curSubUrl").textContent = baseUrl() + rel;
+  const id=++requestId;
+  currentPath=rel;
+  document.getElementById("curSubUrl").textContent = address(rel);
+  showRoute(rel,providers(rel)[0]);
   document.getElementById("chTbody").innerHTML = `<tr><td colspan="5" style="text-align:center;padding:30px;color:var(--muted);">正在从 CDN 镜像加载 ${esc(rel)} ...</td></tr>`;
   try {
-    const raw = await fetchWithFallback(rel);
-    allChannels = parseM3uOrTxt(raw);
+    const result = await fetchWithFallback(rel);
+    if (id!==requestId) return;
+    if (document.getElementById("mirrorSelect").value==="auto") overrides.set(rel,result.m);
+    document.getElementById("curSubUrl").textContent=result.url;
+    showRoute(rel,result.m);
+    renderMatrixCards();
+    allChannels = parseM3uOrTxt(result.text);
     activeGroup = ""; renderLimit = 200;
     renderPills(); renderTable();
   } catch (e) {
+    if(id!==requestId) return;
+    document.getElementById("routeStatus").textContent="未能核实当前文件，请稍后重试";
     document.getElementById("chTbody").innerHTML = `<tr><td colspan="5" style="text-align:center;padding:30px;color:#f87171;">加载 ${esc(rel)} 失败（若该新增子表正在等待最新 CI 构建，请先切换至 cn / live 或更换镜像线路）</td></tr>`;
   }
 }
@@ -413,6 +463,9 @@ function renderMatrixCards() {
     return label + (info.state === "ready" ? " · 本轮已更新" : " · 沿用上轮结果") + rate + frames + " · 北京时间 " + date;
   }).join("\n");
   const regional = [
+    ["playlists/domestic_stable","国内稳定版","按国内检测历史筛选"],
+    ["playlists/overseas_stable","海外稳定版","按海外检测历史筛选"],
+    ["playlists/global_stable","双区稳定版","两地均达到稳定标准"],
     ["playlists/domestic","国内优选","国内节点实测，包含各语种频道"],
     ["playlists/overseas","海外优选","海外节点实测，包含各语种频道"],
     ["playlists/global","双区通用","同一轮两个节点均通过的地址"],
@@ -422,11 +475,12 @@ function renderMatrixCards() {
   document.getElementById("coreCards").innerHTML = [...regional, ...CORE_PACKS].map(([stem, title, desc]) => {
     const key = stem.replace("playlists/", "");
     const cnt = stem === "live" ? (statusObj.published_streams || "-") : ((cats[key] && cats[key].streams) || "-");
-    const m3u = `${baseUrl()}${stem}.m3u`, txt = `${baseUrl()}${stem}.txt`;
+    const m3u = address(stem+".m3u"), txt = address(stem+".txt");
     return `<div class="card">
       <h3><span>${esc(title)}</span><span class="badge ok">${cnt} 条</span></h3>
       <div style="font-size:12px;color:var(--muted);">${esc(desc)}</div>
       <div style="display:flex;gap:6px;margin-top:4px;flex-wrap:wrap;">
+        <button style="padding:5px 10px;font-size:12px;" onclick="copyText('${fixedBase}${stem}.m3u')">固定 M3U</button>
         <button class="primary" style="padding:5px 10px;font-size:12px;" onclick="copyText('${esc(m3u)}','已复制 M3U')">复制 M3U</button>
         <button style="padding:5px 10px;font-size:12px;" onclick="copyText('${esc(txt)}','已复制 TXT')">复制 TXT</button>
         <button style="padding:5px 10px;font-size:12px;" onclick="showQrModal('${esc(m3u)}','${esc(title)}')">二维码</button>
@@ -435,10 +489,11 @@ function renderMatrixCards() {
   }).join("");
   document.getElementById("provCards").innerHTML = PROVINCES.map(([slug, label]) => {
     const cnt = (provMeta[slug] && provMeta[slug].streams) || "-";
-    const m3u = `${baseUrl()}playlists/provinces/${slug}.m3u`, txt = `${baseUrl()}playlists/provinces/${slug}.txt`;
+    const stem="playlists/provinces/"+slug, m3u=address(stem+".m3u"), txt=address(stem+".txt");
     return `<div class="card">
       <h3><span>📍 ${esc(label)}频道</span><span class="badge">${cnt} 条</span></h3>
       <div style="display:flex;gap:6px;margin-top:4px;flex-wrap:wrap;">
+        <button style="padding:5px 10px;font-size:12px;" onclick="copyText('${fixedBase}${stem}.m3u')">固定 M3U</button>
         <button class="primary" style="padding:5px 10px;font-size:12px;" onclick="copyText('${esc(m3u)}','已复制${esc(label)} M3U')">M3U</button>
         <button style="padding:5px 10px;font-size:12px;" onclick="copyText('${esc(txt)}','已复制${esc(label)} TXT')">TXT</button>
         <button style="padding:5px 10px;font-size:12px;" onclick="showQrModal('${esc(m3u)}','${esc(label)}频道')">扫码</button>
@@ -456,7 +511,17 @@ async function initPortal() {
   const ps = document.getElementById("provSelect");
   ps.innerHTML = `<option value="">🗺️ 或按 31 省分省切换...</option>` + PROVINCES.map(([s, l]) => `<option value="${s}">📍 ${l}频道 (${s})</option>`).join("");
   try {
-    statusObj = JSON.parse(await fetchWithFallback("status.json"));
+    if (onGithubPages) {
+      try {
+        const manifest = await (await fetch("./routes.json",{cache:"no-store",signal:AbortSignal.timeout(6000)})).json();
+        routes = manifest.files || {};
+      } catch (_) { routes={}; }
+    }
+    statusObj = JSON.parse((await fetchWithFallback("status.json")).text);
+    const list = document.getElementById("listSelect");
+    for (const [key,label] of Object.entries({domestic:"国内优选",overseas:"海外优选",global:"双区通用",domestic_hq:"国内高清",overseas_hq:"海外高清",domestic_stable:"国内稳定版",overseas_stable:"海外稳定版",global_stable:"双区稳定版"})) {
+      if(statusObj.categories?.[key]?.streams) list.add(new Option(label,"playlists/"+key));
+    }
     const dt = statusObj.updated_at ? new Date(statusObj.updated_at).toLocaleString("zh-CN", { hour12: false }) : "-";
     document.getElementById("stTime").textContent = dt;
     document.getElementById("stStreams").textContent = `${(statusObj.published_streams || 0).toLocaleString()} / ${(statusObj.unique_channels || 0).toLocaleString()}`;
@@ -483,6 +548,7 @@ document.getElementById("mirrorSelect").onchange = () => { renderMatrixCards(); 
 document.getElementById("reloadBtn").onclick = () => loadCurrentList();
 document.getElementById("searchInput").oninput = () => { renderLimit = 200; renderTable(); };
 document.getElementById("moreBtn").onclick = () => { renderLimit += 200; renderTable(); };
+document.getElementById("copyFixed").onclick = () => copyText(fixedBase+currentPath);
 document.getElementById("copySubBtn").onclick = () => copyText(document.getElementById("curSubUrl").textContent, "✅ 已复制订阅链接");
 document.getElementById("copyEpgBtn").onclick = () => copyText(epgUrl(), "📅 已复制聚合 EPG 地址");
 document.getElementById("qrSubBtn").onclick = () => showQrModal(document.getElementById("curSubUrl").textContent, "当前播放列表");

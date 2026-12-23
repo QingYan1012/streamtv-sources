@@ -6,6 +6,7 @@ on:
     paths:
       - 'scripts/release_slot.py'
       - 'scripts/delivery.py'
+      - 'scripts/smart.py'
       - 'scripts/sync.py'
       - 'scripts/regional.py'
       - 'scripts/v4_engine.py'
@@ -192,4 +193,35 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit --amend --no-edit
             git push --force-with-lease="refs/heads/$GITHUB_REF_NAME:$PUBLISHED" origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+          fi
+
+  recheck:
+    needs: prepare
+    if: needs.prepare.outputs.slot == '' && github.ref_name == 'main' && github.event_name != 'push'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Recheck outstanding mirrors between releases
+        run: |
+          BASE=$(git rev-parse HEAD)
+          python scripts/delivery.py --recheck
+          git add docs/dashboard/delivery.json README*.md
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ "$(git log -1 --format='%an')" = "github-actions[bot]" ]; then
+            git commit --amend --no-edit
+            git push --force-with-lease="refs/heads/main:$BASE" origin HEAD:main
+          else
+            git commit -m "chore(delivery): refresh verified mirror routes"
+            git push origin HEAD:main
           fi
