@@ -13,7 +13,7 @@
 <!-- STATS_START -->
 <picture><source media="(max-width: 600px)" srcset="docs/dashboard/compact-ko.svg"><img src="docs/dashboard/overview-ko.svg" alt="스트림·채널·고비트레이트·활성 소스"></picture>
 
-**업데이트**　2026-12-23 04:11 (UTC+8)　·　**18,889** 개 채널　·　**32,658** 개 스트림
+**업데이트**　2026-12-23 10:23 (UTC+8)　·　**19,203** 개 채널　·　**33,270** 개 스트림
 
 <a name="subscribe"></a>
 
@@ -28,13 +28,13 @@ M3U 링크를 복사해 플레이어에 등록하세요. 지원하는 TV 박스�
 | 재생목록 | 스트림 | CDN | GitHub Raw |
 |---|---:|---|---|
 | 중국 본토용 🟡 | 2,253 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/domestic.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/domestic.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/domestic.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/domestic.txt) |
-| 중국 본토 외 지역용 | 30,598 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas.txt) |
+| 중국 본토 외 지역용 | 31,081 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas.txt) |
 | 두 지역 공통 🟡 | 2,126 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/global.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/global.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/global.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/global.txt) |
-| TV 박스 추천 | 1,299 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_lite.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_lite.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_lite.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_lite.txt) |
-| 전체 채널 | 32,658 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/live.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/live.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/live.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/live.txt) |
+| TV 박스 추천 | 1,300 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_lite.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_lite.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_lite.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_lite.txt) |
+| 전체 채널 | 33,270 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/live.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/live.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/live.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/live.txt) |
 | 중국 본토 HD 🟡 | 1,077 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/domestic_hq.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/domestic_hq.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/domestic_hq.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/domestic_hq.txt) |
-| 해외 HD | 19,368 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas_hq.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas_hq.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_hq.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_hq.txt) |
-| 해외 안정판 | 25,442 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas_stable.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas_stable.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_stable.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_stable.txt) |
+| 해외 HD | 19,651 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas_hq.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas_hq.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_hq.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_hq.txt) |
+| 해외 안정판 | 25,116 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas_stable.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas_stable.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_stable.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_stable.txt) |
 
 *아직 제공되지 않음 · 중국 안정판 🟡 / 양 지역 안정판 🟡*
 
@@ -122,11 +122,11 @@ https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overse
 | 지표 | 중국 본토 | 해외 |
 |---|---:|---:|
 | 상태 | 🟡 이전 결과 | 🟢 갱신됨 |
-| 검사 (UTC+8) | 2026-12-21 09:09 | 2026-12-23 04:08 |
-| 통과 / 검사 | 2,587 / 17,740 | 38,930 / 64,309 |
-| 통과율 | 14.58% | 60.54% |
+| 검사 (UTC+8) | 2026-12-21 09:09 | 2026-12-23 10:20 |
+| 통과 / 검사 | 2,587 / 17,740 | 39,779 / 68,098 |
+| 통과율 | 14.58% | 58.41% |
 | 검사 범위 | 17.65% | 100.00% |
-| 디코딩 성공 / 표본 | 36 / 100 | 76 / 100 |
+| 디코딩 성공 / 표본 | 36 / 100 | 69 / 100 |
 
 미디어 데이터 검사와 별도로 FFmpeg가 세 프레임을 디코딩하는지 표본 검사합니다. 대시는 데이터 없음, 노란색은 이전 결과를 뜻합니다.
 
@@ -134,7 +134,7 @@ https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overse
 
 앞의 두 항목은 안정적인 경로 또는 여러 호스트가 있는 채널 비율입니다. 전체는 고유 URL 수, 각 노드는 배정된 후보 수가 기준입니다.
 
-### 7일 및 30일 · 검사한 URL 대비 중복 제거 후 정상 스트림 비율 · 57.10%
+### 7일 및 30일 · 검사한 URL 대비 중복 제거 후 정상 스트림 비율 · 55.26%
 
 ![7일 및 30일 · 검사한 URL 대비 중복 제거 후 정상 스트림 비율](docs/dashboard/trends-ko.svg)
 
@@ -146,43 +146,59 @@ https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overse
 
 | 게시 (UTC+8) | 스트림 | 추가 / 제외 | 후보 통과율 |
 |---|---:|---:|---:|
+| 12-23 10:23 | 33,270 | +4,236 / −3,624 | 55.26% (-1.84 pp) |
 | 12-23 04:11 | 32,658 | +3,572 / −3,917 | 57.10% (+0.54 pp) |
 | 12-22 22:58 | 33,003 | +4,777 / −4,038 | 56.56% (+2.55 pp) |
 | 12-22 16:25 | 32,264 | +3,656 / −4,751 | 54.01% (-2.98 pp) |
 | 12-22 10:08 | 33,359 | +4,370 / −4,349 | 56.99% (+2.60 pp) |
 | 12-22 03:41 | 33,338 | +4,286 / −3,802 | 54.39% (+16.91 pp) |
 | 12-22 00:33 | 32,854 | +4,853 / −4,110 | 37.48% (-1.73 pp) |
-| 12-21 16:20 | 32,111 | +3,921 / −4,517 | 39.21% (+0.90 pp) |
 
 임시 매개변수를 포함한 전체 URL을 비교합니다. pp는 퍼센트포인트입니다.
 
 ### 재검사 및 안정성
 
-> ⚠️ 국내 결과 없음. 연결 및 전송 확인 · 마지막 검사 2026-12-21 09:09
+> ⚠️ 국내 수신 미확인. 이전 결과 유지 · 마지막 검사 2026-12-21 09:09
 
-메인 해외 재검사 **98.0% (98/100)** · 주소 유지율 **88.13%** · 배포 지연 **2047 s**
+메인 해외 재검사 **97.0% (97/100)** · 주소 유지율 **88.90%** · 배포 지연 **2773 s**
 
 후보 비율에는 별도 목록이 포함되며 재생률과 다릅니다. 현재 결과가 있는 노드의 일반 검사 기준입니다.
 
-> ⚠️ 예약 시각 초과 · 34 min
+> ⚠️ 예약 시각 초과 · 46 min
 
-30일간 기록 · 국내 수신 **20.0% (2/10)** · 정시 배포 (지연 60초 미만) **20.0% (2/10)**
+30일간 기록 · 국내 수신 **18.2% (2/11)** · 정시 배포 (지연 60초 미만) **18.2% (2/11)**
 
 | 노드 | 7d | 30d | 격리 |
 |---|---:|---:|---:|
 | 중국 본토용 | — | — | — |
-| 중국 본토 외 지역용 | 49.5% (308,983/624,508) | 49.5% (308,983/624,508) | 64187 |
+| 중국 본토 외 지역용 | 50.4% (348,762/692,606) | 50.4% (348,762/692,606) | 66057 |
 
 안정판은 이번 검사 통과, 7일 3회 이상 및 80% 이상, 30일 70% 이상이 필요합니다. 도입일부터 집계합니다.
 
-Gcore CDN 확인 대기 중. GitHub Raw를 이용하세요.
+**Gcore CDN** · 102/113 파일 일치 · 2026-12-23 10:25 UTC+8 · [JSON](docs/dashboard/delivery.json)
+
+> ⚠️ 동기화 지연 또는 확인 불가. GitHub Raw를 이용하세요.
+
+<details><summary>GitHub Raw · 9</summary>
+
+- [epg.xml.gz](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/epg.xml.gz)
+- [playlists/cn_cctv.m3u](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_cctv.m3u)
+- [playlists/cn_lite.m3u](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_lite.m3u)
+- [playlists/overseas.m3u](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas.m3u)
+- [playlists/overseas.txt](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas.txt)
+- [playlists/overseas_stable.m3u](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_stable.m3u)
+- [playlists/provinces/guangdong.m3u](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/provinces/guangdong.m3u)
+- [playlists/provinces/hunan.txt](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/provinces/hunan.txt)
+- [playlists/provinces/liaoning.txt](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/provinces/liaoning.txt)
+
+</details>
 
 <details>
 <summary>수집 통계 및 미러</summary>
 
-고유 URL 217,550 · 검사 72,309 · 미검사 145,241
+고유 URL 222,762 · 검사 76,098 · 미검사 146,664
 
-활성 소스 320/327 · 수집 788,104 · 통과 후 중복 제거 41,287 · 고비트레이트 20,546 · 프로그램 110,000
+활성 소스 319/327 · 수집 753,076 · 통과 후 중복 제거 42,048 · 고비트레이트 20,734 · 프로그램 110,000
 
 Fastly · [M3U](https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/live.m3u) · [TXT](https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/live.txt) · [EPG](https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz) · [status.json](status.json)
 
@@ -200,18 +216,18 @@ Fastly · [M3U](https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@main
 
 | 재생목록 | 스트림 | CDN | GitHub Raw |
 |---|---:|---|---|
-| 중국 채널 모음 | 25,408 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn.txt) |
-| CCTV 및 CGTN | 3,714 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_cctv.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_cctv.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_cctv.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_cctv.txt) |
-| 위성 및 지역 방송 | 3,688 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_local.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_local.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_local.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_local.txt) |
-| 기타 중국어 채널 | 18,006 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_third.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_third.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_third.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_third.txt) |
-| 중국어 HD 및 고화질 | 13,517 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_hq.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_hq.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_hq.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_hq.txt) |
-| 중국어 IPv4 | 25,408 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_ipv4.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_ipv4.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_ipv4.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_ipv4.txt) |
-| 중국어 IPv6 | 1,577 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_ipv6.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_ipv6.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_ipv6.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_ipv6.txt) |
-| 중국어 | 25,410 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/zh.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/zh.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/zh.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/zh.txt) |
-| 영어 | 1,239 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/en.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/en.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/en.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/en.txt) |
-| 일본어 | 259 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/ja.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/ja.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/ja.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/ja.txt) |
-| 한국어 | 300 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/ko.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/ko.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/ko.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/ko.txt) |
-| 기타 언어 | 5,450 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/multi.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/multi.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/multi.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/multi.txt) |
+| 중국 채널 모음 | 26,054 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn.txt) |
+| CCTV 및 CGTN | 3,991 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_cctv.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_cctv.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_cctv.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_cctv.txt) |
+| 위성 및 지역 방송 | 3,830 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_local.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_local.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_local.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_local.txt) |
+| 기타 중국어 채널 | 18,233 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_third.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_third.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_third.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_third.txt) |
+| 중국어 HD 및 고화질 | 13,701 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_hq.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_hq.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_hq.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_hq.txt) |
+| 중국어 IPv4 | 26,054 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_ipv4.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_ipv4.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_ipv4.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_ipv4.txt) |
+| 중국어 IPv6 | 1,741 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_ipv6.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/cn_ipv6.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_ipv6.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_ipv6.txt) |
+| 중국어 | 26,056 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/zh.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/zh.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/zh.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/zh.txt) |
+| 영어 | 1,250 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/en.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/en.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/en.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/en.txt) |
+| 일본어 | 209 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/ja.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/ja.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/ja.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/ja.txt) |
+| 한국어 | 312 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/ko.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/ko.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/ko.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/ko.txt) |
+| 기타 언어 | 5,443 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/multi.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/multi.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/multi.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/multi.txt) |
 
 <details>
 <summary>🗺️ 성·지역별 구독 · 31 (M3U / TXT)</summary>
@@ -237,7 +253,7 @@ Fastly · [M3U](https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@main
 
 | 재생목록 | 스트림 | CDN | GitHub Raw |
 |---|---:|---|---|
-| 성인 전용 (18+) | 4,973 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/adult.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/adult.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/adult.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/adult.txt) |
+| 성인 전용 (18+) | 5,013 | [M3U](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/adult.m3u) · [TXT](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/adult.txt) | [M3U](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/adult.m3u) · [TXT](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/adult.txt) |
 
 </details>
 

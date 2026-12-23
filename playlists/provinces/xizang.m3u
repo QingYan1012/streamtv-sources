@@ -1,15 +1,17 @@
 #EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/xizang.m3u"
-#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="9054kbps" x-resolution="1920x1080" group-title="卫视频道",西藏卫视
-http://221.7.175.154:8445/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="28" tvg-name="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",西藏卫视
 http://42.237.223.183:8899/rtp/225.1.4.46:1075
-#EXTINF:-1 tvg-id="46" tvg-name="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",西藏卫视
-http://111.122.65.130:4000/rtp/238.255.2.65:5999
-#EXTINF:-1 tvg-id="52" tvg-name="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",西藏卫视
-http://124.235.218.154:8800/rtp/239.37.0.37:5540
-#EXTINF:-1 tvg-id="92" tvg-name="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",西藏卫视
+#EXTINF:-1 tvg-id="81" tvg-name="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",西藏卫视
+http://123.122.185.25:6688/rtp/239.3.1.166:8188
+#EXTINF:-1 tvg-id="79" tvg-name="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",西藏卫视
 http://223.8.183.65:8066/rtp/239.1.1.57:8057
+#EXTINF:-1 tvg-id="42" tvg-name="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",西藏卫视
+http://111.122.65.130:4000/rtp/238.255.2.65:5999
+#EXTINF:-1 tvg-id="45" tvg-name="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",西藏卫视
+http://124.235.218.154:8800/rtp/239.37.0.37:5540
+#EXTINF:-1 tvg-id="13" tvg-name="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",西藏卫视
+http://171.213.131.252:8188/udp/239.94.0.97:5140
 #EXTINF:-1 tvg-id="106" tvg-name="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",西藏卫视
 http://171.213.222.162:8188/udp/239.94.0.97:5140
 #EXTINF:-1 tvg-name="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="6003kbps" x-resolution="1920x1080" group-title="卫视频道",西藏卫视
@@ -17,42 +19,40 @@ http://183.62.8.58:50085/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="18" tvg-name="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",西藏卫视
 http://180.165.51.187:4022/rtp/233.18.204.222:5140
 #EXTINF:-1 tvg-name="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",西藏卫视
+http://123.4.195.101:7000/rtp/225.1.4.46:1075
+#EXTINF:-1 tvg-name="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",西藏卫视
 http://124.112.188.31:4022/rtp/238.1.78.101:6680
-#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",西藏卫视
+#EXTINF:-1 tvg-id="65" tvg-name="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",西藏卫视
 http://38.75.136.137:98/gslb/dsdqpub/xzws.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="3683kbps" x-resolution="1920x1080" group-title="卫视频道",西藏卫视
-http://198.204.228.26/live/xzws.m3u8
-#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="3841kbps" x-resolution="1920x1080" group-title="卫视频道",西藏卫视
+#EXTINF:-1 tvg-id="57" tvg-name="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="3841kbps" x-resolution="1920x1080" group-title="卫视频道",西藏卫视
 http://192.151.150.154/live/xzws.m3u8
-#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="3261kbps" x-resolution="1920x1080" group-title="卫视频道",西藏卫视
-http://107.150.60.122/live/xzws.m3u8
-#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="3136kbps" x-resolution="1920x1080" group-title="卫视频道",西藏卫视
+#EXTINF:-1 tvg-id="75" tvg-name="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="3683kbps" x-resolution="1280x720" group-title="卫视频道",西藏卫视
+http://198.204.228.26/live/xzws.m3u8
+#EXTINF:-1 tvg-id="58" tvg-name="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="3712kbps" x-resolution="1920x1080" group-title="卫视频道",西藏卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xzws
-#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="2741kbps" x-resolution="1280x720" group-title="卫视频道",西藏卫视
+#EXTINF:-1 tvg-id="139" tvg-name="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="2741kbps" x-resolution="1280x720" group-title="卫视频道",西藏卫视
 http://120.238.84.45:9901/tsfile/live/1077_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="2512kbps" x-resolution="1920x1080" group-title="卫视频道",西藏卫视
+#EXTINF:-1 tvg-id="68" tvg-name="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="2654kbps" x-resolution="1280x720" group-title="卫视频道",西藏卫视
+http://183.11.239.36:808/hls/64/index.m3u8
+#EXTINF:-1 tvg-id="67" tvg-name="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="2512kbps" x-resolution="1920x1080" group-title="卫视频道",西藏卫视
 http://58.56.162.102:4466/newlive/live/hls/45/live.m3u8
-#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="2459kbps" x-resolution="1920x1080" group-title="卫视频道",西藏卫视
+#EXTINF:-1 tvg-id="64" tvg-name="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="2459kbps" x-resolution="1920x1080" group-title="卫视频道",西藏卫视
 http://120.198.86.186:9901/tsfile/live/1089_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="20" tvg-name="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" x-resolution="1920x1080" group-title="卫视频道",西藏卫视
 http://180.165.56.206:4022/rtp/233.18.204.222:5140
-#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="2644kbps" x-resolution="1280x720" group-title="卫视频道",西藏卫视
-http://183.11.239.36:808/hls/64/index.m3u8
-#EXTINF:-1 tvg-id="81" tvg-name="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",西藏卫视
-http://123.122.185.25:6688/rtp/239.3.1.166:8188
 #EXTINF:-1 tvg-name="西藏卫视（藏语）" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86%E8%97%8F%E8%AF%AD.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="卫视频道",西藏卫视（藏语）
 http://175.164.169.147:8188/rtp/232.0.0.104:1234
-#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视HD" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86hd.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",西藏卫视HD
-http://222.92.158.109:9889/rtp/239.49.1.56:8000
-#EXTINF:-1 tvg-name="西藏卫视（中文）" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86%E4%B8%AD%E6%96%87.png" x-bitrate="3114kbps" x-resolution="1920x1080" group-title="卫视频道",西藏卫视（中文）
+#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视HD" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86hd.png" group-title="卫视频道",西藏卫视HD
+http://171.127.249.58:8085/rtp/226.0.2.66:8440
+#EXTINF:-1 tvg-name="西藏卫视（中文）" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86%E4%B8%AD%E6%96%87.png" x-bitrate="3210kbps" x-resolution="1920x1080" group-title="卫视频道",西藏卫视（中文）
 https://iptv.catvod.com/catvods/xzws.m3u8?h=a00722e8d2c26febe53fa75710dd9683&e=1829467027
 #EXTINF:-1 tvg-name="西藏藏语频道" x-bitrate="6500kbps" x-resolution="720x576" group-title="地方频道",西藏藏语频道
 http://119.6.178.139:8188/rtp/239.0.0.105:5140
-#EXTINF:-1 tvg-name="西藏-西藏都市生活广播" x-bitrate="144kbps" group-title="音乐综艺",西藏-西藏都市生活广播
+#EXTINF:-1 tvg-name="西藏-西藏都市生活广播" x-bitrate="226kbps" group-title="音乐综艺",西藏-西藏都市生活广播
 http://satellitepull.cnr.cn/live/wxxzdsshgb/playlist.m3u8
+#EXTINF:-1 tvg-name="西藏对外交通广播" x-bitrate="234kbps" group-title="地方频道",西藏对外交通广播
+http://45.192.97.170:8880/play/1465.m3u8
 #EXTINF:-1 tvg-name="西藏-西藏藏语广播" x-bitrate="233kbps" x-resolution="1920x1080" group-title="地方频道",西藏-西藏藏语广播
 http://satellitepull.cnr.cn/live/wxxzzygb/playlist.m3u8
 #EXTINF:-1 tvg-name="西藏-西藏汉语广播" x-bitrate="4536kbps" x-resolution="1920x1080" group-title="地方频道",西藏-西藏汉语广播
 http://satellitepull.cnr.cn/live/wxxzhygb/playlist.m3u8
-#EXTINF:-1 tvg-name="西藏-西藏康巴话广播" x-bitrate="223kbps" group-title="地方频道",西藏-西藏康巴话广播
-http://satellitepull.cnr.cn/live/wxxzzykbfy/playlist.m3u8
