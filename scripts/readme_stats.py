@@ -214,6 +214,7 @@ def render(root: Path, status: dict, index: int) -> str:
                   t("一个点代表一次发布。全量测活通过且去重的线路数除以实测地址数，包含独立分区。空白处没有记录。|Each point is one release. Unique healthy streams across all sections are divided by URLs tested. Blank periods have no records.|各点は公開 1 回分です。全区分の正常配信数を重複除外後に検査した URL 数で割ります。空白は記録なしです。|점 하나는 게시 한 회차입니다. 전체 분류의 중복 제거 후 정상 스트림 수를 검사한 URL 수로 나눈 값입니다. 빈 구간은 기록이 없습니다.") + " [JSON](docs/dashboard/history.json)"])
     lines.extend(logbook(root, t))
     lines.extend(quality(status, t, root))
+    lines.extend(delivery(root,status,t,raw))
     stats = (f"URL去重：`{count('url_unique')}` 条 · 去重已测：`{count('total_scanned')}` 条 · 未入测队列：`{count('unqueued_unique')}` 条",
              f"URL-unique: `{count('url_unique')}` · Scanned: `{count('total_scanned')}` · Unqueued: `{count('unqueued_unique')}`",
              f"重複除外後 {count('url_unique')} · 検査済み {count('total_scanned')} · 未検査 {count('unqueued_unique')}",
@@ -261,6 +262,7 @@ def quality(status, t, root=None):
     result = ["### "+t("订阅复测与稳定性|Playback and reliability|再検査と安定性|재검사 및 안정성")]
     if local.get("state") != "ready":
         alert = {"rejected":"国内回传未达质量门槛|Domestic result rejected|国内結果が基準未満|국내 결과 기준 미달",
+                 "not_collected":"未观察到国内节点领取本轮候选，沿用可用历史订阅|No domestic pickup observed. Previous feeds retained where available.|国内受取未確認。前回分を維持|국내 수신 미확인. 이전 결과 유지",
                  "send_failed":"候选发送失败|Relay unavailable|送信失敗|전송 실패"}.get(status.get("domestic_alert"),
                  "未收到本轮有效国内结果，节点可能离线或回传超时|No current domestic result. Check node availability and delivery.|国内結果なし。接続と送信を確認してください|국내 결과 없음. 연결 및 전송 확인")
         result.append("> ⚠️ "+t(alert)+" · "+t("上次检测|Last check|前回検査|마지막 검사")+" "+stamp(local.get("checked_at")))
@@ -274,6 +276,8 @@ def quality(status, t, root=None):
                   t("原地址保留|URL retention|URL 維持率|주소 유지율")+" **"+retained+"** · "+
                   t("发布延迟|Release delay|公開遅延|배포 지연")+" **"+lag+"**")
     result.append(t("候选通过率包含独立分区，不能代表订阅播放成功率。下表只统计本轮有效节点的普通线路，时间窗口按实测次数加权。|Candidate yield includes separate feeds. It does not measure playback. Rolling rates use regular URL checks from current nodes.|候補率は別枠を含み、再生率とは異なります。下表は当回有効なノードの通常 URL 検査で集計します。|후보 비율에는 별도 목록이 포함되며 재생률과 다릅니다. 현재 결과가 있는 노드의 일반 검사 기준입니다."))
+    if lag != "—" and int(lag.split()[0]) >= 60:
+        result.append("> ⚠️ "+t("本轮发布晚于计划时间|Published after the target time|予定時刻を超過|예약 시각 초과")+" · "+str(int(lag.split()[0])//60)+" min")
     history = root / "docs/dashboard/history.json" if root else None
     if history and history.exists():
         points = json.loads(history.read_bytes())
@@ -290,4 +294,22 @@ def quality(status, t, root=None):
         data = node.get("rolling",{}) if node.get("state") == "ready" else {}
         table.append(f"| {t(LABELS[key])} | {rate(data.get('7',{}))} | {rate(data.get('30',{}))} | {data.get('quarantined','—')} |")
     result.extend(["\n".join(table),t("稳定版仅收录本轮通过、近 7 天至少实测 3 次且通过率 ≥80%、近 30 天通过率 ≥70% 的线路。数据从功能上线开始累积。|Stable feeds require a current pass, ≥3 tests in 7 days with ≥80% passes, and ≥70% in 30 days. Tracking starts at rollout.|安定版は今回合格、7 日で 3 回以上かつ 80% 以上、30 日で 70% 以上。導入時から集計。|안정판은 이번 검사 통과, 7일 3회 이상 및 80% 이상, 30일 70% 이상이 필요합니다. 도입일부터 집계합니다.")])
+    return result
+
+
+def delivery(root,status,t,raw):
+    report = root/"docs/dashboard/delivery.json"
+    data = json.loads(report.read_bytes()) if report.exists() else {}
+    if not data or data.get("release") != status.get("updated_at"):
+        return [t("Gcore CDN 本轮待核验，建议使用 GitHub Raw。|Gcore CDN check pending. Use GitHub Raw.|Gcore CDN 確認待ち。GitHub Raw を利用してください。|Gcore CDN 확인 대기 중. GitHub Raw를 이용하세요.")]
+    issues = data["failures"]
+    label = t("与发布文件一致|matching files|ファイル一致|파일 일치")
+    checked = stamp(data["checked_at"])
+    total = data["total"]
+    result = [f"**Gcore CDN** · {total-len(issues)}/{total} {label} · {checked} UTC+8 · [JSON](docs/dashboard/delivery.json)"]
+    if issues:
+        result.append("> ⚠️ "+t("部分文件未同步或无法核验，请使用 GitHub Raw。|Some files differ or could not be verified. Use GitHub Raw.|未同期または確認不能。GitHub Raw を利用してください。|동기화 지연 또는 확인 불가. GitHub Raw를 이용하세요."))
+        links = ["- ["+name+"]("+raw+"/"+name+")" for name in issues if not name.startswith("adult.")]
+        if links:
+            result.extend(["<details><summary>GitHub Raw · "+str(len(links))+"</summary>",chr(10).join(links),"</details>"])
     return result

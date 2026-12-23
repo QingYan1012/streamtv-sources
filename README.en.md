@@ -164,6 +164,8 @@ Main feed overseas retest **98.0% (98/100)** · URL retention **88.13%** · Rele
 
 Candidate yield includes separate feeds. It does not measure playback. Rolling rates use regular URL checks from current nodes.
 
+> ⚠️ Published after the target time · 34 min
+
 Recorded releases in 30 days · Domestic delivery **20.0% (2/10)** · On time (<60 s late) **20.0% (2/10)**
 
 | Node | 7d | 30d | Quarantine |
@@ -172,6 +174,8 @@ Recorded releases in 30 days · Domestic delivery **20.0% (2/10)** · On time (<
 | Outside mainland China | 49.5% (308,983/624,508) | 49.5% (308,983/624,508) | 64187 |
 
 Stable feeds require a current pass, ≥3 tests in 7 days with ≥80% passes, and ≥70% in 30 days. Tracking starts at rollout.
+
+Gcore CDN check pending. Use GitHub Raw.
 
 <details>
 <summary>Collection details and mirrors</summary>
@@ -283,11 +287,11 @@ https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz
 
 The timeline shows actual times from the last release. The schedule is below. Dashes indicate missing measurements.
 
-Four runs per day in Beijing time (UTC+8). Preparation starts one hour before publication. Queues, network errors and caching may delay availability.
+Four runs per day in Beijing time (UTC+8). The preparation window opens 105 minutes before publication. Queues, network errors and caching may delay availability.
 
 | Stage | ① | ② | ③ | ④ |
 |---|---|---|---|---|
-| Collection starts | 02:37 | 08:37 | 14:37 | 20:37 |
+| Collection starts | 01:52 | 07:52 | 13:52 | 19:52 |
 | Target publication | 03:37 | 09:37 | 15:37 | 21:37 |
 
 ### How the two nodes work

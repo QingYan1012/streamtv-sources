@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'scripts/release_slot.py'
+      - 'scripts/delivery.py'
       - 'scripts/sync.py'
       - 'scripts/regional.py'
       - 'scripts/v4_engine.py'
@@ -15,7 +16,9 @@ on:
       - 'index_pages.txt'
       - '.github/workflows/sync-sources.yml'
   schedule:
-    # Prepare one hour early. The release-time trigger also recovers missed builds.
+    # Open preparation 105 minutes ahead. Keep the original publication times.
+    - cron: '52 5,11,17,23 * * *'
+    - cron: '11 0,6,12,18 * * *'
     - cron: '37 0,6,12,18 * * *'
     # Check the same slot again after eight minutes if the first trigger was delayed.
     - cron: '45 0,6,12,18 * * *'
@@ -141,7 +144,7 @@ jobs:
     needs: prepare
     if: needs.prepare.outputs.slot != ''
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    timeout-minutes: 130
     permissions:
       contents: write
     env:
@@ -180,13 +183,13 @@ jobs:
           fi
           git push --force-with-lease="refs/heads/$GITHUB_REF_NAME:$BASE" origin "HEAD:refs/heads/$GITHUB_REF_NAME"
 
-          for f in live.m3u live.txt adult.m3u adult.txt epg.xml.gz epg_upstream.txt status.json upstream.txt index_pages.txt; do
-            curl -fsS "https://purge.jsdelivr.net/gh/${{ github.repository }}@${{ github.ref_name }}/${f}" >/dev/null || true
-          done
-          for k in domestic domestic_hq overseas overseas_hq global cn cn_lite cn_hq cn_ipv4 cn_ipv6 cn_cctv cn_local cn_third zh en ja ko multi; do
-            curl -fsS "https://purge.jsdelivr.net/gh/${{ github.repository }}@${{ github.ref_name }}/playlists/${k}.m3u" >/dev/null || true
-            curl -fsS "https://purge.jsdelivr.net/gh/${{ github.repository }}@${{ github.ref_name }}/playlists/${k}.txt" >/dev/null || true
-          done
-          for pm in playlists/provinces/*.m3u; do
-            [ -f "${pm}" ] && curl -fsS "https://purge.jsdelivr.net/gh/${{ github.repository }}@${{ github.ref_name }}/${pm}" >/dev/null || true
-          done
+      - name: Purge, verify and report subscription delivery
+        timeout-minutes: 12
+        run: |
+          PUBLISHED=$(git rev-parse HEAD)
+          python scripts/delivery.py
+          git add docs/dashboard/delivery.json README*.md
+          if ! git diff --cached --quiet; then
+            git commit --amend --no-edit
+            git push --force-with-lease="refs/heads/$GITHUB_REF_NAME:$PUBLISHED" origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+          fi

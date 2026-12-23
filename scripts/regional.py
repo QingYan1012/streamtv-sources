@@ -134,7 +134,7 @@ def load(path):
     return json.loads(data)
 
 
-def relay(repo, path, upload=False, previous=None):
+def relay(repo, path, upload=False, previous=None, *, downloads=False):
     if not re.fullmatch(r"[A-Za-z0-9_-]+/[A-Za-z0-9_.-]+", repo) or not os.getenv("REGION_TOKEN"):
         raise ValueError("Configure REGION_REPO and REGION_TOKEN")
     env = dict(os.environ, GH_TOKEN=os.environ["REGION_TOKEN"], GH_PROMPT_DISABLED="1", GH_HOST="github.com")
@@ -158,6 +158,10 @@ def relay(repo, path, upload=False, previous=None):
 
     if gh("api", f"repos/{repo}", "--jq", ".private").strip() != b"true":
         raise ValueError("Private relay required")
+    if downloads:
+        result = gh("api", f"repos/{repo}/releases/tags/streamtv-node", "--jq",
+                    f'.assets[] | select(.name=="{REQUEST}") | .download_count').strip()
+        return int(result)
     if upload:
         gh("release", "upload", "streamtv-node", str(path), "-R", repo, "--clobber")
     else:
@@ -478,6 +482,15 @@ async def retest(rows, pool, until):
     return dict(checked=budget.started,passed=len(passed))
 
 
+def return_window(until, downloaded, previous, late, now):
+    # No download is only a hint. Keep sending every batch so a returning node can recover.
+    if downloaded == 0:
+        return min(until, now + 65)
+    if late and downloaded is None and previous != "ready":
+        return min(until, now + 65)
+    return until
+
+
 def prepare():
     root = Path.cwd()
     previous = json.loads((root/"status.json").read_text(encoding="utf8"))
@@ -516,12 +529,19 @@ def prepare():
         foreign["retest"] = asyncio.run(retest(rows, pool, end))
         foreign["sample"] = asyncio.run(decode_sample(rows, pool, end))
         foreign["failures"] = json.loads((root/"status.json").read_bytes()).get("probe_failures", {})
-        if late:
-            until = min(until, time.monotonic()+65)
+        downloads = None
+        if sent:
+            try:
+                downloads = relay(repo, folder / REQUEST, downloads=True)
+            except Exception as exc:
+                print("Cannot check relay pickup", type(exc).__name__, flush=True)
+            prior = previous.get("regions", {}).get("domestic", {}).get("state")
+            until = return_window(until, downloads, prior, late, time.monotonic())
+            print("Candidate downloads:", downloads, "remaining wait:", max(0, int(until-time.monotonic())), flush=True)
         domestic = receive(repo, folder, rows, until) if sent else None
         stages = {"collection": started, "probe": timestamp(load(folder / REQUEST)["time"])}
         if domestic is None:
-            stages["relay"] = "no_result" if sent else "send_failed"
+            stages["relay"] = "not_collected" if downloads == 0 else ("no_result" if sent else "send_failed")
         combine(root, previous, rows, foreign, domestic, stages=stages)
 
 
