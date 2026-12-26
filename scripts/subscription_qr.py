@@ -6,7 +6,7 @@ import smart
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/"
-PACKS = ("live", "cn_lite", "domestic", "overseas", "global", "domestic_hq", "overseas_hq", "domestic_stable", "overseas_stable", "global_stable")
+PACKS = ("live", "cn_lite", "domestic", "overseas", "global", "domestic_hq", "overseas_hq", "domestic_stable", "overseas_stable", "global_stable", "hongkong", "hongkong_hq", "hongkong_stable", "hongkong_global")
 
 
 def targets():

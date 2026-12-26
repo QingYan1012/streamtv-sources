@@ -2,7 +2,7 @@
 
 [![StreamTV](docs/dashboard/banner.svg)](https://qingyan1012.github.io/streamtv-sources/)
 
-<p align="center"><strong>全球直播源与电子节目单 · 双节点检测 · 每日四次更新</strong></p>
+<p align="center"><strong>全球直播源与电子节目单 · 多节点检测 · 每日四次更新</strong></p>
 
 [简体中文](README.md)　·　[English](README.en.md)　·　[日本語](README.ja.md)　·　[한국어](README.ko.md)
 
@@ -23,7 +23,7 @@
 
 复制 M3U 链接到播放器的「网络订阅」。电视盒子也可选 TXT。CDN 更新较慢时试用 GitHub Raw。
 
-手机按当前网络选国内或海外。出行时可先试双区通用，它只收录同轮两端都通过的地址。带宽充足时再选对应的高清包。
+按使用地选内地、香港或海外。双区通用取内地与海外交集，香港与海外通用单独统计。带宽充足时再选对应的高清包。
 
 长期订阅请复制固定入口。它随正式发布更新，可直接导入播放器。快捷链接和二维码跟随逐文件校验结果。
 
@@ -40,7 +40,7 @@
 | 海外高清 | 21,531 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas_hq.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas_hq.txt) | [M3U · Gcore](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas_hq.m3u) · [TXT · Gcore](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas_hq.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_hq.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_hq.txt) |
 | 海外稳定版 | 26,839 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas_stable.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas_stable.txt) | [M3U · Gcore](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas_stable.m3u) · [TXT · Gcore](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas_stable.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_stable.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_stable.txt) |
 
-*待发布 · 国内稳定版 🟡 / 双区稳定版 🟡*
+*待发布 · 国内稳定版 🟡 / 双区稳定版 🟡 / 香港优选 / 香港高清 / 香港稳定版 / 香港与海外通用*
 
 <details>
 <summary>扫码导入 M3U · 点图放大</summary>
@@ -121,16 +121,21 @@ https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overse
 
 ## ![节点与健康度](docs/dashboard/part-2-zh.svg)
 
-![两地探测通过率](docs/dashboard/nodes-zh.svg)
+![各区域探测通过率](docs/dashboard/nodes-zh.svg)
 
-| 指标 | 国内 | 海外 |
-|---|---:|---:|
-| 状态 | 🟡 沿用上轮 | 🟢 本轮已更新 |
-| 检测时间 (UTC+8) | 2026-12-21 09:09 | 2026-12-26 14:57 |
-| 通过 / 实测 | 2,587 / 17,740 | 42,075 / 65,362 |
-| 探测通过率 | 14.58% | 64.37% |
-| 检测覆盖 | 17.65% | 100.00% |
-| 解码抽测 | 36 / 100 | 66 / 100 |
+[香港节点部署与验收](docs/hongkong-node.md)
+
+| 指标 | 国内 | 香港 | 海外 |
+|---|---:|---:|---:|
+| 状态 | 🟡 沿用上轮 | 未启用 | 🟢 本轮已更新 |
+| 检测时间 (UTC+8) | 2026-12-21 09:09 | — | 2026-12-26 14:57 |
+| 通过 / 实测 | 2,587 / 17,740 | — | 42,075 / 65,362 |
+| 探测通过率 | 14.58% | — | 64.37% |
+| 检测覆盖 | 17.65% | — | 100.00% |
+| 解码抽测 | 36 / 100 | — | 66 / 100 |
+| 优选频道 | 1172 | — | 20683 |
+| 稳定线路 | 0 | — | 26839 |
+| 另一区也通过 | — | — | — |
 
 节点会检查线路能否返回媒体数据，再用 FFmpeg 抽测部分线路能否解出三帧。横线表示暂无数据，黄色表示沿用上轮结果。
 
@@ -173,6 +178,7 @@ https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overse
 | 节点 | 7d | 30d | 隔离线路 |
 |---|---:|---:|---:|
 | 国内网络优选 | — | — | — |
+| 香港优选 | — | — | — |
 | 海外网络优选 | 56.6% (877,339/1,551,417) | 56.6% (877,339/1,551,417) | 90258 |
 
 稳定版仅收录本轮通过、近 7 天至少实测 3 次且通过率 ≥80%、近 30 天通过率 ≥70% 的线路。数据从功能上线开始累积。
@@ -345,7 +351,7 @@ https://qingyan1012.github.io/streamtv-sources/smart/epg.xml.gz
 | 开始采集 | 01:52 | 07:52 | 13:52 | 19:52 |
 | 计划发布 | 03:37 | 09:37 | 15:37 | 21:37 |
 
-### 双节点工作流程
+### 多节点工作流程
 
 ```mermaid
 flowchart TD
@@ -355,6 +361,10 @@ flowchart TD
     C --> E["overseas / overseas_hq"]
     B --> F["global"]
     C --> F
+    A --> H["Hong Kong (optional)"]
+    H --> I["hongkong / hongkong_hq / hongkong_stable"]
+    H --> J["hongkong_global"]
+    C --> J
     classDef source fill:#122846,stroke:#72cbff,color:#fff
     classDef cn fill:#0b4947,stroke:#56e1bd,color:#fff
     classDef os fill:#372c67,stroke:#bfabff,color:#fff
@@ -365,7 +375,7 @@ flowchart TD
     class F shared
 ```
 
-从公开仓库、索引页和上游列表采集地址。两端独立检查媒体分片，按延迟和近期稳定性选择线路。国内节点缺席时，保留已有国内与双区订阅。首次没有结果时不显示对应链接。
+从公开仓库、索引页和上游列表采集地址。启用的节点独立检查媒体分片，按延迟和近期稳定性选择线路。国内节点缺席时，保留已有国内与双区订阅。首次没有结果时不显示对应链接。
 
 [upstream.txt](upstream.txt) · [status.json](status.json) · [GitHub Actions](https://github.com/QingYan1012/streamtv-sources/actions/workflows/sync-sources.yml)
 

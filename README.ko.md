@@ -2,7 +2,7 @@
 
 [![StreamTV](docs/dashboard/banner.svg)](https://qingyan1012.github.io/streamtv-sources/)
 
-<p align="center"><strong>전 세계 실시간 TV와 편성표 · 두 지역 검사 · 하루 네 번 업데이트</strong></p>
+<p align="center"><strong>전 세계 실시간 TV와 편성표 · 지역별 검사 · 하루 네 번 업데이트</strong></p>
 
 [简体中文](README.md)　·　[English](README.en.md)　·　[日本語](README.ja.md)　·　[한국어](README.ko.md)
 
@@ -40,7 +40,7 @@ M3U 링크를 복사해 플레이어에 등록하세요. 지원하는 TV 박스�
 | 해외 HD | 21,531 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas_hq.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas_hq.txt) | [M3U · Gcore](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas_hq.m3u) · [TXT · Gcore](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas_hq.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_hq.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_hq.txt) |
 | 해외 안정판 | 26,839 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas_stable.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas_stable.txt) | [M3U · Gcore](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas_stable.m3u) · [TXT · Gcore](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas_stable.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_stable.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_stable.txt) |
 
-*아직 제공되지 않음 · 중국 안정판 🟡 / 양 지역 안정판 🟡*
+*아직 제공되지 않음 · 중국 안정판 🟡 / 양 지역 안정판 🟡 / 홍콩 / 홍콩 HD / 홍콩 안정판 / 홍콩 및 해외*
 
 <details>
 <summary>M3U QR 코드 · 누르면 확대</summary>
@@ -123,14 +123,19 @@ https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overse
 
 ![지역별 통과율](docs/dashboard/nodes-ko.svg)
 
-| 지표 | 중국 본토 | 해외 |
-|---|---:|---:|
-| 상태 | 🟡 이전 결과 | 🟢 갱신됨 |
-| 검사 (UTC+8) | 2026-12-21 09:09 | 2026-12-26 14:57 |
-| 통과 / 검사 | 2,587 / 17,740 | 42,075 / 65,362 |
-| 통과율 | 14.58% | 64.37% |
-| 검사 범위 | 17.65% | 100.00% |
-| 디코딩 성공 / 표본 | 36 / 100 | 66 / 100 |
+[홍콩 노드 설정](docs/hongkong-node.md)
+
+| 지표 | 중국 본토 | 홍콩 | 해외 |
+|---|---:|---:|---:|
+| 상태 | 🟡 이전 결과 | 비활성 | 🟢 갱신됨 |
+| 검사 (UTC+8) | 2026-12-21 09:09 | — | 2026-12-26 14:57 |
+| 통과 / 검사 | 2,587 / 17,740 | — | 42,075 / 65,362 |
+| 통과율 | 14.58% | — | 64.37% |
+| 검사 범위 | 17.65% | — | 100.00% |
+| 디코딩 성공 / 표본 | 36 / 100 | — | 66 / 100 |
+| 채널 | 1172 | — | 20683 |
+| 안정 경로 | 0 | — | 26839 |
+| 타 지역도 통과 | — | — | — |
 
 미디어 데이터 검사와 별도로 FFmpeg가 세 프레임을 디코딩하는지 표본 검사합니다. 대시는 데이터 없음, 노란색은 이전 결과를 뜻합니다.
 
@@ -173,6 +178,7 @@ https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overse
 | 노드 | 7d | 30d | 격리 |
 |---|---:|---:|---:|
 | 중국 본토용 | — | — | — |
+| 홍콩 | — | — | — |
 | 중국 본토 외 지역용 | 56.6% (877,339/1,551,417) | 56.6% (877,339/1,551,417) | 90258 |
 
 안정판은 이번 검사 통과, 7일 3회 이상 및 80% 이상, 30일 70% 이상이 필요합니다. 도입일부터 집계합니다.
@@ -345,7 +351,7 @@ https://qingyan1012.github.io/streamtv-sources/smart/epg.xml.gz
 | 수집 시작 | 01:52 | 07:52 | 13:52 | 19:52 |
 | 게시 예정 | 03:37 | 09:37 | 15:37 | 21:37 |
 
-### 두 노드의 검사 흐름
+### 각 노드의 검사 흐름
 
 ```mermaid
 flowchart TD
@@ -355,6 +361,10 @@ flowchart TD
     C --> E["overseas / overseas_hq"]
     B --> F["global"]
     C --> F
+    A --> H["Hong Kong (optional)"]
+    H --> I["hongkong / hongkong_hq / hongkong_stable"]
+    H --> J["hongkong_global"]
+    C --> J
     classDef source fill:#122846,stroke:#72cbff,color:#fff
     classDef cn fill:#0b4947,stroke:#56e1bd,color:#fff
     classDef os fill:#372c67,stroke:#bfabff,color:#fff
@@ -365,7 +375,7 @@ flowchart TD
     class F shared
 ```
 
-공개 저장소와 색인, 재생목록에서 주소를 수집합니다. 두 노드가 미디어 조각을 각각 검사하고 지연 시간과 최근 안정성에 따라 순위를 정합니다. 본토 노드 결과가 없으면 본토용과 공통 목록의 이전 버전을 유지합니다. 링크는 첫 게시 후 표시됩니다.
+공개 저장소와 색인, 재생목록에서 주소를 수집합니다. 각 노드가 미디어 조각을 각각 검사하고 지연 시간과 최근 안정성에 따라 순위를 정합니다. 본토 노드 결과가 없으면 본토용과 공통 목록의 이전 버전을 유지합니다. 링크는 첫 게시 후 표시됩니다.
 
 [upstream.txt](upstream.txt) · [status.json](status.json) · [GitHub Actions](https://github.com/QingYan1012/streamtv-sources/actions/workflows/sync-sources.yml)
 

@@ -2,7 +2,7 @@
 
 [![StreamTV](docs/dashboard/banner.svg)](https://qingyan1012.github.io/streamtv-sources/)
 
-<p align="center"><strong>世界のライブ放送と番組表 · 2 拠点で検査 · 毎日 4 回更新</strong></p>
+<p align="center"><strong>世界のライブ放送と番組表 · 複数拠点で検査 · 毎日 4 回更新</strong></p>
 
 [简体中文](README.md)　·　[English](README.en.md)　·　[日本語](README.ja.md)　·　[한국어](README.ko.md)
 
@@ -40,7 +40,7 @@ M3U のリンクをプレーヤーに登録します。対応機器では TXT �
 | 海外向け HD | 21,531 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas_hq.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas_hq.txt) | [M3U · Gcore](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas_hq.m3u) · [TXT · Gcore](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas_hq.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_hq.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_hq.txt) |
 | 海外・安定版 | 26,839 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas_stable.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas_stable.txt) | [M3U · Gcore](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas_stable.m3u) · [TXT · Gcore](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas_stable.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_stable.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_stable.txt) |
 
-*未配信 · 中国本土・安定版 🟡 / 両地域・安定版 🟡*
+*未配信 · 中国本土・安定版 🟡 / 両地域・安定版 🟡 / 香港 / 香港 HD / 香港・安定版 / 香港と海外*
 
 <details>
 <summary>M3U 読み取り・クリックで拡大</summary>
@@ -123,14 +123,19 @@ https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overse
 
 ![地域別通過率](docs/dashboard/nodes-ja.svg)
 
-| 項目 | 中国本土 | 海外 |
-|---|---:|---:|
-| 状態 | 🟡 前回分 | 🟢 更新済み |
-| 検査 (UTC+8) | 2026-12-21 09:09 | 2026-12-26 14:57 |
-| 通過 / 検査 | 2,587 / 17,740 | 42,075 / 65,362 |
-| 通過率 | 14.58% | 64.37% |
-| 検査率 | 17.65% | 100.00% |
-| デコード成功 / 標本 | 36 / 100 | 66 / 100 |
+[香港ノード設定](docs/hongkong-node.md)
+
+| 項目 | 中国本土 | 香港 | 海外 |
+|---|---:|---:|---:|
+| 状態 | 🟡 前回分 | 無効 | 🟢 更新済み |
+| 検査 (UTC+8) | 2026-12-21 09:09 | — | 2026-12-26 14:57 |
+| 通過 / 検査 | 2,587 / 17,740 | — | 42,075 / 65,362 |
+| 通過率 | 14.58% | — | 64.37% |
+| 検査率 | 17.65% | — | 100.00% |
+| デコード成功 / 標本 | 36 / 100 | — | 66 / 100 |
+| チャンネル | 1172 | — | 20683 |
+| 安定配信 | 0 | — | 26839 |
+| 他地域でも合格 | — | — | — |
 
 配信データの検査とは別に、FFmpeg で 3 フレームを復号できるか抜き取り検査します。横線はデータなし、黄色は前回分です。
 
@@ -173,6 +178,7 @@ https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overse
 | ノード | 7d | 30d | 隔離 |
 |---|---:|---:|---:|
 | 中国本土向け | — | — | — |
+| 香港 | — | — | — |
 | 中国本土以外向け | 56.6% (877,339/1,551,417) | 56.6% (877,339/1,551,417) | 90258 |
 
 安定版は今回合格、7 日で 3 回以上かつ 80% 以上、30 日で 70% 以上。導入時から集計。
@@ -345,7 +351,7 @@ https://qingyan1012.github.io/streamtv-sources/smart/epg.xml.gz
 | 収集開始 | 01:52 | 07:52 | 13:52 | 19:52 |
 | 公開予定 | 03:37 | 09:37 | 15:37 | 21:37 |
 
-### 2 拠点の検査フロー
+### 複数拠点の検査フロー
 
 ```mermaid
 flowchart TD
@@ -355,6 +361,10 @@ flowchart TD
     C --> E["overseas / overseas_hq"]
     B --> F["global"]
     C --> F
+    A --> H["Hong Kong (optional)"]
+    H --> I["hongkong / hongkong_hq / hongkong_stable"]
+    H --> J["hongkong_global"]
+    C --> J
     classDef source fill:#122846,stroke:#72cbff,color:#fff
     classDef cn fill:#0b4947,stroke:#56e1bd,color:#fff
     classDef os fill:#372c67,stroke:#bfabff,color:#fff

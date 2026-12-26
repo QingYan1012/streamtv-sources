@@ -2,7 +2,7 @@
 
 [![StreamTV](docs/dashboard/banner.svg)](https://qingyan1012.github.io/streamtv-sources/)
 
-<p align="center"><strong>Live TV and programme guides · Two regions · Four releases a day</strong></p>
+<p align="center"><strong>Live TV and programme guides · Regional checks · Four releases a day</strong></p>
 
 [简体中文](README.md)　·　[English](README.en.md)　·　[日本語](README.ja.md)　·　[한국어](README.ko.md)
 
@@ -40,7 +40,7 @@ Use a fixed URL for automatic playlist updates. Shortcuts and QR codes follow pe
 | Overseas · HD | 21,531 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas_hq.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas_hq.txt) | [M3U · Gcore](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas_hq.m3u) · [TXT · Gcore](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas_hq.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_hq.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_hq.txt) |
 | Overseas stable | 26,839 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas_stable.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas_stable.txt) | [M3U · Gcore](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas_stable.m3u) · [TXT · Gcore](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overseas_stable.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_stable.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_stable.txt) |
 
-*Not yet available · Mainland stable 🟡 / Both regions stable 🟡*
+*Not yet available · Mainland stable 🟡 / Both regions stable 🟡 / Hong Kong / Hong Kong HD / Hong Kong stable / Hong Kong + overseas*
 
 <details>
 <summary>Scan an M3U code · Click to enlarge</summary>
@@ -123,14 +123,19 @@ https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/overse
 
 ![Regional pass rates](docs/dashboard/nodes-en.svg)
 
-| Metric | Mainland China | Overseas |
-|---|---:|---:|
-| Status | 🟡 Previous data | 🟢 Updated |
-| Checked (UTC+8) | 2026-12-21 09:09 | 2026-12-26 14:57 |
-| Passed / tested | 2,587 / 17,740 | 42,075 / 65,362 |
-| Pass rate | 14.58% | 64.37% |
-| Coverage | 17.65% | 100.00% |
-| Decoded / sampled | 36 / 100 | 66 / 100 |
+[Hong Kong node setup](docs/hongkong-node.md)
+
+| Metric | Mainland China | Hong Kong | Overseas |
+|---|---:|---:|---:|
+| Status | 🟡 Previous data | Disabled | 🟢 Updated |
+| Checked (UTC+8) | 2026-12-21 09:09 | — | 2026-12-26 14:57 |
+| Passed / tested | 2,587 / 17,740 | — | 42,075 / 65,362 |
+| Pass rate | 14.58% | — | 64.37% |
+| Coverage | 17.65% | — | 100.00% |
+| Decoded / sampled | 36 / 100 | — | 66 / 100 |
+| Channels | 1172 | — | 20683 |
+| Stable streams | 0 | — | 26839 |
+| Also passed elsewhere | — | — | — |
 
 Probes check media data. A decode sample passes when FFmpeg produces three frames. A dash means no data. Yellow marks retained results.
 
@@ -173,6 +178,7 @@ Recorded releases in 30 days · Domestic delivery **8.3% (2/24)** · On time (<6
 | Node | 7d | 30d | Quarantine |
 |---|---:|---:|---:|
 | Mainland China | — | — | — |
+| Hong Kong | — | — | — |
 | Outside mainland China | 56.6% (877,339/1,551,417) | 56.6% (877,339/1,551,417) | 90258 |
 
 Stable feeds require a current pass, ≥3 tests in 7 days with ≥80% passes, and ≥70% in 30 days. Tracking starts at rollout.
@@ -345,7 +351,7 @@ Four runs per day in Beijing time (UTC+8). The preparation window opens 105 minu
 | Collection starts | 01:52 | 07:52 | 13:52 | 19:52 |
 | Target publication | 03:37 | 09:37 | 15:37 | 21:37 |
 
-### How the two nodes work
+### How regional nodes work
 
 ```mermaid
 flowchart TD
@@ -355,6 +361,10 @@ flowchart TD
     C --> E["overseas / overseas_hq"]
     B --> F["global"]
     C --> F
+    A --> H["Hong Kong (optional)"]
+    H --> I["hongkong / hongkong_hq / hongkong_stable"]
+    H --> J["hongkong_global"]
+    C --> J
     classDef source fill:#122846,stroke:#72cbff,color:#fff
     classDef cn fill:#0b4947,stroke:#56e1bd,color:#fff
     classDef os fill:#372c67,stroke:#bfabff,color:#fff
@@ -365,7 +375,7 @@ flowchart TD
     class F shared
 ```
 
-We collect URLs from public repositories, indexes and upstream lists. Both nodes check media segments independently and rank routes by latency and recent reliability. If the mainland node misses a run, previously published mainland and shared feeds stay available. Links appear after the first successful release.
+We collect URLs from public repositories, indexes and upstream lists. Active nodes check media segments independently and rank routes by latency and recent reliability. If the mainland node misses a run, previously published mainland and shared feeds stay available. Links appear after the first successful release.
 
 [upstream.txt](upstream.txt) · [status.json](status.json) · [GitHub Actions](https://github.com/QingYan1012/streamtv-sources/actions/workflows/sync-sources.yml)
 

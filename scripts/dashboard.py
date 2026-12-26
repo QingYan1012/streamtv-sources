@@ -79,32 +79,33 @@ def checks(status, lang):
     body = [rect(0, 0, 1120, 214)]
     for j, (key, label, color) in enumerate([
         ("domestic", "国内节点|Mainland China|中国本土|중국 본토", MINT),
+        ("hongkong", "香港节点|Hong Kong|香港|홍콩", SKY),
         ("overseas", "海外节点|Overseas|海外|해외", LILAC)]):
         data = status.get("regions", {}).get(key, {})
-        x = 31 + j*560
+        x = 31 + j*373
         n = data.get("checked", 0)
-        state = data.get("state")
+        state = data.get("state", "disabled" if key=="hongkong" else None)
         if state == "stale":
             color = GOLD
         fraction = data.get("passed", 0) / n if n else None
-        body.extend([text(x, 44, label.split("|")[lang], 25, WHITE, 700),
-                     rect(x, 73, 495, 12, 6, "#243d59")])
+        body.extend([text(x, 44, label.split("|")[lang], 21, WHITE, 700),
+                     rect(x, 73, 310, 12, 6, "#243d59")])
         if fraction is not None:
-            body.extend([text(x+495, 46, f"{fraction:.2%}", 32, color, 700, "end"),
-                         rect(x, 73, round(495*min(1, max(0, fraction)), 1), 12, 6, color)])
-        note = {"ready": "本轮更新|Current|更新済み|갱신됨",
+            body.extend([text(x+310, 46, f"{fraction:.2%}", 26, color, 700, "end"),
+                         rect(x, 73, round(310*min(1, max(0, fraction)), 1), 12, 6, color)])
+        note = {"disabled":"未启用|Disabled|無効|비활성", "ready": "本轮更新|Current|更新済み|갱신됨",
                 "stale": "上轮数据|Previous|前回分|이전 결과"}.get(state, "等待首次发布|Awaiting first release|初回公開待ち|첫 게시 대기")
-        body.append(text(x, 126, note.split("|")[lang], 20, GRAY))
+        body.append(text(x, 126, note.split("|")[lang], 16, GRAY))
         if data.get("checked_at"):
-            body.append(text(x+495, 126, dt(data["checked_at"]).strftime("%m/%d  %H:%M  UTC+8"), 18, GRAY, 500, "end"))
+            body.append(text(x+310, 126, dt(data["checked_at"]).strftime("%m/%d  %H:%M  UTC+8"), 14, GRAY, 500, "end"))
         total = data.get("candidates")
         coverage = f"{n/total:.1%}" if n and total else "—"
         age = None
         if data.get("checked_at") and status.get("updated_at"):
             age = max(0, int((dt(status["updated_at"])-dt(data["checked_at"])).total_seconds()/60))
         age_label = f"{age} min" if age is not None else "—"
-        body.extend([text(x, 176, ["检测覆盖", "Coverage", "検査率", "검사 범위"][lang]+"  "+coverage, 19, SKY),
-                     text(x+495, 176, ["发布时距检测", "Age at release", "公開時の経過", "게시 시 경과"][lang]+"  "+age_label, 19, GRAY, 500, "end")])
+        body.extend([text(x, 176, ["检测覆盖", "Coverage", "検査率", "검사 범위"][lang]+"  "+coverage, 14, SKY),
+                     text(x+310, 176, ["发布时距检测", "Age at release", "公開時の経過", "게시 시 경과"][lang]+"  "+age_label, 14, GRAY, 500, "end")])
     return svg(214, body)
 
 

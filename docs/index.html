@@ -119,6 +119,7 @@
     </div>
 
     <div class="sub-box">
+      <div id="routeLag" role="status"></div>
       <div id="routeStatus" style="color:var(--muted);font-size:13px;margin-bottom:6px" aria-live="polite">正在核对订阅版本…</div>
       <div>当前订阅地址：<span class="sub-url" id="curSubUrl">-</span></div>
       <div style="display:flex;gap:6px;flex-wrap:wrap;">
@@ -233,7 +234,7 @@ const overrides = new Map();
 function providers(path) {
   const selected = document.getElementById("mirrorSelect").value;
   const preferred = routes[path]?.order?.filter(m=>["gcore","raw","fastly","cdn","pinned","smart"].includes(m) && (m!=="pinned" || publicationSHA)) || ["raw","smart"];
-  return [...new Set([selected==="auto" ? overrides.get(path) : selected,...preferred,"smart"].filter(Boolean))];
+  return [...new Set([selected==="auto" ? overrides.get(path) : selected,...preferred,routes[path] && !routes[path].smart ? null : "smart"].filter(Boolean))];
 }
 function address(path,rank=0) {
   const m = providers(path)[rank] || "smart";
@@ -463,22 +464,29 @@ function renderMatrixCards() {
   const cats = (statusObj && statusObj.categories) || {};
   const provMeta = cats.provinces || {};
   const states = statusObj.regions || {};
-  const titles = {domestic:"国内节点", overseas:"海外节点", global:"双区交集"};
+  const titles = {domestic:"内地节点", hongkong:"香港节点", hongkong_global:"香港与海外交集", overseas:"海外节点", global:"内地与海外交集"};
   document.getElementById("regionSummary").textContent = Object.entries(titles).map(([key, label]) => {
     const info = states[key];
+    if (key==="hongkong" && (!info || info.state==="disabled")) return label+" · 未启用";
     if (!info || !info.checked_at) return label + " · 暂无检测结果";
     const date = new Date(info.checked_at).toLocaleString("zh-CN", {hour12:false, timeZone:"Asia/Shanghai"});
     const rate = info.checked ? " · 通过 " + info.passed + "/" + info.checked + "（" + info.pass_pct + "%）" : "";
     const frames = info.sample?.attempts ? " · 解码抽测 " + info.sample.decoded + "/" + info.sample.attempts : "";
-    return label + (info.state === "ready" ? " · 本轮已更新" : " · 沿用上轮结果") + rate + frames + " · 北京时间 " + date;
+    return label + (info.state === "ready" ? " · 本轮已更新" : " · 沿用上轮结果") + rate + frames +
+      (info.cross_passed == null ? "" : " · 跨区通过 "+info.cross_passed) +
+      (info.checked ? " · 优选频道 "+(cats[key]?.channels??"—")+" · 稳定线路 "+(cats[key+"_stable"]?.streams??"—") : "") + " · 北京时间 " + date;
   }).join("\n");
   const regional = [
+    ["playlists/hongkong","香港优选","香港出口独立检测"],
+    ["playlists/hongkong_hq","香港高清","香港通过的高清或高码率线路"],
+    ["playlists/hongkong_stable","香港稳定版","按香港独立历史筛选"],
+    ["playlists/hongkong_global","香港与海外通用","香港与海外同轮均通过"],
     ["playlists/domestic_stable","国内稳定版","按国内检测历史筛选"],
     ["playlists/overseas_stable","海外稳定版","按海外检测历史筛选"],
     ["playlists/global_stable","双区稳定版","两地均达到稳定标准"],
     ["playlists/domestic","国内优选","国内节点实测，包含各语种频道"],
     ["playlists/overseas","海外优选","海外节点实测，包含各语种频道"],
-    ["playlists/global","双区通用","同一轮两个节点均通过的地址"],
+    ["playlists/global","双区通用","内地和海外同轮均通过的地址"],
     ["playlists/domestic_hq","国内高清","国内节点通过的高清或高码率线路"],
     ["playlists/overseas_hq","海外高清","海外节点通过的高清或高码率线路"]
   ].filter(([stem]) => cats[stem.slice(10)]?.streams > 0);
@@ -512,6 +520,24 @@ function renderMatrixCards() {
   }).join("");
 }
 
+function latestManifest(page, report) {
+  if (report?.schema!==2 || !/^[a-f0-9]{40}$/.test(report.revision) ||
+      !report.hashes || !report.measurements || !report.hashes["status.json"] ||
+      !(Date.parse(report.checked_at) > (Date.parse(page?.checked_at)||0)) ||
+      !(Date.parse(report.release) >= (Date.parse(page?.release)||0))) return page;
+  const files = {};
+  for (const [path, sha256] of Object.entries(report.hashes)) {
+    if (!/^[a-f0-9]{64}$/.test(sha256)) return page;
+    const old = page?.files?.[path];
+    const order = ["gcore","raw","fastly","cdn","pinned"].filter(k=>report.measurements[path]?.[k]?.state==="ok");
+    const smart = old?.sha256===sha256 ? old.smart : null;
+    if (smart) order.push("smart");
+    if (!order.length) order.push("raw");
+    files[path] = {sha256,smart,order};
+  }
+  return {...report,files};
+}
+
 async function initPortal() {
   const host = location.hostname;
   const onGithubPages = host === "qingyan1012.github.io" || host.endsWith(".github.io");
@@ -523,7 +549,18 @@ async function initPortal() {
   try {
     if (onGithubPages) {
       try {
-        const manifest = await (await fetch("./routes.json",{cache:"no-store",signal:AbortSignal.timeout(6000)})).json();
+        const read = async url => {
+          const response = await fetch(url,{cache:"no-store",signal:AbortSignal.timeout(4500)});
+          if (!response.ok) throw Error("Unavailable");
+          return response.json();
+        };
+        const [page,report] = await Promise.all([
+          read("./routes.json").catch(()=>null),
+          read(baseUrl("raw")+"docs/dashboard/delivery.json?t="+Date.now()).catch(()=>null)
+        ]);
+        const manifest = latestManifest(page,report);
+        if (manifest && manifest!==page && (!page || Date.parse(manifest.checked_at)-(Date.parse(page.checked_at)||0)>300000))
+          document.getElementById("routeLag").textContent="Pages 清单缺失或落后超过 5 分钟，已采用 GitHub Raw 最新报告。固定入口仍以 Pages 部署为准。";
         publicationSHA = /^[0-9a-f]{40}$/.test(manifest.revision||"") ? manifest.revision : "";
         routes = manifest.files || {};
         const localTime = v => v ? new Date(v).toLocaleString("zh-CN",{timeZone:"Asia/Shanghai",hour12:false}) : "—";
@@ -540,7 +577,7 @@ async function initPortal() {
     }
     statusObj = JSON.parse((await fetchWithFallback("status.json")).text);
     const list = document.getElementById("listSelect");
-    for (const [key,label] of Object.entries({domestic:"国内优选",overseas:"海外优选",global:"双区通用",domestic_hq:"国内高清",overseas_hq:"海外高清",domestic_stable:"国内稳定版",overseas_stable:"海外稳定版",global_stable:"双区稳定版"})) {
+    for (const [key,label] of Object.entries({domestic:"国内优选",hongkong:"香港优选",hongkong_hq:"香港高清",hongkong_stable:"香港稳定版",hongkong_global:"香港与海外通用",overseas:"海外优选",global:"双区通用",domestic_hq:"国内高清",overseas_hq:"海外高清",domestic_stable:"国内稳定版",overseas_stable:"海外稳定版",global_stable:"双区稳定版"})) {
       if(statusObj.categories?.[key]?.streams) list.add(new Option(label,"playlists/"+key));
     }
     const dt = statusObj.updated_at ? new Date(statusObj.updated_at).toLocaleString("zh-CN", { hour12: false }) : "-";

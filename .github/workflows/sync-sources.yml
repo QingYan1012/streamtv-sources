@@ -109,6 +109,7 @@ jobs:
         if: steps.gate.outputs.slot != ''
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          HK_NODE_ENABLED: ${{ vars.HK_NODE_ENABLED || 'false' }}
           REGION_REPO: ${{ vars.REGION_REPO }}
           REGION_TOKEN: ${{ secrets.REGION_TOKEN }}
           STREAMTV_SLOT: ${{ steps.gate.outputs.slot }}
@@ -198,6 +199,8 @@ jobs:
           fi
 
   recheck:
+    outputs:
+      changed: ${{ steps.refresh.outputs.changed }}
     needs: prepare
     if: needs.prepare.outputs.slot == '' && github.ref_name == 'main' && github.event_name != 'push'
     permissions:
@@ -213,6 +216,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Recheck outstanding mirrors between releases
+        id: refresh
         run: |
           BASE=$(git rev-parse HEAD)
           python scripts/delivery.py --recheck
@@ -227,3 +231,15 @@ jobs:
             git commit -m "chore(delivery): refresh verified mirror routes"
             git push origin HEAD:main
           fi
+          echo 'changed=true' >> "$GITHUB_OUTPUT"
+
+  deploy:
+    needs: [prepare, publish, recheck]
+    if: >-
+      always() && !cancelled() && github.ref == 'refs/heads/main' &&
+      (needs.publish.result == 'success' || needs.recheck.outputs.changed == 'true')
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/pages.yml

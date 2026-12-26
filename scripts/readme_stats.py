@@ -13,6 +13,10 @@ CDN = "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main"
 FAST = "https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@main"
 RAW = "https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main"
 LABELS = {
+    "hongkong": "香港优选|Hong Kong|香港|홍콩",
+    "hongkong_hq": "香港高清|Hong Kong HD|香港 HD|홍콩 HD",
+    "hongkong_stable": "香港稳定版|Hong Kong stable|香港・安定版|홍콩 안정판",
+    "hongkong_global": "香港与海外通用|Hong Kong + overseas|香港と海外|홍콩 및 해외",
     "domestic_stable": "国内稳定版|Mainland stable|中国本土・安定版|중국 안정판",
     "overseas_stable": "海外稳定版|Overseas stable|海外・安定版|해외 안정판",
     "global_stable": "双区稳定版|Both regions stable|両地域・安定版|양 지역 안정판",
@@ -168,7 +172,7 @@ def render(root: Path, status: dict, index: int) -> str:
 
     overview = t("线路、频道、高码率线路与活跃上游|Streams, channels, high bitrate and active sources|配信数・チャンネル・高ビットレート・取得元|스트림·채널·고비트레이트·활성 소스")
     label = t("完整地址与备用镜像|Copyable URLs and mirrors|URL とミラー|주소 복사 및 미러")
-    featured = ("domestic", "overseas", "global", "cn_lite", "live", "domestic_hq", "overseas_hq", "domestic_stable", "overseas_stable", "global_stable")
+    featured = ("domestic", "overseas", "global", "cn_lite", "live", "domestic_hq", "overseas_hq", "domestic_stable", "overseas_stable", "global_stable", "hongkong", "hongkong_hq", "hongkong_stable", "hongkong_global")
     copies = []
     available = []
     for key in featured:
@@ -199,20 +203,20 @@ def render(root: Path, status: dict, index: int) -> str:
     lines = [compact,
              f"**{summary}**　{stamp(status.get('updated_at'))} (UTC+8)　·　**{count('unique_channels')}** {channels}　·　**{count('published_streams')}** {streams}",
              '<a name="subscribe"></a>', section(1), "**" + title + " · M3U**　" + "　/　".join(shortcuts), intro,
-             t("手机按当前网络选国内或海外。出行时可先试双区通用，它只收录同轮两端都通过的地址。带宽充足时再选对应的高清包。|On mobile, choose your current region. For travel, use the shared feed verified on both networks in one run. HD requires more bandwidth.|スマホでは接続地域に合わせて選びます。旅行中は両地域で同時期に確認したリスト、回線に余裕があれば HD を選びます。|휴대폰에서는 현재 네트워크에 맞는 지역을 선택하세요. 여행 중에는 양쪽 검사를 통과한 공통 목록을, 대역폭이 넉넉할 때는 HD를 권장합니다."),
+             t("按使用地选内地、香港或海外。双区通用取内地与海外交集，香港与海外通用单独统计。带宽充足时再选对应的高清包。|On mobile, choose your current region. For travel, use the shared feed verified on both networks in one run. HD requires more bandwidth.|スマホでは接続地域に合わせて選びます。旅行中は両地域で同時期に確認したリスト、回線に余裕があれば HD を選びます。|휴대폰에서는 현재 네트워크에 맞는 지역을 선택하세요. 여행 중에는 양쪽 검사를 통과한 공통 목록을, 대역폭이 넉넉할 때는 HD를 권장합니다."),
              t("长期订阅请复制固定入口。它随正式发布更新，可直接导入播放器。快捷链接和二维码跟随逐文件校验结果。|Use a fixed URL for automatic playlist updates. Shortcuts and QR codes follow per-file checks.|長期利用には公開ごとに更新される固定 URL を登録してください。リンクと QR はファイル別の検査結果に従います。|자동 갱신은 고정 주소를 사용하세요. 바로가기와 QR은 파일별 검사 결과를 따릅니다."),
              "**EPG** · " + " · ".join(epg_links),
              table(featured), *(qr_gallery(root, available, t, provider) if base == CDN else []),
              f"<details>\n<summary>{label}</summary>", *copies, "</details>", top,
              '<a name="health"></a>', section(2),
-             image("nodes", t("两地探测通过率|Regional pass rates|地域別通過率|지역별 통과율"))]
+             image("nodes", t("各区域探测通过率|Regional pass rates|地域別通過率|지역별 통과율"))]
     metrics_names = ["状态|Status|状態|상태", "检测时间 (UTC+8)|Checked (UTC+8)|検査 (UTC+8)|검사 (UTC+8)",
                      "通过 / 实测|Passed / tested|通過 / 検査|통과 / 검사",
                      "探测通过率|Pass rate|通過率|통과율", "检测覆盖|Coverage|検査率|검사 범위",
                      "解码抽测|Decoded / sampled|デコード成功 / 標本|디코딩 성공 / 표본"]
-    nodes = ["| " + " | ".join(t(x) for x in ("指标|Metric|項目|지표", "国内|Mainland China|中国本土|중국 본토", "海外|Overseas|海外|해외")) + " |", "|---|---:|---:|"]
+    nodes = ["| " + " | ".join(t(x) for x in ("指标|Metric|項目|지표", "国内|Mainland China|中国本土|중국 본토", "香港|Hong Kong|香港|홍콩", "海外|Overseas|海外|해외")) + " |", "|---|---:|---:|---:|"]
     columns = []
-    for key in ("domestic", "overseas"):
+    for key in ("domestic", "hongkong", "overseas"):
         data = regions.get(key, {})
         state = t({"ready":"🟢 本轮已更新|🟢 Updated|🟢 更新済み|🟢 갱신됨",
                    "stale":"🟡 沿用上轮|🟡 Previous data|🟡 前回分|🟡 이전 결과"}.get(data.get("state"),
@@ -223,9 +227,16 @@ def render(root: Path, status: dict, index: int) -> str:
         totals = f"{passed:,} / {checked:,}" if checked else "—"
         rate = f"{passed / checked:.2%}" if checked else "—"
         coverage = f"{checked / data['candidates']:.2%}" if data.get("candidates") else "—"
-        columns.append([state, stamp(data.get("checked_at")), totals, rate, coverage, result])
-    for name, a, b in zip(metrics_names, *columns):
-        nodes.append(f"| {t(name)} | {a} | {b} |")
+        if key=="hongkong" and (not data or data.get("state")=="disabled"):
+            state = t("未启用|Disabled|無効|비활성")
+        columns.append([state, stamp(data.get("checked_at")), totals, rate, coverage, result,
+                        cats.get(key,{}).get("channels","—"), cats.get(key+"_stable",{}).get("streams","—"),
+                        data.get("cross_passed") if data.get("cross_passed") is not None else "—"])
+    metrics_names.extend(["优选频道|Channels|チャンネル|채널","稳定线路|Stable streams|安定配信|안정 경로",
+                          "另一区也通过|Also passed elsewhere|他地域でも合格|타 지역도 통과"])
+    for name, a, hk, b in zip(metrics_names, *columns):
+        nodes.append(f"| {t(name)} | {a} | {hk} | {b} |")
+    lines.append("["+t("香港节点部署与验收|Hong Kong node setup|香港ノード設定|홍콩 노드 설정")+"](docs/hongkong-node.md)")
     lines.extend(["\n".join(nodes), t("节点会检查线路能否返回媒体数据，再用 FFmpeg 抽测部分线路能否解出三帧。横线表示暂无数据，黄色表示沿用上轮结果。|Probes check media data. A decode sample passes when FFmpeg produces three frames. A dash means no data. Yellow marks retained results.|配信データの検査とは別に、FFmpeg で 3 フレームを復号できるか抜き取り検査します。横線はデータなし、黄色は前回分です。|미디어 데이터 검사와 별도로 FFmpeg가 세 프레임을 디코딩하는지 표본 검사합니다. 대시는 데이터 없음, 노란색은 이전 결과를 뜻합니다.")])
     lines.extend([image("health", t("稳定频道、多主机备选与全量检测覆盖率|Channel reliability and coverage|安定性と検査率|채널 안정성과 검사 범위")),
                   t("前两项按主表频道计算，分别统计有稳定线路和有不同主机备选的频道。全量覆盖率按实测地址占全部去重地址的比例计算。节点覆盖率只比较分给该节点的候选地址。|The first two gauges count channels with a stable route or alternate hosts. Overall coverage uses all unique URLs. Each node uses its assigned candidates.|最初の 2 項目は安定した配信先または複数ホストを持つ局の割合です。全体は重複除外後の URL、拠点別は各候補数が分母です。|앞의 두 항목은 안정적인 경로 또는 여러 호스트가 있는 채널 비율입니다. 전체는 고유 URL 수, 각 노드는 배정된 후보 수가 기준입니다.")])
@@ -311,7 +322,7 @@ def quality(status, t, root=None):
                           t("准时发布（延迟 <60 秒）|On time (<60 s late)|定刻公開（遅延 60 秒未満）|정시 배포 (지연 60초 미만)")+" **"+
                           rate(dict(checked=len(delays),passed=sum(x<60 for x in delays)))+"**")
     table = ["| "+t("节点|Node|ノード|노드")+" | 7d | 30d | "+t("隔离线路|Quarantine|隔離|격리")+" |","|---|---:|---:|---:|"]
-    for key in ("domestic","overseas"):
+    for key in ("domestic","hongkong","overseas"):
         node = regions.get(key,{})
         data = node.get("rolling",{}) if node.get("state") == "ready" else {}
         table.append(f"| {t(LABELS[key])} | {rate(data.get('7',{}))} | {rate(data.get('30',{}))} | {data.get('quarantined','—')} |")

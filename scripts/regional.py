@@ -1,6 +1,7 @@
-"""Two-region IPTV quality checks. The relay contains data only, never code."""
+"""Multi-region IPTV quality checks. The relay contains data only, never code."""
 import argparse
 import collections
+from concurrent.futures import ThreadPoolExecutor
 import urllib.parse
 import asyncio
 import datetime as dt
@@ -20,6 +21,8 @@ import v4_engine as engine
 
 REQUEST = "candidates.json.gz"
 RESPONSE = "domestic.json.gz"
+HK_PACKS = ("hongkong", "hongkong_hq", "hongkong_stable", "hongkong_global")
+RESPONSES = {"domestic": RESPONSE, "hongkong": "hongkong.json.gz"}
 LIMIT = 120_000
 PACKS = ("domestic", "domestic_hq", "overseas", "overseas_hq", "global")
 
@@ -184,7 +187,7 @@ def snapshot(entries, probe_fn, timeout, workers, deadline, adult):
     root = Path(dest)
     rows = [[e.name, e.url, e.group, e.tvg_id, e.tvg_logo] for e in entries if not adult(e)]
     save(root / "local.gz", rows)
-    save(root / REQUEST, {"id": os.environ["STREAMTV_JOB"], "time": int(time.time()),
+    save(root / REQUEST, {"hongkong_enabled": os.getenv("HK_NODE_ENABLED") == "true", "id": os.environ["STREAMTV_JOB"], "time": int(time.time()),
                           "slot": int(os.getenv("STREAMTV_SLOT") or 0), "items": [r[:3] for r in rows]})
     passed, stats = engine.run_probes(entries, probe_fn, timeout, workers, deadline)
     counts = collections.Counter(src for e in entries for src in (e.source_urls or [e.source_url]) if src)
@@ -277,24 +280,26 @@ async def decode_sample(rows, hits, until=None):
         await pool.close()
 
 
-def node_once(repo, workers, last, folder):
+def node_once(repo, workers, last, folder, region="domestic"):
     import sync
     path = folder / REQUEST
     asset = relay(repo, path, previous=last)
     if asset == last:
         return last
     request = load(path)
+    if region == "hongkong" and request.get("hongkong_enabled") is not True:
+        return asset
     job = request["id"]
     if not re.fullmatch(r"[0-9]+-[0-9]+", job) or not 0 <= time.time()-request["time"] <= 1800:
         return asset
     stamp = hashlib.sha256(path.read_bytes()).hexdigest()
     # A failed upload leaves the completed batch in this process's temporary folder.
-    response = folder / RESPONSE
+    response = folder / RESPONSES[region]
     if response.exists():
         saved = load(response)
         if saved.get("id") == job and saved.get("digest") == stamp:
             relay(repo, response, True)
-            print("Domestic node", job, "recovered upload", len(saved["hits"]), flush=True)
+            print(region, job, "recovered upload", len(saved["hits"]), flush=True)
             return asset
     items = candidates(request)
     seconds = min(1440, request["time"] + 1660 - time.time())
@@ -302,16 +307,16 @@ def node_once(repo, workers, last, folder):
         seconds = min(seconds, request["slot"] - time.time() - 240)
     if seconds < 30:
         return asset
-    print("Domestic node probing", job, len(items), flush=True)
+    print(region, "probing", job, len(items), flush=True)
     ok, stats = engine.run_probes(items, sync.probe_streams_async, 4, min(workers,32), time.monotonic()+seconds)
     result = measure(request["items"], items, ok, sync.is_adult_entry)
     selected = {e.url for e in shortlist(ok)}
     sample_hits = [h for h in result["hits"] if request["items"][h[0]][1] in selected]
-    result.update(id=job, digest=stamp, failures=stats.get("probe_failures", {}),
+    result.update(region=region, id=job, digest=stamp, failures=stats.get("probe_failures", {}),
                   sample=asyncio.run(decode_sample(request["items"], sample_hits)))
-    save(folder / RESPONSE, result)
-    relay(repo, folder / RESPONSE, True)
-    print("Domestic node", job, len(ok), "/", len(items), flush=True)
+    save(folder / RESPONSES[region], result)
+    relay(repo, folder / RESPONSES[region], True)
+    print(region, job, len(ok), "/", len(items), flush=True)
     return asset
 
 
@@ -326,12 +331,12 @@ def node(args):
         if ctypes.get_last_error() == 183:
             print("Domestic node already running", flush=True)
             return
-    print("Domestic node started", min(32,args.workers), flush=True)
+    print(args.region, "node started", min(32,args.workers), flush=True)
     last = None
     with tempfile.TemporaryDirectory() as tmp:
         while True:
             try:
-                last = node_once(os.getenv("REGION_REPO", ""), args.workers, last, Path(tmp))
+                last = node_once(os.getenv("REGION_REPO", ""), args.workers, last, Path(tmp), args.region)
             except Exception as exc:
                 print("Relay or probe error", type(exc).__name__, flush=True)
                 if args.once:
@@ -373,7 +378,15 @@ def region_history(root, name, rows, data, hits):
     return result
 
 
-def package(root, status, rows, hits, history, region):
+def route_priority(base, votes):
+    """Keep audio and latency tiers first, then prefer multi-region passes."""
+    def priority(entry):
+        rank = base(entry)
+        return (*rank[:2], -votes.get(entry.url, 0), *rank[2:])
+    return priority
+
+
+def package(root, status, rows, hits, history, region, votes=None):
     import sync
     entries = []
     for i, (ms, kb, height, fps) in hits.items():
@@ -385,9 +398,10 @@ def package(root, status, rows, hits, history, region):
     prev = sync._STABILITY_MAP
     try:
         sync._STABILITY_MAP = history
-        for key in ([region] if region == "global" or region.endswith("_stable") else [region, region+"_hq"]):
+        for key in ([region] if region in ("global","hongkong_global") or region.endswith("_stable") else [region, region+"_hq"]):
             subset = [e for e in entries if sync.is_high_bitrate_entry(e)] if key.endswith("_hq") else entries
-            selected, count = sync._package_subset(subset, max_per_channel=5, group_order=sync.GROUP_ORDER)
+            selected, count = sync._package_subset(subset, max_per_channel=5, group_order=sync.GROUP_ORDER,
+                                                    votes=votes)
             url = status["subscription_url"].rsplit("/", 1)[0] + "/playlists/" + key + ".m3u"
             epg = status.get("epg", {}).get("subscription_url") or sync.DEFAULT_EPG_URL
             for suffix, text in ((".m3u", sync.render_m3u(selected, url, epg)), (".txt", sync.render_txt(selected))):
@@ -397,28 +411,27 @@ def package(root, status, rows, hits, history, region):
         sync._STABILITY_MAP = prev
 
 
-def combine(root, previous, rows, foreign, domestic=None, *, stages=None):
+def combine(root, previous, rows, foreign, domestic=None, *, stages=None, hongkong=None):
     path = root / "status.json"
     status = json.loads(path.read_text(encoding="utf8"))
     states = status["regions"] = {}
-    for key in PACKS + STABLE:
+    for key in PACKS + STABLE + HK_PACKS:
         if key in previous.get("categories", {}):
             status["categories"][key] = previous["categories"][key]
     valid = {}
     good = {}
-    for name, data in (("overseas", foreign), ("domestic", domestic)):
+    for name, data in (("overseas", foreign), ("domestic", domestic), ("hongkong", hongkong)):
         old = previous.get("regions", {}).get(name, {})
         states[name] = {**old, "state": "stale" if old.get("checked_at") else "unavailable"}
         if not data:
+            if name == "hongkong" and not old.get("checked_at") and os.getenv("HK_NODE_ENABLED") != "true":
+                states[name]["state"] = "disabled"
             continue
         hits = validate(data, rows)
         if not hits or len(hits) < old.get("passed", 0)*0.5:
             continue
         good[name], history_stats = track(root, name, rows, data, hits)
         history = region_history(root, name, rows, data, hits)
-        package(root, status, rows, hits, history, name)
-        stable = {i:x for i,x in hits.items() if route_id(rows[i][1]) in good[name]}
-        package(root, status, rows, stable, history, name+"_stable")
         valid[name] = (hits, history)
         states[name] = {"state": "ready", "checked_at": timestamp(data["time"]),
                         "candidates": len(rows), "checked": len(data["checked"]), "passed": len(hits),
@@ -428,7 +441,20 @@ def combine(root, previous, rows, foreign, domestic=None, *, stages=None):
                                      if k in ("dns","timeout","network","media","http","empty","host_skip","other")
                                      and type(v) is int and 0 <= v <= LIMIT},
                         "sample": data.get("sample", {})}
-    if len(valid) == 2:
+    votes = collections.Counter(rows[i][1] for hits, _ in valid.values() for i in hits)
+    for name, (hits, history) in valid.items():
+        package(root, status, rows, hits, history, name, votes)
+        stable = {i:x for i,x in hits.items() if route_id(rows[i][1]) in good[name]}
+        package(root, status, rows, stable, history, name+"_stable", votes)
+        states[name]["cross_passed"] = sum(votes[rows[i][1]] > 1 for i in hits) if len(valid)>1 else None
+    if "hongkong" in valid and "overseas" in valid:
+        hk, history = valid["hongkong"]
+        shared = {i:x for i,x in hk.items() if i in valid["overseas"][0]}
+        package(root, status, rows, shared, history, "hongkong_global", votes)
+        states["hongkong_global"] = {"state":"ready","checked_at":timestamp(min(hongkong["time"], foreign["time"]))}
+    elif "hongkong_global" in previous.get("regions",{}):
+        states["hongkong_global"] = {**previous["regions"]["hongkong_global"], "state":"stale"}
+    if "domestic" in valid and "overseas" in valid:
         a, ah = valid["domestic"]
         b, bh = valid["overseas"]
         both = {i: (max(a[i][0], b[i][0]), *[min(x,y) for x,y in zip(a[i][1:], b[i][1:])])
@@ -451,14 +477,14 @@ def combine(root, previous, rows, foreign, domestic=None, *, stages=None):
     path.write_text(json.dumps(status, ensure_ascii=False, indent=2)+"\n", encoding="utf8")
 
 
-def receive(repo, folder, rows, until):
+def receive(repo, folder, rows, until, region="domestic"):
     digest = hashlib.sha256((folder / REQUEST).read_bytes()).hexdigest()
     last = None
     while time.monotonic() < until:
         try:
-            last = relay(repo, folder / RESPONSE, previous=last)
-            data = load(folder / RESPONSE)
-            if (data["id"] == os.environ["STREAMTV_JOB"] and data["digest"] == digest
+            last = relay(repo, folder / RESPONSES[region], previous=last)
+            data = load(folder / RESPONSES[region])
+            if (data.get("region","domestic") == region and data["id"] == os.environ["STREAMTV_JOB"] and data["digest"] == digest
                     and -90 <= time.time()-data["time"] <= 2700):
                 validate(data, rows)
                 sample = data["sample"]
@@ -466,7 +492,7 @@ def receive(repo, folder, rows, until):
                     data["sample"] = {k:int(sample[k]) for k in ("decoded","attempts")}
                     return data
         except Exception as exc:
-            print("Waiting for domestic result", type(exc).__name__, flush=True)
+            print("Waiting for", region, type(exc).__name__, flush=True)
         time.sleep(min(25, max(0, until-time.monotonic())))
     return None
 
@@ -538,11 +564,22 @@ def prepare():
             prior = previous.get("regions", {}).get("domestic", {}).get("state")
             until = return_window(until, downloads, prior, late, time.monotonic())
             print("Candidate downloads:", downloads, "remaining wait:", max(0, int(until-time.monotonic())), flush=True)
-        domestic = receive(repo, folder, rows, until) if sent else None
+        domestic = hongkong = None
+        if sent and os.getenv("HK_NODE_ENABLED") == "true":
+            with ThreadPoolExecutor(2) as pool:
+                hk = pool.submit(receive, repo, folder, rows, until, "hongkong")
+                # When mainland is paused, do not spend the full HK window waiting for it.
+                cn_until = until if prior == "ready" or downloads != 1 else min(until, time.monotonic()+65)
+                domestic = receive(repo, folder, rows, cn_until)
+                hongkong = hk.result()
+                if not domestic and not hongkong and cn_until < until:
+                    domestic = receive(repo, folder, rows, until)
+        elif sent:
+            domestic = receive(repo, folder, rows, until)
         stages = {"collection": started, "probe": timestamp(load(folder / REQUEST)["time"])}
         if domestic is None:
             stages["relay"] = "not_collected" if downloads == 0 else ("no_result" if sent else "send_failed")
-        combine(root, previous, rows, foreign, domestic, stages=stages)
+        combine(root, previous, rows, foreign, domestic, stages=stages, hongkong=hongkong)
 
 
 if __name__ == "__main__":
@@ -552,5 +589,6 @@ if __name__ == "__main__":
         parser = argparse.ArgumentParser()
         parser.add_argument("mode", choices=["node"])
         parser.add_argument("--workers", type=int, default=32, choices=range(16, 257))
+        parser.add_argument("--region", choices=RESPONSES, default="domestic")
         parser.add_argument("--once", action="store_true")
         node(parser.parse_args())
