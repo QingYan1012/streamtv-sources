@@ -6,6 +6,7 @@ on:
     paths:
       - 'scripts/release_slot.py'
       - 'scripts/delivery.py'
+      - 'scripts/mirror_health.py'
       - 'scripts/smart.py'
       - 'scripts/sync.py'
       - 'scripts/regional.py'
@@ -177,7 +178,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add upstream.txt epg_upstream.txt epg.xml.gz index_pages.txt live.m3u live.txt adult.m3u adult.txt status.json playlists docs/dashboard README*.md
           MSG="chore(sync): publish verified playlists for slot $SLOT"
-          if [ "$(git log -1 --format='%an')" = "github-actions[bot]" ]; then
+          if [[ "$(git log -1 --format='%an')" == "github-actions[bot]" && "$(git log -1 --format='%s')" == chore\(delivery\):* ]]; then
             git commit --amend --reset-author -m "$MSG"
           else
             git commit -m "$MSG"
@@ -189,10 +190,11 @@ jobs:
         run: |
           PUBLISHED=$(git rev-parse HEAD)
           python scripts/delivery.py
-          git add docs/dashboard/delivery.json README*.md
+          git add docs/dashboard/delivery.json docs/dashboard/mirror-history.json README*.md
           if ! git diff --cached --quiet; then
-            git commit --amend --no-edit
-            git push --force-with-lease="refs/heads/$GITHUB_REF_NAME:$PUBLISHED" origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+            # Keep the tested publication SHA reachable as the parent of this report.
+            git commit -m "chore(delivery): verify mirrors for $PUBLISHED"
+            git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
           fi
 
   recheck:
@@ -214,11 +216,11 @@ jobs:
         run: |
           BASE=$(git rev-parse HEAD)
           python scripts/delivery.py --recheck
-          git add docs/dashboard/delivery.json README*.md
+          git add docs/dashboard/delivery.json docs/dashboard/mirror-history.json README*.md
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [ "$(git log -1 --format='%an')" = "github-actions[bot]" ]; then
+          if [[ "$(git log -1 --format='%an')" == "github-actions[bot]" && "$(git log -1 --format='%s')" == chore\(delivery\):* ]]; then
             git commit --amend --no-edit
             git push --force-with-lease="refs/heads/main:$BASE" origin HEAD:main
           else

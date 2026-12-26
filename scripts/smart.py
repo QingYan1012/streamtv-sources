@@ -2,15 +2,20 @@
 import hashlib
 import json
 import os
+import re
 from pathlib import Path
 
 REPO = "QingYan1012/streamtv-sources"
-NAMES = {"gcore":"Gcore","fastly":"Fastly","raw":"GitHub Raw","smart":"Pages"}
+NAMES = {"cdn":"jsDelivr","pinned":"Gcore SHA","gcore":"Gcore","fastly":"Fastly","raw":"GitHub Raw","smart":"Pages"}
 
 
-def bases(repo=REPO, branch="main"):
+def bases(repo=REPO, branch="main", revision=None):
     owner, project = repo.split("/")
-    return {"gcore": f"https://gcore.jsdelivr.net/gh/{repo}@{branch}",
+    extra = {}
+    if revision and re.fullmatch("[0-9a-f]{40}", revision):
+        extra["pinned"] = f"https://gcore.jsdelivr.net/gh/{repo}@{revision}"
+    return {**extra, "cdn": f"https://cdn.jsdelivr.net/gh/{repo}@{branch}",
+            "gcore": f"https://gcore.jsdelivr.net/gh/{repo}@{branch}",
             "fastly": f"https://fastly.jsdelivr.net/gh/{repo}@{branch}",
             "raw": f"https://raw.githubusercontent.com/{repo}/{branch}",
             "smart": f"https://{owner.lower()}.github.io/{project}/smart"}
@@ -29,6 +34,11 @@ def order(data, name):
     # A new release never inherits the previous release's green status.
     if not data:
         return ["raw","smart"]
+    if data.get("schema")==2:
+        choices = data.get("measurements",{}).get(name,{})
+        return [key for key in ("gcore","raw","fastly","cdn","pinned")
+                if choices.get(key,{}).get("state")=="ok"
+                and (key!="pinned" or "pinned" in bases(revision=data.get("revision")))] + ["smart"]
     alternatives = data.get("alternatives",{}).get(name,{})
     options = [] if name in data.get("failures",{}) else ["gcore"]
     if not options and alternatives.get("raw") is not False:
@@ -45,7 +55,7 @@ def build(root, site, repo=REPO):
     status = json.loads((root/"status.json").read_bytes())
     report = current(root,status)
     urls = bases(repo)
-    manifest = {"release":status["updated_at"],"checked_at":report.get("checked_at"),"files":{}}
+    manifest = {"revision":report.get("revision"),"health":report.get("health",{}),"preferred":report.get("preferred",{}),"release":status["updated_at"],"checked_at":report.get("checked_at"),"files":{}}
     for name in delivery.files(root):
         if name not in ("epg.xml.gz","status.json") and not (
                 (name.startswith("playlists/") or name.startswith(("live.","adult.")))

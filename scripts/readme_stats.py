@@ -87,6 +87,8 @@ def qr_gallery(root, available, t, provider):
     for key in available:
         name = ("live" if key=="live" else "playlists/"+key)+".m3u"
         mirror = provider(name)
+        if mirror == "pinned":
+            mirror = "smart"
         src = f"docs/qr/{key}.png" if mirror=="gcore" else f"docs/qr/{mirror}/{key}.png"
         if (root / src).is_file():
             cards.append(f'<td align="center"><a href="{src}"><img src="{src}" width="144" alt="{key} M3U"></a><br>{t(LABELS[key])} · {smart.NAMES[mirror]}</td>')
@@ -111,7 +113,7 @@ def render(root: Path, status: dict, index: int) -> str:
     raw = f"https://raw.githubusercontent.com/{repo}/{branch}"
 
     report = smart.current(root,status)
-    hosts = smart.bases(repo,branch)
+    hosts = smart.bases(repo,branch,report.get("revision"))
     def provider(name, rank=0):
         choices = smart.order(report,name)
         return choices[rank] if rank < len(choices) else "smart"
@@ -327,11 +329,22 @@ def delivery(root,status,t,raw):
     checked = stamp(data["checked_at"])
     total = data["total"]
     result = [f"**Gcore CDN** · {total-len(issues)}/{total} {label} · {checked} UTC+8 · [JSON](docs/dashboard/delivery.json)"]
+    if data.get("health"):
+        columns = [t(x) for x in ("镜像|Mirror|ミラー|미러","通过|Passed|合格|통과","首选|Preferred|優先|우선",
+            "耗时中位数|Median|中央値|중앙값","最大缓存年龄|Max age|最大経過|최대 경과",
+            "最长连续失败|Max failure streak|最大連続失敗|최대 연속 실패","最近恢复|Recovered|最終復旧|최근 복구")]
+        lines = ["| "+" | ".join(columns)+" |", "|"+"---|"*len(columns)]
+        for key, info in data["health"].items():
+            age = "—" if info["max_age"] is None else str(info["max_age"]//60)+" min"
+            latency = "—" if info["p50_ms"] is None else str(info["p50_ms"])+" ms"
+            recovered = stamp(info["recovered"]) if info["recovered"] else "—"
+            lines.append(f"| {smart.NAMES[key]} | {info['ok']}/{info['total']} | {data['preferred'].get(key,0)} | {latency} | {age} | {info['max_errors']} | {recovered} |")
+        result.extend([chr(10).join(lines),t("连续两次校验通过后恢复推荐。SHA 为当轮快照，长期订阅请使用固定入口。|Mirrors return after two successful checks. SHA links are snapshots. Subscribe via Pages.|2 回合格で復帰します。SHA は当回限りです。継続利用は Pages へ。|두 번 연속 통과 후 복구됩니다. SHA는 단일 버전이며 구독은 Pages를 사용하세요.")+" · [30d JSON](docs/dashboard/mirror-history.json)"])
     if issues:
         result.append("> ⚠️ "+t("以下文件已切换到备用线路，恢复同步后自动切回。|These files use fallback mirrors until Gcore matches again.|同期確認まで代替リンクに切り替えています。|동기화 확인 시까지 대체 경로를 사용합니다."))
-        host = smart.bases()
+        host = smart.bases(revision=data.get("revision"))
         links = ["- " + name + " · " + " / ".join("["+smart.NAMES[k]+"]("+(raw if k=="raw" else host[k])+"/"+name+")"
                  for k in smart.order(data,name)) for name in issues if not name.startswith("adult.")]
         if links:
-            result.extend(["<details><summary>Raw / Fastly / Pages · "+str(len(links))+"</summary>",chr(10).join(links),"</details>"])
+            result.extend(["<details><summary>CDN · "+str(len(links))+"</summary>",chr(10).join(links),"</details>"])
     return result

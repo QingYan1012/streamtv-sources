@@ -73,6 +73,7 @@
         <option value="auto" selected>自动 · 按文件选择</option>
         <option value="smart">固定入口 · Pages</option>
         <option value="gcore">🇨🇳 GCore jsDelivr（国内推荐）</option>
+        <option value="cdn">jsDelivr 官方主域名</option>
         <option value="fastly">⚡ Fastly jsDelivr（国内备用）</option>
         <option value="pages">🌐 GitHub Pages 同源直连</option>
         <option value="raw">🌍 GitHub Raw（海外直连）</option>
@@ -154,6 +155,12 @@
 
   <div id="pane-matrix" style="display:none;">
     <h3 style="margin:6px 0 10px;font-size:16px;">📦 核心分类与双栈订阅包</h3>
+    <section class="card" style="margin-bottom:16px">
+      <h3>镜像健康度 <a href="routes.json" style="font-size:12px">路由清单</a></h3>
+      <div id="mirrorTime">暂无本轮镜像数据</div>
+      <div style="overflow-x:auto"><table><thead><tr><th>镜像</th><th>通过</th><th>首选</th><th>耗时中位数</th><th>最大缓存年龄</th><th>最长连续失败</th><th>待二次确认</th><th>最近恢复</th></tr></thead><tbody id="mirrorRows"></tbody></table></div>
+      <small>连续两次通过后恢复推荐。SHA 仅供当轮下载，长期使用请复制固定入口。</small>
+    </section>
     <div id="regionSummary" style="line-height:1.8;margin:0 0 14px;white-space:pre-line"></div>
     <div class="cards" id="coreCards" style="margin-bottom:22px;"></div>
     <h3 style="margin:6px 0 10px;font-size:16px;">🗺️ 全国 31 省市独立分省源（含本省卫视 + 城市地面台）</h3>
@@ -219,12 +226,13 @@ const CORE_PACKS = [
 let allChannels = [], filteredChannels = [], activeGroup = "", renderLimit = 200, statusObj = {}, hlsInst = null;
 
 const fixedBase = "https://qingyan1012.github.io/streamtv-sources/smart/";
-const names = {gcore:"Gcore", raw:"GitHub Raw", fastly:"Fastly", smart:"固定入口", pages:"Pages", local:"本地"};
+let publicationSHA = "";
+const names = {cdn:"jsDelivr",pinned:"Gcore SHA",gcore:"Gcore", raw:"GitHub Raw", fastly:"Fastly", smart:"固定入口", pages:"Pages", local:"本地"};
 let routes = {}, currentPath = "", requestId = 0;
 const overrides = new Map();
 function providers(path) {
   const selected = document.getElementById("mirrorSelect").value;
-  const preferred = routes[path]?.order?.filter(m=>["gcore","raw","fastly","smart"].includes(m)) || ["raw","smart"];
+  const preferred = routes[path]?.order?.filter(m=>["gcore","raw","fastly","cdn","pinned","smart"].includes(m) && (m!=="pinned" || publicationSHA)) || ["raw","smart"];
   return [...new Set([selected==="auto" ? overrides.get(path) : selected,...preferred,"smart"].filter(Boolean))];
 }
 function address(path,rank=0) {
@@ -236,6 +244,8 @@ function baseUrl(mirror) {
   if (m === "smart") return fixedBase;
   if (m === "pages") return "https://qingyan1012.github.io/streamtv-sources/";
   if (m === "local") return "./";
+  if (m === "cdn") return "https://cdn.jsdelivr.net/gh/"+REPO+"@"+BRANCH+"/";
+  if (m === "pinned" && publicationSHA) return "https://gcore.jsdelivr.net/gh/"+REPO+"@"+publicationSHA+"/";
   if (m === "gcore") return `https://gcore.jsdelivr.net/gh/${REPO}@${BRANCH}/`;
   if (m === "fastly") return `https://fastly.jsdelivr.net/gh/${REPO}@${BRANCH}/`;
   if (m === "pages" && location.hostname.endsWith("github.io")) return "./";
@@ -514,7 +524,18 @@ async function initPortal() {
     if (onGithubPages) {
       try {
         const manifest = await (await fetch("./routes.json",{cache:"no-store",signal:AbortSignal.timeout(6000)})).json();
+        publicationSHA = /^[0-9a-f]{40}$/.test(manifest.revision||"") ? manifest.revision : "";
         routes = manifest.files || {};
+        const localTime = v => v ? new Date(v).toLocaleString("zh-CN",{timeZone:"Asia/Shanghai",hour12:false}) : "—";
+        if (manifest.health?.gcore) {
+          document.getElementById("mirrorTime").textContent = "最近检查 · 北京时间 "+localTime(manifest.checked_at);
+          document.getElementById("mirrorRows").innerHTML = Object.entries(manifest.health).map(([key,x])=>{
+            const fields=[names[key], x.ok+"/"+x.total, manifest.preferred?.[key]??0,
+              x.p50_ms==null?"—":x.p50_ms+" ms",x.max_age==null?"—":Math.floor(x.max_age/60)+" 分钟",
+              x.max_errors,x.confirming,localTime(x.recovered)];
+            return "<tr>"+fields.map(f=>"<td>"+esc(String(f))+"</td>").join("")+"</tr>";
+          }).join("");
+        }
       } catch (_) { routes={}; }
     }
     statusObj = JSON.parse((await fetchWithFallback("status.json")).text);

@@ -5,7 +5,7 @@ import tempfile
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]/"scripts"))
-import delivery
+import mirror_health as mh
 import smart
 import readme_stats
 
@@ -40,9 +40,18 @@ class SmartTests(unittest.TestCase):
         self.assertEqual(smart.order({},self.path)[0],"raw")
 
     def test_recovery(self):
-        delivery.recheck(self.root,self.report,smart.REPO,"main",fetch=lambda url:(self.root/self.path).read_bytes())
-        self.assertEqual(smart.order(self.report,self.path)[0],"gcore")
-        self.assertFalse(self.report["failures"])
+        args=({self.path:b"ok"},smart.REPO,"main","f"*40,"now")
+        good=lambda url:(b"ok",1)
+        data=mh.scan(*args,self.report,fetch=good)
+        self.assertEqual(smart.order(data,self.path),["raw","fastly","cdn","pinned","smart"])
+        self.assertTrue(smart.bases(revision=data["revision"])["pinned"].endswith("@"+"f"*40))
+        data=mh.scan(*args,data,fetch=good,retry=True)
+        self.assertEqual(smart.order(data,self.path)[0],"gcore")
+        self.assertFalse(data["failures"])
+        data["measurements"][self.path]["gcore"]["state"]="mismatch"
+        data["measurements"][self.path]["raw"]["state"]="unavailable"
+        data["measurements"][self.path]["fastly"]["state"]="pending"
+        self.assertEqual(smart.order(data,self.path),["cdn","pinned","smart"])
 
     def test_fixed(self):
         site = self.root/"output"

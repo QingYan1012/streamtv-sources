@@ -6,6 +6,7 @@ import unittest
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
 import delivery
+import mirror_health as mh
 import readme_stats
 import regional
 
@@ -22,19 +23,56 @@ class DeliveryTests(unittest.TestCase):
             self.assertEqual(delivery.files(root),sorted(names))
             seen = []
             def fetch(url):
-                if "purge." in url:
-                    return b"ok"
-                name = url.split("@main/")[1]
-                seen.append(name)
-                if name == names[0]:
-                    raise OSError()
-                if name == names[1] and seen.count(name)==1:
-                    return b"old"
-                return b"current"
-            data = delivery.verify(root,"owner/repo","main",delays=(0,0),fetch=fetch)
+                name = url.rsplit("/",1)[-1]
+                if url.startswith("https://gcore.") and "@main/" in url:
+                    seen.append(name)
+                    if name == "live.txt":
+                        raise OSError()
+                    if name == "anhui.txt" and seen.count(name)==1:
+                        return b"old",30
+                return b"current",5
+            contents = {n:b"current" for n in names}
+            args = contents,"owner/repo","main","a"*40,"2026-12-25T00:00:00Z"
+            data = mh.scan(*args,{},fetch=fetch)
+            self.assertEqual(data["failures"],{names[0]:"unavailable",names[1]:"mismatch"})
+            data = mh.scan(*args,data,retry=True,fetch=fetch)
+            self.assertEqual(data["failures"][names[1]],"confirming")
+            data = mh.scan(*args,data,retry=True,fetch=fetch)
             self.assertEqual(data["failures"],{"live.txt":"unavailable"})
-            self.assertEqual(seen.count(names[1]),2)
-            self.assertEqual(seen.count(names[2]),1)
+            self.assertEqual(seen.count("anhui.txt"),3)
+            self.assertEqual(seen.count("global_stable.m3u"),1)
+
+    def test_changed_only(self):
+        purge=[]
+        def request(url):
+            purge.append(url)
+            return b'{"status":"finished","paths":{"/main":{"throttled":true}}}'
+        report=mh.scan({"live.m3u":b"same","live.txt":b"new"},"test/repo","main","0"*40,
+                       "now",{"hashes":{"live.m3u":mh.digest(b"same")}},
+                       fetch=lambda u:(b"new" if u.endswith("txt") else b"same",10),purge=request)
+        self.assertEqual(len(purge),1)
+        self.assertEqual(report["purge"],{"live.txt":"throttled"})
+        self.assertEqual(report["health"]["raw"]["max_age"],10)
+        self.assertEqual(report["preferred"],{"gcore":2})
+        with self.assertRaises(ValueError):
+            mh.scan({},"test/repo","main","0"*40,"now",report,retry=True)
+
+    def test_recheck_schedule(self):
+        import datetime as dt
+        t=dt.datetime.fromisoformat("2026-12-25T00:00:00+00:00")
+        report=dict(schema=2,release=t.isoformat(),health={"raw":dict(ok=1,total=2)})
+        for last, due in ((0,5),(5,15),(15,30),(30,60),(60,120)):
+            report["checked_at"]=(t+dt.timedelta(minutes=last)).isoformat()
+            self.assertFalse(mh.retry_due(report,t.timestamp()+due*60-1))
+            self.assertTrue(mh.retry_due(report,t.timestamp()+due*60))
+        report["health"]["raw"]["ok"]=2
+        self.assertFalse(mh.retry_due(report,t.timestamp()+86400))
+
+    def test_rolling_history(self):
+        report=dict(checked_at="2026-12-25T00:00:00Z",release="test",revision="abc",health={},preferred={})
+        records=mh.history([dict(time="2026-10-01T00:00:00Z"),dict(time="2026-12-24T00:00:00Z")],report)
+        self.assertEqual(len(records),2)
+        self.assertEqual(mh.history(records,report),records)
 
     def test_stale_report_not_reused(self):
         with tempfile.TemporaryDirectory() as tmp:

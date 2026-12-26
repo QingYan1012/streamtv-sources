@@ -1,0 +1,39 @@
+name: Timed mirror recovery checks
+on:
+  workflow_run:
+    workflows: ["7x24h Global Discovery, Sync & Package IPTV Sources"]
+    types: [completed]
+    branches: [main]
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  schedule:
+    if: github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 68
+    steps:
+      - name: Arm only after an actual publication
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_ID: ${{ github.event.workflow_run.id }}
+        run: |
+          published=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN_ID/jobs" --jq '[.jobs[] | select(.name=="publish" and .conclusion=="success")] | length')
+          if [ "$published" = 0 ]; then exit 0; fi
+          read_report() {
+            gh api "repos/$GITHUB_REPOSITORY/contents/docs/dashboard/delivery.json?ref=main" -H 'Accept: application/vnd.github.raw+json'
+          }
+          revision=$(read_report | jq -r .revision)
+          start=$(date -d "$(read_report | jq -r .release)" +%s)
+          for minute in 5 15 30 60; do
+            delay=$((start + minute*60 - $(date +%s)))
+            if [ "$delay" -gt 0 ]; then sleep "$delay"; fi
+            report=$(read_report)
+            if [ "$(jq -r .revision <<<"$report")" != "$revision" ]; then break; fi
+            if jq -e 'all(.health[]; .ok == .total)' <<<"$report" >/dev/null; then break; fi
+            if [ "$(date -d "$(jq -r .checked_at <<<"$report")" +%s)" -lt "$((start + minute*60))" ]; then
+              gh workflow run sync-sources.yml -R "$GITHUB_REPOSITORY" --ref main
+            fi
+          done

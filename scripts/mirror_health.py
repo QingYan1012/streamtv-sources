@@ -1,0 +1,144 @@
+"""Content checks and recovery state for one immutable StreamTV snapshot."""
+import collections
+import concurrent.futures
+import datetime as dt
+import hashlib
+import json
+import subprocess
+import time
+from urllib.parse import quote
+
+import smart
+
+KEYS = ("gcore","raw","fastly","cdn","pinned")
+MINUTES = (5,15,30,60)
+
+
+def timestamp():
+    return dt.datetime.now(dt.timezone.utc).isoformat()
+
+
+def read_url(url):
+    # Separate curl metadata from the body, including binary programme guides.
+    data = subprocess.check_output(["curl","-fsSL","--proto","=https","--connect-timeout","5",
+        "--max-time","20","--write-out","\n%header{age}",url],timeout=23,stderr=subprocess.DEVNULL)
+    body, _, age = data.rpartition(b"\n")
+    return body, int(age) if age.isdigit() else None
+
+
+def digest(body):
+    return hashlib.sha256(body).hexdigest()
+
+
+def transition(old, result, now, elapsed, age):
+    errors = old.get("errors",0)
+    recovering = old.get("state") in ("mismatch","unavailable","confirming","pending")
+    row = dict(state=result,ms=elapsed,age=age,time=now,errors=0)
+    if old.get("recovered"):
+        row["recovered"] = old["recovered"]
+    if result != "ok":
+        row["errors"] = errors + 1
+    elif recovering and old.get("state")!="confirming":
+        row.update(state="confirming",errors=errors)
+    elif recovering:
+        row["recovered"] = now
+    return row
+
+
+def summarize(report):
+    result = {}
+    for key in KEYS:
+        data = [items.get(key,{}) for items in report["measurements"].values()]
+        latencies = sorted(x["ms"] for x in data if x.get("ms") is not None)
+        ages = [x["age"] for x in data if x.get("age") is not None]
+        result[key] = dict(ok=sum(x.get("state")=="ok" for x in data),total=len(data),
+            confirming=sum(x.get("state")=="confirming" for x in data),
+            p50_ms=latencies[len(latencies)//2] if latencies else None,
+            max_age=max(ages,default=None), max_errors=max((x.get("errors",0) for x in data),default=0),
+            recovered=max((x["recovered"] for x in data if x.get("recovered")),default=None))
+    report["health"]=result
+    report["failures"]={p:items["gcore"]["state"] for p,items in report["measurements"].items()
+                        if items["gcore"]["state"]!="ok"}
+    report["preferred"]=dict(collections.Counter(smart.order(report,p)[0] for p in report["measurements"]))
+
+
+def scan(contents, repo, branch, revision, release, old, *, retry=False,
+         fetch=read_url, budget=490, purge=None, workers=8):
+    hosts=smart.bases(repo,branch,revision)
+    if "pinned" not in hosts:
+        raise ValueError("Full publication commit required")
+    hashes={p:digest(b) for p,b in contents.items()}
+    previous=old.get("hashes",{})
+    changed=[p for p in contents if hashes[p]!=previous.get(p)]
+    start=time.monotonic()
+    deadline=start+budget
+    if retry and (old.get("release")!=release or old.get("revision")!=revision or hashes!=previous):
+        raise ValueError("Release changed, refusing to mix reports")
+    report=dict(schema=2,revision=revision,release=release,total=len(contents),hashes=hashes,
+                measurements={},purge=old.get("purge",{}) if retry else {})
+    if purge and not retry:
+        def refresh(p):
+            try:
+                raw=purge(hosts["gcore"].replace("gcore.","purge.")+"/"+quote(p))
+                result=json.loads(raw)
+                paths=list(result.get("paths",{}).values())
+                if not paths:
+                    return "unknown"
+                if any(x.get("throttled") for x in paths):
+                    return "throttled"
+                return "accepted" if result.get("status")=="finished" else "unknown"
+            except (ValueError,OSError,subprocess.SubprocessError,AttributeError):
+                return "error"
+        with concurrent.futures.ThreadPoolExecutor(5) as pool:
+            report["purge"]=dict(zip(changed,pool.map(refresh,changed)))
+    tasks=[]
+    for p in contents:
+        current=report["measurements"][p]={}
+        for key in KEYS:
+            prior=old.get("measurements",{}).get(p,{}).get(key,{})
+            if not prior and key=="gcore" and p in old.get("failures",{}):
+                prior=dict(state="mismatch",errors=1)
+            if retry and prior.get("state")=="ok":
+                current[key]=prior
+            else:
+                tasks.append((p,key,prior))
+    def check(job):
+        p,key,prior=job
+        before=time.monotonic()
+        if before>=deadline:
+            return p,key,dict(state="pending",errors=prior.get("errors",0))
+        age=None
+        try:
+            body,age=fetch(hosts[key]+"/"+quote(p))
+            result="ok" if digest(body)==hashes[p] else "mismatch"
+        except (OSError,subprocess.SubprocessError):
+            result="unavailable"
+        return p,key,transition(prior,result,timestamp(),round((time.monotonic()-before)*1000),age)
+    with concurrent.futures.ThreadPoolExecutor(workers) as pool:
+        for p,key,row in pool.map(check,tasks):
+            report["measurements"][p][key]=row
+    report["checked_at"]=timestamp()
+    summarize(report)
+    return report
+
+
+def history(previous,report):
+    now=dt.datetime.fromisoformat(report["checked_at"])
+    lower=now-dt.timedelta(days=30)
+    keep=[x for x in previous if lower<=dt.datetime.fromisoformat(x["time"])<now]
+    keep.append(dict(time=report["checked_at"],release=report["release"],revision=report["revision"],
+                     health=report["health"],preferred=report["preferred"]))
+    return keep
+
+
+def retry_due(report, now):
+    if report.get("schema") != 2:
+        return False
+    if all(d["ok"] == d["total"] for d in report["health"].values()):
+        return False
+    start = dt.datetime.fromisoformat(report["release"]).timestamp()
+    last = dt.datetime.fromisoformat(report["checked_at"]).timestamp()
+    for minutes in MINUTES:
+        if last < start+60*minutes:
+            return now >= start+60*minutes
+    return now-last >= 3600
