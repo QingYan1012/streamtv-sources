@@ -1,51 +1,45 @@
 #EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/xinjiang.m3u"
-#EXTINF:-1 tvg-name="兵团六师综合频道[720*404]" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/兵团六师综合.png" x-bitrate="818kbps" x-resolution="720x404" group-title="央视频道",兵团六师综合频道[720*404]
-http://liveout.btzx.com.cn/62ds9e/d9vi5g.m3u8
-#EXTINF:-1 tvg-name="[BD]新疆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/bd%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" x-bitrate="4000kbps" x-resolution="1280x720" group-title="卫视频道",[BD]新疆卫视
-https://epg.pw/stream/ff921b905e5d0b1628a06f833e0de3632ce26572350b4c077f113e171d27bffe.m3u8
 #EXTINF:-1 tvg-id="80" tvg-name="兵团卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",兵团卫视
 http://112.109.206.234:9999/rtp/239.255.40.29:8208
-#EXTINF:-1 tvg-id="45" tvg-name="兵团卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="卫视频道",兵团卫视
-http://175.164.169.147:8188/rtp/232.0.0.67:1234
 #EXTINF:-1 tvg-id="54" tvg-name="兵团卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",兵团卫视
 http://223.10.164.163:8459/rtp/239.1.1.58:8058
-#EXTINF:-1 tvg-id="55" tvg-name="兵团卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",兵团卫视
-http://223.8.183.65:8066/rtp/239.1.1.58:8058
-#EXTINF:-1 tvg-id="16" tvg-name="兵团卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",兵团卫视
-http://180.165.58.191:4022/rtp/233.18.204.221:5140
+#EXTINF:-1 tvg-id="45" tvg-name="兵团卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="卫视频道",兵团卫视
+http://175.164.169.147:8188/rtp/232.0.0.67:1234
 #EXTINF:-1 tvg-id="60" tvg-name="兵团卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",兵团卫视
 http://171.213.176.169:4022/udp/239.94.0.102:5140
-#EXTINF:-1 tvg-name="兵团卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" x-bitrate="6000kbps" x-resolution="1920x1080" group-title="卫视频道",兵团卫视
-http://183.62.8.58:50085/tsfile/live/0115_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="兵团卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",兵团卫视
+#EXTINF:-1 tvg-id="55" tvg-name="兵团卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",兵团卫视
+http://223.8.183.65:8066/rtp/239.1.1.58:8058
+#EXTINF:-1 tvg-id="27" tvg-name="兵团卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",兵团卫视
 http://123.4.194.97:7000/rtp/225.1.4.97:1126
-#EXTINF:-1 tvg-name="兵团卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",兵团卫视
+#EXTINF:-1 tvg-id="55" tvg-name="兵团卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",兵团卫视
 http://171.213.139.149:8188/udp/239.94.0.102:5140
+#EXTINF:-1 tvg-id="56" tvg-name="兵团卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",兵团卫视
+http://171.213.140.212:4022/udp/239.94.0.102:5140
 #EXTINF:-1 tvg-id="43" tvg-name="兵团卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",兵团卫视
 http://124.235.218.154:8800/rtp/239.37.0.33:5540
-#EXTINF:-1 tvg-name="兵团卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",兵团卫视
-http://171.213.140.212:4022/udp/239.94.0.102:5140
 #EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" x-bitrate="3586kbps" x-resolution="1920x1080" group-title="卫视频道",兵团卫视
 http://198.204.228.26/live/btws.m3u8
+#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" x-bitrate="3584kbps" x-resolution="1920x1080" group-title="卫视频道",兵团卫视
+http://38.75.136.137:98/gslb/dsdqpub/btws.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" x-bitrate="3582kbps" x-resolution="1920x1080" group-title="卫视频道",兵团卫视
+http://107.150.60.122/live/btws.m3u8
+#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" x-bitrate="3582kbps" x-resolution="1920x1080" group-title="卫视频道",兵团卫视
+http://192.151.150.154/live/btws.m3u8
 #EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" x-bitrate="3532kbps" x-resolution="720x576" group-title="卫视频道",兵团卫视
 http://61.138.99.166:10080/hls/89/index.m3u8
-#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" x-bitrate="3566kbps" x-resolution="1920x1080" group-title="卫视频道",兵团卫视
-http://192.151.150.154/live/btws.m3u8
-#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" x-bitrate="3583kbps" x-resolution="1920x1080" group-title="卫视频道",兵团卫视
+#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" x-bitrate="3583kbps" x-resolution="1280x720" group-title="卫视频道",兵团卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btws
-#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" x-bitrate="3396kbps" x-resolution="720x576" group-title="卫视频道",兵团卫视
-http://183.11.239.36:808/hls/7/index.m3u8
 #EXTINF:-1 tvg-name="兵团卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" x-bitrate="2800kbps" x-resolution="720x576" group-title="卫视频道",兵团卫视
 http://113.26.202.52:85/tsfile/live/0115_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="兵团卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" x-bitrate="4344kbps" x-resolution="1920x1080" group-title="卫视频道",兵团卫视
+#EXTINF:-1 tvg-name="兵团卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" x-bitrate="4345kbps" x-resolution="1920x1080" group-title="卫视频道",兵团卫视
 http://by4.nty.tv189.cn/live/tm-ysbtws-4000k.m3u8
-#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" x-bitrate="537kbps" x-resolution="1280x720" group-title="卫视频道",兵团卫视
-http://38.75.136.137:98/gslb/dsdqpub/btws.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="11" tvg-name="兵团卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",兵团卫视
 http://171.213.131.252:8188/udp/239.94.0.102:5140
-#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视HD" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86hd.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",兵团卫视HD
-http://222.92.158.110:9889/rtp/239.49.1.58:8000
+#EXTINF:-1 tvg-id="40" tvg-name="兵团卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",兵团卫视
+http://111.122.65.130:4000/rtp/238.255.2.67:5999
+#EXTINF:-1 tvg-id="39" tvg-name="兵团卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",兵团卫视
+http://171.105.179.47:4022/udp/239.81.0.213:4056
 #EXTINF:-1 tvg-id="74" tvg-name="新疆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" x-bitrate="8644kbps" x-resolution="1920x1080" group-title="卫视频道",新疆卫视
 http://112.92.129.96:9898/hls/61/index.m3u8
 #EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" x-bitrate="8801kbps" x-resolution="1920x1080" group-title="卫视频道",新疆卫视
@@ -56,36 +50,36 @@ http://121.19.134.70:808/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0
 http://180.165.58.191:4022/rtp/233.18.204.220:5140
 #EXTINF:-1 tvg-id="81" tvg-name="新疆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",新疆卫视
 http://223.10.164.163:8459/rtp/239.1.1.59:8059
-#EXTINF:-1 tvg-id="50" tvg-name="新疆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="卫视频道",新疆卫视
-http://175.164.169.147:8188/rtp/232.0.0.18:1234
 #EXTINF:-1 tvg-id="18" tvg-name="新疆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",新疆卫视
 http://180.154.73.187:58888/rtp/233.18.204.220:5140
-#EXTINF:-1 tvg-id="41" tvg-name="新疆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",新疆卫视
-http://111.122.65.130:4000/rtp/238.255.2.66:5999
 #EXTINF:-1 tvg-id="105" tvg-name="新疆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",新疆卫视
 http://112.109.206.234:9999/rtp/239.255.40.11:8208
+#EXTINF:-1 tvg-id="50" tvg-name="新疆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="卫视频道",新疆卫视
+http://175.164.169.147:8188/rtp/232.0.0.18:1234
+#EXTINF:-1 tvg-name="新疆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" x-bitrate="5988kbps" x-resolution="1920x1080" group-title="卫视频道",新疆卫视
+http://183.62.8.58:50085/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="新疆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" x-bitrate="5299kbps" x-resolution="1920x1080" group-title="卫视频道",新疆卫视
 http://120.238.94.82:9901/tsfile/live/1093_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",新疆卫视
+#EXTINF:-1 tvg-id="82" tvg-name="新疆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",新疆卫视
+http://223.8.183.65:8066/rtp/239.1.1.59:8059
+#EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="卫视频道",新疆卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xjws
 #EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",新疆卫视
 http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd;http://218.84.12.186:8001/hls/main/playlist.m3u8zxinjd
 #EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" x-bitrate="3800kbps" x-resolution="1920x1080" group-title="卫视频道",新疆卫视
 http://192.151.150.154/live/xjws.m3u8
-#EXTINF:-1 tvg-id="71" tvg-name="新疆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" x-bitrate="3732kbps" x-resolution="1920x1080" group-title="卫视频道",新疆卫视
-http://38.75.136.137:98/gslb/dsdqbv/xjws.m3u8?auth=test20251009
-#EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" x-bitrate="3865kbps" x-resolution="1280x720" group-title="卫视频道",新疆卫视
+#EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" x-bitrate="3762kbps" x-resolution="1920x1080" group-title="卫视频道",新疆卫视
+http://38.75.136.137:98/gslb/dsdqpub/xjws.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" x-bitrate="3865kbps" x-resolution="1920x1080" group-title="卫视频道",新疆卫视
 http://198.204.228.26/live/xjws.m3u8
+#EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" x-bitrate="3536kbps" x-resolution="1920x1080" group-title="卫视频道",新疆卫视
+http://107.150.60.122/live/xjws.m3u8
 #EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" x-bitrate="2651kbps" x-resolution="1280x720" group-title="卫视频道",新疆卫视
 http://183.11.239.36:808/hls/65/index.m3u8
+#EXTINF:-1 tvg-name="新疆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" x-bitrate="4191kbps" x-resolution="1920x1080" group-title="卫视频道",新疆卫视
+http://by4.nty.tv189.cn/live/tm-dxxjws-4000k.m3u8
 #EXTINF:-1 tvg-name="新疆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",新疆卫视
 http://124.88.73.78:8901/新疆卫视-1高清?cors
-#EXTINF:-1 tvg-id="19" tvg-name="新疆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",新疆卫视
-http://180.165.22.192:4022/rtp/233.18.204.220:5140
-#EXTINF:-1 tvg-id="45" tvg-name="新疆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",新疆卫视
-http://124.235.218.154:8800/rtp/239.37.0.56:5540
-#EXTINF:-1 tvg-id="82" tvg-name="新疆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",新疆卫视
-http://223.8.183.65:8066/rtp/239.1.1.59:8059
 #EXTINF:-1 tvg-name="新疆卫视-3" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%863.png" x-bitrate="8870kbps" x-resolution="1920x1080" group-title="卫视频道",新疆卫视-3
 http://120.70.60.179:85/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="新疆卫视-5" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%865.png" x-bitrate="8788kbps" x-resolution="1920x1080" group-title="卫视频道",新疆卫视-5
@@ -96,122 +90,64 @@ http://124.88.73.78:8901/新疆卫视-6高清?cors
 http://124.88.73.78:8901/新疆卫视-10高清?cors
 #EXTINF:-1 tvg-name="新疆卫视8" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%868.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",新疆卫视8
 http://124.88.73.78:8901/新疆卫视-12高清?cors
-#EXTINF:-1 tvg-name="综合卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86sd.png" x-bitrate="2741kbps" x-resolution="1280x720" group-title="卫视频道",新疆卫视SD
-http://120.196.235.42:9901/tsfile/live/1085_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="兵团六师五家渠新闻综合" tvg-name="兵团六师五家渠新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/五家渠新闻.png" x-bitrate="785kbps" x-resolution="720x404" group-title="新闻财经",兵团六师五家渠新闻综合
+#EXTINF:-1 tvg-id="兵团六师五家渠新闻综合" tvg-name="兵团六师五家渠新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/五家渠新闻.png" x-bitrate="793kbps" x-resolution="720x404" group-title="新闻财经",兵团六师五家渠新闻综合
 https://liveout.btzx.com.cn/62ds9e/d9vi5g.m3u8
-#EXTINF:-1 tvg-name="兵团七师胡杨河新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/兵团七师胡杨河新闻综合.png" x-bitrate="1022kbps" x-resolution="720x576" group-title="新闻财经",兵团七师胡杨河新闻综合
-https://liveout.btzx.com.cn/ybtkau/078syl.m3u8?id=xjbtqs1&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1794788567&ev=20250113&sign=d15a393d4d87392b4c49f1d8c07e879d
-#EXTINF:-1 tvg-name="兵团七师胡杨河新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/兵团七师胡杨河新闻综合.png" x-bitrate="1022kbps" x-resolution="720x576" group-title="新闻财经",兵团七师胡杨河新闻综合
-https://liveout.btzx.com.cn/ybtkau/078syl.m3u8?id=xjbtqs1&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1795395885&ev=20250113&sign=13d1f0cc80cd2e3148cdade1aa9c9576
-#EXTINF:-1 tvg-name="兵团七师胡杨河新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/兵团七师胡杨河新闻综合.png" x-bitrate="1022kbps" x-resolution="720x576" group-title="新闻财经",兵团七师胡杨河新闻综合
-https://liveout.btzx.com.cn/ybtkau/078syl.m3u8?id=xjbtqs1&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1780867053&ev=20250113&sign=c0d89b8dfc0ecac6039e34e538ea9d37
-#EXTINF:-1 tvg-name="兵团七师胡杨河新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/兵团七师胡杨河新闻综合.png" x-bitrate="1022kbps" x-resolution="720x576" group-title="新闻财经",兵团七师胡杨河新闻综合
-https://liveout.btzx.com.cn/ybtkau/078syl.m3u8?id=xjbtqs1&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1778447310&ev=20250113&sign=cfc0daec4ae7771a35970ede8ac0243b
-#EXTINF:-1 tvg-name="兵团七师胡杨河新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/兵团七师胡杨河新闻综合.png" x-bitrate="1022kbps" x-resolution="720x576" group-title="新闻财经",兵团七师胡杨河新闻综合
-https://liveout.btzx.com.cn/ybtkau/078syl.m3u8?id=xjbtqs1&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1782077318&ev=20250113&sign=08bf426159b8aaffba4d9e137993fbc8
-#EXTINF:-1 tvg-name="兵团七师胡杨河新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/兵团七师胡杨河新闻综合.png" x-bitrate="1022kbps" x-resolution="720x576" group-title="新闻财经",兵团七师胡杨河新闻综合
-https://liveout.btzx.com.cn/ybtkau/078syl.m3u8?id=xjbtqs1&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1777236736&ev=20250113&sign=9565758b08cb446b50b9554c15b037b1
-#EXTINF:-1 tvg-name="兵团七师胡杨河新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/兵团七师胡杨河新闻综合.png" x-bitrate="1068kbps" x-resolution="720x576" group-title="新闻财经",兵团七师胡杨河新闻综合
-https://liveout.btzx.com.cn/ybtkau/078syl.m3u8?id=xjbtqs1&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1768767992&ev=20250113&sign=113e946ce1702ef26f81f5d300b96794
-#EXTINF:-1 tvg-name="兵团七师胡杨河新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/兵团七师胡杨河新闻综合.png" x-bitrate="1068kbps" x-resolution="720x576" group-title="新闻财经",兵团七师胡杨河新闻综合
-https://liveout.btzx.com.cn/ybtkau/078syl.m3u8?id=xjbtqs1&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1789942521&ev=20250113&sign=fca0104614e88add9f891d2cbe47d1af
-#EXTINF:-1 tvg-name="兵团七师胡杨河新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/兵团七师胡杨河新闻综合.png" x-bitrate="994kbps" x-resolution="720x576" group-title="新闻财经",兵团七师胡杨河新闻综合
-https://liveout.btzx.com.cn/ybtkau/078syl.m3u8?id=xjbtqs1&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1792967340&ev=20250113&sign=c99c7175f77ca1f52b0a945d7db73fc8
-#EXTINF:-1 tvg-name="兵团七师胡杨河新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/兵团七师胡杨河新闻综合.png" x-bitrate="994kbps" x-resolution="720x576" group-title="新闻财经",兵团七师胡杨河新闻综合
-https://liveout.btzx.com.cn/ybtkau/078syl.m3u8?id=xjbtqs1&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1788732242&ev=20250113&sign=44fb5dca37be03fd0b4d479be8c9a92f
-#EXTINF:-1 tvg-name="兵团七师胡杨河新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/兵团七师胡杨河新闻综合.png" x-bitrate="994kbps" x-resolution="720x576" group-title="新闻财经",兵团七师胡杨河新闻综合
-https://liveout.btzx.com.cn/ybtkau/078syl.m3u8?id=xjbtqs1&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1797808355&ev=20250113&sign=a5c6c1090a71bae9b46b81a830d7eb05
-#EXTINF:-1 tvg-name="兵团七师胡杨河新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/兵团七师胡杨河新闻综合.png" x-bitrate="994kbps" x-resolution="720x576" group-title="新闻财经",兵团七师胡杨河新闻综合
-https://liveout.btzx.com.cn/ybtkau/078syl.m3u8?id=xjbtqs1&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1797240485&ev=20250113&sign=21e753add5c2bc03a34d9828e366e186
-#EXTINF:-1 tvg-name="兵团七师胡杨河新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/兵团七师胡杨河新闻综合.png" x-bitrate="1022kbps" x-resolution="720x576" group-title="新闻财经",兵团七师胡杨河新闻综合
-https://liveout.btzx.com.cn/ybtkau/078syl.m3u8?id=xjbtqs1&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1773606855&ev=20250113&sign=9c0bbcc13d237c72425fb9871c207032
-#EXTINF:-1 tvg-name="兵团七师胡杨河新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/兵团七师胡杨河新闻综合.png" x-bitrate="1044kbps" x-resolution="720x576" group-title="新闻财经",兵团七师胡杨河新闻综合
-https://liveout.btzx.com.cn/ybtkau/078syl.m3u8?id=xjbtqs1&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1791762098&ev=20250113&sign=505906cf15421e731f2462a704e3d1c7
-#EXTINF:-1 tvg-name="兵团七师胡杨河新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/兵团七师胡杨河新闻综合.png" x-bitrate="1008kbps" x-resolution="720x576" group-title="新闻财经",兵团七师胡杨河新闻综合
-https://liveout.btzx.com.cn/ybtkau/078syl.m3u8?id=xjbtqs1&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1771792208&ev=20250113&sign=9353131915647e4a5b704bd08acd42f3
-#EXTINF:-1 tvg-name="兵团七师胡杨河新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/兵团七师胡杨河新闻综合.png" x-bitrate="1008kbps" x-resolution="720x576" group-title="新闻财经",兵团七师胡杨河新闻综合
-https://liveout.btzx.com.cn/ybtkau/078syl.m3u8?id=xjbtqs1&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1768163348&ev=20250113&sign=4ebf4bda143cab2ff9fbeec89420b63d
-#EXTINF:-1 tvg-name="兵团七师胡杨河新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/兵团七师胡杨河新闻综合.png" x-bitrate="1008kbps" x-resolution="720x576" group-title="新闻财经",兵团七师胡杨河新闻综合
-https://liveout.btzx.com.cn/ybtkau/078syl.m3u8?id=xjbtqs1&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1776631531&ev=20250113&sign=d757fe70846e21cf0defa0a6d1c5d759
-#EXTINF:-1 tvg-id="兵团七师胡杨河新闻综合" tvg-name="兵团七师胡杨河新闻综合" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%85%B5%E5%9B%A2%E4%B8%83%E5%B8%88%E8%83%A1%E6%9D%A8%E6%B2%B3%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" x-bitrate="1031kbps" x-resolution="720x576" group-title="新闻财经",兵团七师胡杨河新闻综合
+#EXTINF:-1 tvg-id="兵团七师胡杨河新闻综合" tvg-name="兵团七师胡杨河新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/兵团七师胡杨河新闻综合.png" x-bitrate="1031kbps" x-resolution="720x576" group-title="新闻财经",兵团七师胡杨河新闻综合
 https://liveout.btzx.com.cn/ybtkau/078syl.m3u8
-#EXTINF:-1 tvg-name="兵团七师胡杨河新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/兵团七师胡杨河新闻综合.png" x-bitrate="999kbps" x-resolution="720x576" group-title="新闻财经",兵团七师胡杨河新闻综合
-https://liveout.btzx.com.cn/ybtkau/078syl.m3u8?id=xjbtqs1&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1789337842&ev=20250113&sign=903c58928f18799c6fe47a6189ee7bc4
-#EXTINF:-1 tvg-name="兵团七师胡杨河新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/兵团七师胡杨河新闻综合.png" x-bitrate="1068kbps" x-resolution="720x576" group-title="新闻财经",兵团七师胡杨河新闻综合
-https://liveout.btzx.com.cn/ybtkau/078syl.m3u8?id=xjbtqs1&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1766358285&ev=20250113&sign=f1f4a987d1e341d7d6b81ab59c91b760
-#EXTINF:-1 tvg-id="兵团五师双河新闻综合" tvg-name="兵团五师双河新闻综合" tvg-logo="https://livecdn.zbds.org/logo/兵团五师双河新闻综合.png" x-bitrate="1258kbps" x-resolution="720x576" group-title="新闻财经",兵团五师双河新闻综合
-http://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?fbl=
-#EXTINF:-1 tvg-name="兵团五师双河新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/兵团五师双河新闻综合.png" x-bitrate="1245kbps" x-resolution="720x576" group-title="新闻财经",兵团五师双河新闻综合
-https://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?id=xjshtv1&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1789337838&ev=20250113&sign=10f8cd097921844b07e27843c26fdb49
-#EXTINF:-1 tvg-name="兵团五师双河新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/兵团五师双河新闻综合.png" x-bitrate="1245kbps" x-resolution="720x576" group-title="新闻财经",兵团五师双河新闻综合
-https://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?id=xjshtv1&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1773001944&ev=20250113&sign=a0bd3c1f2d736da50d7c35f79d529dad
-#EXTINF:-1 tvg-name="兵团五师双河新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/兵团五师双河新闻综合.png" x-bitrate="1245kbps" x-resolution="720x576" group-title="新闻财经",兵团五师双河新闻综合
-https://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?id=xjshtv1&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1791155630&ev=20250113&sign=56b2383c487581062f377735b2cc5011
-#EXTINF:-1 tvg-name="兵团五师双河新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/兵团五师双河新闻综合.png" x-bitrate="1245kbps" x-resolution="720x576" group-title="新闻财经",兵团五师双河新闻综合
-https://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?id=xjshtv1&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1780867049&ev=20250113&sign=38050470188ef52b02c9bb942a90e13f
-#EXTINF:-1 tvg-name="兵团五师双河新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/兵团五师双河新闻综合.png" x-bitrate="1208kbps" x-resolution="720x576" group-title="新闻财经",兵团五师双河新闻综合
-https://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?id=xjshtv1&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1794788564&ev=20250113&sign=f011a4a588103cd3853b730f9c934dfd
-#EXTINF:-1 tvg-name="兵团五师双河新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/兵团五师双河新闻综合.png" x-bitrate="1339kbps" x-resolution="720x576" group-title="新闻财经",兵团五师双河新闻综合
-https://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?id=xjshtv1&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1791762095&ev=20250113&sign=c658e167fefc732ac2162893f30d86a9
-#EXTINF:-1 tvg-name="兵团五师双河新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/兵团五师双河新闻综合.png" x-bitrate="1269kbps" x-resolution="720x576" group-title="新闻财经",兵团五师双河新闻综合
-http://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?zxinjd
-#EXTINF:-1 tvg-name="兵团五师双河新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/兵团五师双河新闻综合.png" x-bitrate="1269kbps" x-resolution="720x576" group-title="新闻财经",兵团五师双河新闻综合
-https://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?id=xjshtv1&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1779052176&ev=20250113&sign=de292b5986b17b1d0daaac1f7114baf6
-#EXTINF:-1 tvg-name="兵团五师双河新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/兵团五师双河新闻综合.png" x-bitrate="1339kbps" x-resolution="720x576" group-title="新闻财经",兵团五师双河新闻综合
-https://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?id=xjshtv1&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1796609207&ev=20250113&sign=656124901116f945685d90469d6cccb3
-#EXTINF:-1 tvg-name="兵团五师双河新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/兵团五师双河新闻综合.png" x-bitrate="1339kbps" x-resolution="720x576" group-title="新闻财经",兵团五师双河新闻综合
-https://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?id=xjshtv1&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1788732239&ev=20250113&sign=22164bc73138205adeccb384c508a169
-#EXTINF:-1 tvg-name="兵团五师双河新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/兵团五师双河新闻综合.png" x-bitrate="1339kbps" x-resolution="720x576" group-title="新闻财经",兵团五师双河新闻综合
-https://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?id=xjshtv1&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1768163344&ev=20250113&sign=75fac302259a1215f2205b2433c98a1e
-#EXTINF:-1 tvg-name="兵团五师双河新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/兵团五师双河新闻综合.png" x-bitrate="1339kbps" x-resolution="720x576" group-title="新闻财经",兵团五师双河新闻综合
-https://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?id=xjshtv1&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1794181202&ev=20250113&sign=916b39c77a70e1fc75cd855447e6a164
-#EXTINF:-1 tvg-id="兵团五师双河新闻综合" tvg-name="兵团五师双河新闻综合" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%85%B5%E5%9B%A2%E4%BA%94%E5%B8%88%E5%8F%8C%E6%B2%B3%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" x-bitrate="1339kbps" x-resolution="720x576" group-title="新闻财经",兵团五师双河新闻综合
-https://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?zxinjd
-#EXTINF:-1 tvg-id="兵团五师双河新闻综合" tvg-name="兵团五师双河新闻综合" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%85%B5%E5%9B%A2%E4%BA%94%E5%B8%88%E5%8F%8C%E6%B2%B3%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" x-bitrate="1339kbps" x-resolution="720x576" group-title="新闻财经",兵团五师双河新闻综合
-https://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8
-#EXTINF:-1 tvg-name="新疆1" tvg-logo="https://live.fanmingming.com/tv/%E6%96%B0%E7%96%861.png" x-bitrate="4220kbps" x-resolution="1920x1080" group-title="地方频道",新疆1
+#EXTINF:-1 tvg-name="新疆1" tvg-logo="https://live.fanmingming.com/tv/%E6%96%B0%E7%96%861.png" x-bitrate="4221kbps" x-resolution="1920x1080" group-title="地方频道",新疆1
 http://110.72.58.126:8181/tsfile/live/1024_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="新疆2" tvg-logo="https://live.fanmingming.com/tv/%E6%96%B0%E7%96%862.png" x-bitrate="4221kbps" x-resolution="1920x1080" group-title="地方频道",新疆2
 http://110.72.58.126:8181/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="新疆3" tvg-logo="https://live.fanmingming.com/tv/%E6%96%B0%E7%96%863.png" x-bitrate="4221kbps" x-resolution="1920x1080" group-title="地方频道",新疆3
 http://110.72.58.126:8181/tsfile/live/1031_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="新疆4" tvg-logo="https://live.fanmingming.com/tv/%E6%96%B0%E7%96%864.png" x-bitrate="234kbps" x-resolution="1920x1080" group-title="地方频道",新疆4
+#EXTINF:-1 tvg-name="新疆4" tvg-logo="https://live.fanmingming.com/tv/%E6%96%B0%E7%96%864.png" x-bitrate="236kbps" x-resolution="1920x1080" group-title="地方频道",新疆4
 http://110.72.58.126:8181/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="新疆5" tvg-logo="https://live.fanmingming.com/tv/%E6%96%B0%E7%96%865.png" x-bitrate="4221kbps" x-resolution="1920x1080" group-title="地方频道",新疆5
 http://110.72.58.126:8181/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="新疆9" tvg-logo="https://live.fanmingming.com/tv/%E6%96%B0%E7%96%869.png" group-title="地方频道",新疆9
 http://110.72.58.126:8181/tsfile/live/1019_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="新疆汉语影视" x-bitrate="283kbps" x-resolution="1280x720" group-title="地方频道",新疆汉语影视
-http://107.150.60.122/live/xjtv6.m3u8
-#EXTINF:-1 tvg-id="新疆奎屯汉语综合" tvg-name="奎屯汉语" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%96%B0%E7%96%86%E5%A5%8E%E5%B1%AF%E6%B1%89%E8%AF%AD%E7%BB%BC%E5%90%88.png" x-bitrate="1538kbps" x-resolution="1920x1080" group-title="地方频道",新疆奎屯汉语综合
+#EXTINF:-1 tvg-id="新疆奎屯汉语综合" tvg-name="新疆奎屯汉语综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/新疆奎屯汉语综合.png" x-bitrate="1538kbps" x-resolution="1920x1080" group-title="地方频道",新疆奎屯汉语综合
 http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd
-#EXTINF:-1 tvg-id="奎屯汉语综合" tvg-name="奎屯汉语综合" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%96%B0%E7%96%86%E5%A5%8E%E5%B1%AF%E6%B1%89%E8%AF%AD%E7%BB%BC%E5%90%88.png" x-bitrate="1548kbps" group-title="地方频道",新疆奎屯汉语综合
-http://218.84.12.186:8001/hls/main/playlist.m3u8
-#EXTINF:-1 tvg-name="兵团九师综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/兵团九师综合.png" x-bitrate="4339kbps" x-resolution="1920x1080" group-title="其他频道",兵团九师综合
+#EXTINF:-1 tvg-name="兵团九师综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/兵团九师综合.png" x-bitrate="4424kbps" x-resolution="1920x1080" group-title="其他频道",兵团九师综合
 http://liveout.btzx.com.cn/3pyc0h/dbfvwu.m3u8
 #EXTINF:-1 tvg-id="兵团卫" tvg-name="兵团卫" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/兵团卫.png" x-bitrate="5424kbps" x-resolution="1920x1080" group-title="其他频道",兵团卫
 http://120.198.95.220:9901/tsfile/live/1062_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-name="兵团卫" x-bitrate="5424kbps" x-resolution="1920x1080" group-title="其他频道",兵团卫
 http://120.198.95.220:9901/tsfile/live/1062_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="兵团五师双河影" tvg-name="兵团五师双河影" tvg-logo="https://tb.zbds.top/logo/兵团五师双河影.png" x-bitrate="353kbps" x-resolution="1280x720" group-title="其他频道",兵团五师双河影
+#EXTINF:-1 tvg-id="兵团五师双河影" tvg-name="兵团五师双河影" tvg-logo="https://tb.zbds.top/logo/兵团五师双河影.png" x-bitrate="353kbps" x-resolution="2048x1080" group-title="其他频道",兵团五师双河影
 https://liveout.btzx.com.cn/62ds9e/6o77s4.m3u8?zxinjd
-#EXTINF:-1 tvg-name="兵团五师双河影" tvg-logo="https://tb.zbds.top/logo/兵团五师双河影.png" x-bitrate="576kbps" x-resolution="1280x720" group-title="其他频道",兵团五师双河影
+#EXTINF:-1 tvg-name="兵团五师双河影" tvg-logo="https://tb.zbds.top/logo/兵团五师双河影.png" x-bitrate="576kbps" x-resolution="720x480" group-title="其他频道",兵团五师双河影
 http://liveout.btzx.com.cn/62ds9e/6o77s4.m3u8?zxinjd
-#EXTINF:-1 tvg-id="xjshtv2" tvg-name="兵团五师双河影视" tvg-logo="http://tb.91kds.cn/tb/xjshtv.jpg" x-bitrate="703kbps" x-resolution="1280x720" group-title="其他频道",兵团五师双河影视
+#EXTINF:-1 tvg-id="xjshtv2" tvg-name="兵团五师双河影视" tvg-logo="http://tb.91kds.cn/tb/xjshtv.jpg" x-bitrate="703kbps" x-resolution="2048x1080" group-title="其他频道",兵团五师双河影视
 https://liveout.btzx.com.cn/62ds9e/6o77s4.m3u8
 #EXTINF:-1 tvg-id="1" tvg-name="刀郎《2007 乌鲁木齐十周年演唱会 完整版》" tvg-logo="./pic/logos刀郎《2007 乌鲁木齐十周年演唱会 完整版》.png" x-bitrate="3200kbps" x-resolution="1280x720" group-title="其他频道",刀郎《2007 乌鲁木齐十周年演唱会 完整版》
 https://vd4.bdstatic.com/mda-nmsk6gmfyex21hr1/360p/h264/1672150647837878589/mda-nmsk6gmfyex21hr1.mp4
 #EXTINF:-1 tvg-id="喀什综合" tvg-name="喀什综合" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/喀什综合.png" x-bitrate="1275kbps" x-resolution="720x576" group-title="其他频道",喀什综合
 https://hls.quklive.com/live/play-sh-21.quklive.com/1777450703585117.m3u8?auth_key=2092810703-bca859063ba54d7e86a4f4062063ad93-0-50d562a8a9d92d1164de92cb6d54daea
-#EXTINF:-1 tvg-name="新疆-新疆汉语新闻广播" x-bitrate="233kbps" x-resolution="1920x1080" group-title="新闻财经",新疆-新疆汉语新闻广播
+#EXTINF:-1 tvg-name="新疆-新疆汉语新闻广播" x-bitrate="234kbps" x-resolution="1920x1080" group-title="新闻财经",新疆-新疆汉语新闻广播
 http://satellitepull.cnr.cn/live/wxxjxwgb/playlist.m3u8
-#EXTINF:-1 tvg-name="新疆-新疆文化旅游广播" x-bitrate="219kbps" group-title="音乐综艺",新疆-新疆文化旅游广播
+#EXTINF:-1 tvg-name="新疆新闻广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/新疆新闻广播.png" x-bitrate="132kbps" group-title="新闻财经",新疆新闻广播
+https://radio.0472.org/?id=624
+#EXTINF:-1 tvg-name="新疆-新疆文化旅游广播" x-bitrate="232kbps" group-title="音乐综艺",新疆-新疆文化旅游广播
 http://satellitepull.cnr.cn/live/wxxjsjcgb/playlist.m3u8
 #EXTINF:-1 tvg-name="新疆-阿克苏汉语广播" group-title="地方频道",新疆-阿克苏汉语广播
 http://live.xmcdn.com/live/2681/64.m3u8
+#EXTINF:-1 tvg-name="新疆哈语广播" x-bitrate="228kbps" group-title="地方频道",新疆哈语广播
+https://satellitepull.cnr.cn/live/wxxjhygb/playlist.m3u8
+#EXTINF:-1 tvg-name="新疆交通广播" x-bitrate="226kbps" group-title="地方频道",新疆交通广播
+https://satellitepull.cnr.cn/live/wxxjjtgb/playlist.m3u8
+#EXTINF:-1 tvg-name="新疆柯尔克孜语广播" x-bitrate="228kbps" group-title="地方频道",新疆柯尔克孜语广播
+https://satellitepull.cnr.cn/live/wxxjkygb/playlist.m3u8
 #EXTINF:-1 tvg-name="新疆绿色广播" x-bitrate="233kbps" x-resolution="1920x1080" group-title="地方频道",新疆绿色广播
 http://45.192.97.170:8880/play/1463.m3u8
+#EXTINF:-1 tvg-name="新疆绿色广播" x-bitrate="226kbps" group-title="地方频道",新疆绿色广播
+https://satellitepull.cnr.cn/live/wxxjlsgb/playlist.m3u8
+#EXTINF:-1 tvg-name="新疆蒙语广播" x-bitrate="232kbps" group-title="地方频道",新疆蒙语广播
+https://satellitepull.cnr.cn/live/wxxjmygb/playlist.m3u8
+#EXTINF:-1 tvg-name="新疆私家车广播" x-bitrate="228kbps" group-title="地方频道",新疆私家车广播
+https://satellitepull.cnr.cn/live/wxxjsjcgb/playlist.m3u8
+#EXTINF:-1 tvg-name="新疆私家车广播 FM92.9" group-title="地方频道",新疆私家车广播 FM92.9
+http://ls.qingting.fm/live/1909.m3u8
 #EXTINF:-1 tvg-name="新疆-UrumtsiNewsRadio" group-title="地方频道",新疆-UrumtsiNewsRadio
 http://ls.qingting.fm/live/1918.m3u8
 #EXTINF:-1 tvg-name="新疆-UrumtsiTourist&MusicRadio" group-title="地方频道",新疆-UrumtsiTourist&MusicRadio
@@ -220,9 +156,21 @@ http://ls.qingting.fm/live/1920.m3u8
 http://ls.qingting.fm/live/1919.m3u8
 #EXTINF:-1 tvg-name="新疆-UrumtsiUyghurRadio" group-title="地方频道",新疆-UrumtsiUyghurRadio
 http://ls.qingting.fm/live/1923.m3u8
+#EXTINF:-1 tvg-name="新疆维吾尔语交通文艺广播" x-bitrate="233kbps" group-title="地方频道",新疆维吾尔语交通文艺广播
+https://satellitepull.cnr.cn/live/wxxjwyjtwygb/playlist.m3u8
+#EXTINF:-1 tvg-name="新疆维语综合广播" x-bitrate="233kbps" group-title="地方频道",新疆维语综合广播
+https://satellitepull.cnr.cn/live/wxxjwyzhgb/playlist.m3u8
 #EXTINF:-1 tvg-name="新疆-新疆交通广播" x-bitrate="235kbps" x-resolution="1920x1080" group-title="地方频道",新疆-新疆交通广播
 http://satellitepull.cnr.cn/live/wxxjjtgb/playlist.m3u8
-#EXTINF:-1 tvg-name="新疆-新疆蒙语广播" x-bitrate="224kbps" group-title="地方频道",新疆-新疆蒙语广播
+#EXTINF:-1 tvg-name="新疆-新疆柯语广播" x-bitrate="225kbps" group-title="地方频道",新疆-新疆柯语广播
+http://satellitepull.cnr.cn/live/wxxjkygb/playlist.m3u8
+#EXTINF:-1 tvg-name="新疆-新疆蒙语广播" x-bitrate="235kbps" group-title="地方频道",新疆-新疆蒙语广播
 http://satellitepull.cnr.cn/live/wxxjmygb/playlist.m3u8
+#EXTINF:-1 tvg-name="兵团综合广播" x-bitrate="227kbps" group-title="其他频道",兵团综合广播
+https://satellitepull.cnr.cn/live/wxbtzs/playlist.m3u8
+#EXTINF:-1 tvg-name="喀什广播电视台综合广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/喀什广播电视台综合广播.png" x-bitrate="132kbps" group-title="其他频道",喀什广播电视台综合广播
+https://radio.0472.org/?id=2408
+#EXTINF:-1 tvg-name="乌鲁木齐维吾尔语广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/乌鲁木齐维吾尔语广播.png" x-bitrate="132kbps" group-title="其他频道",乌鲁木齐维吾尔语广播
+https://radio.0472.org/?id=2301
 #EXTINF:-1 tvg-name="伊犁广播电视台哈萨克语综合广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/伊犁广播电视台哈萨克语综合广播.png" x-bitrate="132kbps" group-title="其他频道",伊犁广播电视台哈萨克语综合广播
 https://radio.0472.org/?id=1885
