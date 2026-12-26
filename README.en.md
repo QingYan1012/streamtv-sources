@@ -179,13 +179,13 @@ Recorded releases in 30 days · Domestic delivery **8.7% (2/23)** · On time (<6
 
 Stable feeds require a current pass, ≥3 tests in 7 days with ≥80% passes, and ≥70% in 30 days. Tracking starts at rollout.
 
-**Gcore CDN** · 21/113 matching files · 2026-12-26 10:26 UTC+8 · [JSON](docs/dashboard/delivery.json)
+**Gcore CDN** · 21/113 matching files · 2026-12-26 11:27 UTC+8 · [JSON](docs/dashboard/delivery.json)
 
 | Mirror | Passed | Preferred | Median | Max age | Max failure streak | Recovered |
 |---|---|---|---|---|---|---|
-| Gcore | 21/113 | 21 | 629 ms | 610 min | 4 | 2026-12-26 10:25 |
+| Gcore | 21/113 | 21 | 62 ms | 610 min | 5 | 2026-12-26 10:25 |
 | GitHub Raw | 113/113 | 92 | 1053 ms | — | 0 | 2026-12-26 10:26 |
-| Fastly | 34/113 | 0 | 783 ms | 693 min | 3 | 2026-12-26 10:26 |
+| Fastly | 34/113 | 0 | 264 ms | 631 min | 4 | 2026-12-26 10:26 |
 | jsDelivr | 113/113 | 0 | 1522 ms | 1 min | 0 | 2026-12-26 10:26 |
 | Gcore SHA | 113/113 | 0 | 1582 ms | 1 min | 0 | 2026-12-26 10:26 |
 

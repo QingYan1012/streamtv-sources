@@ -179,13 +179,13 @@ https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/ov
 
 안정판은 이번 검사 통과, 7일 3회 이상 및 80% 이상, 30일 70% 이상이 필요합니다. 도입일부터 집계합니다.
 
-**Gcore CDN** · 21/113 파일 일치 · 2026-12-26 10:26 UTC+8 · [JSON](docs/dashboard/delivery.json)
+**Gcore CDN** · 21/113 파일 일치 · 2026-12-26 11:27 UTC+8 · [JSON](docs/dashboard/delivery.json)
 
 | 미러 | 통과 | 우선 | 중앙값 | 최대 경과 | 최대 연속 실패 | 최근 복구 |
 |---|---|---|---|---|---|---|
-| Gcore | 21/113 | 21 | 629 ms | 610 min | 4 | 2026-12-26 10:25 |
+| Gcore | 21/113 | 21 | 62 ms | 610 min | 5 | 2026-12-26 10:25 |
 | GitHub Raw | 113/113 | 92 | 1053 ms | — | 0 | 2026-12-26 10:26 |
-| Fastly | 34/113 | 0 | 783 ms | 693 min | 3 | 2026-12-26 10:26 |
+| Fastly | 34/113 | 0 | 264 ms | 631 min | 4 | 2026-12-26 10:26 |
 | jsDelivr | 113/113 | 0 | 1522 ms | 1 min | 0 | 2026-12-26 10:26 |
 | Gcore SHA | 113/113 | 0 | 1582 ms | 1 min | 0 | 2026-12-26 10:26 |
 

@@ -179,13 +179,13 @@ https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/ov
 
 稳定版仅收录本轮通过、近 7 天至少实测 3 次且通过率 ≥80%、近 30 天通过率 ≥70% 的线路。数据从功能上线开始累积。
 
-**Gcore CDN** · 21/113 与发布文件一致 · 2026-12-26 10:26 UTC+8 · [JSON](docs/dashboard/delivery.json)
+**Gcore CDN** · 21/113 与发布文件一致 · 2026-12-26 11:27 UTC+8 · [JSON](docs/dashboard/delivery.json)
 
 | 镜像 | 通过 | 首选 | 耗时中位数 | 最大缓存年龄 | 最长连续失败 | 最近恢复 |
 |---|---|---|---|---|---|---|
-| Gcore | 21/113 | 21 | 629 ms | 610 min | 4 | 2026-12-26 10:25 |
+| Gcore | 21/113 | 21 | 62 ms | 610 min | 5 | 2026-12-26 10:25 |
 | GitHub Raw | 113/113 | 92 | 1053 ms | — | 0 | 2026-12-26 10:26 |
-| Fastly | 34/113 | 0 | 783 ms | 693 min | 3 | 2026-12-26 10:26 |
+| Fastly | 34/113 | 0 | 264 ms | 631 min | 4 | 2026-12-26 10:26 |
 | jsDelivr | 113/113 | 0 | 1522 ms | 1 min | 0 | 2026-12-26 10:26 |
 | Gcore SHA | 113/113 | 0 | 1582 ms | 1 min | 0 | 2026-12-26 10:26 |
 

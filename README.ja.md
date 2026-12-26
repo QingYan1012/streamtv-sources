@@ -179,13 +179,13 @@ https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/ov
 
 安定版は今回合格、7 日で 3 回以上かつ 80% 以上、30 日で 70% 以上。導入時から集計。
 
-**Gcore CDN** · 21/113 ファイル一致 · 2026-12-26 10:26 UTC+8 · [JSON](docs/dashboard/delivery.json)
+**Gcore CDN** · 21/113 ファイル一致 · 2026-12-26 11:27 UTC+8 · [JSON](docs/dashboard/delivery.json)
 
 | ミラー | 合格 | 優先 | 中央値 | 最大経過 | 最大連続失敗 | 最終復旧 |
 |---|---|---|---|---|---|---|
-| Gcore | 21/113 | 21 | 629 ms | 610 min | 4 | 2026-12-26 10:25 |
+| Gcore | 21/113 | 21 | 62 ms | 610 min | 5 | 2026-12-26 10:25 |
 | GitHub Raw | 113/113 | 92 | 1053 ms | — | 0 | 2026-12-26 10:26 |
-| Fastly | 34/113 | 0 | 783 ms | 693 min | 3 | 2026-12-26 10:26 |
+| Fastly | 34/113 | 0 | 264 ms | 631 min | 4 | 2026-12-26 10:26 |
 | jsDelivr | 113/113 | 0 | 1522 ms | 1 min | 0 | 2026-12-26 10:26 |
 | Gcore SHA | 113/113 | 0 | 1582 ms | 1 min | 0 | 2026-12-26 10:26 |
 
