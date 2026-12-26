@@ -36,6 +36,31 @@ class RegionalTests(unittest.TestCase):
         return [u for u in (self.folder/(key+".m3u")).read_text(encoding="utf8").splitlines()
                 if u.startswith("http")]
 
+    def test_hongkong_isolated_and_retained(self):
+        r.combine(self.root, {}, self.rows, self.os, hongkong=self.data(2,3))
+        old = json.loads(self.status.read_bytes())
+        self.assertEqual(self.urls("hongkong_global"), [self.rows[3][1]])
+        self.assertEqual(old["regions"]["hongkong"]["cross_passed"], 1)
+        self.assertEqual(old["regions"]["domestic"]["state"], "unavailable")
+        self.assertNotIn("global", old["categories"])
+        self.assertTrue((self.folder/".history-hongkong.json").exists())
+        r.combine(self.root, old, self.rows, self.os, self.cn)
+        self.assertEqual(json.loads(self.status.read_bytes())["regions"]["hongkong"]["state"], "stale")
+        self.assertEqual(self.urls("hongkong_global"), [self.rows[3][1]])
+
+    def test_three_regions(self):
+        r.combine(self.root, {}, self.rows, self.os, self.cn, hongkong=self.data(3,0))
+        self.assertEqual(set(self.urls("hongkong_global")), {self.rows[i][1] for i in [0,3]})
+        self.assertEqual(set(self.urls("global")), {self.rows[i][1] for i in [0,1]})
+        for key in r.HK_PACKS:
+            self.assertTrue((self.folder/(key+".txt")).is_file())
+
+    def test_hk_disabled(self):
+        r.save(self.root/r.REQUEST, {"id":"1-1"})
+        with patch.object(r, "relay", return_value=42), patch.object(r, "candidates") as probe:
+            self.assertEqual(r.node_once("x/y", 16, None, self.root, "hongkong"), 42)
+            probe.assert_not_called()
+
     def test_rank_and_intersection(self):
         r.combine(self.root, {}, self.rows, self.os, self.cn)
         for key in r.PACKS:

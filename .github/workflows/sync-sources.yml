@@ -5,6 +5,9 @@ on:
     branches: [main]
     paths:
       - 'scripts/release_slot.py'
+      - 'scripts/delivery.py'
+      - 'scripts/mirror_health.py'
+      - 'scripts/smart.py'
       - 'scripts/sync.py'
       - 'scripts/regional.py'
       - 'scripts/v4_engine.py'
@@ -15,12 +18,16 @@ on:
       - 'index_pages.txt'
       - '.github/workflows/sync-sources.yml'
   schedule:
-    # Prepare one hour early. The release-time trigger also recovers missed builds.
+    # Open preparation 105 minutes ahead. Keep the original publication times.
+    - cron: '52 5,11,17,23 * * *'
+    - cron: '11 0,6,12,18 * * *'
     - cron: '37 0,6,12,18 * * *'
+    # Check the same slot again after eight minutes if the first trigger was delayed.
+    - cron: '45 0,6,12,18 * * *'
     - cron: '37 1,7,13,19 * * *'
     # Staggered +2.5h self-healing watchdog: exits in 2s when primary succeeded, runs full sync if primary was dropped/failed
     - cron: '07 4,10,16,22 * * *'
-    # 30-minute off-peak self-healing heartbeats (:23 & :53): immune to multi-slot GitHub cron drops, exits in ~3s when the current slot is complete
+    # Half-hour fallback checks exit when the current slot is complete.
     - cron: '23 * * * *'
     - cron: '53 * * * *'
   workflow_dispatch:
@@ -33,7 +40,7 @@ on:
       workers:
         description: 'Async 2-hop probing concurrency'
         required: false
-        default: '320'
+        default: '256'
         type: string
       max_auto_upstreams:
         description: 'Max yield-ranked auto-discovered upstreams retained'
@@ -90,14 +97,24 @@ jobs:
         if: steps.gate.outputs.slot != ''
         run: python -m unittest discover -s tests -v
 
+      - name: Ensure FFmpeg is available for overseas samples
+        if: steps.gate.outputs.slot != ''
+        run: |
+          if ! command -v ffmpeg >/dev/null; then
+            timeout 90s sudo bash -ec 'apt-get -qq update && apt-get -qq install -y --no-install-recommends ffmpeg' ||
+              echo "::warning::FFmpeg installation failed or timed out. Continuing with media checks."
+          fi
+
       - name: Global discover (GitHub/GitLab/Codeberg/Gist/Web/Index), 2-hop probe & package
         if: steps.gate.outputs.slot != ''
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          HK_NODE_ENABLED: ${{ vars.HK_NODE_ENABLED || 'false' }}
           REGION_REPO: ${{ vars.REGION_REPO }}
           REGION_TOKEN: ${{ secrets.REGION_TOKEN }}
+          STREAMTV_SLOT: ${{ steps.gate.outputs.slot }}
           STREAMTV_JOB: ${{ github.run_id }}-${{ github.run_attempt }}
-          INPUT_WORKERS: ${{ inputs.workers || '320' }}
+          INPUT_WORKERS: ${{ inputs.workers || '256' }}
           INPUT_MAX: ${{ inputs.max_auto_upstreams || '300' }}
         run: |
           DISC_FLAG="--discover"
@@ -111,7 +128,7 @@ jobs:
             --workers "$INPUT_WORKERS" \
             --max-per-channel 20 \
             --max-auto-upstreams "$INPUT_MAX" \
-            --timeout 2.6 \
+            --timeout 3.0 \
             ${DISC_FLAG}
 
       - name: Package all outputs including hidden stability data
@@ -130,7 +147,7 @@ jobs:
     needs: prepare
     if: needs.prepare.outputs.slot != ''
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    timeout-minutes: 130
     permissions:
       contents: write
     env:
@@ -151,6 +168,7 @@ jobs:
       - name: Stage the verified bundle and wait for the release slot
         run: |
           cp status.json "$RUNNER_TEMP/previous.json"
+          cp live.m3u "$RUNNER_TEMP/previous.m3u"
           git rm -rq -- playlists
           tar -xf "$RUNNER_TEMP/release.tar"
           python scripts/release_slot.py wait "$SLOT"
@@ -159,22 +177,69 @@ jobs:
           python scripts/release_slot.py stamp "$SLOT" "$RUNNER_TEMP/previous.json"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add upstream.txt epg_upstream.txt epg.xml.gz index_pages.txt live.m3u live.txt adult.m3u adult.txt status.json playlists README*.md
+          git add upstream.txt epg_upstream.txt epg.xml.gz index_pages.txt live.m3u live.txt adult.m3u adult.txt status.json playlists docs/dashboard README*.md
           MSG="chore(sync): publish verified playlists for slot $SLOT"
-          if [ "$(git log -1 --format='%an')" = "github-actions[bot]" ]; then
+          if [[ "$(git log -1 --format='%an')" == "github-actions[bot]" && "$(git log -1 --format='%s')" == chore\(delivery\):* ]]; then
             git commit --amend --reset-author -m "$MSG"
           else
             git commit -m "$MSG"
           fi
           git push --force-with-lease="refs/heads/$GITHUB_REF_NAME:$BASE" origin "HEAD:refs/heads/$GITHUB_REF_NAME"
 
-          for f in live.m3u live.txt adult.m3u adult.txt epg.xml.gz epg_upstream.txt status.json upstream.txt index_pages.txt; do
-            curl -fsS "https://purge.jsdelivr.net/gh/${{ github.repository }}@${{ github.ref_name }}/${f}" >/dev/null || true
-          done
-          for k in domestic domestic_hq overseas overseas_hq global cn cn_lite cn_hq cn_ipv4 cn_ipv6 cn_cctv cn_local cn_third zh en ja ko multi; do
-            curl -fsS "https://purge.jsdelivr.net/gh/${{ github.repository }}@${{ github.ref_name }}/playlists/${k}.m3u" >/dev/null || true
-            curl -fsS "https://purge.jsdelivr.net/gh/${{ github.repository }}@${{ github.ref_name }}/playlists/${k}.txt" >/dev/null || true
-          done
-          for pm in playlists/provinces/*.m3u; do
-            [ -f "${pm}" ] && curl -fsS "https://purge.jsdelivr.net/gh/${{ github.repository }}@${{ github.ref_name }}/${pm}" >/dev/null || true
-          done
+      - name: Purge, verify and report subscription delivery
+        timeout-minutes: 12
+        run: |
+          PUBLISHED=$(git rev-parse HEAD)
+          python scripts/delivery.py
+          git add docs/dashboard/delivery.json docs/dashboard/mirror-history.json README*.md
+          if ! git diff --cached --quiet; then
+            # Keep the tested publication SHA reachable as the parent of this report.
+            git commit -m "chore(delivery): verify mirrors for $PUBLISHED"
+            git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+          fi
+
+  recheck:
+    outputs:
+      changed: ${{ steps.refresh.outputs.changed }}
+    needs: prepare
+    if: needs.prepare.outputs.slot == '' && github.ref_name == 'main' && github.event_name != 'push'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Recheck outstanding mirrors between releases
+        id: refresh
+        run: |
+          BASE=$(git rev-parse HEAD)
+          python scripts/delivery.py --recheck
+          git add docs/dashboard/delivery.json docs/dashboard/mirror-history.json README*.md
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [[ "$(git log -1 --format='%an')" == "github-actions[bot]" && "$(git log -1 --format='%s')" == chore\(delivery\):* ]]; then
+            git commit --amend --no-edit
+            git push --force-with-lease="refs/heads/main:$BASE" origin HEAD:main
+          else
+            git commit -m "chore(delivery): refresh verified mirror routes"
+            git push origin HEAD:main
+          fi
+          echo 'changed=true' >> "$GITHUB_OUTPUT"
+
+  deploy:
+    needs: [prepare, publish, recheck]
+    if: >-
+      always() && !cancelled() && github.ref == 'refs/heads/main' &&
+      (needs.publish.result == 'success' || needs.recheck.outputs.changed == 'true')
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/pages.yml

@@ -325,7 +325,10 @@ class V4UpgradesTests(unittest.TestCase):
         self.assertIn("actions: write", wf)
         self.assertIn("--reset-author", wf)
         self.assertNotIn("git pull --rebase", wf)
-        self.assertIn("github.event.workflow_run.conclusion == 'success'", pages_wf)
+        self.assertIn("workflow_call:", pages_wf)
+        self.assertIn("uses: ./.github/workflows/pages.yml", wf)
+        self.assertIn("needs.recheck.outputs.changed == 'true'", wf)
+        self.assertIn("json.load(response) == expected", pages_wf)
 
     def test_v4_06_yangshipin_protobuf_epg_decoder_and_xmltv_synthesis(self) -> None:
         def _vi(v: int) -> bytes:

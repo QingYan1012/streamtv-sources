@@ -1,0 +1,26 @@
+[Unit]
+Description=StreamTV Hong Kong regional probe
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+DynamicUser=yes
+WorkingDirectory=/opt/streamtv-hk
+Environment=REGION_REPO=QingYan1012/streamtv-relay
+Environment=HOME=/tmp
+EnvironmentFile=/etc/streamtv-hk.env
+ExecStart=/usr/bin/python3 -B -u regional.py node --region hongkong --workers 24
+Restart=on-failure
+RestartSec=30
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectSystem=strict
+ProtectHome=yes
+NoNewPrivileges=yes
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6 AF_NETLINK
+IPAddressDeny=link-local
+IPAddressDeny=169.254.169.254/32 100.100.100.200/32
+LimitNOFILE=8192
+
+[Install]
+WantedBy=multi-user.target

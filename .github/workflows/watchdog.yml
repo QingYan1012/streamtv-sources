@@ -1,0 +1,42 @@
+name: Check missed StreamTV releases
+on:
+  schedule:
+    - cron: '17 5,11,17,23 * * *'
+    - cron: '14,44 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: streamtv-standby
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 42
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            scripts
+      - name: Bridge the early scheduling window
+        run: python3 scripts/release_slot.py watch
+      - name: Check the latest main release after any wait
+        id: gate
+        run: |
+          git fetch --depth=1 origin main
+          git show FETCH_HEAD:status.json > status.json
+          python3 scripts/release_slot.py gate
+      - name: Request a missing build only when idle
+        if: steps.gate.outputs.slot != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          active=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/sync-sources.yml/runs?per_page=30" --jq '[.workflow_runs[] | select(.status != "completed")] | length')
+          if [ "$active" = 0 ]; then
+            gh workflow run sync-sources.yml --ref main
+          fi
