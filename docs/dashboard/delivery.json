@@ -4,70 +4,516 @@
     "adult.m3u": "mismatch",
     "adult.txt": "mismatch",
     "epg.xml.gz": "mismatch",
+    "epg_upstream.txt": "mismatch",
+    "live.m3u": "mismatch",
+    "live.txt": "mismatch",
+    "playlists/cn.m3u": "mismatch",
+    "playlists/cn.txt": "mismatch",
     "playlists/cn_cctv.m3u": "mismatch",
+    "playlists/cn_cctv.txt": "mismatch",
+    "playlists/cn_hq.m3u": "mismatch",
+    "playlists/cn_hq.txt": "mismatch",
+    "playlists/cn_ipv4.m3u": "mismatch",
+    "playlists/cn_ipv4.txt": "mismatch",
+    "playlists/cn_ipv6.m3u": "mismatch",
+    "playlists/cn_ipv6.txt": "mismatch",
     "playlists/cn_lite.m3u": "mismatch",
+    "playlists/cn_lite.txt": "mismatch",
+    "playlists/cn_local.m3u": "mismatch",
+    "playlists/cn_local.txt": "mismatch",
+    "playlists/cn_third.m3u": "mismatch",
+    "playlists/cn_third.txt": "mismatch",
+    "playlists/en.m3u": "mismatch",
+    "playlists/en.txt": "mismatch",
+    "playlists/ja.m3u": "mismatch",
+    "playlists/ja.txt": "mismatch",
+    "playlists/ko.m3u": "mismatch",
+    "playlists/ko.txt": "mismatch",
+    "playlists/multi.m3u": "mismatch",
+    "playlists/multi.txt": "mismatch",
     "playlists/overseas.m3u": "mismatch",
     "playlists/overseas.txt": "mismatch",
+    "playlists/overseas_hq.m3u": "mismatch",
+    "playlists/overseas_hq.txt": "mismatch",
     "playlists/overseas_stable.m3u": "mismatch",
+    "playlists/overseas_stable.txt": "mismatch",
+    "playlists/provinces/anhui.m3u": "mismatch",
+    "playlists/provinces/anhui.txt": "mismatch",
+    "playlists/provinces/beijing.m3u": "mismatch",
+    "playlists/provinces/beijing.txt": "mismatch",
+    "playlists/provinces/chongqing.m3u": "mismatch",
+    "playlists/provinces/chongqing.txt": "mismatch",
+    "playlists/provinces/fujian.m3u": "mismatch",
+    "playlists/provinces/fujian.txt": "mismatch",
+    "playlists/provinces/gansu.m3u": "mismatch",
+    "playlists/provinces/gansu.txt": "mismatch",
     "playlists/provinces/guangdong.m3u": "mismatch",
+    "playlists/provinces/guangdong.txt": "mismatch",
+    "playlists/provinces/guangxi.m3u": "mismatch",
+    "playlists/provinces/guangxi.txt": "mismatch",
+    "playlists/provinces/guizhou.m3u": "mismatch",
+    "playlists/provinces/guizhou.txt": "mismatch",
+    "playlists/provinces/hainan.m3u": "mismatch",
+    "playlists/provinces/hainan.txt": "mismatch",
+    "playlists/provinces/hebei.m3u": "mismatch",
+    "playlists/provinces/hebei.txt": "mismatch",
+    "playlists/provinces/heilongjiang.m3u": "mismatch",
+    "playlists/provinces/heilongjiang.txt": "mismatch",
+    "playlists/provinces/henan.m3u": "mismatch",
+    "playlists/provinces/henan.txt": "mismatch",
+    "playlists/provinces/hubei.m3u": "mismatch",
+    "playlists/provinces/hubei.txt": "mismatch",
+    "playlists/provinces/hunan.m3u": "mismatch",
     "playlists/provinces/hunan.txt": "mismatch",
-    "playlists/provinces/liaoning.txt": "mismatch"
+    "playlists/provinces/jiangsu.m3u": "mismatch",
+    "playlists/provinces/jiangsu.txt": "mismatch",
+    "playlists/provinces/jiangxi.m3u": "mismatch",
+    "playlists/provinces/jiangxi.txt": "mismatch",
+    "playlists/provinces/jilin.m3u": "mismatch",
+    "playlists/provinces/jilin.txt": "mismatch",
+    "playlists/provinces/liaoning.m3u": "mismatch",
+    "playlists/provinces/liaoning.txt": "mismatch",
+    "playlists/provinces/neimenggu.m3u": "mismatch",
+    "playlists/provinces/neimenggu.txt": "mismatch",
+    "playlists/provinces/ningxia.m3u": "mismatch",
+    "playlists/provinces/ningxia.txt": "mismatch",
+    "playlists/provinces/qinghai.m3u": "mismatch",
+    "playlists/provinces/qinghai.txt": "mismatch",
+    "playlists/provinces/shaanxi.m3u": "mismatch",
+    "playlists/provinces/shaanxi.txt": "mismatch",
+    "playlists/provinces/shandong.m3u": "mismatch",
+    "playlists/provinces/shandong.txt": "mismatch",
+    "playlists/provinces/shanghai.m3u": "mismatch",
+    "playlists/provinces/shanghai.txt": "mismatch",
+    "playlists/provinces/shanxi.m3u": "mismatch",
+    "playlists/provinces/shanxi.txt": "mismatch",
+    "playlists/provinces/sichuan.m3u": "mismatch",
+    "playlists/provinces/sichuan.txt": "mismatch",
+    "playlists/provinces/tianjin.m3u": "mismatch",
+    "playlists/provinces/tianjin.txt": "mismatch",
+    "playlists/provinces/xinjiang.m3u": "mismatch",
+    "playlists/provinces/xinjiang.txt": "mismatch",
+    "playlists/provinces/xizang.m3u": "mismatch",
+    "playlists/provinces/xizang.txt": "mismatch",
+    "playlists/provinces/yunnan.m3u": "mismatch",
+    "playlists/provinces/yunnan.txt": "mismatch",
+    "playlists/provinces/zhejiang.m3u": "mismatch",
+    "playlists/provinces/zhejiang.txt": "mismatch",
+    "playlists/zh.m3u": "mismatch",
+    "playlists/zh.txt": "mismatch",
+    "status.json": "mismatch",
+    "upstream.txt": "mismatch"
   },
-  "release": "2026-12-23T02:23:13.783059+00:00",
-  "checked_at": "2026-12-23T02:45:37.945430+00:00",
   "alternatives": {
-    "epg_upstream.txt": {
+    "adult.m3u": {
+      "raw": false,
       "fastly": true
     },
-    "index_pages.txt": {
+    "adult.txt": {
+      "raw": true,
+      "fastly": false
+    },
+    "epg.xml.gz": {
+      "raw": false,
+      "fastly": false
+    },
+    "epg_upstream.txt": {
+      "raw": true,
       "fastly": true
     },
     "live.m3u": {
-      "fastly": false
+      "raw": true,
+      "fastly": true
     },
     "live.txt": {
-      "fastly": true
+      "raw": false,
+      "fastly": false
     },
     "playlists/cn.m3u": {
-      "fastly": true
+      "raw": true,
+      "fastly": false
     },
     "playlists/cn.txt": {
-      "fastly": true
+      "raw": false,
+      "fastly": false
+    },
+    "playlists/cn_cctv.m3u": {
+      "raw": true,
+      "fastly": false
     },
     "playlists/cn_cctv.txt": {
-      "fastly": true
+      "raw": false,
+      "fastly": false
     },
     "playlists/cn_hq.m3u": {
-      "fastly": true
+      "raw": false,
+      "fastly": false
     },
     "playlists/cn_hq.txt": {
+      "raw": true,
       "fastly": true
     },
     "playlists/cn_ipv4.m3u": {
+      "raw": true,
       "fastly": false
     },
     "playlists/cn_ipv4.txt": {
+      "raw": true,
       "fastly": true
     },
     "playlists/cn_ipv6.m3u": {
-      "fastly": true
+      "raw": false,
+      "fastly": false
     },
     "playlists/cn_ipv6.txt": {
-      "fastly": true
+      "raw": false,
+      "fastly": false
+    },
+    "playlists/cn_lite.m3u": {
+      "raw": false,
+      "fastly": false
     },
     "playlists/cn_lite.txt": {
+      "raw": false,
       "fastly": true
     },
     "playlists/cn_local.m3u": {
+      "raw": true,
       "fastly": true
     },
     "playlists/cn_local.txt": {
-      "fastly": true
+      "raw": false,
+      "fastly": false
     },
     "playlists/cn_third.m3u": {
-      "fastly": true
+      "raw": true,
+      "fastly": false
     },
     "playlists/cn_third.txt": {
+      "raw": false,
+      "fastly": true
+    },
+    "playlists/en.m3u": {
+      "raw": false,
+      "fastly": false
+    },
+    "playlists/en.txt": {
+      "raw": true,
+      "fastly": false
+    },
+    "playlists/ja.m3u": {
+      "raw": false,
+      "fastly": false
+    },
+    "playlists/ja.txt": {
+      "raw": false,
+      "fastly": false
+    },
+    "playlists/ko.m3u": {
+      "raw": true,
+      "fastly": true
+    },
+    "playlists/ko.txt": {
+      "raw": true,
+      "fastly": true
+    },
+    "playlists/multi.m3u": {
+      "raw": false,
+      "fastly": false
+    },
+    "playlists/multi.txt": {
+      "raw": false,
+      "fastly": false
+    },
+    "playlists/overseas.m3u": {
+      "raw": true,
+      "fastly": false
+    },
+    "playlists/overseas.txt": {
+      "raw": false,
+      "fastly": false
+    },
+    "playlists/overseas_hq.m3u": {
+      "raw": true,
+      "fastly": false
+    },
+    "playlists/overseas_hq.txt": {
+      "raw": true,
+      "fastly": true
+    },
+    "playlists/overseas_stable.m3u": {
+      "raw": false,
+      "fastly": false
+    },
+    "playlists/overseas_stable.txt": {
+      "raw": true,
+      "fastly": true
+    },
+    "playlists/provinces/anhui.m3u": {
+      "raw": true,
+      "fastly": false
+    },
+    "playlists/provinces/anhui.txt": {
+      "raw": false,
+      "fastly": false
+    },
+    "playlists/provinces/beijing.m3u": {
+      "raw": true,
+      "fastly": false
+    },
+    "playlists/provinces/beijing.txt": {
+      "raw": false,
+      "fastly": false
+    },
+    "playlists/provinces/chongqing.m3u": {
+      "raw": true,
+      "fastly": true
+    },
+    "playlists/provinces/chongqing.txt": {
+      "raw": false,
+      "fastly": false
+    },
+    "playlists/provinces/fujian.m3u": {
+      "raw": true,
+      "fastly": false
+    },
+    "playlists/provinces/fujian.txt": {
+      "raw": true,
+      "fastly": false
+    },
+    "playlists/provinces/gansu.m3u": {
+      "raw": false,
+      "fastly": false
+    },
+    "playlists/provinces/gansu.txt": {
+      "raw": false,
+      "fastly": false
+    },
+    "playlists/provinces/guangdong.m3u": {
+      "raw": true,
+      "fastly": false
+    },
+    "playlists/provinces/guangdong.txt": {
+      "raw": true,
+      "fastly": false
+    },
+    "playlists/provinces/guangxi.m3u": {
+      "raw": true,
+      "fastly": false
+    },
+    "playlists/provinces/guangxi.txt": {
+      "raw": true,
+      "fastly": false
+    },
+    "playlists/provinces/guizhou.m3u": {
+      "raw": true,
+      "fastly": false
+    },
+    "playlists/provinces/guizhou.txt": {
+      "raw": true,
+      "fastly": false
+    },
+    "playlists/provinces/hainan.m3u": {
+      "raw": true,
+      "fastly": false
+    },
+    "playlists/provinces/hainan.txt": {
+      "raw": false,
+      "fastly": false
+    },
+    "playlists/provinces/hebei.m3u": {
+      "raw": true,
+      "fastly": false
+    },
+    "playlists/provinces/hebei.txt": {
+      "raw": false,
+      "fastly": false
+    },
+    "playlists/provinces/heilongjiang.m3u": {
+      "raw": true,
+      "fastly": true
+    },
+    "playlists/provinces/heilongjiang.txt": {
+      "raw": false,
+      "fastly": false
+    },
+    "playlists/provinces/henan.m3u": {
+      "raw": false,
+      "fastly": true
+    },
+    "playlists/provinces/henan.txt": {
+      "raw": true,
+      "fastly": false
+    },
+    "playlists/provinces/hubei.m3u": {
+      "raw": false,
+      "fastly": false
+    },
+    "playlists/provinces/hubei.txt": {
+      "raw": true,
+      "fastly": false
+    },
+    "playlists/provinces/hunan.m3u": {
+      "raw": true,
+      "fastly": false
+    },
+    "playlists/provinces/hunan.txt": {
+      "raw": true,
+      "fastly": false
+    },
+    "playlists/provinces/jiangsu.m3u": {
+      "raw": true,
+      "fastly": false
+    },
+    "playlists/provinces/jiangsu.txt": {
+      "raw": false,
+      "fastly": false
+    },
+    "playlists/provinces/jiangxi.m3u": {
+      "raw": true,
+      "fastly": false
+    },
+    "playlists/provinces/jiangxi.txt": {
+      "raw": true,
+      "fastly": false
+    },
+    "playlists/provinces/jilin.m3u": {
+      "raw": true,
+      "fastly": true
+    },
+    "playlists/provinces/jilin.txt": {
+      "raw": false,
+      "fastly": false
+    },
+    "playlists/provinces/liaoning.m3u": {
+      "raw": true,
+      "fastly": false
+    },
+    "playlists/provinces/liaoning.txt": {
+      "raw": true,
+      "fastly": false
+    },
+    "playlists/provinces/neimenggu.m3u": {
+      "raw": true,
+      "fastly": false
+    },
+    "playlists/provinces/neimenggu.txt": {
+      "raw": true,
+      "fastly": true
+    },
+    "playlists/provinces/ningxia.m3u": {
+      "raw": false,
+      "fastly": false
+    },
+    "playlists/provinces/ningxia.txt": {
+      "raw": false,
+      "fastly": false
+    },
+    "playlists/provinces/qinghai.m3u": {
+      "raw": true,
+      "fastly": false
+    },
+    "playlists/provinces/qinghai.txt": {
+      "raw": true,
+      "fastly": false
+    },
+    "playlists/provinces/shaanxi.m3u": {
+      "raw": false,
+      "fastly": false
+    },
+    "playlists/provinces/shaanxi.txt": {
+      "raw": true,
+      "fastly": true
+    },
+    "playlists/provinces/shandong.m3u": {
+      "raw": false,
+      "fastly": false
+    },
+    "playlists/provinces/shandong.txt": {
+      "raw": false,
+      "fastly": false
+    },
+    "playlists/provinces/shanghai.m3u": {
+      "raw": true,
+      "fastly": true
+    },
+    "playlists/provinces/shanghai.txt": {
+      "raw": false,
+      "fastly": false
+    },
+    "playlists/provinces/shanxi.m3u": {
+      "raw": false,
+      "fastly": true
+    },
+    "playlists/provinces/shanxi.txt": {
+      "raw": false,
+      "fastly": false
+    },
+    "playlists/provinces/sichuan.m3u": {
+      "raw": false,
+      "fastly": false
+    },
+    "playlists/provinces/sichuan.txt": {
+      "raw": true,
+      "fastly": false
+    },
+    "playlists/provinces/tianjin.m3u": {
+      "raw": false,
+      "fastly": false
+    },
+    "playlists/provinces/tianjin.txt": {
+      "raw": false,
+      "fastly": false
+    },
+    "playlists/provinces/xinjiang.m3u": {
+      "raw": true,
+      "fastly": false
+    },
+    "playlists/provinces/xinjiang.txt": {
+      "raw": true,
+      "fastly": false
+    },
+    "playlists/provinces/xizang.m3u": {
+      "raw": true,
+      "fastly": false
+    },
+    "playlists/provinces/xizang.txt": {
+      "raw": true,
+      "fastly": false
+    },
+    "playlists/provinces/yunnan.m3u": {
+      "raw": false,
+      "fastly": true
+    },
+    "playlists/provinces/yunnan.txt": {
+      "raw": false,
+      "fastly": false
+    },
+    "playlists/provinces/zhejiang.m3u": {
+      "raw": false,
+      "fastly": true
+    },
+    "playlists/provinces/zhejiang.txt": {
+      "raw": true,
+      "fastly": false
+    },
+    "playlists/zh.m3u": {
+      "raw": false,
+      "fastly": false
+    },
+    "playlists/zh.txt": {
+      "raw": false,
+      "fastly": true
+    },
+    "status.json": {
+      "raw": false,
+      "fastly": false
+    },
+    "upstream.txt": {
+      "raw": false,
+      "fastly": false
+    },
+    "index_pages.txt": {
       "fastly": true
     },
     "playlists/domestic.m3u": {
@@ -88,12 +534,6 @@
     "playlists/domestic_stable.txt": {
       "fastly": true
     },
-    "playlists/en.m3u": {
-      "fastly": true
-    },
-    "playlists/en.txt": {
-      "fastly": true
-    },
     "playlists/global.m3u": {
       "fastly": true
     },
@@ -105,266 +545,8 @@
     },
     "playlists/global_stable.txt": {
       "fastly": true
-    },
-    "playlists/ja.m3u": {
-      "fastly": true
-    },
-    "playlists/ja.txt": {
-      "fastly": true
-    },
-    "playlists/ko.m3u": {
-      "fastly": true
-    },
-    "playlists/ko.txt": {
-      "fastly": true
-    },
-    "playlists/multi.m3u": {
-      "fastly": true
-    },
-    "playlists/multi.txt": {
-      "fastly": true
-    },
-    "playlists/overseas_hq.m3u": {
-      "fastly": true
-    },
-    "playlists/overseas_hq.txt": {
-      "fastly": true
-    },
-    "playlists/overseas_stable.txt": {
-      "fastly": true
-    },
-    "playlists/provinces/anhui.m3u": {
-      "fastly": true
-    },
-    "playlists/provinces/anhui.txt": {
-      "fastly": true
-    },
-    "playlists/provinces/beijing.m3u": {
-      "fastly": true
-    },
-    "playlists/provinces/beijing.txt": {
-      "fastly": true
-    },
-    "playlists/provinces/chongqing.m3u": {
-      "fastly": true
-    },
-    "playlists/provinces/chongqing.txt": {
-      "fastly": true
-    },
-    "playlists/provinces/fujian.m3u": {
-      "fastly": true
-    },
-    "playlists/provinces/fujian.txt": {
-      "fastly": true
-    },
-    "playlists/provinces/gansu.m3u": {
-      "fastly": true
-    },
-    "playlists/provinces/gansu.txt": {
-      "fastly": true
-    },
-    "playlists/provinces/guangdong.txt": {
-      "fastly": true
-    },
-    "playlists/provinces/guangxi.m3u": {
-      "fastly": true
-    },
-    "playlists/provinces/guangxi.txt": {
-      "fastly": true
-    },
-    "playlists/provinces/guizhou.m3u": {
-      "fastly": true
-    },
-    "playlists/provinces/guizhou.txt": {
-      "fastly": true
-    },
-    "playlists/provinces/hainan.m3u": {
-      "fastly": true
-    },
-    "playlists/provinces/hainan.txt": {
-      "fastly": true
-    },
-    "playlists/provinces/hebei.m3u": {
-      "fastly": true
-    },
-    "playlists/provinces/hebei.txt": {
-      "fastly": true
-    },
-    "playlists/provinces/heilongjiang.m3u": {
-      "fastly": true
-    },
-    "playlists/provinces/heilongjiang.txt": {
-      "fastly": true
-    },
-    "playlists/provinces/henan.m3u": {
-      "fastly": true
-    },
-    "playlists/provinces/henan.txt": {
-      "fastly": true
-    },
-    "playlists/provinces/hubei.m3u": {
-      "fastly": true
-    },
-    "playlists/provinces/hubei.txt": {
-      "fastly": true
-    },
-    "playlists/provinces/hunan.m3u": {
-      "fastly": true
-    },
-    "playlists/provinces/jiangsu.m3u": {
-      "fastly": true
-    },
-    "playlists/provinces/jiangsu.txt": {
-      "fastly": true
-    },
-    "playlists/provinces/jiangxi.m3u": {
-      "fastly": true
-    },
-    "playlists/provinces/jiangxi.txt": {
-      "fastly": true
-    },
-    "playlists/provinces/jilin.m3u": {
-      "fastly": true
-    },
-    "playlists/provinces/jilin.txt": {
-      "fastly": true
-    },
-    "playlists/provinces/liaoning.m3u": {
-      "fastly": true
-    },
-    "playlists/provinces/neimenggu.m3u": {
-      "fastly": true
-    },
-    "playlists/provinces/neimenggu.txt": {
-      "fastly": true
-    },
-    "playlists/provinces/ningxia.m3u": {
-      "fastly": true
-    },
-    "playlists/provinces/ningxia.txt": {
-      "fastly": true
-    },
-    "playlists/provinces/qinghai.m3u": {
-      "fastly": true
-    },
-    "playlists/provinces/qinghai.txt": {
-      "fastly": true
-    },
-    "playlists/provinces/shaanxi.m3u": {
-      "fastly": true
-    },
-    "playlists/provinces/shaanxi.txt": {
-      "fastly": true
-    },
-    "playlists/provinces/shandong.m3u": {
-      "fastly": true
-    },
-    "playlists/provinces/shandong.txt": {
-      "fastly": true
-    },
-    "playlists/provinces/shanghai.m3u": {
-      "fastly": true
-    },
-    "playlists/provinces/shanghai.txt": {
-      "fastly": true
-    },
-    "playlists/provinces/shanxi.m3u": {
-      "fastly": true
-    },
-    "playlists/provinces/shanxi.txt": {
-      "fastly": true
-    },
-    "playlists/provinces/sichuan.m3u": {
-      "fastly": true
-    },
-    "playlists/provinces/sichuan.txt": {
-      "fastly": true
-    },
-    "playlists/provinces/tianjin.m3u": {
-      "fastly": true
-    },
-    "playlists/provinces/tianjin.txt": {
-      "fastly": true
-    },
-    "playlists/provinces/xinjiang.m3u": {
-      "fastly": true
-    },
-    "playlists/provinces/xinjiang.txt": {
-      "fastly": true
-    },
-    "playlists/provinces/xizang.m3u": {
-      "fastly": true
-    },
-    "playlists/provinces/xizang.txt": {
-      "fastly": true
-    },
-    "playlists/provinces/yunnan.m3u": {
-      "fastly": true
-    },
-    "playlists/provinces/yunnan.txt": {
-      "fastly": true
-    },
-    "playlists/provinces/zhejiang.m3u": {
-      "fastly": true
-    },
-    "playlists/provinces/zhejiang.txt": {
-      "fastly": true
-    },
-    "playlists/zh.m3u": {
-      "fastly": true
-    },
-    "playlists/zh.txt": {
-      "fastly": true
-    },
-    "status.json": {
-      "fastly": true
-    },
-    "upstream.txt": {
-      "fastly": true
-    },
-    "adult.m3u": {
-      "raw": true,
-      "fastly": true
-    },
-    "adult.txt": {
-      "raw": true,
-      "fastly": true
-    },
-    "epg.xml.gz": {
-      "raw": true,
-      "fastly": false
-    },
-    "playlists/cn_cctv.m3u": {
-      "raw": true,
-      "fastly": true
-    },
-    "playlists/cn_lite.m3u": {
-      "raw": true,
-      "fastly": true
-    },
-    "playlists/overseas.m3u": {
-      "raw": true,
-      "fastly": true
-    },
-    "playlists/overseas.txt": {
-      "raw": true,
-      "fastly": true
-    },
-    "playlists/overseas_stable.m3u": {
-      "raw": true,
-      "fastly": true
-    },
-    "playlists/provinces/guangdong.m3u": {
-      "raw": true,
-      "fastly": true
-    },
-    "playlists/provinces/hunan.txt": {
-      "raw": true,
-      "fastly": true
-    },
-    "playlists/provinces/liaoning.txt": {
-      "raw": true,
-      "fastly": true
     }
-  }
+  },
+  "release": "2026-12-26T01:48:19.070910+00:00",
+  "checked_at": "2026-12-26T02:16:05.293210+00:00"
 }

@@ -1,18 +1,14 @@
 #EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/shaanxi.m3u"
-#EXTINF:-1 tvg-name="榆林公共频道[1920*1080]" x-bitrate="2560kbps" x-resolution="1920x1080" group-title="央视频道",榆林公共频道[1920*1080]
-https://hplayer1.juyun.tv/camera/186022194.m3u8
-#EXTINF:-1 tvg-name="榆林综合频道[1920*1080]" x-bitrate="2560kbps" x-resolution="1920x1080" group-title="央视频道",榆林综合频道[1920*1080]
-https://hplayer1.juyun.tv/camera/186023110.m3u8
-#EXTINF:-1 tvg-name="[BD]陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/bd%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="4373kbps" x-resolution="1920x1080" group-title="卫视频道",[BD]陕西卫视
-https://epg.pw/stream/eb1d7157459fe4c37bbfad23252b85ab628f4e3d14d81aea7b4a014d2658ae41.m3u8
-#EXTINF:-1 tvg-id="农林卫视" tvg-name="农林卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8127kbps" x-resolution="1920x1080" group-title="卫视频道",农林卫视
+#EXTINF:-1 tvg-name="延安公共频道[1280*720]" x-bitrate="280kbps" x-resolution="1280x720" group-title="央视频道",延安公共频道[1280*720]
+https://srs.yanews.cn/video/YATV-2/index.m3u8
+#EXTINF:-1 tvg-id="农林卫视" tvg-name="农林卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8136kbps" x-resolution="1920x1080" group-title="卫视频道",农林卫视
 http://222.90.21.30:9901/hls/66/index.m3u8
 #EXTINF:-1 tvg-name="农林卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="卫视频道",农林卫视
 http://111.122.65.130:4000/rtp/238.255.2.120:5999
 #EXTINF:-1 tvg-name="农林卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="卫视频道",农林卫视
 http://123.168.210.194:6777/rtp/239.21.1.235:5002
-#EXTINF:-1 tvg-name="农林卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",农林卫视
+#EXTINF:-1 tvg-name="农林卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="卫视频道",农林卫视
 http://223.8.183.65:8066/rtp/239.1.1.73:8073
 #EXTINF:-1 tvg-id="农林卫视" tvg-name="农林卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",农林卫视
 http://173.208.212.130:8181/1080p/snnl.m3u8
@@ -20,339 +16,291 @@ http://173.208.212.130:8181/1080p/snnl.m3u8
 https://cdn.jsdelivr.net/gh/Meroser/Media_Coll@main/Meroser.mp4
 #EXTINF:-1 tvg-id="农林卫视" tvg-name="农林卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" x-bitrate="2538kbps" x-resolution="1920x1080" group-title="卫视频道",农林卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=snnl
-#EXTINF:-1 tvg-id="农林卫视" tvg-name="农林卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" x-bitrate="2461kbps" x-resolution="1920x1080" group-title="卫视频道",农林卫视
+#EXTINF:-1 tvg-id="农林卫视" tvg-name="陕西农林卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" x-bitrate="2461kbps" x-resolution="1920x1080" group-title="卫视频道",农林卫视
 http://204.12.221.218:8181/3m1080p/snnl.m3u8
-#EXTINF:-1 tvg-id="农林卫视" tvg-name="农林卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" x-bitrate="2453kbps" x-resolution="1920x1080" group-title="卫视频道",农林卫视
+#EXTINF:-1 tvg-id="农林卫视" tvg-name="农林卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" x-bitrate="2439kbps" x-resolution="1920x1080" group-title="卫视频道",农林卫视
+http://38.75.136.137:98/gslb/dsdqpub/snnl.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="农林卫视" tvg-name="农林卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" x-bitrate="2469kbps" x-resolution="1920x1080" group-title="卫视频道",农林卫视
 http://192.151.150.154/live/snnl.m3u8
-#EXTINF:-1 tvg-id="农林卫视" tvg-name="农林卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" x-bitrate="2458kbps" x-resolution="1920x1080" group-title="卫视频道",农林卫视
+#EXTINF:-1 tvg-id="农林卫视" tvg-name="农林卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" x-bitrate="2480kbps" x-resolution="1920x1080" group-title="卫视频道",农林卫视
 http://198.204.228.26/live/snnl.m3u8
+#EXTINF:-1 tvg-name="农林卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4817kbps" x-resolution="1920x1080" group-title="卫视频道",农林卫视
+http://110.72.58.126:8181/tsfile/live/1039_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="农林卫视" tvg-name="农林卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" x-bitrate="2538kbps" x-resolution="1920x1080" group-title="卫视频道",农林卫视
 http://sagrad.org:8181/3m1080p/snnl.m3u8
 #EXTINF:-1 tvg-name="农林卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",农林卫视
 http://223.10.164.163:8459/rtp/239.1.1.73:8073
-#EXTINF:-1 tvg-id="陕西农林卫视" tvg-name="农林卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" x-bitrate="5027kbps" x-resolution="1920x1080" group-title="卫视频道",农林卫视
-http://120.76.248.139/live/bfgd/4200000122.m3u8
-#EXTINF:-1 tvg-name="农林卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4918kbps" x-resolution="1920x1080" group-title="卫视频道",农林卫视
-http://112.27.5.218:9901/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="农林卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" x-bitrate="5356kbps" x-resolution="1920x1080" group-title="卫视频道",农林卫视
+http://110.72.85.118:808/hls/18/index.m3u8
 #EXTINF:-1 tvg-name="农林卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",农林卫视
-http://110.72.80.62:8181/tsfile/live/1039_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="农林卫视" tvg-name="农林卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" x-bitrate="2450kbps" x-resolution="1920x1080" group-title="卫视频道",农林卫视
+http://144.255.36.236:8288/rtp/239.21.1.235:5002
+#EXTINF:-1 tvg-id="农林卫视" tvg-name="农林卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" x-bitrate="678kbps" x-resolution="720x404" group-title="卫视频道",农林卫视
+http://stream.snrtv.com/sxbc-nl-ikMNPU.m3u8
+#EXTINF:-1 tvg-id="农林卫视" tvg-name="农林卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" x-bitrate="2444kbps" x-resolution="1920x1080" group-title="卫视频道",农林卫视
 http://173.208.212.130:8181/720p/snnl.m3u8
 #EXTINF:-1 tvg-name="陕西农林卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",陕西农林卫视
-http://1.83.121.255:8888/rtp/239.112.205.26:5140
-#EXTINF:-1 tvg-name="陕西农林卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",陕西农林卫视
-http://1.83.126.158:4022/rtp/239.112.205.26:5140
-#EXTINF:-1 tvg-id="80" tvg-name="陕西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="11206kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视
+http://1.83.126.116:4022/rtp/239.112.205.26:5140
+#EXTINF:-1 tvg-id="陕西农林卫视" tvg-name="陕西农林卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" x-bitrate="2226kbps" x-resolution="1280x720" group-title="卫视频道",陕西农林卫视
+http://www.ikerobot.com:1234/956904896
+#EXTINF:-1 tvg-id="74" tvg-name="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="11206kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视
 http://111.61.236.247:9081/hls/46/index.m3u8
-#EXTINF:-1 tvg-id="15" tvg-name="陕西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视
-http://124.64.217.222:8686/rtp/239.3.1.41:8140
-#EXTINF:-1 tvg-id="22" tvg-name="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视
-http://180.165.58.191:4022/rtp/233.18.204.223:5140
-#EXTINF:-1 tvg-id="91" tvg-name="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视
-http://220.169.109.72:802/udp/239.76.254.76:9000
-#EXTINF:-1 tvg-id="126" tvg-name="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="卫视频道",陕西卫视
-http://223.8.183.65:8066/rtp/239.1.1.50:8050
-#EXTINF:-1 tvg-id="25" tvg-name="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视
-http://180.154.73.87:58888/rtp/233.18.204.223:5140
-#EXTINF:-1 tvg-id="19" tvg-name="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视
-http://171.213.131.252:8188/udp/239.94.0.92:5140
-#EXTINF:-1 tvg-id="53" tvg-name="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视
-http://124.235.218.154:8800/rtp/239.37.0.103:5540
-#EXTINF:-1 tvg-id="61" tvg-name="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="卫视频道",陕西卫视
-http://123.117.173.7:8118/rtp/239.3.1.41:8140
-#EXTINF:-1 tvg-id="65" tvg-name="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视
-http://60.30.67.44:8834/rtp/225.1.1.41:5002
-#EXTINF:-1 tvg-id="130" tvg-name="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视
-http://123.112.210.241:4022/rtp/239.3.1.41:8140
-#EXTINF:-1 tvg-id="50" tvg-name="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视
-http://111.122.65.130:4000/rtp/238.255.2.72:5999
-#EXTINF:-1 tvg-id="8" tvg-name="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视
-http://220.169.100.41:10087/udp/239.76.254.76:9000
-#EXTINF:-1 tvg-id="64" tvg-name="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视
-http://60.30.67.45:8834/rtp/225.1.1.41:5002
-#EXTINF:-1 tvg-id="12" tvg-name="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视
-http://111.196.133.116:20000/rtp/239.3.1.41:8140
+#EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="11072kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视
+http://120.211.62.180:8000/hls/36/index.m3u8
 #EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="9001kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视
 http://183.62.8.58:50085/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视
+#EXTINF:-1 tvg-id="75" tvg-name="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="8803kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视
+http://45.192.97.170:8880/play/1595.m3u8
+#EXTINF:-1 tvg-id="27" tvg-name="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="卫视频道",陕西卫视
+http://117.9.44.129:8188/rtp/225.1.1.41:5002
+#EXTINF:-1 tvg-id="55" tvg-name="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视
 http://175.164.169.147:8188/rtp/232.0.0.35:1234
-#EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="卫视频道",陕西卫视
-http://124.66.10.231:65432/rtp/239.254.96.48:7368
-#EXTINF:-1 tvg-id="74" tvg-name="陕西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视
-http://173.208.212.130:8181/1080p/snwshd.m3u8
-#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="卫视频道",陕西卫视
-http://107.150.60.122/live/snwshd.m3u8
-#EXTINF:-1 tvg-name="💚陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%F0%9F%92%9A%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="8102kbps" x-resolution="1920x1080" group-title="卫视频道",💚陕西卫视
-http://222.90.21.30:9901/hls/46/index.m3u8
-#EXTINF:-1 tvg-name="💚陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%F0%9F%92%9A%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="3233kbps" x-resolution="1920x1080" group-title="卫视频道",💚陕西卫视
-http://112.27.5.218:9901/tsfile/live/faacts/0136_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视HD" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86hd.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视HD
-http://222.92.158.109:9889/rtp/239.49.1.74:8000
-#EXTINF:-1 tvg-id="142" tvg-name="陕西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" x-bitrate="3665kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视咪咕
-http://43.174.168.227/outlivecloud-cdn.ysp.cctv.cn/ysp/2029795103.m3u8
-#EXTINF:-1 tvg-id="141" tvg-name="陕西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" x-bitrate="3428kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视咪咕
-http://43.152.191.86/outlivecloud-cdn.ysp.cctv.cn/ysp/2029795103.m3u8
-#EXTINF:-1 tvg-id="73" tvg-name="陕西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" x-bitrate="3461kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视咪咕
-http://204.12.221.218:8181/3m1080p/snwshd.m3u8
-#EXTINF:-1 tvg-id="146" tvg-name="陕西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" x-bitrate="2846kbps" x-resolution="720x576" group-title="卫视频道",陕西卫视咪咕
-http://180.173.74.68:85/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="87" tvg-name="陕西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" x-bitrate="3903kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视咪咕
-http://sagrad.org:8181/3m1080p/snwshd.m3u8
-#EXTINF:-1 tvg-id="27" tvg-name="陕西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" group-title="卫视频道",陕西卫视咪咕
+#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视
+http://60.30.67.44:8834/rtp/225.1.1.41:5002
+#EXTINF:-1 tvg-id="94" tvg-name="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视
+http://223.10.164.163:8459/rtp/239.1.1.50:8050
+#EXTINF:-1 tvg-id="8" tvg-name="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视
+http://220.169.100.41:10087/udp/239.76.254.76:9000
+#EXTINF:-1 tvg-id="46" tvg-name="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视
+http://111.122.65.130:4000/rtp/238.255.2.72:5999
+#EXTINF:-1 tvg-id="50" tvg-name="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视
+http://124.235.218.154:8800/rtp/239.37.0.103:5540
+#EXTINF:-1 tvg-id="24" tvg-name="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视
 http://180.165.22.192:4022/rtp/233.18.204.223:5140
-#EXTINF:-1 tvg-id="137" tvg-name="陕西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" x-bitrate="2343kbps" x-resolution="720x576" group-title="卫视频道",陕西卫视咪咕
+#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视
+http://60.30.67.45:8834/rtp/225.1.1.41:5002
+#EXTINF:-1 tvg-id="5" tvg-name="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视
+http://220.169.109.72:802/udp/239.76.254.76:9000
+#EXTINF:-1 tvg-id="118" tvg-name="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视
+http://112.109.206.234:9999/rtp/239.255.40.10:8208
+#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="5429kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视
+http://120.198.95.220:9901/tsfile/live/1068_1.m3u8?key=txiptv&playlive=1&down=1
+#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视
+http://183.222.15.202:4321/rtp/239.11.0.54:5140
+#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视
+http://173.208.212.130:8181/1080p/snwshd.m3u8
+#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=snwshd
+#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="3294kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视
+http://204.12.221.218:8181/3m1080p/snws.m3u8
+#EXTINF:-1 tvg-name="💚陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%F0%9F%92%9A%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="8108kbps" x-resolution="1920x1080" group-title="卫视频道",💚陕西卫视
+http://222.90.21.30:9901/hls/46/index.m3u8
+#EXTINF:-1 tvg-name="💚陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%F0%9F%92%9A%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="3345kbps" x-resolution="1920x1080" group-title="卫视频道",💚陕西卫视
+http://112.27.5.218:9901/tsfile/live/faacts/0136_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="陕西卫视HD" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86hd.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视HD
+http://222.92.158.109:9889/rtp/239.49.1.74:8000
+#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视HD" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86hd.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视HD
+http://222.92.158.110:9889/rtp/239.49.1.74:8000
+#EXTINF:-1 tvg-id="139" tvg-name="陕西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" x-bitrate="3558kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视咪咕
+http://43.174.168.227/outlivecloud-cdn.ysp.cctv.cn/ysp/2029795103.m3u8
+#EXTINF:-1 tvg-id="138" tvg-name="陕西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" x-bitrate="3551kbps" x-resolution="1920x1080" group-title="卫视频道",陕西卫视咪咕
+http://43.152.191.86/outlivecloud-cdn.ysp.cctv.cn/ysp/2029795103.m3u8
+#EXTINF:-1 tvg-id="143" tvg-name="陕西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" x-bitrate="2848kbps" x-resolution="720x576" group-title="卫视频道",陕西卫视咪咕
+http://180.173.74.68:85/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="134" tvg-name="陕西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" x-bitrate="2369kbps" x-resolution="720x576" group-title="卫视频道",陕西卫视咪咕
 http://8.134.101.151/shaanxi
-#EXTINF:-1 tvg-id="24" tvg-name="陕西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" group-title="卫视频道",陕西卫视咪咕
-http://180.165.51.187:4022/rtp/233.18.204.223:5140
-#EXTINF:-1 tvg-id="139" tvg-name="陕西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" x-bitrate="8200kbps" x-resolution="720x576" group-title="卫视频道",陕西卫视咪咕
-http://8.138.7.223/so/tool/live/20261201111421_00013.m3u8
-#EXTINF:-1 tvg-id="79" tvg-name="陕西卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" x-bitrate="2739kbps" x-resolution="1280x720" group-title="卫视频道",陕西卫视咪咕
-http://218.13.170.98:9901/tsfile/live/0136_1.m3u8
-#EXTINF:-1 tvg-name="中国农林卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%AD%E5%9B%BD%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4801kbps" x-resolution="1920x1080" group-title="卫视频道",中国农林卫视
-http://45.192.97.170:8880/play/370659.m3u8
+#EXTINF:-1 tvg-name="中国农林卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%AD%E5%9B%BD%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" x-bitrate="3656kbps" x-resolution="1920x1080" group-title="卫视频道",中国农林卫视
+http://139.155.176.95:1905/956904896
 #EXTINF:-1 tvg-id="中国农林卫视" tvg-name="中国农林卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%AD%E5%9B%BD%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" x-bitrate="2084kbps" x-resolution="1280x720" group-title="卫视频道",中国农林卫视
 http://8.137.212.122:12345/956904896
-#EXTINF:-1 tvg-id="陕西西部电影" tvg-name="陕西西部电影" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E8%A5%BF%E9%83%A8%E7%94%B5%E5%BD%B1.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="影视剧场",陕西西部电影
+#EXTINF:-1 tvg-id="中国农林卫视" tvg-name="中国农林卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%AD%E5%9B%BD%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" x-bitrate="2127kbps" x-resolution="1280x720" group-title="卫视频道",中国农林卫视
+https://d1t.alwaysdata.net/mgvt/%E4%B8%AD%E5%9B%BD%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86
+#EXTINF:-1 tvg-name="陕西西部电影" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E8%A5%BF%E9%83%A8%E7%94%B5%E5%BD%B1.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="影视剧场",陕西西部电影
+http://1.83.126.116:4022/rtp/239.111.205.41:5140
+#EXTINF:-1 tvg-id="陕西西部电影" tvg-name="陕西西部电影" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E8%A5%BF%E9%83%A8%E7%94%B5%E5%BD%B1.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="影视剧场",陕西西部电影
 http://173.208.212.130:8181/1080p/sntv8.m3u8
-#EXTINF:-1 tvg-id="陕西西部电影" tvg-name="陕西西部电影" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E8%A5%BF%E9%83%A8%E7%94%B5%E5%BD%B1.png" x-bitrate="2439kbps" x-resolution="1920x1080" group-title="影视剧场",陕西西部电影
-http://198.204.228.26/live/sntv8.m3u8
-#EXTINF:-1 tvg-id="陕西西部电影" tvg-name="陕西西部电影" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E8%A5%BF%E9%83%A8%E7%94%B5%E5%BD%B1.png" x-bitrate="2480kbps" x-resolution="1920x1080" group-title="影视剧场",陕西西部电影
-http://38.75.136.137:98/gslb/dsdqbv/sntv8.m3u8?auth=test20251009
 #EXTINF:-1 tvg-id="陕西西部电影" tvg-name="陕西西部电影" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E8%A5%BF%E9%83%A8%E7%94%B5%E5%BD%B1.png" x-bitrate="2472kbps" x-resolution="1920x1080" group-title="影视剧场",陕西西部电影
 http://204.12.221.218:8181/3m1080p/sntv8.m3u8
-#EXTINF:-1 tvg-name="陕西西部电影" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E8%A5%BF%E9%83%A8%E7%94%B5%E5%BD%B1.png" x-bitrate="2466kbps" x-resolution="1920x1080" group-title="影视剧场",陕西西部电影
+#EXTINF:-1 tvg-name="陕西西部电影" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E8%A5%BF%E9%83%A8%E7%94%B5%E5%BD%B1.png" x-bitrate="2477kbps" x-resolution="1920x1080" group-title="影视剧场",陕西西部电影
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sntv8
-#EXTINF:-1 tvg-id="陕西西部电影" tvg-name="陕西西部电影" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E8%A5%BF%E9%83%A8%E7%94%B5%E5%BD%B1.png" x-bitrate="2463kbps" x-resolution="1920x1080" group-title="影视剧场",陕西西部电影
-http://sagrad.org:8181/3m1080p/sntv8.m3u8
-#EXTINF:-1 tvg-id="陕西西部电影" tvg-name="陕西西部电影" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E8%A5%BF%E9%83%A8%E7%94%B5%E5%BD%B1.png" x-bitrate="2408kbps" x-resolution="1280x720" group-title="影视剧场",陕西西部电影
+#EXTINF:-1 tvg-id="陕西西部电影" tvg-name="陕西西部电影" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E8%A5%BF%E9%83%A8%E7%94%B5%E5%BD%B1.png" x-bitrate="2480kbps" x-resolution="1920x1080" group-title="影视剧场",陕西西部电影
+http://38.75.136.137:98/gslb/dsdqbv/sntv8.m3u8?auth=test20251009
+#EXTINF:-1 tvg-id="陕西西部电影" tvg-name="陕西西部电影" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E8%A5%BF%E9%83%A8%E7%94%B5%E5%BD%B1.png" x-bitrate="2448kbps" x-resolution="1280x720" group-title="影视剧场",陕西西部电影
 http://107.150.60.122/live/sntv8.m3u8
-#EXTINF:-1 tvg-name="陕西西部电影" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E8%A5%BF%E9%83%A8%E7%94%B5%E5%BD%B1.png" x-bitrate="4000kbps" x-resolution="1280x720" group-title="影视剧场",陕西西部电影
-https://epg.pw/stream/318a64a14fc9f1b992a21c72c71cfd4a89394cc5c5223234aa15277077764e2b.m3u8
+#EXTINF:-1 tvg-id="陕西西部电影" tvg-name="陕西西部电影" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E8%A5%BF%E9%83%A8%E7%94%B5%E5%BD%B1.png" x-bitrate="2447kbps" x-resolution="1920x1080" group-title="影视剧场",陕西西部电影
+http://198.204.228.26/live/sntv8.m3u8
+#EXTINF:-1 tvg-id="陕西西部电影" tvg-name="陕西西部电影" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E8%A5%BF%E9%83%A8%E7%94%B5%E5%BD%B1.png" x-bitrate="2489kbps" x-resolution="1920x1080" group-title="影视剧场",陕西西部电影
+http://sagrad.org:8181/3m1080p/sntv8.m3u8
 #EXTINF:-1 tvg-name="陕西西部电影" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E8%A5%BF%E9%83%A8%E7%94%B5%E5%BD%B1.png" group-title="影视剧场",陕西西部电影
-http://1.83.126.158:4022/rtp/239.111.205.41:5140
-#EXTINF:-1 tvg-name="陕西西部电影" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E8%A5%BF%E9%83%A8%E7%94%B5%E5%BD%B1.png" x-bitrate="2326kbps" x-resolution="1920x1080" group-title="影视剧场",陕西西部电影
+http://1.83.120.239:8888/rtp/239.111.205.41:5140
+#EXTINF:-1 tvg-name="陕西西部电影" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E8%A5%BF%E9%83%A8%E7%94%B5%E5%BD%B1.png" x-bitrate="2435kbps" x-resolution="1920x1080" group-title="影视剧场",陕西西部电影
 http://173.208.212.130:8181/720p/sntv8.m3u8
-#EXTINF:-1 tvg-id="陕西西部电影" tvg-name="陕西西部电影" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E8%A5%BF%E9%83%A8%E7%94%B5%E5%BD%B1.png" x-bitrate="2451kbps" x-resolution="1280x720" group-title="影视剧场",陕西西部电影
-http://38.75.136.137:98/gslb/dsdqpub/sntv8.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="陕西体育休闲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="体育赛事",陕西体育休闲
 http://173.208.212.130:8181/1080p/sntv7.m3u8
-#EXTINF:-1 tvg-name="陕西体育休闲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" x-bitrate="1756kbps" x-resolution="1920x1080" group-title="体育赛事",陕西体育休闲
-http://192.151.150.154/live/sntv7.m3u8
 #EXTINF:-1 tvg-id="陕西体育休闲" tvg-name="陕西体育休闲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" x-bitrate="1756kbps" x-resolution="1920x1080" group-title="体育赛事",陕西体育休闲
 http://204.12.221.218:8181/3m1080p/sntv7.m3u8
 #EXTINF:-1 tvg-name="陕西体育休闲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" x-bitrate="1756kbps" x-resolution="1920x1080" group-title="体育赛事",陕西体育休闲
-http://107.150.60.122/live/sntv7.m3u8
-#EXTINF:-1 tvg-name="陕西体育休闲频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" x-bitrate="1755kbps" x-resolution="1280x720" group-title="体育赛事",陕西体育休闲
-http://38.75.136.137:98/gslb/dsdqpub/sntv7.m3u8?auth=testpub
+http://192.151.150.154/live/sntv7.m3u8
+#EXTINF:-1 tvg-name="陕西体育休闲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" x-bitrate="1756kbps" x-resolution="1920x1080" group-title="体育赛事",陕西体育休闲
+http://38.75.136.137:98/gslb/dsdqbv/sntv7.m3u8?auth=test20251009
 #EXTINF:-1 tvg-id="陕西体育休闲" tvg-name="陕西体育休闲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" x-bitrate="1756kbps" x-resolution="1920x1080" group-title="体育赛事",陕西体育休闲
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sntv7
-#EXTINF:-1 tvg-name="陕西体育休闲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" x-bitrate="1756kbps" x-resolution="1280x720" group-title="体育赛事",陕西体育休闲
+#EXTINF:-1 tvg-name="陕西体育休闲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" x-bitrate="1755kbps" x-resolution="1280x720" group-title="体育赛事",陕西体育休闲
 http://198.204.228.26/live/sntv7.m3u8
 #EXTINF:-1 tvg-name="陕西体育休闲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" x-bitrate="1756kbps" x-resolution="1920x1080" group-title="体育赛事",陕西体育休闲
 http://sagrad.org:8181/3m1080p/sntv7.m3u8
-#EXTINF:-1 tvg-name="陕西体育休闲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" x-bitrate="4000kbps" x-resolution="1280x720" group-title="体育赛事",陕西体育休闲
-https://epg.pw/stream/222ab91506e0310c79e009d1ca30d69ec87ef48007371488bf3e2fad0f13af21.m3u8
 #EXTINF:-1 tvg-name="陕西体育休闲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" group-title="体育赛事",陕西体育休闲
-http://1.83.126.158:4022/rtp/239.111.205.36:5140
-#EXTINF:-1 tvg-name="陕西体育休闲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" group-title="体育赛事",陕西体育休闲
-http://1.83.121.255:8888/rtp/239.111.205.36:5140
-#EXTINF:-1 tvg-id="陕西体育休闲" tvg-name="陕西体育休闲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" x-bitrate="752kbps" x-resolution="720x404" group-title="体育赛事",陕西体育休闲
-http://stream.snrtv.com/sxbc-7-rJNRV9.m3u8
-#EXTINF:-1 tvg-id="陕西体育休闲" tvg-name="陕西体育休闲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" x-bitrate="1756kbps" x-resolution="1920x1080" group-title="体育赛事",陕西体育休闲
-http://38.75.136.137:98/gslb/dsdqbv/sntv7.m3u8?auth=test20251009
-#EXTINF:-1 tvg-name="陕西体育休闲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" x-bitrate="1032kbps" x-resolution="1280x720" group-title="体育赛事",陕西体育休闲
+http://1.83.126.116:4022/rtp/239.111.205.36:5140
+#EXTINF:-1 tvg-id="陕西体育休闲" tvg-name="陕西体育休闲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" x-bitrate="2299kbps" x-resolution="1280x720" group-title="体育赛事",陕西体育休闲
+http://8.137.212.122:12345/956909356
+#EXTINF:-1 tvg-name="陕西体育休闲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" x-bitrate="1755kbps" x-resolution="1920x1080" group-title="体育赛事",陕西体育休闲
 http://173.208.212.130:8181/720p/sntv7.m3u8
-#EXTINF:-1 tvg-id="229" tvg-name="陕西体育休闲频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%99%95%E8%A5%BF%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" x-bitrate="2084kbps" x-resolution="1280x720" group-title="体育赛事",陕西体育休闲频道
-https://d1t.alwaysdata.net/mgvt/%E9%99%95%E8%A5%BF%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2%E9%A2%91%E9%81%93
-#EXTINF:-1 tvg-name="[BD]陕西新闻资讯" x-bitrate="4000kbps" x-resolution="1280x720" group-title="新闻财经",[BD]陕西新闻资讯
-https://epg.pw/stream/fa7439d84d8a9e3a9eca9d6053e963a0306dfa3f593e2f978b228bb96b06ee29.m3u8
-#EXTINF:-1 tvg-id="宝鸡新闻综合" tvg-name="宝鸡新闻综合" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/宝鸡新闻综合.png" x-bitrate="2606kbps" x-resolution="720x576" group-title="新闻财经",宝鸡新闻综合
+#EXTINF:-1 tvg-name="陕西体育休闲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" x-bitrate="607kbps" x-resolution="1280x720" group-title="体育赛事",陕西体育休闲
+http://38.75.136.137:98/gslb/dsdqpub/sntv7.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="宝鸡新闻综合" tvg-name="宝鸡新闻综合" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/宝鸡新闻综合.png" x-bitrate="2557kbps" x-resolution="720x576" group-title="新闻财经",宝鸡新闻综合
 http://zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226038/index.m3u8
-#EXTINF:-1 tvg-id="陕西新闻资讯" tvg-name="陕西新闻资讯" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E6%96%B0%E9%97%BB%E8%B5%84%E8%AE%AF.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="新闻财经",陕西新闻资讯
+#EXTINF:-1 tvg-id="陕西新闻资讯" tvg-name="陕西新闻资讯" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E6%96%B0%E9%97%BB%E8%B5%84%E8%AE%AF.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="新闻财经",陕西新闻资讯
 http://173.208.212.130:8181/1080p/sntv1.m3u8
-#EXTINF:-1 tvg-id="陕西新闻资讯" tvg-name="陕西新闻资讯频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E6%96%B0%E9%97%BB%E8%B5%84%E8%AE%AF.png" x-bitrate="2452kbps" x-resolution="1920x1080" group-title="新闻财经",陕西新闻资讯
-http://192.151.150.154/live/sntv1.m3u8
-#EXTINF:-1 tvg-id="陕西新闻资讯" tvg-name="陕西新闻资讯" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E6%96%B0%E9%97%BB%E8%B5%84%E8%AE%AF.png" x-bitrate="2484kbps" x-resolution="1920x1080" group-title="新闻财经",陕西新闻资讯
-http://204.12.221.218:8181/3m1080p/sntv1.m3u8
-#EXTINF:-1 tvg-name="陕西新闻资讯" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E6%96%B0%E9%97%BB%E8%B5%84%E8%AE%AF.png" x-bitrate="2459kbps" x-resolution="1920x1080" group-title="新闻财经",陕西新闻资讯
-http://38.75.136.137:98/gslb/dsdqbv/sntv1.m3u8?auth=test20251009
-#EXTINF:-1 tvg-id="陕西新闻资讯" tvg-name="陕西新闻资讯" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E6%96%B0%E9%97%BB%E8%B5%84%E8%AE%AF.png" x-bitrate="2462kbps" x-resolution="1920x1080" group-title="新闻财经",陕西新闻资讯
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sntv1
-#EXTINF:-1 tvg-name="陕西新闻资讯" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E6%96%B0%E9%97%BB%E8%B5%84%E8%AE%AF.png" x-bitrate="2484kbps" x-resolution="1280x720" group-title="新闻财经",陕西新闻资讯
+#EXTINF:-1 tvg-name="陕西新闻资讯" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E6%96%B0%E9%97%BB%E8%B5%84%E8%AE%AF.png" x-bitrate="2484kbps" x-resolution="1920x1080" group-title="新闻财经",陕西新闻资讯
 http://107.150.60.122/live/sntv1.m3u8
-#EXTINF:-1 tvg-name="陕西新闻资讯" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E6%96%B0%E9%97%BB%E8%B5%84%E8%AE%AF.png" x-bitrate="2458kbps" x-resolution="1920x1080" group-title="新闻财经",陕西新闻资讯
+#EXTINF:-1 tvg-id="陕西新闻资讯" tvg-name="陕西新闻资讯" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E6%96%B0%E9%97%BB%E8%B5%84%E8%AE%AF.png" x-bitrate="2471kbps" x-resolution="1920x1080" group-title="新闻财经",陕西新闻资讯
+http://192.151.150.154/live/sntv1.m3u8
+#EXTINF:-1 tvg-name="陕西新闻资讯" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E6%96%B0%E9%97%BB%E8%B5%84%E8%AE%AF.png" x-bitrate="2473kbps" x-resolution="1920x1080" group-title="新闻财经",陕西新闻资讯
+http://38.75.136.137:98/gslb/dsdqbv/sntv1.m3u8?auth=test20251009
+#EXTINF:-1 tvg-name="陕西新闻资讯" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E6%96%B0%E9%97%BB%E8%B5%84%E8%AE%AF.png" x-bitrate="2473kbps" x-resolution="1920x1080" group-title="新闻财经",陕西新闻资讯
+http://204.12.221.218:8181/3m1080p/sntv1.m3u8
+#EXTINF:-1 tvg-id="陕西新闻资讯" tvg-name="陕西新闻资讯" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E6%96%B0%E9%97%BB%E8%B5%84%E8%AE%AF.png" x-bitrate="2477kbps" x-resolution="1920x1080" group-title="新闻财经",陕西新闻资讯
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sntv1
+#EXTINF:-1 tvg-name="陕西新闻资讯" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E6%96%B0%E9%97%BB%E8%B5%84%E8%AE%AF.png" x-bitrate="2444kbps" x-resolution="1280x720" group-title="新闻财经",陕西新闻资讯
+http://198.204.228.26/live/sntv1.m3u8
+#EXTINF:-1 tvg-name="陕西新闻资讯" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E6%96%B0%E9%97%BB%E8%B5%84%E8%AE%AF.png" x-bitrate="2500kbps" x-resolution="1920x1080" group-title="新闻财经",陕西新闻资讯
 http://sagrad.org:8181/3m1080p/sntv1.m3u8
 #EXTINF:-1 tvg-name="陕西新闻资讯" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E6%96%B0%E9%97%BB%E8%B5%84%E8%AE%AF.png" group-title="新闻财经",陕西新闻资讯
-http://1.83.126.158:4022/rtp/239.111.205.28:5140
-#EXTINF:-1 tvg-name="陕西新闻资讯" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E6%96%B0%E9%97%BB%E8%B5%84%E8%AE%AF.png" group-title="新闻财经",陕西新闻资讯
-http://1.83.121.255:8888/rtp/239.111.205.28:5140
-#EXTINF:-1 tvg-id="陕西新闻资讯" tvg-name="陕西新闻资讯" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E6%96%B0%E9%97%BB%E8%B5%84%E8%AE%AF.png" x-bitrate="638kbps" x-resolution="720x404" group-title="新闻财经",陕西新闻资讯
-http://stream.snrtv.com/sxbc-1-ftuLR6.m3u8
-#EXTINF:-1 tvg-id="陕西新闻资讯" tvg-name="陕西新闻资讯" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E6%96%B0%E9%97%BB%E8%B5%84%E8%AE%AF.png" x-bitrate="2452kbps" x-resolution="1280x720" group-title="新闻财经",陕西新闻资讯
-http://198.204.228.26/live/sntv1.m3u8
-#EXTINF:-1 tvg-name="陕西新闻资讯" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E6%96%B0%E9%97%BB%E8%B5%84%E8%AE%AF.png" x-bitrate="8200kbps" x-resolution="720x404" group-title="新闻财经",陕西新闻资讯
-http://8.138.7.223/so/tool/live/20261205082325_00003.m3u8
-#EXTINF:-1 tvg-id="陕西新闻资讯" tvg-name="陕西新闻资讯" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E6%96%B0%E9%97%BB%E8%B5%84%E8%AE%AF.png" x-bitrate="2084kbps" x-resolution="1280x720" group-title="新闻财经",陕西新闻资讯
+http://1.83.126.116:4022/rtp/239.111.205.28:5140
+#EXTINF:-1 tvg-id="陕西新闻资讯" tvg-name="陕西新闻资讯" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E6%96%B0%E9%97%BB%E8%B5%84%E8%AE%AF.png" x-bitrate="4516kbps" x-resolution="1920x1080" group-title="新闻财经",陕西新闻资讯
+http://139.155.176.95:1905/956909289
+#EXTINF:-1 tvg-id="陕西新闻资讯" tvg-name="陕西新闻资讯" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E6%96%B0%E9%97%BB%E8%B5%84%E8%AE%AF.png" x-bitrate="2722kbps" x-resolution="1280x720" group-title="新闻财经",陕西新闻资讯
 http://8.137.212.122:12345/956909289
-#EXTINF:-1 tvg-id="陕西新闻资讯" tvg-name="陕西新闻资讯" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E6%96%B0%E9%97%BB%E8%B5%84%E8%AE%AF.png" x-bitrate="2452kbps" x-resolution="1280x720" group-title="新闻财经",陕西新闻资讯
-http://38.75.136.137:98/gslb/dsdqpub/sntv1.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="陕西新闻资讯频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",陕西新闻资讯频道
-http://tiger81.i234.me:8888/rtp/239.111.205.28:5140
-#EXTINF:-1 tvg-name="渭南新闻" group-title="新闻财经",渭南新闻
+#EXTINF:-1 tvg-name="陕西新闻资讯" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E6%96%B0%E9%97%BB%E8%B5%84%E8%AE%AF.png" group-title="新闻财经",陕西新闻资讯
+http://1.83.120.239:8888/rtp/239.111.205.28:5140
+#EXTINF:-1 tvg-name="渭南新闻" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",渭南新闻
 http://tiger81.i234.me:8888/rtp/239.111.205.19:5140
-#EXTINF:-1 tvg-name="西安商务资讯" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E5%AE%89%E5%95%86%E5%8A%A1%E8%B5%84%E8%AE%AF.png" x-bitrate="4000kbps" x-resolution="1280x720" group-title="新闻财经",西安商务资讯
-https://epg.pw/stream/726b2da33a555705890b68bec220abe3f9bbffa4db7e728a7449de8d310e7eba.m3u8
-#EXTINF:-1 tvg-name="西安新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E5%AE%89%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",西安新闻综合
-http://tiger81.i234.me:8888/rtp/239.111.205.242:5140
-#EXTINF:-1 tvg-name="西安新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E5%AE%89%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" x-bitrate="4000kbps" x-resolution="1280x720" group-title="新闻财经",西安新闻综合
-https://epg.pw/stream/fc5afb49ebe680ac7ac496557b864a6b02f1fcf524a521333547d2c2b1852348.m3u8
-#EXTINF:-1 tvg-name="陕西生活频道" x-bitrate="4000kbps" x-resolution="1280x720" group-title="音乐综艺",陕西生活频道
-https://epg.pw/stream/edc138c00dc9308002a5dbb9505a80e1f5adac0b142f72f0ab7124c5c42939f7.m3u8
+#EXTINF:-1 tvg-name="渭南新闻" group-title="新闻财经",渭南新闻
+http://tiger81.i234.me:8888/rtp/239.111.205.94:5140
+#EXTINF:-1 tvg-name="西安新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E5%AE%89%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" x-resolution="720x576" group-title="新闻财经",西安新闻综合
+http://1.83.126.116:4022/rtp/239.111.205.242:5140
 #EXTINF:-1 tvg-name="[BD]陕西都市青春" x-bitrate="4000kbps" x-resolution="1280x720" group-title="地方频道",[BD]陕西都市青春
 https://epg.pw/stream/4b5ab67e1e16244226143cde3847c6e7c8e1402906611e48a1f3562b3f709bbf.m3u8
-#EXTINF:-1 tvg-id="H绮漫-棉棉 - 05 西安 越宠越乖~" tvg-name="H绮漫-棉棉 - 05 西安 越宠越乖~" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/H绮漫-棉棉 - 05 西安 越宠越乖~.png" group-title="地方频道",H绮漫-棉棉 - 05 西安 越宠越乖~
-https://baheyi.pages.dev/douyu/12912287
-#EXTINF:-1 tvg-name="陕西1套" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/陕西1套.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="地方频道",陕西1套
+#EXTINF:-1 tvg-id="陕西1套" tvg-name="陕西1套" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%99%95%E8%A5%BF1%E5%A5%97.png" x-bitrate="3478kbps" x-resolution="720x576" group-title="地方频道",陕西1套
+http://112.46.85.60:8009/hls/18/index.m3u8
+#EXTINF:-1 tvg-name="陕西1套" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/陕西1套.png" group-title="地方频道",陕西1套
+http://tiger81.i234.me:8888/rtp/239.110.205.83:7944
+#EXTINF:-1 tvg-name="陕西1套" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%99%95%E8%A5%BF1%E5%A5%97.png" group-title="地方频道",陕西1套
 http://tiger81.i234.me:8888/rtp/239.109.205.2:9120
 #EXTINF:-1 tvg-name="陕西1套" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/陕西1套.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",陕西1套
 http://tiger81.i234.me:8888/rtp/239.112.205.18:5140
-#EXTINF:-1 tvg-name="陕西1套" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/陕西1套.png" group-title="地方频道",陕西1套
-http://tiger81.i234.me:8888/rtp/239.110.205.83:7944
-#EXTINF:-1 tvg-name="陕西2套" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",陕西2套
-http://tiger81.i234.me:8888/rtp/239.112.205.19:5140
-#EXTINF:-1 tvg-name="陕西2套" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",陕西2套
-http://tiger81.i234.me:8888/rtp/239.110.205.84:7940
 #EXTINF:-1 tvg-name="陕西2套" group-title="地方频道",陕西2套
-http://tiger81.i234.me:8888/rtp/239.109.205.3:9128
-#EXTINF:-1 tvg-name="陕西4套" group-title="地方频道",陕西4套
-http://tiger81.i234.me:8888/rtp/239.109.205.5:9144
-#EXTINF:-1 tvg-name="陕西6套" group-title="地方频道",陕西6套
-http://tiger81.i234.me:8888/rtp/239.109.205.7:9160
-#EXTINF:-1 tvg-name="陕西7套" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",陕西7套
-http://tiger81.i234.me:8888/rtp/239.112.205.24:5140
-#EXTINF:-1 tvg-name="陕西7套" group-title="地方频道",陕西7套
-http://tiger81.i234.me:8888/rtp/239.109.205.8:9168
-#EXTINF:-1 tvg-name="陕西7套" group-title="地方频道",陕西7套
-http://tiger81.i234.me:8888/rtp/239.110.205.85:7936
-#EXTINF:-1 tvg-name="陕西8套" group-title="地方频道",陕西8套
-http://tiger81.i234.me:8888/rtp/239.109.205.217:9706
+http://tiger81.i234.me:8888/rtp/239.112.205.19:5140
 #EXTINF:-1 tvg-name="陕西都市青春" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E9%83%BD%E5%B8%82%E9%9D%92%E6%98%A5.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",陕西都市青春
 http://173.208.212.130:8181/1080p/sntv2.m3u8
-#EXTINF:-1 tvg-name="陕西都市青春" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E9%83%BD%E5%B8%82%E9%9D%92%E6%98%A5.png" x-bitrate="2480kbps" x-resolution="1920x1080" group-title="地方频道",陕西都市青春
-http://38.75.136.137:98/gslb/dsdqbv/sntv2.m3u8?auth=test20251009
-#EXTINF:-1 tvg-name="陕西都市青春" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E9%83%BD%E5%B8%82%E9%9D%92%E6%98%A5.png" x-bitrate="2487kbps" x-resolution="1920x1080" group-title="地方频道",陕西都市青春
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sntv2
+#EXTINF:-1 tvg-id="陕西二套" tvg-name="陕西都市青春" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E9%83%BD%E5%B8%82%E9%9D%92%E6%98%A5.png" x-bitrate="3482kbps" x-resolution="720x576" group-title="地方频道",陕西都市青春
+http://112.46.85.60:8009/hls/19/index.m3u8
 #EXTINF:-1 tvg-id="陕西都市青春" tvg-name="陕西都市青春" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E9%83%BD%E5%B8%82%E9%9D%92%E6%98%A5.png" x-bitrate="2487kbps" x-resolution="1920x1080" group-title="地方频道",陕西都市青春
 http://192.151.150.154/live/sntv2.m3u8
-#EXTINF:-1 tvg-id="陕西都市青春" tvg-name="陕西都市青春" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E9%83%BD%E5%B8%82%E9%9D%92%E6%98%A5.png" x-bitrate="2404kbps" x-resolution="1280x720" group-title="地方频道",陕西都市青春
-http://107.150.60.122/live/sntv2.m3u8
-#EXTINF:-1 tvg-id="陕西都市青春" tvg-name="陕西都市青春" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E9%83%BD%E5%B8%82%E9%9D%92%E6%98%A5.png" x-bitrate="2456kbps" x-resolution="1920x1080" group-title="地方频道",陕西都市青春
+#EXTINF:-1 tvg-name="陕西都市青春" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E9%83%BD%E5%B8%82%E9%9D%92%E6%98%A5.png" x-bitrate="2431kbps" x-resolution="1920x1080" group-title="地方频道",陕西都市青春
+http://38.75.136.137:98/gslb/dsdqbv/sntv2.m3u8?auth=test20251009
+#EXTINF:-1 tvg-id="陕西都市青春" tvg-name="陕西都市青春" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E9%83%BD%E5%B8%82%E9%9D%92%E6%98%A5.png" x-bitrate="2460kbps" x-resolution="1920x1080" group-title="地方频道",陕西都市青春
 http://204.12.221.218:8181/3m1080p/sntv2.m3u8
+#EXTINF:-1 tvg-id="陕西都市青春" tvg-name="陕西都市青春" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E9%83%BD%E5%B8%82%E9%9D%92%E6%98%A5.png" x-bitrate="2471kbps" x-resolution="1280x720" group-title="地方频道",陕西都市青春
+http://107.150.60.122/live/sntv2.m3u8
+#EXTINF:-1 tvg-name="陕西都市青春" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E9%83%BD%E5%B8%82%E9%9D%92%E6%98%A5.png" x-bitrate="2487kbps" x-resolution="1920x1080" group-title="地方频道",陕西都市青春
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sntv2
 #EXTINF:-1 tvg-id="陕西都市青春" tvg-name="陕西都市青春" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E9%83%BD%E5%B8%82%E9%9D%92%E6%98%A5.png" x-bitrate="2503kbps" x-resolution="1920x1080" group-title="地方频道",陕西都市青春
 http://sagrad.org:8181/3m1080p/sntv2.m3u8
-#EXTINF:-1 tvg-name="陕西都市青春" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E9%83%BD%E5%B8%82%E9%9D%92%E6%98%A5.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",陕西都市青春
-http://1.83.126.158:4022/rtp/239.111.205.42:5140
-#EXTINF:-1 tvg-id="陕西都市青春" tvg-name="陕西都市青春" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E9%83%BD%E5%B8%82%E9%9D%92%E6%98%A5.png" x-bitrate="807kbps" x-resolution="720x404" group-title="地方频道",陕西都市青春
-http://stream.snrtv.com/sxbc-2-pEMY59.m3u8
-#EXTINF:-1 tvg-id="陕西二套" tvg-name="陕西都市青春" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E9%83%BD%E5%B8%82%E9%9D%92%E6%98%A5.png" x-bitrate="3447kbps" x-resolution="720x576" group-title="地方频道",陕西都市青春
-http://112.46.85.60:8009/hls/19/index.m3u8
-#EXTINF:-1 tvg-id="陕西都市青春" tvg-name="陕西都市青春" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E9%83%BD%E5%B8%82%E9%9D%92%E6%98%A5.png" x-bitrate="2419kbps" x-resolution="1920x1080" group-title="地方频道",陕西都市青春
+#EXTINF:-1 tvg-name="陕西都市青春" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E9%83%BD%E5%B8%82%E9%9D%92%E6%98%A5.png" group-title="地方频道",陕西都市青春
+http://1.83.126.116:4022/rtp/239.111.205.42:5140
+#EXTINF:-1 tvg-id="陕西都市青春" tvg-name="陕西都市青春" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E9%83%BD%E5%B8%82%E9%9D%92%E6%98%A5.png" x-bitrate="778kbps" x-resolution="720x404" group-title="地方频道",陕西都市青春
+http://stream.snrtv.com/sxbc-2-cDFW25.m3u8
+#EXTINF:-1 tvg-id="232" tvg-name="陕西都市青春" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E9%83%BD%E5%B8%82%E9%9D%92%E6%98%A5.png" x-bitrate="2465kbps" x-resolution="1280x720" group-title="地方频道",陕西都市青春
+http://198.204.228.26/live/sntv2.m3u8
+#EXTINF:-1 tvg-name="陕西都市青春" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E9%83%BD%E5%B8%82%E9%9D%92%E6%98%A5.png" x-bitrate="2342kbps" x-resolution="1280x720" group-title="地方频道",陕西都市青春
+http://www.ikerobot.com:1234/956909358
+#EXTINF:-1 tvg-id="陕西都市青春" tvg-name="陕西都市青春" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E9%83%BD%E5%B8%82%E9%9D%92%E6%98%A5.png" x-bitrate="2373kbps" x-resolution="1280x720" group-title="地方频道",陕西都市青春
+http://8.137.212.122:12345/956909358
+#EXTINF:-1 tvg-id="陕西都市青春" tvg-name="陕西都市青春" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E9%83%BD%E5%B8%82%E9%9D%92%E6%98%A5.png" x-bitrate="2416kbps" x-resolution="1920x1080" group-title="地方频道",陕西都市青春
 http://173.208.212.130:8181/720p/sntv2.m3u8
-#EXTINF:-1 tvg-id="陕西都市青春" tvg-name="陕西都市青春频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E9%83%BD%E5%B8%82%E9%9D%92%E6%98%A5.png" x-bitrate="2417kbps" x-resolution="1280x720" group-title="地方频道",陕西都市青春
+#EXTINF:-1 tvg-id="陕西都市青春" tvg-name="陕西都市青春" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E9%83%BD%E5%B8%82%E9%9D%92%E6%98%A5.png" x-bitrate="2436kbps" x-resolution="1280x720" group-title="地方频道",陕西都市青春
 http://38.75.136.137:98/gslb/dsdqpub/sntv2.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="陕西都市青春频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%99%95%E8%A5%BF%E9%83%BD%E5%B8%82%E9%9D%92%E6%98%A5.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",陕西都市青春频道
-http://tiger81.i234.me:8888/rtp/239.111.205.42:5140
-#EXTINF:-1 tvg-id="232" tvg-name="陕西都市青春频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%99%95%E8%A5%BF%E9%83%BD%E5%B8%82%E9%9D%92%E6%98%A5.png" x-bitrate="2200kbps" x-resolution="1280x720" group-title="地方频道",陕西都市青春频道
-https://d1t.alwaysdata.net/mgvt/%E9%99%95%E8%A5%BF%E9%83%BD%E5%B8%82%E9%9D%92%E6%98%A5%E9%A2%91%E9%81%93
-#EXTINF:-1 tvg-name="陕西公共" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%85%AC%E5%85%B1.png" group-title="地方频道",陕西公共
-http://tiger81.i234.me:8888/rtp/239.111.205.100:5140
 #EXTINF:-1 tvg-name="陕西公共频道" x-bitrate="4000kbps" x-resolution="1280x720" group-title="地方频道",陕西公共频道
 https://epg.pw/stream/2002749dd41e07964f7b751bcba54af9db4f6719bc378d0ba6ebb2679f19141b.m3u8
 #EXTINF:-1 tvg-name="陕西国学频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",陕西国学频道
 http://111.122.65.130:4000/rtp/238.255.2.176:5999
 #EXTINF:-1 tvg-name="陕西国学频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",陕西国学频道
 http://www.tyio.cc:8188/udp/239.77.0.226:5146
+#EXTINF:-1 tvg-name="陕西国学频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",陕西国学频道
+http://home.8v8.fun:4333/udp/239.77.0.226:5146
 #EXTINF:-1 tvg-name="陕西国学频道" group-title="地方频道",陕西国学频道
-http://183.236.43.98:4111/udp/239.77.0.226:5146
+http://www.yahao.host:4022/udp/239.77.1.105:5146
+#EXTINF:-1 tvg-name="陕西国学频道" group-title="地方频道",陕西国学频道
+http://home.8v8.fun:4333/udp/239.77.1.105:5146
 #EXTINF:-1 tvg-name="陕西秦腔" tvg-logo="https://www.xn--rgv465a.top/tvlogo/陕西公共.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",陕西秦腔
 http://173.208.212.130:8181/1080p/sntv5.m3u8
-#EXTINF:-1 tvg-name="陕西秦腔" tvg-logo="https://www.xn--rgv465a.top/tvlogo/陕西公共.png" x-bitrate="2476kbps" x-resolution="1920x1080" group-title="地方频道",陕西秦腔
-http://192.151.150.154/live/sntv5.m3u8
 #EXTINF:-1 tvg-name="陕西秦腔" tvg-logo="https://www.xn--rgv465a.top/tvlogo/陕西公共.png" x-bitrate="2477kbps" x-resolution="1920x1080" group-title="地方频道",陕西秦腔
 http://204.12.221.218:8181/3m1080p/sntv5.m3u8
-#EXTINF:-1 tvg-name="陕西秦腔" tvg-logo="https://www.xn--rgv465a.top/tvlogo/陕西公共.png" x-bitrate="2429kbps" x-resolution="1280x720" group-title="地方频道",陕西秦腔
+#EXTINF:-1 tvg-name="陕西秦腔" tvg-logo="https://www.xn--rgv465a.top/tvlogo/陕西公共.png" x-bitrate="2476kbps" x-resolution="1920x1080" group-title="地方频道",陕西秦腔
+http://192.151.150.154/live/sntv5.m3u8
+#EXTINF:-1 tvg-id="陕西秦腔" tvg-name="陕西秦腔" tvg-logo="https://www.xn--rgv465a.top/tvlogo/陕西公共.png" x-bitrate="774kbps" x-resolution="720x404" group-title="地方频道",陕西秦腔
+http://stream.snrtv.com/sxbc-5-degCMP.m3u8
+#EXTINF:-1 tvg-name="陕西秦腔" tvg-logo="https://www.xn--rgv465a.top/tvlogo/陕西公共.png" x-bitrate="2442kbps" x-resolution="1280x720" group-title="地方频道",陕西秦腔
 http://107.150.60.122/live/sntv5.m3u8
-#EXTINF:-1 tvg-id="陕西秦腔" tvg-name="陕西秦腔" tvg-logo="https://live.fanmingming.cn/tv/陕西秦腔.png" x-bitrate="811kbps" x-resolution="720x404" group-title="地方频道",陕西秦腔
-http://stream.snrtv.com/sxbc-5-ayKL47.m3u8
-#EXTINF:-1 tvg-id="陕西秦腔" tvg-name="陕西秦腔" tvg-logo="https://live.fanmingming.cn/tv/陕西秦腔.png" x-bitrate="2257kbps" x-resolution="1280x720" group-title="地方频道",陕西秦腔
+#EXTINF:-1 tvg-name="陕西秦腔" tvg-logo="https://www.xn--rgv465a.top/tvlogo/陕西公共.png" x-bitrate="8200kbps" x-resolution="720x404" group-title="地方频道",陕西秦腔
+http://8.138.7.223/so/tool/live/20261205082325_00006.m3u8
+#EXTINF:-1 tvg-name="陕西秦腔" tvg-logo="https://www.xn--rgv465a.top/tvlogo/陕西公共.png" x-bitrate="2084kbps" x-resolution="1280x720" group-title="地方频道",陕西秦腔
+http://www.ikerobot.com:1234/956909303
+#EXTINF:-1 tvg-id="陕西秦腔" tvg-name="陕西秦腔" tvg-logo="https://live.fanmingming.cn/tv/陕西秦腔.png" x-bitrate="2084kbps" x-resolution="1280x720" group-title="地方频道",陕西秦腔
 http://8.137.212.122:12345/956909303
-#EXTINF:-1 tvg-name="陕西秦腔频道" group-title="地方频道",陕西秦腔频道
-http://1.83.121.255:8888/rtp/239.112.205.22:5140
-#EXTINF:-1 tvg-name="陕西秦腔频道" group-title="地方频道",陕西秦腔频道
-http://1.83.126.158:4022/rtp/239.112.205.22:5140
-#EXTINF:-1 tvg-id="231" tvg-name="陕西秦腔频道" x-bitrate="2123kbps" x-resolution="1280x720" group-title="地方频道",陕西秦腔频道
-https://d1t.alwaysdata.net/mgvt/%E9%99%95%E8%A5%BF%E7%A7%A6%E8%85%94%E9%A2%91%E9%81%93
-#EXTINF:-1 tvg-id="陕西三套" tvg-name="陕西三套" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E9%99%95%E8%A5%BF%E4%B8%89%E5%A5%97.png" x-bitrate="3483kbps" x-resolution="720x576" group-title="地方频道",陕西三套
+#EXTINF:-1 tvg-name="陕西秦腔频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",陕西秦腔频道
+http://1.83.126.116:4022/rtp/239.112.205.22:5140
+#EXTINF:-1 tvg-name="陕西秦腔频道" x-bitrate="4913kbps" x-resolution="1920x1080" group-title="地方频道",陕西秦腔频道
+http://139.155.176.95:1905/956909303
+#EXTINF:-1 tvg-id="陕西三套" tvg-name="陕西三套" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E9%99%95%E8%A5%BF%E4%B8%89%E5%A5%97.png" x-bitrate="3511kbps" x-resolution="720x576" group-title="地方频道",陕西三套
 http://112.46.85.60:8009/hls/20/index.m3u8
-#EXTINF:-1 tvg-id="陕西五套" tvg-name="陕西五套" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E9%99%95%E8%A5%BF%E4%BA%94%E5%A5%97.png" x-bitrate="3484kbps" x-resolution="720x576" group-title="地方频道",陕西五套
+#EXTINF:-1 tvg-id="陕西五套" tvg-name="陕西五套" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E9%99%95%E8%A5%BF%E4%BA%94%E5%A5%97.png" x-bitrate="3495kbps" x-resolution="720x576" group-title="地方频道",陕西五套
 http://112.46.85.60:8009/hls/22/index.m3u8
-#EXTINF:-1 tvg-name="陕西移动" x-bitrate="738kbps" x-resolution="720x404" group-title="地方频道",陕西移动
-https://iptv-search.com/live/fav/FogcK6vs3qBrK0VUTlVMPZCUduccw14o/545072e2
-#EXTINF:-1 tvg-id="陕西银龄" tvg-name="陕西银龄" tvg-logo="https://live.fanmingming.cn/tv/陕西银龄.png" x-bitrate="2634kbps" x-resolution="1280x720" group-title="地方频道",陕西银龄
+#EXTINF:-1 tvg-id="陕西移动电视" tvg-name="陕西移动电视" tvg-logo="https://tb.zbds.top/logo/陕西移动电视.png" x-bitrate="662kbps" x-resolution="720x404" group-title="地方频道",陕西移动电视
+http://stream.snrtv.com/sxbc-yd-dknJRX.m3u8
+#EXTINF:-1 tvg-id="陕西银龄" tvg-name="陕西银龄" tvg-logo="https://tb.zbds.top/logo/陕西银龄.png" x-bitrate="584kbps" x-resolution="720x404" group-title="地方频道",陕西银龄
+http://stream.snrtv.com/sxbc-3-hjlzIW.m3u8
+#EXTINF:-1 tvg-id="陕西银龄" tvg-name="陕西银龄" tvg-logo="https://live.fanmingming.cn/tv/陕西银龄.png" x-bitrate="2407kbps" x-resolution="1280x720" group-title="地方频道",陕西银龄
 http://8.137.212.122:12345/956909362
-#EXTINF:-1 tvg-name="陕西银铃频道" group-title="地方频道",陕西银铃频道
-http://1.83.126.158:4022/rtp/239.112.205.20:5140
-#EXTINF:-1 tvg-name="陕西银铃频道" group-title="地方频道",陕西银铃频道
-http://tiger81.i234.me:8888/rtp/239.112.205.20:5140
-#EXTINF:-1 tvg-id="西安一套" tvg-name="西安一套" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E8%A5%BF%E5%AE%89%E4%B8%80%E5%A5%97.png" x-bitrate="3735kbps" x-resolution="720x576" group-title="地方频道",西安1套
-http://112.46.85.60:8009/hls/28/index.m3u8
-#EXTINF:-1 tvg-name="西安4" group-title="地方频道",西安4
-http://tiger81.i234.me:8888/rtp/239.110.205.39:9862
-#EXTINF:-1 tvg-name="西安都市频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E5%AE%89%E9%83%BD%E5%B8%82%E9%A2%91%E9%81%93.png" group-title="地方频道",西安都市频道
-http://1.83.126.158:4022/rtp/239.111.205.243:5140
-#EXTINF:-1 tvg-name="西安都市频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E5%AE%89%E9%83%BD%E5%B8%82%E9%A2%91%E9%81%93.png" group-title="地方频道",西安都市频道
-http://1.83.121.255:8888/rtp/239.111.205.243:5140
-#EXTINF:-1 tvg-id="西安二套" tvg-name="西安二套" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E8%A5%BF%E5%AE%89%E4%BA%8C%E5%A5%97.png" x-bitrate="2976kbps" x-resolution="720x576" group-title="地方频道",西安二套
+#EXTINF:-1 tvg-id="西安二套" tvg-name="西安二套" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E8%A5%BF%E5%AE%89%E4%BA%8C%E5%A5%97.png" x-bitrate="3282kbps" x-resolution="720x576" group-title="地方频道",西安二套
 http://112.46.85.60:8009/hls/29/index.m3u8
-#EXTINF:-1 tvg-name="西安教育频道" group-title="地方频道",西安教育频道
-http://tiger81.i234.me:8888/rtp/239.112.205.142:5140
-#EXTINF:-1 tvg-name="西安教育频道" group-title="地方频道",西安教育频道
-http://1.83.126.158:4022/rtp/239.112.205.142:5140
+#EXTINF:-1 tvg-name="西安教育频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",西安教育频道
+http://1.83.126.116:4022/rtp/239.112.205.142:5140
+#EXTINF:-1 tvg-name="西安教育频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",西安教育频道
+http://tiger81.i234.me:8888/rtp/239.110.205.24:9842
 #EXTINF:-1 tvg-name="西安丝路频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E5%AE%89%E4%B8%9D%E8%B7%AF%E9%A2%91%E9%81%93.png" x-bitrate="4000kbps" x-resolution="1280x720" group-title="地方频道",西安丝路频道
 https://epg.pw/stream/1bd5b214360247a799940afd4d0bd2fc51ffc83c20ff18f481f3029e1b86e078.m3u8
 #EXTINF:-1 tvg-name="西安丝路频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%A5%BF%E5%AE%89%E4%B8%9D%E8%B7%AF%E9%A2%91%E9%81%93.png" group-title="地方频道",西安丝路频道
-http://1.83.121.255:8888/rtp/239.112.205.176:5140
-#EXTINF:-1 tvg-name="西安戏剧影视" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",西安戏剧影视
-http://tiger81.i234.me:8888/rtp/239.112.205.175:5140
-#EXTINF:-1 tvg-name="宝鸡" x-resolution="1920x1080" group-title="其他频道",宝鸡
-http://tiger81.i234.me:8888/rtp/239.112.205.147:5140
-#EXTINF:-1 tvg-name="宝鸡1" group-title="其他频道",宝鸡1
-http://tiger81.i234.me:8888/rtp/239.112.205.143:5140
-#EXTINF:-1 tvg-name="咸阳综合" group-title="其他频道",咸阳综合
-http://tiger81.i234.me:8888/rtp/239.112.205.141:5140
-#EXTINF:-1 tvg-id="咸阳综合频道" tvg-name="咸阳综合频道" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/咸阳综合频道.png" x-bitrate="3839kbps" x-resolution="1920x1080" group-title="其他频道",咸阳综合频道
+http://1.83.126.116:4022/rtp/239.112.205.176:5140
+#EXTINF:-1 tvg-name="西安戏剧影视" group-title="地方频道",西安戏剧影视
+http://1.83.126.116:4022/rtp/239.112.205.175:5140
+#EXTINF:-1 tvg-id="西安一套" tvg-name="西安1套" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E8%A5%BF%E5%AE%89%E4%B8%80%E5%A5%97.png" x-bitrate="4822kbps" x-resolution="720x576" group-title="地方频道",西安一套
+http://112.46.85.60:8009/hls/28/index.m3u8
+#EXTINF:-1 tvg-id="咸阳综合频道" tvg-name="咸阳综合频道" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/咸阳综合频道.png" x-bitrate="3751kbps" x-resolution="1920x1080" group-title="其他频道",咸阳综合频道
 https://player24.juyun.tv/camera/157309154.m3u8?auth_key=1733564583784-0-0-92f976b779ce12608d89bd13b72cfe9d
 #EXTINF:-1 tvg-name="榆林1" group-title="其他频道",榆林1
 http://tiger81.i234.me:8888/rtp/239.112.205.177:5140
-#EXTINF:-1 tvg-name="榆林1" group-title="其他频道",榆林1
-http://tiger81.i234.me:8888/rtp/239.110.205.42:9882
-#EXTINF:-1 tvg-name="陕西新闻广播" x-bitrate="234kbps" x-resolution="1920x1080" group-title="新闻财经",陕西新闻广播
+#EXTINF:-1 tvg-name="陕西新闻广播" x-bitrate="234kbps" group-title="新闻财经",陕西新闻广播
 http://45.192.97.170:8880/play/1400.m3u8
-#EXTINF:-1 tvg-name="神思-陕西音乐广播" x-bitrate="231kbps" x-resolution="1920x1080" group-title="音乐综艺",神思-陕西音乐广播
-http://satellitepull.cnr.cn/live/wxsxxyygb/playlist.m3u8
 #EXTINF:-1 tvg-name="神思-延安交通音乐广播" group-title="音乐综艺",神思-延安交通音乐广播
 http://live.xmcdn.com/live/2698/64.m3u8
+#EXTINF:-1 tvg-name="陕西音乐广播" x-bitrate="230kbps" x-resolution="1920x1080" group-title="音乐综艺",陕西音乐广播
+http://45.192.97.170:8880/play/1292.m3u8
 #EXTINF:-1 tvg-name="陕西音乐广播FM98.8[0*0]" group-title="音乐综艺",陕西音乐广播FM98.8[0*0]
 http://ls.qingting.fm/live/4873.m3u8
 #EXTINF:-1 tvg-name="西安音乐广播FM93.1(Opt-1)[0*0]" group-title="音乐综艺",西安音乐广播FM93.1(Opt-1)[0*0]
 http://ls.qingting.fm/live/1612.m3u8
+#EXTINF:-1 tvg-name="神思-陕西经济广播·896汽车调频" x-bitrate="236kbps" x-resolution="1920x1080" group-title="地方频道",神思-陕西经济广播·896汽车调频
+http://satellitepull.cnr.cn/live/wxsxxjjgb/playlist.m3u8
+#EXTINF:-1 tvg-name="神思-陕西农村广播" x-bitrate="214kbps" group-title="地方频道",神思-陕西农村广播
+http://satellitepull.cnr.cn/live/wxsxxncgb/playlist.m3u8
 #EXTINF:-1 tvg-id="陕西公共" tvg-name="陕西公共" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E5%85%AC%E5%85%B1.png" group-title="地方频道",陕西公共
 http://ls.qingting.fm/live/1222.m3u8
-#EXTINF:-1 tvg-name="陕西经济广播·896汽车调频" x-bitrate="231kbps" x-resolution="1920x1080" group-title="地方频道",陕西经济广播·896汽车调频
-http://45.192.97.170:8880/play/1221.m3u8
-#EXTINF:-1 tvg-name="陕西农村广播" x-bitrate="225kbps" x-resolution="1920x1080" group-title="地方频道",陕西农村广播
-http://45.192.97.170:8880/play/1398.m3u8
-#EXTINF:-1 tvg-name="陕西青少广播·好听1055" x-bitrate="232kbps" group-title="地方频道",陕西青少广播·好听1055
+#EXTINF:-1 tvg-name="陕西农村广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/陕西农村广播.png" x-bitrate="140kbps" group-title="地方频道",陕西农村广播
+https://radio.0472.org/?id=564
+#EXTINF:-1 tvg-name="陕西青少广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/陕西青少广播.png" x-bitrate="140kbps" x-resolution="1920x1080" group-title="地方频道",陕西青少广播
+https://radio.0472.org/?id=565
+#EXTINF:-1 tvg-name="陕西青少广播·好听1055" x-bitrate="230kbps" group-title="地方频道",陕西青少广播·好听1055
 http://45.192.97.170:8880/play/1484.m3u8
 #EXTINF:-1 tvg-name="延安综合广播" group-title="其他频道",延安综合广播
 http://live.xmcdn.com/live/2699/64.m3u8

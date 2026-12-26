@@ -1,134 +1,168 @@
 #EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/heilongjiang.m3u"
-#EXTINF:-1 tvg-id="哈尔滨影视" tvg-name="哈尔滨影视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E5%93%88%E5%B0%94%E6%BB%A8%E5%BD%B1%E8%A7%86.png" x-resolution="720x576" group-title="央视频道",哈尔滨影视
-http://221.212.193.93:9003/hls/9029/index.m3u8
 #EXTINF:-1 tvg-name="[BD]黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/bd%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="4000kbps" x-resolution="1280x720" group-title="卫视频道",[BD]黑龙江卫视
 https://epg.pw/stream/bba30e5caaeffff57cecd7e3145d77937bb135028de2be19ffe2f644858124ca.m3u8
-#EXTINF:-1 tvg-id="126" tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="1920x1080" group-title="卫视频道",黑龙江卫视
-http://120.40.39.246:352/newlive/live/hls/38/live.m3u8
 #EXTINF:-1 tvg-id="145" tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="11208kbps" x-resolution="1920x1080" group-title="卫视频道",黑龙江卫视
 http://111.61.236.247:9081/hls/34/index.m3u8
-#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="9130kbps" x-resolution="1920x1080" group-title="卫视频道",黑龙江卫视
-http://58.56.162.102:4466/newlive/live/hls/27/live.m3u8
-#EXTINF:-1 tvg-id="江苏卫视" tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="8981kbps" x-resolution="1920x1080" group-title="卫视频道",黑龙江卫视
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="9049kbps" x-resolution="1920x1080" group-title="卫视频道",黑龙江卫视
 http://221.226.51.220:50081/newlive/live/hls/31/live.m3u8
-#EXTINF:-1 tvg-id="59" tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",黑龙江卫视
-http://42.237.223.183:8899/rtp/225.1.4.91:1120
-#EXTINF:-1 tvg-id="70" tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",黑龙江卫视
-http://121.29.90.151:7077/rtp/239.253.92.85:8016
-#EXTINF:-1 tvg-id="184" tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",黑龙江卫视
-http://39.77.156.13:4002/rtp/239.253.254.93:8000
-#EXTINF:-1 tvg-id="185" tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",黑龙江卫视
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="9250kbps" x-resolution="1920x1080" group-title="卫视频道",黑龙江卫视
+http://120.40.39.246:352/newlive/live/hls/38/live.m3u8
+#EXTINF:-1 tvg-id="131" tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="8826kbps" x-resolution="1920x1080" group-title="卫视频道",黑龙江卫视
+http://45.192.97.170:8880/play/1607.m3u8
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="8044kbps" x-resolution="1920x1080" group-title="卫视频道",黑龙江卫视
+http://36.110.54.118:866/hls/25/index.m3u8
+#EXTINF:-1 tvg-id="40" tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",黑龙江卫视
+http://180.114.245.203:8800/rtp/239.49.8.14:9426
+#EXTINF:-1 tvg-id="51" tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",黑龙江卫视
+http://117.9.44.129:8188/rtp/225.1.1.115:5002
+#EXTINF:-1 tvg-id="169" tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",黑龙江卫视
 http://112.109.206.234:9999/rtp/239.255.40.44:8208
-#EXTINF:-1 tvg-id="34" tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",黑龙江卫视
-http://171.213.211.205:8188/udp/239.94.0.81:5140
-#EXTINF:-1 tvg-id="33" tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",黑龙江卫视
-http://171.213.131.252:8188/udp/239.94.0.81:5140
-#EXTINF:-1 tvg-id="30" tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",黑龙江卫视
-http://114.254.34.229:18888/rtp/239.3.1.133:8016
-#EXTINF:-1 tvg-id="90" tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",黑龙江卫视
+#EXTINF:-1 tvg-id="64" tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",黑龙江卫视
+http://120.0.49.216:9999/rtp/239.253.92.85:8016
+#EXTINF:-1 tvg-id="89" tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",黑龙江卫视
 http://39.77.160.41:4002/rtp/239.253.254.93:8000
-#EXTINF:-1 tvg-id="123" tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="2497kbps" x-resolution="1920x1080" group-title="卫视频道",黑龙江卫视
-http://118.122.144.115:8888/newlive/live/hls/38/live.m3u8
-#EXTINF:-1 tvg-id="49" tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",黑龙江卫视
-http://180.154.73.87:58888/rtp/233.18.204.90:5140
-#EXTINF:-1 tvg-id="177" tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",黑龙江卫视
-http://171.213.222.162:8188/udp/239.94.0.81:5140
-#EXTINF:-1 tvg-id="80" tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",黑龙江卫视
-http://183.184.150.205:8001/rtp/226.0.2.151:9120
-#EXTINF:-1 tvg-id="137" tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",黑龙江卫视
-http://36.106.104.2:8118/rtp/239.5.1.17:5000
-#EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",黑龙江卫视
-http://180.154.73.187:58888/rtp/233.18.204.90:5140
-#EXTINF:-1 tvg-id="82" tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",黑龙江卫视
-http://118.79.114.19:6000/rtp/226.0.2.151:9120
-#EXTINF:-1 tvg-id="120" tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="10221kbps" x-resolution="1920x1080" group-title="卫视频道",黑龙江卫视
-http://120.76.248.139/live/bfgd/4200000095.m3u8
-#EXTINF:-1 tvg-name="黑龙江少儿" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/黑龙江少儿.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",黑龙江少儿
-http://tl.fzcydn.vip:49135/udp/229.58.190.124:5000
-#EXTINF:-1 tvg-name="黑龙江少儿频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%B0%91%E5%84%BF%E9%A2%91%E9%81%93.png" x-bitrate="3956kbps" x-resolution="1920x1080" group-title="少儿动画",黑龙江少儿
+#EXTINF:-1 tvg-id="168" tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",黑龙江卫视
+http://39.77.22.38:4002/rtp/239.253.254.93:8000
+#EXTINF:-1 tvg-id="61" tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",黑龙江卫视
+http://111.227.202.189:4022/rtp/239.254.200.49:8016
+#EXTINF:-1 tvg-id="75" tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",黑龙江卫视
+http://111.122.65.130:4000/rtp/238.255.2.96:5999
+#EXTINF:-1 tvg-id="122" tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",黑龙江卫视
+http://39.77.161.195:4002/rtp/239.253.254.93:8000
+#EXTINF:-1 tvg-id="146" tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",黑龙江卫视
+http://171.213.176.169:4022/udp/239.94.0.81:5140
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",黑龙江卫视
+http://167.88.62.43:64014/0.ts
+#EXTINF:-1 tvg-id="90" tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",黑龙江卫视
+http://27.223.171.91:4000/rtp/239.253.254.93:8000
+#EXTINF:-1 tvg-id="166" tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",黑龙江卫视
+http://39.77.157.208:4002/rtp/239.253.254.93:8000
+#EXTINF:-1 tvg-id="91" tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",黑龙江卫视
+http://39.77.156.13:4002/rtp/239.253.254.93:8000
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" x-bitrate="3576kbps" x-resolution="1920x1080" group-title="卫视频道",黑龙江卫视
+http://38.75.136.137:98/gslb/dsdqpub/hljwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="黑龙江少儿" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/黑龙江少儿.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="少儿动画",黑龙江少儿
+http://39.108.121.82:7004/proxy/heilongjiang-hljse_hd.m3u8
+#EXTINF:-1 tvg-id="黑龙江少儿" tvg-name="黑龙江少儿" tvg-logo="http://192.168.1.3:8080/logo/6427155c889b99cf.png" x-bitrate="3976kbps" x-resolution="1920x1080" group-title="少儿动画",黑龙江少儿
 http://112.99.193.34:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="黑龙江少儿" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/黑龙江少儿.png" group-title="少儿动画",黑龙江少儿
 http://tl.fzcydn.vip:49135/udp/229.58.190.39:5000
 #EXTINF:-1 tvg-name="黑龙江少儿频道" group-title="少儿动画",黑龙江少儿频道
-http://1.56.158.87:4022/rtp/229.58.190.39:5000
-#EXTINF:-1 tvg-name="哈尔滨新闻综合" group-title="新闻财经",哈尔滨新闻综合
+http://1.56.158.87:4022/rtp/229.58.190.124:5000
+#EXTINF:-1 tvg-name="黑龙江少儿频道" x-bitrate="928kbps" x-resolution="1280x720" group-title="少儿动画",黑龙江少儿频道
+http://45.192.97.170:8880/play/401600.m3u8
+#EXTINF:-1 tvg-name="哈尔滨新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/哈尔滨新闻综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",哈尔滨新闻综合
 http://1.56.158.87:4022/rtp/229.58.190.195:5000
-#EXTINF:-1 tvg-name="黑龙江农业科教" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/黑龙江农业科教.png" group-title="新闻财经",黑龙江农业科教
+#EXTINF:-1 tvg-name="黑龙江农业科教" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/黑龙江农业科教.png" x-resolution="1920x1080" group-title="新闻财经",黑龙江农业科教
+http://tl.fzcydn.vip:49135/udp/229.58.190.7:5000
+#EXTINF:-1 tvg-name="黑龙江农业科教" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/黑龙江农业科教.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="新闻财经",黑龙江农业科教
 http://1.56.158.87:4022/rtp/229.58.190.123:5000
+#EXTINF:-1 tvg-name="黑龙江农业科教" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/黑龙江农业科教.png" x-bitrate="1078kbps" x-resolution="1280x720" group-title="新闻财经",黑龙江农业科教
+http://45.192.97.170:8880/play/401602.m3u8
 #EXTINF:-1 tvg-name="黑龙江农业科教" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/黑龙江农业科教.png" group-title="新闻财经",黑龙江农业科教
 http://tl.fzcydn.vip:49135/udp/229.58.190.123:5000
-#EXTINF:-1 tvg-name="黑龙江农业科教" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/黑龙江农业科教.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",黑龙江农业科教
-http://tl.fzcydn.vip:49135/udp/229.58.190.7:5000
+#EXTINF:-1 tvg-name="黑龙江新闻" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/黑龙江新闻.png" group-title="新闻财经",黑龙江新闻
+http://1.56.158.87:4022/rtp/229.58.190.122:5000
+#EXTINF:-1 tvg-id="黑龙江新闻法治" tvg-name="黑龙江新闻法治" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E6%96%B0%E9%97%BB%E6%B3%95%E6%B2%BB.png" x-bitrate="8200kbps" x-resolution="1280x720" group-title="新闻财经",黑龙江新闻法治
+http://8.138.7.223/so/tool/live/20261205081545_00013.m3u8
 #EXTINF:-1 tvg-name="黑龙江新闻法治" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/黑龙江新闻法治.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",黑龙江新闻法治
 http://tl.fzcydn.vip:49135/udp/229.58.190.122:5000
-#EXTINF:-1 tvg-name="黑龙江新闻法治频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E6%96%B0%E9%97%BB%E6%B3%95%E6%B2%BB%E9%A2%91%E9%81%93.png" x-bitrate="6874kbps" x-resolution="1920x1080" group-title="新闻财经",黑龙江新闻法治
-http://112.99.193.34:9901/tsfile/live/1024_1.m3u8
+#EXTINF:-1 tvg-name="黑龙江新闻法治" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/黑龙江新闻法治.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="新闻财经",黑龙江新闻法治
+http://39.108.121.82:7004/proxy/heilongjiang-hljxw_hd.m3u8
+#EXTINF:-1 tvg-name="黑龙江新闻法治" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/黑龙江新闻法治.png" x-bitrate="4016kbps" x-resolution="1920x1080" group-title="新闻财经",黑龙江新闻法治
+http://112.99.193.34:9901/tsfile/live/1028_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
 #EXTINF:-1 tvg-name="黑龙江新闻法治" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/黑龙江新闻法治.png" group-title="新闻财经",黑龙江新闻法治
 http://1.56.158.87:4022/rtp/229.58.190.16:5000
-#EXTINF:-1 tvg-name="黑龙江新闻法治" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/黑龙江新闻法治.png" x-bitrate="3968kbps" x-resolution="1920x1080" group-title="新闻财经",黑龙江新闻法治
-http://112.99.193.34:9901/tsfile/live/1028_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
-#EXTINF:-1 tvg-id="黑龙江新闻法治" tvg-name="黑龙江新闻法治" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/黑龙江新闻法治.png" x-bitrate="4002kbps" x-resolution="1920x1080" group-title="新闻财经",黑龙江新闻法治
-http://112.99.193.34:9901/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="黑龙江新闻法治" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/黑龙江新闻法治.png" group-title="新闻财经",黑龙江新闻法治
+#EXTINF:-1 tvg-name="黑龙江新闻法治" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/黑龙江新闻法治.png" x-bitrate="1211kbps" x-resolution="1280x720" group-title="新闻财经",黑龙江新闻法治
+http://45.192.97.170:8880/play/401598.m3u8
+#EXTINF:-1 tvg-name="黑龙江新闻法治" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/黑龙江新闻法治.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",黑龙江新闻法治
 http://tl.fzcydn.vip:49135/udp/229.58.190.16:5000
-#EXTINF:-1 tvg-name="佳木斯新闻综合" group-title="新闻财经",佳木斯新闻综合
+#EXTINF:-1 tvg-name="黑龙江新闻法治" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/黑龙江新闻法治.png" x-bitrate="5657kbps" x-resolution="1920x1080" group-title="新闻财经",黑龙江新闻法治
+http://112.99.193.34:9901/tsfile/live/1024_1.m3u8
+#EXTINF:-1 tvg-id="黑龙江新闻法治" tvg-name="黑龙江新闻法治" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E6%96%B0%E9%97%BB%E6%B3%95%E6%B2%BB.png" x-bitrate="4016kbps" x-resolution="1920x1080" group-title="新闻财经",黑龙江新闻法治
+http://112.99.193.34:9901/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="佳木斯新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/佳木斯新闻综合.png" group-title="新闻财经",佳木斯新闻综合
 http://1.56.158.87:4022/rtp/229.58.190.163:5000
-#EXTINF:-1 tvg-name="黑龙江都市" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/黑龙江都市.png" x-resolution="720x576" group-title="地方频道",黑龙江都市
+#EXTINF:-1 tvg-name="齐齐哈尔经济法治" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",齐齐哈尔经济法治
+http://1.56.158.87:4022/rtp/229.58.190.171:5000
+#EXTINF:-1 tvg-name="齐齐哈尔新闻" x-resolution="720x576" group-title="新闻财经",齐齐哈尔新闻
+http://1.56.158.87:4022/rtp/229.58.190.164:5000
+#EXTINF:-1 tvg-name="齐齐哈尔新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/齐齐哈尔新闻综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",齐齐哈尔新闻综合
+http://1.56.158.87:4022/rtp/229.58.190.193:5000
+#EXTINF:-1 tvg-name="哈尔滨生活频道" x-resolution="720x576" group-title="音乐综艺",哈尔滨生活频道
+http://1.56.158.87:4022/rtp/229.58.190.22:5000
+#EXTINF:-1 tvg-name="黑龙江都市" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/黑龙江都市.png" group-title="地方频道",黑龙江都市
 http://tl.fzcydn.vip:49135/udp/229.58.190.121:5000
-#EXTINF:-1 tvg-id="黑龙江都市" tvg-name="黑龙江都市" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/黑龙江都市.png" x-bitrate="3944kbps" x-resolution="1920x1080" group-title="地方频道",黑龙江都市
+#EXTINF:-1 tvg-name="黑龙江都市" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/黑龙江都市.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="地方频道",黑龙江都市
+http://39.108.121.82:7004/proxy/heilongjiang-dushi_hd.m3u8
+#EXTINF:-1 tvg-id="黑龙江都市" tvg-name="黑龙江都市" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E9%83%BD%E5%B8%82.png" x-bitrate="3960kbps" x-resolution="1920x1080" group-title="地方频道",黑龙江都市
 http://112.99.193.34:9901/tsfile/live/1027_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
+#EXTINF:-1 tvg-id="黑龙江都市" tvg-name="黑龙江都市" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E9%83%BD%E5%B8%82.png" x-bitrate="8200kbps" x-resolution="1280x720" group-title="地方频道",黑龙江都市
+http://8.138.7.223/so/tool/live/20261205081545_00012.m3u8
 #EXTINF:-1 tvg-name="黑龙江都市" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/黑龙江都市.png" group-title="地方频道",黑龙江都市
 http://tl.fzcydn.vip:49135/udp/229.58.190.34:5000
-#EXTINF:-1 tvg-id="黑龙江都市" tvg-name="黑龙江都市频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E9%83%BD%E5%B8%82.png" x-bitrate="3960kbps" x-resolution="1920x1080" group-title="地方频道",黑龙江都市
+#EXTINF:-1 tvg-id="黑龙江都市" tvg-name="黑龙江都市" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E9%83%BD%E5%B8%82.png" x-bitrate="4016kbps" x-resolution="1920x1080" group-title="地方频道",黑龙江都市
 http://112.99.193.34:9901/tsfile/live/1027_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="黑龙江都市频道" x-bitrate="1231kbps" x-resolution="1280x720" group-title="地方频道",黑龙江都市频道
+http://45.192.97.170:8880/play/401597.m3u8
 #EXTINF:-1 tvg-name="黑龙江都市频道" group-title="地方频道",黑龙江都市频道
 http://1.56.158.87:4022/rtp/229.58.190.121:5000
-#EXTINF:-1 tvg-id="黑龙江公共" tvg-name="黑龙江公共" x-bitrate="3947kbps" x-resolution="1920x1080" group-title="地方频道",黑龙江公共
+#EXTINF:-1 tvg-id="黑龙江公共" tvg-name="黑龙江公共" x-bitrate="3967kbps" x-resolution="1920x1080" group-title="地方频道",黑龙江公共
 http://112.99.193.34:9901/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="黑龙江视" x-bitrate="3319kbps" x-resolution="1920x1080" group-title="地方频道",黑龙江视
+http://45.192.97.170:8880/play/1736.m3u8
 #EXTINF:-1 tvg-name="黑龙江文体" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/黑龙江文体.png" group-title="地方频道",黑龙江文体
 http://tl.fzcydn.vip:49135/udp/229.58.190.116:5000
-#EXTINF:-1 tvg-name="黑龙江文体" tvg-logo="http://ghp.keleyaa.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/黑龙江文体.png" x-bitrate="8422kbps" x-resolution="1920x1080" group-title="地方频道",黑龙江文体
+#EXTINF:-1 tvg-name="黑龙江文体" tvg-logo="http://ghp.keleyaa.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/黑龙江文体.png" x-bitrate="7778kbps" x-resolution="1920x1080" group-title="地方频道",黑龙江文体
 http://112.99.193.34:9901/tsfile/live/1022_1.m3u8
+#EXTINF:-1 tvg-name="黑龙江文体" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/黑龙江文体.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="地方频道",黑龙江文体
+http://39.108.121.82:7004/proxy/heilongjiang-hljwy_hd.m3u8
+#EXTINF:-1 tvg-id="黑龙江文体" tvg-name="黑龙江文体" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E6%96%87%E4%BD%93.png" x-bitrate="8200kbps" x-resolution="1280x720" group-title="地方频道",黑龙江文体
+http://8.138.7.223/so/tool/live/20261205081545_00014.m3u8
 #EXTINF:-1 tvg-name="黑龙江文体" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/黑龙江文体.png" group-title="地方频道",黑龙江文体
 http://tl.fzcydn.vip:49135/udp/229.58.190.30:5000
-#EXTINF:-1 tvg-name="黑龙江文体频道" group-title="地方频道",黑龙江文体频道
+#EXTINF:-1 tvg-id="黑龙江文体" tvg-name="黑龙江文体" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E6%96%87%E4%BD%93.png" x-bitrate="4016kbps" x-resolution="1920x1080" group-title="地方频道",黑龙江文体
+http://112.99.193.34:9901/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="黑龙江文体频道" x-bitrate="6500kbps" x-resolution="720x576" group-title="地方频道",黑龙江文体频道
 http://1.56.158.87:4022/rtp/229.58.190.116:5000
-#EXTINF:-1 tvg-name="黑龙江影视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/黑龙江影视.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",黑龙江影视
-http://tl.fzcydn.vip:49135/udp/229.58.190.14:5000
-#EXTINF:-1 tvg-id="黑龙江影视" tvg-name="黑龙江影视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/黑龙江影视.png" x-bitrate="3951kbps" x-resolution="1920x1080" group-title="地方频道",黑龙江影视
+#EXTINF:-1 tvg-name="黑龙江文体频道" x-bitrate="1450kbps" x-resolution="1280x720" group-title="地方频道",黑龙江文体频道
+http://45.192.97.170:8880/play/401599.m3u8
+#EXTINF:-1 tvg-id="黑龙江影视" tvg-name="黑龙江影视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%BD%B1%E8%A7%86.png" x-bitrate="3951kbps" x-resolution="1920x1080" group-title="地方频道",黑龙江影视
 http://112.99.193.34:9901/tsfile/live/1025_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
-#EXTINF:-1 tvg-id="黑龙江影视" tvg-name="黑龙江影视频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/黑龙江影视.png" x-bitrate="3952kbps" x-resolution="1920x1080" group-title="地方频道",黑龙江影视
+#EXTINF:-1 tvg-name="黑龙江影视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/黑龙江影视.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="地方频道",黑龙江影视
+http://39.108.121.82:7004/proxy/heilongjiang-hljys_hd.m3u8
+#EXTINF:-1 tvg-name="黑龙江影视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/黑龙江影视.png" group-title="地方频道",黑龙江影视
+http://tl.fzcydn.vip:49135/udp/229.58.190.14:5000
+#EXTINF:-1 tvg-id="黑龙江影视" tvg-name="黑龙江影视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%BD%B1%E8%A7%86.png" x-bitrate="8200kbps" x-resolution="1280x720" group-title="地方频道",黑龙江影视
+http://8.138.7.223/so/tool/live/20261205081545_00015.m3u8
+#EXTINF:-1 tvg-id="黑龙江影视" tvg-name="黑龙江影视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%BD%B1%E8%A7%86.png" x-bitrate="3961kbps" x-resolution="1920x1080" group-title="地方频道",黑龙江影视
 http://112.99.193.34:9901/tsfile/live/1025_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="黑龙江影视频道" group-title="地方频道",黑龙江影视频道
+#EXTINF:-1 tvg-name="黑龙江影视频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",黑龙江影视频道
 http://1.56.158.87:4022/rtp/229.58.190.14:5000
-#EXTINF:-1 tvg-id="黑龙江少儿" tvg-name="黑龙江少儿" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/黑龙江少儿.png" x-resolution="1920x1080" group-title="少儿动画",黑龙江少儿
+#EXTINF:-1 tvg-name="黑龙江影视频道" x-bitrate="1147kbps" x-resolution="1280x720" group-title="地方频道",黑龙江影视频道
+http://45.192.97.170:8880/play/401601.m3u8
+#EXTINF:-1 tvg-name="黑龙江影视频道" group-title="地方频道",黑龙江影视频道
+http://1.56.158.87:4022/rtp/229.58.190.126:5000
+#EXTINF:-1 tvg-name="齐齐哈尔公共" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",齐齐哈尔公共
+http://1.56.158.87:4022/rtp/229.58.190.4:5000
+#EXTINF:-1 tvg-name="齐齐哈尔经济" group-title="其他频道",齐齐哈尔经济
+http://1.56.158.87:4022/rtp/229.58.190.192:5000
+#EXTINF:-1 tvg-id="黑龙江少儿" tvg-name="黑龙江少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%B0%91%E5%84%BF.png" x-resolution="1920x1080" group-title="少儿动画",黑龙江少儿
 http://ls.qingting.fm/live/4972/64k.m3u8
-#EXTINF:-1 tvg-id="黑龙江少儿" tvg-name="黑龙江少儿" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/黑龙江少儿.png" x-resolution="1920x1080" group-title="少儿动画",黑龙江少儿
+#EXTINF:-1 tvg-id="黑龙江少儿" tvg-name="黑龙江少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%B0%91%E5%84%BF.png" x-resolution="1920x1080" group-title="少儿动画",黑龙江少儿
 https://ls.qingting.fm/live/4972/64k.m3u8
-#EXTINF:-1 tvg-id="黑龙江新闻" tvg-name="黑龙江新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E6%96%B0%E9%97%BB%E6%B3%95%E6%B2%BB.png" x-resolution="1920x1080" group-title="新闻财经",黑龙江新闻法治
-http://ls.qingting.fm/live/4974/64k.m3u8
-#EXTINF:-1 tvg-id="黑龙江新闻法治" tvg-name="黑龙江新闻法治" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/黑龙江新闻法治.png" x-bitrate="233kbps" group-title="新闻财经",黑龙江新闻法治
-http://satellitepull.cnr.cn/live/wx32hljxwgb/playlist.m3u8
-#EXTINF:-1 tvg-id="黑龙江新闻法治" tvg-name="黑龙江新闻法治" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/黑龙江新闻法治.png" x-bitrate="234kbps" group-title="新闻财经",黑龙江新闻法治
-https://satellitepull.cnr.cn/live/wx32hljxwgb/playlist.m3u8
-#EXTINF:-1 tvg-id="黑龙江新闻" tvg-name="黑龙江新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E6%96%B0%E9%97%BB.png" x-resolution="1920x1080" group-title="新闻财经",黑龙江新闻
+#EXTINF:-1 tvg-id="龙视新闻" tvg-name="黑龙江新闻" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/黑龙江新闻.png" x-resolution="1920x1080" group-title="新闻财经",黑龙江新闻
 https://ls.qingting.fm/live/4974/64k.m3u8
-#EXTINF:-1 tvg-name="黑龙江音乐广播" x-bitrate="234kbps" x-resolution="1920x1080" group-title="音乐综艺",黑龙江音乐广播
-http://satellitepull.cnr.cn/live/wx32hljyygb/playlist.m3u8
-#EXTINF:-1 tvg-name="阿穆尔河-黑龙江交通广播" x-bitrate="233kbps" x-resolution="1920x1080" group-title="地方频道",阿穆尔河-黑龙江交通广播
-http://satellitepull.cnr.cn/live/wx32hljjtgb/playlist.m3u8
-#EXTINF:-1 tvg-name="黑龙江朝语广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/黑龙江朝语广播.png" x-bitrate="140kbps" group-title="地方频道",黑龙江朝语广播
-https://radio.0472.org/?id=554
-#EXTINF:-1 tvg-name="黑龙江都市女性广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/黑龙江都市女性广播.png" x-bitrate="232kbps" x-resolution="1920x1080" group-title="地方频道",黑龙江都市女性广播
+#EXTINF:-1 tvg-id="黑龙江新闻法治" tvg-name="黑龙江新闻法治" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E6%96%B0%E9%97%BB%E6%B3%95%E6%B2%BB.png" x-resolution="1920x1080" group-title="新闻财经",黑龙江新闻法治
+http://ls.qingting.fm/live/4974/64k.m3u8
+#EXTINF:-1 tvg-id="黑龙江新闻法治" tvg-name="黑龙江新闻法治" tvg-logo="http://192.168.1.3:8080/logo/bace621799db00ba.png" x-bitrate="235kbps" group-title="新闻财经",黑龙江新闻法治
+https://satellitepull.cnr.cn/live/wx32hljxwgb/playlist.m3u8
+#EXTINF:-1 tvg-name="黑龙江新闻广播" x-bitrate="221kbps" group-title="新闻财经",黑龙江新闻广播
+http://45.192.97.170:8880/play/1441.m3u8
+#EXTINF:-1 tvg-name="黑龙江音乐广播" x-bitrate="226kbps" x-resolution="1920x1080" group-title="音乐综艺",黑龙江音乐广播
+http://45.192.97.170:8880/play/1322.m3u8
+#EXTINF:-1 tvg-name="黑龙江都市女性广播" x-bitrate="231kbps" x-resolution="1920x1080" group-title="地方频道",黑龙江都市女性广播
 http://45.192.97.170:8880/play/1250.m3u8
-#EXTINF:-1 tvg-name="黑龙江交通广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/黑龙江交通广播.png" group-title="地方频道",黑龙江交通广播
+#EXTINF:-1 tvg-name="黑龙江交通广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/黑龙江交通广播.png" x-resolution="1920x1080" group-title="地方频道",黑龙江交通广播
 https://radio.0472.org/?id=557
-#EXTINF:-1 tvg-name="黑龙江乡村广播" x-bitrate="231kbps" x-resolution="1920x1080" group-title="地方频道",黑龙江乡村广播
-http://45.192.97.170:8880/play/1446.m3u8
-#EXTINF:-1 tvg-name="青年-黑龙江高校广播" x-bitrate="228kbps" x-resolution="1920x1080" group-title="地方频道",青年-黑龙江高校广播
-http://satellitepull.cnr.cn/live/wx32hljgxgb/playlist.m3u8
-#EXTINF:-1 tvg-name="中国交通广播（黑龙江）" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/中国交通广播（黑龙江）.png" x-bitrate="132kbps" group-title="地方频道",中国交通广播（黑龙江）
-https://radio.0472.org/?id=755
-#EXTINF:-1 tvg-name="大庆交通广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/大庆交通广播.png" group-title="其他频道",大庆交通广播
-https://radio.0472.org/?id=2466
