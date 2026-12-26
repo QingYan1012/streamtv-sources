@@ -379,10 +379,10 @@ def region_history(root, name, rows, data, hits):
 
 
 def route_priority(base, votes):
-    """Keep audio and latency tiers first, then prefer multi-region passes."""
+    """Keep audio, consecutive success and latency tiers first, then prefer multi-region passes."""
     def priority(entry):
         rank = base(entry)
-        return (*rank[:2], -votes.get(entry.url, 0), *rank[2:])
+        return (*rank[:3], -votes.get(entry.url, 0), *rank[3:])
     return priority
 
 
