@@ -27,7 +27,7 @@ def history(old, status):
             item["delay"] = max(0, int((now - dt(status["release_slot"])).total_seconds()))
         if status.get("regions", {}).get("domestic", {}).get("state"):
             item["domestic_ready"] = status["regions"]["domestic"]["state"] == "ready"
-        for key in ("published_streams", "unique_channels", "high_bitrate_streams", "active_upstreams", "changes"):
+        for key in ("published_streams", "unique_channels", "high_bitrate_streams", "active_upstreams", "changes", "performance"):
             if key in status:
                 item[key] = status[key]
     return sorted(points.values(), key=lambda p: dt(p["time"]))

@@ -38,5 +38,10 @@ jobs:
         run: |
           active=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/sync-sources.yml/runs?per_page=30" --jq '[.workflow_runs[] | select(.status != "completed")] | length')
           if [ "$active" = 0 ]; then
-            gh workflow run sync-sources.yml --ref main
+            # Another publisher may have finished while this job was checking activity.
+            gh api "repos/$GITHUB_REPOSITORY/contents/status.json?ref=main" -H 'Accept: application/vnd.github.raw+json' > status.json
+            python -c 'import json,sys,time; sys.path.insert(0,"scripts"); import release_slot as r; print(r.due(time.time(),json.load(open("status.json"))) or "")' > "$RUNNER_TEMP/still-due"
+            if [[ "$(cat "$RUNNER_TEMP/still-due")" == "${{ steps.gate.outputs.slot }}" ]]; then
+              gh workflow run sync-sources.yml --ref main
+            fi
           fi

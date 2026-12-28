@@ -314,6 +314,20 @@ def quality(status, t, root=None):
     history = root / "docs/dashboard/history.json" if root else None
     if history and history.exists():
         points = json.loads(history.read_bytes())
+        timed = [p for p in points if p.get("performance",{}).get("seconds",{}).get("ready")][-7:]
+        if timed:
+            result.append("#### "+t("最近七轮准备耗时（秒）|Last seven preparations (seconds)|直近 7 回の準備時間（秒）|최근 7회 준비 시간(초)"))
+            headers = ("UTC+8","采集|Collect|収集|수집","排队筛选|Filter|選別|선별","检测|Probe|検査|검사",
+                       "打包及区域复核|Package + regional checks|出力・地域検査|패키징 및 지역 검사","合计|Total|合計|합계")
+            rows = ["| "+" | ".join(t(h) if "|" in h else h for h in headers)+" |","|---|---:|---:|---:|---:|---:|"]
+            for point in reversed(timed):
+                sec = point["performance"]["seconds"]
+                parts = [sec.get(k,0) for k in ("collection","queue","probe")]
+                values = parts+[max(0,sec["ready"]-sum(parts)),sec["ready"]]
+                rows.append("| "+stamp(point["time"])+" | "+" | ".join(f"{v:.1f}" for v in values)+" |")
+            result.append("\n".join(rows))
+            tiers = timed[-1]["performance"].get("tiers",{})
+            result.append(t("上游分级|Source tiers|配信元ランク|소스 등급")+" · "+" / ".join(f"{k} {tiers.get(k,0)}" for k in "SABCD"))
         delays = [p["delay"] for p in points if "delay" in p]
         ready = [p["domestic_ready"] for p in points if "domestic_ready" in p]
         if delays or ready:

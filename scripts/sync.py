@@ -3,7 +3,7 @@
 from __future__ import annotations
 import argparse, asyncio, bisect, collections, concurrent.futures, contextlib, dataclasses as dc, datetime as dt, functools, heapq, http.client, ipaddress, json, multiprocessing as mp, operator, os, pathlib, re, socket, ssl, sys, time, urllib.error, urllib.parse, urllib.request, zlib
 make_dataclass, Path, _ = dc.make_dataclass, pathlib.Path, (sys.path.insert(0, str(_SD)) if str(_SD := pathlib.Path(__file__).resolve().parent) not in sys.path else None)
-import v4_engine, regional
+import v4_engine, regional, harvest
 def _try(fn, default=None, exc: type[BaseException] | tuple[type[BaseException], ...] = Exception):
     try: return fn()
     except exc: return default
@@ -307,20 +307,7 @@ def _connect_public_sock(host: str, port: int, timeout: float | None, src_addr: 
     raise last_err or OSError(f"connect failed: {host}")
 _SafeHTTPConn, _SafeHTTPSConn, _SafeHTTPHandler, _SafeHTTPSHandler, _SafeRedirectHandler = type("_SafeHTTPConn", (http.client.HTTPConnection,), {"connect": lambda self: setattr(self, "sock", _connect_public_sock(self.host, self.port, self.timeout, self.source_address))}), type("_SafeHTTPSConn", (http.client.HTTPSConnection,), {"connect": lambda self: setattr(self, "sock", self._context.wrap_socket(_connect_public_sock(self.host, self.port, self.timeout, self.source_address), server_hostname=self.host.strip("[]")))}), type("_SafeHTTPHandler", (urllib.request.HTTPHandler,), {"http_open": lambda self, req: self.do_open(_SafeHTTPConn, req)}), type("_SafeHTTPSHandler", (urllib.request.HTTPSHandler,), {"https_open": lambda self, req: self.do_open(_SafeHTTPSConn, req, context=self._context)}), type("_SafeRedirectHandler", (urllib.request.HTTPRedirectHandler,), {"redirect_request": lambda self, req, fp, code, msg, hdrs, newurl: (_ for _ in ()).throw(PermissionError(f"SSRF blocked redirect: {newurl}")) if (not (safe := _safe_iri_to_uri(urllib.parse.urljoin(req.full_url, newurl.strip()))) or is_invalid_or_private_stream(safe)) else urllib.request.HTTPRedirectHandler.redirect_request(self, req, fp, code, msg, hdrs, safe)})
 _SAFE_OPENER, _mirror_candidates = urllib.request.build_opener(urllib.request.ProxyHandler({}), _SafeHTTPHandler, _SafeHTTPSHandler(context=ssl.create_default_context()), _SafeRedirectHandler), (lambda url: [url] if not (m := re.match(r"^https?://raw\.githubusercontent\.com/([^/]+)/([^/]+)/([^/]+)/(.+)$", url)) else ([url, *(ms := [f"https://{c}.jsdelivr.net/gh/{m[1]}/{m[2]}@{m[3]}/{m[4]}" for c in ("gcore", "fastly", "cdn")])] if os.environ.get("GITHUB_ACTIONS") else [*ms, url]))
-def fetch_text(url: str, timeout: float = 10.0, headers: dict[str, str] | None = None, max_bytes: int = 12 * 1024 * 1024) -> str:
-    req_h, last_err = {"User-Agent": USER_AGENT, "Accept-Encoding": "gzip, deflate", "Connection": "close", **(headers or {})}, None
-    for cand in _mirror_candidates(url):
-        if not (safe := _safe_iri_to_uri(cand)) or is_invalid_or_private_stream(safe): last_err = ValueError(f"blocked URL: {cand}")
-        else:
-            try:
-                deadline, buf = time.monotonic() + timeout * 2.0, bytearray()
-                with _SAFE_OPENER.open(urllib.request.Request(safe, headers=req_h), timeout=timeout) as resp:
-                    if is_invalid_or_private_stream(resp.geturl() or safe) or (resp.headers.get("Content-Type") or "").lower().startswith(("video/", "image/", "audio/mp", "audio/aac")): raise ValueError("blocked target or binary media")
-                    while len(buf) < max_bytes and (piece := resp.read(min(16384, max_bytes - len(buf)))): buf.extend(piece) if time.monotonic() <= deadline else (_ for _ in ()).throw(TimeoutError("wall-clock read deadline exceeded"))
-                    return _try(lambda r=(raw := _decompress_body(bytes(buf), resp.headers.get("Content-Encoding") or "", max_bytes)): r.decode("utf-8-sig"), raw.decode("gb18030", errors="replace"), UnicodeDecodeError)
-            except urllib.error.URLError as exc: last_err = exc.reason if isinstance(exc.reason, PermissionError) else exc
-            except Exception as exc: last_err = exc  # noqa: BLE001
-    raise last_err or RuntimeError(f"Failed to fetch {url}")
+fetch_text = functools.partial(harvest.fetch_text, sys.modules[__name__])
 _safe_fetch, _json_obj, _quote_path, _gh_headers = (lambda url, *, timeout=10.0, headers=None, warn="", max_bytes=12 * 1024 * 1024: _try(lambda: fetch_text(url, timeout=timeout, headers=headers, max_bytes=max_bytes), "")), (lambda raw: _try(lambda: json.loads(raw) if raw else None, None)), (lambda p: "/".join(urllib.parse.quote(s) for s in p.split("/"))), (lambda: ((tok := os.environ.get("GITHUB_TOKEN", "").strip()), {"Accept": "application/vnd.github+json", **({"Authorization": f"Bearer {tok}"} if tok else {})}))
 def _stream_fetches(urls: list[str], *, workers: int, timeout: float, max_bytes: int = 12 * 1024 * 1024, warn_pfx: str = "", headers: dict[str, str] | None = None):
     if urls and (it := iter(urls)):
@@ -344,8 +331,10 @@ extract_playlist_links, extract_epg_links = (lambda text, base_url: list(dict.fr
 _extract_github_repos, is_curated_source = (lambda text: list(dict.fromkeys(f"{p}{o}/{r.removesuffix('.git')}" for p, h in (("", "github\\.com"), ("gitlab:", "gitlab\\.com"), ("codeberg:", "codeberg\\.org")) for o, r in re.findall(rf"https?://{h}/([A-Za-z0-9_.-]+)/([A-Za-z0-9_.-]+)", text) if o.lower() not in _BAD_O and r.removesuffix(".git").lower() not in _BAD_R))), (lambda entries, *, sample_size=12, min_ok=2: len(entries) >= 10 and len(asyncio.run(probe_streams_async(entries[:: max(1, len(entries) // sample_size)][:sample_size], timeout=3.5, concurrency=12, log_progress=False))) >= min_ok)
 def discover_external_index_pages(pages: list[str], *, max_pages: int = 36, max_links: int = 180, page_hits: dict[str, list[str]] | None = None, epg_out: list[str] | None = None) -> tuple[list[str], list[str]]:
     playlists, repos, visited, q = [], [], set(), collections.deque((p, p, 0) for p in pages)
-    while q and len(visited) < max_pages and len(playlists) < max_links:
-        if (it := q.popleft())[0] in visited or not (visited.add(page := it[0]) or (text := _safe_fetch(page, timeout=10.0))): continue
+    for it, text in harvest.batch_index(q, visited, max_pages, _safe_fetch):
+        if len(playlists) >= max_links: break
+        if not text: continue
+        page = it[0]
         (epg_out.extend(extract_epg_links(text, page)[:12]) if epg_out is not None else None), (root_p := it[1]), (depth := it[2])
         if "#EXTINF" in text or ",#genre#" in text: playlists.append(page), (page_hits.setdefault(root_p, []).append(page) if page_hits is not None else None)
         else:
@@ -362,18 +351,23 @@ def discover_web_sources(*, max_results_per_query: int = 15, epg_out: list[str] 
             for lk in [x for x in dict.fromkeys(x.replace("&amp;", "&").strip() for x in raw_links) if x.startswith(("http://", "https://")) and not any(b in x.lower() for b in bad_h)][:max_results_per_query]:
                 epg_out.append(lk) if ((bp := (low := lk.lower()).split("?", 1)[0]).endswith((".xml", ".xml.gz")) and epg_out is not None) else (playlists.append(lk) if (bp.endswith((".m3u", ".m3u8", ".txt")) or "gist.githubusercontent.com/" in low) else (repos.extend(_extract_github_repos(lk)) if any(h in low for h in ("github.com/", "gitlab.com/", "codeberg.org/")) else index_pages.append(lk)))
     return list(dict.fromkeys(playlists)), list(dict.fromkeys(index_pages)), list(dict.fromkeys(repos))
-def discover_public_forges(*, extra_repos: list[str] | None = None, max_files_per_repo: int = 5, max_total: int = 120, epg_out: list[str] | None = None) -> list[str]:
+def discover_public_forges(*, deferred=None, extra_repos: list[str] | None = None, max_files_per_repo: int = 5, max_total: int = 120, epg_out: list[str] | None = None) -> list[str]:
     gl_repos, cb_repos, candidates, gists = {r[7:].lower(): (r[7:], "main") for r in (extra_repos or ()) if r.startswith("gitlab:")}, {r[9:].lower(): (r[9:], "main") for r in (extra_repos or ()) if r.startswith("codeberg:")}, [], (g_arr if isinstance(g_arr := _json_obj(_safe_fetch("https://api.github.com/gists/public?per_page=60", timeout=9.0, headers=_gh_headers()[1])), list) else ())
     for f in (fv for g in gists if isinstance(g, dict) for fv in (g.get("files") or {}).values() if isinstance(fv, dict) and fv.get("raw_url")): candidates.append(ru := str(f["raw_url"])) if _is_playlist_candidate(fn := str(f.get("filename") or ""), sz := int(f.get("size") or 512)) else (epg_out.append(ru) if (epg_out is not None and _is_epg_candidate(fn, sz)) else None)
     for q in FORGE_SEARCH_TERMS:
         gl_repos.update({pns.lower(): (pns, str(p.get("default_branch") or "main")) for p in gl_arr if isinstance(p, dict) and (pns := str(p.get("path_with_namespace") or "")) and pns.lower() not in gl_repos}) if isinstance(gl_arr := _json_obj(_safe_fetch(f"https://gitlab.com/api/v4/projects?search={urllib.parse.quote(q)}&order_by=last_activity_at&per_page=10", timeout=9.0)), list) else None
         cb_repos.update({fn.lower(): (fn, str(p.get("default_branch") or "main")) for p in (cb_obj.get("data") or ()) if isinstance(p, dict) and (fn := str(p.get("full_name") or "")) and fn.lower() not in cb_repos}) if isinstance(cb_obj := _json_obj(_safe_fetch(f"https://codeberg.org/api/v1/repos/search?q={urllib.parse.quote(q)}&limit=10", timeout=9.0)), dict) else None
+    for r in (deferred() if deferred else ()):
+        if r.startswith("gitlab:"): gl_repos.setdefault(r[7:].lower(), (r[7:],"main"))
+        if r.startswith("codeberg:"): cb_repos.setdefault(r[9:].lower(), (r[9:],"main"))
     for repos_d, tree_u, raw_u, is_cb in ((gl_repos, lambda p, b: f"https://gitlab.com/api/v4/projects/{urllib.parse.quote(p, safe='')}/repository/tree?recursive=true&per_page=100", "https://gitlab.com/{0}/-/raw/{1}/{2}", False), (cb_repos, lambda p, b: f"https://codeberg.org/api/v1/repos/{p}/git/trees/{urllib.parse.quote(b)}?recursive=1", "https://codeberg.org/{0}/raw/branch/{1}/{2}", True)):
-        for fn, br in list(repos_d.values())[:24]:
-            t, blobs = (t0 := _json_obj(_safe_fetch(tree_u(fn, br), timeout=9.0))), [(str(n.get("path") or ""), int(n.get("size") or 2048)) for n in ((t0.get("tree") or () if isinstance(t0, dict) else ()) if is_cb else (t0 if isinstance(t0, list) else ())) if isinstance(n, dict) and n.get("type") == "blob"]
+        lookup = {tree_u(fn, br):(fn,br) for fn,br in list(repos_d.values())[:24]}
+        for tree, body in _stream_fetches(list(lookup), workers=5, timeout=8.0):
+            fn, br = lookup[tree]
+            t, blobs = (t0 := _json_obj(body)), [(str(n.get("path") or ""), int(n.get("size") or 2048)) for n in ((t0.get("tree") or () if isinstance(t0, dict) else ()) if is_cb else (t0 if isinstance(t0, list) else ())) if isinstance(n, dict) and n.get("type") == "blob"]
             candidates.extend(raw_u.format(fn, br, _quote_path(p)) for p, _ in [b for b in blobs if _is_playlist_candidate(b[0], b[1])][:max_files_per_repo]), (epg_out.extend(raw_u.format(fn, br, _quote_path(p)) for p, _ in [b for b in blobs if _is_epg_candidate(b[0], b[1] if is_cb else 4096)][:3]) if epg_out is not None else None)
     return dedupe_upstream_urls(candidates[:max_total])
-def discover_github_playlists(*, own_repo: str, extra_repos: list[str] | None = None, max_repos_per_query: int = 12, max_files_per_repo: int = 5, max_total: int = 320, epg_out: list[str] | None = None) -> list[str]:
+def discover_github_playlists(*, deferred=None, own_repo: str, extra_repos: list[str] | None = None, max_repos_per_query: int = 12, max_files_per_repo: int = 5, max_total: int = 320, epg_out: list[str] | None = None) -> list[str]:
     (tok, hdrs), seen, candidates, epg_cands = _gh_headers(), {own_repo.lower()}, [], []
     def _scan(item: tuple[str, str | None]) -> tuple[list[str], list[str]]:
         (ubr, blobs), found, epg_f, docs = _fetch_repo_blobs(item[0], [item[1]] if item[1] else ["main", "master"], headers=hdrs), [], [], []
@@ -389,6 +383,8 @@ def discover_github_playlists(*, own_repo: str, extra_repos: list[str] | None = 
                 if len(candidates) >= cap: break
     init, search_urls, disc = [(r, None) for r in dict.fromkeys([*CURATED_GITHUB_REPOS, *(r for r in (extra_repos or ()) if ":" not in r)]) if r and r.lower() not in seen], [*(f"https://api.github.com/search/repositories?q={urllib.parse.quote(q)}&sort=updated&order=desc&per_page={max_repos_per_query}" for q in DISCOVERY_QUERIES), *(f"https://api.github.com/search/repositories?q={urllib.parse.quote(q)}&sort=stars&order=desc&per_page={max_repos_per_query}" for q in DISCOVERY_QUERIES[:4])], []
     seen.update(r.lower() for r, _ in init), _run_scans(init, max(120, max_total // 2))
+    for r in (deferred() if deferred else ()):
+        if ":" not in r and r.lower() not in seen: seen.add(r.lower()), disc.append((r,None))
     for _, raw in _stream_fetches(search_urls, workers=6, timeout=10.0, headers=hdrs):
         for rp in (obj.get("items") or () if isinstance(obj := _json_obj(raw), dict) else ()): (seen.add(fn.lower()), disc.append((fn, rp.get("default_branch") or "main"))) if (isinstance(rp, dict) and (fn := rp.get("full_name") or "") and fn.lower() not in seen) else None
     for cq, is_epg_q in ((("EXTINF extension:m3u", False), ("genre extension:txt", False), ("tvg-name CCTV extension:m3u", False), ("programme start channel extension:xml", True)) if tok else ()):
@@ -404,12 +400,12 @@ save_upstream_sections, save_index_sections, save_epg_sections = (lambda p, m, a
 _retain_with_grace = lambda cands, manual_set, auto_set, counts, prev_streaks, cap: (ns := {}, sorted([u for u in cands if u not in manual_set and (counts.get(u, 0) > 0 or (u in auto_set and (st := prev_streaks.get(u, 0) + 1) < 2 and ns.setdefault(u, st) < 2))], key=lambda u: (-regional.source_score(u, counts.get(u, 0)), u not in auto_set))[:cap], ns)[1:]
 _xml_esc, _day_tz_base = (lambda s: s.replace("&amp;", "&").replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;")), functools.lru_cache(512)(lambda ymd, tz: _try(lambda: dt.date(int(ymd[:4]), int(ymd[4:6]), int(ymd[6:8])).toordinal() * 1440 - ((int(tz[1:3]) * 60 + int(tz[3:5])) * (-1 if tz[0] == "-" else 1) if (len(tz) == 5 and tz[0] in "+-" and tz[1:].isdigit()) else 0), 0, ValueError))
 _xmltv_utc_min = lambda ts: 0 if (len(s := ts.strip()) < 12 or not s[:12].isascii() or not s[:12].isdigit()) else _day_tz_base(s[:8], (s[14:].strip() if len(s) > 14 else s[12:].strip())[:5]) + int(s[8:10]) * 60 + int(s[10:12])
-def sync_epg_bundle(root: Path, *, repo: str, branch: str, discovered_epg: list[str], channels: list[ChannelEntry], prev_streaks: dict[str, int], merge_only: bool = False, max_auto_epg: int = 80, include_official: bool = False) -> tuple[str, dict[str, object], dict[str, int]]:
+def sync_epg_bundle(root: Path, *, repo: str, branch: str, discovered_epg: list[str], channels: list[ChannelEntry], prev_streaks: dict[str, int], merge_only: bool = False, max_auto_epg: int = 80, include_official: bool = False, prefetched=None) -> tuple[str, dict[str, object], dict[str, int]]:
     epg_file, epg_gz_url, (manual_epg, auto_epg) = root / "epg_upstream.txt", f"https://gcore.jsdelivr.net/gh/{repo}@{branch}/epg.xml.gz", load_epg_sections(root / "epg_upstream.txt")
     if merge_only: return DEFAULT_EPG_URL, {"subscription_url": epg_gz_url, "active_sources": 0, "total_sources": len(manual_epg) + len(auto_epg), "channels": 0, "programmes": 0, "sources": []}, {}
     all_epg, manual_set, auto_set, now_min, ch_xml, matched_cids, seen_prog, epg_counts, prog_heap = dedupe_epg_urls([*manual_epg, *auto_epg, *discovered_epg], own_repo=repo)[:MAX_EPG_FEEDS], set(manual_epg), set(auto_epg), int(time.time() // 60) + dt.date(1970, 1, 1).toordinal() * 1440, {}, set(), set(), {}, []
-    w_min, w_max, want_ch, ysp_f = now_min - 1800, now_min + 5040, {normalize_name(x) for e in channels for x in (e.name, e.tvg_id, e.tvg_name) if x}, ((("https://capi.yangshipin.cn/api/yspepg", v4_engine.fetch_ysp_official_xmltv()),) if include_official else ())
-    for u, xml in ((u0, x0) for u0, x0 in (*ysp_f, *_stream_fetches(all_epg, workers=4, timeout=14.0, max_bytes=30 * 1024 * 1024)) if x0 and "<programme" in x0):
+    w_min, w_max, want_ch, ysp_f = now_min - 1800, now_min + 5040, {normalize_name(x) for e in channels for x in (e.name, e.tvg_id, e.tvg_name) if x}, ((("https://capi.yangshipin.cn/api/yspepg", v4_engine.fetch_ysp_official_xmltv()),) if include_official and prefetched is None else ())
+    for u, xml in ((u0, x0) for u0, x0 in (prefetched if prefetched is not None else (*ysp_f, *_stream_fetches(all_epg, workers=4, timeout=14.0, max_bytes=30 * 1024 * 1024))) if x0 and "<programme" in x0):
         min_req, src_id_map, feed_progs = (1 if (u in manual_set or u in auto_set or "yangshipin.cn" in u) else 10), {}, []
         for cm in _EPG_CH_RE.finditer(xml):
             raw_id, dns = cm[1].strip(), [d.strip() for d in _EPG_DISP_RE.findall(cm[0]) if d.strip() and "<" not in d]
@@ -450,21 +446,18 @@ def main() -> int:
     manual_set, auto_set, prev_streaks, prev_epg_streaks, valid_auto, discovered, w_idx, page_hits, new_curated = set(manual_urls), set(auto_urls), ({str(k): int(v) for k, v in rs.items()} if isinstance(rs := st_old.get("upstream_fail_streaks"), dict) else {}), ({str(k): int(v) for k, v in es.items()} if isinstance(es := st_old.get("epg_fail_streaks"), dict) else {}), list(auto_urls), [], [], {}, 0
     if not args.merge_only:
         load_unified_logo_index(), (seed_pages := list(dict.fromkeys([*manual_idx, *auto_idx])))
-        if args.discover:
-            dl, (w_pl, w_idx, w_rp) = time.monotonic() + 105.0, discover_web_sources(epg_out=disc_epg)
-            (i_pl, i_rp), extra_rp = (discover_external_index_pages(list(dict.fromkeys([*seed_pages, *w_idx])), page_hits=page_hits, epg_out=disc_epg) if time.monotonic() < dl else ([], [])), []
-            fg_pl, gh_pl = (discover_public_forges(extra_repos=(extra_rp := list(dict.fromkeys([*w_rp, *i_rp]))), epg_out=disc_epg) if time.monotonic() < dl else []), (discover_github_playlists(own_repo=args.repo, extra_repos=extra_rp, epg_out=disc_epg) if time.monotonic() < dl else [])
-            discovered, _ = (dc := dedupe_upstream_urls([*w_pl, *i_pl, *fg_pl, *gh_pl])), print(f"[discover] candidates={len(dc)} epg_candidates={len(dedupe_epg_urls(disc_epg, own_repo=args.repo))} (web={len(w_pl)} index={len(i_pl)} forges={len(fg_pl)} github={len(gh_pl)})", flush=True)
-        elif seed_pages: discovered = dedupe_upstream_urls(discover_external_index_pages(seed_pages, max_pages=24, max_links=100, page_hits=page_hits, epg_out=disc_epg)[0])
-        all_urls, fw, valid_auto_set, disc_cands, _ = (au := list(dict.fromkeys([*manual_urls, *auto_urls, *discovered]))), (fw0 := (24 if os.environ.get("GITHUB_ACTIONS") else 16)), set(auto_urls) - manual_set, [], print(f"[fetch] pulling {len(au)} upstream playlists (workers={fw0})...", flush=True)
-        for u, txt in ((u0, t0) for u0, t0 in _stream_fetches(all_urls, workers=fw, timeout=15.0, warn_pfx="skip upstream ") if t0):
+        batch, disc_cands, valid_auto_set = harvest.Harvest(root,manual_urls,auto_urls), {}, set(auto_urls)-manual_set
+        for u, txt in batch.stream(sys.modules[__name__],args,seed_pages,page_hits,disc_epg,discovered,w_idx):
             disc_epg.extend(extract_epg_links(txt[:8192]))
-            if u in manual_set or (u in auto_set and (txt.count("#EXTINF") >= 5 or txt.count(",http") >= 5)): raw_count += ingest_playlist(txt, by_url, source_url=u, is_adult=is_adult_url(u), seen_chunks=seen_chunks)
-            elif u not in manual_set and u not in auto_set and len(cand := parse_playlist(txt)) >= 10: disc_cands.append((u, cand))
-        for u, cand in (pair for pair in disc_cands if is_curated_source(pair[1])):
-            adlt, src_i = is_adult_url(u), sys.intern(u)
-            for e in cand: e.source_url, e.is_adult, e._clean, _ = src_i, (e.is_adult or adlt), (e._clean and not adlt), _merge_entry(by_url, e)
-            raw_count, new_curated, _, _ = raw_count + len(cand), new_curated + 1, valid_auto_set.add(u), print(f"[curated] added {u} ({len(cand)} channels)", flush=True)
+            if u in manual_set or (u in auto_set and (txt.count("#EXTINF") >= 5 or txt.count(",http") >= 5)):
+                ingested = ingest_playlist(txt, by_url, source_url=u, is_adult=is_adult_url(u), seen_chunks=seen_chunks)
+                if ingested: batch.ingested.add(u)
+                raw_count += ingested
+            elif u not in manual_set and u not in auto_set: harvest.candidate(sys.modules[__name__],batch,u,txt,disc_cands)
+        added, new_curated = harvest.merge_candidates(sys.modules[__name__],disc_cands,by_url,valid_auto_set)
+        raw_count += added
+        disc_cands.clear()
+        batch.times["collection"] = round(time.monotonic()-batch.start,2)
         valid_auto = [u for u in dict.fromkeys([*auto_urls, *discovered]) if u in valid_auto_set]
     seen_chunks.clear(), _PL_TPL_CACHE.clear(), _PKG_CACHE.clear(), _RENDER_FAST.clear(), _parse_m3u_chunk.cache_clear(), _parse_m3u_pair.cache_clear(), infer_hint_quality.cache_clear()
     has_v6, url_unique_n, b_cap, c_cap, ad_q, ov_q, per_ch, unique_entries, v6_fb = (args.merge_only or _can_connect_v6()), len(by_url), max(48, args.max_per_channel * 3), max(80, args.max_per_channel * 5), 0, 0, {}, [], []
@@ -474,7 +467,7 @@ def main() -> int:
         elif len(unique_entries) < MAX_PROBE_QUEUE and (has_v6 or "://[" not in e.url) and (not adlt or ad_q < MAX_SIDE_QUEUE) and (adlt or asian or ov_q < MAX_SIDE_QUEUE) and (cnt := per_ch.get((adlt, nch), 0)) < (c_cap if (not adlt and (e.group in ("央视频道", "卫视频道", "4K/超高清") or nch.startswith("cctv"))) else b_cap):
             per_ch[(adlt, nch)], ad_q, ov_q, _ = cnt + 1, ad_q + int(adlt), ov_q + int(not adlt and not asian), unique_entries.append(e)
     by_url.clear(), print(f"[dedup] raw={raw_count} url_unique={url_unique_n} probe_queue={len(unique_entries)}", flush=True)
-    probed, probe_stats = (unique_entries, {}) if args.merge_only else regional.snapshot(unique_entries, probe_streams_async, args.timeout, args.workers, deadline, is_adult_entry)
+    probed, probe_stats, feeds = (unique_entries, {}, None) if args.merge_only else harvest.run_probe(sys.modules[__name__],batch,root,args,disc_epg,unique_entries,deadline)
     h_counts, seen_res = collections.Counter(src for e in probed for src in (e.source_urls or ({e.source_url} if e.source_url else ()))), set()
     healthy = [e for e in sorted(probed, key=_route_priority_key) if (rk := _resolved_dedup_key(e.resolved_url or e.url)) not in seen_res and not seen_res.add(rk)]  # type: ignore[func-returns-value]
     normal_h, adult_h = [e for e in healthy if not is_adult_entry(e)], [e for e in healthy if is_adult_entry(e)]
@@ -482,14 +475,17 @@ def main() -> int:
     if not args.merge_only: _STABILITY_MAP = v4_engine.update_and_save_stability(root, _STABILITY_MAP, {v4_engine.url_stability_id(e.url): (e.latency_ms or 500) for e in probed}, checked={v4_engine.url_stability_id(e.url) for e in unique_entries})
     next_streaks, kept_auto, kept_idx_auto = {}, list(valid_auto), list(auto_idx)
     if not args.merge_only:
-        kept_auto, next_streaks, _ = *_retain_with_grace(valid_auto, manual_set, auto_set, h_counts, prev_streaks, args.max_auto_upstreams), None
+        probe_stats["performance"] = batch.finish(unique_entries,probed,valid_auto)
+        regional.SOURCE_RATES.update(batch.scores)
+        kept_auto, next_streaks = harvest.retain(_retain_with_grace, batch, valid_auto, manual_set, auto_set, h_counts, prev_streaks, args.max_auto_upstreams)
         save_upstream_sections(upstream_file, manual_urls, kept_auto), (save_index_sections(idx_file, manual_idx, kept_idx_auto := [p for p in dict.fromkeys([*auto_idx, *w_idx]) if p not in set(manual_idx) and (p in set(auto_idx) or any(h_counts.get(canonicalize_upstream_url(lu), 0) > 0 or h_counts.get(lu, 0) > 0 for lu in page_hits.get(p, ())))][:60]) if (idx_file.exists() or w_idx) else None)
     (final_norm, norm_ch), (final_adlt, adlt_ch) = _package_subset(normal_h, max_per_channel=args.max_per_channel, group_order=GROUP_ORDER), _package_subset(adult_h, max_per_channel=args.max_per_channel, group_order=GROUP_ORDER)
-    hdr_epg, epg_meta, next_epg_streaks = sync_epg_bundle(root, repo=args.repo, branch=args.branch, discovered_epg=disc_epg, channels=final_norm, prev_streaks=prev_epg_streaks, merge_only=args.merge_only, include_official=not args.merge_only)
+    hdr_epg, epg_meta, next_epg_streaks = sync_epg_bundle(root, repo=args.repo, branch=args.branch, discovered_epg=disc_epg, channels=final_norm, prev_streaks=prev_epg_streaks, merge_only=args.merge_only, include_official=not args.merge_only, prefetched=feeds)
     sub_u, adlt_u = f"https://gcore.jsdelivr.net/gh/{args.repo}@{args.branch}/live.m3u", f"https://gcore.jsdelivr.net/gh/{args.repo}@{args.branch}/adult.m3u"
     [atomic_write_text(p, txt) for p, txt in ((root / "live.m3u", render_m3u(final_norm, sub_url=sub_u, epg_url=hdr_epg)), (root / "live.txt", render_txt(final_norm)), (root / "adult.m3u", render_m3u(final_adlt, sub_url=adlt_u, epg_url=hdr_epg)), (root / "adult.txt", render_txt(final_adlt)))]
     cats, act_up, hq_tot, cctv_hq = write_categorized_playlists(root, final_norm, repo=args.repo, branch=args.branch, epg_url=hdr_epg, extra_v6=(_package_subset(v6_fb, max_per_channel=args.max_per_channel, group_order=GROUP_ORDER)[0] if v6_fb else ())), sum(1 for c in h_counts.values() if c > 0), sum(1 for e in final_norm if is_high_bitrate_entry(e)), sum(1 for e in final_norm if classify_cn_bucket(e) == "cctv" and is_high_bitrate_entry(e))
+    if not args.merge_only: batch.times["total"] = round(time.monotonic()-batch.start,2)
     status = {**({} if args.merge_only else {**probe_stats, "channel_health": v4_engine.channel_health(final_norm, _STABILITY_MAP, _channel_profile)}), "updated_at": dt.datetime.now(dt.timezone.utc).isoformat(), "active_upstreams": act_up, "total_upstreams": len(manual_urls) + len(kept_auto), "raw_collected": raw_count, "url_unique": url_unique_n, "total_scanned": len(unique_entries), "unqueued_unique": max(0, url_unique_n - len(unique_entries)), "healthy_streams": len(healthy), "published_streams": len(final_norm), "high_bitrate_streams": hq_tot, "cctv_high_bitrate_streams": cctv_hq, "unique_channels": norm_ch, "subscription_url": sub_u, "epg": epg_meta, "categories": cats, "adult": {"healthy_streams": len(adult_h), "published_streams": len(final_adlt), "unique_channels": adlt_ch, "subscription_url": adlt_u}, "discovery": {"enabled": bool(args.discover), "platforms": ["github", "gitlab", "codeberg", "gist", "web_search", "index_pages", "epg_xmltv"], "candidates_found": len(discovered), "newly_curated_upstreams": new_curated, "auto_upstreams": len(kept_auto), "auto_index_pages": len(kept_idx_auto), "auto_epg_sources": epg_meta.get("total_sources", 0)}, "upstream_fail_streaks": next_streaks, "epg_fail_streaks": next_epg_streaks}
-    atomic_write_text(status_file, json.dumps(status, ensure_ascii=False, indent=2) + "\n"), _update_readmes(root, status)
+    atomic_write_text(status_file, json.dumps(status, ensure_ascii=False, indent=2) + "\n"), (None if os.getenv("STREAMTV_STAGE") else _update_readmes(root, status))
     return print(f"upstreams={act_up}/{len(manual_urls) + len(kept_auto)} raw={raw_count} scanned={len(unique_entries)} healthy={len(healthy)} normal={len(final_norm)}({norm_ch}ch, hq={hq_tot}, cctv_hq={cctv_hq}) epg={epg_meta.get('programmes', 0)} adult={len(final_adlt)}({adlt_ch}ch)") or 0
 if __name__ == "__main__": raise SystemExit(main())
