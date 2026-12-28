@@ -343,6 +343,29 @@ def quality(status, t, root=None):
                 lines.append("| "+name+" | "+" | ".join(str(stats[k]) for k,_ in fields)+" |")
             result.append("\n".join(lines))
             result.append(t("新增指标与上轮主表比较。多个来源可贡献同一线路，分项不可相加。|New items are relative to the previous release. Sources may overlap.|前回比。配信元別の数値は重複します。|이전 배포 대비이며 출처별 수치는 중복될 수 있습니다."))
+            if "pools" in gain:
+                pools = gain["pools"]
+                result.append(t("优质储备|Reserve|予備|예비")+f" **{pools.get('reserve',0)}** · "+
+                              t("等待恢复|Recovery|復帰待ち|복구 대기")+f" **{pools.get('recovery',0)}** · "+
+                              t("高度重复|Near duplicates|重複候補|중복 후보")+f" **{gain.get('near_duplicates',0)}**")
+            for days in ("7d","30d"):
+                if gain.get(days):
+                    header = t("来源贡献排行|Source contributions|配信元ランキング|출처 순위")
+                    cols = [t(x) for x in ("来源|Source|配信元|출처","累计新增频道|Channel additions|新規局累計|신규 채널 누계","稳定线路累计|Stable route appearances|安定配信累計|안정 경로 누계")]
+                    table = ["| "+" | ".join(cols)+" |","|---|---:|---:|"]
+                    table += [f"| {row['source']} | {row['new']} | {row['stable']} |" for row in gain[days]]
+                    result.append(f"<details><summary>{header} · {days}</summary>\n\n"+"\n".join(table)+"\n\n</details>")
+        sample = regions.get("overseas",{}).get("sample",{})
+        if sample.get("focus"):
+            focus = sample["focus"]
+            result.append(t("重点频道加测|Additional priority sample|重点局の追加検査|주요 채널 추가 검사")+
+                          f" **{focus['decoded']}/{focus['attempts']}** · "+
+                          t("连续分片抽检|Segment pairs checked|連続区間検査|연속 구간 검사")+
+                          f" **{sample.get('pairs',0)+focus.get('pairs',0)}**")
+            issues = [f"{k} {sample.get('flags',{}).get(k,0)+focus.get('flags',{}).get(k,0)}"
+                      for k in sorted(sample.get("flags",{}).keys() | focus.get("flags",{}).keys())]
+            if issues:
+                result.append(t("短样本疑似异常，供复查|Short sample flags for review|短い検査の要確認項目|짧은 표본 재확인 항목")+" · "+" / ".join(issues))
         delays = [p["delay"] for p in points if "delay" in p]
         ready = [p["domestic_ready"] for p in points if "domestic_ready" in p]
         if delays or ready:
@@ -380,8 +403,15 @@ def delivery(root,status,t,raw):
             recovered = stamp(info["recovered"]) if info["recovered"] else "—"
             lines.append(f"| {smart.NAMES[key]} | {info['ok']}/{info['total']} | {data['preferred'].get(key,0)} | {latency} | {age} | {info['max_errors']} | {recovered} |")
         result.extend([chr(10).join(lines),t("连续两次校验通过后恢复推荐。SHA 为当轮快照，长期订阅请使用固定入口。|Mirrors return after two successful checks. SHA links are snapshots. Subscribe via Pages.|2 回合格で復帰します。SHA は当回限りです。継続利用は Pages へ。|두 번 연속 통과 후 복구됩니다. SHA는 단일 버전이며 구독은 Pages를 사용하세요.")+" · [30d JSON](docs/dashboard/mirror-history.json)"])
+        if data.get("ranking"):
+            result.append(t("近七轮同步率|Last seven releases|直近 7 回の同期率|최근 7회 동기화율")+" · "+
+                          " / ".join(f"{smart.NAMES[k]} {data['recent_pct'][k]}%" for k in data["ranking"]))
+            timings = sorted((v["recovery_median"],k,v["recovery_count"]) for k,v in data["health"].items() if v.get("recovery_count"))
+            if timings:
+                result.append(t("30 天恢复耗时排行（中位秒数，样本量）|30d recovery ranking (median seconds, samples)|30 日間の復帰順位（中央値秒、件数）|30일 복구 순위(초 중앙값, 건수)")+" · "+
+                              " / ".join(f"{smart.NAMES[k]} {sec:g}s ({n})" for sec,k,n in timings))
     if issues:
-        result.append("> ⚠️ "+t("以下文件已切换到备用线路，恢复同步后自动切回。|These files use fallback mirrors until Gcore matches again.|同期確認まで代替リンクに切り替えています。|동기화 확인 시까지 대체 경로를 사용합니다."))
+        result.append("> ⚠️ "+t("以下文件使用已验证备用线路，恢复后重新参与排序。|Recovered mirrors rejoin the ranking after verification.|同期確認まで代替リンクに切り替えています。|동기화 확인 시까지 대체 경로를 사용합니다."))
         host = smart.bases(revision=data.get("revision"))
         links = ["- " + name + " · " + " / ".join("["+smart.NAMES[k]+"]("+(raw if k=="raw" else host[k])+"/"+name+")"
                  for k in smart.order(data,name)) for name in issues if not name.startswith("adult.")]

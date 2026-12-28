@@ -461,7 +461,7 @@ def main() -> int:
         valid_auto = [u for u in dict.fromkeys([*auto_urls, *batch.waiting, *discovered]) if u in valid_auto_set]
     seen_chunks.clear(), _PL_TPL_CACHE.clear(), _PKG_CACHE.clear(), _RENDER_FAST.clear(), _parse_m3u_chunk.cache_clear(), _parse_m3u_pair.cache_clear(), infer_hint_quality.cache_clear()
     has_v6, url_unique_n, b_cap, c_cap, ad_q, ov_q, per_ch, unique_entries, v6_fb = (args.merge_only or _can_connect_v6()), len(by_url), max(48, args.max_per_channel * 3), max(80, args.max_per_channel * 5), 0, 0, {}, [], []
-    for e in regional.order(root, by_url.values(), _STABILITY_MAP, _quality_tier, normalize_name, classify_cn_bucket):
+    for e in regional.order(root, by_url.values(), _STABILITY_MAP, _quality_tier, normalize_name, classify_cn_bucket, None if args.merge_only else batch):
         adlt, nch, asian = (ad0 := is_adult_entry(e)), (nc0 := normalize_name(e.name)), (not ad0 and classify_language(e) in ("zh", "ja", "ko"))
         if not has_v6 and "://[" in e.url and not adlt and classify_language(e) == "zh" and len(v6_fb) < 3600: v6_fb.append(e)
         elif len(unique_entries) < MAX_PROBE_QUEUE and (has_v6 or "://[" not in e.url) and (not adlt or ad_q < MAX_SIDE_QUEUE) and (adlt or asian or ov_q < MAX_SIDE_QUEUE) and (cnt := per_ch.get((adlt, nch), 0)) < (c_cap if (not adlt and (e.group in ("央视频道", "卫视频道", "4K/超高清") or nch.startswith("cctv"))) else b_cap):

@@ -47,7 +47,7 @@ def source_score(url, hits):
     return hits * (.5 + SOURCE_RATES.get(engine.url_stability_id(url), .5))
 
 
-def order(root, entries, history, quality, normalize, bucket):
+def order(root, entries, history, quality, normalize, bucket, batch=None):
     path = root / "playlists/.quality-overseas.json"
     rates = json.loads(path.read_bytes()) if path.exists() else {}
     scores = root / "playlists/.source-rates.json"
@@ -68,6 +68,11 @@ def order(root, entries, history, quality, normalize, bucket):
             core.append(e)
         else:
             regular.append(e)
+    if batch and batch.gaps:
+        def need(e):
+            key = normalize(e.name)
+            return (key not in batch.gaps or urllib.parse.urlsplit(e.url).hostname in batch.hosts.get(key,()))
+        fresh.sort(key=need)
     # Preserve room for general channels when the time budget is short.
     # One in ten slots for unseen candidates, backfill unused quotas.
     core, regular, fresh = map(collections.deque,(core,regular,fresh))
@@ -239,54 +244,124 @@ def candidates(request):
     return out
 
 
-async def decode_sample(rows, hits, until=None):
-    """Decode a few small samples from validated public connections only."""
+def inspect_frames(raw, check_audio=False):
+    """Read only pipe input and bound the number and size of output frames."""
+    proc = subprocess.run([
+        "ffmpeg","-nostdin","-v","info","-protocol_whitelist","pipe","-threads","1",
+        "-filter_threads","1","-i","pipe:0","-map","0:v:0","-vf","scale=32:18,format=gray",
+        "-frames:v","8","-threads","1","-f","rawvideo","pipe:1"],
+        input=raw,timeout=6,stdout=subprocess.PIPE,stderr=subprocess.PIPE,
+        env={k:v for k,v in os.environ.items() if "TOKEN" not in k})
+    ok,flags = frame_flags(proc.stdout,proc.stderr)
+    if check_audio and ok and b"Audio:" in proc.stderr:
+        import array
+        try:
+            audio = subprocess.run(["ffmpeg","-nostdin","-v","error","-protocol_whitelist","pipe",
+                "-threads","1","-i","pipe:0","-map","0:a:0","-t","0.5","-ac","1","-ar","8000",
+                "-f","s16le","pipe:1"],input=raw,stdout=subprocess.PIPE,stderr=subprocess.DEVNULL,
+                timeout=2,env={k:v for k,v in os.environ.items() if "TOKEN" not in k})
+            samples = array.array("h",audio.stdout)
+            if len(samples)<800 or audio.returncode:
+                flags.append("audio_error")
+            elif max(map(abs,samples))<=8:
+                flags.append("quiet")
+        except (OSError,subprocess.TimeoutExpired,ValueError):
+            flags.append("audio_error")
+    return ok,flags
+
+
+def frame_flags(pixels,log):
+    size = 32*18
+    frames = [pixels[i:i+size] for i in range(0,len(pixels)-size+1,size)]
+    if len(frames)<3:
+        return False,["no_video" if b"Video:" not in log and b"Audio:" in log else "decode_error"]
+    warnings = []
+    if b"Audio:" not in log:
+        warnings.append("audio_unseen")
+    if b"corrupt" in log.lower() or b"error while decoding" in log.lower():
+        warnings.append("corrupt")
+    if max(map(max,frames))<24:
+        warnings.append("black")
+    elif len(frames)>=6 and len(set(frames))==1:
+        warnings.append("static")
+    return True,warnings
+
+
+def sample_groups(rows,hits,extra):
+    regular = [hits[i*len(hits)//100] for i in range(100)] if len(hits)>100 else hits
+    taken = {h[0] for h in regular}
+    focus = []
+    if extra:
+        seen = set()
+        for h in hits:
+            name,_,group = rows[h[0]][:3]
+            if h[0] not in taken and name not in seen and re.search(
+                    "央视|CCTV|卫视|地方|体育|港澳台|香港|澳门|台湾|4K|超高清",name+group,re.I):
+                focus.append(h)
+                seen.add(name)
+        cap = min(60,max(12,len(focus)//20))
+        if len(focus)>cap:
+            offset = int(os.getenv("STREAMTV_SLOT") or time.time())//21600
+            focus = [focus[(i*len(focus)//cap+offset)%len(focus)] for i in range(cap)]
+    return regular,focus
+
+
+async def decode_sample(rows,hits,until=None,*,extra=False):
     import sync
     if not shutil.which("ffmpeg"):
-        return {"attempts": 0, "decoded": 0}
+        return {"attempts":0,"decoded":0,"unavailable":True}
     pool = sync.AsyncHttpPool(max_per_host=2)
     gate = asyncio.Semaphore(12)
     until = until or time.monotonic()+85
-    async def one(i):
-        async with gate:
-            if time.monotonic() >= until:
-                return None
-            return await decode(i)
 
-    async def decode(i):
-        try:
-            url = rows[i][1]
-            async with asyncio.timeout(10):
-                for _ in range(3):
-                    status, _, raw, final = await pool.fetch(url, max_bytes=524288, timeout=3)
-                    if status not in (200, 206) or not raw:
-                        return False
-                    if raw.lstrip(b"\xef\xbb\xbf \r\n\t").startswith(b"#EXTM3U"):
-                        playlist = raw.decode("utf-8-sig", "ignore")
-                        url = sync._select_best_hls_target(playlist, final)[0]
+    async def one(i, check_audio):
+        async with gate:
+            remaining = until-time.monotonic()
+            if remaining<7:
+                return None
+            pair = False
+            try:
+                url = rows[i][1]
+                async with asyncio.timeout(min(10,remaining)):
+                    for _ in range(3):
+                        status,_,raw,final = await pool.fetch(url,max_bytes=524288,timeout=3)
+                        if status not in (200,206) or not raw:
+                            return False,["unavailable"],pair
+                        if not raw.lstrip(b"\xef\xbb\xbf \r\n\t").startswith(b"#EXTM3U"):
+                            if pair and not sync._inspect_media_chunk(raw,"")[0]:
+                                return False,["segment_error"],pair
+                            ok,flags = await asyncio.to_thread(inspect_frames,raw,check_audio)
+                            return ok,flags,pair
+                        playlist = raw.decode("utf-8-sig","ignore")
+                        url = sync._select_best_hls_target(playlist,final)[0]
                         if "#EXTINF" in playlist:
                             segments = [line.strip() for line in playlist.splitlines()
                                         if line.strip() and not line.startswith("#")]
-                            if len(segments) >= 2:
-                                next_url = urllib.parse.urljoin(final, segments[-1])
-                                url = urllib.parse.urljoin(final, segments[-2])
-                                code, _, part, _ = await pool.fetch(next_url, max_bytes=16384, timeout=3)
+                            if len(segments)>=2 and segments[-1]!=segments[-2]:
+                                pair = True
+                                url = urllib.parse.urljoin(final,segments[-2])
+                                nxt = urllib.parse.urljoin(final,segments[-1])
+                                code,_,part,_ = await pool.fetch(nxt,max_bytes=32768,timeout=3)
                                 if code not in (200,206) or not sync._inspect_media_chunk(part,"")[0]:
-                                    return False
-                        continue
-                    proc = await asyncio.to_thread(subprocess.run, [
-                        "ffmpeg", "-v", "error", "-protocol_whitelist", "pipe", "-threads", "1",
-                        "-i", "pipe:0", "-map", "0:v:0", "-frames:v", "3", "-f", "framemd5", "pipe:1"],
-                        input=raw, timeout=6, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL,
-                        env={k:v for k,v in os.environ.items() if "TOKEN" not in k})
-                    return sum(line.startswith(b"0,") for line in proc.stdout.splitlines()) >= 3
-        except Exception:
-            return False
-        return False
-    sample = [hits[i*len(hits)//100] for i in range(100)] if len(hits)>100 else hits
+                                    return False,["segment_error"],pair
+            except (TimeoutError,subprocess.TimeoutExpired):
+                return False,["timeout"],pair
+            except Exception:
+                return False,["unavailable"],pair
+            return False,["playlist_depth"],pair
+
+    async def run(group, check_audio=False):
+        results = await asyncio.gather(*(one(h[0],check_audio) for h in group))
+        tested = [item for item in results if item is not None]
+        return dict(attempts=len(tested),decoded=sum(int(x[0]) for x in tested),
+                    pairs=sum(x[2] for x in tested),skipped=len(group)-len(tested),
+                    flags=dict(collections.Counter(f for _,flags,_ in tested for f in flags)))
     try:
-        ok = await asyncio.gather(*(one(h[0]) for h in sample))
-        return {"attempts": sum(x is not None for x in ok), "decoded": sum(bool(x) for x in ok)}
+        regular,focus = sample_groups(rows,hits,extra)
+        result = await run(regular)
+        if focus:
+            result["focus"] = await run(focus,True)
+        return result
     finally:
         await pool.close()
 
@@ -524,7 +599,7 @@ async def retest(rows, pool, until):
 
 
 async def samples(rows,pool,end):
-    return await asyncio.gather(retest(rows,pool,end), decode_sample(rows,pool,end))
+    return await asyncio.gather(retest(rows,pool,end), decode_sample(rows,pool,end,extra=True))
 
 
 def return_window(until, downloaded, previous, late, now):

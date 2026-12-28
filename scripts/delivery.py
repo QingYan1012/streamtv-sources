@@ -29,6 +29,7 @@ def save_report(root, status, report):
     target = folder/"delivery.json"
     history = folder/"mirror-history.json"
     previous = json.loads(history.read_bytes()) if history.is_file() else []
+    mh.rank(report,previous)
     history.write_text(json.dumps(mh.history(previous,report),ensure_ascii=False,separators=(",",":"))+chr(10),encoding="utf8")
     target.write_text(json.dumps(report,indent=2,ensure_ascii=False)+chr(10),encoding="utf8")
     sync._update_readmes(root,status)

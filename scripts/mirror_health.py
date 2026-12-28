@@ -6,6 +6,7 @@ import hashlib
 import json
 import subprocess
 import time
+import statistics
 from urllib.parse import quote
 
 import smart
@@ -36,13 +37,50 @@ def transition(old, result, now, elapsed, age):
     row = dict(state=result,ms=elapsed,age=age,time=now,errors=0)
     if old.get("recovered"):
         row["recovered"] = old["recovered"]
+    if result!="ok" or recovering:
+        row["failure_since"] = old.get("failure_since") or (old.get("time") if recovering else None) or now
     if result != "ok":
         row["errors"] = errors + 1
     elif recovering and old.get("state")!="confirming":
         row.update(state="confirming",errors=errors)
     elif recovering:
         row["recovered"] = now
+        started = row.pop("failure_since")
+        if started != now:
+            row["recovery_seconds"] = max(0,round((dt.datetime.fromisoformat(now)-dt.datetime.fromisoformat(started)).total_seconds()))
     return row
+
+
+def rank(report, history):
+    # One latest observation per release. A slow release must not gain weight
+    # simply because it triggered more retries.
+    releases = {}
+    for item in history:
+        if item.get("release")!=report["release"]:
+            releases[item["release"]] = item["health"]
+    recent = list(releases.values())[-6:]+[report["health"]]
+    ratios = {}
+    for k in KEYS:
+        rates = [snapshot[k]["ok"]/snapshot[k]["total"] for snapshot in recent
+                 if snapshot.get(k,{}).get("total")]
+        ratios[k] = round(100*statistics.mean(rates),2) if rates else 0
+    # Never promote an immutable snapshot over a verified rolling subscription.
+    preferred = ["gcore","raw","cdn","fastly"]
+    report["ranking"] = sorted(preferred,key=lambda k:-ratios[k])+["pinned"]
+    report["recent_pct"] = ratios
+    samples = {}
+    now = dt.datetime.fromisoformat(report["checked_at"])
+    for k in KEYS:
+        observed = [s for item in history if now-dt.timedelta(days=30)<=dt.datetime.fromisoformat(item["time"])<now
+                    for s in item.get("recoveries",{}).get(k,[])]
+        current = [providers[k]["recovery_seconds"] for providers in report["measurements"].values()
+                   if "recovery_seconds" in providers.get(k,{}) and providers[k].get("fresh_recovery")]
+        samples[k] = current
+        if current or observed:
+            values = observed+current
+            report["health"][k].update(recovery_median=statistics.median(values),recovery_count=len(values))
+    report["recoveries"] = samples
+    report["preferred"]=dict(collections.Counter(smart.order(report,p)[0] for p in report["measurements"]))
 
 
 def summarize(report):
@@ -95,12 +133,12 @@ def scan(contents, repo, branch, revision, release, old, *, retry=False,
     tasks=[]
     for p in paths:
         current=report["measurements"][p]={}
-        for key in KEYS:
+        for key in ("pinned","raw","cdn","gcore","fastly"):
             prior=old.get("measurements",{}).get(p,{}).get(key,{})
             if not prior and key=="gcore" and p in old.get("failures",{}):
                 prior=dict(state="mismatch",errors=1)
             if retry and prior.get("state")=="ok":
-                current[key]=prior
+                current[key]={k:v for k,v in prior.items() if k!="fresh_recovery"}
             else:
                 tasks.append((p,key,prior))
     def check(job):
@@ -114,7 +152,10 @@ def scan(contents, repo, branch, revision, release, old, *, retry=False,
             result="ok" if digest(body)==hashes[p] else "mismatch"
         except (OSError,subprocess.SubprocessError):
             result="unavailable"
-        return p,key,transition(prior,result,timestamp(),round((time.monotonic()-before)*1000),age)
+        row = transition(prior,result,timestamp(),round((time.monotonic()-before)*1000),age)
+        if "recovery_seconds" in row:
+            row["fresh_recovery"] = True
+        return p,key,row
     # Other providers need not wait for Gcore purge. Preserve purge-before-check per file.
     with concurrent.futures.ThreadPoolExecutor(5) as purges, concurrent.futures.ThreadPoolExecutor(workers) as pool:
         pending = {p:purges.submit(refresh,p) for p in changed} if purge and not retry else {}
@@ -137,7 +178,7 @@ def history(previous,report):
     lower=now-dt.timedelta(days=30)
     keep=[x for x in previous if lower<=dt.datetime.fromisoformat(x["time"])<now]
     keep.append(dict(time=report["checked_at"],release=report["release"],revision=report["revision"],
-                     health=report["health"],preferred=report["preferred"]))
+                     health=report["health"],preferred=report["preferred"],recoveries=report.get("recoveries",{})))
     return keep
 
 

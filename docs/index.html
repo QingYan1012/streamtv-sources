@@ -159,7 +159,7 @@
     <section class="card" style="margin-bottom:16px">
       <h3>镜像健康度 <a href="routes.json" style="font-size:12px">路由清单</a></h3>
       <div id="mirrorTime">暂无本轮镜像数据</div>
-      <div style="overflow-x:auto"><table><thead><tr><th>镜像</th><th>通过</th><th>首选</th><th>耗时中位数</th><th>最大缓存年龄</th><th>最长连续失败</th><th>待二次确认</th><th>最近恢复</th></tr></thead><tbody id="mirrorRows"></tbody></table></div>
+      <div style="overflow-x:auto"><table><thead><tr><th>镜像</th><th>通过</th><th>首选</th><th>耗时中位数</th><th>最大缓存年龄</th><th>最长连续失败</th><th>待二次确认</th><th>最近恢复</th><th>近七轮同步率</th><th>30 天恢复中位数</th></tr></thead><tbody id="mirrorRows"></tbody></table></div>
       <small>连续两次通过后恢复推荐。SHA 仅供当轮下载，长期使用请复制固定入口。</small>
     </section>
     <div id="regionSummary" style="line-height:1.8;margin:0 0 14px;white-space:pre-line"></div>
@@ -472,7 +472,9 @@ function renderMatrixCards() {
     const date = new Date(info.checked_at).toLocaleString("zh-CN", {hour12:false, timeZone:"Asia/Shanghai"});
     const rate = info.checked ? " · 通过 " + info.passed + "/" + info.checked + "（" + info.pass_pct + "%）" : "";
     const frames = info.sample?.attempts ? " · 解码抽测 " + info.sample.decoded + "/" + info.sample.attempts : "";
-    return label + (info.state === "ready" ? " · 本轮已更新" : " · 沿用上轮结果") + rate + frames +
+    const focus = info.sample?.focus;
+    const detail = focus?.attempts ? " · 重点加测 "+focus.decoded+"/"+focus.attempts : "";
+    return label + (info.state === "ready" ? " · 本轮已更新" : " · 沿用上轮结果") + rate + frames + detail +
       (info.cross_passed == null ? "" : " · 跨区通过 "+info.cross_passed) +
       (info.checked ? " · 优选频道 "+(cats[key]?.channels??"—")+" · 稳定线路 "+(cats[key+"_stable"]?.streams??"—") : "") + " · 北京时间 " + date;
   }).join("\n");
@@ -529,7 +531,9 @@ function latestManifest(page, report) {
   for (const [path, sha256] of Object.entries(report.hashes)) {
     if (!/^[a-f0-9]{64}$/.test(sha256)) return page;
     const old = page?.files?.[path];
-    const order = ["gcore","raw","fastly","cdn","pinned"].filter(k=>report.measurements[path]?.[k]?.state==="ok");
+    const allowed = ["gcore","raw","fastly","cdn","pinned"];
+    const ranking = Array.isArray(report.ranking) && report.ranking.length ? report.ranking : allowed;
+    const order = ranking.filter(k=>allowed.includes(k) && report.measurements[path]?.[k]?.state==="ok");
     const smart = old?.sha256===sha256 ? old.smart : null;
     if (smart) order.push("smart");
     if (!order.length) order.push("raw");
@@ -566,10 +570,13 @@ async function initPortal() {
         const localTime = v => v ? new Date(v).toLocaleString("zh-CN",{timeZone:"Asia/Shanghai",hour12:false}) : "—";
         if (manifest.health?.gcore) {
           document.getElementById("mirrorTime").textContent = "最近检查 · 北京时间 "+localTime(manifest.checked_at);
-          document.getElementById("mirrorRows").innerHTML = Object.entries(manifest.health).map(([key,x])=>{
+          document.getElementById("mirrorRows").innerHTML = Object.entries(manifest.health).sort((a,b)=>
+            (a[1].recovery_median??Infinity)-(b[1].recovery_median??Infinity)).map(([key,x])=>{
             const fields=[names[key], x.ok+"/"+x.total, manifest.preferred?.[key]??0,
               x.p50_ms==null?"—":x.p50_ms+" ms",x.max_age==null?"—":Math.floor(x.max_age/60)+" 分钟",
-              x.max_errors,x.confirming,localTime(x.recovered)];
+              x.max_errors,x.confirming,localTime(x.recovered),
+              manifest.recent_pct?.[key]==null?"—":manifest.recent_pct[key]+"%",
+              x.recovery_median==null?"—":x.recovery_median+" 秒（"+x.recovery_count+" 次）"];
             return "<tr>"+fields.map(f=>"<td>"+esc(String(f))+"</td>").join("")+"</tr>";
           }).join("");
         }

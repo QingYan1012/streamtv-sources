@@ -14,10 +14,14 @@ import time
 import zlib
 
 import v4_engine as engine
+import source_insights as insights
 
 MAX_TEXT = 12 * 1024 * 1024
 KEY = engine.url_stability_id
-FOCUS = ("IPTV 央视 卫视 4K", "IPTV 地方台 高清", "IPTV 港澳台 m3u")
+BASE_FOCUS = ("IPTV 央视 卫视 4K", "IPTV 地方台 高清", "IPTV 港澳台 m3u")
+
+
+FOCUS = BASE_FOCUS
 
 
 def configured(root, name):
@@ -133,6 +137,12 @@ class Harvest:
         carry = [v["url"] for v in self.trials.values() if v.get("url")
                  and v["epoch"]==self.epoch-1 and v.get("streak")==1]
         self.waiting = [u for u in dict.fromkeys(self.watch+carry) if u not in self.known]
+        self.reserve_path = root/"playlists"/".source-reserve.json"
+        self.reserve = insights.read(self.reserve_path,{})
+        due = [u for u,r in sorted(self.reserve.items(),key=lambda p:p[1]["due"])
+               if r["due"]<=self.epoch and insights.recoverable(u) and u not in self.known]
+        self.waiting = list(dict.fromkeys(self.waiting+due[:12]))
+        self.gaps,self.hosts = set(),{}
         self.path = root/"playlists"/".source-health.json"
         self.old = json.loads(self.path.read_bytes()) if self.path.exists() else {}
         self.cache = Path(os.environ["STREAMTV_HTTP_CACHE"])/"feeds-v1" if os.getenv("STREAMTV_HTTP_CACHE") else None
@@ -200,6 +210,10 @@ class Harvest:
 
     def stream(self, api, args, pages, hits, epg, found, indexes):
         # Discovery overlaps the initial downloads. Only this thread mutates playlist state.
+        global FOCUS
+        queries,self.gaps,self.hosts = insights.target_queries(self.root,api,self.epoch)
+        FOCUS = (*queries,*BASE_FOCUS)
+        self.summary.update(search_queries=queries,gaps=len(self.gaps))
         ordered = sorted(self.known+self.waiting, key=lambda u:(
             0 if u in self.priority else 1 if u in self.manual else 2 if u in self.watch else 3,
             -self.old.get(KEY(u),{}).get("score",.5)))
@@ -224,7 +238,7 @@ class Harvest:
                     found.extend(candidates)
                     indexes.extend(new_indexes)
                     epg.extend(extra_epg)
-                    todo = itertools.chain(todo, (url for url in dict.fromkeys(candidates) if url not in known))
+                    todo = itertools.chain(todo, (url for url in dict.fromkeys(candidates) if url not in known and url not in self.reserve))
                     search = None
                 while len(active) < limit:
                     url = next(todo,None)
@@ -289,6 +303,8 @@ class Harvest:
         self.summary["sources"] = {u:dict(counts(items),**{k:v for k,v in self.results.get(
             digest(u.encode()),{}).items() if k in ("sampled","passed","streak")}) for u,items in by_source.items()}
 
+        insights.leaderboard(self,api,selected,names,history)
+
     def finish(self, entries, passed, valid):
         def sources(e):
             return set(e.source_urls or ([e.source_url] if e.source_url else []))
@@ -299,6 +315,8 @@ class Harvest:
             ok.update(urls)
             if len(urls)==1:
                 unique.update(urls)
+        copies = insights.similar(entries)
+        self.summary["near_duplicates"] = len(copies)
         rows = {}
         self.unmeasured = {u for u in self.ingested if not checked[u]}
         for url in self.manual.union(valid):
@@ -312,6 +330,8 @@ class Harvest:
             changed = self.epoch if kind=="downloaded" else old.get("changed",self.epoch)
             fresh = min(1,max(0,1-(self.epoch-changed)/16))
             raw = score(ok[url],checked[url],unique[url],stable,fresh,seconds) if kind!="failed" and (checked[url] or url in self.ingested) else 0
+            if url in copies and url not in self.manual:
+                raw *= .8
             rows[key] = dict(score=round(.6*old.get("score",raw)+.4*raw,4),
                              stable=round(stable,4),changed=changed,runs=old.get("runs",0)+1,
                              body=self.body_hashes.get(url,old.get("body")))
@@ -451,6 +471,8 @@ def retain(select, batch, valid, manual, auto, hits, previous, cap):
     for url in neutral.intersection(kept):
         if url in previous and not hits.get(url):
             streaks[url] = previous[url]
+    if hasattr(batch,"scores"):
+        insights.rotate(batch,auto,kept,hits)
     return kept, streaks
 
 def candidate(api, batch, url, text, seen):
@@ -479,7 +501,8 @@ async def curate(api, groups, batch=None, hosts=None):
         async with gate:
             size = min(12,len(entries))
             if batch:
-                entries.sort(key=lambda e:candidate_value(api,e,hosts),reverse=True)
+                entries.sort(key=lambda e:(api.normalize_name(e.name) in batch.gaps,
+                                           *candidate_value(api,e,batch.hosts or hosts)),reverse=True)
                 # Reserve a third of the sample for the largest coverage gaps.
                 head = size//3
                 sample = entries[:head]+[entries[head+i*(len(entries)-head)//(size-head)] for i in range(size-head)]

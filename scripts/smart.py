@@ -36,7 +36,8 @@ def order(data, name):
         return ["raw","smart"]
     if data.get("schema")==2:
         choices = data.get("measurements",{}).get(name,{})
-        return [key for key in ("gcore","raw","fastly","cdn","pinned")
+        ranking = data.get("ranking") or ("gcore","raw","fastly","cdn","pinned")
+        return [key for key in ranking if key in ("gcore","raw","cdn","fastly","pinned")
                 if choices.get(key,{}).get("state")=="ok"
                 and (key!="pinned" or "pinned" in bases(revision=data.get("revision")))] + ["smart"]
     alternatives = data.get("alternatives",{}).get(name,{})
@@ -55,7 +56,7 @@ def build(root, site, repo=REPO):
     status = json.loads((root/"status.json").read_bytes())
     report = current(root,status)
     urls = bases(repo)
-    manifest = {"revision":report.get("revision"),"health":report.get("health",{}),"preferred":report.get("preferred",{}),"release":status["updated_at"],"checked_at":report.get("checked_at"),"files":{}}
+    manifest = {"ranking":report.get("ranking",[]),"recent_pct":report.get("recent_pct",{}),"revision":report.get("revision"),"health":report.get("health",{}),"preferred":report.get("preferred",{}),"release":status["updated_at"],"checked_at":report.get("checked_at"),"files":{}}
     for name in delivery.files(root):
         if name not in ("epg.xml.gz","status.json") and not (
                 (name.startswith("playlists/") or name.startswith(("live.","adult.")))
