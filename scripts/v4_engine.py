@@ -1010,6 +1010,7 @@ def _run_partition(task):
     async def scan():
         passed = []
         recovered = 0
+        pending = []
         speed = workers
         size = max(512, workers * 32)
         for pos in range(0, len(entries), size):
@@ -1017,6 +1018,7 @@ def _run_partition(task):
                 break
             chunk = entries[pos:pos+size]
             before = budget.started
+            previous_timeouts = budget.failures["timeout"]
             budget.timeouts.clear()
             found = await probe([copy.copy(e) for e in chunk], timeout=timeout,
                                 concurrency=speed, budget=budget)
@@ -1025,11 +1027,12 @@ def _run_partition(task):
             if not n:
                 break
             anomalous = n >= 128 and len(found) < n * .005
-            if anomalous:
-                speed = max(workers // 2, 1)
-            elif len(found) >= n * .04:
-                speed = min(workers, speed + max(1, workers // 4))
-            left = max(0, retry_cap - retry.started)
+            timeout_rate = (budget.failures["timeout"]-previous_timeouts)/n
+            if anomalous or timeout_rate > .35:
+                speed = max(workers // 2, int(speed*.8), 1)
+            elif timeout_rate < .15 and len(found) >= n * .04:
+                speed = min(workers, speed + max(1, workers // 8))
+            left = max(0, retry_cap - retry.started - len(pending))
             if left and retry.deadline > time.monotonic() and (anomalous or budget.timeouts):
                 if anomalous:
                     await asyncio.sleep(1)
@@ -1040,10 +1043,16 @@ def _run_partition(task):
                 limit = min(left, max(4, n // (20 if anomalous else 60)))
                 if candidates:
                     sample = candidates[::max(1, len(candidates)//limit)][:limit]
-                    extra = await probe([copy.copy(e) for e in sample], timeout=6,
+                    pending.extend(sample)
+            # Amortize the slowest retry across up to four consecutive primary batches.
+            if pending and (anomalous or len(pending) >= speed*2 or pos//size%4==3
+                            or pos+size>=len(entries) or n<len(chunk) or retry.deadline-time.monotonic()<60):
+                if retry.deadline > time.monotonic():
+                    extra = await probe([copy.copy(e) for e in pending], timeout=6,
                                         concurrency=max(2, speed//2), budget=retry)
                     passed.extend(extra)
                     recovered += len(extra)
+                pending.clear()
             if n < len(chunk):
                 break
         return passed, recovered
@@ -1052,18 +1061,50 @@ def _run_partition(task):
     return passed, budget.started, retry.started, recovered, budget.failures
 
 
+def spread_hosts(entries, size):
+    """Distribute large bursts across the same priority window, in host-local order."""
+    for pos in range(0,len(entries),size):
+        chunk = entries[pos:pos+size]
+        queues = collections.defaultdict(collections.deque)
+        for e in chunk:
+            queues[urllib.parse.urlsplit(e.url).hostname].append(e)
+        # Schedule heavy hosts regularly throughout the window, without grouping
+        # the many single-URL hosts into a separate phase at the front.
+        if queues and max(map(len,queues.values())) > 8:
+            ranked = []
+            single = 0
+            total = sum(len(q) for q in queues.values() if len(q)<=8)
+            for j,q in enumerate(queues.values()):
+                for i,entry in enumerate(q):
+                    if len(q)<=8:
+                        ranked.append((single/total,j,entry))
+                        single += 1
+                    else:
+                        ranked.append((i/len(q),j,entry))
+            entries[pos:pos+size] = [e for _,_,e in sorted(ranked)]
+
+
 def run_probes(entries, probe, timeout, workers, deadline):
     """Keep the original host affinity and count each distinct URL only once."""
     queued = len(entries)
     count = min(4, os.cpu_count() or 1, max(1, workers // 16)) if queued >= 1024 else 1
     parts = [[] for _ in range(count)]
-    for e in entries:
-        host = urllib.parse.urlsplit(e.url).netloc
-        index = zlib.adler32(host.encode()) % count
-        parts[index].append(e)
+    # Balance large hosts across workers without letting one host use
+    # several connection pools. Retain priority within each partition.
+    hosts = [urllib.parse.urlsplit(e.url).hostname or "" for e in entries]
+    load = [0]*count
+    owner = {}
+    for host, size in collections.Counter(hosts).most_common():
+        index = min(range(count), key=load.__getitem__)
+        owner[host] = index
+        load[index] += size
+    for host, e in zip(hosts,entries):
+        parts[owner[host]].append(e)
     active = max(1, sum(bool(part) for part in parts))
     tasks = [(part, probe, timeout, max(16, workers // active), deadline, max(1, min(2400, max(600, queued // 50)) // active))
              for part in parts if part]
+    for part, _, _, speed, _, _ in tasks:
+        spread_hosts(part,max(512,speed*32))
     if len(tasks) > 1:
         with concurrent.futures.ProcessPoolExecutor(
                 max_workers=active, mp_context=multiprocessing.get_context("spawn")) as executor:

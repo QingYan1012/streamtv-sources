@@ -63,13 +63,16 @@ def summarize(report):
 
 
 def scan(contents, repo, branch, revision, release, old, *, retry=False,
-         fetch=read_url, budget=490, purge=None, workers=8):
+         fetch=read_url, budget=490, purge=None, workers=16):
     hosts=smart.bases(repo,branch,revision)
     if "pinned" not in hosts:
         raise ValueError("Full publication commit required")
     hashes={p:digest(b) for p,b in contents.items()}
     previous=old.get("hashes",{})
-    changed=[p for p in contents if hashes[p]!=previous.get(p)]
+    core = ("status.json","live.m3u","live.txt","epg.xml.gz","playlists/cn_lite.m3u",
+            "playlists/overseas.m3u","playlists/domestic.m3u","playlists/hongkong.m3u")
+    paths = sorted(contents,key=lambda p:core.index(p) if p in core else len(core))
+    changed=[p for p in paths if hashes[p]!=previous.get(p)]
     start=time.monotonic()
     deadline=start+budget
     if retry and (old.get("release")!=release or old.get("revision")!=revision or hashes!=previous):
@@ -89,10 +92,8 @@ def scan(contents, repo, branch, revision, release, old, *, retry=False,
                 return "accepted" if result.get("status")=="finished" else "unknown"
             except (ValueError,OSError,subprocess.SubprocessError,AttributeError):
                 return "error"
-        with concurrent.futures.ThreadPoolExecutor(5) as pool:
-            report["purge"]=dict(zip(changed,pool.map(refresh,changed)))
     tasks=[]
-    for p in contents:
+    for p in paths:
         current=report["measurements"][p]={}
         for key in KEYS:
             prior=old.get("measurements",{}).get(p,{}).get(key,{})
@@ -114,9 +115,18 @@ def scan(contents, repo, branch, revision, release, old, *, retry=False,
         except (OSError,subprocess.SubprocessError):
             result="unavailable"
         return p,key,transition(prior,result,timestamp(),round((time.monotonic()-before)*1000),age)
-    with concurrent.futures.ThreadPoolExecutor(workers) as pool:
-        for p,key,row in pool.map(check,tasks):
+    # Other providers need not wait for Gcore purge. Preserve purge-before-check per file.
+    with concurrent.futures.ThreadPoolExecutor(5) as purges, concurrent.futures.ThreadPoolExecutor(workers) as pool:
+        pending = {p:purges.submit(refresh,p) for p in changed} if purge and not retry else {}
+        def verified(job):
+            path, key, _ = job
+            if key=="gcore" and path in pending:
+                pending[path].result()
+            return check(job)
+        for p,key,row in pool.map(verified,tasks):
             report["measurements"][p][key]=row
+        if pending:
+            report["purge"] = {p:future.result() for p,future in pending.items()}
     report["checked_at"]=timestamp()
     summarize(report)
     return report

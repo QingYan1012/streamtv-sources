@@ -54,25 +54,36 @@ def order(root, entries, history, quality, normalize, bucket):
     SOURCE_RATES.clear()
     if scores.exists():
         SOURCE_RATES.update(json.loads(scores.read_bytes()))
-    # Rotate a quarter of quarantined routes into each probe queue.
-    epoch = int(time.time() // 21600)
-    core, regular = [], []
+    # Spread repeat failures over slots. New hosts still get exploration capacity.
+    epoch = int(os.getenv("STREAMTV_SLOT") or time.time()) // 21600
+    core, regular, fresh = [], [], []
     for e in engine.probe_order(entries, history, quality, normalize, bucket):
         uid = route_id(e.url)
         record = rates.get("routes", {}).get(uid)
-        if record and quarantined(*record) and (int(uid,16)+epoch)%4:
+        if record and quarantined(*record) and (int(uid,16)+epoch)%cooldown(*record):
             continue
-        elif bucket(e) in ("cctv", "local", "satellite") or e.group == "卫视频道":
+        if not record and engine.url_stability_id(e.url) not in history and (int(uid,16)+epoch)%4==0:
+            fresh.append(e)
+        elif bucket(e) in ("cctv", "local", "satellite") or e.group in ("卫视频道","4K/超高清"):
             core.append(e)
         else:
             regular.append(e)
     # Preserve room for general channels when the time budget is short.
-    for i in range(max(len(core), len(regular))):
-        if i < len(core):
-            yield core[i]
-        if i < len(regular):
-            yield regular[i]
+    # One in ten slots for unseen candidates, backfill unused quotas.
+    core, regular, fresh = map(collections.deque,(core,regular,fresh))
+    while core or regular:
+        for group in (core,regular,core,regular,core,regular,core,regular,core,fresh):
+            if group:
+                yield group.popleft()
+    yield from fresh
 
+
+def cooldown(checked, passed):
+    misses = 0
+    while checked and not (passed & (checked & -checked)):
+        checked &= checked-1
+        misses += 1
+    return 8 if misses>=8 else 4 if misses>=5 else 2 if misses>=3 else 1
 
 
 def quarantined(checked, passed):
@@ -474,6 +485,10 @@ def combine(root, previous, rows, foreign, domestic=None, *, stages=None, hongko
                                     (stages or {}).get("relay", "no_result"))
     if stages:
         status["stages"] = {**stages, "package": timestamp(time.time())}
+        if "performance" in status:
+            seconds = status["performance"]["seconds"]
+            seconds["ready"] = round(time.time()-dt.datetime.fromisoformat(stages["collection"]).timestamp(),2)
+            seconds["regional"] = max(0,round(seconds["ready"]-seconds["total"],2))
     path.write_text(json.dumps(status, ensure_ascii=False, indent=2)+"\n", encoding="utf8")
 
 
@@ -506,6 +521,10 @@ async def retest(rows, pool, until):
     budget = engine.ProbeBudget(until-8)
     passed = await sync.probe_streams_async(items,timeout=4,concurrency=16,budget=budget,log_progress=False)
     return dict(checked=budget.started,passed=len(passed))
+
+
+async def samples(rows,pool,end):
+    return await asyncio.gather(retest(rows,pool,end), decode_sample(rows,pool,end))
 
 
 def return_window(until, downloaded, previous, late, now):
@@ -552,8 +571,7 @@ def prepare():
         end = min(deadline(100, 120), until)
         if end <= time.monotonic():
             end = time.monotonic()+20
-        foreign["retest"] = asyncio.run(retest(rows, pool, end))
-        foreign["sample"] = asyncio.run(decode_sample(rows, pool, end))
+        foreign["retest"], foreign["sample"] = asyncio.run(samples(rows, pool, end))
         foreign["failures"] = json.loads((root/"status.json").read_bytes()).get("probe_failures", {})
         downloads = None
         if sent:

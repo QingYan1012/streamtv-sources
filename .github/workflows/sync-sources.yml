@@ -9,6 +9,7 @@ on:
       - 'scripts/mirror_health.py'
       - 'scripts/smart.py'
       - 'scripts/sync.py'
+      - 'scripts/harvest.py'
       - 'scripts/regional.py'
       - 'scripts/v4_engine.py'
       - 'sources/**'
@@ -64,6 +65,9 @@ jobs:
     outputs:
       slot: ${{ steps.gate.outputs.slot }}
       base: ${{ steps.gate.outputs.base }}
+      recheck: ${{ steps.gate.outputs.recheck }}
+      artifact: ${{ steps.bundle.outputs.artifact }}
+      reuse: ${{ steps.bundle.outputs.reuse }}
     permissions:
       actions: write
       contents: read
@@ -97,8 +101,29 @@ jobs:
         if: steps.gate.outputs.slot != ''
         run: python -m unittest discover -s tests -v
 
-      - name: Ensure FFmpeg is available for overseas samples
+      - name: Find a verified preparation for the same slot and commit
         if: steps.gate.outputs.slot != ''
+        id: bundle
+        env:
+          GH_TOKEN: ${{ github.token }}
+          INPUT_DISCOVER: ${{ github.event_name != 'workflow_dispatch' || inputs.discover }}
+          INPUT_WORKERS: ${{ inputs.workers || '256' }}
+          INPUT_MAX: ${{ inputs.max_auto_upstreams || '300' }}
+          HK_NODE_ENABLED: ${{ vars.HK_NODE_ENABLED || 'false' }}
+          REGION_REPO: ${{ vars.REGION_REPO }}
+        run: python scripts/release_slot.py lookup "${{ steps.gate.outputs.slot }}" "${{ steps.gate.outputs.base }}"
+
+      - name: Restore public playlist validators and compressed source bodies
+        if: steps.gate.outputs.slot != '' && steps.bundle.outputs.reuse == '' && github.ref == 'refs/heads/main'
+        uses: actions/cache@v4
+        continue-on-error: true
+        with:
+          path: ${{ runner.temp }}/streamtv-http/feeds-v1
+          key: public-feeds-v1-${{ steps.gate.outputs.slot }}-${{ steps.gate.outputs.base }}
+          restore-keys: public-feeds-v1-
+
+      - name: Ensure FFmpeg is available for overseas samples
+        if: steps.gate.outputs.slot != '' && steps.bundle.outputs.reuse == ''
         run: |
           if ! command -v ffmpeg >/dev/null; then
             timeout 90s sudo bash -ec 'apt-get -qq update && apt-get -qq install -y --no-install-recommends ffmpeg' ||
@@ -106,11 +131,12 @@ jobs:
           fi
 
       - name: Global discover (GitHub/GitLab/Codeberg/Gist/Web/Index), 2-hop probe & package
-        if: steps.gate.outputs.slot != ''
+        if: steps.gate.outputs.slot != '' && steps.bundle.outputs.reuse == ''
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           HK_NODE_ENABLED: ${{ vars.HK_NODE_ENABLED || 'false' }}
           REGION_REPO: ${{ vars.REGION_REPO }}
+          STREAMTV_HTTP_CACHE: ${{ runner.temp }}/streamtv-http
           REGION_TOKEN: ${{ secrets.REGION_TOKEN }}
           STREAMTV_SLOT: ${{ steps.gate.outputs.slot }}
           STREAMTV_JOB: ${{ github.run_id }}-${{ github.run_attempt }}
@@ -132,13 +158,15 @@ jobs:
             ${DISC_FLAG}
 
       - name: Package all outputs including hidden stability data
-        if: steps.gate.outputs.slot != ''
+        if: steps.gate.outputs.slot != '' && steps.bundle.outputs.reuse == ''
         run: |
           tar -cf "$RUNNER_TEMP/release.tar" upstream.txt epg_upstream.txt epg.xml.gz index_pages.txt live.m3u live.txt adult.m3u adult.txt status.json playlists
       - uses: actions/upload-artifact@v4
-        if: steps.gate.outputs.slot != ''
+        if: steps.gate.outputs.slot != '' && steps.bundle.outputs.reuse == ''
         with:
-          name: release-${{ steps.gate.outputs.slot }}-${{ github.run_attempt }}
+          name: ${{ steps.bundle.outputs.artifact }}
+          overwrite: true
+          compression-level: 1
           path: ${{ runner.temp }}/release.tar
           retention-days: 1
           if-no-files-found: error
@@ -150,6 +178,7 @@ jobs:
     timeout-minutes: 130
     permissions:
       contents: write
+      actions: read
     env:
       SLOT: ${{ needs.prepare.outputs.slot }}
       BASE: ${{ needs.prepare.outputs.base }}
@@ -163,21 +192,27 @@ jobs:
           python-version: '3.12'
       - uses: actions/download-artifact@v4
         with:
-          name: release-${{ needs.prepare.outputs.slot }}-${{ github.run_attempt }}
+          name: ${{ needs.prepare.outputs.artifact }}
+          github-token: ${{ github.token }}
+          run-id: ${{ needs.prepare.outputs.reuse || github.run_id }}
           path: ${{ runner.temp }}
       - name: Stage the verified bundle and wait for the release slot
         run: |
           cp status.json "$RUNNER_TEMP/previous.json"
           cp live.m3u "$RUNNER_TEMP/previous.m3u"
           git rm -rq -- playlists
-          tar -xf "$RUNNER_TEMP/release.tar"
+          python -c 'import os,tarfile; tarfile.open(os.environ["RUNNER_TEMP"]+"/release.tar").extractall(filter="data")'
+          python scripts/release_slot.py stage "$SLOT" "$RUNNER_TEMP/previous.json"
+          git config core.compression 2
+          git config pack.threads 2
+          git add upstream.txt epg_upstream.txt epg.xml.gz index_pages.txt live.m3u live.txt adult.m3u adult.txt status.json playlists docs/dashboard README*.md
           python scripts/release_slot.py wait "$SLOT"
       - name: Publish only if the branch still matches the prepared revision
         run: |
           python scripts/release_slot.py stamp "$SLOT" "$RUNNER_TEMP/previous.json"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add upstream.txt epg_upstream.txt epg.xml.gz index_pages.txt live.m3u live.txt adult.m3u adult.txt status.json playlists docs/dashboard README*.md
+          git add status.json docs/dashboard README*.md
           MSG="chore(sync): publish verified playlists for slot $SLOT"
           if [[ "$(git log -1 --format='%an')" == "github-actions[bot]" && "$(git log -1 --format='%s')" == chore\(delivery\):* ]]; then
             git commit --amend --reset-author -m "$MSG"
@@ -202,7 +237,7 @@ jobs:
     outputs:
       changed: ${{ steps.refresh.outputs.changed }}
     needs: prepare
-    if: needs.prepare.outputs.slot == '' && github.ref_name == 'main' && github.event_name != 'push'
+    if: needs.prepare.outputs.slot == '' && needs.prepare.outputs.recheck == 'true' && github.ref_name == 'main' && github.event_name != 'push'
     permissions:
       contents: write
     runs-on: ubuntu-latest
