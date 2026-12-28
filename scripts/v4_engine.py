@@ -614,8 +614,121 @@ def prioritize_diverse_hosts(sorted_routes: list) -> list:
     return [*vid_p1, *vid_p2, *aud_all]
 
 
+BACKUP_PROBE_PER_CHANNEL, BACKUP_PROBE_CAP = 6, 8_000
+
+
 def url_stability_id(url: str) -> str:
     return f"{zlib.crc32(url.encode('utf-8')) & 0xFFFFFFFF:08x}"
+
+
+def consecutive_success_count(mask: int) -> int:
+    n, bits = 0, int(mask) & 0xFF
+    while bits & 1:
+        n, bits = n + 1, bits >> 1
+    return n
+
+
+def url_success_streak(url: str, stability_map: dict[str, list[int]]) -> int:
+    rec = stability_map.get(url_stability_id(url))
+    return consecutive_success_count(rec[0]) if rec else 0
+
+
+def promote_consecutive_success_route(routes: list, stability_map: dict[str, list[int]]) -> list:
+    """Keep current order unless a later route has a strictly longer recent success streak."""
+    if len(routes) <= 1:
+        return routes
+    best_i, best_s = 0, url_success_streak(routes[0].url, stability_map)
+    for i in range(1, len(routes)):
+        streak = url_success_streak(routes[i].url, stability_map)
+        if streak > best_s:
+            best_i, best_s = i, streak
+    if best_i == 0:
+        return routes
+    chosen = routes[best_i]
+    return [chosen, *[route for i, route in enumerate(routes) if i != best_i]]
+
+
+def single_line_channel_keys(entries: list, name_fn) -> set[str]:
+    counts: dict[str, int] = collections.Counter(name_fn(e.name) for e in entries)
+    return {key for key, n in counts.items() if n == 1}
+
+
+def index_channel_leftovers(by_url: dict, queued_entries: list, *, adult_fn, name_fn) -> dict[str, list]:
+    queued = {e.url for e in queued_entries}
+    leftovers: dict[str, list] = collections.defaultdict(list)
+    for entry in by_url.values():
+        if entry.url in queued or adult_fn(entry):
+            continue
+        leftovers[name_fn(entry.name)].append(entry)
+    return leftovers
+
+
+def _backup_host(url: str) -> str:
+    rest = url.split("://", 1)[-1]
+    return rest.split("/", 1)[0]
+
+
+def select_backup_probe_entries(
+    healthy_entries: list,
+    leftovers: dict[str, list],
+    *,
+    name_fn,
+    adult_fn,
+    stability_map: dict[str, list[int]],
+    prev_single: set[str] | None = None,
+    per_channel: int = BACKUP_PROBE_PER_CHANNEL,
+    cap: int = BACKUP_PROBE_CAP,
+    quality_fn=None,
+) -> list:
+    """Pick unqueued same-channel candidates for channels with at most one healthy line.
+
+    Local retest files are not available during sync, so need is inferred from this
+    run's probe: 0 healthy lines on a previously single-line channel, or exactly 1
+    healthy line. Adult entries are ignored. Caps keep this off the global queue.
+    """
+    counts: dict[str, int] = collections.Counter()
+    sole: dict[str, object] = {}
+    for entry in healthy_entries:
+        if adult_fn(entry):
+            continue
+        key = name_fn(entry.name)
+        counts[key] = counts.get(key, 0) + 1
+        sole[key] = entry
+    prev_single = prev_single or set()
+    ranked: list[tuple[int, int, str]] = []
+    for key in set(counts) | prev_single:
+        n_ok = counts.get(key, 0)
+        if n_ok > 1 or not leftovers.get(key):
+            continue
+        if n_ok == 0 and key not in prev_single:
+            continue
+        streak = url_success_streak(sole[key].url, stability_map) if n_ok == 1 else 0
+        ranked.append((0 if n_ok == 0 else (1 if streak < 3 else 2), streak, key))
+    ranked.sort()
+    picked: list = []
+    for _, _, key in ranked:
+        if len(picked) >= cap:
+            break
+        ordered = sorted(
+            leftovers.get(key) or [],
+            key=lambda e: (
+                quality_fn(e) if quality_fn else 0,
+                -len(getattr(e, "source_urls", None) or ()),
+                -int(getattr(e, "bitrate_kbps", 0) or 0),
+                e.url,
+            ),
+        )
+        seen_hosts: set[str] = set()
+        primary, secondary = [], []
+        for entry in ordered:
+            host = _backup_host(entry.url)
+            (primary if host not in seen_hosts else secondary).append(entry)
+            seen_hosts.add(host)
+        for entry in [*primary, *secondary][:per_channel]:
+            if len(picked) >= cap:
+                break
+            picked.append(entry)
+    return picked
 
 
 def load_stability_table(root: pathlib.Path) -> dict[str, list[int]]:
