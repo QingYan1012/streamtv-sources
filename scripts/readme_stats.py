@@ -331,16 +331,19 @@ def quality(status, t, root=None):
         gain = status.get("performance",{}).get("contributions",{})
         if gain:
             result.append("#### "+t("本轮主表贡献|Main playlist contributions|今回の貢献|이번 주기 기여도"))
-            fields = [("new_routes","新增线路|New routes|新規配信|새 경로"),
+            fields = [("published","入选线路|Published|掲載|게시"),
+                      ("exclusive","独立贡献|Exclusive|独自|단독"),
+                      ("fetch_seconds","获取秒数|Fetch seconds|取得秒数|수집 초"),
+                      ("new_routes","新增线路|New routes|新規配信|새 경로"),
                       ("new_channels","新增频道|New channels|新規局|새 채널"),
                       ("new_hosts","新增频道与主机组合|New channel-host pairs|新規局とホストの組|새 채널·호스트 조합"),
                       ("stable","稳定线路|Stable routes|安定配信|안정 경로")]
             labels = [t(label) for key,label in fields]
-            lines = ["| "+t("来源|Source|配信元|출처")+" | "+" | ".join(labels)+" |","|---|---:|---:|---:|---:|"]
+            lines = ["| "+t("来源|Source|配信元|출처")+" | "+" | ".join(labels)+" |","|---|"+"---:|"*len(fields)]
             for name,stats in [(t("全表去重|Overall|全体|전체"),gain)]+list(gain.get("sources",{}).items()):
                 if name.startswith("https://raw.githubusercontent.com/"):
                     name = "/".join(name.split("/")[3:5])
-                lines.append("| "+name+" | "+" | ".join(str(stats[k]) for k,_ in fields)+" |")
+                lines.append("| "+name+" | "+" | ".join(str(stats.get(k,"—")) for k,_ in fields)+" |")
             result.append("\n".join(lines))
             result.append(t("新增指标与上轮主表比较。多个来源可贡献同一线路，分项不可相加。|New items are relative to the previous release. Sources may overlap.|前回比。配信元別の数値は重複します。|이전 배포 대비이며 출처별 수치는 중복될 수 있습니다."))
             if "pools" in gain:
@@ -423,6 +426,24 @@ def delivery(root,status,t,raw):
             if timings:
                 result.append(t("30 天恢复耗时排行（中位秒数，样本量）|30d recovery ranking (median seconds, samples)|30 日間の復帰順位（中央値秒、件数）|30일 복구 순위(초 중앙값, 건수)")+" · "+
                               " / ".join(f"{smart.NAMES[k]} {sec:g}s ({n})" for sec,k,n in timings))
+    if data.get("timings"):
+        keys=("discovery","collection","dedup_queue","probe_wall","packaging","active","wait","push","new_per_min")
+        labels=[t(v) for v in ("发布|Release|公開|배포","寻源|Discovery|探索|탐색","采集|Collection|収集|수집",
+            "去重排队|Dedup & queue|重複排除|중복 제거","检测|Probe|検査|검사","打包|Package|生成|패키징",
+            "准备合计|Active|準備|준비","等待|Wait|待機|대기","推送|Push|送信|전송","新增线路/分钟|New/min|新規/分|신규/분")]
+        rows=["| "+" | ".join(labels)+" |","|"+"---|"*len(labels)]
+        for row in reversed(data["timings"]):
+            rows.append("| "+" | ".join([stamp(row["release"])]+[str(row[k]) if row.get(k) is not None else "—" for k in keys])+" |")
+        result.extend([t("#### 最近七轮耗时（秒，寻源与采集重叠）|#### Last seven releases (seconds, discovery overlaps collection)|#### 直近 7 回（秒、探索と収集は並行）|#### 최근 7회(초, 탐색과 수집 병행)"),chr(10).join(rows)])
+    for key in ("pinned","fastly_sha"):
+        x=data.get("health",{}).get(key,{})
+        if "first_match_s" in x:
+            result.append("**"+smart.NAMES[key]+"** · "+t("首次匹配 / 核心就绪 / 全量就绪（秒）|First match / core / all (s)|初回 / 主要 / 全体（秒）|첫 일치 / 핵심 / 전체(초)")+" · "+
+                          " / ".join(str(x[k]) if x.get(k) is not None else "—" for k in ("first_match_s","core_ready_s","all_ready_s")))
+    if data.get("stale_files"):
+        title=t("缓存滞留前十（落后轮数）|Top ten stale files (releases behind)|遅延上位 10 件（回）|지연 상위 10개(회)")
+        result.append("<details><summary>"+title+"</summary>\n\n"+"\n".join(
+            f"- {smart.NAMES[r['provider']]} · {r['path']} · {r['lag']}" for r in [item for item in data["stale_files"] if not item["path"].startswith("adult.")][:10])+"\n\n</details>")
     if issues:
         result.append("> ⚠️ "+t("以下文件使用已验证备用线路，恢复后重新参与排序。|Recovered mirrors rejoin the ranking after verification.|同期確認まで代替リンクに切り替えています。|동기화 확인 시까지 대체 경로를 사용합니다."))
         host = smart.bases(revision=data.get("revision"))

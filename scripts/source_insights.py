@@ -108,9 +108,13 @@ def leaderboard(batch,api,selected,old_names,history):
         batch.summary[str(days)+"d"] = [dict(source=n,**sums[n]) for n in top]
     # Apply the bonus to the next collection and retention order.
     rows = read(batch.path,{})
-    for url,names in added.items():
+    for url in channels:
+        names = added[url]
         key = engine.url_stability_id(url)
+        if key in rows:
+            rows[key]["new_channels"]=len(names)
         if key in rows and names:
+            rows[key]["low_yield"]=0
             rows[key]["score"] = round(min(1,rows[key]["score"]+min(.12,.02*len(names))),4)
     if rows:
         save(batch.path,rows)

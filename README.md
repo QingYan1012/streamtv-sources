@@ -198,9 +198,9 @@ https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/ov
 
 | 镜像 | 内容匹配 | 可推荐 | 变更匹配 | 待确认 | 最大落后轮数 | 请求错误 | 30 天平均恢复 |
 |---|---|---|---|---|---|---|---|
-| Gcore | 29.2% | 29.2% | 21.57% | 0 | — | — | 5806.4 s |
+| Gcore | 29.2% | 29.2% | 21.57% | 0 | 3 | — | 5806.4 s |
 | GitHub Raw | 100.0% | 100.0% | 100.0% | 0 | — | — | — |
-| Fastly | 43.36% | 43.36% | 37.25% | 0 | — | — | 1816.8 s |
+| Fastly | 43.36% | 43.36% | 37.25% | 0 | 2 | — | 1816.8 s |
 | jsDelivr | 100.0% | 100.0% | 100.0% | 0 | — | — | — |
 | Gcore SHA | 100.0% | 100.0% | 100.0% | 0 | — | — | — |
 | Fastly SHA | 100.0% | 100.0% | 100.0% | 0 | — | — | — |
@@ -208,6 +208,21 @@ https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/ov
 近七轮同步率 · GitHub Raw 100.0% / jsDelivr 99.62% / Fastly 41.59% / Gcore 35.78% / Gcore SHA 100.0% / Fastly SHA 100.0%
 
 30 天恢复耗时排行（中位秒数，样本量） · Fastly 1817s (38) / Gcore 5804s (22)
+
+<details><summary>缓存滞留前十（落后轮数）</summary>
+
+- Gcore · epg_upstream.txt · 3
+- Gcore · playlists/cn_ipv6.m3u · 3
+- Gcore · playlists/en.m3u · 3
+- Gcore · playlists/overseas_stable.txt · 3
+- Gcore · playlists/provinces/anhui.txt · 3
+- Gcore · playlists/provinces/chongqing.m3u · 3
+- Gcore · playlists/provinces/chongqing.txt · 3
+- Gcore · playlists/provinces/fujian.m3u · 3
+- Gcore · playlists/provinces/guangdong.txt · 3
+- Gcore · playlists/provinces/guangxi.txt · 3
+
+</details>
 
 > ⚠️ 以下文件使用已验证备用线路，恢复后重新参与排序。
 

@@ -215,7 +215,8 @@
         "recovered": "2026-12-27T05:36:47.424349+00:00",
         "failure_since": "2026-12-28T02:07:32.739646+00:00",
         "http": 200,
-        "observed_sha256": "3519b14f539c9cd9cdbc51e291c050da5944613900bbe8900d73c781d8f5e1d7"
+        "observed_sha256": "3519b14f539c9cd9cdbc51e291c050da5944613900bbe8900d73c781d8f5e1d7",
+        "lag": 2
       },
       "fastly_sha": {
         "state": "ok",
@@ -258,7 +259,8 @@
         "recovered": "2026-12-27T20:38:42.326563+00:00",
         "failure_since": "2026-12-28T02:07:31.936420+00:00",
         "http": 200,
-        "observed_sha256": "946a3482fac4049dfb04f826a3a19d954e80c69cfa8bccae2585cbb8f17c85c9"
+        "observed_sha256": "946a3482fac4049dfb04f826a3a19d954e80c69cfa8bccae2585cbb8f17c85c9",
+        "lag": 1
       },
       "fastly": {
         "state": "mismatch",
@@ -269,7 +271,8 @@
         "recovered": "2026-12-27T20:38:42.859868+00:00",
         "failure_since": "2026-12-28T02:07:32.594210+00:00",
         "http": 200,
-        "observed_sha256": "946a3482fac4049dfb04f826a3a19d954e80c69cfa8bccae2585cbb8f17c85c9"
+        "observed_sha256": "946a3482fac4049dfb04f826a3a19d954e80c69cfa8bccae2585cbb8f17c85c9",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -322,7 +325,8 @@
         "recovered": "2026-12-26T20:07:32.469169+00:00",
         "failure_since": "2026-12-28T02:07:32.031278+00:00",
         "http": 200,
-        "observed_sha256": "8d97b0f5c5d96779fc8169c5f001db75c7d7411f776e1d2902106f966acb841b"
+        "observed_sha256": "8d97b0f5c5d96779fc8169c5f001db75c7d7411f776e1d2902106f966acb841b",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -374,7 +378,8 @@
         "recovered": "2026-12-27T20:07:35.510543+00:00",
         "failure_since": "2026-12-28T02:07:32.511420+00:00",
         "http": 200,
-        "observed_sha256": "f1ed2f6bf35170ba380923c4d8390f531cd32388b982a5bf16de27c4e60bab09"
+        "observed_sha256": "f1ed2f6bf35170ba380923c4d8390f531cd32388b982a5bf16de27c4e60bab09",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -416,7 +421,8 @@
         "recovered": "2026-12-27T20:38:45.459001+00:00",
         "failure_since": "2026-12-28T02:07:32.833334+00:00",
         "http": 200,
-        "observed_sha256": "95ef069c3127722774a02c8ae0052ed625e6181c6b9deae2ef0696b348fe3a52"
+        "observed_sha256": "95ef069c3127722774a02c8ae0052ed625e6181c6b9deae2ef0696b348fe3a52",
+        "lag": 1
       },
       "gcore": {
         "state": "mismatch",
@@ -427,7 +433,8 @@
         "recovered": "2026-12-26T20:07:32.925408+00:00",
         "failure_since": "2026-12-28T02:07:32.073174+00:00",
         "http": 200,
-        "observed_sha256": "95ef069c3127722774a02c8ae0052ed625e6181c6b9deae2ef0696b348fe3a52"
+        "observed_sha256": "95ef069c3127722774a02c8ae0052ed625e6181c6b9deae2ef0696b348fe3a52",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -527,7 +534,8 @@
         "recovered": "2026-12-26T15:57:45.279269+00:00",
         "failure_since": "2026-12-28T02:07:32.364216+00:00",
         "http": 200,
-        "observed_sha256": "6ab5522e85b60f36a31a4c1b2407fcacf710898978540540f93f80b4d8e01f31"
+        "observed_sha256": "6ab5522e85b60f36a31a4c1b2407fcacf710898978540540f93f80b4d8e01f31",
+        "lag": 2
       },
       "fastly_sha": {
         "state": "ok",
@@ -569,7 +577,8 @@
         "errors": 49,
         "failure_since": "2026-12-28T02:07:31.897333+00:00",
         "http": 200,
-        "observed_sha256": "95e3f7caee8d610f220bc5ecdb03582701bd6b74595d111568eeb61a03ea91f7"
+        "observed_sha256": "95e3f7caee8d610f220bc5ecdb03582701bd6b74595d111568eeb61a03ea91f7",
+        "lag": 2
       },
       "fastly": {
         "state": "mismatch",
@@ -580,7 +589,8 @@
         "recovered": "2026-12-26T05:45:38.777327+00:00",
         "failure_since": "2026-12-28T02:07:31.933147+00:00",
         "http": 200,
-        "observed_sha256": "95e3f7caee8d610f220bc5ecdb03582701bd6b74595d111568eeb61a03ea91f7"
+        "observed_sha256": "95e3f7caee8d610f220bc5ecdb03582701bd6b74595d111568eeb61a03ea91f7",
+        "lag": 2
       },
       "fastly_sha": {
         "state": "ok",
@@ -622,7 +632,8 @@
         "recovered": "2026-12-27T05:36:46.461104+00:00",
         "failure_since": "2026-12-28T02:07:32.079342+00:00",
         "http": 200,
-        "observed_sha256": "77b46c052256dbf77e565bf549632efc0f097159696bca582fe5773c557f768a"
+        "observed_sha256": "77b46c052256dbf77e565bf549632efc0f097159696bca582fe5773c557f768a",
+        "lag": 2
       },
       "gcore": {
         "state": "mismatch",
@@ -633,7 +644,8 @@
         "recovered": "2026-12-26T20:07:32.421400+00:00",
         "failure_since": "2026-12-28T02:07:31.990505+00:00",
         "http": 200,
-        "observed_sha256": "bcfee1fb27ea5ae163c9b5ae8794a8e288b4086b938a135a1f5566493b5da733"
+        "observed_sha256": "bcfee1fb27ea5ae163c9b5ae8794a8e288b4086b938a135a1f5566493b5da733",
+        "lag": 3
       },
       "fastly_sha": {
         "state": "ok",
@@ -720,7 +732,8 @@
         "recovered": "2026-12-27T20:38:43.143980+00:00",
         "failure_since": "2026-12-28T02:07:32.211012+00:00",
         "http": 200,
-        "observed_sha256": "dfb17a17db08add8ff4f459f8cc755539c00f7bb54d8839d27e48a549cbcf32c"
+        "observed_sha256": "dfb17a17db08add8ff4f459f8cc755539c00f7bb54d8839d27e48a549cbcf32c",
+        "lag": 1
       },
       "fastly": {
         "state": "mismatch",
@@ -731,7 +744,8 @@
         "recovered": "2026-12-27T20:38:42.850352+00:00",
         "failure_since": "2026-12-28T02:07:32.352780+00:00",
         "http": 200,
-        "observed_sha256": "dfb17a17db08add8ff4f459f8cc755539c00f7bb54d8839d27e48a549cbcf32c"
+        "observed_sha256": "dfb17a17db08add8ff4f459f8cc755539c00f7bb54d8839d27e48a549cbcf32c",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -833,7 +847,8 @@
         "recovered": "2026-12-27T20:38:42.861555+00:00",
         "failure_since": "2026-12-28T02:07:32.158739+00:00",
         "http": 200,
-        "observed_sha256": "38535f8a0889e7116e0f6eeeba3aa41c312bc0baa7b7860424e4111e9f272f25"
+        "observed_sha256": "38535f8a0889e7116e0f6eeeba3aa41c312bc0baa7b7860424e4111e9f272f25",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -884,7 +899,8 @@
         "recovered": "2026-12-27T20:38:42.687364+00:00",
         "failure_since": "2026-12-28T02:07:32.179155+00:00",
         "http": 200,
-        "observed_sha256": "78c63280a0fea274af1aac4861c517de7c0e6827f05c57a0a8d903b7b98db3be"
+        "observed_sha256": "78c63280a0fea274af1aac4861c517de7c0e6827f05c57a0a8d903b7b98db3be",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -926,7 +942,8 @@
         "recovered": "2026-12-27T19:42:33.176042+00:00",
         "failure_since": "2026-12-28T02:07:33.077987+00:00",
         "http": 200,
-        "observed_sha256": "fcbdde05efdd36248f4259bfe3d10b9e24c2f7967bb9c54bb3035debe85d6e50"
+        "observed_sha256": "fcbdde05efdd36248f4259bfe3d10b9e24c2f7967bb9c54bb3035debe85d6e50",
+        "lag": 1
       },
       "gcore": {
         "state": "ok",
@@ -979,7 +996,8 @@
         "recovered": "2026-12-27T20:38:42.985611+00:00",
         "failure_since": "2026-12-28T02:07:32.317113+00:00",
         "http": 200,
-        "observed_sha256": "863372d99ec2683f78205f958abeb1daabd149d45c6907acd5319af695ce20b7"
+        "observed_sha256": "863372d99ec2683f78205f958abeb1daabd149d45c6907acd5319af695ce20b7",
+        "lag": 1
       },
       "fastly": {
         "state": "mismatch",
@@ -990,7 +1008,8 @@
         "recovered": "2026-12-27T05:36:47.495725+00:00",
         "failure_since": "2026-12-28T02:07:32.830101+00:00",
         "http": 200,
-        "observed_sha256": "ff1e4ea3d7d8a21efdb8a4c971c9cad2f111e090ee59443d21e65a3ac69d7b31"
+        "observed_sha256": "ff1e4ea3d7d8a21efdb8a4c971c9cad2f111e090ee59443d21e65a3ac69d7b31",
+        "lag": 2
       },
       "fastly_sha": {
         "state": "ok",
@@ -1032,7 +1051,8 @@
         "recovered": "2026-12-27T20:38:43.622373+00:00",
         "failure_since": "2026-12-28T02:07:33.315853+00:00",
         "http": 200,
-        "observed_sha256": "990814b2d5cc93deec0b6dbc9d1d4f7fe66c64c5bbcd56ef79533c8ddcd04e52"
+        "observed_sha256": "990814b2d5cc93deec0b6dbc9d1d4f7fe66c64c5bbcd56ef79533c8ddcd04e52",
+        "lag": 1
       },
       "gcore": {
         "state": "mismatch",
@@ -1043,7 +1063,8 @@
         "recovered": "2026-12-26T20:07:32.646913+00:00",
         "failure_since": "2026-12-28T02:07:32.511176+00:00",
         "http": 200,
-        "observed_sha256": "990814b2d5cc93deec0b6dbc9d1d4f7fe66c64c5bbcd56ef79533c8ddcd04e52"
+        "observed_sha256": "990814b2d5cc93deec0b6dbc9d1d4f7fe66c64c5bbcd56ef79533c8ddcd04e52",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -1086,7 +1107,8 @@
         "recovered": "2026-12-27T05:36:47.945439+00:00",
         "failure_since": "2026-12-28T02:07:33.279401+00:00",
         "http": 200,
-        "observed_sha256": "db89bfb69654042f11a02fd02328fd9a7c83cb05c92febfa2c580fa511eb3ba3"
+        "observed_sha256": "db89bfb69654042f11a02fd02328fd9a7c83cb05c92febfa2c580fa511eb3ba3",
+        "lag": 2
       },
       "gcore": {
         "state": "mismatch",
@@ -1097,7 +1119,8 @@
         "recovered": "2026-12-26T20:07:32.626531+00:00",
         "failure_since": "2026-12-28T02:07:32.494505+00:00",
         "http": 200,
-        "observed_sha256": "7fd29f3cb4cd417c3d9aed64ed15c0691ee34574de8ee06d0b80ad7dadb5136a"
+        "observed_sha256": "7fd29f3cb4cd417c3d9aed64ed15c0691ee34574de8ee06d0b80ad7dadb5136a",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -1139,7 +1162,8 @@
         "recovered": "2026-12-26T22:51:38.335496+00:00",
         "failure_since": "2026-12-28T02:07:32.983769+00:00",
         "http": 200,
-        "observed_sha256": "5e53b3ce859a8bc69b76414524f24e402ad5062dc17735e2ad7c7fddf9f8312a"
+        "observed_sha256": "5e53b3ce859a8bc69b76414524f24e402ad5062dc17735e2ad7c7fddf9f8312a",
+        "lag": 1
       },
       "gcore": {
         "state": "mismatch",
@@ -1150,7 +1174,8 @@
         "recovered": "2026-12-26T20:37:30.812344+00:00",
         "failure_since": "2026-12-28T02:07:32.497645+00:00",
         "http": 200,
-        "observed_sha256": "01dcc083d5c90b8ecab261c55f2080f541bccb9a1a1291998ab1e4852b78b2e5"
+        "observed_sha256": "01dcc083d5c90b8ecab261c55f2080f541bccb9a1a1291998ab1e4852b78b2e5",
+        "lag": 3
       },
       "fastly_sha": {
         "state": "ok",
@@ -1211,7 +1236,8 @@
         "recovered": "2026-12-27T20:38:43.553517+00:00",
         "failure_since": "2026-12-28T02:07:32.842363+00:00",
         "http": 200,
-        "observed_sha256": "9f6a3753c29cf333d112d187626902ab4d4f497688ae18f1fee426b9d7e1142d"
+        "observed_sha256": "9f6a3753c29cf333d112d187626902ab4d4f497688ae18f1fee426b9d7e1142d",
+        "lag": 1
       }
     },
     "playlists/cn_lite.txt": {
@@ -1245,7 +1271,8 @@
         "recovered": "2026-12-27T20:38:43.408882+00:00",
         "failure_since": "2026-12-28T02:07:32.612034+00:00",
         "http": 200,
-        "observed_sha256": "9fad6caf307fbd6a6e576f5fd7d5f4101b4524c2ee6d81409e5625346e338711"
+        "observed_sha256": "9fad6caf307fbd6a6e576f5fd7d5f4101b4524c2ee6d81409e5625346e338711",
+        "lag": 1
       },
       "fastly": {
         "state": "mismatch",
@@ -1256,7 +1283,8 @@
         "recovered": "2026-12-27T05:36:47.728881+00:00",
         "failure_since": "2026-12-28T02:07:32.869426+00:00",
         "http": 200,
-        "observed_sha256": "169adc53ddc8d122cca79ba08b1b59295ba84b737a887794ff2c08dd65724581"
+        "observed_sha256": "169adc53ddc8d122cca79ba08b1b59295ba84b737a887794ff2c08dd65724581",
+        "lag": 2
       },
       "fastly_sha": {
         "state": "ok",
@@ -1300,7 +1328,8 @@
         "recovered": "2026-12-26T15:57:46.311931+00:00",
         "failure_since": "2026-12-28T02:07:33.228539+00:00",
         "http": 200,
-        "observed_sha256": "ff5811c7e3a00673cf46fa3cade1c6d455d04e1bba0b90180b6f488bd9502656"
+        "observed_sha256": "ff5811c7e3a00673cf46fa3cade1c6d455d04e1bba0b90180b6f488bd9502656",
+        "lag": 2
       },
       "gcore": {
         "state": "mismatch",
@@ -1311,7 +1340,8 @@
         "recovered": "2026-12-26T20:07:32.692360+00:00",
         "failure_since": "2026-12-28T02:07:32.674395+00:00",
         "http": 200,
-        "observed_sha256": "2f8ad06787f1bcc9e8d788de117055e9c23e3553253cfe466854d9e8b62bbb26"
+        "observed_sha256": "2f8ad06787f1bcc9e8d788de117055e9c23e3553253cfe466854d9e8b62bbb26",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -1353,7 +1383,8 @@
         "recovered": "2026-12-27T20:38:43.725243+00:00",
         "failure_since": "2026-12-28T02:07:32.685926+00:00",
         "http": 200,
-        "observed_sha256": "dd5b9fdf517e38a469806417f5ca1496ff19e5d64359e514202b06907a3a503b"
+        "observed_sha256": "dd5b9fdf517e38a469806417f5ca1496ff19e5d64359e514202b06907a3a503b",
+        "lag": 1
       },
       "fastly": {
         "state": "mismatch",
@@ -1364,7 +1395,8 @@
         "recovered": "2026-12-27T17:26:02.696371+00:00",
         "failure_since": "2026-12-28T02:07:33.193685+00:00",
         "http": 200,
-        "observed_sha256": "dd5b9fdf517e38a469806417f5ca1496ff19e5d64359e514202b06907a3a503b"
+        "observed_sha256": "dd5b9fdf517e38a469806417f5ca1496ff19e5d64359e514202b06907a3a503b",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -1415,7 +1447,8 @@
         "recovered": "2026-12-27T20:38:44.385810+00:00",
         "failure_since": "2026-12-28T02:07:32.904248+00:00",
         "http": 200,
-        "observed_sha256": "327b0a86253a272bcbe9028cac920c34dcd5017e8b51ad516277d38db53441b0"
+        "observed_sha256": "327b0a86253a272bcbe9028cac920c34dcd5017e8b51ad516277d38db53441b0",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -1457,7 +1490,8 @@
         "recovered": "2026-12-27T05:36:48.487570+00:00",
         "failure_since": "2026-12-28T02:07:33.027449+00:00",
         "http": 200,
-        "observed_sha256": "0ef6a02cf2a7f0ad3cdfdbb3cf9336fb39296a5de7ed10a0662e92c0f96c6254"
+        "observed_sha256": "0ef6a02cf2a7f0ad3cdfdbb3cf9336fb39296a5de7ed10a0662e92c0f96c6254",
+        "lag": 2
       },
       "gcore": {
         "state": "mismatch",
@@ -1468,7 +1502,8 @@
         "recovered": "2026-12-27T20:38:44.073583+00:00",
         "failure_since": "2026-12-28T02:07:32.833726+00:00",
         "http": 200,
-        "observed_sha256": "870d45171055b99affa64c4c51750b5d893f127b4c39f67e2f09a8792d19425a"
+        "observed_sha256": "870d45171055b99affa64c4c51750b5d893f127b4c39f67e2f09a8792d19425a",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -1738,7 +1773,8 @@
         "recovered": "2026-12-26T20:07:32.742972+00:00",
         "failure_since": "2026-12-28T02:07:32.946175+00:00",
         "http": 200,
-        "observed_sha256": "c810a88a693352ba69d73e84c99f8ca001b6dfe80589b12a3ada259f146684ba"
+        "observed_sha256": "c810a88a693352ba69d73e84c99f8ca001b6dfe80589b12a3ada259f146684ba",
+        "lag": 3
       },
       "fastly": {
         "state": "mismatch",
@@ -1749,7 +1785,8 @@
         "recovered": "2026-12-27T19:42:33.498956+00:00",
         "failure_since": "2026-12-28T02:07:33.300166+00:00",
         "http": 200,
-        "observed_sha256": "2addbabfead56470feff313d8c10f560a24f01c1a85f4f786511f1a053b84ccd"
+        "observed_sha256": "2addbabfead56470feff313d8c10f560a24f01c1a85f4f786511f1a053b84ccd",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -1792,7 +1829,8 @@
         "recovered": "2026-12-27T20:38:44.036550+00:00",
         "failure_since": "2026-12-28T02:07:32.923724+00:00",
         "http": 200,
-        "observed_sha256": "81f6cadae15aa31ca8d12f86a578a04f28d3976b8a7d6f45b5a15b821df62753"
+        "observed_sha256": "81f6cadae15aa31ca8d12f86a578a04f28d3976b8a7d6f45b5a15b821df62753",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -1811,7 +1849,8 @@
         "recovered": "2026-12-27T19:42:33.508240+00:00",
         "failure_since": "2026-12-28T02:07:33.159314+00:00",
         "http": 200,
-        "observed_sha256": "81f6cadae15aa31ca8d12f86a578a04f28d3976b8a7d6f45b5a15b821df62753"
+        "observed_sha256": "81f6cadae15aa31ca8d12f86a578a04f28d3976b8a7d6f45b5a15b821df62753",
+        "lag": 1
       }
     },
     "playlists/global.m3u": {
@@ -2040,7 +2079,8 @@
         "recovered": "2026-12-27T20:38:44.247134+00:00",
         "failure_since": "2026-12-28T02:07:32.998178+00:00",
         "http": 200,
-        "observed_sha256": "506a155737c1e1e54ae24b233407c2f7e93ba509bd628d96ee1a2184c36f001b"
+        "observed_sha256": "506a155737c1e1e54ae24b233407c2f7e93ba509bd628d96ee1a2184c36f001b",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -2092,7 +2132,8 @@
         "recovered": "2026-12-27T20:38:44.258944+00:00",
         "failure_since": "2026-12-28T02:07:33.029884+00:00",
         "http": 200,
-        "observed_sha256": "8b2df8b1907935b3c68a1a1e334254c6e3acd61576742f031190bf3de6df5c11"
+        "observed_sha256": "8b2df8b1907935b3c68a1a1e334254c6e3acd61576742f031190bf3de6df5c11",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -2134,7 +2175,8 @@
         "recovered": "2026-12-27T20:38:44.511674+00:00",
         "failure_since": "2026-12-28T02:07:33.094680+00:00",
         "http": 200,
-        "observed_sha256": "80324030f265609bad8ea3c2bb4bb1b1da4ab4afd42b4f4506c1c11088d79739"
+        "observed_sha256": "80324030f265609bad8ea3c2bb4bb1b1da4ab4afd42b4f4506c1c11088d79739",
+        "lag": 1
       },
       "fastly": {
         "state": "mismatch",
@@ -2145,7 +2187,8 @@
         "recovered": "2026-12-27T05:36:48.740350+00:00",
         "failure_since": "2026-12-28T02:07:33.301292+00:00",
         "http": 200,
-        "observed_sha256": "023b45d85f6ebd36365f6d83dff93c3ce3955381607cebc4b0de771dddb0d5fd"
+        "observed_sha256": "023b45d85f6ebd36365f6d83dff93c3ce3955381607cebc4b0de771dddb0d5fd",
+        "lag": 2
       },
       "fastly_sha": {
         "state": "ok",
@@ -2187,7 +2230,8 @@
         "recovered": "2026-12-27T05:36:48.922653+00:00",
         "failure_since": "2026-12-28T02:07:33.385457+00:00",
         "http": 200,
-        "observed_sha256": "ee01ea08c9d3e366457dfca8f9954724ce31360c58b2cdf7f4313989a1c988fd"
+        "observed_sha256": "ee01ea08c9d3e366457dfca8f9954724ce31360c58b2cdf7f4313989a1c988fd",
+        "lag": 2
       },
       "gcore": {
         "state": "mismatch",
@@ -2198,7 +2242,8 @@
         "recovered": "2026-12-26T20:37:31.123454+00:00",
         "failure_since": "2026-12-28T02:07:33.581491+00:00",
         "http": 200,
-        "observed_sha256": "ee01ea08c9d3e366457dfca8f9954724ce31360c58b2cdf7f4313989a1c988fd"
+        "observed_sha256": "ee01ea08c9d3e366457dfca8f9954724ce31360c58b2cdf7f4313989a1c988fd",
+        "lag": 2
       },
       "fastly_sha": {
         "state": "ok",
@@ -2249,7 +2294,8 @@
         "recovered": "2026-12-27T20:38:44.982048+00:00",
         "failure_since": "2026-12-28T02:07:33.217145+00:00",
         "http": 200,
-        "observed_sha256": "e5bc9c7be4a21ade35c9ae94717e92babfbf81d22452aeef1ea020db24f8eec2"
+        "observed_sha256": "e5bc9c7be4a21ade35c9ae94717e92babfbf81d22452aeef1ea020db24f8eec2",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -2300,7 +2346,8 @@
         "recovered": "2026-12-27T20:38:44.632699+00:00",
         "failure_since": "2026-12-28T02:07:33.235452+00:00",
         "http": 200,
-        "observed_sha256": "cdfc9e2a9ac37d525507dc742b2d6d9d6dfc1c45c61ee7d54f38421497873a09"
+        "observed_sha256": "cdfc9e2a9ac37d525507dc742b2d6d9d6dfc1c45c61ee7d54f38421497873a09",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -2342,7 +2389,8 @@
         "recovered": "2026-12-26T20:07:32.915960+00:00",
         "failure_since": "2026-12-28T02:07:33.345821+00:00",
         "http": 200,
-        "observed_sha256": "24ca96cd3fee54192390b52c8441c4af9d34d398b1daac019b5316ad41498c51"
+        "observed_sha256": "24ca96cd3fee54192390b52c8441c4af9d34d398b1daac019b5316ad41498c51",
+        "lag": 1
       },
       "fastly": {
         "state": "mismatch",
@@ -2353,7 +2401,8 @@
         "recovered": "2026-12-27T20:38:45.276601+00:00",
         "failure_since": "2026-12-28T02:07:33.947848+00:00",
         "http": 200,
-        "observed_sha256": "24ca96cd3fee54192390b52c8441c4af9d34d398b1daac019b5316ad41498c51"
+        "observed_sha256": "24ca96cd3fee54192390b52c8441c4af9d34d398b1daac019b5316ad41498c51",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -2404,7 +2453,8 @@
         "recovered": "2026-12-26T20:07:32.935433+00:00",
         "failure_since": "2026-12-28T02:07:33.427424+00:00",
         "http": 200,
-        "observed_sha256": "cca4523641f5548e61f9e4b97324e71816a2778f942e3f2add48d733848a68d8"
+        "observed_sha256": "cca4523641f5548e61f9e4b97324e71816a2778f942e3f2add48d733848a68d8",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -2446,7 +2496,8 @@
         "recovered": "2026-12-27T20:38:45.238433+00:00",
         "failure_since": "2026-12-28T02:07:33.378623+00:00",
         "http": 200,
-        "observed_sha256": "ce6df4fd19584b36d53c89b46ec3d14275fb565564b886193e84497fc3a5e820"
+        "observed_sha256": "ce6df4fd19584b36d53c89b46ec3d14275fb565564b886193e84497fc3a5e820",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -2465,7 +2516,8 @@
         "recovered": "2026-12-27T05:36:49.819738+00:00",
         "failure_since": "2026-12-28T02:07:33.933319+00:00",
         "http": 200,
-        "observed_sha256": "328b6b3aa6d8ff8525586901533eb373e3a1faf09f3cd316f942e343fa397e22"
+        "observed_sha256": "328b6b3aa6d8ff8525586901533eb373e3a1faf09f3cd316f942e343fa397e22",
+        "lag": 2
       }
     },
     "playlists/overseas_stable.m3u": {
@@ -2499,7 +2551,8 @@
         "recovered": "2026-12-27T20:38:46.200547+00:00",
         "failure_since": "2026-12-28T02:07:34.694200+00:00",
         "http": 200,
-        "observed_sha256": "82639e046225a8a77d5550a011076a85b38bcffa2fe25288b947674c998001ad"
+        "observed_sha256": "82639e046225a8a77d5550a011076a85b38bcffa2fe25288b947674c998001ad",
+        "lag": 1
       },
       "gcore": {
         "state": "mismatch",
@@ -2510,7 +2563,8 @@
         "recovered": "2026-12-26T20:07:33.047437+00:00",
         "failure_since": "2026-12-28T02:07:33.613894+00:00",
         "http": 200,
-        "observed_sha256": "82639e046225a8a77d5550a011076a85b38bcffa2fe25288b947674c998001ad"
+        "observed_sha256": "82639e046225a8a77d5550a011076a85b38bcffa2fe25288b947674c998001ad",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -2552,7 +2606,8 @@
         "recovered": "2026-12-27T05:36:50.074960+00:00",
         "failure_since": "2026-12-28T02:07:34.212641+00:00",
         "http": 200,
-        "observed_sha256": "04af5ddb889b892949afbe3d034a61e4575922a7c132dae1537d9a3d964f3ebc"
+        "observed_sha256": "04af5ddb889b892949afbe3d034a61e4575922a7c132dae1537d9a3d964f3ebc",
+        "lag": 2
       },
       "gcore": {
         "state": "mismatch",
@@ -2563,7 +2618,8 @@
         "recovered": "2026-12-26T20:07:33.037254+00:00",
         "failure_since": "2026-12-28T02:07:33.439636+00:00",
         "http": 200,
-        "observed_sha256": "d5807d9062ea7e54630c71cf33516b3c26b6ce90223e333f94bda690c00b7de6"
+        "observed_sha256": "d5807d9062ea7e54630c71cf33516b3c26b6ce90223e333f94bda690c00b7de6",
+        "lag": 3
       },
       "fastly_sha": {
         "state": "ok",
@@ -2614,7 +2670,8 @@
         "recovered": "2026-12-27T20:38:45.698816+00:00",
         "failure_since": "2026-12-28T02:07:33.474691+00:00",
         "http": 200,
-        "observed_sha256": "3865438c5f99b6c3e4f57ae3eb71a5c7d1d5482b528538c6f9812f23160e34b1"
+        "observed_sha256": "3865438c5f99b6c3e4f57ae3eb71a5c7d1d5482b528538c6f9812f23160e34b1",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -2656,7 +2713,8 @@
         "recovered": "2026-12-26T20:07:33.070145+00:00",
         "failure_since": "2026-12-28T02:07:33.522921+00:00",
         "http": 200,
-        "observed_sha256": "fb30839fb5d04333d4675708693ae50e07320b86ff9aa98df7757bd100056714"
+        "observed_sha256": "fb30839fb5d04333d4675708693ae50e07320b86ff9aa98df7757bd100056714",
+        "lag": 3
       },
       "fastly": {
         "state": "mismatch",
@@ -2667,7 +2725,8 @@
         "recovered": "2026-12-27T19:42:34.043969+00:00",
         "failure_since": "2026-12-28T02:07:33.702199+00:00",
         "http": 200,
-        "observed_sha256": "d5d51eaf977e2dc92b455b52ad23ae45ffa14480831630ed1360df292e6e5d99"
+        "observed_sha256": "d5d51eaf977e2dc92b455b52ad23ae45ffa14480831630ed1360df292e6e5d99",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -2770,7 +2829,8 @@
         "recovered": "2026-12-27T20:38:45.946021+00:00",
         "failure_since": "2026-12-28T02:07:33.602863+00:00",
         "http": 200,
-        "observed_sha256": "86e9c52d39ea1471ee35774b099e6d15c7333d29d950c3d0193a1a9fd88c1fcf"
+        "observed_sha256": "86e9c52d39ea1471ee35774b099e6d15c7333d29d950c3d0193a1a9fd88c1fcf",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -2812,7 +2872,8 @@
         "recovered": "2026-12-27T05:36:49.691473+00:00",
         "failure_since": "2026-12-28T02:07:33.803151+00:00",
         "http": 200,
-        "observed_sha256": "5611451c2fca0da867a0754f8c82ba62ae5682e9fda9b2aa3ac08beaf9b4e659"
+        "observed_sha256": "5611451c2fca0da867a0754f8c82ba62ae5682e9fda9b2aa3ac08beaf9b4e659",
+        "lag": 2
       },
       "gcore": {
         "state": "mismatch",
@@ -2823,7 +2884,8 @@
         "recovered": "2026-12-26T20:37:31.335610+00:00",
         "failure_since": "2026-12-28T02:07:33.693442+00:00",
         "http": 200,
-        "observed_sha256": "b1eb39851c9b8df2abfb388681846ea50d0717b435683d7f9ba8195aac79f36f"
+        "observed_sha256": "b1eb39851c9b8df2abfb388681846ea50d0717b435683d7f9ba8195aac79f36f",
+        "lag": 3
       },
       "fastly_sha": {
         "state": "ok",
@@ -2875,7 +2937,8 @@
         "recovered": "2026-12-26T20:07:33.116976+00:00",
         "failure_since": "2026-12-28T02:07:33.707885+00:00",
         "http": 200,
-        "observed_sha256": "97ec0b4b4b19e4de5ace61e0cb2484310e45e496967c949bc313965bcee43060"
+        "observed_sha256": "97ec0b4b4b19e4de5ace61e0cb2484310e45e496967c949bc313965bcee43060",
+        "lag": 3
       },
       "fastly_sha": {
         "state": "ok",
@@ -2928,7 +2991,8 @@
         "recovered": "2026-12-26T20:07:33.137498+00:00",
         "failure_since": "2026-12-28T02:07:33.819575+00:00",
         "http": 200,
-        "observed_sha256": "49094fe8fb10e3d08aa0d063b70d72a71c3a635517bbf9bc5040270fca4e0ed0"
+        "observed_sha256": "49094fe8fb10e3d08aa0d063b70d72a71c3a635517bbf9bc5040270fca4e0ed0",
+        "lag": 3
       },
       "fastly_sha": {
         "state": "ok",
@@ -2971,7 +3035,8 @@
         "recovered": "2026-12-27T20:38:46.464150+00:00",
         "failure_since": "2026-12-28T02:07:33.896850+00:00",
         "http": 200,
-        "observed_sha256": "8ac25c403f57b1159d8cd7c6a32b9a4ac2d032ecf9785078f2b0790562272dcb"
+        "observed_sha256": "8ac25c403f57b1159d8cd7c6a32b9a4ac2d032ecf9785078f2b0790562272dcb",
+        "lag": 1
       },
       "fastly": {
         "state": "mismatch",
@@ -2982,7 +3047,8 @@
         "recovered": "2026-12-27T19:42:34.176323+00:00",
         "failure_since": "2026-12-28T02:07:33.957523+00:00",
         "http": 200,
-        "observed_sha256": "8ac25c403f57b1159d8cd7c6a32b9a4ac2d032ecf9785078f2b0790562272dcb"
+        "observed_sha256": "8ac25c403f57b1159d8cd7c6a32b9a4ac2d032ecf9785078f2b0790562272dcb",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -3096,7 +3162,8 @@
         "recovered": "2026-12-27T20:38:46.679236+00:00",
         "failure_since": "2026-12-28T02:07:34.052597+00:00",
         "http": 200,
-        "observed_sha256": "dc927b2e55b01a7dd9e1840dff7b58d6f0ab60a7638cd1db5856e99e442cd057"
+        "observed_sha256": "dc927b2e55b01a7dd9e1840dff7b58d6f0ab60a7638cd1db5856e99e442cd057",
+        "lag": 1
       }
     },
     "playlists/provinces/guangdong.m3u": {
@@ -3130,7 +3197,8 @@
         "recovered": "2026-12-27T20:38:46.698435+00:00",
         "failure_since": "2026-12-28T02:07:34.045971+00:00",
         "http": 200,
-        "observed_sha256": "5f881cb5f24c25c530a5ec86eacf94b78e0774c9546dd3a7270682da518b9508"
+        "observed_sha256": "5f881cb5f24c25c530a5ec86eacf94b78e0774c9546dd3a7270682da518b9508",
+        "lag": 1
       },
       "fastly": {
         "state": "mismatch",
@@ -3141,7 +3209,8 @@
         "recovered": "2026-12-27T20:38:46.915437+00:00",
         "failure_since": "2026-12-28T02:07:34.344071+00:00",
         "http": 200,
-        "observed_sha256": "5f881cb5f24c25c530a5ec86eacf94b78e0774c9546dd3a7270682da518b9508"
+        "observed_sha256": "5f881cb5f24c25c530a5ec86eacf94b78e0774c9546dd3a7270682da518b9508",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -3183,7 +3252,8 @@
         "recovered": "2026-12-26T20:07:33.176526+00:00",
         "failure_since": "2026-12-28T02:07:34.058988+00:00",
         "http": 200,
-        "observed_sha256": "e23a4055729f35f68b43a1a6d4b30101e85499b3fe2cf798fcef0cbd6a2aed43"
+        "observed_sha256": "e23a4055729f35f68b43a1a6d4b30101e85499b3fe2cf798fcef0cbd6a2aed43",
+        "lag": 3
       },
       "fastly": {
         "state": "mismatch",
@@ -3194,7 +3264,8 @@
         "recovered": "2026-12-27T20:38:46.785443+00:00",
         "failure_since": "2026-12-28T02:07:34.208269+00:00",
         "http": 200,
-        "observed_sha256": "f4029d0ef8a9078e4953d2a32fdefb261db06efe621501b2cbb8706aa7875bac"
+        "observed_sha256": "f4029d0ef8a9078e4953d2a32fdefb261db06efe621501b2cbb8706aa7875bac",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -3236,7 +3307,8 @@
         "recovered": "2026-12-27T19:42:34.246104+00:00",
         "failure_since": "2026-12-28T02:07:34.203188+00:00",
         "http": 200,
-        "observed_sha256": "da62626d1e7ac9d0879c5c93a0bcdf030fb5b51fca1bb0aa242df2553df54f5d"
+        "observed_sha256": "da62626d1e7ac9d0879c5c93a0bcdf030fb5b51fca1bb0aa242df2553df54f5d",
+        "lag": 1
       },
       "gcore": {
         "state": "mismatch",
@@ -3247,7 +3319,8 @@
         "recovered": "2026-12-27T20:38:46.816326+00:00",
         "failure_since": "2026-12-28T02:07:34.066797+00:00",
         "http": 200,
-        "observed_sha256": "da62626d1e7ac9d0879c5c93a0bcdf030fb5b51fca1bb0aa242df2553df54f5d"
+        "observed_sha256": "da62626d1e7ac9d0879c5c93a0bcdf030fb5b51fca1bb0aa242df2553df54f5d",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -3289,7 +3362,8 @@
         "recovered": "2026-12-26T20:07:33.195804+00:00",
         "failure_since": "2026-12-28T02:07:34.148815+00:00",
         "http": 200,
-        "observed_sha256": "cf0f67c5630ffb8e36e076beea28e2081b52ce5b550df796e5ebb8827313a79f"
+        "observed_sha256": "cf0f67c5630ffb8e36e076beea28e2081b52ce5b550df796e5ebb8827313a79f",
+        "lag": 3
       },
       "fastly": {
         "state": "mismatch",
@@ -3300,7 +3374,8 @@
         "recovered": "2026-12-27T20:38:46.832754+00:00",
         "failure_since": "2026-12-28T02:07:34.196687+00:00",
         "http": 200,
-        "observed_sha256": "c18f750f2ffc50b49c73c1e0ea2d77fde3c2f2877d2ebd17112067f9fa4dc2b7"
+        "observed_sha256": "c18f750f2ffc50b49c73c1e0ea2d77fde3c2f2877d2ebd17112067f9fa4dc2b7",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -3362,7 +3437,8 @@
         "recovered": "2026-12-27T19:42:34.378545+00:00",
         "failure_since": "2026-12-28T02:07:34.310319+00:00",
         "http": 200,
-        "observed_sha256": "9e987c27bfcea626af0446c1e4101ec4addb673b0dddab75e6951b5a2f3b55b9"
+        "observed_sha256": "9e987c27bfcea626af0446c1e4101ec4addb673b0dddab75e6951b5a2f3b55b9",
+        "lag": 1
       }
     },
     "playlists/provinces/guizhou.txt": {
@@ -3397,7 +3473,8 @@
         "recovered": "2026-12-27T20:38:46.941987+00:00",
         "failure_since": "2026-12-28T02:07:34.335215+00:00",
         "http": 200,
-        "observed_sha256": "066742c6e616057f8b9554750a7c03cfbfba8473c85fa4020b80efa4696eb8c0"
+        "observed_sha256": "066742c6e616057f8b9554750a7c03cfbfba8473c85fa4020b80efa4696eb8c0",
+        "lag": 1
       },
       "gcore": {
         "state": "mismatch",
@@ -3408,7 +3485,8 @@
         "recovered": "2026-12-26T20:07:33.231838+00:00",
         "failure_since": "2026-12-28T02:07:34.169331+00:00",
         "http": 200,
-        "observed_sha256": "066742c6e616057f8b9554750a7c03cfbfba8473c85fa4020b80efa4696eb8c0"
+        "observed_sha256": "066742c6e616057f8b9554750a7c03cfbfba8473c85fa4020b80efa4696eb8c0",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -3502,7 +3580,8 @@
         "recovered": "2026-12-27T22:10:37.538113+00:00",
         "failure_since": "2026-12-28T02:07:34.276417+00:00",
         "http": 200,
-        "observed_sha256": "cc4d36464549263ca11794ab630afbb5a2f1ef42b1b553553e0cc4c265799e4a"
+        "observed_sha256": "cc4d36464549263ca11794ab630afbb5a2f1ef42b1b553553e0cc4c265799e4a",
+        "lag": 1
       },
       "fastly": {
         "state": "mismatch",
@@ -3513,7 +3592,8 @@
         "recovered": "2026-12-27T22:10:37.656645+00:00",
         "failure_since": "2026-12-28T02:07:34.379610+00:00",
         "http": 200,
-        "observed_sha256": "cc4d36464549263ca11794ab630afbb5a2f1ef42b1b553553e0cc4c265799e4a"
+        "observed_sha256": "cc4d36464549263ca11794ab630afbb5a2f1ef42b1b553553e0cc4c265799e4a",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -3607,7 +3687,8 @@
         "recovered": "2026-12-27T20:38:47.378979+00:00",
         "failure_since": "2026-12-28T02:07:34.533802+00:00",
         "http": 200,
-        "observed_sha256": "5726ac7fc9e81b1e210fae54ec1a332815848cda7667a5a514cead586e6142ef"
+        "observed_sha256": "5726ac7fc9e81b1e210fae54ec1a332815848cda7667a5a514cead586e6142ef",
+        "lag": 1
       },
       "gcore": {
         "state": "mismatch",
@@ -3618,7 +3699,8 @@
         "recovered": "2026-12-27T20:38:47.466943+00:00",
         "failure_since": "2026-12-28T02:07:34.331906+00:00",
         "http": 200,
-        "observed_sha256": "5726ac7fc9e81b1e210fae54ec1a332815848cda7667a5a514cead586e6142ef"
+        "observed_sha256": "5726ac7fc9e81b1e210fae54ec1a332815848cda7667a5a514cead586e6142ef",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -3660,7 +3742,8 @@
         "recovered": "2026-12-27T20:38:47.333447+00:00",
         "failure_since": "2026-12-28T02:07:34.347591+00:00",
         "http": 200,
-        "observed_sha256": "fe83ad9651f1652241235e7458db948eddbbdce4c321846e935bb397d80ed333"
+        "observed_sha256": "fe83ad9651f1652241235e7458db948eddbbdce4c321846e935bb397d80ed333",
+        "lag": 1
       },
       "fastly": {
         "state": "mismatch",
@@ -3671,7 +3754,8 @@
         "recovered": "2026-12-27T05:36:50.731708+00:00",
         "failure_since": "2026-12-28T02:07:34.520799+00:00",
         "http": 200,
-        "observed_sha256": "cd40ae294ac31d5e10510a79216c2cba27f299a607486563c7eb865f0f2e338a"
+        "observed_sha256": "cd40ae294ac31d5e10510a79216c2cba27f299a607486563c7eb865f0f2e338a",
+        "lag": 2
       },
       "fastly_sha": {
         "state": "ok",
@@ -3714,7 +3798,8 @@
         "recovered": "2026-12-27T20:38:47.550620+00:00",
         "failure_since": "2026-12-28T02:07:34.435155+00:00",
         "http": 200,
-        "observed_sha256": "2444be0598b32f651281756c4f1d6f6fa3b6e4c1d64fb446c4f4f2cc7bf9f8f5"
+        "observed_sha256": "2444be0598b32f651281756c4f1d6f6fa3b6e4c1d64fb446c4f4f2cc7bf9f8f5",
+        "lag": 1
       },
       "fastly": {
         "state": "mismatch",
@@ -3725,7 +3810,8 @@
         "recovered": "2026-12-27T20:07:40.174907+00:00",
         "failure_since": "2026-12-28T02:07:34.511093+00:00",
         "http": 200,
-        "observed_sha256": "2444be0598b32f651281756c4f1d6f6fa3b6e4c1d64fb446c4f4f2cc7bf9f8f5"
+        "observed_sha256": "2444be0598b32f651281756c4f1d6f6fa3b6e4c1d64fb446c4f4f2cc7bf9f8f5",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -3778,7 +3864,8 @@
         "recovered": "2026-12-27T05:36:51.007203+00:00",
         "failure_since": "2026-12-28T02:07:34.701990+00:00",
         "http": 200,
-        "observed_sha256": "a6692fa2fc493cfa5bde008f6bb96253055f22d7644f7c958cc753010af69c3a"
+        "observed_sha256": "a6692fa2fc493cfa5bde008f6bb96253055f22d7644f7c958cc753010af69c3a",
+        "lag": 2
       },
       "fastly_sha": {
         "state": "ok",
@@ -3872,7 +3959,8 @@
         "recovered": "2026-12-27T20:38:47.624805+00:00",
         "failure_since": "2026-12-28T02:07:34.637483+00:00",
         "http": 200,
-        "observed_sha256": "6e66aacabf7ea3f6038a0837a70ea3a4827a1d32fb66fc0e59dafa050519bb51"
+        "observed_sha256": "6e66aacabf7ea3f6038a0837a70ea3a4827a1d32fb66fc0e59dafa050519bb51",
+        "lag": 1
       },
       "gcore": {
         "state": "ok",
@@ -3926,7 +4014,8 @@
         "recovered": "2026-12-26T20:07:33.305538+00:00",
         "failure_since": "2026-12-28T02:07:34.531540+00:00",
         "http": 200,
-        "observed_sha256": "638206297cdd9f02e0f6371931e384d10ad7e2b38f19a51ef04eec673310c670"
+        "observed_sha256": "638206297cdd9f02e0f6371931e384d10ad7e2b38f19a51ef04eec673310c670",
+        "lag": 3
       },
       "fastly": {
         "state": "mismatch",
@@ -3937,7 +4026,8 @@
         "recovered": "2026-12-27T20:38:47.587840+00:00",
         "failure_since": "2026-12-28T02:07:34.622129+00:00",
         "http": 200,
-        "observed_sha256": "aa3968221b04ff4f5310da5e2d647437b9b1f8672c093096f3edca1276150e21"
+        "observed_sha256": "aa3968221b04ff4f5310da5e2d647437b9b1f8672c093096f3edca1276150e21",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -3991,7 +4081,8 @@
         "recovered": "2026-12-27T20:38:47.807252+00:00",
         "failure_since": "2026-12-28T02:07:34.682235+00:00",
         "http": 200,
-        "observed_sha256": "6fcf121cd2d9b7e24e62139c2d93f320a513f9a7972d71d3bfb7052513555df2"
+        "observed_sha256": "6fcf121cd2d9b7e24e62139c2d93f320a513f9a7972d71d3bfb7052513555df2",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -4035,7 +4126,8 @@
         "recovered": "2026-12-27T19:42:34.453724+00:00",
         "failure_since": "2026-12-28T02:07:34.827979+00:00",
         "http": 200,
-        "observed_sha256": "ec858f24616fbf3cca0e6cf83c8b7353fbd306a3024149bb288f28f3d0ff1214"
+        "observed_sha256": "ec858f24616fbf3cca0e6cf83c8b7353fbd306a3024149bb288f28f3d0ff1214",
+        "lag": 1
       },
       "gcore": {
         "state": "mismatch",
@@ -4046,7 +4138,8 @@
         "recovered": "2026-12-27T20:38:47.737464+00:00",
         "failure_since": "2026-12-28T02:07:34.580027+00:00",
         "http": 200,
-        "observed_sha256": "ec858f24616fbf3cca0e6cf83c8b7353fbd306a3024149bb288f28f3d0ff1214"
+        "observed_sha256": "ec858f24616fbf3cca0e6cf83c8b7353fbd306a3024149bb288f28f3d0ff1214",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -4097,7 +4190,8 @@
         "recovered": "2026-12-27T22:10:37.825382+00:00",
         "failure_since": "2026-12-28T02:07:34.624156+00:00",
         "http": 200,
-        "observed_sha256": "b9200b08411a248ee1472c8ee2b93c072b5d39c94c19d7a41d67cf8b81c423db"
+        "observed_sha256": "b9200b08411a248ee1472c8ee2b93c072b5d39c94c19d7a41d67cf8b81c423db",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -4140,7 +4234,8 @@
         "recovered": "2026-12-26T08:38:01.670621+00:00",
         "failure_since": "2026-12-28T02:07:34.971307+00:00",
         "http": 200,
-        "observed_sha256": "bcaec4146326f5a039c1da5519d7601c6ed57b94e7d6c155427005a2c77f39cc"
+        "observed_sha256": "bcaec4146326f5a039c1da5519d7601c6ed57b94e7d6c155427005a2c77f39cc",
+        "lag": 2
       },
       "fastly": {
         "state": "mismatch",
@@ -4151,7 +4246,8 @@
         "recovered": "2026-12-27T20:38:47.890570+00:00",
         "failure_since": "2026-12-28T02:07:34.820678+00:00",
         "http": 200,
-        "observed_sha256": "ac69ed18292cab54ed4e6ff0eaea057a12ea5ddccbde6e4540d6d5e48b05dae9"
+        "observed_sha256": "ac69ed18292cab54ed4e6ff0eaea057a12ea5ddccbde6e4540d6d5e48b05dae9",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -4193,7 +4289,8 @@
         "recovered": "2026-12-26T20:07:33.355479+00:00",
         "failure_since": "2026-12-28T02:07:34.695037+00:00",
         "http": 200,
-        "observed_sha256": "b5684c1a388d2697d5d3034b998705742b51f40b8fd1929215943a93a574ed16"
+        "observed_sha256": "b5684c1a388d2697d5d3034b998705742b51f40b8fd1929215943a93a574ed16",
+        "lag": 3
       },
       "fastly": {
         "state": "mismatch",
@@ -4204,7 +4301,8 @@
         "recovered": "2026-12-27T20:38:47.921766+00:00",
         "failure_since": "2026-12-28T02:07:34.781228+00:00",
         "http": 200,
-        "observed_sha256": "ef509e744d67c9a64d55ca53dd36ef359b5a0c05862ebfa2dadc041963212951"
+        "observed_sha256": "ef509e744d67c9a64d55ca53dd36ef359b5a0c05862ebfa2dadc041963212951",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -4246,7 +4344,8 @@
         "recovered": "2026-12-27T20:38:47.900395+00:00",
         "failure_since": "2026-12-28T02:07:34.721798+00:00",
         "http": 200,
-        "observed_sha256": "69eaaa4e8db64efff05082c9af560fa303c47e843bd6a508feb5122c01b035cc"
+        "observed_sha256": "69eaaa4e8db64efff05082c9af560fa303c47e843bd6a508feb5122c01b035cc",
+        "lag": 1
       },
       "fastly": {
         "state": "mismatch",
@@ -4257,7 +4356,8 @@
         "recovered": "2026-12-27T20:38:48.062491+00:00",
         "failure_since": "2026-12-28T02:07:34.866585+00:00",
         "http": 200,
-        "observed_sha256": "69eaaa4e8db64efff05082c9af560fa303c47e843bd6a508feb5122c01b035cc"
+        "observed_sha256": "69eaaa4e8db64efff05082c9af560fa303c47e843bd6a508feb5122c01b035cc",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -4299,7 +4399,8 @@
         "recovered": "2026-12-27T20:38:47.967454+00:00",
         "failure_since": "2026-12-28T02:07:34.722168+00:00",
         "http": 200,
-        "observed_sha256": "4d6d63487860e7b53211edd4daddfc03f746cb2f9c83b1fd82ba3df49cc5534d"
+        "observed_sha256": "4d6d63487860e7b53211edd4daddfc03f746cb2f9c83b1fd82ba3df49cc5534d",
+        "lag": 1
       },
       "fastly": {
         "state": "mismatch",
@@ -4310,7 +4411,8 @@
         "recovered": "2026-12-27T19:42:34.573720+00:00",
         "failure_since": "2026-12-28T02:07:34.837020+00:00",
         "http": 200,
-        "observed_sha256": "4d6d63487860e7b53211edd4daddfc03f746cb2f9c83b1fd82ba3df49cc5534d"
+        "observed_sha256": "4d6d63487860e7b53211edd4daddfc03f746cb2f9c83b1fd82ba3df49cc5534d",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -4362,7 +4464,8 @@
         "recovered": "2026-12-26T20:07:33.385525+00:00",
         "failure_since": "2026-12-28T02:07:34.757577+00:00",
         "http": 200,
-        "observed_sha256": "c7bf2b2f2a672210739e25e8aa405392667e7437cad56edf6fca183a322286af"
+        "observed_sha256": "c7bf2b2f2a672210739e25e8aa405392667e7437cad56edf6fca183a322286af",
+        "lag": 3
       },
       "fastly_sha": {
         "state": "ok",
@@ -4414,7 +4517,8 @@
         "recovered": "2026-12-26T20:07:33.378943+00:00",
         "failure_since": "2026-12-28T02:07:34.758329+00:00",
         "http": 200,
-        "observed_sha256": "49ef6ad7616963b2e148fcca187baaa8ab782114b9b0a089692b24005b91172a"
+        "observed_sha256": "49ef6ad7616963b2e148fcca187baaa8ab782114b9b0a089692b24005b91172a",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -4465,7 +4569,8 @@
         "recovered": "2026-12-26T20:07:33.388581+00:00",
         "failure_since": "2026-12-28T02:07:34.828748+00:00",
         "http": 200,
-        "observed_sha256": "568447f8d700565e53379e0b4356b73f2f96117bfa998e7f0be9556d20429c03"
+        "observed_sha256": "568447f8d700565e53379e0b4356b73f2f96117bfa998e7f0be9556d20429c03",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -4507,7 +4612,8 @@
         "recovered": "2026-12-27T20:38:48.189618+00:00",
         "failure_since": "2026-12-28T02:07:34.918023+00:00",
         "http": 200,
-        "observed_sha256": "78c9255855e1d38d29f606656aa2f90767950060aa65aa0d14f773b08f733d30"
+        "observed_sha256": "78c9255855e1d38d29f606656aa2f90767950060aa65aa0d14f773b08f733d30",
+        "lag": 1
       },
       "gcore": {
         "state": "ok",
@@ -4573,7 +4679,8 @@
         "recovered": "2026-12-27T05:36:51.468487+00:00",
         "failure_since": "2026-12-28T02:07:34.947951+00:00",
         "http": 200,
-        "observed_sha256": "169e5e39041e9b1ab205a3d659de65dc6304fcb816336251165478eacfd26275"
+        "observed_sha256": "169e5e39041e9b1ab205a3d659de65dc6304fcb816336251165478eacfd26275",
+        "lag": 2
       },
       "fastly_sha": {
         "state": "ok",
@@ -4667,7 +4774,8 @@
         "recovered": "2026-12-26T20:07:33.428396+00:00",
         "failure_since": "2026-12-28T02:07:34.920288+00:00",
         "http": 200,
-        "observed_sha256": "0842f432bcd12bcc367c4ab16870f2a3361aa5769e0fff222bb61f4299c52e28"
+        "observed_sha256": "0842f432bcd12bcc367c4ab16870f2a3361aa5769e0fff222bb61f4299c52e28",
+        "lag": 3
       },
       "fastly_sha": {
         "state": "ok",
@@ -4686,7 +4794,8 @@
         "recovered": "2026-12-27T20:38:48.445889+00:00",
         "failure_since": "2026-12-28T02:07:34.962133+00:00",
         "http": 200,
-        "observed_sha256": "0b7fdd578e9ad54e52a21d9789780625b61a6e36b67c2e6fe252746dc5a20fe6"
+        "observed_sha256": "0b7fdd578e9ad54e52a21d9789780625b61a6e36b67c2e6fe252746dc5a20fe6",
+        "lag": 1
       }
     },
     "playlists/provinces/qinghai.m3u": {
@@ -4730,7 +4839,8 @@
         "recovered": "2026-12-27T20:38:48.418155+00:00",
         "failure_since": "2026-12-28T02:07:34.932858+00:00",
         "http": 200,
-        "observed_sha256": "ad07fc8c850447494d86dfd7da0b2fde7200b2a8565cb43f58fd8d5a3a872801"
+        "observed_sha256": "ad07fc8c850447494d86dfd7da0b2fde7200b2a8565cb43f58fd8d5a3a872801",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -4781,7 +4891,8 @@
         "recovered": "2026-12-26T20:07:33.447501+00:00",
         "failure_since": "2026-12-28T02:07:35.346371+00:00",
         "http": 200,
-        "observed_sha256": "891aa74dffe9de17bdd596aae6f67f508332460209e324d86e057b555d7a9128"
+        "observed_sha256": "891aa74dffe9de17bdd596aae6f67f508332460209e324d86e057b555d7a9128",
+        "lag": 2
       },
       "fastly_sha": {
         "state": "ok",
@@ -4832,7 +4943,8 @@
         "recovered": "2026-12-27T20:38:48.490668+00:00",
         "failure_since": "2026-12-28T02:07:34.945142+00:00",
         "http": 200,
-        "observed_sha256": "33cdff1c3e1ded9bc5087445af4916de2d9539d72574c86785e9917ae54482d4"
+        "observed_sha256": "33cdff1c3e1ded9bc5087445af4916de2d9539d72574c86785e9917ae54482d4",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -4874,7 +4986,8 @@
         "recovered": "2026-12-27T05:36:51.558632+00:00",
         "failure_since": "2026-12-28T02:07:35.107210+00:00",
         "http": 200,
-        "observed_sha256": "bf1875bbcdc0acdc9ddd438139b25fd9b76c7d352b4129f0e9e7c5b838a69161"
+        "observed_sha256": "bf1875bbcdc0acdc9ddd438139b25fd9b76c7d352b4129f0e9e7c5b838a69161",
+        "lag": 2
       },
       "gcore": {
         "state": "ok",
@@ -4938,7 +5051,8 @@
         "recovered": "2026-12-27T19:42:34.994571+00:00",
         "failure_since": "2026-12-28T02:07:35.261958+00:00",
         "http": 200,
-        "observed_sha256": "27cb637038da9938943c0f288a66f2b408ef37a0ef2899718561497ec6e319e5"
+        "observed_sha256": "27cb637038da9938943c0f288a66f2b408ef37a0ef2899718561497ec6e319e5",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -4980,7 +5094,8 @@
         "recovered": "2026-12-27T20:38:48.667413+00:00",
         "failure_since": "2026-12-28T02:07:35.049341+00:00",
         "http": 200,
-        "observed_sha256": "1029f2b1cb4bbfeef5c815c49abf532d9ca0667fb89db0ec34d1501be8228bd1"
+        "observed_sha256": "1029f2b1cb4bbfeef5c815c49abf532d9ca0667fb89db0ec34d1501be8228bd1",
+        "lag": 1
       },
       "fastly": {
         "state": "mismatch",
@@ -4991,7 +5106,8 @@
         "recovered": "2026-12-27T19:42:35.080082+00:00",
         "failure_since": "2026-12-28T02:07:35.114545+00:00",
         "http": 200,
-        "observed_sha256": "1029f2b1cb4bbfeef5c815c49abf532d9ca0667fb89db0ec34d1501be8228bd1"
+        "observed_sha256": "1029f2b1cb4bbfeef5c815c49abf532d9ca0667fb89db0ec34d1501be8228bd1",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -5034,7 +5150,8 @@
         "recovered": "2026-12-27T20:38:48.846608+00:00",
         "failure_since": "2026-12-28T02:07:35.059266+00:00",
         "http": 200,
-        "observed_sha256": "62a3f6f708d6cc3c3447799e815f96e6a85040c78cac116c60a044076eebe2e3"
+        "observed_sha256": "62a3f6f708d6cc3c3447799e815f96e6a85040c78cac116c60a044076eebe2e3",
+        "lag": 1
       },
       "fastly": {
         "state": "mismatch",
@@ -5045,7 +5162,8 @@
         "recovered": "2026-12-27T05:36:51.866824+00:00",
         "failure_since": "2026-12-28T02:07:35.253714+00:00",
         "http": 200,
-        "observed_sha256": "c5c4d11c7b0898eb360ab757327c862ca8f53e74063bdbef6f8ca40660cc2375"
+        "observed_sha256": "c5c4d11c7b0898eb360ab757327c862ca8f53e74063bdbef6f8ca40660cc2375",
+        "lag": 2
       },
       "fastly_sha": {
         "state": "ok",
@@ -5089,7 +5207,8 @@
         "recovered": "2026-12-27T20:38:48.678412+00:00",
         "failure_since": "2026-12-28T02:07:35.216574+00:00",
         "http": 200,
-        "observed_sha256": "3c3486bb5b7504b2ec1c60aede31f25dbe3f005da2914578b9283f00dba2d9d8"
+        "observed_sha256": "3c3486bb5b7504b2ec1c60aede31f25dbe3f005da2914578b9283f00dba2d9d8",
+        "lag": 1
       },
       "gcore": {
         "state": "mismatch",
@@ -5100,7 +5219,8 @@
         "recovered": "2026-12-26T20:07:33.519792+00:00",
         "failure_since": "2026-12-28T02:07:35.067037+00:00",
         "http": 200,
-        "observed_sha256": "3c3486bb5b7504b2ec1c60aede31f25dbe3f005da2914578b9283f00dba2d9d8"
+        "observed_sha256": "3c3486bb5b7504b2ec1c60aede31f25dbe3f005da2914578b9283f00dba2d9d8",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -5142,7 +5262,8 @@
         "recovered": "2026-12-27T05:36:51.905040+00:00",
         "failure_since": "2026-12-28T02:07:35.377303+00:00",
         "http": 200,
-        "observed_sha256": "58665eee0c51a9835d7cf06b9b33e097b3ef5fc0784ff1948b0aa86ac6033743"
+        "observed_sha256": "58665eee0c51a9835d7cf06b9b33e097b3ef5fc0784ff1948b0aa86ac6033743",
+        "lag": 2
       },
       "gcore": {
         "state": "mismatch",
@@ -5153,7 +5274,8 @@
         "recovered": "2026-12-27T20:38:48.861870+00:00",
         "failure_since": "2026-12-28T02:07:35.160503+00:00",
         "http": 200,
-        "observed_sha256": "7dc9752c40ce3c070652bdf0b1380bec883ffd6cc46631a292b0a65f7529890c"
+        "observed_sha256": "7dc9752c40ce3c070652bdf0b1380bec883ffd6cc46631a292b0a65f7529890c",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -5205,7 +5327,8 @@
         "recovered": "2026-12-26T20:07:33.518452+00:00",
         "failure_since": "2026-12-28T02:07:35.578832+00:00",
         "http": 200,
-        "observed_sha256": "af1198c1dbbbd5662660d684d296723ff646ee77f430de5688d1d4e00588d813"
+        "observed_sha256": "af1198c1dbbbd5662660d684d296723ff646ee77f430de5688d1d4e00588d813",
+        "lag": 2
       },
       "fastly_sha": {
         "state": "ok",
@@ -5248,7 +5371,8 @@
         "recovered": "2026-12-27T20:38:48.905125+00:00",
         "failure_since": "2026-12-28T02:07:35.199782+00:00",
         "http": 200,
-        "observed_sha256": "b5618b8d3aba2555a1ec18e1256a08003aa7b8809336d861e474439a1868e4c3"
+        "observed_sha256": "b5618b8d3aba2555a1ec18e1256a08003aa7b8809336d861e474439a1868e4c3",
+        "lag": 1
       },
       "fastly": {
         "state": "mismatch",
@@ -5259,7 +5383,8 @@
         "recovered": "2026-12-27T19:42:35.049552+00:00",
         "failure_since": "2026-12-28T02:07:35.318539+00:00",
         "http": 200,
-        "observed_sha256": "b5618b8d3aba2555a1ec18e1256a08003aa7b8809336d861e474439a1868e4c3"
+        "observed_sha256": "b5618b8d3aba2555a1ec18e1256a08003aa7b8809336d861e474439a1868e4c3",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -5302,7 +5427,8 @@
         "recovered": "2026-12-27T20:38:48.954463+00:00",
         "failure_since": "2026-12-28T02:07:35.250790+00:00",
         "http": 200,
-        "observed_sha256": "c40db842da2ad30c4d00eb41c8cbb9473308103def047020084186631b7b2137"
+        "observed_sha256": "c40db842da2ad30c4d00eb41c8cbb9473308103def047020084186631b7b2137",
+        "lag": 1
       },
       "fastly": {
         "state": "mismatch",
@@ -5313,7 +5439,8 @@
         "recovered": "2026-12-27T20:38:48.947218+00:00",
         "failure_since": "2026-12-28T02:07:35.358516+00:00",
         "http": 200,
-        "observed_sha256": "c40db842da2ad30c4d00eb41c8cbb9473308103def047020084186631b7b2137"
+        "observed_sha256": "c40db842da2ad30c4d00eb41c8cbb9473308103def047020084186631b7b2137",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -5364,7 +5491,8 @@
         "recovered": "2026-12-27T20:38:48.840272+00:00",
         "failure_since": "2026-12-28T02:07:35.295208+00:00",
         "http": 200,
-        "observed_sha256": "467920422594e330aefd0dd1a6c5b3b7713397c7398955f8e12c086c559801f0"
+        "observed_sha256": "467920422594e330aefd0dd1a6c5b3b7713397c7398955f8e12c086c559801f0",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -5407,7 +5535,8 @@
         "recovered": "2026-12-26T20:07:33.571883+00:00",
         "failure_since": "2026-12-28T02:07:35.318368+00:00",
         "http": 200,
-        "observed_sha256": "eb46a04a7ac5e31f08526b621f77e4a604451cd59b4353815d45f91d660bdbb0"
+        "observed_sha256": "eb46a04a7ac5e31f08526b621f77e4a604451cd59b4353815d45f91d660bdbb0",
+        "lag": 3
       },
       "fastly": {
         "state": "mismatch",
@@ -5418,7 +5547,8 @@
         "recovered": "2026-12-27T20:38:49.036400+00:00",
         "failure_since": "2026-12-28T02:07:35.555250+00:00",
         "http": 200,
-        "observed_sha256": "736abf503e99abca181f137441e5c77dc414e178b5c92d8d02d9d323974d348a"
+        "observed_sha256": "736abf503e99abca181f137441e5c77dc414e178b5c92d8d02d9d323974d348a",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -5461,7 +5591,8 @@
         "recovered": "2026-12-27T20:38:49.186964+00:00",
         "failure_since": "2026-12-28T02:07:35.385754+00:00",
         "http": 200,
-        "observed_sha256": "95872cc9c567122a75ab14e2cc801dd79e13ca896ed628fa141e8bda3f8d9ca7"
+        "observed_sha256": "95872cc9c567122a75ab14e2cc801dd79e13ca896ed628fa141e8bda3f8d9ca7",
+        "lag": 1
       },
       "fastly": {
         "state": "mismatch",
@@ -5472,7 +5603,8 @@
         "recovered": "2026-12-27T19:42:35.011851+00:00",
         "failure_since": "2026-12-28T02:07:35.456000+00:00",
         "http": 200,
-        "observed_sha256": "95872cc9c567122a75ab14e2cc801dd79e13ca896ed628fa141e8bda3f8d9ca7"
+        "observed_sha256": "95872cc9c567122a75ab14e2cc801dd79e13ca896ed628fa141e8bda3f8d9ca7",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -5524,7 +5656,8 @@
         "recovered": "2026-12-27T20:38:49.167995+00:00",
         "failure_since": "2026-12-28T02:07:35.409302+00:00",
         "http": 200,
-        "observed_sha256": "104f295488eb8a614b5cfed017140e59cb31902f23752a8ef4fe0057fcf218f4"
+        "observed_sha256": "104f295488eb8a614b5cfed017140e59cb31902f23752a8ef4fe0057fcf218f4",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -5626,7 +5759,8 @@
         "recovered": "2026-12-26T20:07:33.597036+00:00",
         "failure_since": "2026-12-28T02:07:35.411772+00:00",
         "http": 200,
-        "observed_sha256": "674a922f1ffdaacd4b428eb0a7cfc3959fa460575dea5f2c6b9fef2133bb5b1a"
+        "observed_sha256": "674a922f1ffdaacd4b428eb0a7cfc3959fa460575dea5f2c6b9fef2133bb5b1a",
+        "lag": 3
       },
       "fastly_sha": {
         "state": "ok",
@@ -5670,7 +5804,8 @@
         "recovered": "2026-12-27T05:36:52.348850+00:00",
         "failure_since": "2026-12-28T02:07:35.564665+00:00",
         "http": 200,
-        "observed_sha256": "f5c4188d4ae55614b3ddf28aa9e3f2df4f34af81122c4bb2213092cdcdb607b9"
+        "observed_sha256": "f5c4188d4ae55614b3ddf28aa9e3f2df4f34af81122c4bb2213092cdcdb607b9",
+        "lag": 2
       },
       "gcore": {
         "state": "mismatch",
@@ -5681,7 +5816,8 @@
         "recovered": "2026-12-26T20:07:33.609791+00:00",
         "failure_since": "2026-12-28T02:07:35.449275+00:00",
         "http": 200,
-        "observed_sha256": "f1584f9b14d386aebdd63fc6e6a8be30c39d158982b20160440aa6da8aeaf9ba"
+        "observed_sha256": "f1584f9b14d386aebdd63fc6e6a8be30c39d158982b20160440aa6da8aeaf9ba",
+        "lag": 3
       },
       "fastly_sha": {
         "state": "ok",
@@ -5733,7 +5869,8 @@
         "recovered": "2026-12-26T20:07:33.616385+00:00",
         "failure_since": "2026-12-28T02:07:35.501665+00:00",
         "http": 200,
-        "observed_sha256": "ae701f6a6b72f3ef4d53aafc05e23996e92f7dac08007f17e111c9048db84d94"
+        "observed_sha256": "ae701f6a6b72f3ef4d53aafc05e23996e92f7dac08007f17e111c9048db84d94",
+        "lag": 3
       },
       "fastly_sha": {
         "state": "ok",
@@ -5775,7 +5912,8 @@
         "recovered": "2026-12-27T20:38:49.403490+00:00",
         "failure_since": "2026-12-28T02:07:35.538012+00:00",
         "http": 200,
-        "observed_sha256": "98c43278dfa197eb32f48da0dc3d69db4ce6d186089647f6cdaeff6a5c9d6249"
+        "observed_sha256": "98c43278dfa197eb32f48da0dc3d69db4ce6d186089647f6cdaeff6a5c9d6249",
+        "lag": 1
       },
       "fastly": {
         "state": "mismatch",
@@ -5786,7 +5924,8 @@
         "recovered": "2026-12-27T05:36:52.407637+00:00",
         "failure_since": "2026-12-28T02:07:35.862231+00:00",
         "http": 200,
-        "observed_sha256": "e686eb9dd9a5c954b104f1b13a91132d3ff7b57000fba805ecf32ee656e5e6ad"
+        "observed_sha256": "e686eb9dd9a5c954b104f1b13a91132d3ff7b57000fba805ecf32ee656e5e6ad",
+        "lag": 2
       },
       "fastly_sha": {
         "state": "ok",
@@ -5837,7 +5976,8 @@
         "recovered": "2026-12-27T20:38:49.315025+00:00",
         "failure_since": "2026-12-28T02:07:35.555126+00:00",
         "http": 200,
-        "observed_sha256": "f96e7daac91a83ace368b73e76d1f3061d55aa6b348758a0cd5bce36877e1853"
+        "observed_sha256": "f96e7daac91a83ace368b73e76d1f3061d55aa6b348758a0cd5bce36877e1853",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -5888,7 +6028,8 @@
         "recovered": "2026-12-26T20:07:33.690563+00:00",
         "failure_since": "2026-12-28T02:07:35.846339+00:00",
         "http": 200,
-        "observed_sha256": "5e83c13bb3eddc859d5c60ad2acf96c7f53de750751efacd15a1e4d60fa53c7f"
+        "observed_sha256": "5e83c13bb3eddc859d5c60ad2acf96c7f53de750751efacd15a1e4d60fa53c7f",
+        "lag": 3
       },
       "fastly_sha": {
         "state": "ok",
@@ -5932,7 +6073,8 @@
         "recovered": "2026-12-27T05:36:53.266400+00:00",
         "failure_since": "2026-12-28T02:07:36.472273+00:00",
         "http": 200,
-        "observed_sha256": "445037398ad1ca37121b751d61c66e046b5d0397f2060450818044c4cf6c06a4"
+        "observed_sha256": "445037398ad1ca37121b751d61c66e046b5d0397f2060450818044c4cf6c06a4",
+        "lag": 2
       },
       "gcore": {
         "state": "mismatch",
@@ -5943,7 +6085,8 @@
         "recovered": "2026-12-26T20:07:33.685137+00:00",
         "failure_since": "2026-12-28T02:07:35.681922+00:00",
         "http": 200,
-        "observed_sha256": "87cac56b67ed1796c3d30c821e65cdf055de7521c4440348d62c5e7a0abef545"
+        "observed_sha256": "87cac56b67ed1796c3d30c821e65cdf055de7521c4440348d62c5e7a0abef545",
+        "lag": 3
       },
       "fastly_sha": {
         "state": "ok",
@@ -5996,7 +6139,8 @@
         "recovered": "2026-12-27T20:38:49.730602+00:00",
         "failure_since": "2026-12-28T02:07:35.687060+00:00",
         "http": 200,
-        "observed_sha256": "034123c619e5fbfeeac3ab64cfd408a2a05bee95dfd06d0dbada89b486ff8002"
+        "observed_sha256": "034123c619e5fbfeeac3ab64cfd408a2a05bee95dfd06d0dbada89b486ff8002",
+        "lag": 1
       },
       "fastly_sha": {
         "state": "ok",
@@ -6216,7 +6360,698 @@
     "status.json",
     "upstream.txt"
   ],
-  "past_hashes": [],
+  "past_hashes": [
+    {
+      "adult.m3u": "6ea02f5a67c98cfffe6b5318a2a5d4246baf7f5ce401be8251aa5cc50deabe31",
+      "adult.txt": "32b0e4a79143566d3dcc4206156994588b9a2b8b48a516530ed1166e17c34308",
+      "epg.xml.gz": "8d97b0f5c5d96779fc8169c5f001db75c7d7411f776e1d2902106f966acb841b",
+      "epg_upstream.txt": "7f8e0801640d87ccb784e91ca61d7a3c55358f991850681b00c02a068adf9f76",
+      "index_pages.txt": "3e3e35d429fb87ff74bf2b4540dc6c4c9a64031cd8925ae07b11705a2feaba33",
+      "live.m3u": "beea27fec7e65b49101effedb4d4385d3bd830f4442f0d7aa5b6177f5af2b900",
+      "live.txt": "946a3482fac4049dfb04f826a3a19d954e80c69cfa8bccae2585cbb8f17c85c9",
+      "playlists/cn.m3u": "dfb17a17db08add8ff4f459f8cc755539c00f7bb54d8839d27e48a549cbcf32c",
+      "playlists/cn.txt": "7fd29f3cb4cd417c3d9aed64ed15c0691ee34574de8ee06d0b80ad7dadb5136a",
+      "playlists/cn_cctv.m3u": "38535f8a0889e7116e0f6eeeba3aa41c312bc0baa7b7860424e4111e9f272f25",
+      "playlists/cn_cctv.txt": "78c63280a0fea274af1aac4861c517de7c0e6827f05c57a0a8d903b7b98db3be",
+      "playlists/cn_hq.m3u": "fcbdde05efdd36248f4259bfe3d10b9e24c2f7967bb9c54bb3035debe85d6e50",
+      "playlists/cn_hq.txt": "863372d99ec2683f78205f958abeb1daabd149d45c6907acd5319af695ce20b7",
+      "playlists/cn_ipv4.m3u": "990814b2d5cc93deec0b6dbc9d1d4f7fe66c64c5bbcd56ef79533c8ddcd04e52",
+      "playlists/cn_ipv4.txt": "7fd29f3cb4cd417c3d9aed64ed15c0691ee34574de8ee06d0b80ad7dadb5136a",
+      "playlists/cn_ipv6.m3u": "5e53b3ce859a8bc69b76414524f24e402ad5062dc17735e2ad7c7fddf9f8312a",
+      "playlists/cn_ipv6.txt": "9f6a3753c29cf333d112d187626902ab4d4f497688ae18f1fee426b9d7e1142d",
+      "playlists/cn_lite.m3u": "f1ed2f6bf35170ba380923c4d8390f531cd32388b982a5bf16de27c4e60bab09",
+      "playlists/cn_lite.txt": "9fad6caf307fbd6a6e576f5fd7d5f4101b4524c2ee6d81409e5625346e338711",
+      "playlists/cn_local.m3u": "2f8ad06787f1bcc9e8d788de117055e9c23e3553253cfe466854d9e8b62bbb26",
+      "playlists/cn_local.txt": "dd5b9fdf517e38a469806417f5ca1496ff19e5d64359e514202b06907a3a503b",
+      "playlists/cn_third.m3u": "327b0a86253a272bcbe9028cac920c34dcd5017e8b51ad516277d38db53441b0",
+      "playlists/cn_third.txt": "870d45171055b99affa64c4c51750b5d893f127b4c39f67e2f09a8792d19425a",
+      "playlists/domestic.m3u": "e6898314cb92bc711a86ef2fe3791559e50591dff290ad63cf675706a8f2eed8",
+      "playlists/domestic.txt": "f8e16aab9e5d3bb193cdb910f83a252403f7e8607cb6d4dfe3d00634f788ef27",
+      "playlists/domestic_hq.m3u": "12d248bdc47a54ab460c188851122b28f91609a158f54f77fa8dbf957575d56e",
+      "playlists/domestic_hq.txt": "0bb7baa6348fbb077a4443c8e74582fc25aee7899d4cebab5924f2c94351b219",
+      "playlists/domestic_stable.m3u": "310ff1a6e093d796855223a057095142b58c59e02d3a457907be635d491b1c41",
+      "playlists/domestic_stable.txt": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "playlists/en.m3u": "2addbabfead56470feff313d8c10f560a24f01c1a85f4f786511f1a053b84ccd",
+      "playlists/en.txt": "81f6cadae15aa31ca8d12f86a578a04f28d3976b8a7d6f45b5a15b821df62753",
+      "playlists/global.m3u": "00460f5f26e41fa17999c4e090fb8f38e9cd619dea6a446058e7e04696c1ff5b",
+      "playlists/global.txt": "b47e373dfc4c2afe9df1a3ebafc08c10c53a0031a0fc75924679f0e387bc164e",
+      "playlists/global_stable.m3u": "2355c4a0dc4986d88ba0076d8018eb8bb1d826837ec6baf8d22d587ba1b268dd",
+      "playlists/global_stable.txt": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "playlists/ja.m3u": "506a155737c1e1e54ae24b233407c2f7e93ba509bd628d96ee1a2184c36f001b",
+      "playlists/ja.txt": "8b2df8b1907935b3c68a1a1e334254c6e3acd61576742f031190bf3de6df5c11",
+      "playlists/ko.m3u": "80324030f265609bad8ea3c2bb4bb1b1da4ab4afd42b4f4506c1c11088d79739",
+      "playlists/ko.txt": "ca34b46c7740be95fad9d3519e2d60a2a550fb9ce37ee347ad661d2f2b0cbeae",
+      "playlists/multi.m3u": "e5bc9c7be4a21ade35c9ae94717e92babfbf81d22452aeef1ea020db24f8eec2",
+      "playlists/multi.txt": "cdfc9e2a9ac37d525507dc742b2d6d9d6dfc1c45c61ee7d54f38421497873a09",
+      "playlists/overseas.m3u": "95ef069c3127722774a02c8ae0052ed625e6181c6b9deae2ef0696b348fe3a52",
+      "playlists/overseas.txt": "24ca96cd3fee54192390b52c8441c4af9d34d398b1daac019b5316ad41498c51",
+      "playlists/overseas_hq.m3u": "cca4523641f5548e61f9e4b97324e71816a2778f942e3f2add48d733848a68d8",
+      "playlists/overseas_hq.txt": "ce6df4fd19584b36d53c89b46ec3d14275fb565564b886193e84497fc3a5e820",
+      "playlists/overseas_stable.m3u": "82639e046225a8a77d5550a011076a85b38bcffa2fe25288b947674c998001ad",
+      "playlists/overseas_stable.txt": "0759e4b6db9133ade6d0bf873d40cccecb90d7c139e0746ac1bd69b9b3de94aa",
+      "playlists/provinces/anhui.m3u": "3865438c5f99b6c3e4f57ae3eb71a5c7d1d5482b528538c6f9812f23160e34b1",
+      "playlists/provinces/anhui.txt": "d5d51eaf977e2dc92b455b52ad23ae45ffa14480831630ed1360df292e6e5d99",
+      "playlists/provinces/beijing.m3u": "9670079931c21f349697ed5f4a193716734e2a12bca176f5899bc306909ee87f",
+      "playlists/provinces/beijing.txt": "86e9c52d39ea1471ee35774b099e6d15c7333d29d950c3d0193a1a9fd88c1fcf",
+      "playlists/provinces/chongqing.m3u": "e3dc127176b75ae95d40339470fcb7ac49103d4c379cb563ed30071e566d06fc",
+      "playlists/provinces/chongqing.txt": "fbbd10ebd43c6248aac13697262fb6fad75eb6bf3b600eccf1a1238cd7ea7af1",
+      "playlists/provinces/fujian.m3u": "f53a82ed1356e7b579f3fb384153e088c631f2ef736ce80074ff3d5299cdb027",
+      "playlists/provinces/fujian.txt": "8ac25c403f57b1159d8cd7c6a32b9a4ac2d032ecf9785078f2b0790562272dcb",
+      "playlists/provinces/gansu.m3u": "4e6f83e58ef9673df3527e6535e5fe5f6cbdff879ddff18f758a1720c76b613f",
+      "playlists/provinces/gansu.txt": "dc927b2e55b01a7dd9e1840dff7b58d6f0ab60a7638cd1db5856e99e442cd057",
+      "playlists/provinces/guangdong.m3u": "5f881cb5f24c25c530a5ec86eacf94b78e0774c9546dd3a7270682da518b9508",
+      "playlists/provinces/guangdong.txt": "f4029d0ef8a9078e4953d2a32fdefb261db06efe621501b2cbb8706aa7875bac",
+      "playlists/provinces/guangxi.m3u": "da62626d1e7ac9d0879c5c93a0bcdf030fb5b51fca1bb0aa242df2553df54f5d",
+      "playlists/provinces/guangxi.txt": "c18f750f2ffc50b49c73c1e0ea2d77fde3c2f2877d2ebd17112067f9fa4dc2b7",
+      "playlists/provinces/guizhou.m3u": "9e987c27bfcea626af0446c1e4101ec4addb673b0dddab75e6951b5a2f3b55b9",
+      "playlists/provinces/guizhou.txt": "066742c6e616057f8b9554750a7c03cfbfba8473c85fa4020b80efa4696eb8c0",
+      "playlists/provinces/hainan.m3u": "0e5b90cf549f6593fbb067e0d02150608c6bf94e01642d5791246de2d2d1e155",
+      "playlists/provinces/hainan.txt": "cc4d36464549263ca11794ab630afbb5a2f1ef42b1b553553e0cc4c265799e4a",
+      "playlists/provinces/hebei.m3u": "04eb2ccdc7ea36271905bc58ae157ccdd60e51ec6b33cba392285b673111125b",
+      "playlists/provinces/hebei.txt": "5726ac7fc9e81b1e210fae54ec1a332815848cda7667a5a514cead586e6142ef",
+      "playlists/provinces/heilongjiang.m3u": "fe83ad9651f1652241235e7458db948eddbbdce4c321846e935bb397d80ed333",
+      "playlists/provinces/heilongjiang.txt": "2444be0598b32f651281756c4f1d6f6fa3b6e4c1d64fb446c4f4f2cc7bf9f8f5",
+      "playlists/provinces/henan.m3u": "153055ac9048ac9d57fb286772b38c6cd4c5a626d5676b41477d8be6c7c60d19",
+      "playlists/provinces/henan.txt": "d84a29945321212faa19ff15735f65c671397859d87aacb7c82e7223d44a7bc4",
+      "playlists/provinces/hubei.m3u": "6e66aacabf7ea3f6038a0837a70ea3a4827a1d32fb66fc0e59dafa050519bb51",
+      "playlists/provinces/hubei.txt": "aa3968221b04ff4f5310da5e2d647437b9b1f8672c093096f3edca1276150e21",
+      "playlists/provinces/hunan.m3u": "6fcf121cd2d9b7e24e62139c2d93f320a513f9a7972d71d3bfb7052513555df2",
+      "playlists/provinces/hunan.txt": "ec858f24616fbf3cca0e6cf83c8b7353fbd306a3024149bb288f28f3d0ff1214",
+      "playlists/provinces/jiangsu.m3u": "b9200b08411a248ee1472c8ee2b93c072b5d39c94c19d7a41d67cf8b81c423db",
+      "playlists/provinces/jiangsu.txt": "ac69ed18292cab54ed4e6ff0eaea057a12ea5ddccbde6e4540d6d5e48b05dae9",
+      "playlists/provinces/jiangxi.m3u": "ef509e744d67c9a64d55ca53dd36ef359b5a0c05862ebfa2dadc041963212951",
+      "playlists/provinces/jiangxi.txt": "69eaaa4e8db64efff05082c9af560fa303c47e843bd6a508feb5122c01b035cc",
+      "playlists/provinces/jilin.m3u": "4d6d63487860e7b53211edd4daddfc03f746cb2f9c83b1fd82ba3df49cc5534d",
+      "playlists/provinces/jilin.txt": "4471e840e8eeb20e2bc28c3a3305508eef9fd578cdd04fd9028f879655816a16",
+      "playlists/provinces/liaoning.m3u": "49ef6ad7616963b2e148fcca187baaa8ab782114b9b0a089692b24005b91172a",
+      "playlists/provinces/liaoning.txt": "568447f8d700565e53379e0b4356b73f2f96117bfa998e7f0be9556d20429c03",
+      "playlists/provinces/neimenggu.m3u": "78c9255855e1d38d29f606656aa2f90767950060aa65aa0d14f773b08f733d30",
+      "playlists/provinces/neimenggu.txt": "8465bf74d55bb5e1f8cc89b6b1cc5f22d26a25ac1d4a49b8ad50cc0c12386a39",
+      "playlists/provinces/ningxia.m3u": "8e36d33f86e57ef6469917189175319492815a5391e2b93b6969f103cf1cb5bd",
+      "playlists/provinces/ningxia.txt": "0b7fdd578e9ad54e52a21d9789780625b61a6e36b67c2e6fe252746dc5a20fe6",
+      "playlists/provinces/qinghai.m3u": "ad07fc8c850447494d86dfd7da0b2fde7200b2a8565cb43f58fd8d5a3a872801",
+      "playlists/provinces/qinghai.txt": "d3766ee2f91d0fb4fb5c4de307d72323795a6a8c2400252373919620f4e79847",
+      "playlists/provinces/shaanxi.m3u": "33cdff1c3e1ded9bc5087445af4916de2d9539d72574c86785e9917ae54482d4",
+      "playlists/provinces/shaanxi.txt": "df0ab9b13b6a5e217ba37bd28541cd20828ffa452f6ed64b9a085230955a1497",
+      "playlists/provinces/shandong.m3u": "27cb637038da9938943c0f288a66f2b408ef37a0ef2899718561497ec6e319e5",
+      "playlists/provinces/shandong.txt": "1029f2b1cb4bbfeef5c815c49abf532d9ca0667fb89db0ec34d1501be8228bd1",
+      "playlists/provinces/shanghai.m3u": "62a3f6f708d6cc3c3447799e815f96e6a85040c78cac116c60a044076eebe2e3",
+      "playlists/provinces/shanghai.txt": "3c3486bb5b7504b2ec1c60aede31f25dbe3f005da2914578b9283f00dba2d9d8",
+      "playlists/provinces/shanxi.m3u": "7dc9752c40ce3c070652bdf0b1380bec883ffd6cc46631a292b0a65f7529890c",
+      "playlists/provinces/shanxi.txt": "433f2148d4d4cd8d7f8862f15806a3775ad01cb38ba39abc3d7ee43b7c1fd569",
+      "playlists/provinces/sichuan.m3u": "b5618b8d3aba2555a1ec18e1256a08003aa7b8809336d861e474439a1868e4c3",
+      "playlists/provinces/sichuan.txt": "c40db842da2ad30c4d00eb41c8cbb9473308103def047020084186631b7b2137",
+      "playlists/provinces/tianjin.m3u": "467920422594e330aefd0dd1a6c5b3b7713397c7398955f8e12c086c559801f0",
+      "playlists/provinces/tianjin.txt": "736abf503e99abca181f137441e5c77dc414e178b5c92d8d02d9d323974d348a",
+      "playlists/provinces/xinjiang.m3u": "95872cc9c567122a75ab14e2cc801dd79e13ca896ed628fa141e8bda3f8d9ca7",
+      "playlists/provinces/xinjiang.txt": "104f295488eb8a614b5cfed017140e59cb31902f23752a8ef4fe0057fcf218f4",
+      "playlists/provinces/xizang.m3u": "2aa3b0e5d368c848204c8cf2e752c36d741a82971517a8c20e70f2c45f868832",
+      "playlists/provinces/xizang.txt": "e63cacfef987b373dea4eec9f6a5bcb106107c5652d99afe8490f73366fc91d0",
+      "playlists/provinces/yunnan.m3u": "9c1985978f584e05400116a43e39f292bb781a3e71340022e3c5075560acfaab",
+      "playlists/provinces/yunnan.txt": "fe1f5dac9df58c7f674211111615a420c0a9a916afb12f4c4469e907e2f27085",
+      "playlists/provinces/zhejiang.m3u": "98c43278dfa197eb32f48da0dc3d69db4ce6d186089647f6cdaeff6a5c9d6249",
+      "playlists/provinces/zhejiang.txt": "f96e7daac91a83ace368b73e76d1f3061d55aa6b348758a0cd5bce36877e1853",
+      "playlists/zh.m3u": "6b3fceb27121e4cd22f8e712a906b7de0789bb2ce6db0c9f5c961d42e3cbf68a",
+      "playlists/zh.txt": "202efa14fea6cd83874936722017f1374dd0acee857c8592c6599eeebcf51d0b",
+      "status.json": "6d352509bdbbf475a10f8f8b10beb7604b1b2062c83248259515d3617b5ca2ed",
+      "upstream.txt": "034123c619e5fbfeeac3ab64cfd408a2a05bee95dfd06d0dbada89b486ff8002"
+    },
+    {
+      "adult.m3u": "6ab5522e85b60f36a31a4c1b2407fcacf710898978540540f93f80b4d8e01f31",
+      "adult.txt": "95e3f7caee8d610f220bc5ecdb03582701bd6b74595d111568eeb61a03ea91f7",
+      "epg.xml.gz": "2412c32ebb9e3048a50ac2e49d395da504e95c5dfe1b8db061405cc9fdf52ec6",
+      "epg_upstream.txt": "77b46c052256dbf77e565bf549632efc0f097159696bca582fe5773c557f768a",
+      "index_pages.txt": "3e3e35d429fb87ff74bf2b4540dc6c4c9a64031cd8925ae07b11705a2feaba33",
+      "live.m3u": "3519b14f539c9cd9cdbc51e291c050da5944613900bbe8900d73c781d8f5e1d7",
+      "live.txt": "5621fcac58b42b465955c4887fa57dbd51e91aa28a974db0ffadb1cb01f4805f",
+      "playlists/cn.m3u": "a3766052abb1a8a0de353d28f09a929cd3d4710f534f92984feca48d362c3343",
+      "playlists/cn.txt": "db89bfb69654042f11a02fd02328fd9a7c83cb05c92febfa2c580fa511eb3ba3",
+      "playlists/cn_cctv.m3u": "4a4f41975772844b06a814a8e6a60eb62ab5fe6c97280016f3c55fef62eb8832",
+      "playlists/cn_cctv.txt": "9e0cd9f1a93a8f3e308281496dc2a131ca812161d974bd16c4b0948ad18675cf",
+      "playlists/cn_hq.m3u": "34da0637f3cb69b4213953fdf23d4a0f9c52c95c39dbde879200ad119b1e6ec8",
+      "playlists/cn_hq.txt": "ff1e4ea3d7d8a21efdb8a4c971c9cad2f111e090ee59443d21e65a3ac69d7b31",
+      "playlists/cn_ipv4.m3u": "c0cf2b866d981297f16c102796bf20e353b55f1ba4af2d27f804892cc1ac29cc",
+      "playlists/cn_ipv4.txt": "db89bfb69654042f11a02fd02328fd9a7c83cb05c92febfa2c580fa511eb3ba3",
+      "playlists/cn_ipv6.m3u": "d1d7f47e9b659d4700db43420ae9578c388201efbfc90ea257d3341c140c1354",
+      "playlists/cn_ipv6.txt": "74800f3513e741eb326ff78c2ac9a748568ad59edbf45d93e6568d1e8e45bb99",
+      "playlists/cn_lite.m3u": "61f1c139bf4da2f65d92e61e38a37be773dd080f4af16556f95a1aca8482fa0f",
+      "playlists/cn_lite.txt": "169adc53ddc8d122cca79ba08b1b59295ba84b737a887794ff2c08dd65724581",
+      "playlists/cn_local.m3u": "ff5811c7e3a00673cf46fa3cade1c6d455d04e1bba0b90180b6f488bd9502656",
+      "playlists/cn_local.txt": "cee8faa028ceb57ffaa41921d4960a16dfe6b6fd28f1f463af90ed626d7e511e",
+      "playlists/cn_third.m3u": "177b40ba7740989fe9537bcef8dffada259e496abbc733b3e760dc5cd0d24a02",
+      "playlists/cn_third.txt": "0ef6a02cf2a7f0ad3cdfdbb3cf9336fb39296a5de7ed10a0662e92c0f96c6254",
+      "playlists/domestic.m3u": "e6898314cb92bc711a86ef2fe3791559e50591dff290ad63cf675706a8f2eed8",
+      "playlists/domestic.txt": "f8e16aab9e5d3bb193cdb910f83a252403f7e8607cb6d4dfe3d00634f788ef27",
+      "playlists/domestic_hq.m3u": "12d248bdc47a54ab460c188851122b28f91609a158f54f77fa8dbf957575d56e",
+      "playlists/domestic_hq.txt": "0bb7baa6348fbb077a4443c8e74582fc25aee7899d4cebab5924f2c94351b219",
+      "playlists/domestic_stable.m3u": "310ff1a6e093d796855223a057095142b58c59e02d3a457907be635d491b1c41",
+      "playlists/domestic_stable.txt": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "playlists/en.m3u": "b2a46b6403da1a4102e8bd3cab149787bdefb7ec380dac4d0997be925877181a",
+      "playlists/en.txt": "f25a454855d38560d41445fe92854eebc259928e88b6ec05faf99331ea92b96e",
+      "playlists/global.m3u": "00460f5f26e41fa17999c4e090fb8f38e9cd619dea6a446058e7e04696c1ff5b",
+      "playlists/global.txt": "b47e373dfc4c2afe9df1a3ebafc08c10c53a0031a0fc75924679f0e387bc164e",
+      "playlists/global_stable.m3u": "2355c4a0dc4986d88ba0076d8018eb8bb1d826837ec6baf8d22d587ba1b268dd",
+      "playlists/global_stable.txt": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "playlists/ja.m3u": "c5d8632b107224128e8c73bfad1eb956b4d54b3999ee30d11e60621181ff0b10",
+      "playlists/ja.txt": "0e46e6336c9880ab41602d18bb5b29e49d91dacda6120bd33e967c8dc3a2ffe5",
+      "playlists/ko.m3u": "023b45d85f6ebd36365f6d83dff93c3ce3955381607cebc4b0de771dddb0d5fd",
+      "playlists/ko.txt": "ee01ea08c9d3e366457dfca8f9954724ce31360c58b2cdf7f4313989a1c988fd",
+      "playlists/multi.m3u": "ff7ab2ba5607b0a75fd694b99c62ad2a4957426b6fba942db298a5aaf9e8622a",
+      "playlists/multi.txt": "f321f51b34fc0d9ade54fe0ff2bb4cdf29639b48416fd41d639700ead9a358bf",
+      "playlists/overseas.m3u": "bc46a3f9faefd133a48522749defaf678d56fc00114c8e38163df6bda604f8d3",
+      "playlists/overseas.txt": "f32561d051c1fcf8dd8ec2b532c5e97d21e562d18eb2a35eea63a518b7659db2",
+      "playlists/overseas_hq.m3u": "11b602b399a0f8f621029c46df9a92e964a54977102505d78b608bb07295d42c",
+      "playlists/overseas_hq.txt": "328b6b3aa6d8ff8525586901533eb373e3a1faf09f3cd316f942e343fa397e22",
+      "playlists/overseas_stable.m3u": "f502920837aa7cd8a40d35e42364fae321c20c226f0307bae0e0513caccdde9e",
+      "playlists/overseas_stable.txt": "04af5ddb889b892949afbe3d034a61e4575922a7c132dae1537d9a3d964f3ebc",
+      "playlists/provinces/anhui.m3u": "7d1e933ce708208a64ba684df9d3ba91da9b03770cad638643d7ac5db8af8893",
+      "playlists/provinces/anhui.txt": "8cc6954a1e4d3074b4b255886d33f8c76b3eb151b8af3f216786c90e7c510c2a",
+      "playlists/provinces/beijing.m3u": "196911aa5362a090fef5899274fd9c52366789a39ba0e6cbcd2ba9aeea82707a",
+      "playlists/provinces/beijing.txt": "2ed3c6b93e3f4f1a37d919a21d4d087f573f00e8c5d80e92925cfc8dd72f8c55",
+      "playlists/provinces/chongqing.m3u": "5611451c2fca0da867a0754f8c82ba62ae5682e9fda9b2aa3ac08beaf9b4e659",
+      "playlists/provinces/chongqing.txt": "ac48835eba51c7fe75744a3626dbde7d8be0cfe9fc407ecdef98ab2c89edcb72",
+      "playlists/provinces/fujian.m3u": "0c2d0fc00af01585bceb4435d748d7c543253c4e69285db10cb149f0e0a80b4e",
+      "playlists/provinces/fujian.txt": "7fdad0381985c7794e8e4f55f8ca4b661c0fe71a0c9f807a7a5a8d9ae6da3cae",
+      "playlists/provinces/gansu.m3u": "809731767ffb3214a4bc9c0ea5fb964f9dc15591420a45637ef4a89d583421b7",
+      "playlists/provinces/gansu.txt": "63c1aca5aa2c1918c4b6bbee9d3aa143be26ef87b514293ec9fffec6a2ed9bbe",
+      "playlists/provinces/guangdong.m3u": "85171146376670c69a88d7e3fd5583ec9de12bf92773a9c63a2f3821a62061cc",
+      "playlists/provinces/guangdong.txt": "9a675d7d284e7a1242ffce21afc4227cf1c619e0fd9c536b6acc94730e61321a",
+      "playlists/provinces/guangxi.m3u": "475633d44d19208dd0ac44287fb02cdf6b561868b5a92c322675a64eb15ca8e5",
+      "playlists/provinces/guangxi.txt": "7603082a93d800caf8a2c1d3212ed85075a17e6cacb8859e9a758948ec78a351",
+      "playlists/provinces/guizhou.m3u": "dae6927b7abd45b791338005320e7567a574336c22c5608a91fe1c7fded7ff70",
+      "playlists/provinces/guizhou.txt": "f5937e406003d8e8d9ac045821927f082222768665e8b7ff332163708130f30f",
+      "playlists/provinces/hainan.m3u": "f72a6e090c996786492b80b96c7273e37da9365faa65286b013ffadaadccfa32",
+      "playlists/provinces/hainan.txt": "e32a9372ee816996280c9f637262e248c8070deff95ee0ba1438f707c20f7909",
+      "playlists/provinces/hebei.m3u": "3c90fedb8edeafe9b9aea00f00a85af129decb26ea66db83ba8b24bff803cc0e",
+      "playlists/provinces/hebei.txt": "828b3c0cb2f782482bd4145ac4baa6f9f615f1c6b281011eb1d3380cf22ac9b5",
+      "playlists/provinces/heilongjiang.m3u": "cd40ae294ac31d5e10510a79216c2cba27f299a607486563c7eb865f0f2e338a",
+      "playlists/provinces/heilongjiang.txt": "e3d2755ab7fb65c048141dc7b794f9a07534448fb5e9a36ca38415859d23bddf",
+      "playlists/provinces/henan.m3u": "a6692fa2fc493cfa5bde008f6bb96253055f22d7644f7c958cc753010af69c3a",
+      "playlists/provinces/henan.txt": "8b328ff5d8c45ae189df81e90272154fa6d87ca570caded62fe4910cd69cbc56",
+      "playlists/provinces/hubei.m3u": "6603570a34daaeef3d540ded91e574ddf5be14d9212a05d93fcb80cdc7d6507a",
+      "playlists/provinces/hubei.txt": "21e31490747b423689e33320d7a2c7a4d9280e8bc3abdb9f9af68afc500b4c34",
+      "playlists/provinces/hunan.m3u": "9d6e42b970244021bfa83bc421a6e734d9526a46c8aa439a1f77657c37666125",
+      "playlists/provinces/hunan.txt": "9cb37306da352f5e348b16f28f6fa055c9c36b505ff0c9e00794a2634fa65263",
+      "playlists/provinces/jiangsu.m3u": "f133efde4df822a6ac50b8814b7dc2ab09d7abd6df6d178b850272e7c76c859d",
+      "playlists/provinces/jiangsu.txt": "bcaec4146326f5a039c1da5519d7601c6ed57b94e7d6c155427005a2c77f39cc",
+      "playlists/provinces/jiangxi.m3u": "b67b006ac1073170d29f2a2b124a2f4cab47a4486bd78febdd78df5045fc1a40",
+      "playlists/provinces/jiangxi.txt": "717f363c15658bc4459c92871775823bec3137fcf678213d16e9c57cbd8a8bd9",
+      "playlists/provinces/jilin.m3u": "54efd4ee8448f9d09e8aa8824f9390afa2bbc23d727a252c4a1751ddb7dbde78",
+      "playlists/provinces/jilin.txt": "614b6a69b20eb9db6a79471ac97acd66599d63482dead0f0441444c247dcbadc",
+      "playlists/provinces/liaoning.m3u": "cd82e5e3099e948de259d0c4b79626cf3b1ed9245aa9690fa7982803eb671486",
+      "playlists/provinces/liaoning.txt": "c729c811ed08294b7f9a5a6bf448fea1595fa660035104a962a89417b4f57649",
+      "playlists/provinces/neimenggu.m3u": "6b2c6a89e61e87570af579677fce5a9275706c74ea2035f6f3476802cf7d4582",
+      "playlists/provinces/neimenggu.txt": "169e5e39041e9b1ab205a3d659de65dc6304fcb816336251165478eacfd26275",
+      "playlists/provinces/ningxia.m3u": "75125ca8caa3e33356618fc87fdf69b348411b08ec8a32073515e5ca78d299e8",
+      "playlists/provinces/ningxia.txt": "f21f831126613198c84167e0a28b9857386b4bd09ffad317c9cff8c6870c8fb4",
+      "playlists/provinces/qinghai.m3u": "cef1248fd8f23f98f7114d86aa6fed80775a3f5cae3a71bc9c0d6772b85249a0",
+      "playlists/provinces/qinghai.txt": "891aa74dffe9de17bdd596aae6f67f508332460209e324d86e057b555d7a9128",
+      "playlists/provinces/shaanxi.m3u": "5e2e376afee55ff29420e998a8962ce0677faa6bf23f27da2bdaa863484661b9",
+      "playlists/provinces/shaanxi.txt": "bf1875bbcdc0acdc9ddd438139b25fd9b76c7d352b4129f0e9e7c5b838a69161",
+      "playlists/provinces/shandong.m3u": "8c5e29ba7290a69f0be2001a10f655d7b00e2063c4a2042467e0904aa7182f39",
+      "playlists/provinces/shandong.txt": "e95db99ef905d79c71fe146c28badcf0562bd76b3d762ac37b32a10933b98f47",
+      "playlists/provinces/shanghai.m3u": "c5c4d11c7b0898eb360ab757327c862ca8f53e74063bdbef6f8ca40660cc2375",
+      "playlists/provinces/shanghai.txt": "ef351665bea533d67beac5dee9e60ca94e5bbbbe0cedc6f12fa55b507195184c",
+      "playlists/provinces/shanxi.m3u": "58665eee0c51a9835d7cf06b9b33e097b3ef5fc0784ff1948b0aa86ac6033743",
+      "playlists/provinces/shanxi.txt": "af1198c1dbbbd5662660d684d296723ff646ee77f430de5688d1d4e00588d813",
+      "playlists/provinces/sichuan.m3u": "8054120c45a6b39350b827fbad9112c37ea7b43ee98be8eb4306871d288778bd",
+      "playlists/provinces/sichuan.txt": "1f223cd52417579fb4bbdd6c3a3af189c4f64ef815fe89d8d81607f25d03fa3e",
+      "playlists/provinces/tianjin.m3u": "95c55cb66ec01eed4d4811194f97a1b3fe8f33df93b85a5f1a8b5f2045a941a6",
+      "playlists/provinces/tianjin.txt": "e79f54e39bfc9551f255044ad944819b0b45b78cb043ef6a9f4bb723ef2b93fc",
+      "playlists/provinces/xinjiang.m3u": "9f4a8d0f24b637ec7355dcb6aaae3dc4392c0c42bc7bd44c0089f1bc9c94792e",
+      "playlists/provinces/xinjiang.txt": "08d1fb11403ee60070ca9d2268b0137e6d9ac970ccf1865d96f99802f649d00e",
+      "playlists/provinces/xizang.m3u": "df45e4b3d18f6e1f749af2450f907baf0a983910a9f55608b44891651a33bd2d",
+      "playlists/provinces/xizang.txt": "c26df2858bed583872543500f1a4668c02cea0b4c0d5007e608730a87222f4a8",
+      "playlists/provinces/yunnan.m3u": "f5c4188d4ae55614b3ddf28aa9e3f2df4f34af81122c4bb2213092cdcdb607b9",
+      "playlists/provinces/yunnan.txt": "8b5a0a97c39b5cc16a58109860606d6fc84d0e0c8c5fcb7b49fad209e0894b2f",
+      "playlists/provinces/zhejiang.m3u": "e686eb9dd9a5c954b104f1b13a91132d3ff7b57000fba805ecf32ee656e5e6ad",
+      "playlists/provinces/zhejiang.txt": "7fc1e6737be5f29b611aacd974984098a6d12755ad9d3e0b6c46d5e352941885",
+      "playlists/zh.m3u": "403aac8c0a35565d8073b3c62e90f0fb244c3996ef753925ef3eefb23a046fcc",
+      "playlists/zh.txt": "445037398ad1ca37121b751d61c66e046b5d0397f2060450818044c4cf6c06a4",
+      "status.json": "34f2d52a81141df5d50dd2ab3e6bf12067d94a0edffb5806a846d4da049e824a",
+      "upstream.txt": "a465a40ddca547e7f8890e755312a94f10331ddf8514c169f370b6ca62ec1edb"
+    },
+    {
+      "adult.m3u": "d1b8d1e8990c31e2dcd3cd1b51af65e56b6a5fc818d8fd36057dc099e74fdd58",
+      "adult.txt": "59c3c6f8d5f4b12ab49704c150410307b48b4cbcf945d2f6c85735a71eb5566f",
+      "epg.xml.gz": "e464e6e002cbd272da43296b5658a161faf7e6001a787db361f23bd1cc9491ec",
+      "epg_upstream.txt": "bcfee1fb27ea5ae163c9b5ae8794a8e288b4086b938a135a1f5566493b5da733",
+      "index_pages.txt": "3e3e35d429fb87ff74bf2b4540dc6c4c9a64031cd8925ae07b11705a2feaba33",
+      "live.m3u": "39b4c63a4615ca63bdb132b938934221a82191519eed94b3625522f2c6d41858",
+      "live.txt": "e304358e71db8627985dc50a224d430c25b51e4b047d46d82609ccb7b8411424",
+      "playlists/cn.m3u": "dc67528f134f9fbe552c9911fa61e68a3267515aa4cfb9c11cd0ff0b7e88c497",
+      "playlists/cn.txt": "7abe154160a51dd8fe8e7cb578584c839758622ddb5a2bf8ebf9694698648ca0",
+      "playlists/cn_cctv.m3u": "0656717ea1c19acf73939a19cc947b0b2371567a110249e2101fe29c0e65184d",
+      "playlists/cn_cctv.txt": "72ed5dcc62a04a81365aa1c24e1c1ffcbfbf7e783c7e4ca8fb9f261ce8d4ece6",
+      "playlists/cn_hq.m3u": "c96eb621f2a5fe492360ca4d15d1627485c12cec615b8607cec9515a4ca7afcc",
+      "playlists/cn_hq.txt": "97d119fab7e53ab829457c8ebded34af756c1d8876d6cd2b80453ee1ea9633da",
+      "playlists/cn_ipv4.m3u": "b180c37a8611bb7c508f60033d529c01dff2c0892a0bc21ec8c31964076be6a8",
+      "playlists/cn_ipv4.txt": "7abe154160a51dd8fe8e7cb578584c839758622ddb5a2bf8ebf9694698648ca0",
+      "playlists/cn_ipv6.m3u": "01dcc083d5c90b8ecab261c55f2080f541bccb9a1a1291998ab1e4852b78b2e5",
+      "playlists/cn_ipv6.txt": "48e113246a658eac90a071cdecf9a94945bf98fb95603602198e4e68e4e9fcc6",
+      "playlists/cn_lite.m3u": "9689bdc1c6be61a920086c43d3609b20522ff5aa165f726486373837e938c259",
+      "playlists/cn_lite.txt": "5550777a3f11a5130ddb58fd6c92339d2633a2c40a6e554afece91da20718186",
+      "playlists/cn_local.m3u": "8880fc840085a66e8510b082270aeff8095bc52dff44ba6671bb8259025ad6f6",
+      "playlists/cn_local.txt": "b8296b4feb23d32371507b52eea307feab814fbe1984f83e2f0071215851751a",
+      "playlists/cn_third.m3u": "bbaa74ccd8ded305cd45dffa277fd83887061dbdfae5917cb3e716e5268e726c",
+      "playlists/cn_third.txt": "c72f8220626fb3958a5d20723c6de627544854d1c002435c3597b9e3fa79bf87",
+      "playlists/domestic.m3u": "e6898314cb92bc711a86ef2fe3791559e50591dff290ad63cf675706a8f2eed8",
+      "playlists/domestic.txt": "f8e16aab9e5d3bb193cdb910f83a252403f7e8607cb6d4dfe3d00634f788ef27",
+      "playlists/domestic_hq.m3u": "12d248bdc47a54ab460c188851122b28f91609a158f54f77fa8dbf957575d56e",
+      "playlists/domestic_hq.txt": "0bb7baa6348fbb077a4443c8e74582fc25aee7899d4cebab5924f2c94351b219",
+      "playlists/domestic_stable.m3u": "310ff1a6e093d796855223a057095142b58c59e02d3a457907be635d491b1c41",
+      "playlists/domestic_stable.txt": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "playlists/en.m3u": "c810a88a693352ba69d73e84c99f8ca001b6dfe80589b12a3ada259f146684ba",
+      "playlists/en.txt": "b585a2e4a9e0771f23d7aabbe52c5cfb8faa8dd22a5fe4bb3894e45aa9e056e1",
+      "playlists/global.m3u": "00460f5f26e41fa17999c4e090fb8f38e9cd619dea6a446058e7e04696c1ff5b",
+      "playlists/global.txt": "b47e373dfc4c2afe9df1a3ebafc08c10c53a0031a0fc75924679f0e387bc164e",
+      "playlists/global_stable.m3u": "2355c4a0dc4986d88ba0076d8018eb8bb1d826837ec6baf8d22d587ba1b268dd",
+      "playlists/global_stable.txt": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "playlists/ja.m3u": "f0beb178558aa520e946ee70e3bcf3e5724491095306d76b473348a220d6d409",
+      "playlists/ja.txt": "62958af2750d027db999c7a770898c9d761822dbdccdafb53c37b0d8d7ce05b7",
+      "playlists/ko.m3u": "1815b956a3d22afd75b9b0499d5a28ac353fe449a7596057ec3744aed377218e",
+      "playlists/ko.txt": "e52e7ff8aaf6593e1a7353da6f15b920c911a11c44e7bf26cb50a5e4f6cc20bb",
+      "playlists/multi.m3u": "0320e8139125052785693adbe0793415796bd183fe52152dee9ae1dfc59fbc74",
+      "playlists/multi.txt": "51641c588b39231bf4e3413e2f1a821fe328c952007d972baf43bc17898f58f3",
+      "playlists/overseas.m3u": "a28b903b88a306268874f0665e970d546b307a545cb30962942c00eca9eb7bea",
+      "playlists/overseas.txt": "cda51decec18a1ba26296a7c891114eba5128b5ce5d4084ff78e48cf8f3104f8",
+      "playlists/overseas_hq.m3u": "cf3208bda06e0eb8239ae13b380a3c983486298ed3df69e46f1674a775ce2cbc",
+      "playlists/overseas_hq.txt": "86376c820030e51fc5ee6180887fdef429e995083af8fd7f44d6aedf53ac1bca",
+      "playlists/overseas_stable.m3u": "f51a3274ed79f2f2ad865443ab52c7165963e21220a323d51e1a335843517581",
+      "playlists/overseas_stable.txt": "d5807d9062ea7e54630c71cf33516b3c26b6ce90223e333f94bda690c00b7de6",
+      "playlists/provinces/anhui.m3u": "a986e6e11ee4ceb79c7f9602a8dab472cfac043b3fc5a3b5614f05f442a15601",
+      "playlists/provinces/anhui.txt": "fb30839fb5d04333d4675708693ae50e07320b86ff9aa98df7757bd100056714",
+      "playlists/provinces/beijing.m3u": "a3cbc6f569b9264fc8a1dc3300a72062b3a5f37c95fd55f790259744ee34ab80",
+      "playlists/provinces/beijing.txt": "9c4bfc702579195c392673e3ef7e4fc202b463b02443219104fb8b97661bed11",
+      "playlists/provinces/chongqing.m3u": "b1eb39851c9b8df2abfb388681846ea50d0717b435683d7f9ba8195aac79f36f",
+      "playlists/provinces/chongqing.txt": "97ec0b4b4b19e4de5ace61e0cb2484310e45e496967c949bc313965bcee43060",
+      "playlists/provinces/fujian.m3u": "49094fe8fb10e3d08aa0d063b70d72a71c3a635517bbf9bc5040270fca4e0ed0",
+      "playlists/provinces/fujian.txt": "0fc4bf9447d8b99b010b63bfdab3ed2de2ee6cba59b024a11a5ba9696ea574ee",
+      "playlists/provinces/gansu.m3u": "f916bb16352c6e11be93e4e60f09d404e356ebe8278317f433ab72c79955b65c",
+      "playlists/provinces/gansu.txt": "4b4a72a9183322834b42fe6f5d92f0038d275eb18ed8763e2af438a4c39b8dfa",
+      "playlists/provinces/guangdong.m3u": "3e580e7209286ba80fed7e8c84a4f923ded2695096dc9c832907af957825905a",
+      "playlists/provinces/guangdong.txt": "e23a4055729f35f68b43a1a6d4b30101e85499b3fe2cf798fcef0cbd6a2aed43",
+      "playlists/provinces/guangxi.m3u": "747f6dbc186012769ebb92205313d7db01e4712b6f61e6e341b51f9da5e27cdc",
+      "playlists/provinces/guangxi.txt": "cf0f67c5630ffb8e36e076beea28e2081b52ce5b550df796e5ebb8827313a79f",
+      "playlists/provinces/guizhou.m3u": "335e46cf61c7c7bb573d1f16c1a66213edf6b06acebfa79d33ac1c7d592addf8",
+      "playlists/provinces/guizhou.txt": "87ccf51b32a1b8b26c5c0aba4774129a8c4bda507091c7f4d86ff9958350dadc",
+      "playlists/provinces/hainan.m3u": "5acdbbca8e402e966bba28581947c9e07572b28533f9d88d82261d35a4212283",
+      "playlists/provinces/hainan.txt": "76e0515973ffe1d30e0e603d13911779a849338e34d5aef4d65988e6102acee9",
+      "playlists/provinces/hebei.m3u": "4fae3d7d39c803804300bff167e8664c6a25e11886b9e85ea0b1186290855e4f",
+      "playlists/provinces/hebei.txt": "257acf4f119fb75e57da68939e66bab1a2b5a4af8cfda24db8951d46421b055b",
+      "playlists/provinces/heilongjiang.m3u": "bfa555ea7ef5fed9e46484a29f1fa48f75cdd2ba00d7915ec91aa9eac087897e",
+      "playlists/provinces/heilongjiang.txt": "8acd8fd2a24de00fe8ca1ab04f23b39aaea4c82ee4251ab26f45b6b35ab802a5",
+      "playlists/provinces/henan.m3u": "d303b1f5d349e980c5d1ed45be52e38892d914d76335ba0d72e033591c639ef2",
+      "playlists/provinces/henan.txt": "75849550cb5b621cec3dc2474206870d088e58ab921e9570169256616d21d715",
+      "playlists/provinces/hubei.m3u": "10ec7bfa7bc9b6f8990b5ffb248cfbf408b3d6d3dc7f3b672e4253981d8868c1",
+      "playlists/provinces/hubei.txt": "638206297cdd9f02e0f6371931e384d10ad7e2b38f19a51ef04eec673310c670",
+      "playlists/provinces/hunan.m3u": "a1b6b6b9d1e2759549449ea2bd900021992b3b0740694b7693298645808f307d",
+      "playlists/provinces/hunan.txt": "2c5ac13566f632017b77d9033b0d17525d82cbf04fd7f8762a01aedec9e93d78",
+      "playlists/provinces/jiangsu.m3u": "88e9ff2af28f88fc6e0623d3b26994cd2dd1c86fe34b9d50befaef2f1cc20b9c",
+      "playlists/provinces/jiangsu.txt": "f026f07fecd4ea8dd9acd25fd6bb02da192b4bc64b546a45c2b8507d6ece0de2",
+      "playlists/provinces/jiangxi.m3u": "b5684c1a388d2697d5d3034b998705742b51f40b8fd1929215943a93a574ed16",
+      "playlists/provinces/jiangxi.txt": "3cf6b4be6b4be95d37831990d9177fdf5b9fd8d63e79aebc69c3abc78f89d061",
+      "playlists/provinces/jilin.m3u": "b92a470f2582ac488d165f95491379e93d07eab428e960a4b4b137edf4eeb344",
+      "playlists/provinces/jilin.txt": "c7bf2b2f2a672210739e25e8aa405392667e7437cad56edf6fca183a322286af",
+      "playlists/provinces/liaoning.m3u": "739a129cc0a62ec6d1f4abe4075358e01a9ddc8d28e5ac34ff5b6d4af0764f1f",
+      "playlists/provinces/liaoning.txt": "959cc680833615fd1d7197c33b5bb731dadb2f5fdb7ff1f3a1754f034b93f418",
+      "playlists/provinces/neimenggu.m3u": "598c77e1142b2548364fb14573af6d9fd44050e4c41ede26b4b96aa157931980",
+      "playlists/provinces/neimenggu.txt": "2ab0042898686df59adbc3e2183ba5a78f58209189f5478077a88db4df3f9141",
+      "playlists/provinces/ningxia.m3u": "807968e4bcadf19defb08cda7a7b3ed1c6c910fa0886def44928e67fba43a462",
+      "playlists/provinces/ningxia.txt": "0842f432bcd12bcc367c4ab16870f2a3361aa5769e0fff222bb61f4299c52e28",
+      "playlists/provinces/qinghai.m3u": "cecd14dfb2f87216c52620f506c0c2623365d91abac17c07184a8249dd9f9b03",
+      "playlists/provinces/qinghai.txt": "d901727c828bbcd13f32a7c6e25f7dbae9b1851b2540830354e6cac55a0d0c85",
+      "playlists/provinces/shaanxi.m3u": "70f7fc1d39a74b1ac7767b56fc99469f325ce1bbd4d4c1338a7fb2b076871767",
+      "playlists/provinces/shaanxi.txt": "3c5c86cf8579a00b5bfdb3f22a923370ce5181bdc6991e5a7104df4f21664b48",
+      "playlists/provinces/shandong.m3u": "7cf2feb47cb1af7c2e8e81993296d5851fb90258570b0f351195069bda03a144",
+      "playlists/provinces/shandong.txt": "eb9aab41a6f8ba4b3348f22c2729c72c1a7e6bba0c8a3cd16a1f701640d4951f",
+      "playlists/provinces/shanghai.m3u": "fb97fdaef1d04d02fb17a9b67ddd1ae1f7140ba1900f5df21d23d6980fdc5d3b",
+      "playlists/provinces/shanghai.txt": "f3457828a95e23a48ae8fdd200a0c8d7a92bd552fc09107bb7dbce1008756e81",
+      "playlists/provinces/shanxi.m3u": "3f867ef00a3d8d779c84501f16062911575300d985a660f4b56aeed4bc212a74",
+      "playlists/provinces/shanxi.txt": "665fb96b139b4a8669d1f9118089ac1e3654ebd4bb72e04a731d0d30eb5b1b55",
+      "playlists/provinces/sichuan.m3u": "97fc69b135a08df4f6299db83e044c1288c742e9ef7d6ccf0aacad75b5643ff0",
+      "playlists/provinces/sichuan.txt": "c5d82783e9c0da00cb3df4a1876a205930451e6548fd94457d88f00104daf125",
+      "playlists/provinces/tianjin.m3u": "3b2bf7be0157e5c6d73335efb3e990be18082547fdf38161ac53e8f4fa034bf7",
+      "playlists/provinces/tianjin.txt": "eb46a04a7ac5e31f08526b621f77e4a604451cd59b4353815d45f91d660bdbb0",
+      "playlists/provinces/xinjiang.m3u": "9a3444a685d3501fcba7a2102a2564205c278eb0b6f5c7fb819f78f242197770",
+      "playlists/provinces/xinjiang.txt": "0042d5dd1d038663fbbc795189185dbabaf7846453a2d733a3316019950ea063",
+      "playlists/provinces/xizang.m3u": "afecd7dd70547f31f228a2a97b2dd00c951edbd5a8f405a5a00b4fbc94df78cc",
+      "playlists/provinces/xizang.txt": "674a922f1ffdaacd4b428eb0a7cfc3959fa460575dea5f2c6b9fef2133bb5b1a",
+      "playlists/provinces/yunnan.m3u": "f1584f9b14d386aebdd63fc6e6a8be30c39d158982b20160440aa6da8aeaf9ba",
+      "playlists/provinces/yunnan.txt": "ae701f6a6b72f3ef4d53aafc05e23996e92f7dac08007f17e111c9048db84d94",
+      "playlists/provinces/zhejiang.m3u": "0ae5b973d355c6ed74debe4caf2b9d1f9e48f3b866eb80ccf71fd8667447ede7",
+      "playlists/provinces/zhejiang.txt": "4c98c13ded95b64651d2eb3d6b59f197fbf1468e00be745c8be6682398edea50",
+      "playlists/zh.m3u": "5e83c13bb3eddc859d5c60ad2acf96c7f53de750751efacd15a1e4d60fa53c7f",
+      "playlists/zh.txt": "87cac56b67ed1796c3d30c821e65cdf055de7521c4440348d62c5e7a0abef545",
+      "status.json": "c5c9e07b8bee9d43eb858ae8de52ac08b0c5ddd29e7b93f1b330aa6db3a32ac6",
+      "upstream.txt": "8feec75539513ce005c66375ffc97d662af41222b9b3041f8031df657b3fb98f"
+    },
+    {
+      "adult.m3u": "15ac926af0cc017825b6bd3da36a90141dadb39bbca05d4606cb4997a5a777f9",
+      "adult.txt": "2457329d9067d92241c73e8690478cefc3a11465f0a3917d0d5e0e5d8eb247ab",
+      "epg.xml.gz": "55444678b60be5aacb0257acc6de37bb7857a8bfbadfdf0ccf67beca128a4ccc",
+      "epg_upstream.txt": "21b274f67c1cfef19d2214d779c61a1634896cb0a8d2d488aee1d4b82f702330",
+      "index_pages.txt": "3e3e35d429fb87ff74bf2b4540dc6c4c9a64031cd8925ae07b11705a2feaba33",
+      "live.m3u": "c968dc5cdd1aadab9366ffd06259074f82d800c47f35c6bfa1d3147787f9d07d",
+      "live.txt": "e7f93bf29154e392fdb3a39beaa8c8c204115109479378a7fb2f6261eb7a587b",
+      "playlists/cn.m3u": "89ba3a89be2f469e7eaf4d28e0180f859a806c2f4b58bb7d5dcc0a43878af010",
+      "playlists/cn.txt": "2d68aa8a55be16eb1c80f35f77832dc28e70f8f7c5e077c58403daa45bc54337",
+      "playlists/cn_cctv.m3u": "9dbbc449dae59eeb21949d20b811bd74075bc979b17c7af2e1f5a0fb77f4c6e4",
+      "playlists/cn_cctv.txt": "02b5c8f5d9a32502821f43813486b4592932770eb3007c03a1e782763dfa6ad1",
+      "playlists/cn_hq.m3u": "e581e582b57be3d8e0b999404344fe01d29103358d566547b5097d467fe25583",
+      "playlists/cn_hq.txt": "e6ad087d4a3a47b81b47f84868c6c12288d911810f4270a23b51f69e64c42165",
+      "playlists/cn_ipv4.m3u": "6ca1c35fda84c10723397f064244b74176642b7135d900db59f22b71a75efd73",
+      "playlists/cn_ipv4.txt": "2d68aa8a55be16eb1c80f35f77832dc28e70f8f7c5e077c58403daa45bc54337",
+      "playlists/cn_ipv6.m3u": "e94bdb1835ab9b8bdb30c59461ada86e4ff3fbb47f8bc6c5ad0681f52ff42a9a",
+      "playlists/cn_ipv6.txt": "8f6254c4a35c9ca7a70c4eed48ff6269300ee226513b4aaf1fd6ca8af517da91",
+      "playlists/cn_lite.m3u": "6a377453a6461786260632b6c3a4b45047e3148d4098c8240dd126207c58444b",
+      "playlists/cn_lite.txt": "9232c5507b8ae29c4c7a1e10b6a8c2c56c5d954b5c649c0b9e13d253761b7a88",
+      "playlists/cn_local.m3u": "2ab5e9a273d880e5ffeff9ae9234829b5fecc4d4c3751a367b8cb740facdb5b7",
+      "playlists/cn_local.txt": "a747623ba4f285b44d14e8b6aa9f63b539a536b38fe6a65a38a068d7be7e457e",
+      "playlists/cn_third.m3u": "e4c770b90151bf6b5242769defcb73c2340078a30b37cad21054d1b20146821a",
+      "playlists/cn_third.txt": "6f196b0be1bdc8cd8246657dafd0ffe8a9e7f4d4de8c58011c22508ea3eb247e",
+      "playlists/domestic.m3u": "e6898314cb92bc711a86ef2fe3791559e50591dff290ad63cf675706a8f2eed8",
+      "playlists/domestic.txt": "f8e16aab9e5d3bb193cdb910f83a252403f7e8607cb6d4dfe3d00634f788ef27",
+      "playlists/domestic_hq.m3u": "12d248bdc47a54ab460c188851122b28f91609a158f54f77fa8dbf957575d56e",
+      "playlists/domestic_hq.txt": "0bb7baa6348fbb077a4443c8e74582fc25aee7899d4cebab5924f2c94351b219",
+      "playlists/domestic_stable.m3u": "310ff1a6e093d796855223a057095142b58c59e02d3a457907be635d491b1c41",
+      "playlists/domestic_stable.txt": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "playlists/en.m3u": "f4c4bd9c01b8fc33542f578defc949c284dd78b92448b62e99b9f5c937f7d179",
+      "playlists/en.txt": "f96adee015e6a379eff1f11d8761b40c5ad8bb4466edf9d1d7cff0326c37257c",
+      "playlists/global.m3u": "00460f5f26e41fa17999c4e090fb8f38e9cd619dea6a446058e7e04696c1ff5b",
+      "playlists/global.txt": "b47e373dfc4c2afe9df1a3ebafc08c10c53a0031a0fc75924679f0e387bc164e",
+      "playlists/global_stable.m3u": "2355c4a0dc4986d88ba0076d8018eb8bb1d826837ec6baf8d22d587ba1b268dd",
+      "playlists/global_stable.txt": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "playlists/ja.m3u": "febc5dcfe7cf29681c84a7a57e00668c7ae57e81bd2c21523152227d23eaf2ad",
+      "playlists/ja.txt": "52a0e50ef8d980cff8c74828446e20f16912f6e4208389c3e194129ee7d0625e",
+      "playlists/ko.m3u": "e562a1c6f3ad8398e7eae22df3455bcb1ea5190499841a87f1da2835aba22b5c",
+      "playlists/ko.txt": "af744e8421e7617ed8ceb824a861feb417a040893f4c4fb2158e6e01314be85a",
+      "playlists/multi.m3u": "c0e3f901e1a1c5a7c91b216139a95ae212a3ccb1f60c8b9c574a3d7ab1aa69be",
+      "playlists/multi.txt": "41f84a9624204e92f76852e454f1a1c501d8ab27830936247fdbaf110994518d",
+      "playlists/overseas.m3u": "7601842335da2a43fbeacc3966b65f69afce3c898b0b08ee144e6643a4ddb898",
+      "playlists/overseas.txt": "3b8e87848b00343215ad72e79cd2df2208561fe7e1685620c88937ed35cf66a1",
+      "playlists/overseas_hq.m3u": "888f1d2f893f37b45462a4994485d7844a1185c4bd4888a2a78cfc31c9181b4a",
+      "playlists/overseas_hq.txt": "a69ce9b374bfbe046a605c8f0b53c21accf882b1e986aa694ec290aaaa024892",
+      "playlists/overseas_stable.m3u": "5f1f15944f4085e813ce6a903ca825dd31979e4007ff95ece293e742902c8f9b",
+      "playlists/overseas_stable.txt": "e84c4372bd437a97995c50c4f1d8ac8646fdd5c1a4a5a83313ddf221ac19cd1b",
+      "playlists/provinces/anhui.m3u": "10ed8582bfb873b08f286e007aebb670ee4db4c89dc0d025c92c49bc0c7dcd71",
+      "playlists/provinces/anhui.txt": "99aecb327ec5ca5e59ebd64f9d64215874acc760f41ed166700bae00c235fc72",
+      "playlists/provinces/beijing.m3u": "526717c2e77d76b389966951ac6dbed6fc60dbe5366f4ada42e812685675be2d",
+      "playlists/provinces/beijing.txt": "299fe078923107f7c95a9aca34b10bdb81c9d87ea50883fa327a02cb1f50ada3",
+      "playlists/provinces/chongqing.m3u": "829baba8a586ac17c35c98de057d6c55af24e95e6ddfa038c6f00a2d4c927e6f",
+      "playlists/provinces/chongqing.txt": "76a5de49b692ef357147f4a9d281bf41e8f88bde91cc786ca0ee02a8a23f2157",
+      "playlists/provinces/fujian.m3u": "bcfecd1589a72f9244801226a361573c97a267209befcfa804558b217c5941a6",
+      "playlists/provinces/fujian.txt": "2e75e907c82b89cb42f1aafc551258adab593f8c86da5ef77f445d502243ee73",
+      "playlists/provinces/gansu.m3u": "37b544be196381188947fe3c2ea6bfab10adbb2fabb92f3965fb68e370f96e74",
+      "playlists/provinces/gansu.txt": "f20180d47c4aa2566779e4e0c62e7513c8d3dc91878ff499e4eb05a8de62102f",
+      "playlists/provinces/guangdong.m3u": "af32005fc6c023305049c18f794d33cc42f5c0aa9b147541c766591e0e98984c",
+      "playlists/provinces/guangdong.txt": "f1f8ba3287c27a79d03ef85c09c647f5c9044adbbb1b1934a7b8d851980daa12",
+      "playlists/provinces/guangxi.m3u": "e83c4b306f5c66871207699ae9e78f17ede0f7a5acb8271dbf10129fafdb04c3",
+      "playlists/provinces/guangxi.txt": "1f0c157be0e548639db11f7713a8cb32fc9d7874cf2e8e3182dea3e8fbf15a8c",
+      "playlists/provinces/guizhou.m3u": "800a9eb4d76433c0c548ae16fd43f39ab9ddd37d7f113ad42d9138fb003b6eb2",
+      "playlists/provinces/guizhou.txt": "ebf0d86e775e243bf38d30d35e7ad72534f03293eecaf55d9a20d93af8c83909",
+      "playlists/provinces/hainan.m3u": "8c606b61646e9c17d5fa046054d1450a301eccad9f6b29fad8f92776e5340daa",
+      "playlists/provinces/hainan.txt": "3496ab8dacc39a1973cdc8b885e3173cd6c3aecbfda3b57ee17bfbcaeedb236e",
+      "playlists/provinces/hebei.m3u": "257c20a64bb7ab020a655467d253a1cc51d6835fc12d874d49758aced29aa5d8",
+      "playlists/provinces/hebei.txt": "575da2e47be74e7d89b7a0ef8f1abdfbe05e0b94eb6690fb9412a2d4641cb239",
+      "playlists/provinces/heilongjiang.m3u": "92cbec0235b539bc93f7730b04a9afb08e36de4754fc0b5addfc6d99fff9f856",
+      "playlists/provinces/heilongjiang.txt": "096d30edafc68758e77cfe1e36c3b3e751a0855aa85cb1c1e56501ccb194de3b",
+      "playlists/provinces/henan.m3u": "2175e6d37715a1073ca20fa697b610d906f81d4fb482f77f4b22ec8e54dee18f",
+      "playlists/provinces/henan.txt": "7d509c521a7b146b8bc7c8f637b09e1cee8662e78b4ce552283c9c1686637473",
+      "playlists/provinces/hubei.m3u": "f15b8c96e8e541a3c16108e14de12f1edbc2222ee9c2698f670c01aa8029d106",
+      "playlists/provinces/hubei.txt": "3138c26505c2d6c2c7df853d040818f71de90d66ebede8878c27ae1cf7741612",
+      "playlists/provinces/hunan.m3u": "a8292dde6471ecbf7711e65af15aa5413d6b6d767acc1d5c6f1661507847aab4",
+      "playlists/provinces/hunan.txt": "824964a4bbef610417a604f9fd0637d3dee6b5421e4e8d3ac01f118ba53d41b6",
+      "playlists/provinces/jiangsu.m3u": "8e723c5936530ac4b16ef80e4022223c1a882521bd533ba3854ab92108ed4eb4",
+      "playlists/provinces/jiangsu.txt": "af644112309b19c44f92ada7fc31f7883f4c56ab107d8c693974642ef97e2b74",
+      "playlists/provinces/jiangxi.m3u": "d4f14d307e267e5689e9d8a13966b4088012c2d6d105fb3df344a3bebce001d7",
+      "playlists/provinces/jiangxi.txt": "baceffd4ddf05ee30516406fd8f936a4c8197a3b9f9438a4d52dec7f5d78f7fd",
+      "playlists/provinces/jilin.m3u": "53f922788372b9f9f03313b91530368387d7717b450cee2fa77315ed204428dc",
+      "playlists/provinces/jilin.txt": "553d7578a565c8b5001dff0fb9e595d4bacdbe158ac26ddb8481d7865322826a",
+      "playlists/provinces/liaoning.m3u": "4e3bad9a256ba55e3bf78bcf9a2cb0c897f37e5a852763af3f9e618d67e77029",
+      "playlists/provinces/liaoning.txt": "5d2d6f5da6d735ed3f670b99f271308d0d417aaab93f21a3c9a8862473bbcc67",
+      "playlists/provinces/neimenggu.m3u": "5a97a4eef9da7d863e9a328f4ce8c414cdeba04d8a5ac0389c2bf712734c22de",
+      "playlists/provinces/neimenggu.txt": "61b2c351688d05d35357f2080536fa20bbe561e94c7c400cb6daec0ab11b2673",
+      "playlists/provinces/ningxia.m3u": "37ed29f99962ea7fd07f36aa8e07ad7d2301f955a7e2f5f3445095f70035e92b",
+      "playlists/provinces/ningxia.txt": "1738b13626a8cc5025b2993669e1607dd865e71d58f97d1978b69d10d4b57ce3",
+      "playlists/provinces/qinghai.m3u": "7f1439a33ccdddb943d2463aa8ec8cbdfbe8f232b983a2a5752247b4523c2d37",
+      "playlists/provinces/qinghai.txt": "ba5dcc2bf9c9515b1c98f63c82bd338ae38cf46655c1e58d2c6acaebbd03e49a",
+      "playlists/provinces/shaanxi.m3u": "3b550aa5887b64419816d1e04b2fa0505c251bf75f41e7c900100fc7ed6a883f",
+      "playlists/provinces/shaanxi.txt": "a6ac39ca2873368bfdfb73580c6d3c9d9e579bc95dcbd712ed43327d95a25fab",
+      "playlists/provinces/shandong.m3u": "516f4c24c89e73a5bb3c04a5407df2c9432cf238ef87f2d3ed507f696e89ee7e",
+      "playlists/provinces/shandong.txt": "8f6ed7147724356b38f8dad7426270ce6c965b8f7b03b6890c09e3fba477092a",
+      "playlists/provinces/shanghai.m3u": "ff0d39c0d3971a3ad63b38d70641bf56ae00fc1c911d4663ebfc503bfc830557",
+      "playlists/provinces/shanghai.txt": "61e3f6253d6be552a40a114cb46c3f42bf7d8465d4c077fe0a543959aa00bd41",
+      "playlists/provinces/shanxi.m3u": "1e3b86c170bb55bef4acdd10df153c1db4c967df7b316f2917c3475dfe203e7c",
+      "playlists/provinces/shanxi.txt": "bbadf6cc88d8c75806d5c0e19b02fe7e02851f1256848946eaee5bba38c7d357",
+      "playlists/provinces/sichuan.m3u": "1fe48dc5bb0a4cf295c29d7b8a2441ecfc8a40c4a4ee50d63732316c8a52043c",
+      "playlists/provinces/sichuan.txt": "20ce8389188d3bdd05623275590f878145fa33e9084a5fe0c75f6aaf17dfb084",
+      "playlists/provinces/tianjin.m3u": "501a69b8f345257f0022a88bfa42ced972998e84d6b8f7d7d42d281b415e48e8",
+      "playlists/provinces/tianjin.txt": "24bf5f5ddad26705e2afa5ae1475303704f392ff9e3bff29faf75ed76fbc58fd",
+      "playlists/provinces/xinjiang.m3u": "f6707f1d7c50e3e853fb4f7101521ab510b200e6e718e16c1d2c3be607c79ac6",
+      "playlists/provinces/xinjiang.txt": "8435dd16c299400078ef8b4768b18951bbe3db943eba8dca9fc8e791a71e1ed2",
+      "playlists/provinces/xizang.m3u": "30c028ece8eedb5961ab53228f6b2776c49a6f9e1cb0a9f66ddf5e0d0ebca3db",
+      "playlists/provinces/xizang.txt": "a7ce47feb7e7ba6482ad53f7ceb202ef0d6b4826a255c8f60ccae1d432ec768a",
+      "playlists/provinces/yunnan.m3u": "d6cd52b720f0fa2cfe3c217cf95be8ab6bef06d2446f93ea9be345985470b637",
+      "playlists/provinces/yunnan.txt": "336efbab804051f3b1481693f605c38756c71a79d4820c078c1db82084dfbb98",
+      "playlists/provinces/zhejiang.m3u": "f47896e4c18d3ef5e4a696897af59916390beb727fcb02a922d474b2225e673f",
+      "playlists/provinces/zhejiang.txt": "a2364d9739db08541045d0be0012c826acae1cddcf4df8cd4064a2ab99cfe522",
+      "playlists/zh.m3u": "efdba7ed1748cd63fcd93d3371bdaf02bdb483ba8c6ee955afe106aa40d1a2a3",
+      "playlists/zh.txt": "21d9586c2b5b3ec50e4853eb077b3872f73654b144fad1821a0a38119571f26b",
+      "status.json": "a6d6fda0139befb15502ec92338561cba12792ee4ed9af85de3cb47416415441",
+      "upstream.txt": "60a536929087eaea0f96b333e0733b9986b27092883342884d1d3284a5d7c92d"
+    },
+    {
+      "adult.m3u": "0006fc86ec9f6c16b6c79a0562facdd67e9d80c8b6464e7b5185452d970af3f1",
+      "adult.txt": "635ebabd08ee70eb6bfa62b7f2831e29dc12e5b167bcf8879bead4d289abaf5c",
+      "epg.xml.gz": "da2973ac258eb00b853796a980a9ba004b790be76d5d4e2b574741f1be03061d",
+      "epg_upstream.txt": "41865dd0b926b38ff43322fbcf591887601cb9bb00f1857c9683fa944b4a17b3",
+      "index_pages.txt": "3e3e35d429fb87ff74bf2b4540dc6c4c9a64031cd8925ae07b11705a2feaba33",
+      "live.m3u": "54c2d7cd6299b850d70f1bc13efc4d79c713752e21351c4fae2ff6c01fd93a8f",
+      "live.txt": "dbeb847487ef4f931e1e13f22f4a240ae86b800a4b264dc3d3bc9a53b7b145ea",
+      "playlists/cn.m3u": "0ba9ed43df7f33acc5e527ec98a8e8ff242396a4dc3a8361de6c732b3b99b0ce",
+      "playlists/cn.txt": "b6c50a3e7ac889238b2857119eb32e82213438cb27a9fff12d02a7931ab9cf82",
+      "playlists/cn_cctv.m3u": "10ee17f954715bed18ded06819ccc253d5c9755b3f303fa6203b97afb20ea7a7",
+      "playlists/cn_cctv.txt": "98292ecc3f30c12018916e6dcc37a7475583cba9bb36f8828cad315069928950",
+      "playlists/cn_hq.m3u": "de9f79e5ddd71043f7a3b3cde0515b55848829fa97196111ce0d0cca9e7c2d8d",
+      "playlists/cn_hq.txt": "ebbefc9e167444d43d4babcd0979b6608d00f1e9b84b3dffa59e1081b504e2f7",
+      "playlists/cn_ipv4.m3u": "e7dde1cfba3083904a0ec5d09884086a7742bd519e164017b02c0cfe271dad90",
+      "playlists/cn_ipv4.txt": "b6c50a3e7ac889238b2857119eb32e82213438cb27a9fff12d02a7931ab9cf82",
+      "playlists/cn_ipv6.m3u": "34c596f26bc420d29b32ddfc257e3c7c34387a3a571549c37436e21c2e362f4a",
+      "playlists/cn_ipv6.txt": "02f1f588eeedb48eeae6cebaf66a110f6e95d7575e7e492e49f4fe809b9c8015",
+      "playlists/cn_lite.m3u": "b34ef3256644f4f8bc42463f5d3a52f9a14ebed0d598a8c94895cbeee00398ed",
+      "playlists/cn_lite.txt": "aeedc2dbd83ac744364c9b9dca37b59c00b4de6405ef614c68bea3ea155a6342",
+      "playlists/cn_local.m3u": "939ed7665c667109b2ed7c43ac301c839f8161a7f6bd20ada53436a8e0ebed70",
+      "playlists/cn_local.txt": "0f2d1928f77f050e011aa986f2cd7649e449e365754ee50799e8b1e77cf893c9",
+      "playlists/cn_third.m3u": "fca147ad3feee4e2206586d58276ed1df28bf37a858e8f3cc79984e1a272ee0e",
+      "playlists/cn_third.txt": "113525c1ef9b06e384e49ca6249f2d6b0b7175c58adb951913fe8f9f7325f814",
+      "playlists/domestic.m3u": "e6898314cb92bc711a86ef2fe3791559e50591dff290ad63cf675706a8f2eed8",
+      "playlists/domestic.txt": "f8e16aab9e5d3bb193cdb910f83a252403f7e8607cb6d4dfe3d00634f788ef27",
+      "playlists/domestic_hq.m3u": "12d248bdc47a54ab460c188851122b28f91609a158f54f77fa8dbf957575d56e",
+      "playlists/domestic_hq.txt": "0bb7baa6348fbb077a4443c8e74582fc25aee7899d4cebab5924f2c94351b219",
+      "playlists/domestic_stable.m3u": "310ff1a6e093d796855223a057095142b58c59e02d3a457907be635d491b1c41",
+      "playlists/domestic_stable.txt": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "playlists/en.m3u": "f4a86116d84f4ad354a31d85b7311d97243b10c78fc3d379f72fcb09466ca19c",
+      "playlists/en.txt": "3e73c9821ff110b7366b02e09d58526582e8a2d890e6a7d8fbc1f415211f2d4c",
+      "playlists/global.m3u": "00460f5f26e41fa17999c4e090fb8f38e9cd619dea6a446058e7e04696c1ff5b",
+      "playlists/global.txt": "b47e373dfc4c2afe9df1a3ebafc08c10c53a0031a0fc75924679f0e387bc164e",
+      "playlists/global_stable.m3u": "2355c4a0dc4986d88ba0076d8018eb8bb1d826837ec6baf8d22d587ba1b268dd",
+      "playlists/global_stable.txt": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "playlists/ja.m3u": "4bf2e9500d592bb9f8763d342c69c04a19a366e84045abd3051b91b342e03d5b",
+      "playlists/ja.txt": "920df4f396d3ac80f4a3de524777f0918a17183d9538001a08beb69718a3e069",
+      "playlists/ko.m3u": "a14325f4d7af158e13d9e6f394fc898008e9ad6838ab65c8ed57a722cdbc5ac1",
+      "playlists/ko.txt": "c4cc82cb495e202a81e21df23acb2874c5a59e1c4f0d2c6957076ebb01fed50b",
+      "playlists/multi.m3u": "6cc3033237f511929a2a356148358f952aa1ab5d6f6403b4c42ff6a9d73ad0d0",
+      "playlists/multi.txt": "860f16cc940b4df967713be2886acc18459bf9e98b3970d529f206a46e3fe8fa",
+      "playlists/overseas.m3u": "c3c406320613b27a0712c6b6811de4059cfe4d3390b1845ee2ec409147551092",
+      "playlists/overseas.txt": "43f317e22b1609a2c99e3eace72319c7cc8af21aec4789ac5a872e90f3e7fe90",
+      "playlists/overseas_hq.m3u": "9a709507bdce428ff75970fc75469d493e78c6272eb50e1eeba5678f7f3f5219",
+      "playlists/overseas_hq.txt": "4369bb2df4055e948b8a29c0a67918653117ab0b66df60d7b53f74b01afd0f5e",
+      "playlists/overseas_stable.m3u": "8c6dff02d84dbcc542de7e123709443e6180bdb2dbd8431b0d739d2cd66a32c3",
+      "playlists/overseas_stable.txt": "ba2cbe6718c001541b3e675d6f07c20e2120db1106922789277f7dbec2c9a89b",
+      "playlists/provinces/anhui.m3u": "860e6457030484bcaa812139dda71bce9d1c9f4f7de2d8005daf794c1999958a",
+      "playlists/provinces/anhui.txt": "9c5be32f48a2a14e69e5db57d3caabfc750b6f3a5ad8a024d7c673e54eb5a3a9",
+      "playlists/provinces/beijing.m3u": "217dba863a68d194a0fc2127bef41e5d12cbcbd12e233eff80a8679393a28fdd",
+      "playlists/provinces/beijing.txt": "f3cbd23750a5aa413abb6d0efd654a5d17e4237033d28c0e0e282924bf7ea3e5",
+      "playlists/provinces/chongqing.m3u": "c11e5ab72523967ba315277493878e11cb1cdacc9f74cd1bf06cb735c136dc40",
+      "playlists/provinces/chongqing.txt": "a59a9339d5da9bf4cf28821e255c41014e36fa5128ce59aec968384092d81d27",
+      "playlists/provinces/fujian.m3u": "18816f4d9bcf12b77e7d03eb748cc7a5fd6e75bb331879da4a4d3997ea35108f",
+      "playlists/provinces/fujian.txt": "540e2d72c1ae5bd6bf5aa9e473c784d1df39bb984f047f688864d36d482957fa",
+      "playlists/provinces/gansu.m3u": "0994947fc7ab7f17a58d3c3cb80a64f3d1d8f43c392da5942061c4fb96b7c931",
+      "playlists/provinces/gansu.txt": "6ab5136bfb68ebe5dac35c24d8fc33530a850a2d74b4e10ce804d3eabb73fabe",
+      "playlists/provinces/guangdong.m3u": "9c8b767dde3af353fe44f1b135259ef32f5d1d28f5a10e3fb603b5880e102a48",
+      "playlists/provinces/guangdong.txt": "62a3831bbd4366858761e51560fc30fea68e9dc50180cc4fc820cec78d13d2ac",
+      "playlists/provinces/guangxi.m3u": "589aa5addb994814708a3bfeaaa914278461642e6a31105ee4775317f479c636",
+      "playlists/provinces/guangxi.txt": "e2123c78edb67ddb117329e61853dc2c88ebb6c9f0ccdb06c009fbc35b53ad1a",
+      "playlists/provinces/guizhou.m3u": "4ca046662a97c805553af3f2abceb80e97a02b9ca2d5d9cf2506f3b6d3bbd639",
+      "playlists/provinces/guizhou.txt": "98dd0d8e972e418711df069bc875ac2a3cb3d57ca7513293ecee3762fdf92917",
+      "playlists/provinces/hainan.m3u": "c6d8b2d905ac4d9c35177d026636c1079c863282935525a56c48f33b14933dc9",
+      "playlists/provinces/hainan.txt": "00c09cffdffa9dff727ced0837fb559ea84ed660d8e6fa10d92e95dd33bec8a1",
+      "playlists/provinces/hebei.m3u": "41b5a1cc27ad5b1b9c317dcbd6f92a90c10c52dccf010cfbf6977079bd35cb8d",
+      "playlists/provinces/hebei.txt": "611753dc432887fec80b27bb281aae1825fb8421ba8c8999e4677a20dd1d3e7b",
+      "playlists/provinces/heilongjiang.m3u": "b14b72f9ef3fd9d20716b212d6f65eb5c4c149ddbfc7cc7c3b0a9c16a9f29934",
+      "playlists/provinces/heilongjiang.txt": "42db025520de46514d33a7d3df1fbf0a613402b0cbb4f8828b205058a59ebe81",
+      "playlists/provinces/henan.m3u": "116b7d452cc72b677bf7ebddfd834784e28725cb7a5572c58ef85d592eb1d7f0",
+      "playlists/provinces/henan.txt": "4ce2a6baf265eff2f566384a1728379e68b6b0430af3589fd852bc4863e34f58",
+      "playlists/provinces/hubei.m3u": "439b3126a801d149ccfd236e5136f4571141282b9659a929ca0291912ba4d398",
+      "playlists/provinces/hubei.txt": "49bb3c4b6b6fc5816628bfc32f3304271b468211f1cf99f4d84a00f1b250c474",
+      "playlists/provinces/hunan.m3u": "a315dc2c920a6bb30ede0b2e1d036e33be01ed65a1497237f180fd4555d47afb",
+      "playlists/provinces/hunan.txt": "bc64f1366fac8203badfb739a13a392d517c7f9d990f424af5e2173282a0a48d",
+      "playlists/provinces/jiangsu.m3u": "8ff0c332913ef7b01d1704afb859030dd0295308b5c9f99efc97824d82d0cb48",
+      "playlists/provinces/jiangsu.txt": "007a6ca265cfefcec4986a48cd0afbf7b12a86947a27a38aae101cc3b30a3d52",
+      "playlists/provinces/jiangxi.m3u": "e2ecb388945d5c4c1f3791ab28405457993fbeb4954213a536060786053e1cd5",
+      "playlists/provinces/jiangxi.txt": "fb92ae201abbabc4a07d58595a4dc1d387fb9027c27461ff5af97e3394fc5127",
+      "playlists/provinces/jilin.m3u": "a4f68cbaa9916f5ec954da3657deb1700269777974ed28451ba89a1711c0de68",
+      "playlists/provinces/jilin.txt": "044b3a8398d0968ba17b6b3d3dd8480590b51a5399ed99c0f43a45b4cc910eda",
+      "playlists/provinces/liaoning.m3u": "357550117036ba7e666d3a81c65d50e9d71ef7a8ca615c4f79f8955296a87b82",
+      "playlists/provinces/liaoning.txt": "543a1ecbbfb59da5c0cb8132163dc85c27e3742af83ec9efb7986c174bc5e6f5",
+      "playlists/provinces/neimenggu.m3u": "917cdaa946b157e35fb39cc4230b55c10ca744b28b0742994f3dcf58f3d8414b",
+      "playlists/provinces/neimenggu.txt": "dc2ff7f607981cadc321cdb471662c0f754cfc4355575c054f17d4499a36dd62",
+      "playlists/provinces/ningxia.m3u": "f6564d4cc921d9a67d7979b5aec6db84accc3fe97d119ab412599f39b55c7291",
+      "playlists/provinces/ningxia.txt": "341e1a848e66fc7b861b2d3ff93d86d1d3dc20be9c703abcde888346b748fb91",
+      "playlists/provinces/qinghai.m3u": "e50cc744cfd4900c00111f457351b3789257c1589f1b44c26b17e511d0de223a",
+      "playlists/provinces/qinghai.txt": "032a3f88898b939bdf452b0997657ec69fbe4bed7b375f5dc37ad8911777e072",
+      "playlists/provinces/shaanxi.m3u": "0a2bb68ff9293e5cec107ffacc050008a464d0b8aacd17e301b50922484481cc",
+      "playlists/provinces/shaanxi.txt": "13addb3fb1b1508360d08bd6214d61902f70af33231142577c785acae3400048",
+      "playlists/provinces/shandong.m3u": "667bcb7a289c0299af123bf4aa019db84464f6f47357c95cd7cc6148481fa24e",
+      "playlists/provinces/shandong.txt": "70ba1e5a110a85cf8b11941ce805fd24c17f6ce7b29b4d055d73fbb1ce129726",
+      "playlists/provinces/shanghai.m3u": "8e6f9612c46fbe273fc5537a19e5618fe53b5576f4bb8c82d9d4a130b2edf739",
+      "playlists/provinces/shanghai.txt": "7cac0b80633226994368ef77858515602f40de4403879e68bdbcf9ef2d2cf7f4",
+      "playlists/provinces/shanxi.m3u": "33423f39e19c6f3632b239cb9275644b812b0b996997e06b78d3e84c9854c0b6",
+      "playlists/provinces/shanxi.txt": "bb4b7ba411b752586b0e712d23db7dd5f94b23845ee29a85f4db9f1530e530d1",
+      "playlists/provinces/sichuan.m3u": "4eb9a1c0332b8c8e3cfd4587669802bbf2b56c14fceb5d672cd2b35e5c4a6f6a",
+      "playlists/provinces/sichuan.txt": "de417e6412af2aa2d7295c2590e0ae351fd09faddfd21684e8505afc704c8cf4",
+      "playlists/provinces/tianjin.m3u": "4523fd125b237915cf199bd42fec16f8153ce8958e7bd6bc2851f6b3990d24a2",
+      "playlists/provinces/tianjin.txt": "d073178da94c51227cb87ff5a2bbe70238678cbae0f6735749cd8f0e5d1643f3",
+      "playlists/provinces/xinjiang.m3u": "b53ce789b7131807ce0e37ad4823503c3d2f7e3f25e27c4a128371e9e130937d",
+      "playlists/provinces/xinjiang.txt": "b80b78e7390ed48dc05bc76cb02a8dc4bfed2c99affc7dfec6c24db5a78bb0b6",
+      "playlists/provinces/xizang.m3u": "8b8ec9a29eab840ebae5a81bc1754947be046a1743b14fab8fc1c761f57be6b9",
+      "playlists/provinces/xizang.txt": "53b6f8671bd3cf7d7f6b1870927fcd11ec85034ec88786bf12e4bff6dbabfd6c",
+      "playlists/provinces/yunnan.m3u": "f19651c31ce9a1672d60dc42f8dcf2711da2ac818a436af1c14d2aa1b91b7dcb",
+      "playlists/provinces/yunnan.txt": "b4b3aeb18e9a15a730f1a9b4ab9b4f2d807a3c16e8656243fbd903286380332f",
+      "playlists/provinces/zhejiang.m3u": "16016dd79de1a685633559bf9b956661ca4ab71395d03d843385ee0bad013bbe",
+      "playlists/provinces/zhejiang.txt": "6f55d4640415a70e1504f1ed2ee7ef02fab5660a68a4dcd87530e925dd3f530f",
+      "playlists/zh.m3u": "827e5e26cbfe44b08d41b944cf32d8d99ecee5d515f20a07b82964e6b879e8f7",
+      "playlists/zh.txt": "6f070573064c03a28eaeb283d1ffc2c17ae066a506b668bb4c454279e620cb45",
+      "status.json": "7fb3950e9366f4825bf08fd0c1ec578b9409fb06cf5a870bf108dc6e091e3907",
+      "upstream.txt": "9240d6175ca130ecbb96b270506ed8e792ace3ffe3443d204bc59a17c875cd02"
+    },
+    {
+      "adult.m3u": "a2b0d56773ba82247c23e0c65b58116c284cc0e9a50a533fb8f175b933615b4f",
+      "adult.txt": "eb681ecf9f1765b85fb40d59fe614f72e1276deb7fd779dd4f60ec7378b4ab4c",
+      "epg.xml.gz": "1f6c0151bb44e663f07d7a21a751bbfc91e6764d9b776fe0032aa4ce20cba580",
+      "epg_upstream.txt": "22c7e43bcff48d078e37a554d445673ec525e3aefc0d9eb21f0add3b62f7e2c8",
+      "index_pages.txt": "3e3e35d429fb87ff74bf2b4540dc6c4c9a64031cd8925ae07b11705a2feaba33",
+      "live.m3u": "eda059a43dd22df6e68740c4e980309c9910b89060fe86f9dd299a142aef76bd",
+      "live.txt": "4cebcf44f1bac2a2f16f6cd0a7012540e721bedb314205c59341a9b2780be948",
+      "playlists/cn.m3u": "82b1ce9f505cc6b53a969ebbcc9241bc09627b42e6d1b4e65b6575a251f37406",
+      "playlists/cn.txt": "eb9eaff0686964e8db082d7435f7b9098decf40aa0ec3e8eb98aad1f09a76989",
+      "playlists/cn_cctv.m3u": "76a633ef89f9b104953e2a8838d8ad1de6c6d814a56900fc3339ea3b20c25214",
+      "playlists/cn_cctv.txt": "da9a5145db25c178bda4fde880f770cb09d11d66039b5cc9ef879835beb6ca7c",
+      "playlists/cn_hq.m3u": "da50efafc94088c53bb2889197083cca5abffa12302ff96e4f53d9e787a7a45d",
+      "playlists/cn_hq.txt": "18bfcc089fca1be7fcd1bc75134a22e3c9c44c90dcfe2e82881148aa45c0e5bf",
+      "playlists/cn_ipv4.m3u": "a67c352c9a867eab57a5e1666f75bb81ae5f816f186fd495910464d3a1962b8a",
+      "playlists/cn_ipv4.txt": "eb9eaff0686964e8db082d7435f7b9098decf40aa0ec3e8eb98aad1f09a76989",
+      "playlists/cn_ipv6.m3u": "b0ea1450d77211cd78cbfc47d01835ac565bf0ecb7790e632b2f1a5f10d3b1df",
+      "playlists/cn_ipv6.txt": "2ab1536a2a204e5290f14ebfa631b792c29f42987442bebffe6559c2d45a5190",
+      "playlists/cn_lite.m3u": "603b517a045e79cd1068a5ee7fa742aa3cd60059b835632cc666f3785602d93e",
+      "playlists/cn_lite.txt": "36b40593afef033d9f0357517b4318f015de9946f079f92e9e5355b818a66089",
+      "playlists/cn_local.m3u": "4c621b904e08aa819ea22e0b3b51034fc7afa6fd871c85ae175157d9cf9b0963",
+      "playlists/cn_local.txt": "b090800415fb23191e2ffc0f2384f05c1f155663f3a0b27f5d4d506c472ea6f4",
+      "playlists/cn_third.m3u": "2009b76ec8668c04b8e589935fabe20cb911bb7db3e620934fb5358ce4e51c72",
+      "playlists/cn_third.txt": "de372c5a4899bf9202040fe0f081ccca8fa298f2b66629474567982032da95b4",
+      "playlists/domestic.m3u": "e6898314cb92bc711a86ef2fe3791559e50591dff290ad63cf675706a8f2eed8",
+      "playlists/domestic.txt": "f8e16aab9e5d3bb193cdb910f83a252403f7e8607cb6d4dfe3d00634f788ef27",
+      "playlists/domestic_hq.m3u": "12d248bdc47a54ab460c188851122b28f91609a158f54f77fa8dbf957575d56e",
+      "playlists/domestic_hq.txt": "0bb7baa6348fbb077a4443c8e74582fc25aee7899d4cebab5924f2c94351b219",
+      "playlists/domestic_stable.m3u": "310ff1a6e093d796855223a057095142b58c59e02d3a457907be635d491b1c41",
+      "playlists/domestic_stable.txt": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "playlists/en.m3u": "30bc7466e3a9a70dda8a0324b9e9807870c1d7352c38a9e77940b6ee1224908b",
+      "playlists/en.txt": "27185b0ab867565a0a42d392dbf38c70369ceed70e7cf0ff09d9c8b81603200b",
+      "playlists/global.m3u": "00460f5f26e41fa17999c4e090fb8f38e9cd619dea6a446058e7e04696c1ff5b",
+      "playlists/global.txt": "b47e373dfc4c2afe9df1a3ebafc08c10c53a0031a0fc75924679f0e387bc164e",
+      "playlists/global_stable.m3u": "2355c4a0dc4986d88ba0076d8018eb8bb1d826837ec6baf8d22d587ba1b268dd",
+      "playlists/global_stable.txt": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "playlists/ja.m3u": "8a56fe311307b7f75faae3cb04a4a225cea30b73ef53adfa6437aa3f2b719d5a",
+      "playlists/ja.txt": "830e41b65399683826e851b1c1a21f94d3b9f3a376adea60464980fe7a7f67ec",
+      "playlists/ko.m3u": "bc52fa7da0beaac02b97e4c6deeed00e185ac735f21f8cd57563babbed0d518d",
+      "playlists/ko.txt": "49b074d1c2faf04c03c43d6fb47edb30e5f0427725c3fdb0ee4a00a1373690b9",
+      "playlists/multi.m3u": "a604e36515aff5d5cbe67ef41dd182d814591ea068d074b66d8a22eedee68919",
+      "playlists/multi.txt": "34b213cc44fbba101a962db2c3bb3bf9e2105c6a26dc79b1044c7948455a814d",
+      "playlists/overseas.m3u": "cdbf5ac7328c75d279608e7ebf54a285470c91adb8a5767175da6bf390b48f07",
+      "playlists/overseas.txt": "6326d40bcb1df6c9b0008558cfb52b836507f295dbdeb4850f073e5f90648eca",
+      "playlists/overseas_hq.m3u": "b2652fc1e5bfcfb223736fb5dc377d2c4e5b02604a0b9bc81610bb61b08c9c8a",
+      "playlists/overseas_hq.txt": "2e183b36dd26d401b7b2e278d8296b26246c6744c3fdd89554336734d680521c",
+      "playlists/overseas_stable.m3u": "14ba2f2863cbd8d8792a6109db362b2ff2caba884b3361b7bc7fa1b627f89f01",
+      "playlists/overseas_stable.txt": "5a64f4c7bb64371d086f93974d29bbbd077de49d43e45dce5e3f7a51e7816f99",
+      "playlists/provinces/anhui.m3u": "995e2864decb068d0f738b0891b316c6bb01e155b10d2c3ba7c307344fd5988b",
+      "playlists/provinces/anhui.txt": "cc97ec000461276e4b5863bd3e3766ebdc08174dd8de1fe471966e2746cf8220",
+      "playlists/provinces/beijing.m3u": "ab6efcbd20a05d285944b545f6ff6a4f4810ff706fea876abc6a35a4efccbe76",
+      "playlists/provinces/beijing.txt": "921e7207514761b736f1decfe05115f05f8473fcd1741cd8bfbc63c5aeffd5fc",
+      "playlists/provinces/chongqing.m3u": "2a9088682d92d3af55c407ae9ebb9c99ea6435519acc8a22a4f48f7956b2d612",
+      "playlists/provinces/chongqing.txt": "1cfe298d47ccb7bb22156b54b0566295c92d85076451880a5a6837b555b1fec6",
+      "playlists/provinces/fujian.m3u": "51f71acc5924974f787557376c1f222e9bd4b9089aa3ae061f1c52c68b54a9fb",
+      "playlists/provinces/fujian.txt": "391115bf6712efd311a2394e8ae18792d4b1fb28fe230ae9f10e62e423b3ff7b",
+      "playlists/provinces/gansu.m3u": "fa692c497f4e9dc3b5f939d77d43c5cccdc2e4f6252014fca444489ffbac714a",
+      "playlists/provinces/gansu.txt": "fa47845abbe5b9a0496890c9852387c00d7d7174e506234e2e5e96152007cc5e",
+      "playlists/provinces/guangdong.m3u": "290516f3f85329eed3120f3ae8def1ad22f1d8c41b64ecd8918d2179869b9204",
+      "playlists/provinces/guangdong.txt": "525fe4c5f3183d2828f13fd824cb4269145b2259305b5108b0b729f60f0947b5",
+      "playlists/provinces/guangxi.m3u": "cf93e35203da12f2c8f18532674704d51f1a8ccfd56a0e4153fc6c04cab3883b",
+      "playlists/provinces/guangxi.txt": "4c346e2f58c210653e4885fa9707eca373888e80257fd01af04cc4b79999942b",
+      "playlists/provinces/guizhou.m3u": "3da4e60eb86cfafe0a639ffdef7a8668ca8d6c46661b99a54c4850a820bd794c",
+      "playlists/provinces/guizhou.txt": "33fcf076b1797d5132861def52a29ac2ab9c4ebf38e80ceba5907bd912521835",
+      "playlists/provinces/hainan.m3u": "4645862d6236a8a35541b833a182fc2104ba7020d1363e7621f2963dddc04d08",
+      "playlists/provinces/hainan.txt": "8a31a2961ca0f1153f225684e519e8415598f4d0021b09cfc94540e783c7c899",
+      "playlists/provinces/hebei.m3u": "8921e25b9e058a7416cdb21f70565afc377566b6a32d885559b89b598987ae73",
+      "playlists/provinces/hebei.txt": "bd7a0ec5736c27d24033bdb64a848bfbf144b9942b782369bdef32112a6b6c5d",
+      "playlists/provinces/heilongjiang.m3u": "e0d01879ac2f6f432392d46bbe0f4b8bff8c973b2484f49586963ebb3e1de82d",
+      "playlists/provinces/heilongjiang.txt": "f0bb7788afa5de044f781ca4e6e57b5d3999e380db40ca9a1a597ba5a588068a",
+      "playlists/provinces/henan.m3u": "562068f125b16f75ba6a144e8f0f3513cfe99d6ef1f7a8a90f1538e970933c77",
+      "playlists/provinces/henan.txt": "74186b6e7ee293db3f9577360e217cf109a3a1777c77dbfea64d0f2a2670d156",
+      "playlists/provinces/hubei.m3u": "f70166012de5aa768d402b70827f102a93d916812b80dae61c19c500d81c051f",
+      "playlists/provinces/hubei.txt": "9711714feae13f8f064bd19e39cb62fb3014db21686a58e5c7eb463547750a01",
+      "playlists/provinces/hunan.m3u": "8f0b5f9baf9059d6ee0a72e810187840a571b07652dab118f0cbf9a815aea395",
+      "playlists/provinces/hunan.txt": "859d76e696e3d8bfa1108b91499601423fac01ccd780c91a72080493c9cd558d",
+      "playlists/provinces/jiangsu.m3u": "9b67e842e1c864dd3536f439c82b9381a0f5b9b72a6c515af7d1c01671cf699b",
+      "playlists/provinces/jiangsu.txt": "4a3c9887eaa49479270481c3d6074fe21a8a10c887dfee39d2b18ea495fb3c0c",
+      "playlists/provinces/jiangxi.m3u": "f9ec4c5283f91aa5a4db5cf797bfc1d8284138da021bf0165d89ef62306edd11",
+      "playlists/provinces/jiangxi.txt": "d71ebbbc8826740962a77220de177f16aca4132659e80a019d6a8e14920c64d9",
+      "playlists/provinces/jilin.m3u": "3ee9af11613d4961c7405162d1a8a46ec58e5c68bfaeb5814cb30d55c48be95d",
+      "playlists/provinces/jilin.txt": "56451424c6c6f45a717f0c5ac0754227baa401f1ae3ec03ef26d0fca5e758a90",
+      "playlists/provinces/liaoning.m3u": "ade9777b29649d8e7024d43b423dc6a2d60395094b97f66ecb90eec17e32ab1e",
+      "playlists/provinces/liaoning.txt": "e8c90fcf9d259f238af2877cfc2ab586746fc803aafb7962f9c29a56df745abc",
+      "playlists/provinces/neimenggu.m3u": "5156d158d0db17c71bd128e203405d43bc0a93eba1fde2c7a5a2e04d823507d9",
+      "playlists/provinces/neimenggu.txt": "f4a7c6001f55ba619c4c9220a872aadd70b02a1f71d73cb236e8c2df265a1ccd",
+      "playlists/provinces/ningxia.m3u": "aac3009e8ed0285d43d5682e671647600755754c2c35a5574fa9cdf80a10f477",
+      "playlists/provinces/ningxia.txt": "afcb4150b0be7b2a37b24fba9e8648fde61566380d7cf4bfad3f14ad2df161be",
+      "playlists/provinces/qinghai.m3u": "6a9b11a04a98826538ee4fd5b896e63c63e8148642a7a38799a480ccb3222966",
+      "playlists/provinces/qinghai.txt": "33de1a825f82075536d3f3adcfce38f04acf4b2e0d72833c90bb31405ccf3c21",
+      "playlists/provinces/shaanxi.m3u": "cdd32ecb33683760b579094811994775abfc1d83d7d74694ce34fd71adf2e7d5",
+      "playlists/provinces/shaanxi.txt": "cb45fc3198a90028f4a183bfed05f2cf641972378e51332be0012a74432b5944",
+      "playlists/provinces/shandong.m3u": "7827452ad0e0ae27275fe22830346f4b6013f3768e2e1140af96b4e83d4c8718",
+      "playlists/provinces/shandong.txt": "27d33646d9377e9154340040d55976b4f16a2742c07efa63a74fdf9c1b3e480a",
+      "playlists/provinces/shanghai.m3u": "164702bf0b8450989d219b7de360952b1451e09ed181ad044b615fbee1645565",
+      "playlists/provinces/shanghai.txt": "b3e475f774f29d6b7998b06318af7d17d618c0a70bb4826c5f79377f4f055781",
+      "playlists/provinces/shanxi.m3u": "d2706cfaee72b59c9845eaa6e1417a1b688759e8bc3c09baa8cfcefc096323a1",
+      "playlists/provinces/shanxi.txt": "1e0a8a745d28ed4e6dec0cd30391995f9138051e66befb8fa34157b395ff2a9d",
+      "playlists/provinces/sichuan.m3u": "09b9c21fb1798d889bb220fcba08276138c13a42cb980ff88a94cb89a07af16c",
+      "playlists/provinces/sichuan.txt": "1819ffbd77abc6cce28066e09fdeb78c567a39170da1456e08542eb165c2ff23",
+      "playlists/provinces/tianjin.m3u": "72fc32a119bb7f36dc636ba37689cd3031c38797e9f9dcd2b0f3768e3bf31e49",
+      "playlists/provinces/tianjin.txt": "dcc038d1bfd1477e03b081f48e1789b7235abc593f6c5cb8fa2d385a0b5f569e",
+      "playlists/provinces/xinjiang.m3u": "ca44ba3c78c9b8ae6b9c95b725e8c22c961cc5e2392001ff49b6855104e8cd9a",
+      "playlists/provinces/xinjiang.txt": "13572f6e788cfe61bb90beaad180a0e7e92b042090fa5b5dc52dece9ac42a982",
+      "playlists/provinces/xizang.m3u": "488490a38e88344d6e59f135e20a0e3b5114e586525f5d9d26e82c159c9baf48",
+      "playlists/provinces/xizang.txt": "045864367a629e401f2f83eb7d4d327ff7783bb0f31e29929666f1d5722f1fce",
+      "playlists/provinces/yunnan.m3u": "bd34f818470a97d8fa9aeab8824018254e0607d4607e61c041683fc37ea0d621",
+      "playlists/provinces/yunnan.txt": "3c34d652944a633336777b70df51779027e6245eae7fbec392553a954011ddce",
+      "playlists/provinces/zhejiang.m3u": "fdc2d9b5e7091da8e8bcaf67b33fabd47130144f864fd52802d46a4d80c3179c",
+      "playlists/provinces/zhejiang.txt": "52a48f571c042304622d162dd02183236603998a48d76851210c61f7215ca7bd",
+      "playlists/zh.m3u": "c1c6e63d295d510062508c0ff2ebfbe6555ce594a1e72868b9ec4c740eeb5a0a",
+      "playlists/zh.txt": "a05d03275291484dcf2bbe29530249b20223fd796b6bb03166432f1d11a055b3",
+      "status.json": "5fd2db3b13cc1a50d254c5618bdc57fea1d026285325fde21d8738b757c5c9d0",
+      "upstream.txt": "b1e32cff184f23d9ca264ea06bf7436c271812861284dbca35e0511b26b7b8e9"
+    }
+  ],
   "purge_attempts": {},
   "quick_checks": 1,
   "checked_at": "2026-12-28T03:45:18.637827+00:00",
@@ -6236,11 +7071,12 @@
       "eligible_pct": 29.2,
       "changed_pct": 21.57,
       "errors_by_type": {},
-      "max_lag": null,
-      "unknown_lag": 80,
+      "max_lag": 3,
+      "unknown_lag": 0,
       "recovery_mean": 5806.4,
       "recovery_median": 5804.0,
-      "recovery_count": 22
+      "recovery_count": 22,
+      "persistent": 25
     },
     "raw": {
       "ok": 113,
@@ -6275,11 +7111,12 @@
       "eligible_pct": 43.36,
       "changed_pct": 37.25,
       "errors_by_type": {},
-      "max_lag": null,
-      "unknown_lag": 64,
+      "max_lag": 2,
+      "unknown_lag": 0,
       "recovery_mean": 1816.8,
       "recovery_median": 1817.0,
-      "recovery_count": 38
+      "recovery_count": 38,
+      "persistent": 23
     },
     "cdn": {
       "ok": 113,
@@ -6297,7 +7134,8 @@
       "changed_pct": 100.0,
       "errors_by_type": {},
       "max_lag": null,
-      "unknown_lag": 0
+      "unknown_lag": 0,
+      "persistent": 0
     },
     "pinned": {
       "ok": 113,
@@ -6467,5 +7305,295 @@
     "cdn": [],
     "pinned": [],
     "fastly_sha": []
-  }
+  },
+  "stale_files": [
+    {
+      "provider": "gcore",
+      "path": "epg_upstream.txt",
+      "lag": 3,
+      "errors": 25
+    },
+    {
+      "provider": "gcore",
+      "path": "playlists/cn_ipv6.m3u",
+      "lag": 3,
+      "errors": 25
+    },
+    {
+      "provider": "gcore",
+      "path": "playlists/en.m3u",
+      "lag": 3,
+      "errors": 25
+    },
+    {
+      "provider": "gcore",
+      "path": "playlists/overseas_stable.txt",
+      "lag": 3,
+      "errors": 25
+    },
+    {
+      "provider": "gcore",
+      "path": "playlists/provinces/anhui.txt",
+      "lag": 3,
+      "errors": 25
+    },
+    {
+      "provider": "gcore",
+      "path": "playlists/provinces/chongqing.m3u",
+      "lag": 3,
+      "errors": 25
+    },
+    {
+      "provider": "gcore",
+      "path": "playlists/provinces/chongqing.txt",
+      "lag": 3,
+      "errors": 25
+    },
+    {
+      "provider": "gcore",
+      "path": "playlists/provinces/fujian.m3u",
+      "lag": 3,
+      "errors": 25
+    },
+    {
+      "provider": "gcore",
+      "path": "playlists/provinces/guangdong.txt",
+      "lag": 3,
+      "errors": 25
+    },
+    {
+      "provider": "gcore",
+      "path": "playlists/provinces/guangxi.txt",
+      "lag": 3,
+      "errors": 25
+    },
+    {
+      "provider": "gcore",
+      "path": "playlists/provinces/hubei.txt",
+      "lag": 3,
+      "errors": 25
+    },
+    {
+      "provider": "gcore",
+      "path": "playlists/provinces/jiangxi.m3u",
+      "lag": 3,
+      "errors": 25
+    },
+    {
+      "provider": "gcore",
+      "path": "playlists/provinces/jilin.txt",
+      "lag": 3,
+      "errors": 25
+    },
+    {
+      "provider": "gcore",
+      "path": "playlists/provinces/ningxia.txt",
+      "lag": 3,
+      "errors": 25
+    },
+    {
+      "provider": "gcore",
+      "path": "playlists/provinces/tianjin.txt",
+      "lag": 3,
+      "errors": 25
+    },
+    {
+      "provider": "gcore",
+      "path": "playlists/provinces/xizang.txt",
+      "lag": 3,
+      "errors": 25
+    },
+    {
+      "provider": "gcore",
+      "path": "playlists/provinces/yunnan.m3u",
+      "lag": 3,
+      "errors": 25
+    },
+    {
+      "provider": "gcore",
+      "path": "playlists/provinces/yunnan.txt",
+      "lag": 3,
+      "errors": 25
+    },
+    {
+      "provider": "gcore",
+      "path": "playlists/zh.m3u",
+      "lag": 3,
+      "errors": 25
+    },
+    {
+      "provider": "gcore",
+      "path": "playlists/zh.txt",
+      "lag": 3,
+      "errors": 25
+    },
+    {
+      "provider": "gcore",
+      "path": "adult.txt",
+      "lag": 2,
+      "errors": 49
+    },
+    {
+      "provider": "fastly",
+      "path": "adult.txt",
+      "lag": 2,
+      "errors": 43
+    },
+    {
+      "provider": "fastly",
+      "path": "adult.m3u",
+      "lag": 2,
+      "errors": 34
+    },
+    {
+      "provider": "fastly",
+      "path": "playlists/cn_local.m3u",
+      "lag": 2,
+      "errors": 34
+    },
+    {
+      "provider": "gcore",
+      "path": "playlists/provinces/jiangsu.txt",
+      "lag": 2,
+      "errors": 34
+    },
+    {
+      "provider": "gcore",
+      "path": "playlists/ko.txt",
+      "lag": 2,
+      "errors": 25
+    },
+    {
+      "provider": "gcore",
+      "path": "playlists/provinces/qinghai.txt",
+      "lag": 2,
+      "errors": 25
+    },
+    {
+      "provider": "gcore",
+      "path": "playlists/provinces/shanxi.txt",
+      "lag": 2,
+      "errors": 25
+    },
+    {
+      "provider": "fastly",
+      "path": "epg_upstream.txt",
+      "lag": 2,
+      "errors": 21
+    },
+    {
+      "provider": "fastly",
+      "path": "live.m3u",
+      "lag": 2,
+      "errors": 21
+    },
+    {
+      "provider": "fastly",
+      "path": "playlists/cn_hq.txt",
+      "lag": 2,
+      "errors": 21
+    },
+    {
+      "provider": "fastly",
+      "path": "playlists/cn_ipv4.txt",
+      "lag": 2,
+      "errors": 21
+    },
+    {
+      "provider": "fastly",
+      "path": "playlists/cn_lite.txt",
+      "lag": 2,
+      "errors": 21
+    },
+    {
+      "provider": "fastly",
+      "path": "playlists/cn_third.txt",
+      "lag": 2,
+      "errors": 21
+    },
+    {
+      "provider": "fastly",
+      "path": "playlists/ko.m3u",
+      "lag": 2,
+      "errors": 21
+    },
+    {
+      "provider": "fastly",
+      "path": "playlists/ko.txt",
+      "lag": 2,
+      "errors": 21
+    },
+    {
+      "provider": "fastly",
+      "path": "playlists/overseas_hq.txt",
+      "lag": 2,
+      "errors": 21
+    },
+    {
+      "provider": "fastly",
+      "path": "playlists/overseas_stable.txt",
+      "lag": 2,
+      "errors": 21
+    },
+    {
+      "provider": "fastly",
+      "path": "playlists/provinces/chongqing.m3u",
+      "lag": 2,
+      "errors": 21
+    },
+    {
+      "provider": "fastly",
+      "path": "playlists/provinces/heilongjiang.m3u",
+      "lag": 2,
+      "errors": 21
+    },
+    {
+      "provider": "fastly",
+      "path": "playlists/provinces/henan.m3u",
+      "lag": 2,
+      "errors": 21
+    },
+    {
+      "provider": "fastly",
+      "path": "playlists/provinces/neimenggu.txt",
+      "lag": 2,
+      "errors": 21
+    },
+    {
+      "provider": "fastly",
+      "path": "playlists/provinces/shaanxi.txt",
+      "lag": 2,
+      "errors": 21
+    },
+    {
+      "provider": "fastly",
+      "path": "playlists/provinces/shanghai.m3u",
+      "lag": 2,
+      "errors": 21
+    },
+    {
+      "provider": "fastly",
+      "path": "playlists/provinces/shanxi.m3u",
+      "lag": 2,
+      "errors": 21
+    },
+    {
+      "provider": "fastly",
+      "path": "playlists/provinces/yunnan.m3u",
+      "lag": 2,
+      "errors": 21
+    },
+    {
+      "provider": "fastly",
+      "path": "playlists/provinces/zhejiang.m3u",
+      "lag": 2,
+      "errors": 21
+    },
+    {
+      "provider": "fastly",
+      "path": "playlists/zh.txt",
+      "lag": 2,
+      "errors": 21
+    }
+  ]
 }

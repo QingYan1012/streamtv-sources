@@ -82,7 +82,10 @@ def rank(report, history):
         ratios[k] = round(100*statistics.mean(rates),2) if rates else 0
     # Never promote an immutable snapshot over a verified rolling subscription.
     preferred = ["gcore","raw","cdn","fastly"]
-    report["ranking"] = sorted(preferred,key=lambda k:-ratios[k])+sorted(("pinned","fastly_sha"),key=lambda k:-ratios[k])
+    # A repeatedly stale branch loses priority even for its remaining valid files.
+    penalty = {k:min(30,5*report["health"].get(k,{}).get("persistent",0)) for k in preferred}
+    report["branch_penalty"]=penalty
+    report["ranking"] = sorted(preferred,key=lambda k:penalty[k]-ratios[k])+sorted(("pinned","fastly_sha"),key=lambda k:-ratios[k])
     report["recent_pct"] = ratios
     samples = {}
     now = dt.datetime.fromisoformat(report["checked_at"])
@@ -120,6 +123,13 @@ def summarize(report):
             errors_by_type=dict(collections.Counter(x["error"] for x in data if x.get("error"))),
             max_lag=max((x["lag"] for x in data if "lag" in x),default=None),
             unknown_lag=sum(x.get("state")=="mismatch" and "lag" not in x for x in data))
+    report["stale_files"]=[]
+    for k in ("gcore","fastly","cdn"):
+        stale=[dict(provider=k,path=p,lag=items[k]["lag"],errors=items[k].get("errors",0))
+               for p,items in report["measurements"].items() if items.get(k,{}).get("lag",0)>=2]
+        result[k]["persistent"]=sum(r["errors"]>=2 for r in stale)
+        report["stale_files"].extend(stale)
+    report["stale_files"].sort(key=lambda r:(-r["lag"],-r["errors"],r["path"]))
     report["health"]=result
     report["failures"]={p:items["gcore"]["state"] for p,items in report["measurements"].items()
                         if items["gcore"]["state"]!="ok"}
@@ -142,10 +152,11 @@ def scan(contents, repo, branch, revision, release, old, *, retry=False,
     if retry and (old.get("release")!=release or old.get("revision")!=revision or hashes!=previous):
         raise ValueError("Release changed, refusing to mix reports")
     report=dict(schema=2,revision=revision,release=release,total=len(contents),hashes=hashes,
-                measurements={},purge=old.get("purge",{}) if retry else {})
+                measurements={},purge=dict(old.get("purge",{})) if retry else {})
     same = old.get("revision")==revision and old.get("release")==release and hashes==previous
     report["changed"] = old.get("changed",list(report["purge"])) if retry else changed
     past = old.get("past_hashes",[])
+    report["core_files"]=[p for p in paths if p in core]
     if not same and previous:
         past = [previous]+past
     report["past_hashes"] = past[:6]
@@ -179,7 +190,7 @@ def scan(contents, repo, branch, revision, release, old, *, retry=False,
     tasks=[]
     for p in paths:
         current=report["measurements"][p]={}
-        for key in ("raw","pinned","fastly_sha","cdn","gcore","fastly"):
+        for key in ("pinned","fastly_sha","raw","cdn","gcore","fastly"):
             prior=old.get("measurements",{}).get(p,{}).get(key,{})
             if not prior and key=="gcore" and p in old.get("failures",{}):
                 prior=dict(state="mismatch",errors=1)
@@ -218,6 +229,8 @@ def scan(contents, repo, branch, revision, release, old, *, retry=False,
             result="unavailable"
         row = transition(prior,result,timestamp(),round((time.monotonic()-before)*1000),age)
         row.update(extra)
+        if result=="ok" and key in ("pinned","fastly_sha"):
+            row["first_match"]=prior.get("first_match") or row["time"]
         if "recovery_seconds" in row:
             row["fresh_recovery"] = True
         return p,key,row
@@ -225,9 +238,14 @@ def scan(contents, repo, branch, revision, release, old, *, retry=False,
     gated = collections.defaultdict(list)
     confirmations = []
 
-    with concurrent.futures.ThreadPoolExecutor(5) as purges, concurrent.futures.ThreadPoolExecutor(workers) as pool:
+    # Reserve independent capacity for immutable snapshots even when purges stall.
+    slots=max(1,workers//2)
+    with (concurrent.futures.ThreadPoolExecutor(5) as purges,
+          concurrent.futures.ThreadPoolExecutor(slots) as snapshots,
+          concurrent.futures.ThreadPoolExecutor(max(1,workers-slots)) as pool):
         def submit(job):
-            return pool.submit(check,job)
+            executor=snapshots if job[1] in ("pinned","fastly_sha") else pool
+            return executor.submit(check,job)
 
         def record(future):
             p,key,row=future.result()
@@ -282,7 +300,25 @@ def scan(contents, repo, branch, revision, release, old, *, retry=False,
     report["quick_checks"]=len(second)
     report["checked_at"]=timestamp()
     summarize(report)
+    snapshot_times(report)
     return report
+
+
+def snapshot_times(report):
+    try:
+        published=dt.datetime.fromisoformat(report["release"]).timestamp()
+    except (ValueError,TypeError):
+        return
+    for k in ("pinned","fastly_sha"):
+        rows={p:m[k] for p,m in report["measurements"].items()}
+        def elapsed(t):
+            return round(max(0,dt.datetime.fromisoformat(t).timestamp()-published),2)
+        first=[elapsed(r["first_match"]) for r in rows.values() if r.get("first_match")]
+        ready={p:elapsed(r["time"]) for p,r in rows.items() if r.get("state")=="ok" and r.get("time")}
+        core=report["core_files"]
+        report["health"][k].update(first_match_s=min(first,default=min(ready.values(),default=None)),
+            core_ready_s=max(ready[p] for p in core) if core and all(p in ready for p in core) else None,
+            all_ready_s=max(ready.values()) if ready and len(ready)==len(rows) else None)
 
 
 def history(previous,report):

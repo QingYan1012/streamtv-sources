@@ -198,9 +198,9 @@ https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/ov
 
 | 미러 | 일치율 | 추천 가능 | 변경 일치 | 확인 중 | 최대 지연 회차 | 요청 오류 | 30일 평균 복구 |
 |---|---|---|---|---|---|---|---|
-| Gcore | 29.2% | 29.2% | 21.57% | 0 | — | — | 5806.4 s |
+| Gcore | 29.2% | 29.2% | 21.57% | 0 | 3 | — | 5806.4 s |
 | GitHub Raw | 100.0% | 100.0% | 100.0% | 0 | — | — | — |
-| Fastly | 43.36% | 43.36% | 37.25% | 0 | — | — | 1816.8 s |
+| Fastly | 43.36% | 43.36% | 37.25% | 0 | 2 | — | 1816.8 s |
 | jsDelivr | 100.0% | 100.0% | 100.0% | 0 | — | — | — |
 | Gcore SHA | 100.0% | 100.0% | 100.0% | 0 | — | — | — |
 | Fastly SHA | 100.0% | 100.0% | 100.0% | 0 | — | — | — |
@@ -208,6 +208,21 @@ https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/ov
 최근 7회 동기화율 · GitHub Raw 100.0% / jsDelivr 99.62% / Fastly 41.59% / Gcore 35.78% / Gcore SHA 100.0% / Fastly SHA 100.0%
 
 30일 복구 순위(초 중앙값, 건수) · Fastly 1817s (38) / Gcore 5804s (22)
+
+<details><summary>지연 상위 10개(회)</summary>
+
+- Gcore · epg_upstream.txt · 3
+- Gcore · playlists/cn_ipv6.m3u · 3
+- Gcore · playlists/en.m3u · 3
+- Gcore · playlists/overseas_stable.txt · 3
+- Gcore · playlists/provinces/anhui.txt · 3
+- Gcore · playlists/provinces/chongqing.m3u · 3
+- Gcore · playlists/provinces/chongqing.txt · 3
+- Gcore · playlists/provinces/fujian.m3u · 3
+- Gcore · playlists/provinces/guangdong.txt · 3
+- Gcore · playlists/provinces/guangxi.txt · 3
+
+</details>
 
 > ⚠️ 동기화 확인 시까지 대체 경로를 사용합니다.
 

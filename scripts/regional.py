@@ -71,7 +71,12 @@ def order(root, entries, history, quality, normalize, bucket, batch=None):
     if batch and batch.gaps:
         def need(e):
             key = normalize(e.name)
-            return (key not in batch.gaps or urllib.parse.urlsplit(e.url).hostname in batch.hosts.get(key,()))
+            hosts=batch.hosts.get(key,())
+            if key not in batch.gaps:
+                return 3
+            if urllib.parse.urlsplit(e.url).hostname in hosts:
+                return 2
+            return 0 if len(hosts)<2 else 1
         fresh.sort(key=need)
     # Preserve room for general channels when the time budget is short.
     # One in ten slots for unseen candidates, backfill unused quotas.

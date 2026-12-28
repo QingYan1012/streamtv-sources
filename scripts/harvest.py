@@ -69,7 +69,10 @@ def score(passed, checked, exclusive, stability, freshness, seconds):
 def interval(row):
     if row.get("runs", 0) < 3:
         return 1
-    return {"S":1, "A":1, "B":2, "C":4, "D":8}[grade(row["score"])]
+    period = {"S":1, "A":1, "B":2, "C":4, "D":8}[grade(row["score"])]
+    if row.get("low_yield",0)>=2:
+        period=max(period,4)
+    return period
 
 
 def digest(data):
@@ -162,7 +165,7 @@ class Harvest:
         cached, meta = "", {}
         period = interval(row) if url not in self.manual and url not in self.waiting else 1
         deferred = (int(key[:8],16)+self.epoch)%period
-        if period==8 and deferred:
+        if deferred and (period==8 or row.get("low_yield",0)>=2):
             return "", "quarantined", 0
         if cache and cache.is_file():
             try:
@@ -216,6 +219,7 @@ class Harvest:
         self.summary.update(search_queries=queries,gaps=len(self.gaps))
         ordered = sorted(self.known+self.waiting, key=lambda u:(
             0 if u in self.priority else 1 if u in self.manual else 2 if u in self.watch else 3,
+            -self.old.get(KEY(u),{}).get("new_channels",0),
             -self.old.get(KEY(u),{}).get("score",.5)))
         known = set(ordered)
         todo = iter(ordered)
@@ -273,11 +277,13 @@ class Harvest:
         prev = self.trials.get(key,{})
         streak = prev.get("streak",0) if prev.get("epoch")==self.epoch-1 else 0
         streak = streak+1 if total>=10 and passed*2>=total else 0
-        row = dict(epoch=self.epoch,streak=streak,passed=passed,sampled=total)
+        samples = prev.get("samples",[])[-2:] if prev.get("epoch")==self.epoch-1 else []
+        samples = [*samples,[passed,total]]
+        row = dict(epoch=self.epoch,streak=streak,passed=passed,sampled=total,samples=samples)
         if streak==1 and url.startswith("https://raw.githubusercontent.com/") and "?" not in url:
             row["url"] = url
         self.results[key] = row
-        if streak>=2:
+        if streak>=2 and (len(samples)<3 or sum(p for p,n in samples)*2>=sum(n for p,n in samples) or url not in self.watch):
             return True
         return False
 
@@ -303,9 +309,22 @@ class Harvest:
         self.summary["sources"] = {u:dict(counts(items),**{k:v for k,v in self.results.get(
             digest(u.encode()),{}).items() if k in ("sampled","passed","streak")}) for u,items in by_source.items()}
 
+        for url,item in self.summary["sources"].items():
+            kind,elapsed = self.metrics.get(url,("not_fetched",0))
+            item.update(fetch_seconds=round(elapsed,2),fetch_state=kind,
+                        exclusive=sum(len(set(insights.source_set(e)))==1 for e in by_source[url]))
         insights.leaderboard(self,api,selected,names,history)
 
+    def record_package(self):
+        now=time.monotonic()
+        elapsed=now-self.start
+        self.times.update(packaging=round(now-self.package_start,2),active=round(elapsed,2))
+        self.summary["new_routes_per_minute"]=round(60*self.summary["new_routes"]/max(.01,elapsed),2)
+
     def finish(self, entries, passed, valid):
+        self.package_start=time.monotonic()
+        if hasattr(self,"probe_start"):
+            self.times["probe_wall"]=round(self.package_start-self.probe_start,2)
         def sources(e):
             return set(e.source_urls or ([e.source_url] if e.source_url else []))
         checked = Counter(src for e in entries for src in sources(e))
@@ -332,7 +351,9 @@ class Harvest:
             raw = score(ok[url],checked[url],unique[url],stable,fresh,seconds) if kind!="failed" and (checked[url] or url in self.ingested) else 0
             if url in copies and url not in self.manual:
                 raw *= .8
-            rows[key] = dict(score=round(.6*old.get("score",raw)+.4*raw,4),
+            low = checked[url]>=20 and (url in copies or ok[url]*10<checked[url]) and not unique[url]
+            streak = old.get("low_yield",0)+1 if low else 0
+            rows[key] = dict(low_yield=streak,score=round(.6*old.get("score",raw)+.4*raw,4),
                              stable=round(stable,4),changed=changed,runs=old.get("runs",0)+1,
                              body=self.body_hashes.get(url,old.get("body")))
         if self.cache and self.cache.is_dir():
@@ -446,8 +467,8 @@ def fetch_text(api, url, timeout=10.0, headers=None, max_bytes=MAX_TEXT, cache_i
 
 
 def run_probe(api, batch, root, args, epg, entries, deadline):
-    batch.times["queue"] = round(time.monotonic()-batch.start-batch.times["collection"],2)
-    start = time.monotonic()
+    start = batch.probe_start = time.monotonic()
+    batch.times["dedup_queue"] = batch.times["queue"] = round(start-batch.start-batch.times["collection"],2)
     with ThreadPoolExecutor(1) as pool:
         future = (pool.submit(prefetch_epg,api,root,args.repo,epg)
                   if os.getenv("STREAMTV_STAGE") else None)

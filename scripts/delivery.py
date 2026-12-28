@@ -39,6 +39,21 @@ def save_report(root, status, report):
     sync._update_readmes(root,status)
 
 
+def timing_history(previous,status,env):
+    release=status["updated_at"]
+    prior=previous.get("timings",[])
+    if previous.get("release")==release or any(row["release"]==release for row in prior):
+        return prior
+    perf=status.get("performance",{})
+    row=dict(perf.get("seconds",{}),release=release,
+             new_per_min=perf.get("contributions",{}).get("new_routes_per_minute"))
+    for name in ("wait","push"):
+        value=env.get(name.upper()+"_MS","")
+        if value.isdigit():
+            row[name]=int(value)/1000
+    return [*prior[-6:],row]
+
+
 def main():
     root = Path(".")
     status = json.loads(Path("status.json").read_bytes())
@@ -54,6 +69,7 @@ def main():
     contents = {p:(root/p).read_bytes() for p in files(root)}
     report = mh.scan(contents,repo,branch,revision,status["updated_at"],previous,
                      retry=retry,purge=request,confirm_after=60,budget=420 if retry else 540)
+    report["timings"]=timing_history(previous,status,os.environ)
     save_report(root,status,report)
     if report["failures"]:
         print("::warning::CDN pending or different:",len(report["failures"]), "See docs/dashboard/delivery.json")
