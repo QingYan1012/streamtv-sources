@@ -6,13 +6,14 @@ import re
 from pathlib import Path
 
 REPO = "QingYan1012/streamtv-sources"
-NAMES = {"cdn":"jsDelivr","pinned":"Gcore SHA","gcore":"Gcore","fastly":"Fastly","raw":"GitHub Raw","smart":"Pages"}
+NAMES = {"cdn":"jsDelivr","pinned":"Gcore SHA","fastly_sha":"Fastly SHA","gcore":"Gcore","fastly":"Fastly","raw":"GitHub Raw","smart":"Pages"}
 
 
 def bases(repo=REPO, branch="main", revision=None):
     owner, project = repo.split("/")
     extra = {}
     if revision and re.fullmatch("[0-9a-f]{40}", revision):
+        extra["fastly_sha"] = f"https://fastly.jsdelivr.net/gh/{repo}@{revision}"
         extra["pinned"] = f"https://gcore.jsdelivr.net/gh/{repo}@{revision}"
     return {**extra, "cdn": f"https://cdn.jsdelivr.net/gh/{repo}@{branch}",
             "gcore": f"https://gcore.jsdelivr.net/gh/{repo}@{branch}",
@@ -36,10 +37,10 @@ def order(data, name):
         return ["raw","smart"]
     if data.get("schema")==2:
         choices = data.get("measurements",{}).get(name,{})
-        ranking = data.get("ranking") or ("gcore","raw","fastly","cdn","pinned")
-        return [key for key in ranking if key in ("gcore","raw","cdn","fastly","pinned")
+        ranking = data.get("ranking") or ("gcore","raw","fastly","cdn","pinned","fastly_sha")
+        return [key for key in ranking if key in ("gcore","raw","cdn","fastly","pinned","fastly_sha")
                 if choices.get(key,{}).get("state")=="ok"
-                and (key!="pinned" or "pinned" in bases(revision=data.get("revision")))] + ["smart"]
+                and (key not in ("pinned","fastly_sha") or key in bases(revision=data.get("revision")))] + ["smart"]
     alternatives = data.get("alternatives",{}).get(name,{})
     options = [] if name in data.get("failures",{}) else ["gcore"]
     if not options and alternatives.get("raw") is not False:

@@ -19,8 +19,12 @@ def files(root):
 
 
 def request(url):
-    return subprocess.check_output(["curl","--silent","--fail","--location","--proto","=https",
+    raw = subprocess.check_output(["curl","-sSL","--proto","=https","--write-out","\n%{http_code}",
                                     "--connect-timeout","4","--max-time","12",url],timeout=15)
+    body,_,code=raw.rpartition(b"\n")
+    if code!=b"200":
+        raise mh.HTTPFailure(int(code))
+    return body
 
 
 def save_report(root, status, report):
@@ -49,11 +53,14 @@ def main():
         revision = subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()
     contents = {p:(root/p).read_bytes() for p in files(root)}
     report = mh.scan(contents,repo,branch,revision,status["updated_at"],previous,
-                     retry=retry,purge=request,budget=420 if retry else 540)
+                     retry=retry,purge=request,confirm_after=60,budget=420 if retry else 540)
     save_report(root,status,report)
     if report["failures"]:
         print("::warning::CDN pending or different:",len(report["failures"]), "See docs/dashboard/delivery.json")
     with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf8") as out:
+        print("Quick confirmations",report["quick_checks"],file=out)
+        for key,stats in report["health"].items():
+            print("-",key,stats["match_pct"],"% matched,",stats["eligible_pct"],"% eligible",file=out)
         print("Gcore CDN", report["total"]-len(report["failures"]),"/",report["total"],file=out)
         for name,reason in report["failures"].items():
             print("-",name,reason,file=out)

@@ -88,7 +88,7 @@ class Insights(unittest.TestCase):
         self.assertEqual(smart.order(report,"live.m3u")[:2],["raw","cdn"])
         report["measurements"]["live.m3u"]["raw"]["state"]="mismatch"
         self.assertEqual(smart.order(report,"live.m3u")[0],"cdn")
-        self.assertEqual(smart.order(report,"live.m3u")[-2:],[ "pinned","smart"])
+        self.assertEqual(smart.order(report,"live.m3u")[-3:],["pinned","fastly_sha","smart"])
 
     def test_recovery_confirmations_and_no_double_count(self):
         start = dt.datetime.now(dt.timezone.utc)-dt.timedelta(minutes=15)

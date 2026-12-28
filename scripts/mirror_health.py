@@ -11,7 +11,7 @@ from urllib.parse import quote
 
 import smart
 
-KEYS = ("gcore","raw","fastly","cdn","pinned")
+KEYS = ("gcore","raw","fastly","cdn","pinned","fastly_sha")
 MINUTES = (5,15,30,60)
 
 
@@ -19,12 +19,28 @@ def timestamp():
     return dt.datetime.now(dt.timezone.utc).isoformat()
 
 
+class HTTPFailure(OSError):
+    def __init__(self, code):
+        self.code = code
+        super().__init__(f"HTTP {code}")
+
+
 def read_url(url):
-    # Separate curl metadata from the body, including binary programme guides.
-    data = subprocess.check_output(["curl","-fsSL","--proto","=https","--connect-timeout","5",
-        "--max-time","20","--write-out","\n%header{age}",url],timeout=23,stderr=subprocess.DEVNULL)
-    body, _, age = data.rpartition(b"\n")
+    data = subprocess.check_output(["curl","-sSL","--proto","=https","--connect-timeout","5",
+        "--max-time","20","--write-out","\n%{http_code} %header{age}",url],timeout=23,stderr=subprocess.DEVNULL)
+    body, _, meta = data.rpartition(b"\n")
+    code, _, age = meta.partition(b" ")
+    if code != b"200":
+        raise HTTPFailure(int(code))
     return body, int(age) if age.isdigit() else None
+
+
+def error_type(exc):
+    if isinstance(exc, HTTPFailure):
+        return f"http_{exc.code}"
+    if isinstance(exc, subprocess.TimeoutExpired) or isinstance(exc, TimeoutError):
+        return "timeout"
+    return {6:"dns",7:"connect",28:"timeout",35:"tls",60:"tls"}.get(getattr(exc,"returncode",None),"transport")
 
 
 def digest(body):
@@ -66,7 +82,7 @@ def rank(report, history):
         ratios[k] = round(100*statistics.mean(rates),2) if rates else 0
     # Never promote an immutable snapshot over a verified rolling subscription.
     preferred = ["gcore","raw","cdn","fastly"]
-    report["ranking"] = sorted(preferred,key=lambda k:-ratios[k])+["pinned"]
+    report["ranking"] = sorted(preferred,key=lambda k:-ratios[k])+sorted(("pinned","fastly_sha"),key=lambda k:-ratios[k])
     report["recent_pct"] = ratios
     samples = {}
     now = dt.datetime.fromisoformat(report["checked_at"])
@@ -78,7 +94,7 @@ def rank(report, history):
         samples[k] = current
         if current or observed:
             values = observed+current
-            report["health"][k].update(recovery_median=statistics.median(values),recovery_count=len(values))
+            report["health"][k].update(recovery_mean=round(statistics.mean(values),1),recovery_median=statistics.median(values),recovery_count=len(values))
     report["recoveries"] = samples
     report["preferred"]=dict(collections.Counter(smart.order(report,p)[0] for p in report["measurements"]))
 
@@ -94,6 +110,16 @@ def summarize(report):
             p50_ms=latencies[len(latencies)//2] if latencies else None,
             max_age=max(ages,default=None), max_errors=max((x.get("errors",0) for x in data),default=0),
             recovered=max((x["recovered"] for x in data if x.get("recovered")),default=None))
+        matched = sum(x.get("state") in ("ok","confirming") for x in data)
+        changed = report.get("changed",[])
+        current = sum(report["measurements"][p].get(key,{}).get("state") in ("ok","confirming") for p in changed)
+        result[key].update(matched=matched,changed_total=len(changed),changed_matched=current,
+            match_pct=round(100*matched/len(data),2) if data else None,
+            eligible_pct=round(100*result[key]["ok"]/len(data),2) if data else None,
+            changed_pct=round(100*current/len(changed),2) if changed else None,
+            errors_by_type=dict(collections.Counter(x["error"] for x in data if x.get("error"))),
+            max_lag=max((x["lag"] for x in data if "lag" in x),default=None),
+            unknown_lag=sum(x.get("state")=="mismatch" and "lag" not in x for x in data))
     report["health"]=result
     report["failures"]={p:items["gcore"]["state"] for p,items in report["measurements"].items()
                         if items["gcore"]["state"]!="ok"}
@@ -101,7 +127,7 @@ def summarize(report):
 
 
 def scan(contents, repo, branch, revision, release, old, *, retry=False,
-         fetch=read_url, budget=490, purge=None, workers=16):
+         fetch=read_url, budget=490, purge=None, workers=16, confirm_after=None):
     hosts=smart.bases(repo,branch,revision)
     if "pinned" not in hosts:
         raise ValueError("Full publication commit required")
@@ -117,7 +143,14 @@ def scan(contents, repo, branch, revision, release, old, *, retry=False,
         raise ValueError("Release changed, refusing to mix reports")
     report=dict(schema=2,revision=revision,release=release,total=len(contents),hashes=hashes,
                 measurements={},purge=old.get("purge",{}) if retry else {})
-    if purge and not retry:
+    same = old.get("revision")==revision and old.get("release")==release and hashes==previous
+    report["changed"] = old.get("changed",list(report["purge"])) if retry else changed
+    past = old.get("past_hashes",[])
+    if not same and previous:
+        past = [previous]+past
+    report["past_hashes"] = past[:6]
+    attempts = report["purge_attempts"] = dict(old.get("purge_attempts",{})) if retry else {}
+    if purge:
         def refresh(p):
             try:
                 raw=purge(hosts["gcore"].replace("gcore.","purge.")+"/"+quote(p))
@@ -128,15 +161,34 @@ def scan(contents, repo, branch, revision, release, old, *, retry=False,
                 if any(x.get("throttled") for x in paths):
                     return "throttled"
                 return "accepted" if result.get("status")=="finished" else "unknown"
+            except HTTPFailure as exc:
+                return "throttled" if exc.code==429 else "error"
             except (ValueError,OSError,subprocess.SubprocessError,AttributeError):
                 return "error"
+    # Back off on subsequent checkpoints instead of blocking the publication.
+    def needs_refresh(p):
+        if not retry:
+            return p in changed
+        if report["purge"].get(p) not in ("error","unknown","throttled","deferred"):
+            return False
+        if attempts.get(p,1)>=3:
+            return False
+        return any(old["measurements"][p][k]["state"] not in ("ok","confirming")
+                   for k in ("gcore","fastly","cdn"))
+
     tasks=[]
     for p in paths:
         current=report["measurements"][p]={}
-        for key in ("pinned","raw","cdn","gcore","fastly"):
+        for key in ("raw","pinned","fastly_sha","cdn","gcore","fastly"):
             prior=old.get("measurements",{}).get(p,{}).get(key,{})
             if not prior and key=="gcore" and p in old.get("failures",{}):
                 prior=dict(state="mismatch",errors=1)
+            if not same and prior:
+                # No confirmation or failure timer can cross a release boundary.
+                if key in ("pinned","fastly_sha") or prior.get("state")=="ok":
+                    prior={}
+                else:
+                    prior=dict(state="pending",errors=prior.get("errors",0))
             if retry and prior.get("state")=="ok":
                 current[key]={k:v for k,v in prior.items() if k!="fresh_recovery"}
             else:
@@ -147,27 +199,87 @@ def scan(contents, repo, branch, revision, release, old, *, retry=False,
         if before>=deadline:
             return p,key,dict(state="pending",errors=prior.get("errors",0))
         age=None
+        extra={}
         try:
             body,age=fetch(hosts[key]+"/"+quote(p))
-            result="ok" if digest(body)==hashes[p] else "mismatch"
-        except (OSError,subprocess.SubprocessError):
+            actual=digest(body)
+            result="ok" if actual==hashes[p] else "mismatch"
+            extra["http"]=200
+            if result=="mismatch":
+                extra["observed_sha256"]=actual
+                for lag,known in enumerate(report["past_hashes"],1):
+                    if known.get(p)==actual:
+                        extra["lag"]=lag
+                        break
+        except (OSError,subprocess.SubprocessError) as exc:
+            extra["error"]=error_type(exc)
+            if isinstance(exc,HTTPFailure):
+                extra["http"]=exc.code
             result="unavailable"
         row = transition(prior,result,timestamp(),round((time.monotonic()-before)*1000),age)
+        row.update(extra)
         if "recovery_seconds" in row:
             row["fresh_recovery"] = True
         return p,key,row
-    # Other providers need not wait for Gcore purge. Preserve purge-before-check per file.
+    queue = [p for p in paths if purge and needs_refresh(p)]
+    gated = collections.defaultdict(list)
+    confirmations = []
+
     with concurrent.futures.ThreadPoolExecutor(5) as purges, concurrent.futures.ThreadPoolExecutor(workers) as pool:
-        pending = {p:purges.submit(refresh,p) for p in changed} if purge and not retry else {}
-        def verified(job):
-            path, key, _ = job
-            if key=="gcore" and path in pending:
-                pending[path].result()
-            return check(job)
-        for p,key,row in pool.map(verified,tasks):
+        def submit(job):
+            return pool.submit(check,job)
+
+        def record(future):
+            p,key,row=future.result()
             report["measurements"][p][key]=row
-        if pending:
-            report["purge"] = {p:future.result() for p,future in pending.items()}
+            if confirm_after is not None and row["state"]=="confirming":
+                matched_at=dt.datetime.fromisoformat(row["time"]).timestamp()
+                confirmations.append((matched_at+confirm_after,(p,key,row)))
+
+        # SHA and Raw do not depend on the branch cache. Drain refreshes in
+        # bounded batches and reduce concurrency immediately on throttling.
+        futures=[]
+        for job in tasks:
+            if job[0] in queue and job[1] in ("gcore","fastly","cdn"):
+                gated[job[0]].append(job)
+            else:
+                futures.append(submit(job))
+        width=5
+        strikes=0
+        while queue:
+            if strikes>=3 or time.monotonic()+16>=deadline:
+                for path in queue:
+                    report["purge"].setdefault(path,"deferred")
+                    futures.extend(map(submit,gated[path]))
+                break
+            batch,queue=queue[:width],queue[width:]
+            limited=False
+            for path,state in zip(batch,purges.map(refresh,batch)):
+                attempts[path]=attempts.get(path,0)+1
+                report["purge"][path]=state
+                limited |= state in ("throttled","error")
+                futures.extend(map(submit,gated[path]))
+            if limited:
+                width=max(1,width//2)
+                strikes+=1
+                if queue:
+                    time.sleep(2**strikes)
+            else:
+                width=min(5,width+1)
+                strikes=0
+        for future in concurrent.futures.as_completed(futures):
+            record(future)
+        # Only repeat the first matching responses, within this release.
+        second=[]
+        for due,job in sorted(confirmations,key=lambda item:item[0]):
+            delay=max(0,due-time.time())
+            if time.monotonic()+delay+24>=deadline:
+                break
+            time.sleep(delay)
+            second.append(submit(job))
+        for future in second:
+            record(future)
+    report["quick_checks"]=len(second)
     report["checked_at"]=timestamp()
     summarize(report)
     return report

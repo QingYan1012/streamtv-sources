@@ -91,7 +91,7 @@ def qr_gallery(root, available, t, provider):
     for key in available:
         name = ("live" if key=="live" else "playlists/"+key)+".m3u"
         mirror = provider(name)
-        if mirror == "pinned":
+        if mirror in ("pinned","fastly_sha"):
             mirror = "smart"
         src = f"docs/qr/{key}.png" if mirror=="gcore" else f"docs/qr/{mirror}/{key}.png"
         if (root / src).is_file():
@@ -388,7 +388,7 @@ def delivery(root,status,t,raw):
     if not data or data.get("release") != status.get("updated_at"):
         return [t("Gcore CDN 本轮待核验，建议使用 GitHub Raw。|Gcore CDN check pending. Use GitHub Raw.|Gcore CDN 確認待ち。GitHub Raw を利用してください。|Gcore CDN 확인 대기 중. GitHub Raw를 이용하세요.")]
     issues = data["failures"]
-    label = t("与发布文件一致|matching files|ファイル一致|파일 일치")
+    label = t("可推荐|eligible|推奨可能|추천 가능")
     checked = stamp(data["checked_at"])
     total = data["total"]
     result = [f"**Gcore CDN** · {total-len(issues)}/{total} {label} · {checked} UTC+8 · [JSON](docs/dashboard/delivery.json)"]
@@ -403,6 +403,19 @@ def delivery(root,status,t,raw):
             recovered = stamp(info["recovered"]) if info["recovered"] else "—"
             lines.append(f"| {smart.NAMES[key]} | {info['ok']}/{info['total']} | {data['preferred'].get(key,0)} | {latency} | {age} | {info['max_errors']} | {recovered} |")
         result.extend([chr(10).join(lines),t("连续两次校验通过后恢复推荐。SHA 为当轮快照，长期订阅请使用固定入口。|Mirrors return after two successful checks. SHA links are snapshots. Subscribe via Pages.|2 回合格で復帰します。SHA は当回限りです。継続利用は Pages へ。|두 번 연속 통과 후 복구됩니다. SHA는 단일 버전이며 구독은 Pages를 사용하세요.")+" · [30d JSON](docs/dashboard/mirror-history.json)"])
+        if any("match_pct" in x for x in data["health"].values()):
+            labels = [t(x) for x in ("镜像|Mirror|ミラー|미러","内容匹配|Matched|一致率|일치율",
+                "可推荐|Eligible|推奨可能|추천 가능","变更匹配|Changed match|変更分一致|변경 일치",
+                "待确认|Confirming|確認中|확인 중","最大落后轮数|Max releases behind|最大遅延回数|최대 지연 회차",
+                "请求错误|Request errors|通信エラー|요청 오류","30 天平均恢复|30d mean recovery|30 日平均復旧|30일 평균 복구")]
+            rows = ["| "+" | ".join(labels)+" |","|"+"---|"*len(labels)]
+            for k,x in data["health"].items():
+                def metric(field,unit="%"):
+                    return str(x[field])+unit if x.get(field) is not None else "—"
+                errors = ", ".join(f"{e} × {n}" for e,n in x.get("errors_by_type",{}).items())
+                rows.append("| "+" | ".join([smart.NAMES[k],metric("match_pct"),metric("eligible_pct"),
+                    metric("changed_pct"),str(x["confirming"]),metric("max_lag",""),errors or "—",metric("recovery_mean"," s")])+" |")
+            result.append(chr(10).join(rows))
         if data.get("ranking"):
             result.append(t("近七轮同步率|Last seven releases|直近 7 回の同期率|최근 7회 동기화율")+" · "+
                           " / ".join(f"{smart.NAMES[k]} {data['recent_pct'][k]}%" for k in data["ranking"]))

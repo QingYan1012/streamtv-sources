@@ -159,7 +159,7 @@
     <section class="card" style="margin-bottom:16px">
       <h3>镜像健康度 <a href="routes.json" style="font-size:12px">路由清单</a></h3>
       <div id="mirrorTime">暂无本轮镜像数据</div>
-      <div style="overflow-x:auto"><table><thead><tr><th>镜像</th><th>通过</th><th>首选</th><th>耗时中位数</th><th>最大缓存年龄</th><th>最长连续失败</th><th>待二次确认</th><th>最近恢复</th><th>近七轮同步率</th><th>30 天恢复中位数</th></tr></thead><tbody id="mirrorRows"></tbody></table></div>
+      <div style="overflow-x:auto"><table><thead><tr><th>镜像</th><th>可推荐</th><th>内容匹配</th><th>变更匹配</th><th>最大落后轮数</th><th>请求错误</th><th>30 天平均恢复</th><th>首选</th><th>耗时中位数</th><th>最大缓存年龄</th><th>最长连续失败</th><th>待二次确认</th><th>最近恢复</th><th>近七轮同步率</th><th>30 天恢复中位数</th></tr></thead><tbody id="mirrorRows"></tbody></table></div>
       <small>连续两次通过后恢复推荐。SHA 仅供当轮下载，长期使用请复制固定入口。</small>
     </section>
     <div id="regionSummary" style="line-height:1.8;margin:0 0 14px;white-space:pre-line"></div>
@@ -228,12 +228,12 @@ let allChannels = [], filteredChannels = [], activeGroup = "", renderLimit = 200
 
 const fixedBase = "https://qingyan1012.github.io/streamtv-sources/smart/";
 let publicationSHA = "";
-const names = {cdn:"jsDelivr",pinned:"Gcore SHA",gcore:"Gcore", raw:"GitHub Raw", fastly:"Fastly", smart:"固定入口", pages:"Pages", local:"本地"};
+const names = {cdn:"jsDelivr",pinned:"Gcore SHA",fastly_sha:"Fastly SHA",gcore:"Gcore", raw:"GitHub Raw", fastly:"Fastly", smart:"固定入口", pages:"Pages", local:"本地"};
 let routes = {}, currentPath = "", requestId = 0;
 const overrides = new Map();
 function providers(path) {
   const selected = document.getElementById("mirrorSelect").value;
-  const preferred = routes[path]?.order?.filter(m=>["gcore","raw","fastly","cdn","pinned","smart"].includes(m) && (m!=="pinned" || publicationSHA)) || ["raw","smart"];
+  const preferred = routes[path]?.order?.filter(m=>["gcore","raw","fastly","cdn","pinned","fastly_sha","smart"].includes(m) && (!["pinned","fastly_sha"].includes(m) || publicationSHA)) || ["raw","smart"];
   return [...new Set([selected==="auto" ? overrides.get(path) : selected,...preferred,routes[path] && !routes[path].smart ? null : "smart"].filter(Boolean))];
 }
 function address(path,rank=0) {
@@ -246,6 +246,7 @@ function baseUrl(mirror) {
   if (m === "pages") return "https://qingyan1012.github.io/streamtv-sources/";
   if (m === "local") return "./";
   if (m === "cdn") return "https://cdn.jsdelivr.net/gh/"+REPO+"@"+BRANCH+"/";
+  if (m === "fastly_sha" && publicationSHA) return "https://fastly.jsdelivr.net/gh/"+REPO+"@"+publicationSHA+"/";
   if (m === "pinned" && publicationSHA) return "https://gcore.jsdelivr.net/gh/"+REPO+"@"+publicationSHA+"/";
   if (m === "gcore") return `https://gcore.jsdelivr.net/gh/${REPO}@${BRANCH}/`;
   if (m === "fastly") return `https://fastly.jsdelivr.net/gh/${REPO}@${BRANCH}/`;
@@ -531,7 +532,7 @@ function latestManifest(page, report) {
   for (const [path, sha256] of Object.entries(report.hashes)) {
     if (!/^[a-f0-9]{64}$/.test(sha256)) return page;
     const old = page?.files?.[path];
-    const allowed = ["gcore","raw","fastly","cdn","pinned"];
+    const allowed = ["gcore","raw","fastly","cdn","pinned","fastly_sha"];
     const ranking = Array.isArray(report.ranking) && report.ranking.length ? report.ranking : allowed;
     const order = ranking.filter(k=>allowed.includes(k) && report.measurements[path]?.[k]?.state==="ok");
     const smart = old?.sha256===sha256 ? old.smart : null;
@@ -572,7 +573,10 @@ async function initPortal() {
           document.getElementById("mirrorTime").textContent = "最近检查 · 北京时间 "+localTime(manifest.checked_at);
           document.getElementById("mirrorRows").innerHTML = Object.entries(manifest.health).sort((a,b)=>
             (a[1].recovery_median??Infinity)-(b[1].recovery_median??Infinity)).map(([key,x])=>{
-            const fields=[names[key], x.ok+"/"+x.total, manifest.preferred?.[key]??0,
+            const fields=[names[key], x.ok+"/"+x.total,
+              x.match_pct==null?"—":x.match_pct+"%",x.changed_pct==null?"—":x.changed_pct+"%",
+              x.max_lag??"—",Object.entries(x.errors_by_type||{}).map(([k,n])=>k+" × "+n).join(", ")||"—",
+              x.recovery_mean==null?"—":x.recovery_mean+" 秒",manifest.preferred?.[key]??0,
               x.p50_ms==null?"—":x.p50_ms+" ms",x.max_age==null?"—":Math.floor(x.max_age/60)+" 分钟",
               x.max_errors,x.confirming,localTime(x.recovered),
               manifest.recent_pct?.[key]==null?"—":manifest.recent_pct[key]+"%",

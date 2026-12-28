@@ -43,7 +43,7 @@ class SmartTests(unittest.TestCase):
         args=({self.path:b"ok"},smart.REPO,"main","f"*40,"now")
         good=lambda url:(b"ok",1)
         data=mh.scan(*args,self.report,fetch=good)
-        self.assertEqual(smart.order(data,self.path),["raw","fastly","cdn","pinned","smart"])
+        self.assertEqual(smart.order(data,self.path),["raw","fastly","cdn","pinned","fastly_sha","smart"])
         self.assertTrue(smart.bases(revision=data["revision"])["pinned"].endswith("@"+"f"*40))
         data=mh.scan(*args,data,fetch=good,retry=True)
         self.assertEqual(smart.order(data,self.path)[0],"gcore")
@@ -51,7 +51,7 @@ class SmartTests(unittest.TestCase):
         data["measurements"][self.path]["gcore"]["state"]="mismatch"
         data["measurements"][self.path]["raw"]["state"]="unavailable"
         data["measurements"][self.path]["fastly"]["state"]="pending"
-        self.assertEqual(smart.order(data,self.path),["cdn","pinned","smart"])
+        self.assertEqual(smart.order(data,self.path),["cdn","pinned","fastly_sha","smart"])
 
     def test_fixed(self):
         site = self.root/"output"
