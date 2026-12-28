@@ -233,6 +233,20 @@ jobs:
             git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
           fi
 
+  arm-rechecks:
+    needs: publish
+    if: github.ref == 'refs/heads/main' && needs.publish.result == 'success'
+    permissions:
+      actions: write
+      contents: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Start an independent timer even when the watchdog dispatched this release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run mirror-rechecks.yml -R "$GITHUB_REPOSITORY" --ref main
+
   recheck:
     outputs:
       changed: ${{ steps.refresh.outputs.changed }}
