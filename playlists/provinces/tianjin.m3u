@@ -1,77 +1,79 @@
 #EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/tianjin.m3u"
-#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86%E5%A4%AE%E8%A7%86.png" x-bitrate="3498kbps" x-resolution="1920x1080" group-title="央视频道",天津卫视【央视】
-http://115.29.242.38:9008/relay/ysp-tjws.m3u8
+#EXTINF:-1 tvg-name="[BD]天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/bd%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" x-bitrate="1029kbps" x-resolution="1280x720" group-title="卫视频道",[BD]天津卫视
+https://epg.pw/stream/5130db2a0db7213cccda6a66743eccb8ca7db6b5b8c54e87636fdd0b694ce979.ctv
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" x-bitrate="10559kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视
+http://183.11.239.36:808/hls/42/index.m3u8
 #EXTINF:-1 tvg-id="141" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" x-bitrate="8809kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视
 http://120.238.84.45:9901/tsfile/live/1051_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="130" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" x-bitrate="8684kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视
 http://59.172.112.202:8000/hls/26/index.m3u8
 #EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" x-bitrate="8071kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视
 http://183.129.255.66:8480/hls/42/index.m3u8
-#EXTINF:-1 tvg-id="77" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视
-http://171.105.179.47:4022/udp/239.81.0.113:4056
-#EXTINF:-1 tvg-id="68" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视
-http://121.29.90.151:7077/rtp/239.253.92.91:8021
 #EXTINF:-1 tvg-id="192" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视
 http://223.10.164.163:8459/udp/239.1.1.46:8046
+#EXTINF:-1 tvg-id="68" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视
+http://121.29.90.151:7077/rtp/239.253.92.91:8021
+#EXTINF:-1 tvg-id="77" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视
+http://171.105.179.47:4022/udp/239.81.0.113:4056
 #EXTINF:-1 tvg-id="62" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视
 http://1.192.243.95:8188/rtp/239.16.20.96:10960
 #EXTINF:-1 tvg-id="70" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视
 http://202.99.136.208:8188/rtp/239.253.92.91:8021
-#EXTINF:-1 tvg-id="12" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视
-http://219.139.231.220:8989/rtp/239.69.1.68:10048
 #EXTINF:-1 tvg-id="1" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视
 http://220.169.100.41:10087/udp/239.76.253.185:9000
 #EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" x-bitrate="6432kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视
 http://120.198.95.220:9901/tsfile/live/1067_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjwshd
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视
+http://107.150.60.122/live/tjwshd.m3u8
 #EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" x-bitrate="3768kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视
 http://204.12.221.218:8181/3m1080p/tjws.m3u8
 #EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" x-bitrate="3581kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视
 http://173.208.212.130:8181/720p/tjws.m3u8
 #EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" x-bitrate="3643kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视
 http://198.204.228.26/live/tjwshd.m3u8
-#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" x-bitrate="3350kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视
-http://38.75.136.137:98/gslb/dsdqpub/tjwshd.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" x-bitrate="3471kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视
-http://107.150.60.122/live/tjwshd.m3u8
-#EXTINF:-1 tvg-id="119" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" x-bitrate="3479kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视
+#EXTINF:-1 tvg-id="119" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" x-bitrate="3528kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视
 http://192.151.150.154/live/tjwshd.m3u8
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" x-bitrate="3350kbps" x-resolution="1280x720" group-title="卫视频道",天津卫视
+http://38.75.136.137:98/gslb/dsdqpub/tjwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" x-bitrate="2513kbps" x-resolution="1280x720" group-title="卫视频道",天津卫视
+http://36.136.38.87:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="121" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" x-bitrate="3711kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视
 http://sagrad.org:8181/3m1080p/tjws.m3u8
-#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" x-bitrate="2483kbps" x-resolution="1280x720" group-title="卫视频道",天津卫视
-http://36.136.38.87:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="💚天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%F0%9F%92%9A%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",💚天津卫视
 http://60.30.67.44:8834/udp/225.1.1.111:5002
 #EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://live.fanmingming.cn/tv/天津卫视.png" x-bitrate="11130kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视 [968ms]
 http://111.61.236.247:9081/hls/29/index.m3u8
 #EXTINF:-1 tvg-name="天津卫视HD" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86hd.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视HD
 http://222.92.158.110:9889/rtp/239.49.8.35:8620
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视HD" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86hd.png" group-title="卫视频道",天津卫视HD
+http://222.92.94.26:9889/rtp/239.49.8.35:8620
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86%E5%A4%A9%E6%B4%A5.png" x-bitrate="3590kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视【天津】
+http://201.5.97.247:1905/proxy/tianjin-satellite.m3u8
 #EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86%E5%A4%A9%E6%B4%A5.png" x-bitrate="3664kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视【天津】
 http://106.54.17.86:1905/proxy/tianjin-satellite.m3u8
-#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86%E5%A4%A9%E6%B4%A5.png" x-bitrate="3414kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视【天津】
-http://39.108.121.82:7004/proxy/tianjin-satellite.m3u8
-#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86%E5%A4%A9%E6%B4%A5.png" x-bitrate="3450kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视【天津】
-http://114.66.28.184:28804/proxy/tianjin-satellite.m3u8
-#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86%E5%A4%A9%E6%B4%A5.png" x-bitrate="3427kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视【天津】
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86%E5%A4%A9%E6%B4%A5.png" x-bitrate="3622kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视【天津】
 http://123.115.207.84:5001/proxy/tianjin-satellite.m3u8
-#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86%E5%A4%A9%E6%B4%A5.png" x-bitrate="3553kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视【天津】
-http://a.shushan.win:1905/proxy/tianjin-satellite.m3u8
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86%E5%A4%A9%E6%B4%A5.png" x-bitrate="3590kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视【天津】
+http://1.14.201.195:1905/proxy/tianjin-satellite.m3u8
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86%E5%A4%A9%E6%B4%A5.png" x-bitrate="3667kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视【天津】
+http://114.66.28.184:28804/proxy/tianjin-satellite.m3u8
 #EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86%E5%A4%A9%E6%B4%A5.png" x-bitrate="3753kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视【天津】
 http://ytwwtp.vicp.net:1905/proxy/tianjin-satellite.m3u8
-#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86%E5%A4%A9%E6%B4%A5.png" x-bitrate="3710kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视【天津】
-http://45.114.109.148:1905/proxy/tianjin-satellite.m3u8
 #EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86%E5%A4%A9%E6%B4%A5.png" x-bitrate="3555kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视【天津】
 http://116.230.255.241:4010/proxy/tianjin-satellite.m3u8
-#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86%E5%A4%A9%E6%B4%A5.png" x-bitrate="3354kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视【天津】
-http://1.14.201.195:1905/proxy/tianjin-satellite.m3u8
-#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86%E5%A4%A9%E6%B4%A5.png" x-bitrate="3684kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视【天津】
-https://tv.ygo233.top/proxy/tianjin-satellite.m3u8
-#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86%E5%A4%A9%E6%B4%A5.png" x-bitrate="3555kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视【天津】
-http://201.5.97.247:1905/proxy/tianjin-satellite.m3u8
-#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86%E5%A4%A9%E6%B4%A5.png" x-bitrate="3662kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视【天津】
-http://120.33.232.246:5000/proxy/tianjin-satellite.m3u8
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86%E5%A4%A9%E6%B4%A5.png" x-bitrate="3627kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视【天津】
+http://39.108.121.82:7004/proxy/tianjin-satellite.m3u8
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86%E5%A4%A9%E6%B4%A5.png" x-bitrate="3455kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视【天津】
+http://43.155.30.104:31524/proxy/tianjin-satellite.m3u8
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86%E5%A4%A9%E6%B4%A5.png" x-bitrate="3553kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视【天津】
+http://a.shushan.win:1905/proxy/tianjin-satellite.m3u8
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86%E5%A4%A9%E6%B4%A5.png" x-bitrate="3625kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视【天津】
+http://45.114.109.132:1905/proxy/tianjin-satellite.m3u8
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86%E5%A4%A9%E6%B4%A5.png" x-bitrate="3710kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视【天津】
+http://45.114.109.148:1905/proxy/tianjin-satellite.m3u8
 #EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86%E5%A4%AE%E5%8D%AB%E5%BF%AB%E6%92%AD.png" x-resolution="1920x1080" group-title="卫视频道",天津卫视【央卫快播】
 http://103.38.82.178:5009/hls/1099369.m3u8
 #EXTINF:-1 tvg-name="天津卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",天津卫视4K
@@ -110,38 +112,46 @@ http://38.75.136.137:98/gslb/dsdqpub/tjtv5.m3u8?auth=testpub
 http://173.208.212.130:8181/720p/tjtv5.m3u8
 #EXTINF:-1 tvg-id="7" tvg-name="天津体育频道" tvg-logo="./pic/logos天津体育.png" x-bitrate="12113kbps" x-resolution="1920x1080" group-title="体育赛事",天津体育频道
 http://ak.cj022.com:10080/hls/6/index.m3u8
-#EXTINF:-1 tvg-id="天津体育" tvg-name="天津体育" tvg-logo="https://live.fanmingming.cn/tv/天津体育.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="体育赛事",天津体育频道
+#EXTINF:-1 tvg-id="天津体育" tvg-name="天津体育频道" tvg-logo="https://live.fanmingming.cn/tv/天津体育.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="体育赛事",天津体育频道
 http://60.30.67.44:8834/rtp/225.1.1.122:5002
 #EXTINF:-1 tvg-name="天津体育频道" tvg-logo="./pic/logos天津体育.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="体育赛事",天津体育频道
 http://117.9.45.2:4022/rtp/225.1.1.122:5002
-#EXTINF:-1 tvg-name="天津体育频道" tvg-logo="./pic/logos天津体育.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="体育赛事",天津体育频道
-http://117.9.44.54:8188/rtp/225.1.1.122:5002
 #EXTINF:-1 tvg-name="天津体育频道" tvg-logo="./pic/logos天津体育.png" x-resolution="1920x1080" group-title="体育赛事",天津体育频道
 http://117.8.142.103:8834/rtp/225.1.1.122:5002
 #EXTINF:-1 tvg-name="天津体育频道" tvg-logo="./pic/logos天津体育.png" group-title="体育赛事",天津体育频道
 http://117.8.142.28:8834/rtp/225.1.1.122:5002
-#EXTINF:-1 tvg-id="天津体育" tvg-name="天津体育" tvg-logo="http://39.108.121.82:7004/logo-cache/355dde394b85b8b03e40.jpg?v=1797946277375&from=source" x-bitrate="2058kbps" x-resolution="1280x720" group-title="体育赛事",天津体育【天津】
+#EXTINF:-1 tvg-name="天津体育频道" tvg-logo="./pic/logos天津体育.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="体育赛事",天津体育频道
+http://117.9.44.54:8188/rtp/225.1.1.122:5002
+#EXTINF:-1 tvg-id="天津体育" tvg-name="天津体育频道" tvg-logo="https://live.fanmingming.cn/tv/天津体育.png" group-title="体育赛事",天津体育频道
+http://60.30.67.45:8834/rtp/225.1.1.122:5002
+#EXTINF:-1 tvg-id="天津体育" tvg-name="天津体育" tvg-logo="http://39.108.121.82:7004/logo-cache/355dde394b85b8b03e40.jpg?v=1797946277375&from=source" x-bitrate="2459kbps" x-resolution="1280x720" group-title="体育赛事",天津体育【天津】
 http://39.108.121.82:7004/proxy/tianjin-sports.m3u8
-#EXTINF:-1 tvg-id="天津体育" tvg-name="天津体育" tvg-logo="http://43.155.30.104:31524/logo-cache/355dde394b85b8b03e40.jpg?v=1798016678980&from=source" x-bitrate="1737kbps" x-resolution="1280x720" group-title="体育赛事",天津体育【天津】
+#EXTINF:-1 tvg-id="天津体育" tvg-name="天津体育" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/355dde394b85b8b03e40.jpg?v=1798387814315&from=source" x-bitrate="2426kbps" x-resolution="1280x720" group-title="体育赛事",天津体育【天津】
+http://ytwwtp.vicp.net:1905/proxy/tianjin-sports.m3u8
+#EXTINF:-1 tvg-id="天津体育" tvg-name="天津体育" tvg-logo="http://43.155.30.104:31524/logo-cache/355dde394b85b8b03e40.jpg?v=1798016678980&from=source" x-bitrate="2176kbps" x-resolution="1280x720" group-title="体育赛事",天津体育【天津】
 http://43.155.30.104:31524/proxy/tianjin-sports.m3u8
+#EXTINF:-1 tvg-id="天津体育" tvg-name="天津体育" tvg-logo="http://123.115.207.84:5001/logo-cache/355dde394b85b8b03e40.jpg?v=1798115527328&from=source" x-bitrate="2129kbps" x-resolution="1280x720" group-title="体育赛事",天津体育【天津】
+http://123.115.207.84:5001/proxy/tianjin-sports.m3u8
 #EXTINF:-1 tvg-id="天津体育" tvg-name="天津体育" tvg-logo="http://1.14.201.195:1905/logo-cache/355dde394b85b8b03e40.jpg?v=1797833342207&from=source" x-bitrate="2021kbps" x-resolution="1280x720" group-title="体育赛事",天津体育【天津】
 http://1.14.201.195:1905/proxy/tianjin-sports.m3u8
-#EXTINF:-1 tvg-id="天津体育" tvg-name="天津体育" tvg-logo="http://106.54.17.86:1905/logo-cache/355dde394b85b8b03e40.jpg?v=1798027694910&from=source" x-bitrate="1917kbps" x-resolution="1280x720" group-title="体育赛事",天津体育【天津】
+#EXTINF:-1 tvg-id="天津体育" tvg-name="天津体育" tvg-logo="http://106.54.17.86:1905/logo-cache/355dde394b85b8b03e40.jpg?v=1798027694910&from=source" x-bitrate="2018kbps" x-resolution="1280x720" group-title="体育赛事",天津体育【天津】
 http://106.54.17.86:1905/proxy/tianjin-sports.m3u8
-#EXTINF:-1 tvg-id="天津体育" tvg-name="天津体育" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/355dde394b85b8b03e40.jpg?v=1798387814315&from=source" x-bitrate="2162kbps" x-resolution="1280x720" group-title="体育赛事",天津体育【天津】
-http://ytwwtp.vicp.net:1905/proxy/tianjin-sports.m3u8
-#EXTINF:-1 tvg-id="天津体育" tvg-name="天津体育" tvg-logo="https://tv.ygo233.top/logo-cache/355dde394b85b8b03e40.jpg?v=1797879794991&from=source" x-bitrate="1761kbps" x-resolution="1280x720" group-title="体育赛事",天津体育【天津】
-https://tv.ygo233.top/proxy/tianjin-sports.m3u8
-#EXTINF:-1 tvg-id="天津体育" tvg-name="天津体育" tvg-logo="http://123.115.207.84:5001/logo-cache/355dde394b85b8b03e40.jpg?v=1798115527328&from=source" x-bitrate="2021kbps" x-resolution="1280x720" group-title="体育赛事",天津体育【天津】
-http://123.115.207.84:5001/proxy/tianjin-sports.m3u8
+#EXTINF:-1 tvg-id="天津体育" tvg-name="天津体育" tvg-logo="http://45.114.109.132:1905/logo-cache/355dde394b85b8b03e40.jpg?v=1797882638778&from=source" x-bitrate="1969kbps" x-resolution="1280x720" group-title="体育赛事",天津体育【天津】
+http://45.114.109.132:1905/proxy/tianjin-sports.m3u8
 #EXTINF:-1 tvg-id="天津体育" tvg-name="天津体育" tvg-logo="http://114.66.28.184:28804/logo-cache/355dde394b85b8b03e40.jpg?v=1798265323164&from=source" x-bitrate="1931kbps" x-resolution="1280x720" group-title="体育赛事",天津体育【天津】
 http://114.66.28.184:28804/proxy/tianjin-sports.m3u8
+#EXTINF:-1 tvg-id="天津体育" tvg-name="天津体育" tvg-logo="http://45.114.109.148:1905/logo-cache/355dde394b85b8b03e40.jpg?v=1797882638778&from=source" x-bitrate="2081kbps" x-resolution="1280x720" group-title="体育赛事",天津体育【天津】
+http://45.114.109.148:1905/proxy/tianjin-sports.m3u8
 #EXTINF:-1 tvg-id="天津体育" tvg-name="天津体育" tvg-logo="http://201.5.97.247:1905/logo-cache/355dde394b85b8b03e40.jpg?v=1797882638778&from=source" x-bitrate="1839kbps" x-resolution="1280x720" group-title="体育赛事",天津体育【天津】
 http://201.5.97.247:1905/proxy/tianjin-sports.m3u8
-#EXTINF:-1 tvg-id="天津体育" tvg-name="天津体育" tvg-logo="http://a.shushan.win:1905/logo-cache/355dde394b85b8b03e40.jpg?v=1797549218615&from=source" x-bitrate="1969kbps" x-resolution="1280x720" group-title="体育赛事",天津体育【体育】
+#EXTINF:-1 tvg-id="天津体育" tvg-name="天津体育" tvg-logo="http://116.230.255.241:4010/logo-cache/355dde394b85b8b03e40.jpg?v=1797868222584&from=source" x-bitrate="1978kbps" x-resolution="1280x720" group-title="体育赛事",天津体育【天津】
+http://116.230.255.241:4010/proxy/tianjin-sports.m3u8
+#EXTINF:-1 tvg-id="天津体育" tvg-name="天津体育" tvg-logo="http://a.shushan.win:1905/logo-cache/355dde394b85b8b03e40.jpg?v=1797549218615&from=source" x-bitrate="2208kbps" x-resolution="1280x720" group-title="体育赛事",天津体育【体育】
 http://a.shushan.win:1905/proxy/tianjin-sports.m3u8
-#EXTINF:-1 tvg-name="天津科教" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",天津科教
+#EXTINF:-1 tvg-name="天津科教" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/天津科教.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",天津科教
 http://60.30.67.45:8834/udp/225.1.1.129:5002
+#EXTINF:-1 tvg-name="天津科教" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/天津科教.png" group-title="新闻财经",天津科教
+http://lanfenggood.cn:4022/udp/225.1.1.129:5002
 #EXTINF:-1 tvg-id="天津新闻" tvg-name="天津新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%A4%A9%E6%B4%A5%E6%96%B0%E9%97%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",天津新闻
 http://60.30.67.45:8834/udp/225.1.1.130:5002
 #EXTINF:-1 tvg-name="天津新闻" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/天津新闻.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="新闻财经",天津新闻
@@ -152,59 +162,59 @@ http://192.151.150.154/live/tjtv1.m3u8
 http://204.12.221.218:8181/3m1080p/tjtv1.m3u8
 #EXTINF:-1 tvg-id="天津新闻" tvg-name="天津新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津新闻.png" x-bitrate="2642kbps" x-resolution="1280x720" group-title="新闻财经",天津新闻
 http://38.75.136.137:98/gslb/dsdqbv/tjtv1.m3u8?auth=test20251009
-#EXTINF:-1 tvg-id="天津新闻" tvg-name="天津新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津新闻.png" x-bitrate="1995kbps" x-resolution="1280x720" group-title="新闻财经",天津新闻
-http://107.150.60.122/live/tjtv1.m3u8
 #EXTINF:-1 tvg-id="天津新闻" tvg-name="天津新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%A4%A9%E6%B4%A5%E6%96%B0%E9%97%BB.png" x-bitrate="1497kbps" x-resolution="1280x720" group-title="新闻财经",天津新闻
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjtv1
+#EXTINF:-1 tvg-id="天津新闻" tvg-name="天津新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津新闻.png" x-bitrate="1995kbps" x-resolution="1280x720" group-title="新闻财经",天津新闻
+http://107.150.60.122/live/tjtv1.m3u8
 #EXTINF:-1 tvg-id="天津新闻" tvg-name="天津新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津新闻.png" x-bitrate="2388kbps" x-resolution="1280x720" group-title="新闻财经",天津新闻
 http://sagrad.org:8181/3m1080p/tjtv1.m3u8
 #EXTINF:-1 tvg-id="天津新闻" tvg-name="天津新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%A4%A9%E6%B4%A5%E6%96%B0%E9%97%BB.png" x-bitrate="8200kbps" x-resolution="1280x720" group-title="新闻财经",天津新闻
 http://8.138.7.223/so/tool/live/20261205082325_00008.m3u8
-#EXTINF:-1 tvg-id="天津新闻" tvg-name="天津新闻" tvg-logo="http://120.33.232.246:5000/logo-cache/637667a61605624f85df.jpg?v=1798241561864&from=source" x-bitrate="2560kbps" x-resolution="1280x720" group-title="新闻财经",天津新闻
-http://120.33.232.246:5000/proxy/tianjin-news.m3u8
 #EXTINF:-1 tvg-id="天津新闻" tvg-name="天津新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津新闻.png" x-bitrate="2289kbps" x-resolution="1280x720" group-title="新闻财经",天津新闻
 http://173.208.212.130:8181/720p/tjtv1.m3u8
-#EXTINF:-1 tvg-id="天津新闻" tvg-name="天津新闻频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%A4%A9%E6%B4%A5%E6%96%B0%E9%97%BB.png" x-bitrate="1156kbps" x-resolution="1280x720" group-title="新闻财经",天津新闻
+#EXTINF:-1 tvg-id="天津新闻" tvg-name="天津新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%A4%A9%E6%B4%A5%E6%96%B0%E9%97%BB.png" x-bitrate="1794kbps" x-resolution="1280x720" group-title="新闻财经",天津新闻
 http://38.75.136.137:98/gslb/dsdqpub/tjtv1.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="天津新闻|澜露直播" x-bitrate="11942kbps" x-resolution="1920x1080" group-title="新闻财经",天津新闻|澜露直播
 http://ak.cj022.com:10080/hls/2/index.m3u8
-#EXTINF:-1 tvg-id="天津新闻" tvg-name="天津新闻" tvg-logo="https://live.fanmingming.cn/tv/天津新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",天津新闻频道
+#EXTINF:-1 tvg-id="天津新闻" tvg-name="天津新闻频道" tvg-logo="https://live.fanmingming.cn/tv/天津新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",天津新闻频道
 http://60.30.67.45:8834/rtp/225.1.1.130:5002
 #EXTINF:-1 tvg-name="天津新闻频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",天津新闻频道
 http://168250.xyz:1111/rtp/239.5.1.30:5000
-#EXTINF:-1 tvg-name="天津新闻频道" tvg-logo="https://live.fanmingming.cn/tv/天津新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",天津新闻频道
-http://117.9.44.54:8188/rtp/225.1.1.130:5002
 #EXTINF:-1 tvg-name="天津新闻频道" tvg-logo="https://live.fanmingming.cn/tv/天津新闻.png" group-title="新闻财经",天津新闻频道
 http://117.9.45.2:4022/rtp/225.1.1.130:5002
 #EXTINF:-1 tvg-name="天津新闻频道" tvg-logo="https://live.fanmingming.cn/tv/天津新闻.png" group-title="新闻财经",天津新闻频道
-http://117.8.142.103:8834/rtp/225.1.1.130:5002
-#EXTINF:-1 tvg-name="天津新闻频道" tvg-logo="https://live.fanmingming.cn/tv/天津新闻.png" group-title="新闻财经",天津新闻频道
 http://117.8.142.28:8834/rtp/225.1.1.130:5002
-#EXTINF:-1 tvg-id="天津新闻" tvg-name="天津新闻" tvg-logo="https://live.fanmingming.cn/tv/天津新闻.png" group-title="新闻财经",天津新闻频道
+#EXTINF:-1 tvg-name="天津新闻频道" tvg-logo="https://live.fanmingming.cn/tv/天津新闻.png" group-title="新闻财经",天津新闻频道
+http://117.8.142.103:8834/rtp/225.1.1.130:5002
+#EXTINF:-1 tvg-name="天津新闻频道" tvg-logo="https://live.fanmingming.cn/tv/天津新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",天津新闻频道
+http://117.9.44.54:8188/rtp/225.1.1.130:5002
+#EXTINF:-1 tvg-id="天津新闻" tvg-name="天津新闻频道" tvg-logo="https://live.fanmingming.cn/tv/天津新闻.png" group-title="新闻财经",天津新闻频道
 http://60.30.67.44:8834/rtp/225.1.1.130:5002
 #EXTINF:-1 tvg-id="天津新闻" tvg-name="天津新闻" tvg-logo="http://39.108.121.82:7004/logo-cache/637667a61605624f85df.jpg?v=1797946277375&from=source" x-bitrate="3403kbps" x-resolution="1280x720" group-title="新闻财经",天津新闻【天津】
 http://39.108.121.82:7004/proxy/tianjin-news.m3u8
-#EXTINF:-1 tvg-id="天津新闻" tvg-name="天津新闻" tvg-logo="http://43.155.30.104:31524/logo-cache/637667a61605624f85df.jpg?v=1797987878523&from=source" x-bitrate="1985kbps" x-resolution="1280x720" group-title="新闻财经",天津新闻【天津】
-http://43.155.30.104:31524/proxy/tianjin-news.m3u8
-#EXTINF:-1 tvg-id="天津新闻" tvg-name="天津新闻" tvg-logo="https://tv.ygo233.top/logo-cache/637667a61605624f85df.jpg?v=1797879794991&from=source" x-bitrate="1660kbps" x-resolution="1280x720" group-title="新闻财经",天津新闻【天津】
-https://tv.ygo233.top/proxy/tianjin-news.m3u8
-#EXTINF:-1 tvg-id="天津新闻" tvg-name="天津新闻" tvg-logo="http://123.115.207.84:5001/logo-cache/637667a61605624f85df.jpg?v=1798115527328&from=source" x-bitrate="1837kbps" x-resolution="1280x720" group-title="新闻财经",天津新闻【天津】
-http://123.115.207.84:5001/proxy/tianjin-news.m3u8
-#EXTINF:-1 tvg-id="天津新闻" tvg-name="天津新闻" tvg-logo="http://106.54.17.86:1905/logo-cache/637667a61605624f85df.jpg?v=1798027694910&from=source" x-bitrate="1741kbps" x-resolution="1280x720" group-title="新闻财经",天津新闻【天津】
+#EXTINF:-1 tvg-id="天津新闻" tvg-name="天津新闻" tvg-logo="http://106.54.17.86:1905/logo-cache/637667a61605624f85df.jpg?v=1798027694910&from=source" x-bitrate="1994kbps" x-resolution="1280x720" group-title="新闻财经",天津新闻【天津】
 http://106.54.17.86:1905/proxy/tianjin-news.m3u8
+#EXTINF:-1 tvg-id="天津新闻" tvg-name="天津新闻" tvg-logo="http://114.66.28.184:28804/logo-cache/637667a61605624f85df.jpg?v=1798265323164&from=source" x-bitrate="1978kbps" x-resolution="1280x720" group-title="新闻财经",天津新闻【天津】
+http://114.66.28.184:28804/proxy/tianjin-news.m3u8
+#EXTINF:-1 tvg-id="天津新闻" tvg-name="天津新闻" tvg-logo="http://116.230.255.241:4010/logo-cache/637667a61605624f85df.jpg?v=1797868222584&from=source" x-bitrate="1866kbps" x-resolution="1280x720" group-title="新闻财经",天津新闻【天津】
+http://116.230.255.241:4010/proxy/tianjin-news.m3u8
+#EXTINF:-1 tvg-id="天津新闻" tvg-name="天津新闻" tvg-logo="http://1.14.201.195:1905/logo-cache/637667a61605624f85df.jpg?v=1797833342207&from=source" x-bitrate="1906kbps" x-resolution="1280x720" group-title="新闻财经",天津新闻【天津】
+http://1.14.201.195:1905/proxy/tianjin-news.m3u8
 #EXTINF:-1 tvg-id="天津新闻" tvg-name="天津新闻" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/637667a61605624f85df.jpg?v=1798387814315&from=source" x-bitrate="2084kbps" x-resolution="1280x720" group-title="新闻财经",天津新闻【天津】
 http://ytwwtp.vicp.net:1905/proxy/tianjin-news.m3u8
+#EXTINF:-1 tvg-id="天津新闻" tvg-name="天津新闻" tvg-logo="http://43.155.30.104:31524/logo-cache/637667a61605624f85df.jpg?v=1797987878523&from=source" x-bitrate="1985kbps" x-resolution="1280x720" group-title="新闻财经",天津新闻【天津】
+http://43.155.30.104:31524/proxy/tianjin-news.m3u8
+#EXTINF:-1 tvg-id="天津新闻" tvg-name="天津新闻" tvg-logo="http://123.115.207.84:5001/logo-cache/637667a61605624f85df.jpg?v=1798115527328&from=source" x-bitrate="1837kbps" x-resolution="1280x720" group-title="新闻财经",天津新闻【天津】
+http://123.115.207.84:5001/proxy/tianjin-news.m3u8
 #EXTINF:-1 tvg-id="天津新闻" tvg-name="天津新闻" tvg-logo="http://a.shushan.win:1905/logo-cache/637667a61605624f85df.jpg?v=1797549218615&from=source" x-bitrate="1796kbps" x-resolution="1280x720" group-title="新闻财经",天津新闻【天津】
 http://a.shushan.win:1905/proxy/tianjin-news.m3u8
-#EXTINF:-1 tvg-id="天津新闻" tvg-name="天津新闻" tvg-logo="http://1.14.201.195:1905/logo-cache/637667a61605624f85df.jpg?v=1797833342207&from=source" x-bitrate="1887kbps" x-resolution="1280x720" group-title="新闻财经",天津新闻【天津】
-http://1.14.201.195:1905/proxy/tianjin-news.m3u8
-#EXTINF:-1 tvg-id="天津新闻" tvg-name="天津新闻" tvg-logo="http://45.114.109.132:1905/logo-cache/637667a61605624f85df.jpg?v=1797882638778&from=source" x-bitrate="2077kbps" x-resolution="1280x720" group-title="新闻财经",天津新闻【天津】
-http://45.114.109.132:1905/proxy/tianjin-news.m3u8
+#EXTINF:-1 tvg-id="天津新闻" tvg-name="天津新闻" tvg-logo="http://201.5.97.247:1905/logo-cache/637667a61605624f85df.jpg?v=1797882638778&from=source" x-bitrate="1069kbps" x-resolution="1280x720" group-title="新闻财经",天津新闻【天津】
+http://201.5.97.247:1905/proxy/tianjin-news.m3u8
 #EXTINF:-1 tvg-name="天津" tvg-logo="https://live.fanmingming.com/tv/%E5%A4%A9%E6%B4%A5.png" x-bitrate="10147kbps" x-resolution="1920x1080" group-title="地方频道",天津
 http://110.72.85.118:808/hls/1009/index.m3u8
 #EXTINF:-1 tvg-id="天津都市" tvg-name="天津都市" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%A4%A9%E6%B4%A5%E9%83%BD%E5%B8%82.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",天津都市
 http://60.30.67.45:8834/udp/225.1.1.128:5002
-#EXTINF:-1 tvg-id="天津都市" tvg-name="天津都市频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%A4%A9%E6%B4%A5%E9%83%BD%E5%B8%82.png" x-bitrate="1583kbps" x-resolution="1280x720" group-title="地方频道",天津都市
+#EXTINF:-1 tvg-id="天津都市" tvg-name="天津都市" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%A4%A9%E6%B4%A5%E9%83%BD%E5%B8%82.png" x-bitrate="1583kbps" x-resolution="1280x720" group-title="地方频道",天津都市
 http://38.75.136.137:98/gslb/dsdqpub/tjtv4.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="天津都市" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%A4%A9%E6%B4%A5%E9%83%BD%E5%B8%82.png" x-bitrate="1583kbps" x-resolution="1280x720" group-title="地方频道",天津都市
 http://173.208.212.130:8181/720p/tjtv4.m3u8
@@ -216,60 +226,62 @@ http://192.151.150.154/live/tjtv4.m3u8
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjtv4
 #EXTINF:-1 tvg-name="天津都市" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%A4%A9%E6%B4%A5%E9%83%BD%E5%B8%82.png" x-bitrate="8200kbps" x-resolution="1280x720" group-title="地方频道",天津都市
 http://8.138.7.223/so/tool/live/20261205082325_00011.m3u8
-#EXTINF:-1 tvg-id="天津都市" tvg-name="天津都市" tvg-logo="https://live.fanmingming.cn/tv/天津都市.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",天津都市
+#EXTINF:-1 tvg-id="天津都市" tvg-name="天津都市频道" tvg-logo="https://live.fanmingming.cn/tv/天津都市.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",天津都市
 http://60.30.67.45:8834/rtp/225.1.1.128:5002
 #EXTINF:-1 tvg-name="天津都市频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津都市.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",天津都市频道
 http://168250.xyz:1111/rtp/239.5.1.27:5000
+#EXTINF:-1 tvg-name="天津都市频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津都市.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",天津都市频道
+http://117.8.142.103:8834/rtp/225.1.1.128:5002
 #EXTINF:-1 tvg-name="天津都市频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津都市.png" group-title="地方频道",天津都市频道
 http://117.8.142.28:8834/rtp/225.1.1.128:5002
 #EXTINF:-1 tvg-name="天津都市频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津都市.png" group-title="地方频道",天津都市频道
-http://117.9.45.2:4022/rtp/225.1.1.128:5002
-#EXTINF:-1 tvg-name="天津都市频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津都市.png" group-title="地方频道",天津都市频道
 http://117.9.44.54:8188/rtp/225.1.1.128:5002
-#EXTINF:-1 tvg-id="天津都市" tvg-name="天津都市" tvg-logo="https://live.fanmingming.cn/tv/天津都市.png" group-title="地方频道",天津都市频道
+#EXTINF:-1 tvg-name="天津都市频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津都市.png" group-title="地方频道",天津都市频道
+http://117.9.45.2:4022/rtp/225.1.1.128:5002
+#EXTINF:-1 tvg-id="天津都市" tvg-name="天津都市频道" tvg-logo="https://live.fanmingming.cn/tv/天津都市.png" group-title="地方频道",天津都市频道
 http://60.30.67.44:8834/rtp/225.1.1.128:5002
-#EXTINF:-1 tvg-name="天津都市频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津都市.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",天津都市频道
-http://117.8.142.103:8834/rtp/225.1.1.128:5002
 #EXTINF:-1 tvg-id="天津都市" tvg-name="天津都市" tvg-logo="http://39.108.121.82:7004/logo-cache/c87bb271dc21e618d21d.jpg?v=1797946277375&from=source" x-bitrate="3461kbps" x-resolution="1280x720" group-title="地方频道",天津都市【天津】
 http://39.108.121.82:7004/proxy/tianjin-city.m3u8
+#EXTINF:-1 tvg-id="天津都市" tvg-name="天津都市" tvg-logo="http://1.14.201.195:1905/logo-cache/c87bb271dc21e618d21d.jpg?v=1797833342207&from=source" x-bitrate="1950kbps" x-resolution="1280x720" group-title="地方频道",天津都市【天津】
+http://1.14.201.195:1905/proxy/tianjin-city.m3u8
 #EXTINF:-1 tvg-id="天津都市" tvg-name="天津都市" tvg-logo="http://116.230.255.241:4010/logo-cache/c87bb271dc21e618d21d.jpg?v=1797868222584&from=source" x-bitrate="2028kbps" x-resolution="1280x720" group-title="地方频道",天津都市【天津】
 http://116.230.255.241:4010/proxy/tianjin-city.m3u8
-#EXTINF:-1 tvg-id="天津都市" tvg-name="天津都市" tvg-logo="http://1.14.201.195:1905/logo-cache/c87bb271dc21e618d21d.jpg?v=1797833342207&from=source" x-bitrate="1518kbps" x-resolution="1280x720" group-title="地方频道",天津都市【天津】
-http://1.14.201.195:1905/proxy/tianjin-city.m3u8
-#EXTINF:-1 tvg-id="天津都市" tvg-name="天津都市" tvg-logo="http://106.54.17.86:1905/logo-cache/c87bb271dc21e618d21d.jpg?v=1798027694910&from=source" x-bitrate="1690kbps" x-resolution="1280x720" group-title="地方频道",天津都市【天津】
+#EXTINF:-1 tvg-id="天津都市" tvg-name="天津都市" tvg-logo="http://114.66.28.184:28804/logo-cache/c87bb271dc21e618d21d.jpg?v=1798265323164&from=source" x-bitrate="1937kbps" x-resolution="1280x720" group-title="地方频道",天津都市【天津】
+http://114.66.28.184:28804/proxy/tianjin-city.m3u8
+#EXTINF:-1 tvg-id="天津都市" tvg-name="天津都市" tvg-logo="http://106.54.17.86:1905/logo-cache/c87bb271dc21e618d21d.jpg?v=1798027694910&from=source" x-bitrate="1849kbps" x-resolution="1280x720" group-title="地方频道",天津都市【天津】
 http://106.54.17.86:1905/proxy/tianjin-city.m3u8
-#EXTINF:-1 tvg-id="天津都市" tvg-name="天津都市" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/c87bb271dc21e618d21d.jpg?v=1798387814315&from=source" x-bitrate="1506kbps" x-resolution="1280x720" group-title="地方频道",天津都市【天津】
-http://ytwwtp.vicp.net:1905/proxy/tianjin-city.m3u8
-#EXTINF:-1 tvg-id="天津都市" tvg-name="天津都市" tvg-logo="http://a.shushan.win:1905/logo-cache/c87bb271dc21e618d21d.jpg?v=1797549218615&from=source" x-bitrate="1458kbps" x-resolution="1280x720" group-title="地方频道",天津都市【天津】
+#EXTINF:-1 tvg-id="天津都市" tvg-name="天津都市" tvg-logo="http://43.155.30.104:31524/logo-cache/c87bb271dc21e618d21d.jpg?v=1798045478975&from=source" x-bitrate="1940kbps" x-resolution="1280x720" group-title="地方频道",天津都市【天津】
+http://43.155.30.104:31524/proxy/tianjin-city.m3u8
+#EXTINF:-1 tvg-id="天津都市" tvg-name="天津都市" tvg-logo="http://a.shushan.win:1905/logo-cache/c87bb271dc21e618d21d.jpg?v=1797549218615&from=source" x-bitrate="1751kbps" x-resolution="1280x720" group-title="地方频道",天津都市【天津】
 http://a.shushan.win:1905/proxy/tianjin-city.m3u8
 #EXTINF:-1 tvg-id="天津都市" tvg-name="天津都市" tvg-logo="http://123.115.207.84:5001/logo-cache/c87bb271dc21e618d21d.jpg?v=1798115527328&from=source" x-bitrate="2028kbps" x-resolution="1280x720" group-title="地方频道",天津都市【天津】
 http://123.115.207.84:5001/proxy/tianjin-city.m3u8
-#EXTINF:-1 tvg-id="天津都市" tvg-name="天津都市" tvg-logo="http://114.66.28.184:28804/logo-cache/c87bb271dc21e618d21d.jpg?v=1798265323164&from=source" x-bitrate="1937kbps" x-resolution="1280x720" group-title="地方频道",天津都市【天津】
-http://114.66.28.184:28804/proxy/tianjin-city.m3u8
-#EXTINF:-1 tvg-id="天津都市" tvg-name="天津都市" tvg-logo="https://tv.ygo233.top/logo-cache/c87bb271dc21e618d21d.jpg?v=1797879794991&from=source" x-bitrate="2206kbps" x-resolution="1280x720" group-title="地方频道",天津都市【天津】
-https://tv.ygo233.top/proxy/tianjin-city.m3u8
-#EXTINF:-1 tvg-id="天津都市" tvg-name="天津都市" tvg-logo="http://43.155.30.104:31524/logo-cache/c87bb271dc21e618d21d.jpg?v=1798045478975&from=source" x-bitrate="1707kbps" x-resolution="1280x720" group-title="地方频道",天津都市【天津】
-http://43.155.30.104:31524/proxy/tianjin-city.m3u8
-#EXTINF:-1 tvg-id="天津都市" tvg-name="天津都市" tvg-logo="http://201.5.97.247:1905/logo-cache/c87bb271dc21e618d21d.jpg?v=1797882638778&from=source" x-bitrate="1450kbps" x-resolution="1280x720" group-title="地方频道",天津都市【天津】
+#EXTINF:-1 tvg-id="天津都市" tvg-name="天津都市" tvg-logo="http://201.5.97.247:1905/logo-cache/c87bb271dc21e618d21d.jpg?v=1797882638778&from=source" x-bitrate="1815kbps" x-resolution="1280x720" group-title="地方频道",天津都市【天津】
 http://201.5.97.247:1905/proxy/tianjin-city.m3u8
+#EXTINF:-1 tvg-id="天津都市" tvg-name="天津都市" tvg-logo="http://45.114.109.132:1905/logo-cache/c87bb271dc21e618d21d.jpg?v=1797882638778&from=source" x-bitrate="1842kbps" x-resolution="1280x720" group-title="地方频道",天津都市【天津】
+http://45.114.109.132:1905/proxy/tianjin-city.m3u8
+#EXTINF:-1 tvg-id="天津都市" tvg-name="天津都市" tvg-logo="http://45.114.109.148:1905/logo-cache/c87bb271dc21e618d21d.jpg?v=1797882638778&from=source" x-bitrate="1782kbps" x-resolution="1280x720" group-title="地方频道",天津都市【天津】
+http://45.114.109.148:1905/proxy/tianjin-city.m3u8
+#EXTINF:-1 tvg-id="天津都市" tvg-name="天津都市" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/c87bb271dc21e618d21d.jpg?v=1798387814315&from=source" x-bitrate="1978kbps" x-resolution="1280x720" group-title="地方频道",天津都市【天津】
+http://ytwwtp.vicp.net:1905/proxy/tianjin-city.m3u8
 #EXTINF:-1 tvg-name="天津IPTV" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",天津IPTV
 http://60.30.67.45:8834/udp/225.1.2.123:5002
-#EXTINF:-1 tvg-name="天津教育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/天津教育.png" x-bitrate="1979kbps" x-resolution="1280x720" group-title="地方频道",天津教育
-http://sagrad.org:8181/3m1080p/tjtv6.m3u8
 #EXTINF:-1 tvg-name="天津教育频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/天津教育.png" x-bitrate="1791kbps" x-resolution="1280x720" group-title="地方频道",天津教育
 http://192.151.150.154/live/tjtv6.m3u8
-#EXTINF:-1 tvg-name="天津教育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/天津教育.png" x-bitrate="924kbps" x-resolution="1280x720" group-title="地方频道",天津教育
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjtv6
 #EXTINF:-1 tvg-name="天津教育频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/天津教育.png" x-bitrate="2413kbps" x-resolution="1280x720" group-title="地方频道",天津教育
 http://38.75.136.137:98/gslb/dsdqpub/tjtv6.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="天津教育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/天津教育.png" x-bitrate="924kbps" x-resolution="1280x720" group-title="地方频道",天津教育
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjtv6
+#EXTINF:-1 tvg-name="天津教育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/天津教育.png" x-bitrate="1979kbps" x-resolution="1280x720" group-title="地方频道",天津教育
+http://sagrad.org:8181/3m1080p/tjtv6.m3u8
 #EXTINF:-1 tvg-name="天津教育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/天津教育.png" x-bitrate="8200kbps" x-resolution="1280x720" group-title="地方频道",天津教育
 http://8.138.7.223/so/tool/live/20261205082215_00026.m3u8
 #EXTINF:-1 tvg-id="天津教育" tvg-name="天津教育" tvg-logo="http://a.shushan.win:1905/logo-cache/85bde19fc110ec138a4a.png?v=1797549218615&from=source" x-bitrate="2217kbps" x-resolution="1280x720" group-title="地方频道",天津教育【教育】
 http://a.shushan.win:1905/proxy/tianjin-education.m3u8
-#EXTINF:-1 tvg-id="天津教育" tvg-name="天津教育" tvg-logo="https://live.fanmingming.cn/tv/天津教育.png" group-title="地方频道",天津教育频道
-http://60.30.67.44:8834/rtp/225.1.1.129:5002
-#EXTINF:-1 tvg-id="天津教育" tvg-name="天津教育" tvg-logo="https://live.fanmingming.cn/tv/天津教育.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",天津教育频道
+#EXTINF:-1 tvg-id="天津教育" tvg-name="天津教育频道" tvg-logo="https://live.fanmingming.cn/tv/天津教育.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",天津教育频道
 http://60.30.67.45:8834/rtp/225.1.1.129:5002
+#EXTINF:-1 tvg-id="天津教育" tvg-name="天津教育频道" tvg-logo="https://live.fanmingming.cn/tv/天津教育.png" group-title="地方频道",天津教育频道
+http://60.30.67.44:8834/rtp/225.1.1.129:5002
 #EXTINF:-1 tvg-name="天津教育频道" tvg-logo="https://live.fanmingming.cn/tv/天津教育.png" group-title="地方频道",天津教育频道
 http://168250.xyz:1111/rtp/239.5.1.29:5000
 #EXTINF:-1 tvg-name="天津教育频道" tvg-logo="https://live.fanmingming.cn/tv/天津教育.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",天津教育频道
@@ -280,137 +292,153 @@ http://117.8.142.103:8834/rtp/225.1.1.129:5002
 http://117.9.44.54:8188/rtp/225.1.1.129:5002
 #EXTINF:-1 tvg-name="天津教育频道" tvg-logo="https://live.fanmingming.cn/tv/天津教育.png" group-title="地方频道",天津教育频道
 http://117.8.142.28:8834/rtp/225.1.1.129:5002
-#EXTINF:-1 tvg-id="天津教育" tvg-name="天津教育" tvg-logo="http://116.230.255.241:4010/logo-cache/85bde19fc110ec138a4a.png?v=1797868222584&from=source" x-bitrate="2160kbps" x-resolution="1280x720" group-title="地方频道",天津教育【天津】
-http://116.230.255.241:4010/proxy/tianjin-education.m3u8
-#EXTINF:-1 tvg-id="天津教育" tvg-name="天津教育" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/85bde19fc110ec138a4a.png?v=1798387814315&from=source" x-bitrate="1868kbps" x-resolution="1280x720" group-title="地方频道",天津教育【天津】
-http://ytwwtp.vicp.net:1905/proxy/tianjin-education.m3u8
-#EXTINF:-1 tvg-id="天津教育" tvg-name="天津教育" tvg-logo="http://114.66.28.184:28804/logo-cache/85bde19fc110ec138a4a.png?v=1798265323164&from=source" x-bitrate="2172kbps" x-resolution="1280x720" group-title="地方频道",天津教育【天津】
-http://114.66.28.184:28804/proxy/tianjin-education.m3u8
-#EXTINF:-1 tvg-id="天津教育" tvg-name="天津教育" tvg-logo="http://123.115.207.84:5001/logo-cache/85bde19fc110ec138a4a.png?v=1798115527328&from=source" x-bitrate="2218kbps" x-resolution="1280x720" group-title="地方频道",天津教育【天津】
-http://123.115.207.84:5001/proxy/tianjin-education.m3u8
+#EXTINF:-1 tvg-id="天津教育" tvg-name="天津教育" tvg-logo="http://45.114.109.132:1905/logo-cache/85bde19fc110ec138a4a.png?v=1797882638778&from=source" x-bitrate="1721kbps" x-resolution="1280x720" group-title="地方频道",天津教育【天津】
+http://45.114.109.132:1905/proxy/tianjin-education.m3u8
 #EXTINF:-1 tvg-id="天津教育" tvg-name="天津教育" tvg-logo="http://106.54.17.86:1905/logo-cache/85bde19fc110ec138a4a.png?v=1798027694910&from=source" x-bitrate="2204kbps" x-resolution="1280x720" group-title="地方频道",天津教育【天津】
 http://106.54.17.86:1905/proxy/tianjin-education.m3u8
-#EXTINF:-1 tvg-id="天津教育" tvg-name="天津教育" tvg-logo="http://39.108.121.82:7004/logo-cache/85bde19fc110ec138a4a.png?v=1797946277375&from=source" x-bitrate="1909kbps" x-resolution="1280x720" group-title="地方频道",天津教育【天津】
+#EXTINF:-1 tvg-id="天津教育" tvg-name="天津教育" tvg-logo="http://123.115.207.84:5001/logo-cache/85bde19fc110ec138a4a.png?v=1798115527328&from=source" x-bitrate="2218kbps" x-resolution="1280x720" group-title="地方频道",天津教育【天津】
+http://123.115.207.84:5001/proxy/tianjin-education.m3u8
+#EXTINF:-1 tvg-id="天津教育" tvg-name="天津教育" tvg-logo="http://116.230.255.241:4010/logo-cache/85bde19fc110ec138a4a.png?v=1797868222584&from=source" x-bitrate="2160kbps" x-resolution="1280x720" group-title="地方频道",天津教育【天津】
+http://116.230.255.241:4010/proxy/tianjin-education.m3u8
+#EXTINF:-1 tvg-id="天津教育" tvg-name="天津教育" tvg-logo="http://114.66.28.184:28804/logo-cache/85bde19fc110ec138a4a.png?v=1798265323164&from=source" x-bitrate="2172kbps" x-resolution="1280x720" group-title="地方频道",天津教育【天津】
+http://114.66.28.184:28804/proxy/tianjin-education.m3u8
+#EXTINF:-1 tvg-id="天津教育" tvg-name="天津教育" tvg-logo="http://39.108.121.82:7004/logo-cache/85bde19fc110ec138a4a.png?v=1797946277375&from=source" x-bitrate="2191kbps" x-resolution="1280x720" group-title="地方频道",天津教育【天津】
 http://39.108.121.82:7004/proxy/tianjin-education.m3u8
-#EXTINF:-1 tvg-id="天津教育" tvg-name="天津教育" tvg-logo="https://tv.ygo233.top/logo-cache/85bde19fc110ec138a4a.png?v=1797879794991&from=source" x-bitrate="1859kbps" x-resolution="1280x720" group-title="地方频道",天津教育【天津】
-https://tv.ygo233.top/proxy/tianjin-education.m3u8
-#EXTINF:-1 tvg-id="天津教育" tvg-name="天津教育" tvg-logo="http://201.5.97.247:1905/logo-cache/85bde19fc110ec138a4a.png?v=1797882638778&from=source" x-bitrate="2458kbps" x-resolution="1280x720" group-title="地方频道",天津教育【天津】
-http://201.5.97.247:1905/proxy/tianjin-education.m3u8
 #EXTINF:-1 tvg-id="天津教育" tvg-name="天津教育" tvg-logo="http://1.14.201.195:1905/logo-cache/85bde19fc110ec138a4a.png?v=1797833342207&from=source" x-bitrate="2204kbps" x-resolution="1280x720" group-title="地方频道",天津教育【天津】
 http://1.14.201.195:1905/proxy/tianjin-education.m3u8
-#EXTINF:-1 tvg-id="天津文旅" tvg-name="天津文旅" tvg-logo="https://live.fanmingming.cn/tv/天津文旅.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",天津文旅频道
+#EXTINF:-1 tvg-id="天津教育" tvg-name="天津教育" tvg-logo="http://45.114.109.148:1905/logo-cache/85bde19fc110ec138a4a.png?v=1797882638778&from=source" x-bitrate="1781kbps" x-resolution="1280x720" group-title="地方频道",天津教育【天津】
+http://45.114.109.148:1905/proxy/tianjin-education.m3u8
+#EXTINF:-1 tvg-id="天津教育" tvg-name="天津教育" tvg-logo="http://43.155.30.104:31524/logo-cache/85bde19fc110ec138a4a.png?v=1798103079301&from=source" x-bitrate="1762kbps" x-resolution="1280x720" group-title="地方频道",天津教育【天津】
+http://43.155.30.104:31524/proxy/tianjin-education.m3u8
+#EXTINF:-1 tvg-id="天津教育" tvg-name="天津教育" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/85bde19fc110ec138a4a.png?v=1798387814315&from=source" x-bitrate="2114kbps" x-resolution="1280x720" group-title="地方频道",天津教育【天津】
+http://ytwwtp.vicp.net:1905/proxy/tianjin-education.m3u8
+#EXTINF:-1 tvg-id="天津文旅" tvg-name="天津文旅频道" tvg-logo="https://live.fanmingming.cn/tv/天津文旅.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",天津文旅频道
 http://60.30.67.45:8834/rtp/225.1.2.123:5002
-#EXTINF:-1 tvg-id="天津文旅" tvg-name="天津文旅" tvg-logo="https://live.fanmingming.cn/tv/天津文旅.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",天津文旅频道
+#EXTINF:-1 tvg-id="天津文旅" tvg-name="天津文旅频道" tvg-logo="https://live.fanmingming.cn/tv/天津文旅.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",天津文旅频道
 http://60.30.67.44:8834/rtp/225.1.2.123:5002
 #EXTINF:-1 tvg-name="天津文旅频道" tvg-logo="https://live.fanmingming.cn/tv/天津文旅.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",天津文旅频道
-http://117.8.142.103:8834/rtp/225.1.2.123:5002
-#EXTINF:-1 tvg-name="天津文旅频道" tvg-logo="https://live.fanmingming.cn/tv/天津文旅.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",天津文旅频道
 http://117.8.142.28:8834/rtp/225.1.2.123:5002
-#EXTINF:-1 tvg-name="天津文旅频道" tvg-logo="https://live.fanmingming.cn/tv/天津文旅.png" group-title="地方频道",天津文旅频道
-http://117.9.45.2:4022/rtp/225.1.2.123:5002
+#EXTINF:-1 tvg-name="天津文旅频道" tvg-logo="https://live.fanmingming.cn/tv/天津文旅.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",天津文旅频道
+http://117.8.142.103:8834/rtp/225.1.2.123:5002
 #EXTINF:-1 tvg-name="天津文旅频道" tvg-logo="https://live.fanmingming.cn/tv/天津文旅.png" group-title="地方频道",天津文旅频道
 http://117.9.44.54:8188/rtp/225.1.2.123:5002
-#EXTINF:-1 tvg-name="天津文艺" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津文艺.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="地方频道",天津文艺
-http://173.208.212.130:8181/1080p/tjtv2.m3u8
-#EXTINF:-1 tvg-id="天津文艺" tvg-name="天津文艺" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津文艺.png" x-bitrate="2193kbps" x-resolution="1280x720" group-title="地方频道",天津文艺
-http://204.12.221.218:8181/3m1080p/tjtv2.m3u8
-#EXTINF:-1 tvg-id="天津文艺" tvg-name="天津文艺频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/天津文艺.png" x-bitrate="2035kbps" x-resolution="1280x720" group-title="地方频道",天津文艺
-http://192.151.150.154/live/tjtv2.m3u8
-#EXTINF:-1 tvg-id="天津文艺" tvg-name="天津文艺频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%A4%A9%E6%B4%A5%E6%96%87%E8%89%BA.png" x-bitrate="1864kbps" x-resolution="1280x720" group-title="地方频道",天津文艺
-http://38.75.136.137:98/gslb/dsdqpub/tjtv2.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="天津文旅频道" tvg-logo="https://live.fanmingming.cn/tv/天津文旅.png" group-title="地方频道",天津文旅频道
+http://117.9.45.2:4022/rtp/225.1.2.123:5002
 #EXTINF:-1 tvg-id="天津文艺" tvg-name="天津文艺" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%A4%A9%E6%B4%A5%E6%96%87%E8%89%BA.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",天津文艺
 http://60.30.67.45:8834/udp/225.1.1.131:5002
+#EXTINF:-1 tvg-name="天津文艺" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津文艺.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="地方频道",天津文艺
+http://173.208.212.130:8181/1080p/tjtv2.m3u8
+#EXTINF:-1 tvg-id="天津文艺" tvg-name="天津文艺频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/天津文艺.png" x-bitrate="2035kbps" x-resolution="1280x720" group-title="地方频道",天津文艺
+http://192.151.150.154/live/tjtv2.m3u8
+#EXTINF:-1 tvg-id="天津文艺" tvg-name="天津文艺" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津文艺.png" x-bitrate="2193kbps" x-resolution="1280x720" group-title="地方频道",天津文艺
+http://204.12.221.218:8181/3m1080p/tjtv2.m3u8
+#EXTINF:-1 tvg-id="天津文艺" tvg-name="天津文艺" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%A4%A9%E6%B4%A5%E6%96%87%E8%89%BA.png" x-bitrate="1864kbps" x-resolution="1280x720" group-title="地方频道",天津文艺
+http://38.75.136.137:98/gslb/dsdqpub/tjtv2.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="天津文艺" tvg-name="天津文艺" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%A4%A9%E6%B4%A5%E6%96%87%E8%89%BA.png" x-bitrate="1912kbps" x-resolution="1280x720" group-title="地方频道",天津文艺
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjtv2
 #EXTINF:-1 tvg-name="天津文艺" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%A4%A9%E6%B4%A5%E6%96%87%E8%89%BA.png" x-bitrate="8200kbps" x-resolution="1280x720" group-title="地方频道",天津文艺
 http://8.138.7.223/so/tool/live/20261205082325_00009.m3u8
-#EXTINF:-1 tvg-name="天津文艺" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津文艺.png" x-bitrate="1294kbps" x-resolution="1280x720" group-title="地方频道",天津文艺
+#EXTINF:-1 tvg-name="天津文艺" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津文艺.png" x-bitrate="1367kbps" x-resolution="1280x720" group-title="地方频道",天津文艺
 http://173.208.212.130:8181/720p/tjtv2.m3u8
-#EXTINF:-1 tvg-id="天津文艺" tvg-name="天津文艺" tvg-logo="https://live.fanmingming.cn/tv/天津文艺.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",天津文艺频道
+#EXTINF:-1 tvg-id="天津文艺" tvg-name="天津文艺频道" tvg-logo="https://live.fanmingming.cn/tv/天津文艺.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",天津文艺频道
 http://60.30.67.45:8834/rtp/225.1.1.131:5002
 #EXTINF:-1 tvg-name="天津文艺频道" tvg-logo="https://simlive.github.io/tvlogo/img/Tianjin2.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",天津文艺频道
 http://168250.xyz:1111/rtp/239.5.1.31:5000
 #EXTINF:-1 tvg-name="天津文艺频道" tvg-logo="https://live.fanmingming.cn/tv/天津文艺.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",天津文艺频道
-http://117.8.142.103:8834/rtp/225.1.1.131:5002
-#EXTINF:-1 tvg-name="天津文艺频道" tvg-logo="https://live.fanmingming.cn/tv/天津文艺.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",天津文艺频道
 http://117.8.142.28:8834/rtp/225.1.1.131:5002
 #EXTINF:-1 tvg-name="天津文艺频道" tvg-logo="https://live.fanmingming.cn/tv/天津文艺.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",天津文艺频道
 http://117.9.44.54:8188/rtp/225.1.1.131:5002
-#EXTINF:-1 tvg-id="天津文艺" tvg-name="天津文艺" tvg-logo="https://live.fanmingming.cn/tv/天津文艺.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",天津文艺频道
+#EXTINF:-1 tvg-name="天津文艺频道" tvg-logo="https://live.fanmingming.cn/tv/天津文艺.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",天津文艺频道
+http://117.8.142.103:8834/rtp/225.1.1.131:5002
+#EXTINF:-1 tvg-id="天津文艺" tvg-name="天津文艺频道" tvg-logo="https://live.fanmingming.cn/tv/天津文艺.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",天津文艺频道
 http://60.30.67.44:8834/rtp/225.1.1.131:5002
 #EXTINF:-1 tvg-name="天津文艺频道" tvg-logo="https://live.fanmingming.cn/tv/天津文艺.png" group-title="地方频道",天津文艺频道
 http://117.9.45.2:4022/rtp/225.1.1.131:5002
 #EXTINF:-1 tvg-id="天津文艺" tvg-name="天津文艺" tvg-logo="http://39.108.121.82:7004/logo-cache/f7afd8ef36de1cc80d8e.jpg?v=1797946277375&from=source" x-bitrate="2450kbps" x-resolution="1280x720" group-title="地方频道",天津文艺【天津】
 http://39.108.121.82:7004/proxy/tianjin-arts.m3u8
-#EXTINF:-1 tvg-id="天津文艺" tvg-name="天津文艺" tvg-logo="http://106.54.17.86:1905/logo-cache/f7afd8ef36de1cc80d8e.jpg?v=1798027694910&from=source" x-bitrate="1678kbps" x-resolution="1280x720" group-title="地方频道",天津文艺【天津】
+#EXTINF:-1 tvg-id="天津文艺" tvg-name="天津文艺" tvg-logo="http://106.54.17.86:1905/logo-cache/f7afd8ef36de1cc80d8e.jpg?v=1798027694910&from=source" x-bitrate="1892kbps" x-resolution="1280x720" group-title="地方频道",天津文艺【天津】
 http://106.54.17.86:1905/proxy/tianjin-arts.m3u8
-#EXTINF:-1 tvg-id="天津文艺" tvg-name="天津文艺" tvg-logo="http://1.14.201.195:1905/logo-cache/f7afd8ef36de1cc80d8e.jpg?v=1797833342207&from=source" x-bitrate="2133kbps" x-resolution="1280x720" group-title="地方频道",天津文艺【天津】
-http://1.14.201.195:1905/proxy/tianjin-arts.m3u8
 #EXTINF:-1 tvg-id="天津文艺" tvg-name="天津文艺" tvg-logo="http://116.230.255.241:4010/logo-cache/f7afd8ef36de1cc80d8e.jpg?v=1797868222584&from=source" x-bitrate="2065kbps" x-resolution="1280x720" group-title="地方频道",天津文艺【天津】
 http://116.230.255.241:4010/proxy/tianjin-arts.m3u8
+#EXTINF:-1 tvg-id="天津文艺" tvg-name="天津文艺" tvg-logo="http://1.14.201.195:1905/logo-cache/f7afd8ef36de1cc80d8e.jpg?v=1797833342207&from=source" x-bitrate="2133kbps" x-resolution="1280x720" group-title="地方频道",天津文艺【天津】
+http://1.14.201.195:1905/proxy/tianjin-arts.m3u8
 #EXTINF:-1 tvg-id="天津文艺" tvg-name="天津文艺" tvg-logo="http://123.115.207.84:5001/logo-cache/f7afd8ef36de1cc80d8e.jpg?v=1798115527328&from=source" x-bitrate="1712kbps" x-resolution="1280x720" group-title="地方频道",天津文艺【天津】
 http://123.115.207.84:5001/proxy/tianjin-arts.m3u8
-#EXTINF:-1 tvg-id="天津文艺" tvg-name="天津文艺" tvg-logo="https://tv.ygo233.top/logo-cache/f7afd8ef36de1cc80d8e.jpg?v=1797879794991&from=source" x-bitrate="1880kbps" x-resolution="1280x720" group-title="地方频道",天津文艺【天津】
-https://tv.ygo233.top/proxy/tianjin-arts.m3u8
-#EXTINF:-1 tvg-id="天津文艺" tvg-name="天津文艺" tvg-logo="http://114.66.28.184:28804/logo-cache/f7afd8ef36de1cc80d8e.jpg?v=1798265323164&from=source" x-bitrate="1700kbps" x-resolution="1280x720" group-title="地方频道",天津文艺【天津】
-http://114.66.28.184:28804/proxy/tianjin-arts.m3u8
-#EXTINF:-1 tvg-id="天津文艺" tvg-name="天津文艺" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/f7afd8ef36de1cc80d8e.jpg?v=1798387814315&from=source" x-bitrate="2054kbps" x-resolution="1280x720" group-title="地方频道",天津文艺【天津】
-http://ytwwtp.vicp.net:1905/proxy/tianjin-arts.m3u8
 #EXTINF:-1 tvg-id="天津文艺" tvg-name="天津文艺" tvg-logo="http://45.114.109.132:1905/logo-cache/f7afd8ef36de1cc80d8e.jpg?v=1797882638778&from=source" x-bitrate="1886kbps" x-resolution="1280x720" group-title="地方频道",天津文艺【天津】
 http://45.114.109.132:1905/proxy/tianjin-arts.m3u8
-#EXTINF:-1 tvg-name="天津影视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/天津影视.png" x-bitrate="1391kbps" x-resolution="1280x720" group-title="地方频道",天津影视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjtv3
+#EXTINF:-1 tvg-id="天津文艺" tvg-name="天津文艺" tvg-logo="http://114.66.28.184:28804/logo-cache/f7afd8ef36de1cc80d8e.jpg?v=1798265323164&from=source" x-bitrate="1774kbps" x-resolution="1280x720" group-title="地方频道",天津文艺【天津】
+http://114.66.28.184:28804/proxy/tianjin-arts.m3u8
+#EXTINF:-1 tvg-id="天津文艺" tvg-name="天津文艺" tvg-logo="http://45.114.109.148:1905/logo-cache/f7afd8ef36de1cc80d8e.jpg?v=1797882638778&from=source" x-bitrate="1765kbps" x-resolution="1280x720" group-title="地方频道",天津文艺【天津】
+http://45.114.109.148:1905/proxy/tianjin-arts.m3u8
+#EXTINF:-1 tvg-id="天津文艺" tvg-name="天津文艺" tvg-logo="http://201.5.97.247:1905/logo-cache/f7afd8ef36de1cc80d8e.jpg?v=1797882638778&from=source" x-bitrate="1518kbps" x-resolution="1280x720" group-title="地方频道",天津文艺【天津】
+http://201.5.97.247:1905/proxy/tianjin-arts.m3u8
+#EXTINF:-1 tvg-id="天津文艺" tvg-name="天津文艺" tvg-logo="http://a.shushan.win:1905/logo-cache/f7afd8ef36de1cc80d8e.jpg?v=1797549218615&from=source" x-bitrate="1518kbps" x-resolution="1280x720" group-title="地方频道",天津文艺【天津】
+http://a.shushan.win:1905/proxy/tianjin-arts.m3u8
+#EXTINF:-1 tvg-id="天津文艺" tvg-name="天津文艺" tvg-logo="http://43.155.30.104:31524/logo-cache/f7afd8ef36de1cc80d8e.jpg?v=1797987878523&from=source" x-bitrate="1875kbps" x-resolution="1280x720" group-title="地方频道",天津文艺【天津】
+http://43.155.30.104:31524/proxy/tianjin-arts.m3u8
 #EXTINF:-1 tvg-name="天津影视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/天津影视.png" x-bitrate="2115kbps" x-resolution="1280x720" group-title="地方频道",天津影视
 http://192.151.150.154/live/tjtv3.m3u8
 #EXTINF:-1 tvg-name="天津影视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/天津影视.png" x-bitrate="2331kbps" x-resolution="1280x720" group-title="地方频道",天津影视
 http://204.12.221.218:8181/3m1080p/tjtv3.m3u8
 #EXTINF:-1 tvg-name="天津影视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/天津影视.png" x-bitrate="1714kbps" x-resolution="1280x720" group-title="地方频道",天津影视
 http://38.75.136.137:98/gslb/dsdqpub/tjtv3.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="天津影视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/天津影视.png" x-bitrate="1391kbps" x-resolution="1280x720" group-title="地方频道",天津影视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjtv3
 #EXTINF:-1 tvg-name="天津影视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/天津影视.png" x-bitrate="2214kbps" x-resolution="1280x720" group-title="地方频道",天津影视
 http://sagrad.org:8181/3m1080p/tjtv3.m3u8
-#EXTINF:-1 tvg-id="天津影视" tvg-name="天津影视" tvg-logo="https://live.fanmingming.cn/tv/天津影视.png" group-title="地方频道",天津影视
+#EXTINF:-1 tvg-id="天津影视" tvg-name="天津影视频道" tvg-logo="https://live.fanmingming.cn/tv/天津影视.png" group-title="地方频道",天津影视
 http://60.30.67.44:8834/rtp/225.1.1.149:5002
 #EXTINF:-1 tvg-name="天津影视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/天津影视.png" group-title="地方频道",天津影视
 http://60.30.67.45:8834/udp/225.1.1.149:5002
+#EXTINF:-1 tvg-name="天津影视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/天津影视.png" x-bitrate="8200kbps" x-resolution="1280x720" group-title="地方频道",天津影视
+http://8.138.7.223/so/tool/live/20261205082325_00010.m3u8
 #EXTINF:-1 tvg-name="天津影视频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/天津影视.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",天津影视频道
 http://168250.xyz:1111/rtp/239.5.1.2:5000
+#EXTINF:-1 tvg-name="天津影视频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/天津影视.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",天津影视频道
+http://117.9.44.54:8188/rtp/225.1.1.149:5002
 #EXTINF:-1 tvg-name="天津影视频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/天津影视.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",天津影视频道
 http://117.8.142.103:8834/rtp/225.1.1.149:5002
 #EXTINF:-1 tvg-name="天津影视频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/天津影视.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",天津影视频道
 http://117.9.45.2:4022/rtp/225.1.1.149:5002
 #EXTINF:-1 tvg-name="天津影视频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/天津影视.png" group-title="地方频道",天津影视频道
-http://117.9.44.54:8188/rtp/225.1.1.149:5002
-#EXTINF:-1 tvg-name="天津影视频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/天津影视.png" group-title="地方频道",天津影视频道
 http://117.8.142.28:8834/rtp/225.1.1.149:5002
-#EXTINF:-1 tvg-id="天津影视" tvg-name="天津影视" tvg-logo="http://39.108.121.82:7004/logo-cache/60a2088df21a730f6c7d.jpg?v=1797946277375&from=source" x-bitrate="1462kbps" x-resolution="1280x720" group-title="地方频道",天津影视【天津】
+#EXTINF:-1 tvg-id="天津影视" tvg-name="天津影视频道" tvg-logo="https://live.fanmingming.cn/tv/天津影视.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",天津影视频道
+http://60.30.67.45:8834/rtp/225.1.1.149:5002
+#EXTINF:-1 tvg-id="天津影视" tvg-name="天津影视" tvg-logo="http://39.108.121.82:7004/logo-cache/60a2088df21a730f6c7d.jpg?v=1797946277375&from=source" x-bitrate="1849kbps" x-resolution="1280x720" group-title="地方频道",天津影视【天津】
 http://39.108.121.82:7004/proxy/tianjin-film.m3u8
-#EXTINF:-1 tvg-id="天津影视" tvg-name="天津影视" tvg-logo="http://116.230.255.241:4010/logo-cache/60a2088df21a730f6c7d.jpg?v=1797868222584&from=source" x-bitrate="2027kbps" x-resolution="1280x720" group-title="地方频道",天津影视【天津】
+#EXTINF:-1 tvg-id="天津影视" tvg-name="天津影视" tvg-logo="http://106.54.17.86:1905/logo-cache/60a2088df21a730f6c7d.jpg?v=1798027694910&from=source" x-bitrate="2014kbps" x-resolution="1280x720" group-title="地方频道",天津影视【天津】
+http://106.54.17.86:1905/proxy/tianjin-film.m3u8
+#EXTINF:-1 tvg-id="天津影视" tvg-name="天津影视" tvg-logo="http://116.230.255.241:4010/logo-cache/60a2088df21a730f6c7d.jpg?v=1797868222584&from=source" x-bitrate="2161kbps" x-resolution="1280x720" group-title="地方频道",天津影视【天津】
 http://116.230.255.241:4010/proxy/tianjin-film.m3u8
+#EXTINF:-1 tvg-id="天津影视" tvg-name="天津影视" tvg-logo="http://114.66.28.184:28804/logo-cache/60a2088df21a730f6c7d.jpg?v=1798265323164&from=source" x-bitrate="2009kbps" x-resolution="1280x720" group-title="地方频道",天津影视【天津】
+http://114.66.28.184:28804/proxy/tianjin-film.m3u8
+#EXTINF:-1 tvg-id="天津影视" tvg-name="天津影视" tvg-logo="http://201.5.97.247:1905/logo-cache/60a2088df21a730f6c7d.jpg?v=1797882638778&from=source" x-bitrate="1982kbps" x-resolution="1280x720" group-title="地方频道",天津影视【天津】
+http://201.5.97.247:1905/proxy/tianjin-film.m3u8
 #EXTINF:-1 tvg-id="天津影视" tvg-name="天津影视" tvg-logo="http://123.115.207.84:5001/logo-cache/60a2088df21a730f6c7d.jpg?v=1798115527328&from=source" x-bitrate="1964kbps" x-resolution="1280x720" group-title="地方频道",天津影视【天津】
 http://123.115.207.84:5001/proxy/tianjin-film.m3u8
-#EXTINF:-1 tvg-id="天津影视" tvg-name="天津影视" tvg-logo="http://114.66.28.184:28804/logo-cache/60a2088df21a730f6c7d.jpg?v=1798265323164&from=source" x-bitrate="1711kbps" x-resolution="1280x720" group-title="地方频道",天津影视【天津】
-http://114.66.28.184:28804/proxy/tianjin-film.m3u8
 #EXTINF:-1 tvg-id="天津影视" tvg-name="天津影视" tvg-logo="http://1.14.201.195:1905/logo-cache/60a2088df21a730f6c7d.jpg?v=1797833342207&from=source" x-bitrate="1964kbps" x-resolution="1280x720" group-title="地方频道",天津影视【天津】
 http://1.14.201.195:1905/proxy/tianjin-film.m3u8
-#EXTINF:-1 tvg-id="天津影视" tvg-name="天津影视" tvg-logo="http://106.54.17.86:1905/logo-cache/60a2088df21a730f6c7d.jpg?v=1798027694910&from=source" x-bitrate="1898kbps" x-resolution="1280x720" group-title="地方频道",天津影视【天津】
-http://106.54.17.86:1905/proxy/tianjin-film.m3u8
-#EXTINF:-1 tvg-id="天津影视" tvg-name="天津影视" tvg-logo="https://tv.ygo233.top/logo-cache/60a2088df21a730f6c7d.jpg?v=1797879794991&from=source" x-bitrate="1711kbps" x-resolution="1280x720" group-title="地方频道",天津影视【天津】
-https://tv.ygo233.top/proxy/tianjin-film.m3u8
-#EXTINF:-1 tvg-id="天津影视" tvg-name="天津影视" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/60a2088df21a730f6c7d.jpg?v=1798387814315&from=source" x-bitrate="1811kbps" x-resolution="1280x720" group-title="地方频道",天津影视【天津】
+#EXTINF:-1 tvg-id="天津影视" tvg-name="天津影视" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/60a2088df21a730f6c7d.jpg?v=1798387814315&from=source" x-bitrate="2124kbps" x-resolution="1280x720" group-title="地方频道",天津影视【天津】
 http://ytwwtp.vicp.net:1905/proxy/tianjin-film.m3u8
-#EXTINF:-1 tvg-id="天津影视" tvg-name="天津影视" tvg-logo="http://a.shushan.win:1905/logo-cache/60a2088df21a730f6c7d.jpg?v=1797549218615&from=source" x-bitrate="1229kbps" x-resolution="1280x720" group-title="地方频道",天津影视【天津】
+#EXTINF:-1 tvg-id="天津影视" tvg-name="天津影视" tvg-logo="http://a.shushan.win:1905/logo-cache/60a2088df21a730f6c7d.jpg?v=1797549218615&from=source" x-bitrate="2464kbps" x-resolution="1280x720" group-title="地方频道",天津影视【天津】
 http://a.shushan.win:1905/proxy/tianjin-film.m3u8
+#EXTINF:-1 tvg-id="天津影视" tvg-name="天津影视" tvg-logo="http://45.114.109.132:1905/logo-cache/60a2088df21a730f6c7d.jpg?v=1797882638778&from=source" x-bitrate="1982kbps" x-resolution="1280x720" group-title="地方频道",天津影视【天津】
+http://45.114.109.132:1905/proxy/tianjin-film.m3u8
+#EXTINF:-1 tvg-id="天津影视" tvg-name="天津影视" tvg-logo="http://45.114.109.148:1905/logo-cache/60a2088df21a730f6c7d.jpg?v=1797882638778&from=source" x-bitrate="2750kbps" x-resolution="1280x720" group-title="地方频道",天津影视【天津】
+http://45.114.109.148:1905/proxy/tianjin-film.m3u8
+#EXTINF:-1 tvg-id="天津影视" tvg-name="天津影视" tvg-logo="http://140.238.203.92:1900/logo-cache/60a2088df21a730f6c7d.jpg?v=1797932221493&from=source" x-bitrate="2415kbps" x-resolution="1280x720" group-title="地方频道",天津影视【天津】
+http://140.238.203.92:1900/proxy/tianjin-film.m3u8
 #EXTINF:-1 tvg-id="天津卫视伴音" tvg-name="天津卫视伴音" x-bitrate="157kbps" x-resolution="1920x1080" group-title="卫视频道",天津卫视伴音
 https://piccpndali.v.myalicdn.com/audio/tianjin_2.m3u8
 #EXTINF:-1 tvg-id="天津新闻广播" tvg-name="天津新闻广播" tvg-logo="https://live.fanmingming.cn/tv/天津新闻广播.png" group-title="新闻财经",天津新闻广播
 http://60.30.67.45:8834/rtp/225.1.1.173:5002
 #EXTINF:-1 tvg-name="天津新闻广播" tvg-logo="https://live.fanmingming.cn/tv/天津新闻广播.png" group-title="新闻财经",天津新闻广播
-http://117.8.142.103:8834/rtp/225.1.1.173:5002
-#EXTINF:-1 tvg-name="天津新闻广播" tvg-logo="https://live.fanmingming.cn/tv/天津新闻广播.png" group-title="新闻财经",天津新闻广播
 http://117.8.142.28:8834/rtp/225.1.1.173:5002
 #EXTINF:-1 tvg-name="天津新闻广播" tvg-logo="https://live.fanmingming.cn/tv/天津新闻广播.png" group-title="新闻财经",天津新闻广播
 http://117.9.44.54:8188/rtp/225.1.1.173:5002
-#EXTINF:-1 tvg-id="天津新闻广播" tvg-name="天津新闻广播" tvg-logo="https://live.fanmingming.cn/tv/天津新闻广播.png" group-title="新闻财经",天津新闻广播
+#EXTINF:-1 tvg-name="天津新闻广播" tvg-logo="https://live.fanmingming.cn/tv/天津新闻广播.png" group-title="新闻财经",天津新闻广播
+http://117.8.142.103:8834/rtp/225.1.1.173:5002
+#EXTINF:-1 tvg-id="天津新闻广播" tvg-name="天津新闻广播" tvg-logo="https://live.fanmingming.cn/tv/天津新闻广播.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",天津新闻广播
 http://60.30.67.44:8834/rtp/225.1.1.173:5002
 #EXTINF:-1 tvg-name="天津新闻广播" tvg-logo="https://live.fanmingming.cn/tv/天津新闻广播.png" group-title="新闻财经",天津新闻广播
 http://117.9.45.2:4022/rtp/225.1.1.173:5002
@@ -419,44 +447,44 @@ http://60.30.67.45:8834/rtp/225.1.1.174:5002
 #EXTINF:-1 tvg-id="天津生活广播" tvg-name="天津生活广播" tvg-logo="https://live.fanmingming.cn/tv/天津生活广播.png" group-title="音乐综艺",天津生活广播
 http://60.30.67.44:8834/rtp/225.1.1.174:5002
 #EXTINF:-1 tvg-name="天津生活广播" tvg-logo="https://live.fanmingming.cn/tv/天津生活广播.png" group-title="音乐综艺",天津生活广播
-http://117.8.142.28:8834/rtp/225.1.1.174:5002
-#EXTINF:-1 tvg-name="天津生活广播" tvg-logo="https://live.fanmingming.cn/tv/天津生活广播.png" group-title="音乐综艺",天津生活广播
 http://117.9.44.54:8188/rtp/225.1.1.174:5002
 #EXTINF:-1 tvg-name="天津生活广播" tvg-logo="https://live.fanmingming.cn/tv/天津生活广播.png" group-title="音乐综艺",天津生活广播
-http://117.8.142.103:8834/rtp/225.1.1.174:5002
+http://117.8.142.28:8834/rtp/225.1.1.174:5002
 #EXTINF:-1 tvg-name="天津生活广播" tvg-logo="https://live.fanmingming.cn/tv/天津生活广播.png" group-title="音乐综艺",天津生活广播
-http://117.9.45.2:4022/rtp/225.1.1.174:5002
+http://117.8.142.103:8834/rtp/225.1.1.174:5002
 #EXTINF:-1 tvg-id="天津经济广播" tvg-name="天津经济广播" tvg-logo="https://live.fanmingming.cn/tv/天津经济广播.png" group-title="地方频道",天津经济广播
 http://60.30.67.44:8834/rtp/225.1.1.172:5002
 #EXTINF:-1 tvg-id="天津经济广播" tvg-name="天津经济广播" tvg-logo="https://live.fanmingming.cn/tv/天津经济广播.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",天津经济广播
 http://60.30.67.45:8834/rtp/225.1.1.172:5002
 #EXTINF:-1 tvg-name="天津经济广播" tvg-logo="https://live.fanmingming.cn/tv/天津经济广播.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",天津经济广播
 http://117.9.45.2:4022/rtp/225.1.1.172:5002
+#EXTINF:-1 tvg-name="天津经济广播" tvg-logo="https://live.fanmingming.cn/tv/天津经济广播.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",天津经济广播
+http://117.8.142.28:8834/rtp/225.1.1.172:5002
 #EXTINF:-1 tvg-name="天津经济广播" tvg-logo="https://live.fanmingming.cn/tv/天津经济广播.png" group-title="地方频道",天津经济广播
 http://117.9.44.54:8188/rtp/225.1.1.172:5002
 #EXTINF:-1 tvg-name="天津经济广播" tvg-logo="https://live.fanmingming.cn/tv/天津经济广播.png" group-title="地方频道",天津经济广播
 http://117.8.142.103:8834/rtp/225.1.1.172:5002
-#EXTINF:-1 tvg-name="天津经济广播" tvg-logo="https://live.fanmingming.cn/tv/天津经济广播.png" group-title="地方频道",天津经济广播
-http://117.8.142.28:8834/rtp/225.1.1.172:5002
-#EXTINF:-1 tvg-id="天津交通广播" tvg-name="天津交通广播" tvg-logo="https://live.fanmingming.cn/tv/天津交通广播.png" group-title="地方频道",天津交通广播
-http://60.30.67.44:8834/rtp/225.1.1.175:5002
 #EXTINF:-1 tvg-id="天津交通广播" tvg-name="天津交通广播" tvg-logo="https://live.fanmingming.cn/tv/天津交通广播.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",天津交通广播
 http://60.30.67.45:8834/rtp/225.1.1.175:5002
+#EXTINF:-1 tvg-id="天津交通广播" tvg-name="天津交通广播" tvg-logo="https://live.fanmingming.cn/tv/天津交通广播.png" group-title="地方频道",天津交通广播
+http://60.30.67.44:8834/rtp/225.1.1.175:5002
 #EXTINF:-1 tvg-name="天津交通广播" tvg-logo="https://live.fanmingming.cn/tv/天津交通广播.png" group-title="地方频道",天津交通广播
-http://117.8.142.103:8834/rtp/225.1.1.175:5002
+http://117.8.142.28:8834/rtp/225.1.1.175:5002
 #EXTINF:-1 tvg-name="天津交通广播" tvg-logo="https://live.fanmingming.cn/tv/天津交通广播.png" group-title="地方频道",天津交通广播
 http://117.9.44.54:8188/rtp/225.1.1.175:5002
 #EXTINF:-1 tvg-name="天津交通广播" tvg-logo="https://live.fanmingming.cn/tv/天津交通广播.png" group-title="地方频道",天津交通广播
-http://117.8.142.28:8834/rtp/225.1.1.175:5002
+http://117.8.142.103:8834/rtp/225.1.1.175:5002
+#EXTINF:-1 tvg-name="天津交通广播" tvg-logo="https://live.fanmingming.cn/tv/天津交通广播.png" group-title="地方频道",天津交通广播
+http://117.9.45.2:4022/rtp/225.1.1.175:5002
 #EXTINF:-1 tvg-id="天津文艺广播" tvg-name="天津文艺广播" tvg-logo="https://live.fanmingming.cn/tv/天津文艺广播.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",天津文艺广播
 http://60.30.67.45:8834/rtp/225.1.1.171:5002
 #EXTINF:-1 tvg-id="天津文艺广播" tvg-name="天津文艺广播" tvg-logo="https://live.fanmingming.cn/tv/天津文艺广播.png" group-title="地方频道",天津文艺广播
 http://60.30.67.44:8834/rtp/225.1.1.171:5002
 #EXTINF:-1 tvg-name="天津文艺广播" tvg-logo="https://live.fanmingming.cn/tv/天津文艺广播.png" group-title="地方频道",天津文艺广播
 http://117.8.142.103:8834/rtp/225.1.1.171:5002
-#EXTINF:-1 tvg-name="天津文艺广播" tvg-logo="https://live.fanmingming.cn/tv/天津文艺广播.png" group-title="地方频道",天津文艺广播
-http://117.9.45.2:4022/rtp/225.1.1.171:5002
-#EXTINF:-1 tvg-name="天津文艺广播" tvg-logo="https://live.fanmingming.cn/tv/天津文艺广播.png" group-title="地方频道",天津文艺广播
-http://117.8.142.28:8834/rtp/225.1.1.171:5002
 #EXTINF:-1 tvg-name="天津文艺广播" tvg-logo="https://live.fanmingming.cn/tv/天津文艺广播.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",天津文艺广播
 http://117.9.44.54:8188/rtp/225.1.1.171:5002
+#EXTINF:-1 tvg-name="天津文艺广播" tvg-logo="https://live.fanmingming.cn/tv/天津文艺广播.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",天津文艺广播
+http://117.8.142.28:8834/rtp/225.1.1.171:5002
+#EXTINF:-1 tvg-name="天津文艺广播" tvg-logo="https://live.fanmingming.cn/tv/天津文艺广播.png" group-title="地方频道",天津文艺广播
+http://117.9.45.2:4022/rtp/225.1.1.171:5002
