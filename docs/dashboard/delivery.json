@@ -119,91 +119,128 @@
     "upstream.txt": "51453e81f829da3f2e8d062975496f561378cd99ae019c3015dd672319456121"
   },
   "measurements": {
-    "adult.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 179,
-        "age": null,
-        "time": "2026-12-28T01:37:23.096568+00:00",
-        "errors": 45
-      },
+    "status.json": {
       "raw": {
         "state": "ok",
-        "ms": 213,
+        "ms": 219,
         "age": null,
-        "time": "2026-12-28T01:37:23.130242+00:00",
-        "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 380,
-        "age": 29481,
-        "time": "2026-12-28T01:37:23.297925+00:00",
-        "errors": 29,
-        "recovered": "2026-12-26T15:57:45.279269+00:00"
+        "time": "2026-12-28T01:37:56.229080+00:00",
+        "errors": 0,
+        "recovered": "2026-12-26T02:26:35.999092+00:00"
       },
       "cdn": {
         "state": "ok",
-        "ms": 890,
+        "ms": 1625,
         "age": null,
-        "time": "2026-12-28T01:37:23.807701+00:00",
-        "errors": 0
+        "time": "2026-12-28T01:37:57.770137+00:00",
+        "errors": 0,
+        "recovered": "2026-12-26T02:26:37.899514+00:00"
       },
       "pinned": {
-        "state": "unavailable",
-        "ms": 3998,
+        "state": "ok",
+        "ms": 611,
         "age": null,
-        "time": "2026-12-28T01:37:26.916106+00:00",
-        "errors": 1
+        "time": "2026-12-28T01:37:56.838276+00:00",
+        "errors": 0,
+        "recovered": "2026-12-26T02:26:36.605976+00:00"
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 155,
+        "age": null,
+        "time": "2026-12-28T01:52:34.420243+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T02:07:35.191769+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 116,
+        "age": 43177,
+        "time": "2026-12-28T01:52:34.381679+00:00",
+        "errors": 10,
+        "recovered": "2026-12-27T17:26:06.769234+00:00"
       }
     },
-    "adult.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 152,
-        "age": null,
-        "time": "2026-12-28T01:37:23.072048+00:00",
-        "errors": 44
-      },
+    "live.m3u": {
       "raw": {
         "state": "ok",
-        "ms": 187,
+        "ms": 472,
         "age": null,
-        "time": "2026-12-28T01:37:23.110201+00:00",
+        "time": "2026-12-28T01:37:24.716578+00:00",
         "errors": 0
       },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 204,
-        "age": 21290,
-        "time": "2026-12-28T01:37:23.128363+00:00",
-        "errors": 38,
-        "recovered": "2026-12-26T05:45:38.777327+00:00"
-      },
       "cdn": {
-        "state": "confirming",
-        "ms": 580,
+        "state": "ok",
+        "ms": 3113,
         "age": null,
-        "time": "2026-12-28T01:37:23.651736+00:00",
-        "errors": 7
+        "time": "2026-12-28T01:37:27.540763+00:00",
+        "errors": 0
       },
       "pinned": {
         "state": "ok",
-        "ms": 627,
+        "ms": 1716,
         "age": null,
-        "time": "2026-12-28T01:37:23.724048+00:00",
+        "time": "2026-12-28T01:37:26.208006+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 313,
+        "age": null,
+        "time": "2026-12-28T01:52:34.578985+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T02:07:31.100674+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 279,
+        "age": 30391,
+        "time": "2026-12-28T01:52:34.544834+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T05:36:47.424349+00:00"
+      }
+    },
+    "live.txt": {
+      "raw": {
+        "state": "ok",
+        "ms": 370,
+        "age": null,
+        "time": "2026-12-28T01:37:25.144206+00:00",
+        "errors": 0
+      },
+      "cdn": {
+        "state": "ok",
+        "ms": 1363,
+        "age": null,
+        "time": "2026-12-28T01:37:26.294076+00:00",
+        "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 143,
+        "age": 20700,
+        "time": "2026-12-28T01:52:34.409522+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:42.326563+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 178,
+        "age": 20699,
+        "time": "2026-12-28T01:52:34.444745+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:42.859868+00:00"
+      },
+      "pinned": {
+        "state": "ok",
+        "ms": 186,
+        "age": null,
+        "time": "2026-12-28T01:52:34.453726+00:00",
+        "errors": 0,
+        "recovered": "2026-12-28T01:52:34.453726+00:00"
       }
     },
     "epg.xml.gz": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 149,
-        "age": null,
-        "time": "2026-12-28T01:37:23.259140+00:00",
-        "errors": 20,
-        "recovered": "2026-12-26T20:07:32.469169+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 373,
@@ -211,14 +248,6 @@
         "time": "2026-12-28T01:37:23.501088+00:00",
         "errors": 0,
         "recovered": "2026-12-27T19:52:52.307832+00:00"
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 970,
-        "age": 42278,
-        "time": "2026-12-28T01:37:24.100751+00:00",
-        "errors": 8,
-        "recovered": "2026-12-27T17:26:02.098798+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -234,31 +263,226 @@
         "age": null,
         "time": "2026-12-28T01:37:24.980831+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 254,
+        "age": null,
+        "time": "2026-12-28T01:52:34.525378+00:00",
+        "errors": 22,
+        "recovered": "2026-12-26T20:07:32.469169+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 1218,
+        "age": 43189,
+        "time": "2026-12-28T01:52:35.491963+00:00",
+        "errors": 10,
+        "recovered": "2026-12-27T17:26:02.098798+00:00"
+      }
+    },
+    "playlists/cn_lite.m3u": {
+      "raw": {
+        "state": "ok",
+        "ms": 231,
+        "age": null,
+        "time": "2026-12-28T01:37:30.738326+00:00",
+        "errors": 0
+      },
+      "cdn": {
+        "state": "ok",
+        "ms": 890,
+        "age": null,
+        "time": "2026-12-28T01:37:31.566568+00:00",
+        "errors": 0,
+        "recovered": "2026-12-26T07:52:33.137243+00:00"
+      },
+      "pinned": {
+        "state": "ok",
+        "ms": 526,
+        "age": null,
+        "time": "2026-12-28T01:37:31.264490+00:00",
+        "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 108,
+        "age": 21579,
+        "time": "2026-12-28T01:52:34.381872+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:07:35.510543+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 336,
+        "age": 43186,
+        "time": "2026-12-28T01:52:34.613485+00:00",
+        "errors": 10,
+        "recovered": "2026-12-27T17:26:02.696641+00:00"
+      }
+    },
+    "playlists/overseas.m3u": {
+      "raw": {
+        "state": "ok",
+        "ms": 420,
+        "age": null,
+        "time": "2026-12-28T01:37:38.715920+00:00",
+        "errors": 0
+      },
+      "cdn": {
+        "state": "ok",
+        "ms": 2419,
+        "age": null,
+        "time": "2026-12-28T01:37:40.746291+00:00",
+        "errors": 0
+      },
+      "pinned": {
+        "state": "ok",
+        "ms": 4158,
+        "age": null,
+        "time": "2026-12-28T01:37:42.598809+00:00",
+        "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 276,
+        "age": null,
+        "time": "2026-12-28T01:52:34.554150+00:00",
+        "errors": 22,
+        "recovered": "2026-12-26T20:07:32.925408+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 172,
+        "age": 20697,
+        "time": "2026-12-28T01:52:34.450681+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:45.459001+00:00"
+      }
+    },
+    "playlists/domestic.m3u": {
+      "gcore": {
+        "state": "ok",
+        "ms": 115,
+        "age": null,
+        "time": "2026-12-28T01:37:32.458674+00:00",
+        "errors": 0
+      },
+      "raw": {
+        "state": "ok",
+        "ms": 358,
+        "age": null,
+        "time": "2026-12-28T01:37:32.797034+00:00",
+        "errors": 0
+      },
+      "fastly": {
+        "state": "ok",
+        "ms": 1804,
+        "age": 0,
+        "time": "2026-12-28T01:37:34.262857+00:00",
+        "errors": 0,
+        "recovered": "2026-12-26T02:26:01.894729+00:00"
+      },
+      "cdn": {
+        "state": "ok",
+        "ms": 244,
+        "age": null,
+        "time": "2026-12-28T01:37:33.041236+00:00",
+        "errors": 0
+      },
+      "pinned": {
+        "state": "ok",
+        "ms": 930,
+        "age": null,
+        "time": "2026-12-28T01:37:33.781247+00:00",
+        "errors": 0
+      }
+    },
+    "adult.m3u": {
+      "raw": {
+        "state": "ok",
+        "ms": 213,
+        "age": null,
+        "time": "2026-12-28T01:37:23.130242+00:00",
+        "errors": 0
+      },
+      "cdn": {
+        "state": "ok",
+        "ms": 890,
+        "age": null,
+        "time": "2026-12-28T01:37:23.807701+00:00",
+        "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 187,
+        "age": null,
+        "time": "2026-12-28T01:52:34.469505+00:00",
+        "errors": 47
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 181,
+        "age": 30392,
+        "time": "2026-12-28T01:52:34.465991+00:00",
+        "errors": 31,
+        "recovered": "2026-12-26T15:57:45.279269+00:00"
+      },
+      "pinned": {
+        "state": "ok",
+        "ms": 184,
+        "age": null,
+        "time": "2026-12-28T01:52:34.471228+00:00",
+        "errors": 0,
+        "recovered": "2026-12-28T01:52:34.471228+00:00"
+      }
+    },
+    "adult.txt": {
+      "raw": {
+        "state": "ok",
+        "ms": 187,
+        "age": null,
+        "time": "2026-12-28T01:37:23.110201+00:00",
+        "errors": 0
+      },
+      "cdn": {
+        "state": "ok",
+        "ms": 845,
+        "age": 0,
+        "time": "2026-12-28T01:43:09.271978+00:00",
+        "errors": 0,
+        "recovered": "2026-12-28T01:43:09.271978+00:00"
+      },
+      "pinned": {
+        "state": "ok",
+        "ms": 627,
+        "age": null,
+        "time": "2026-12-28T01:37:23.724048+00:00",
+        "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 118,
+        "age": null,
+        "time": "2026-12-28T01:52:34.499690+00:00",
+        "errors": 46
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 50,
+        "age": 22201,
+        "time": "2026-12-28T01:52:34.432071+00:00",
+        "errors": 40,
+        "recovered": "2026-12-26T05:45:38.777327+00:00"
       }
     },
     "epg_upstream.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 120,
-        "age": null,
-        "time": "2026-12-28T01:37:23.621476+00:00",
-        "errors": 20,
-        "recovered": "2026-12-26T20:07:32.421400+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 172,
         "age": null,
         "time": "2026-12-28T01:37:23.793300+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 178,
-        "age": 29482,
-        "time": "2026-12-28T01:37:23.830197+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T05:36:46.461104+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -273,6 +497,22 @@
         "age": null,
         "time": "2026-12-28T01:37:24.388802+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 114,
+        "age": null,
+        "time": "2026-12-28T01:52:34.524049+00:00",
+        "errors": 22,
+        "recovered": "2026-12-26T20:07:32.421400+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 46,
+        "age": 30393,
+        "time": "2026-12-28T01:52:34.465866+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T05:36:46.461104+00:00"
       }
     },
     "index_pages.txt": {
@@ -312,107 +552,13 @@
         "errors": 0
       }
     },
-    "live.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 253,
-        "age": null,
-        "time": "2026-12-28T01:37:24.492236+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T02:07:31.100674+00:00"
-      },
-      "raw": {
-        "state": "ok",
-        "ms": 472,
-        "age": null,
-        "time": "2026-12-28T01:37:24.716578+00:00",
-        "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 776,
-        "age": 29482,
-        "time": "2026-12-28T01:37:25.164925+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T05:36:47.424349+00:00"
-      },
-      "cdn": {
-        "state": "ok",
-        "ms": 3113,
-        "age": null,
-        "time": "2026-12-28T01:37:27.540763+00:00",
-        "errors": 0
-      },
-      "pinned": {
-        "state": "ok",
-        "ms": 1716,
-        "age": null,
-        "time": "2026-12-28T01:37:26.208006+00:00",
-        "errors": 0
-      }
-    },
-    "live.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 103,
-        "age": null,
-        "time": "2026-12-28T01:37:24.820056+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:42.326563+00:00"
-      },
-      "raw": {
-        "state": "ok",
-        "ms": 370,
-        "age": null,
-        "time": "2026-12-28T01:37:25.144206+00:00",
-        "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 963,
-        "age": 19791,
-        "time": "2026-12-28T01:37:25.783156+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:42.859868+00:00"
-      },
-      "cdn": {
-        "state": "ok",
-        "ms": 1363,
-        "age": null,
-        "time": "2026-12-28T01:37:26.294076+00:00",
-        "errors": 0
-      },
-      "pinned": {
-        "state": "unavailable",
-        "ms": 1947,
-        "age": null,
-        "time": "2026-12-28T01:37:26.928190+00:00",
-        "errors": 1
-      }
-    },
     "playlists/cn.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 178,
-        "age": null,
-        "time": "2026-12-28T01:37:25.322155+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:43.143980+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 358,
         "age": null,
         "time": "2026-12-28T01:37:25.522874+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 1014,
-        "age": 19792,
-        "time": "2026-12-28T01:37:26.336131+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:42.850352+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -427,31 +573,31 @@
         "age": null,
         "time": "2026-12-28T01:37:27.826995+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 144,
+        "age": 20699,
+        "time": "2026-12-28T01:52:34.575807+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:43.143980+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 156,
+        "age": 20700,
+        "time": "2026-12-28T01:52:34.600746+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:42.850352+00:00"
       }
     },
     "playlists/cn.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 105,
-        "age": null,
-        "time": "2026-12-28T01:37:26.313223+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T02:07:30.894267+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 484,
         "age": null,
         "time": "2026-12-28T01:37:26.778494+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 900,
-        "age": 42282,
-        "time": "2026-12-28T01:37:27.212924+00:00",
-        "errors": 8,
-        "recovered": "2026-12-27T17:26:02.175901+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -466,31 +612,31 @@
         "age": null,
         "time": "2026-12-28T01:37:27.696212+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 142,
+        "age": null,
+        "time": "2026-12-28T01:52:34.593271+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T02:07:30.894267+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 303,
+        "age": 43189,
+        "time": "2026-12-28T01:52:34.756623+00:00",
+        "errors": 10,
+        "recovered": "2026-12-27T17:26:02.175901+00:00"
       }
     },
     "playlists/cn_cctv.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 136,
-        "age": null,
-        "time": "2026-12-28T01:37:27.051676+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:42.861555+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 179,
         "age": null,
         "time": "2026-12-28T01:37:27.107074+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 503,
-        "age": 42280,
-        "time": "2026-12-28T01:37:27.554705+00:00",
-        "errors": 8,
-        "recovered": "2026-12-27T17:26:02.214559+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -505,31 +651,31 @@
         "age": null,
         "time": "2026-12-28T01:37:28.142745+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 210,
+        "age": null,
+        "time": "2026-12-28T01:52:34.675611+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:42.861555+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 273,
+        "age": 43188,
+        "time": "2026-12-28T01:52:34.738854+00:00",
+        "errors": 10,
+        "recovered": "2026-12-27T17:26:02.214559+00:00"
       }
     },
     "playlists/cn_cctv.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 118,
-        "age": null,
-        "time": "2026-12-28T01:37:27.330805+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:42.687364+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 162,
         "age": null,
         "time": "2026-12-28T01:37:27.492436+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 508,
-        "age": 42281,
-        "time": "2026-12-28T01:37:27.973518+00:00",
-        "errors": 8,
-        "recovered": "2026-12-27T17:26:02.030832+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -544,31 +690,31 @@
         "age": null,
         "time": "2026-12-28T01:37:28.059391+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 161,
+        "age": null,
+        "time": "2026-12-28T01:52:34.630863+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:42.687364+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 287,
+        "age": 43188,
+        "time": "2026-12-28T01:52:34.758470+00:00",
+        "errors": 10,
+        "recovered": "2026-12-27T17:26:02.030832+00:00"
       }
     },
     "playlists/cn_hq.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 124,
-        "age": null,
-        "time": "2026-12-28T01:37:27.678427+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T02:07:31.161014+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 313,
         "age": null,
         "time": "2026-12-28T01:37:27.991434+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 990,
-        "age": 21601,
-        "time": "2026-12-28T01:37:28.686292+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T19:42:33.176042+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -583,31 +729,31 @@
         "age": null,
         "time": "2026-12-28T01:37:29.948856+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 110,
+        "age": 43187,
+        "time": "2026-12-28T01:52:34.609754+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T02:07:31.161014+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 118,
+        "age": 22507,
+        "time": "2026-12-28T01:52:34.642220+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T19:42:33.176042+00:00"
       }
     },
     "playlists/cn_hq.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 83,
-        "age": null,
-        "time": "2026-12-28T01:37:28.074497+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:42.985611+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 272,
         "age": null,
         "time": "2026-12-28T01:37:28.313681+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 499,
-        "age": 29484,
-        "time": "2026-12-28T01:37:28.558778+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T05:36:47.495725+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -622,31 +768,31 @@
         "age": null,
         "time": "2026-12-28T01:37:29.039724+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 82,
+        "age": 20699,
+        "time": "2026-12-28T01:52:34.607195+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:42.985611+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 76,
+        "age": 30390,
+        "time": "2026-12-28T01:52:34.620629+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T05:36:47.495725+00:00"
       }
     },
     "playlists/cn_ipv4.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 157,
-        "age": null,
-        "time": "2026-12-28T01:37:28.300220+00:00",
-        "errors": 20,
-        "recovered": "2026-12-26T20:07:32.646913+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 353,
         "age": null,
         "time": "2026-12-28T01:37:28.652914+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 1129,
-        "age": 19794,
-        "time": "2026-12-28T01:37:29.442690+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:43.622373+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -661,31 +807,31 @@
         "age": null,
         "time": "2026-12-28T01:37:30.754931+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 123,
+        "age": 43186,
+        "time": "2026-12-28T01:52:34.677690+00:00",
+        "errors": 22,
+        "recovered": "2026-12-26T20:07:32.646913+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 131,
+        "age": 20699,
+        "time": "2026-12-28T01:52:34.707809+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:43.622373+00:00"
       }
     },
     "playlists/cn_ipv4.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 96,
-        "age": null,
-        "time": "2026-12-28T01:37:28.782220+00:00",
-        "errors": 20,
-        "recovered": "2026-12-26T20:07:32.626531+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 238,
         "age": null,
         "time": "2026-12-28T01:37:29.019919+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 715,
-        "age": 29487,
-        "time": "2026-12-28T01:37:29.711800+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T05:36:47.945439+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -701,31 +847,31 @@
         "age": null,
         "time": "2026-12-28T01:37:30.093781+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 86,
+        "age": 43187,
+        "time": "2026-12-28T01:52:34.664784+00:00",
+        "errors": 22,
+        "recovered": "2026-12-26T20:07:32.626531+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 115,
+        "age": 30391,
+        "time": "2026-12-28T01:52:34.708414+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T05:36:47.945439+00:00"
       }
     },
     "playlists/cn_ipv6.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 113,
-        "age": null,
-        "time": "2026-12-28T01:37:29.555542+00:00",
-        "errors": 20,
-        "recovered": "2026-12-26T20:37:30.812344+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 232,
         "age": null,
         "time": "2026-12-28T01:37:29.788012+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 702,
-        "age": 8654,
-        "time": "2026-12-28T01:37:30.413733+00:00",
-        "errors": 21,
-        "recovered": "2026-12-26T22:51:38.335496+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -740,31 +886,31 @@
         "age": null,
         "time": "2026-12-28T01:37:30.761059+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 135,
+        "age": null,
+        "time": "2026-12-28T01:52:34.735789+00:00",
+        "errors": 22,
+        "recovered": "2026-12-26T20:37:30.812344+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 76,
+        "age": 9559,
+        "time": "2026-12-28T01:52:34.683082+00:00",
+        "errors": 23,
+        "recovered": "2026-12-26T22:51:38.335496+00:00"
       }
     },
     "playlists/cn_ipv6.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 104,
-        "age": null,
-        "time": "2026-12-28T01:37:30.052530+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T02:07:31.472464+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 191,
         "age": null,
         "time": "2026-12-28T01:37:30.243777+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 414,
-        "age": 19795,
-        "time": "2026-12-28T01:37:30.507465+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:43.553517+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -779,71 +925,31 @@
         "age": null,
         "time": "2026-12-28T01:37:31.007189+00:00",
         "errors": 0
-      }
-    },
-    "playlists/cn_lite.m3u": {
+      },
       "gcore": {
         "state": "mismatch",
-        "ms": 69,
+        "ms": 135,
         "age": null,
-        "time": "2026-12-28T01:37:30.564824+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:07:35.510543+00:00"
-      },
-      "raw": {
-        "state": "ok",
-        "ms": 231,
-        "age": null,
-        "time": "2026-12-28T01:37:30.738326+00:00",
-        "errors": 0
+        "time": "2026-12-28T01:52:34.744985+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T02:07:31.472464+00:00"
       },
       "fastly": {
         "state": "mismatch",
-        "ms": 524,
-        "age": 42282,
-        "time": "2026-12-28T01:37:31.088478+00:00",
-        "errors": 8,
-        "recovered": "2026-12-27T17:26:02.696641+00:00"
-      },
-      "cdn": {
-        "state": "ok",
-        "ms": 890,
-        "age": null,
-        "time": "2026-12-28T01:37:31.566568+00:00",
-        "errors": 0,
-        "recovered": "2026-12-26T07:52:33.137243+00:00"
-      },
-      "pinned": {
-        "state": "ok",
-        "ms": 526,
-        "age": null,
-        "time": "2026-12-28T01:37:31.264490+00:00",
-        "errors": 0
+        "ms": 153,
+        "age": 20699,
+        "time": "2026-12-28T01:52:34.766784+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:43.553517+00:00"
       }
     },
     "playlists/cn_lite.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 116,
-        "age": null,
-        "time": "2026-12-28T01:37:30.870988+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:43.408882+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 171,
         "age": null,
         "time": "2026-12-28T01:37:30.932262+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 330,
-        "age": 29487,
-        "time": "2026-12-28T01:37:31.094906+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T05:36:47.728881+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -858,31 +964,31 @@
         "age": null,
         "time": "2026-12-28T01:37:31.432765+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 147,
+        "age": null,
+        "time": "2026-12-28T01:52:34.767630+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:43.408882+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 81,
+        "age": 30391,
+        "time": "2026-12-28T01:52:34.711847+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T05:36:47.728881+00:00"
       }
     },
     "playlists/cn_local.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 596,
-        "age": null,
-        "time": "2026-12-28T01:37:31.602754+00:00",
-        "errors": 20,
-        "recovered": "2026-12-26T20:07:32.692360+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 204,
         "age": null,
         "time": "2026-12-28T01:37:31.292049+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 711,
-        "age": 29489,
-        "time": "2026-12-28T01:37:31.806226+00:00",
-        "errors": 29,
-        "recovered": "2026-12-26T15:57:46.311931+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -899,31 +1005,31 @@
         "time": "2026-12-28T01:37:32.343207+00:00",
         "errors": 0,
         "recovered": "2026-12-27T07:53:05.330672+00:00"
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 90,
+        "age": 903,
+        "time": "2026-12-28T01:52:34.732095+00:00",
+        "errors": 22,
+        "recovered": "2026-12-26T20:07:32.692360+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 133,
+        "age": 30391,
+        "time": "2026-12-28T01:52:34.797582+00:00",
+        "errors": 31,
+        "recovered": "2026-12-26T15:57:46.311931+00:00"
       }
     },
     "playlists/cn_local.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 61,
-        "age": null,
-        "time": "2026-12-28T01:37:31.352844+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:43.725243+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 200,
         "age": null,
         "time": "2026-12-28T01:37:31.505930+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 498,
-        "age": 42283,
-        "time": "2026-12-28T01:37:31.850510+00:00",
-        "errors": 8,
-        "recovered": "2026-12-27T17:26:02.696371+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -938,31 +1044,31 @@
         "age": null,
         "time": "2026-12-28T01:37:32.078836+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 75,
+        "age": 20698,
+        "time": "2026-12-28T01:52:34.750960+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:43.725243+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 509,
+        "age": 43187,
+        "time": "2026-12-28T01:52:35.187125+00:00",
+        "errors": 10,
+        "recovered": "2026-12-27T17:26:02.696371+00:00"
       }
     },
     "playlists/cn_third.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 162,
-        "age": null,
-        "time": "2026-12-28T01:37:31.728375+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:44.385810+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 335,
         "age": null,
         "time": "2026-12-28T01:37:31.937885+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 1122,
-        "age": 42285,
-        "time": "2026-12-28T01:37:32.850860+00:00",
-        "errors": 8,
-        "recovered": "2026-12-27T17:26:03.257174+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -977,31 +1083,31 @@
         "age": null,
         "time": "2026-12-28T01:37:33.669177+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 365,
+        "age": null,
+        "time": "2026-12-28T01:52:35.047986+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:44.385810+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 301,
+        "age": 43187,
+        "time": "2026-12-28T01:52:35.008986+00:00",
+        "errors": 10,
+        "recovered": "2026-12-27T17:26:03.257174+00:00"
       }
     },
     "playlists/cn_third.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 142,
-        "age": null,
-        "time": "2026-12-28T01:37:32.079423+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:44.073583+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 254,
         "age": null,
         "time": "2026-12-28T01:37:32.234251+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 962,
-        "age": 29490,
-        "time": "2026-12-28T01:37:33.040579+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T05:36:48.487570+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -1016,44 +1122,22 @@
         "age": null,
         "time": "2026-12-28T01:37:33.356493+00:00",
         "errors": 0
-      }
-    },
-    "playlists/domestic.m3u": {
-      "gcore": {
-        "state": "ok",
-        "ms": 115,
-        "age": null,
-        "time": "2026-12-28T01:37:32.458674+00:00",
-        "errors": 0
       },
-      "raw": {
-        "state": "ok",
-        "ms": 358,
+      "gcore": {
+        "state": "mismatch",
+        "ms": 148,
         "age": null,
-        "time": "2026-12-28T01:37:32.797034+00:00",
-        "errors": 0
+        "time": "2026-12-28T01:52:34.856494+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:44.073583+00:00"
       },
       "fastly": {
-        "state": "ok",
-        "ms": 1804,
-        "age": 0,
-        "time": "2026-12-28T01:37:34.262857+00:00",
-        "errors": 0,
-        "recovered": "2026-12-26T02:26:01.894729+00:00"
-      },
-      "cdn": {
-        "state": "ok",
-        "ms": 244,
-        "age": null,
-        "time": "2026-12-28T01:37:33.041236+00:00",
-        "errors": 0
-      },
-      "pinned": {
-        "state": "ok",
-        "ms": 930,
-        "age": null,
-        "time": "2026-12-28T01:37:33.781247+00:00",
-        "errors": 0
+        "state": "mismatch",
+        "ms": 103,
+        "age": 30391,
+        "time": "2026-12-28T01:52:34.814361+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T05:36:48.487570+00:00"
       }
     },
     "playlists/domestic.txt": {
@@ -1244,28 +1328,12 @@
       }
     },
     "playlists/en.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 102,
-        "age": null,
-        "time": "2026-12-28T01:37:34.830114+00:00",
-        "errors": 20,
-        "recovered": "2026-12-26T20:07:32.742972+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 171,
         "age": null,
         "time": "2026-12-28T01:37:34.909984+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 551,
-        "age": 21600,
-        "time": "2026-12-28T01:37:35.371309+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T19:42:33.498956+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -1281,31 +1349,31 @@
         "age": null,
         "time": "2026-12-28T01:37:35.783213+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 117,
+        "age": null,
+        "time": "2026-12-28T01:52:34.848945+00:00",
+        "errors": 22,
+        "recovered": "2026-12-26T20:07:32.742972+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 78,
+        "age": 22500,
+        "time": "2026-12-28T01:52:34.813453+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T19:42:33.498956+00:00"
       }
     },
     "playlists/en.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 104,
-        "age": null,
-        "time": "2026-12-28T01:37:35.026676+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:44.036550+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 167,
         "age": null,
         "time": "2026-12-28T01:37:35.111735+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 401,
-        "age": 21601,
-        "time": "2026-12-28T01:37:35.411420+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T19:42:33.508240+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -1321,6 +1389,22 @@
         "time": "2026-12-28T01:37:35.788560+00:00",
         "errors": 0,
         "recovered": "2026-12-26T07:52:33.724614+00:00"
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 142,
+        "age": null,
+        "time": "2026-12-28T01:52:34.880610+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:44.036550+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 81,
+        "age": 22501,
+        "time": "2026-12-28T01:52:34.825692+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T19:42:33.508240+00:00"
       }
     },
     "playlists/global.m3u": {
@@ -1420,19 +1504,20 @@
         "time": "2026-12-28T01:37:36.300866+00:00",
         "errors": 0
       },
-      "cdn": {
-        "state": "unavailable",
-        "ms": 1555,
-        "age": null,
-        "time": "2026-12-28T01:37:37.539335+00:00",
-        "errors": 1
-      },
       "pinned": {
         "state": "ok",
         "ms": 399,
         "age": null,
         "time": "2026-12-28T01:37:36.407100+00:00",
         "errors": 0
+      },
+      "cdn": {
+        "state": "ok",
+        "ms": 80,
+        "age": 565,
+        "time": "2026-12-28T01:52:34.830635+00:00",
+        "errors": 0,
+        "recovered": "2026-12-28T01:52:34.830635+00:00"
       }
     },
     "playlists/global_stable.txt": {
@@ -1476,28 +1561,12 @@
       }
     },
     "playlists/ja.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 52,
-        "age": null,
-        "time": "2026-12-28T01:37:36.399355+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:44.247134+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 155,
         "age": null,
         "time": "2026-12-28T01:37:36.522075+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 226,
-        "age": 42287,
-        "time": "2026-12-28T01:37:36.618728+00:00",
-        "errors": 8,
-        "recovered": "2026-12-27T17:26:03.402596+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -1513,31 +1582,31 @@
         "time": "2026-12-28T01:37:38.441266+00:00",
         "errors": 0,
         "recovered": "2026-12-26T19:52:51.588022+00:00"
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 61,
+        "age": 20698,
+        "time": "2026-12-28T01:52:34.817668+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:44.247134+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 72,
+        "age": 43185,
+        "time": "2026-12-28T01:52:34.830954+00:00",
+        "errors": 10,
+        "recovered": "2026-12-27T17:26:03.402596+00:00"
       }
     },
     "playlists/ja.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 98,
-        "age": null,
-        "time": "2026-12-28T01:37:36.578248+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:44.258944+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 141,
         "age": null,
         "time": "2026-12-28T01:37:36.663120+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 221,
-        "age": 42288,
-        "time": "2026-12-28T01:37:36.798767+00:00",
-        "errors": 8,
-        "recovered": "2026-12-27T17:26:03.435733+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -1553,31 +1622,31 @@
         "age": null,
         "time": "2026-12-28T01:37:37.190153+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 123,
+        "age": null,
+        "time": "2026-12-28T01:52:34.889914+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:44.258944+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 66,
+        "age": 43186,
+        "time": "2026-12-28T01:52:34.833777+00:00",
+        "errors": 10,
+        "recovered": "2026-12-27T17:26:03.435733+00:00"
       }
     },
     "playlists/ko.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 53,
-        "age": null,
-        "time": "2026-12-28T01:37:36.716236+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:44.511674+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 158,
         "age": null,
         "time": "2026-12-28T01:37:36.874034+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 504,
-        "age": 29493,
-        "time": "2026-12-28T01:37:37.248822+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T05:36:48.740350+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -1592,31 +1661,31 @@
         "age": null,
         "time": "2026-12-28T01:37:37.492474+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 94,
+        "age": 20697,
+        "time": "2026-12-28T01:52:34.891315+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:44.511674+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 77,
+        "age": 30391,
+        "time": "2026-12-28T01:52:34.890508+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T05:36:48.740350+00:00"
       }
     },
     "playlists/ko.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 42,
-        "age": null,
-        "time": "2026-12-28T01:37:36.915620+00:00",
-        "errors": 21,
-        "recovered": "2026-12-26T20:37:31.123454+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 158,
         "age": null,
         "time": "2026-12-28T01:37:37.073696+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 210,
-        "age": 29493,
-        "time": "2026-12-28T01:37:37.283548+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T05:36:48.922653+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -1631,31 +1700,31 @@
         "age": null,
         "time": "2026-12-28T01:37:37.649048+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 66,
+        "age": 21580,
+        "time": "2026-12-28T01:52:34.880938+00:00",
+        "errors": 23,
+        "recovered": "2026-12-26T20:37:31.123454+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 71,
+        "age": 30391,
+        "time": "2026-12-28T01:52:34.888624+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T05:36:48.922653+00:00"
       }
     },
     "playlists/multi.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 146,
-        "age": null,
-        "time": "2026-12-28T01:37:37.429594+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:44.982048+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 240,
         "age": null,
         "time": "2026-12-28T01:37:37.573276+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 866,
-        "age": 42289,
-        "time": "2026-12-28T01:37:38.296096+00:00",
-        "errors": 8,
-        "recovered": "2026-12-27T17:26:04.006157+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -1670,31 +1739,31 @@
         "age": null,
         "time": "2026-12-28T01:37:38.900869+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 175,
+        "age": null,
+        "time": "2026-12-28T01:52:35.000429+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:44.982048+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 1002,
+        "age": 43187,
+        "time": "2026-12-28T01:52:35.832173+00:00",
+        "errors": 10,
+        "recovered": "2026-12-27T17:26:04.006157+00:00"
       }
     },
     "playlists/multi.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 75,
-        "age": null,
-        "time": "2026-12-28T01:37:37.648185+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:44.632699+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 197,
         "age": null,
         "time": "2026-12-28T01:37:37.845602+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 660,
-        "age": 42287,
-        "time": "2026-12-28T01:37:38.308772+00:00",
-        "errors": 8,
-        "recovered": "2026-12-27T17:26:04.548665+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -1709,70 +1778,31 @@
         "age": null,
         "time": "2026-12-28T01:37:38.608134+00:00",
         "errors": 0
-      }
-    },
-    "playlists/overseas.m3u": {
+      },
       "gcore": {
         "state": "mismatch",
-        "ms": 194,
-        "age": null,
-        "time": "2026-12-28T01:37:38.327121+00:00",
-        "errors": 20,
-        "recovered": "2026-12-26T20:07:32.925408+00:00"
-      },
-      "raw": {
-        "state": "ok",
-        "ms": 420,
-        "age": null,
-        "time": "2026-12-28T01:37:38.715920+00:00",
-        "errors": 0
+        "ms": 91,
+        "age": 20696,
+        "time": "2026-12-28T01:52:34.922068+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:44.632699+00:00"
       },
       "fastly": {
         "state": "mismatch",
-        "ms": 1283,
-        "age": 19802,
-        "time": "2026-12-28T01:37:39.592098+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:45.459001+00:00"
-      },
-      "cdn": {
-        "state": "ok",
-        "ms": 2419,
-        "age": null,
-        "time": "2026-12-28T01:37:40.746291+00:00",
-        "errors": 0
-      },
-      "pinned": {
-        "state": "ok",
-        "ms": 4158,
-        "age": null,
-        "time": "2026-12-28T01:37:42.598809+00:00",
-        "errors": 0
+        "ms": 544,
+        "age": 43184,
+        "time": "2026-12-28T01:52:35.378131+00:00",
+        "errors": 10,
+        "recovered": "2026-12-27T17:26:04.548665+00:00"
       }
     },
     "playlists/overseas.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 93,
-        "age": null,
-        "time": "2026-12-28T01:37:38.700703+00:00",
-        "errors": 20,
-        "recovered": "2026-12-26T20:07:32.915960+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 287,
         "age": null,
         "time": "2026-12-28T01:37:38.925009+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 976,
-        "age": 19802,
-        "time": "2026-12-28T01:37:39.676522+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:45.276601+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -1787,31 +1817,31 @@
         "age": null,
         "time": "2026-12-28T01:37:40.224598+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 91,
+        "age": 43185,
+        "time": "2026-12-28T01:52:34.940088+00:00",
+        "errors": 22,
+        "recovered": "2026-12-26T20:07:32.915960+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 97,
+        "age": 20697,
+        "time": "2026-12-28T01:52:34.953919+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:45.276601+00:00"
       }
     },
     "playlists/overseas_hq.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 182,
-        "age": null,
-        "time": "2026-12-28T01:37:39.106739+00:00",
-        "errors": 20,
-        "recovered": "2026-12-26T20:07:32.935433+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 449,
         "age": null,
         "time": "2026-12-28T01:37:39.478723+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 744,
-        "age": 42291,
-        "time": "2026-12-28T01:37:39.850322+00:00",
-        "errors": 8,
-        "recovered": "2026-12-27T17:26:04.844975+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -1826,31 +1856,31 @@
         "age": null,
         "time": "2026-12-28T01:37:40.819732+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 251,
+        "age": null,
+        "time": "2026-12-28T01:52:35.131499+00:00",
+        "errors": 22,
+        "recovered": "2026-12-26T20:07:32.935433+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 330,
+        "age": 43185,
+        "time": "2026-12-28T01:52:35.211103+00:00",
+        "errors": 10,
+        "recovered": "2026-12-27T17:26:04.844975+00:00"
       }
     },
     "playlists/overseas_hq.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 111,
-        "age": null,
-        "time": "2026-12-28T01:37:39.787112+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:45.238433+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 287,
         "age": null,
         "time": "2026-12-28T01:37:40.074613+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 225,
-        "age": 29495,
-        "time": "2026-12-28T01:37:40.075565+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T05:36:49.819738+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -1865,31 +1895,31 @@
         "age": null,
         "time": "2026-12-28T01:37:41.385838+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 89,
+        "age": 20696,
+        "time": "2026-12-28T01:52:34.978082+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:45.238433+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 87,
+        "age": 30390,
+        "time": "2026-12-28T01:52:34.976836+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T05:36:49.819738+00:00"
       }
     },
     "playlists/overseas_stable.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 147,
-        "age": null,
-        "time": "2026-12-28T01:37:40.222783+00:00",
-        "errors": 20,
-        "recovered": "2026-12-26T20:07:33.047437+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 414,
         "age": null,
         "time": "2026-12-28T01:37:40.636713+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 1144,
-        "age": 19803,
-        "time": "2026-12-28T01:37:41.368690+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:46.200547+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -1904,31 +1934,31 @@
         "age": null,
         "time": "2026-12-28T01:37:44.096880+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 127,
+        "age": 43183,
+        "time": "2026-12-28T01:52:35.017944+00:00",
+        "errors": 22,
+        "recovered": "2026-12-26T20:07:33.047437+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 202,
+        "age": 20697,
+        "time": "2026-12-28T01:52:35.093227+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:46.200547+00:00"
       }
     },
     "playlists/overseas_stable.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 128,
-        "age": null,
-        "time": "2026-12-28T01:37:40.947411+00:00",
-        "errors": 20,
-        "recovered": "2026-12-26T20:07:33.037254+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 247,
         "age": null,
         "time": "2026-12-28T01:37:41.194595+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 1074,
-        "age": 29497,
-        "time": "2026-12-28T01:37:42.114048+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T05:36:50.074960+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -1943,31 +1973,31 @@
         "age": null,
         "time": "2026-12-28T01:37:43.919913+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 151,
+        "age": null,
+        "time": "2026-12-28T01:52:35.073008+00:00",
+        "errors": 22,
+        "recovered": "2026-12-26T20:07:33.037254+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 188,
+        "age": 30390,
+        "time": "2026-12-28T01:52:35.127829+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T05:36:50.074960+00:00"
       }
     },
     "playlists/provinces/anhui.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 115,
-        "age": null,
-        "time": "2026-12-28T01:37:41.483379+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:45.698816+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 164,
         "age": null,
         "time": "2026-12-28T01:37:41.550356+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 336,
-        "age": 42291,
-        "time": "2026-12-28T01:37:41.819868+00:00",
-        "errors": 8,
-        "recovered": "2026-12-27T17:26:04.580221+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -1982,31 +2012,31 @@
         "age": null,
         "time": "2026-12-28T01:37:42.253149+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 125,
+        "age": null,
+        "time": "2026-12-28T01:52:35.078751+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:45.698816+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 45,
+        "age": 43184,
+        "time": "2026-12-28T01:52:35.021584+00:00",
+        "errors": 10,
+        "recovered": "2026-12-27T17:26:04.580221+00:00"
       }
     },
     "playlists/provinces/anhui.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 59,
-        "age": null,
-        "time": "2026-12-28T01:37:42.005626+00:00",
-        "errors": 20,
-        "recovered": "2026-12-26T20:07:33.070145+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 149,
         "age": null,
         "time": "2026-12-28T01:37:42.154813+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 180,
-        "age": 21602,
-        "time": "2026-12-28T01:37:42.205616+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T19:42:34.043969+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -2021,31 +2051,31 @@
         "age": null,
         "time": "2026-12-28T01:37:42.706461+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 50,
+        "age": 21579,
+        "time": "2026-12-28T01:52:35.028452+00:00",
+        "errors": 22,
+        "recovered": "2026-12-26T20:07:33.070145+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 54,
+        "age": 22495,
+        "time": "2026-12-28T01:52:35.055068+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T19:42:34.043969+00:00"
       }
     },
     "playlists/provinces/beijing.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 52,
-        "age": null,
-        "time": "2026-12-28T01:37:42.257359+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T02:07:33.058927+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 178,
         "age": null,
         "time": "2026-12-28T01:37:42.431367+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 490,
-        "age": 42290,
-        "time": "2026-12-28T01:37:42.747720+00:00",
-        "errors": 8,
-        "recovered": "2026-12-27T17:26:04.877286+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -2060,31 +2090,31 @@
         "age": null,
         "time": "2026-12-28T01:37:43.216057+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 70,
+        "age": 43183,
+        "time": "2026-12-28T01:52:35.079068+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T02:07:33.058927+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 56,
+        "age": 43182,
+        "time": "2026-12-28T01:52:35.073637+00:00",
+        "errors": 10,
+        "recovered": "2026-12-27T17:26:04.877286+00:00"
       }
     },
     "playlists/provinces/beijing.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 45,
-        "age": null,
-        "time": "2026-12-28T01:37:42.691399+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:45.946021+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 237,
         "age": null,
         "time": "2026-12-28T01:37:42.928823+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 189,
-        "age": 42291,
-        "time": "2026-12-28T01:37:42.894999+00:00",
-        "errors": 8,
-        "recovered": "2026-12-27T17:26:04.702899+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -2100,31 +2130,31 @@
         "age": null,
         "time": "2026-12-28T01:37:43.363367+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 57,
+        "age": 20695,
+        "time": "2026-12-28T01:52:35.078254+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:45.946021+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 63,
+        "age": 43183,
+        "time": "2026-12-28T01:52:35.091128+00:00",
+        "errors": 10,
+        "recovered": "2026-12-27T17:26:04.702899+00:00"
       }
     },
     "playlists/provinces/chongqing.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 78,
-        "age": null,
-        "time": "2026-12-28T01:37:43.006733+00:00",
-        "errors": 20,
-        "recovered": "2026-12-26T20:37:31.335610+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 157,
         "age": null,
         "time": "2026-12-28T01:37:43.163686+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 187,
-        "age": 29498,
-        "time": "2026-12-28T01:37:43.322969+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T05:36:49.691473+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -2139,31 +2169,31 @@
         "age": null,
         "time": "2026-12-28T01:37:43.587097+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 95,
+        "age": null,
+        "time": "2026-12-28T01:52:35.143470+00:00",
+        "errors": 22,
+        "recovered": "2026-12-26T20:37:31.335610+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 69,
+        "age": 30390,
+        "time": "2026-12-28T01:52:35.123787+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T05:36:49.691473+00:00"
       }
     },
     "playlists/provinces/chongqing.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 93,
-        "age": null,
-        "time": "2026-12-28T01:37:43.308611+00:00",
-        "errors": 20,
-        "recovered": "2026-12-26T20:07:33.116976+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 145,
         "age": null,
         "time": "2026-12-28T01:37:43.453994+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 179,
-        "age": 42291,
-        "time": "2026-12-28T01:37:43.501545+00:00",
-        "errors": 8,
-        "recovered": "2026-12-27T17:26:04.829492+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -2179,31 +2209,31 @@
         "age": null,
         "time": "2026-12-28T01:37:43.892621+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 131,
+        "age": null,
+        "time": "2026-12-28T01:52:35.204448+00:00",
+        "errors": 22,
+        "recovered": "2026-12-26T20:07:33.116976+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 59,
+        "age": 43183,
+        "time": "2026-12-28T01:52:35.132528+00:00",
+        "errors": 10,
+        "recovered": "2026-12-27T17:26:04.829492+00:00"
       }
     },
     "playlists/provinces/fujian.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 43,
-        "age": null,
-        "time": "2026-12-28T01:37:43.544436+00:00",
-        "errors": 20,
-        "recovered": "2026-12-26T20:07:33.137498+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 152,
         "age": null,
         "time": "2026-12-28T01:37:43.696016+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 380,
-        "age": 42291,
-        "time": "2026-12-28T01:37:43.967420+00:00",
-        "errors": 8,
-        "recovered": "2026-12-27T17:26:04.941439+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -2220,31 +2250,31 @@
         "time": "2026-12-28T01:37:44.188433+00:00",
         "errors": 0,
         "recovered": "2026-12-26T19:52:54.064597+00:00"
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 83,
+        "age": 21578,
+        "time": "2026-12-28T01:52:35.161660+00:00",
+        "errors": 22,
+        "recovered": "2026-12-26T20:07:33.137498+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 58,
+        "age": 43182,
+        "time": "2026-12-28T01:52:35.136813+00:00",
+        "errors": 10,
+        "recovered": "2026-12-27T17:26:04.941439+00:00"
       }
     },
     "playlists/provinces/fujian.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 76,
-        "age": null,
-        "time": "2026-12-28T01:37:43.771963+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:46.464150+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 187,
         "age": null,
         "time": "2026-12-28T01:37:43.948746+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 196,
-        "age": 21602,
-        "time": "2026-12-28T01:37:43.967761+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T19:42:34.176323+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -2260,31 +2290,31 @@
         "time": "2026-12-28T01:37:44.526899+00:00",
         "errors": 0,
         "recovered": "2026-12-26T19:52:54.066191+00:00"
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 108,
+        "age": null,
+        "time": "2026-12-28T01:52:35.186703+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:46.464150+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 51,
+        "age": 22493,
+        "time": "2026-12-28T01:52:35.142524+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T19:42:34.176323+00:00"
       }
     },
     "playlists/provinces/gansu.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 57,
-        "age": null,
-        "time": "2026-12-28T01:37:44.005288+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T02:07:33.203784+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 158,
         "age": null,
         "time": "2026-12-28T01:37:44.125106+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 318,
-        "age": 42292,
-        "time": "2026-12-28T01:37:44.286100+00:00",
-        "errors": 8,
-        "recovered": "2026-12-27T17:26:04.956877+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -2299,31 +2329,31 @@
         "age": null,
         "time": "2026-12-28T01:37:44.659154+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 60,
+        "age": 43183,
+        "time": "2026-12-28T01:52:35.152902+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T02:07:33.203784+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 59,
+        "age": 43183,
+        "time": "2026-12-28T01:52:35.182886+00:00",
+        "errors": 10,
+        "recovered": "2026-12-27T17:26:04.956877+00:00"
       }
     },
     "playlists/provinces/gansu.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 43,
-        "age": null,
-        "time": "2026-12-28T01:37:44.167689+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T02:07:33.209616+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 161,
         "age": null,
         "time": "2026-12-28T01:37:44.328567+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 334,
-        "age": 19805,
-        "time": "2026-12-28T01:37:44.522177+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:46.679236+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -2340,31 +2370,31 @@
         "time": "2026-12-28T01:37:44.963031+00:00",
         "errors": 0,
         "recovered": "2026-12-27T07:53:08.450396+00:00"
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 64,
+        "age": 43183,
+        "time": "2026-12-28T01:52:35.191428+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T02:07:33.209616+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 73,
+        "age": 20696,
+        "time": "2026-12-28T01:52:35.204122+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:46.679236+00:00"
       }
     },
     "playlists/provinces/guangdong.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 511,
-        "age": null,
-        "time": "2026-12-28T01:37:44.839987+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:46.698435+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 262,
         "age": null,
         "time": "2026-12-28T01:37:44.702029+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 224,
-        "age": 19805,
-        "time": "2026-12-28T01:37:44.711082+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:46.915437+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -2379,31 +2409,31 @@
         "age": null,
         "time": "2026-12-28T01:37:45.286185+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 158,
+        "age": null,
+        "time": "2026-12-28T01:52:35.290669+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:46.698435+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 78,
+        "age": 20696,
+        "time": "2026-12-28T01:52:35.215292+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:46.915437+00:00"
       }
     },
     "playlists/provinces/guangdong.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 126,
-        "age": null,
-        "time": "2026-12-28T01:37:44.784976+00:00",
-        "errors": 20,
-        "recovered": "2026-12-26T20:07:33.176526+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 160,
         "age": null,
         "time": "2026-12-28T01:37:44.862190+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 183,
-        "age": 19805,
-        "time": "2026-12-28T01:37:44.893641+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:46.785443+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -2418,31 +2448,31 @@
         "age": null,
         "time": "2026-12-28T01:37:45.278834+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 111,
+        "age": null,
+        "time": "2026-12-28T01:52:35.253667+00:00",
+        "errors": 22,
+        "recovered": "2026-12-26T20:07:33.176526+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 83,
+        "age": 20695,
+        "time": "2026-12-28T01:52:35.226521+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:46.785443+00:00"
       }
     },
     "playlists/provinces/guangxi.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 95,
-        "age": null,
-        "time": "2026-12-28T01:37:44.957579+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:46.816326+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 157,
         "age": null,
         "time": "2026-12-28T01:37:45.050202+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 213,
-        "age": 21602,
-        "time": "2026-12-28T01:37:45.170873+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T19:42:34.246104+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -2457,31 +2487,31 @@
         "age": null,
         "time": "2026-12-28T01:37:45.995727+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 114,
+        "age": null,
+        "time": "2026-12-28T01:52:35.266481+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:46.816326+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 65,
+        "age": 22492,
+        "time": "2026-12-28T01:52:35.226655+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T19:42:34.246104+00:00"
       }
     },
     "playlists/provinces/guangxi.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 42,
-        "age": null,
-        "time": "2026-12-28T01:37:45.091720+00:00",
-        "errors": 20,
-        "recovered": "2026-12-26T20:07:33.195804+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 324,
         "age": null,
         "time": "2026-12-28T01:37:45.415765+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 173,
-        "age": 19805,
-        "time": "2026-12-28T01:37:45.344256+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:46.832754+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -2496,31 +2526,31 @@
         "age": null,
         "time": "2026-12-28T01:37:45.833318+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 68,
+        "age": 21578,
+        "time": "2026-12-28T01:52:35.250913+00:00",
+        "errors": 22,
+        "recovered": "2026-12-26T20:07:33.195804+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 69,
+        "age": 20695,
+        "time": "2026-12-28T01:52:35.255631+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:46.832754+00:00"
       }
     },
     "playlists/provinces/guizhou.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 69,
-        "age": null,
-        "time": "2026-12-28T01:37:45.413595+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T02:07:33.473495+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 132,
         "age": null,
         "time": "2026-12-28T01:37:45.545238+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 191,
-        "age": 21603,
-        "time": "2026-12-28T01:37:45.606599+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T19:42:34.378545+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -2536,17 +2566,25 @@
         "age": null,
         "time": "2026-12-28T01:37:46.014505+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 101,
+        "age": null,
+        "time": "2026-12-28T01:52:35.288478+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T02:07:33.473495+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 75,
+        "age": 22493,
+        "time": "2026-12-28T01:52:35.266790+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T19:42:34.378545+00:00"
       }
     },
     "playlists/provinces/guizhou.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 70,
-        "age": null,
-        "time": "2026-12-28T01:37:45.615367+00:00",
-        "errors": 20,
-        "recovered": "2026-12-26T20:07:33.231838+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 163,
@@ -2554,52 +2592,44 @@
         "time": "2026-12-28T01:37:45.712402+00:00",
         "errors": 0
       },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 179,
-        "age": 19806,
-        "time": "2026-12-28T01:37:45.785231+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:46.941987+00:00"
-      },
-      "cdn": {
-        "state": "mismatch",
-        "ms": 357,
-        "age": null,
-        "time": "2026-12-28T01:37:45.972842+00:00",
-        "errors": 1
-      },
       "pinned": {
         "state": "ok",
         "ms": 442,
         "age": null,
         "time": "2026-12-28T01:37:46.146632+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 96,
+        "age": null,
+        "time": "2026-12-28T01:52:35.300533+00:00",
+        "errors": 22,
+        "recovered": "2026-12-26T20:07:33.231838+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 75,
+        "age": 20695,
+        "time": "2026-12-28T01:52:35.279493+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:46.941987+00:00"
+      },
+      "cdn": {
+        "state": "confirming",
+        "ms": 562,
+        "age": 0,
+        "time": "2026-12-28T01:52:35.773413+00:00",
+        "errors": 2
       }
     },
     "playlists/provinces/hainan.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 94,
-        "age": null,
-        "time": "2026-12-28T01:37:45.806173+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T02:07:33.670987+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 139,
         "age": null,
         "time": "2026-12-28T01:37:45.923931+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 332,
-        "age": 42293,
-        "time": "2026-12-28T01:37:46.138348+00:00",
-        "errors": 8,
-        "recovered": "2026-12-27T17:26:05.132424+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -2615,31 +2645,31 @@
         "age": null,
         "time": "2026-12-28T01:37:46.428953+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 129,
+        "age": null,
+        "time": "2026-12-28T01:52:35.344380+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T02:07:33.670987+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 44,
+        "age": 43182,
+        "time": "2026-12-28T01:52:35.270898+00:00",
+        "errors": 10,
+        "recovered": "2026-12-27T17:26:05.132424+00:00"
       }
     },
     "playlists/provinces/hainan.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 101,
-        "age": null,
-        "time": "2026-12-28T01:37:46.073872+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T22:10:37.538113+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 134,
         "age": null,
         "time": "2026-12-28T01:37:46.130064+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 178,
-        "age": 17939,
-        "time": "2026-12-28T01:37:46.175697+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T22:10:37.656645+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -2654,31 +2684,31 @@
         "age": null,
         "time": "2026-12-28T01:37:46.661356+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 239,
+        "age": null,
+        "time": "2026-12-28T01:52:35.466008+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T22:10:37.538113+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 66,
+        "age": 18828,
+        "time": "2026-12-28T01:52:35.316476+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T22:10:37.656645+00:00"
       }
     },
     "playlists/provinces/hebei.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 104,
-        "age": null,
-        "time": "2026-12-28T01:37:46.234516+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T02:07:33.776971+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 269,
         "age": null,
         "time": "2026-12-28T01:37:46.407393+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 235,
-        "age": 42291,
-        "time": "2026-12-28T01:37:46.381618+00:00",
-        "errors": 8,
-        "recovered": "2026-12-27T17:26:05.212905+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -2693,31 +2723,31 @@
         "age": null,
         "time": "2026-12-28T01:37:46.814568+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 137,
+        "age": null,
+        "time": "2026-12-28T01:52:35.390496+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T02:07:33.776971+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 50,
+        "age": 43180,
+        "time": "2026-12-28T01:52:35.305939+00:00",
+        "errors": 10,
+        "recovered": "2026-12-27T17:26:05.212905+00:00"
       }
     },
     "playlists/provinces/hebei.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 42,
-        "age": null,
-        "time": "2026-12-28T01:37:46.419771+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:47.466943+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 143,
         "age": null,
         "time": "2026-12-28T01:37:46.524401+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 182,
-        "age": 19806,
-        "time": "2026-12-28T01:37:46.589195+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:47.378979+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -2733,31 +2763,31 @@
         "time": "2026-12-28T01:37:47.011698+00:00",
         "errors": 0,
         "recovered": "2026-12-26T19:52:55.061509+00:00"
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 65,
+        "age": 20695,
+        "time": "2026-12-28T01:52:35.331464+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:47.466943+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 64,
+        "age": 20695,
+        "time": "2026-12-28T01:52:35.331146+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:47.378979+00:00"
       }
     },
     "playlists/provinces/heilongjiang.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 74,
-        "age": null,
-        "time": "2026-12-28T01:37:46.503247+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:47.333447+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 162,
         "age": null,
         "time": "2026-12-28T01:37:46.665502+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 189,
-        "age": 29501,
-        "time": "2026-12-28T01:37:46.713107+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T05:36:50.731708+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -2772,17 +2802,25 @@
         "age": null,
         "time": "2026-12-28T01:37:47.245506+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 99,
+        "age": null,
+        "time": "2026-12-28T01:52:35.370039+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:47.333447+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 51,
+        "age": 30390,
+        "time": "2026-12-28T01:52:35.330498+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T05:36:50.731708+00:00"
       }
     },
     "playlists/provinces/heilongjiang.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 95,
-        "age": null,
-        "time": "2026-12-28T01:37:46.760494+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:47.550620+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 129,
@@ -2790,52 +2828,45 @@
         "time": "2026-12-28T01:37:46.842062+00:00",
         "errors": 0
       },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 329,
-        "age": 20690,
-        "time": "2026-12-28T01:37:47.089611+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:07:40.174907+00:00"
-      },
-      "cdn": {
-        "state": "unavailable",
-        "ms": 1596,
-        "age": null,
-        "time": "2026-12-28T01:37:48.410548+00:00",
-        "errors": 1
-      },
       "pinned": {
         "state": "ok",
         "ms": 434,
         "age": null,
         "time": "2026-12-28T01:37:47.275767+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 124,
+        "age": null,
+        "time": "2026-12-28T01:52:35.412545+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:47.550620+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 46,
+        "age": 21578,
+        "time": "2026-12-28T01:52:35.336706+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:07:40.174907+00:00"
+      },
+      "cdn": {
+        "state": "ok",
+        "ms": 666,
+        "age": 0,
+        "time": "2026-12-28T01:52:35.966367+00:00",
+        "errors": 0,
+        "recovered": "2026-12-28T01:52:35.966367+00:00"
       }
     },
     "playlists/provinces/henan.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 98,
-        "age": null,
-        "time": "2026-12-28T01:37:47.000334+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T02:07:33.905231+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 177,
         "age": null,
         "time": "2026-12-28T01:37:47.159860+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 382,
-        "age": 29500,
-        "time": "2026-12-28T01:37:47.381961+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T05:36:51.007203+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -2850,31 +2881,31 @@
         "age": null,
         "time": "2026-12-28T01:37:47.776107+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 126,
+        "age": null,
+        "time": "2026-12-28T01:52:35.432328+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T02:07:33.905231+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 63,
+        "age": 30388,
+        "time": "2026-12-28T01:52:35.379268+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T05:36:51.007203+00:00"
       }
     },
     "playlists/provinces/henan.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 73,
-        "age": null,
-        "time": "2026-12-28T01:37:47.233086+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T02:07:33.881215+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 166,
         "age": null,
         "time": "2026-12-28T01:37:47.398767+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 191,
-        "age": 42294,
-        "time": "2026-12-28T01:37:47.428896+00:00",
-        "errors": 8,
-        "recovered": "2026-12-27T17:26:05.377906+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -2890,31 +2921,31 @@
         "age": null,
         "time": "2026-12-28T01:37:47.773489+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 106,
+        "age": null,
+        "time": "2026-12-28T01:52:35.436320+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T02:07:33.881215+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 47,
+        "age": 43182,
+        "time": "2026-12-28T01:52:35.378440+00:00",
+        "errors": 10,
+        "recovered": "2026-12-27T17:26:05.377906+00:00"
       }
     },
     "playlists/provinces/hubei.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 65,
-        "age": null,
-        "time": "2026-12-28T01:37:47.446620+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T02:07:33.908184+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 169,
         "age": null,
         "time": "2026-12-28T01:37:47.568056+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 179,
-        "age": 19807,
-        "time": "2026-12-28T01:37:47.607636+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:47.624805+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -2929,31 +2960,31 @@
         "age": null,
         "time": "2026-12-28T01:37:48.187912+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 92,
+        "age": null,
+        "time": "2026-12-28T01:52:35.423602+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T02:07:33.908184+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 53,
+        "age": 20695,
+        "time": "2026-12-28T01:52:35.389466+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:47.624805+00:00"
       }
     },
     "playlists/provinces/hubei.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 45,
-        "age": null,
-        "time": "2026-12-28T01:37:47.653060+00:00",
-        "errors": 20,
-        "recovered": "2026-12-26T20:07:33.305538+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 154,
         "age": null,
         "time": "2026-12-28T01:37:47.807487+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 183,
-        "age": 19807,
-        "time": "2026-12-28T01:37:47.956132+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:47.587840+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -2969,31 +3000,31 @@
         "time": "2026-12-28T01:37:48.224036+00:00",
         "errors": 0,
         "recovered": "2026-12-26T19:52:55.457927+00:00"
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 58,
+        "age": 21577,
+        "time": "2026-12-28T01:52:35.402570+00:00",
+        "errors": 22,
+        "recovered": "2026-12-26T20:07:33.305538+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 43,
+        "age": 20694,
+        "time": "2026-12-28T01:52:35.413550+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:47.587840+00:00"
       }
     },
     "playlists/provinces/hunan.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 67,
-        "age": null,
-        "time": "2026-12-28T01:37:47.906603+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T02:07:33.968738+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 180,
         "age": null,
         "time": "2026-12-28T01:37:48.045683+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 368,
-        "age": 19807,
-        "time": "2026-12-28T01:37:48.274790+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:47.807252+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -3009,31 +3040,31 @@
         "time": "2026-12-28T01:37:48.494489+00:00",
         "errors": 0,
         "recovered": "2026-12-26T19:52:55.492155+00:00"
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 59,
+        "age": 43180,
+        "time": "2026-12-28T01:52:35.437231+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T02:07:33.968738+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 66,
+        "age": 20694,
+        "time": "2026-12-28T01:52:35.444547+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:47.807252+00:00"
       }
     },
     "playlists/provinces/hunan.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 44,
-        "age": null,
-        "time": "2026-12-28T01:37:48.089733+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:47.737464+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 134,
         "age": null,
         "time": "2026-12-28T01:37:48.223582+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 192,
-        "age": 21603,
-        "time": "2026-12-28T01:37:48.356784+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T19:42:34.453724+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -3050,31 +3081,31 @@
         "time": "2026-12-28T01:37:48.659862+00:00",
         "errors": 0,
         "recovered": "2026-12-27T07:53:10.007674+00:00"
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 57,
+        "age": 20694,
+        "time": "2026-12-28T01:52:35.436574+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:47.737464+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 64,
+        "age": 22490,
+        "time": "2026-12-28T01:52:35.453553+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T19:42:34.453724+00:00"
       }
     },
     "playlists/provinces/jiangsu.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 110,
-        "age": null,
-        "time": "2026-12-28T01:37:48.333564+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T22:10:37.825382+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 174,
         "age": null,
         "time": "2026-12-28T01:37:48.448708+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 243,
-        "age": 42295,
-        "time": "2026-12-28T01:37:48.576988+00:00",
-        "errors": 8,
-        "recovered": "2026-12-27T17:26:05.437513+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -3089,31 +3120,31 @@
         "age": null,
         "time": "2026-12-28T01:37:49.028999+00:00",
         "errors": 0
-      }
-    },
-    "playlists/provinces/jiangsu.txt": {
+      },
       "gcore": {
         "state": "mismatch",
         "ms": 118,
         "age": null,
-        "time": "2026-12-28T01:37:48.566970+00:00",
-        "errors": 30,
-        "recovered": "2026-12-26T08:38:01.670621+00:00"
+        "time": "2026-12-28T01:52:35.508943+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T22:10:37.825382+00:00"
       },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 61,
+        "age": 43182,
+        "time": "2026-12-28T01:52:35.463561+00:00",
+        "errors": 10,
+        "recovered": "2026-12-27T17:26:05.437513+00:00"
+      }
+    },
+    "playlists/provinces/jiangsu.txt": {
       "raw": {
         "state": "ok",
         "ms": 165,
         "age": null,
         "time": "2026-12-28T01:37:48.659311+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 335,
-        "age": 19808,
-        "time": "2026-12-28T01:37:48.901601+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:47.890570+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -3129,31 +3160,31 @@
         "age": null,
         "time": "2026-12-28T01:37:49.139517+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 119,
+        "age": null,
+        "time": "2026-12-28T01:52:35.531591+00:00",
+        "errors": 32,
+        "recovered": "2026-12-26T08:38:01.670621+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 60,
+        "age": 20695,
+        "time": "2026-12-28T01:52:35.473666+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:47.890570+00:00"
       }
     },
     "playlists/provinces/jiangxi.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 129,
-        "age": null,
-        "time": "2026-12-28T01:37:48.788079+00:00",
-        "errors": 20,
-        "recovered": "2026-12-26T20:07:33.355479+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 149,
         "age": null,
         "time": "2026-12-28T01:37:48.808610+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 209,
-        "age": 19808,
-        "time": "2026-12-28T01:37:48.917516+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:47.921766+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -3168,31 +3199,31 @@
         "age": null,
         "time": "2026-12-28T01:37:49.522486+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 116,
+        "age": null,
+        "time": "2026-12-28T01:52:35.539477+00:00",
+        "errors": 22,
+        "recovered": "2026-12-26T20:07:33.355479+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 70,
+        "age": 20695,
+        "time": "2026-12-28T01:52:35.502330+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:47.921766+00:00"
       }
     },
     "playlists/provinces/jiangxi.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 61,
-        "age": null,
-        "time": "2026-12-28T01:37:48.962191+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:47.900395+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 144,
         "age": null,
         "time": "2026-12-28T01:37:49.061134+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 221,
-        "age": 19808,
-        "time": "2026-12-28T01:37:49.183213+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:48.062491+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -3207,31 +3238,31 @@
         "age": null,
         "time": "2026-12-28T01:37:49.428390+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 87,
+        "age": null,
+        "time": "2026-12-28T01:52:35.523182+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:47.900395+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 67,
+        "age": 20694,
+        "time": "2026-12-28T01:52:35.503877+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:48.062491+00:00"
       }
     },
     "playlists/provinces/jilin.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 77,
-        "age": null,
-        "time": "2026-12-28T01:37:49.137844+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:47.967454+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 183,
         "age": null,
         "time": "2026-12-28T01:37:49.320495+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 207,
-        "age": 21603,
-        "time": "2026-12-28T01:37:49.346781+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T19:42:34.573720+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -3246,31 +3277,31 @@
         "age": null,
         "time": "2026-12-28T01:37:49.635115+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 103,
+        "age": null,
+        "time": "2026-12-28T01:52:35.540362+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:47.967454+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 50,
+        "age": 22489,
+        "time": "2026-12-28T01:52:35.494452+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T19:42:34.573720+00:00"
       }
     },
     "playlists/provinces/jilin.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 60,
-        "age": null,
-        "time": "2026-12-28T01:37:49.267833+00:00",
-        "errors": 20,
-        "recovered": "2026-12-26T20:07:33.385525+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 177,
         "age": null,
         "time": "2026-12-28T01:37:49.445087+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 183,
-        "age": 42294,
-        "time": "2026-12-28T01:37:49.503601+00:00",
-        "errors": 8,
-        "recovered": "2026-12-27T17:26:05.624519+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -3286,31 +3317,31 @@
         "age": null,
         "time": "2026-12-28T01:37:51.108126+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 89,
+        "age": null,
+        "time": "2026-12-28T01:52:35.542195+00:00",
+        "errors": 22,
+        "recovered": "2026-12-26T20:07:33.385525+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 43,
+        "age": 43180,
+        "time": "2026-12-28T01:52:35.506138+00:00",
+        "errors": 10,
+        "recovered": "2026-12-27T17:26:05.624519+00:00"
       }
     },
     "playlists/provinces/liaoning.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 42,
-        "age": null,
-        "time": "2026-12-28T01:37:49.470477+00:00",
-        "errors": 20,
-        "recovered": "2026-12-26T20:07:33.378943+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 178,
         "age": null,
         "time": "2026-12-28T01:37:49.623288+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 206,
-        "age": 42295,
-        "time": "2026-12-28T01:37:49.676978+00:00",
-        "errors": 8,
-        "recovered": "2026-12-27T17:26:05.589530+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -3326,31 +3357,31 @@
         "age": null,
         "time": "2026-12-28T01:37:50.121626+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 47,
+        "age": 43181,
+        "time": "2026-12-28T01:52:35.513501+00:00",
+        "errors": 22,
+        "recovered": "2026-12-26T20:07:33.378943+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 50,
+        "age": 43181,
+        "time": "2026-12-28T01:52:35.523438+00:00",
+        "errors": 10,
+        "recovered": "2026-12-27T17:26:05.589530+00:00"
       }
     },
     "playlists/provinces/liaoning.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 98,
-        "age": null,
-        "time": "2026-12-28T01:37:49.721590+00:00",
-        "errors": 20,
-        "recovered": "2026-12-26T20:07:33.388581+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 152,
         "age": null,
         "time": "2026-12-28T01:37:49.786653+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 178,
-        "age": 42295,
-        "time": "2026-12-28T01:37:49.816199+00:00",
-        "errors": 8,
-        "recovered": "2026-12-27T17:26:05.584562+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -3365,31 +3396,31 @@
         "age": null,
         "time": "2026-12-28T01:37:50.300335+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 103,
+        "age": null,
+        "time": "2026-12-28T01:52:35.595451+00:00",
+        "errors": 22,
+        "recovered": "2026-12-26T20:07:33.388581+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 60,
+        "age": 43181,
+        "time": "2026-12-28T01:52:35.554224+00:00",
+        "errors": 10,
+        "recovered": "2026-12-27T17:26:05.584562+00:00"
       }
     },
     "playlists/provinces/neimenggu.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 63,
-        "age": null,
-        "time": "2026-12-28T01:37:49.850019+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T02:07:34.334982+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 149,
         "age": null,
         "time": "2026-12-28T01:37:49.964791+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 183,
-        "age": 19807,
-        "time": "2026-12-28T01:37:50.033209+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:48.189618+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -3404,31 +3435,31 @@
         "age": null,
         "time": "2026-12-28T01:37:50.600239+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 54,
+        "age": 43180,
+        "time": "2026-12-28T01:52:35.556184+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T02:07:34.334982+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 56,
+        "age": 20693,
+        "time": "2026-12-28T01:52:35.559881+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:48.189618+00:00"
       }
     },
     "playlists/provinces/neimenggu.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 87,
-        "age": null,
-        "time": "2026-12-28T01:37:50.120636+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T02:07:34.366700+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 173,
         "age": null,
         "time": "2026-12-28T01:37:50.231771+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 177,
-        "age": 29504,
-        "time": "2026-12-28T01:37:50.297690+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T05:36:51.468487+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -3445,31 +3476,31 @@
         "time": "2026-12-28T01:37:50.664178+00:00",
         "errors": 0,
         "recovered": "2026-12-26T19:52:56.250695+00:00"
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 104,
+        "age": null,
+        "time": "2026-12-28T01:52:35.610516+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T02:07:34.366700+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 55,
+        "age": 30389,
+        "time": "2026-12-28T01:52:35.563758+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T05:36:51.468487+00:00"
       }
     },
     "playlists/provinces/ningxia.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 106,
-        "age": null,
-        "time": "2026-12-28T01:37:50.337929+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T02:07:34.423676+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 137,
         "age": null,
         "time": "2026-12-28T01:37:50.434404+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 183,
-        "age": 42294,
-        "time": "2026-12-28T01:37:50.483001+00:00",
-        "errors": 8,
-        "recovered": "2026-12-27T17:26:05.704433+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -3484,31 +3515,31 @@
         "age": null,
         "time": "2026-12-28T01:37:51.037522+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 112,
+        "age": null,
+        "time": "2026-12-28T01:52:35.625409+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T02:07:34.423676+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 42,
+        "age": 43179,
+        "time": "2026-12-28T01:52:35.565077+00:00",
+        "errors": 10,
+        "recovered": "2026-12-27T17:26:05.704433+00:00"
       }
     },
     "playlists/provinces/ningxia.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 44,
-        "age": null,
-        "time": "2026-12-28T01:37:50.478269+00:00",
-        "errors": 20,
-        "recovered": "2026-12-26T20:07:33.428396+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 146,
         "age": null,
         "time": "2026-12-28T01:37:50.624451+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 189,
-        "age": 19809,
-        "time": "2026-12-28T01:37:50.671960+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:48.445889+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -3524,31 +3555,31 @@
         "time": "2026-12-28T01:37:50.981271+00:00",
         "errors": 0,
         "recovered": "2026-12-26T07:52:38.294174+00:00"
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 55,
+        "age": 21577,
+        "time": "2026-12-28T01:52:35.578202+00:00",
+        "errors": 22,
+        "recovered": "2026-12-26T20:07:33.428396+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 49,
+        "age": 20694,
+        "time": "2026-12-28T01:52:35.581002+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:48.445889+00:00"
       }
     },
     "playlists/provinces/qinghai.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 43,
-        "age": null,
-        "time": "2026-12-28T01:37:50.667514+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:48.418155+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 279,
         "age": null,
         "time": "2026-12-28T01:37:50.943125+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 193,
-        "age": 42294,
-        "time": "2026-12-28T01:37:50.860589+00:00",
-        "errors": 8,
-        "recovered": "2026-12-27T17:26:05.836453+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -3564,31 +3595,31 @@
         "time": "2026-12-28T01:37:51.219175+00:00",
         "errors": 0,
         "recovered": "2026-12-26T14:19:54.154684+00:00"
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 66,
+        "age": 20694,
+        "time": "2026-12-28T01:52:35.605748+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:48.418155+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 67,
+        "age": 43179,
+        "time": "2026-12-28T01:52:35.607666+00:00",
+        "errors": 10,
+        "recovered": "2026-12-27T17:26:05.836453+00:00"
       }
     },
     "playlists/provinces/qinghai.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 46,
-        "age": null,
-        "time": "2026-12-28T01:37:50.906856+00:00",
-        "errors": 21,
-        "recovered": "2026-12-26T20:07:33.447501+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 161,
         "age": null,
         "time": "2026-12-28T01:37:51.068054+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 177,
-        "age": 42294,
-        "time": "2026-12-28T01:37:51.119730+00:00",
-        "errors": 8,
-        "recovered": "2026-12-27T17:26:05.841157+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -3603,31 +3634,31 @@
         "age": null,
         "time": "2026-12-28T01:37:51.417554+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 49,
+        "age": 21577,
+        "time": "2026-12-28T01:52:35.591067+00:00",
+        "errors": 23,
+        "recovered": "2026-12-26T20:07:33.447501+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 54,
+        "age": 43178,
+        "time": "2026-12-28T01:52:35.608455+00:00",
+        "errors": 10,
+        "recovered": "2026-12-27T17:26:05.841157+00:00"
       }
     },
     "playlists/provinces/shaanxi.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 105,
-        "age": null,
-        "time": "2026-12-28T01:37:51.142273+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:48.490668+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 180,
         "age": null,
         "time": "2026-12-28T01:37:51.248045+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 351,
-        "age": 42296,
-        "time": "2026-12-28T01:37:51.459412+00:00",
-        "errors": 8,
-        "recovered": "2026-12-27T17:26:05.895757+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -3642,31 +3673,31 @@
         "age": null,
         "time": "2026-12-28T01:37:51.790055+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 121,
+        "age": null,
+        "time": "2026-12-28T01:52:35.677467+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:48.490668+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 93,
+        "age": 43180,
+        "time": "2026-12-28T01:52:35.652595+00:00",
+        "errors": 10,
+        "recovered": "2026-12-27T17:26:05.895757+00:00"
       }
     },
     "playlists/provinces/shaanxi.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 44,
-        "age": null,
-        "time": "2026-12-28T01:37:51.263641+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T02:07:34.511948+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 127,
         "age": null,
         "time": "2026-12-28T01:37:51.374864+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 192,
-        "age": 29505,
-        "time": "2026-12-28T01:37:51.452500+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T05:36:51.558632+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -3681,31 +3712,31 @@
         "age": null,
         "time": "2026-12-28T01:37:51.785432+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 59,
+        "age": 43180,
+        "time": "2026-12-28T01:52:35.622419+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T02:07:34.511948+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 61,
+        "age": 30389,
+        "time": "2026-12-28T01:52:35.625605+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T05:36:51.558632+00:00"
       }
     },
     "playlists/provinces/shandong.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 97,
-        "age": null,
-        "time": "2026-12-28T01:37:51.472225+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T02:07:34.560976+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 195,
         "age": null,
         "time": "2026-12-28T01:37:51.612630+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 185,
-        "age": 21603,
-        "time": "2026-12-28T01:37:51.637529+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T19:42:34.994571+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -3720,31 +3751,31 @@
         "age": null,
         "time": "2026-12-28T01:37:52.498892+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 124,
+        "age": null,
+        "time": "2026-12-28T01:52:35.701759+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T02:07:34.560976+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 64,
+        "age": 22487,
+        "time": "2026-12-28T01:52:35.645019+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T19:42:34.994571+00:00"
       }
     },
     "playlists/provinces/shandong.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 94,
-        "age": null,
-        "time": "2026-12-28T01:37:51.678925+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:48.667413+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 150,
         "age": null,
         "time": "2026-12-28T01:37:51.763001+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 356,
-        "age": 21603,
-        "time": "2026-12-28T01:37:51.993214+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T19:42:35.080082+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -3759,31 +3790,31 @@
         "age": null,
         "time": "2026-12-28T01:37:52.145182+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 117,
+        "age": null,
+        "time": "2026-12-28T01:52:35.707654+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:48.667413+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 50,
+        "age": 22487,
+        "time": "2026-12-28T01:52:35.645241+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T19:42:35.080082+00:00"
       }
     },
     "playlists/provinces/shanghai.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 78,
-        "age": null,
-        "time": "2026-12-28T01:37:51.841210+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:48.846608+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 160,
         "age": null,
         "time": "2026-12-28T01:37:51.945842+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 476,
-        "age": 29506,
-        "time": "2026-12-28T01:37:52.266462+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T05:36:51.866824+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -3799,17 +3830,25 @@
         "time": "2026-12-28T01:37:52.504713+00:00",
         "errors": 0,
         "recovered": "2026-12-26T02:26:32.374386+00:00"
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 58,
+        "age": 20693,
+        "time": "2026-12-28T01:52:35.664050+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:48.846608+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 61,
+        "age": 30390,
+        "time": "2026-12-28T01:52:35.668543+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T05:36:51.866824+00:00"
       }
     },
     "playlists/provinces/shanghai.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 65,
-        "age": null,
-        "time": "2026-12-28T01:37:52.058085+00:00",
-        "errors": 20,
-        "recovered": "2026-12-26T20:07:33.519792+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 170,
@@ -3817,14 +3856,6 @@
         "time": "2026-12-28T01:37:52.228303+00:00",
         "errors": 0,
         "recovered": "2026-12-26T02:26:32.622858+00:00"
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 330,
-        "age": 19810,
-        "time": "2026-12-28T01:37:52.432758+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:48.678412+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -3840,31 +3871,31 @@
         "age": null,
         "time": "2026-12-28T01:37:52.688739+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 98,
+        "age": null,
+        "time": "2026-12-28T01:52:35.706603+00:00",
+        "errors": 22,
+        "recovered": "2026-12-26T20:07:33.519792+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 50,
+        "age": 20693,
+        "time": "2026-12-28T01:52:35.660770+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:48.678412+00:00"
       }
     },
     "playlists/provinces/shanxi.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 90,
-        "age": null,
-        "time": "2026-12-28T01:37:52.356282+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:48.861870+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 144,
         "age": null,
         "time": "2026-12-28T01:37:52.410582+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 179,
-        "age": 29506,
-        "time": "2026-12-28T01:37:52.535474+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T05:36:51.905040+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -3879,31 +3910,31 @@
         "age": null,
         "time": "2026-12-28T01:37:52.921619+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 119,
+        "age": null,
+        "time": "2026-12-28T01:52:35.741770+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:48.861870+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 52,
+        "age": 30389,
+        "time": "2026-12-28T01:52:35.677177+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T05:36:51.905040+00:00"
       }
     },
     "playlists/provinces/shanxi.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 40,
-        "age": null,
-        "time": "2026-12-28T01:37:52.538690+00:00",
-        "errors": 21,
-        "recovered": "2026-12-26T20:07:33.518452+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 129,
         "age": null,
         "time": "2026-12-28T01:37:52.634149+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 180,
-        "age": 42296,
-        "time": "2026-12-28T01:37:52.715242+00:00",
-        "errors": 8,
-        "recovered": "2026-12-27T17:26:06.037124+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -3919,31 +3950,31 @@
         "time": "2026-12-28T01:37:52.996900+00:00",
         "errors": 0,
         "recovered": "2026-12-26T02:26:33.058980+00:00"
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 44,
+        "age": 21577,
+        "time": "2026-12-28T01:52:35.670013+00:00",
+        "errors": 23,
+        "recovered": "2026-12-26T20:07:33.518452+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 61,
+        "age": 43179,
+        "time": "2026-12-28T01:52:35.706260+00:00",
+        "errors": 10,
+        "recovered": "2026-12-27T17:26:06.037124+00:00"
       }
     },
     "playlists/provinces/sichuan.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 99,
-        "age": null,
-        "time": "2026-12-28T01:37:52.705516+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:48.905125+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 167,
         "age": null,
         "time": "2026-12-28T01:37:52.801315+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 351,
-        "age": 21603,
-        "time": "2026-12-28T01:37:53.040001+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T19:42:35.049552+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -3959,31 +3990,31 @@
         "age": null,
         "time": "2026-12-28T01:37:53.319113+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 128,
+        "age": null,
+        "time": "2026-12-28T01:52:35.773668+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:48.905125+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 43,
+        "age": 22486,
+        "time": "2026-12-28T01:52:35.696143+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T19:42:35.049552+00:00"
       }
     },
     "playlists/provinces/sichuan.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 94,
-        "age": null,
-        "time": "2026-12-28T01:37:52.873220+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:48.954463+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 154,
         "age": null,
         "time": "2026-12-28T01:37:52.954966+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 184,
-        "age": 19811,
-        "time": "2026-12-28T01:37:53.057151+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:48.947218+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -3999,31 +4030,31 @@
         "age": null,
         "time": "2026-12-28T01:37:53.496378+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 119,
+        "age": null,
+        "time": "2026-12-28T01:52:35.779616+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:48.954463+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 50,
+        "age": 20694,
+        "time": "2026-12-28T01:52:35.714562+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:48.947218+00:00"
       }
     },
     "playlists/provinces/tianjin.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 88,
-        "age": null,
-        "time": "2026-12-28T01:37:53.042631+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:48.840272+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 151,
         "age": null,
         "time": "2026-12-28T01:37:53.148234+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 190,
-        "age": 42297,
-        "time": "2026-12-28T01:37:53.230399+00:00",
-        "errors": 8,
-        "recovered": "2026-12-27T17:26:06.174111+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -4038,31 +4069,31 @@
         "age": null,
         "time": "2026-12-28T01:37:53.604002+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 128,
+        "age": null,
+        "time": "2026-12-28T01:52:35.796569+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:48.840272+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 47,
+        "age": 43179,
+        "time": "2026-12-28T01:52:35.716636+00:00",
+        "errors": 10,
+        "recovered": "2026-12-27T17:26:06.174111+00:00"
       }
     },
     "playlists/provinces/tianjin.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 91,
-        "age": null,
-        "time": "2026-12-28T01:37:53.239060+00:00",
-        "errors": 20,
-        "recovered": "2026-12-26T20:07:33.571883+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 170,
         "age": null,
         "time": "2026-12-28T01:37:53.400681+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 173,
-        "age": 19811,
-        "time": "2026-12-28T01:37:53.411994+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:49.036400+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -4078,31 +4109,31 @@
         "time": "2026-12-28T01:37:53.743063+00:00",
         "errors": 0,
         "recovered": "2026-12-27T07:53:11.954651+00:00"
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 119,
+        "age": null,
+        "time": "2026-12-28T01:52:35.796225+00:00",
+        "errors": 22,
+        "recovered": "2026-12-26T20:07:33.571883+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 45,
+        "age": 20693,
+        "time": "2026-12-28T01:52:35.722912+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:49.036400+00:00"
       }
     },
     "playlists/provinces/xinjiang.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 44,
-        "age": null,
-        "time": "2026-12-28T01:37:53.444423+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:49.186964+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 152,
         "age": null,
         "time": "2026-12-28T01:37:53.563818+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 461,
-        "age": 21604,
-        "time": "2026-12-28T01:37:53.905659+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T19:42:35.011851+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -4118,31 +4149,31 @@
         "time": "2026-12-28T01:37:53.926408+00:00",
         "errors": 0,
         "recovered": "2026-12-26T14:19:54.871791+00:00"
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 57,
+        "age": 20692,
+        "time": "2026-12-28T01:52:35.753608+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:49.186964+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 49,
+        "age": 22486,
+        "time": "2026-12-28T01:52:35.750470+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T19:42:35.011851+00:00"
       }
     },
     "playlists/provinces/xinjiang.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 44,
-        "age": null,
-        "time": "2026-12-28T01:37:53.607679+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:49.167995+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 130,
         "age": null,
         "time": "2026-12-28T01:37:53.702120+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 181,
-        "age": 42297,
-        "time": "2026-12-28T01:37:53.785496+00:00",
-        "errors": 8,
-        "recovered": "2026-12-27T17:26:06.301882+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -4158,31 +4189,31 @@
         "age": null,
         "time": "2026-12-28T01:37:54.125125+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 54,
+        "age": 20692,
+        "time": "2026-12-28T01:52:35.760043+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:49.167995+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 56,
+        "age": 43179,
+        "time": "2026-12-28T01:52:35.762540+00:00",
+        "errors": 10,
+        "recovered": "2026-12-27T17:26:06.301882+00:00"
       }
     },
     "playlists/provinces/xizang.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 56,
-        "age": null,
-        "time": "2026-12-28T01:37:53.799462+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T02:07:35.010334+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 141,
         "age": null,
         "time": "2026-12-28T01:37:53.926153+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 175,
-        "age": 42297,
-        "time": "2026-12-28T01:37:53.974426+00:00",
-        "errors": 8,
-        "recovered": "2026-12-27T17:26:06.315694+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -4197,31 +4228,31 @@
         "age": null,
         "time": "2026-12-28T01:37:54.372548+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 54,
+        "age": 43178,
+        "time": "2026-12-28T01:52:35.761900+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T02:07:35.010334+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 64,
+        "age": 43179,
+        "time": "2026-12-28T01:52:35.778464+00:00",
+        "errors": 10,
+        "recovered": "2026-12-27T17:26:06.315694+00:00"
       }
     },
     "playlists/provinces/xizang.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 63,
-        "age": null,
-        "time": "2026-12-28T01:37:53.989609+00:00",
-        "errors": 20,
-        "recovered": "2026-12-26T20:07:33.597036+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 134,
         "age": null,
         "time": "2026-12-28T01:37:54.060230+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 325,
-        "age": 42297,
-        "time": "2026-12-28T01:37:54.299734+00:00",
-        "errors": 8,
-        "recovered": "2026-12-27T17:26:06.344076+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -4236,31 +4267,31 @@
         "age": null,
         "time": "2026-12-28T01:37:54.559559+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 46,
+        "age": 21576,
+        "time": "2026-12-28T01:52:35.762946+00:00",
+        "errors": 22,
+        "recovered": "2026-12-26T20:07:33.597036+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 43,
+        "age": 43178,
+        "time": "2026-12-28T01:52:35.765650+00:00",
+        "errors": 10,
+        "recovered": "2026-12-27T17:26:06.344076+00:00"
       }
     },
     "playlists/provinces/yunnan.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 42,
-        "age": null,
-        "time": "2026-12-28T01:37:54.102436+00:00",
-        "errors": 20,
-        "recovered": "2026-12-26T20:07:33.609791+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 193,
         "age": null,
         "time": "2026-12-28T01:37:54.258997+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 184,
-        "age": 29508,
-        "time": "2026-12-28T01:37:54.286801+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T05:36:52.348850+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -4270,23 +4301,32 @@
         "errors": 0,
         "recovered": "2026-12-26T19:52:57.520516+00:00"
       },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 77,
+        "age": 21576,
+        "time": "2026-12-28T01:52:35.818624+00:00",
+        "errors": 22,
+        "recovered": "2026-12-26T20:07:33.609791+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 85,
+        "age": 30390,
+        "time": "2026-12-28T01:52:35.835617+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T05:36:52.348850+00:00"
+      },
       "pinned": {
-        "state": "unavailable",
-        "ms": 1751,
+        "state": "ok",
+        "ms": 111,
         "age": null,
-        "time": "2026-12-28T01:37:56.009827+00:00",
-        "errors": 1
+        "time": "2026-12-28T01:52:35.864734+00:00",
+        "errors": 0,
+        "recovered": "2026-12-28T01:52:35.864734+00:00"
       }
     },
     "playlists/provinces/yunnan.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 85,
-        "age": null,
-        "time": "2026-12-28T01:37:54.371834+00:00",
-        "errors": 20,
-        "recovered": "2026-12-26T20:07:33.616385+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 128,
@@ -4294,53 +4334,45 @@
         "time": "2026-12-28T01:37:54.427262+00:00",
         "errors": 0
       },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 177,
-        "age": 42298,
-        "time": "2026-12-28T01:37:54.511123+00:00",
-        "errors": 8,
-        "recovered": "2026-12-27T17:26:06.555586+00:00"
-      },
-      "cdn": {
-        "state": "unavailable",
-        "ms": 1542,
-        "age": null,
-        "time": "2026-12-28T01:37:55.913907+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T19:52:59.254412+00:00"
-      },
       "pinned": {
         "state": "ok",
         "ms": 482,
         "age": null,
         "time": "2026-12-28T01:37:54.854979+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 126,
+        "age": null,
+        "time": "2026-12-28T01:52:35.885777+00:00",
+        "errors": 22,
+        "recovered": "2026-12-26T20:07:33.616385+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 73,
+        "age": 43179,
+        "time": "2026-12-28T01:52:35.834600+00:00",
+        "errors": 10,
+        "recovered": "2026-12-27T17:26:06.555586+00:00"
+      },
+      "cdn": {
+        "state": "ok",
+        "ms": 226,
+        "age": 0,
+        "time": "2026-12-28T01:52:35.988424+00:00",
+        "errors": 0,
+        "recovered": "2026-12-28T01:52:35.988424+00:00"
       }
     },
     "playlists/provinces/zhejiang.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 50,
-        "age": null,
-        "time": "2026-12-28T01:37:54.460655+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:49.403490+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 219,
         "age": null,
         "time": "2026-12-28T01:37:54.645970+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 488,
-        "age": 29508,
-        "time": "2026-12-28T01:37:54.948260+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T05:36:52.407637+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -4355,31 +4387,31 @@
         "age": null,
         "time": "2026-12-28T01:37:55.243762+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 80,
+        "age": 20692,
+        "time": "2026-12-28T01:52:35.842701+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:49.403490+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 63,
+        "age": 30389,
+        "time": "2026-12-28T01:52:35.828629+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T05:36:52.407637+00:00"
       }
     },
     "playlists/provinces/zhejiang.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 63,
-        "age": null,
-        "time": "2026-12-28T01:37:54.708665+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:49.315025+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 140,
         "age": null,
         "time": "2026-12-28T01:37:54.849161+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 358,
-        "age": 42298,
-        "time": "2026-12-28T01:37:55.130142+00:00",
-        "errors": 8,
-        "recovered": "2026-12-27T17:26:06.603468+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -4394,31 +4426,31 @@
         "age": null,
         "time": "2026-12-28T01:37:55.302217+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 102,
+        "age": null,
+        "time": "2026-12-28T01:52:35.875346+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:49.315025+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 65,
+        "age": 43179,
+        "time": "2026-12-28T01:52:35.838433+00:00",
+        "errors": 10,
+        "recovered": "2026-12-27T17:26:06.603468+00:00"
       }
     },
     "playlists/zh.m3u": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 204,
-        "age": null,
-        "time": "2026-12-28T01:37:55.152491+00:00",
-        "errors": 20,
-        "recovered": "2026-12-26T20:07:33.690563+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 464,
         "age": null,
         "time": "2026-12-28T01:37:55.463154+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 1015,
-        "age": 42298,
-        "time": "2026-12-28T01:37:56.145507+00:00",
-        "errors": 8,
-        "recovered": "2026-12-27T17:26:07.226149+00:00"
       },
       "cdn": {
         "state": "ok",
@@ -4433,17 +4465,25 @@
         "age": null,
         "time": "2026-12-28T01:37:57.347235+00:00",
         "errors": 0
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 226,
+        "age": null,
+        "time": "2026-12-28T01:52:36.004188+00:00",
+        "errors": 22,
+        "recovered": "2026-12-26T20:07:33.690563+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 450,
+        "age": 43178,
+        "time": "2026-12-28T01:52:36.229473+00:00",
+        "errors": 10,
+        "recovered": "2026-12-27T17:26:07.226149+00:00"
       }
     },
     "playlists/zh.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 112,
-        "age": null,
-        "time": "2026-12-28T01:37:55.356007+00:00",
-        "errors": 20,
-        "recovered": "2026-12-26T20:07:33.685137+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 385,
@@ -4452,14 +4492,6 @@
         "errors": 0,
         "recovered": "2026-12-26T02:26:38.667861+00:00"
       },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 935,
-        "age": 29509,
-        "time": "2026-12-28T01:37:56.291073+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T05:36:53.266400+00:00"
-      },
       "cdn": {
         "state": "ok",
         "ms": 1286,
@@ -4467,86 +4499,38 @@
         "time": "2026-12-28T01:37:56.749448+00:00",
         "errors": 0
       },
-      "pinned": {
-        "state": "unavailable",
-        "ms": 1496,
-        "age": null,
-        "time": "2026-12-28T01:37:57.183672+00:00",
-        "errors": 1
-      }
-    },
-    "status.json": {
       "gcore": {
         "state": "mismatch",
-        "ms": 118,
+        "ms": 139,
         "age": null,
-        "time": "2026-12-28T01:37:56.031778+00:00",
-        "errors": 16,
-        "recovered": "2026-12-27T02:07:35.191769+00:00"
-      },
-      "raw": {
-        "state": "ok",
-        "ms": 219,
-        "age": null,
-        "time": "2026-12-28T01:37:56.229080+00:00",
-        "errors": 0,
-        "recovered": "2026-12-26T02:26:35.999092+00:00"
+        "time": "2026-12-28T01:52:35.934855+00:00",
+        "errors": 22,
+        "recovered": "2026-12-26T20:07:33.685137+00:00"
       },
       "fastly": {
         "state": "mismatch",
-        "ms": 195,
-        "age": 42299,
-        "time": "2026-12-28T01:37:56.227158+00:00",
-        "errors": 8,
-        "recovered": "2026-12-27T17:26:06.769234+00:00"
-      },
-      "cdn": {
-        "state": "ok",
-        "ms": 1625,
-        "age": null,
-        "time": "2026-12-28T01:37:57.770137+00:00",
-        "errors": 0,
-        "recovered": "2026-12-26T02:26:37.899514+00:00"
+        "ms": 97,
+        "age": 30388,
+        "time": "2026-12-28T01:52:35.893375+00:00",
+        "errors": 18,
+        "recovered": "2026-12-27T05:36:53.266400+00:00"
       },
       "pinned": {
         "state": "ok",
-        "ms": 611,
-        "age": null,
-        "time": "2026-12-28T01:37:56.838276+00:00",
+        "ms": 84,
+        "age": 563,
+        "time": "2026-12-28T01:52:35.903164+00:00",
         "errors": 0,
-        "recovered": "2026-12-26T02:26:36.605976+00:00"
+        "recovered": "2026-12-28T01:52:35.903164+00:00"
       }
     },
     "upstream.txt": {
-      "gcore": {
-        "state": "mismatch",
-        "ms": 92,
-        "age": null,
-        "time": "2026-12-28T01:37:56.321436+00:00",
-        "errors": 1,
-        "recovered": "2026-12-27T20:38:49.730602+00:00"
-      },
       "raw": {
         "state": "ok",
         "ms": 132,
         "age": null,
         "time": "2026-12-28T01:37:56.422836+00:00",
         "errors": 0
-      },
-      "fastly": {
-        "state": "mismatch",
-        "ms": 180,
-        "age": 42299,
-        "time": "2026-12-28T01:37:56.501609+00:00",
-        "errors": 8,
-        "recovered": "2026-12-27T17:26:06.740197+00:00"
-      },
-      "cdn": {
-        "state": "unavailable",
-        "ms": 1546,
-        "age": null,
-        "time": "2026-12-28T01:37:57.968357+00:00",
-        "errors": 1
       },
       "pinned": {
         "state": "ok",
@@ -4555,6 +4539,30 @@
         "time": "2026-12-28T01:37:58.060799+00:00",
         "errors": 0,
         "recovered": "2026-12-26T02:26:39.407980+00:00"
+      },
+      "gcore": {
+        "state": "mismatch",
+        "ms": 105,
+        "age": null,
+        "time": "2026-12-28T01:52:35.933726+00:00",
+        "errors": 3,
+        "recovered": "2026-12-27T20:38:49.730602+00:00"
+      },
+      "fastly": {
+        "state": "mismatch",
+        "ms": 47,
+        "age": 43178,
+        "time": "2026-12-28T01:52:35.879293+00:00",
+        "errors": 10,
+        "recovered": "2026-12-27T17:26:06.740197+00:00"
+      },
+      "cdn": {
+        "state": "ok",
+        "ms": 444,
+        "age": 0,
+        "time": "2026-12-28T01:52:36.278751+00:00",
+        "errors": 0,
+        "recovered": "2026-12-28T01:52:36.278751+00:00"
       }
     }
   },
@@ -4662,15 +4670,15 @@
     "status.json": "accepted",
     "upstream.txt": "accepted"
   },
-  "checked_at": "2026-12-28T01:37:58.065060+00:00",
+  "checked_at": "2026-12-28T01:52:36.281839+00:00",
   "health": {
     "gcore": {
       "ok": 11,
       "total": 113,
       "confirming": 0,
-      "p50_ms": 94,
-      "max_age": null,
-      "max_errors": 45,
+      "p50_ms": 111,
+      "max_age": 43187,
+      "max_errors": 47,
       "recovered": "2026-12-27T22:10:37.825382+00:00"
     },
     "raw": {
@@ -4686,37 +4694,40 @@
       "ok": 11,
       "total": 113,
       "confirming": 0,
-      "p50_ms": 328,
-      "max_age": 42299,
-      "max_errors": 38,
+      "p50_ms": 69,
+      "max_age": 43189,
+      "max_errors": 40,
       "recovered": "2026-12-27T22:10:37.656645+00:00"
     },
     "cdn": {
-      "ok": 107,
+      "ok": 112,
       "total": 113,
       "confirming": 1,
-      "p50_ms": 588,
-      "max_age": null,
-      "max_errors": 7,
-      "recovered": "2026-12-27T19:52:59.254412+00:00"
+      "p50_ms": 584,
+      "max_age": 565,
+      "max_errors": 2,
+      "recovered": "2026-12-28T01:52:36.278751+00:00"
     },
     "pinned": {
-      "ok": 109,
+      "ok": 113,
       "total": 113,
       "confirming": 0,
-      "p50_ms": 593,
-      "max_age": null,
-      "max_errors": 1,
-      "recovered": "2026-12-27T07:53:11.954651+00:00"
+      "p50_ms": 580,
+      "max_age": 563,
+      "max_errors": 0,
+      "recovered": "2026-12-28T01:52:35.903164+00:00"
     }
   },
   "failures": {
-    "adult.m3u": "mismatch",
-    "adult.txt": "mismatch",
-    "epg.xml.gz": "mismatch",
-    "epg_upstream.txt": "mismatch",
+    "status.json": "mismatch",
     "live.m3u": "mismatch",
     "live.txt": "mismatch",
+    "epg.xml.gz": "mismatch",
+    "playlists/cn_lite.m3u": "mismatch",
+    "playlists/overseas.m3u": "mismatch",
+    "adult.m3u": "mismatch",
+    "adult.txt": "mismatch",
+    "epg_upstream.txt": "mismatch",
     "playlists/cn.m3u": "mismatch",
     "playlists/cn.txt": "mismatch",
     "playlists/cn_cctv.m3u": "mismatch",
@@ -4727,7 +4738,6 @@
     "playlists/cn_ipv4.txt": "mismatch",
     "playlists/cn_ipv6.m3u": "mismatch",
     "playlists/cn_ipv6.txt": "mismatch",
-    "playlists/cn_lite.m3u": "mismatch",
     "playlists/cn_lite.txt": "mismatch",
     "playlists/cn_local.m3u": "mismatch",
     "playlists/cn_local.txt": "mismatch",
@@ -4741,7 +4751,6 @@
     "playlists/ko.txt": "mismatch",
     "playlists/multi.m3u": "mismatch",
     "playlists/multi.txt": "mismatch",
-    "playlists/overseas.m3u": "mismatch",
     "playlists/overseas.txt": "mismatch",
     "playlists/overseas_hq.m3u": "mismatch",
     "playlists/overseas_hq.txt": "mismatch",
@@ -4811,7 +4820,6 @@
     "playlists/provinces/zhejiang.txt": "mismatch",
     "playlists/zh.m3u": "mismatch",
     "playlists/zh.txt": "mismatch",
-    "status.json": "mismatch",
     "upstream.txt": "mismatch"
   },
   "preferred": {
