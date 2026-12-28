@@ -144,7 +144,7 @@ def scan(contents, repo, branch, revision, release, old, *, retry=False,
     hashes={p:digest(b) for p,b in contents.items()}
     previous=old.get("hashes",{})
     core = ("status.json","live.m3u","live.txt","epg.xml.gz","playlists/cn_lite.m3u",
-            "playlists/overseas.m3u","playlists/domestic.m3u","playlists/hongkong.m3u")
+            "playlists/cn_ipv6_best.m3u","playlists/dualstack_best.m3u","playlists/overseas.m3u","playlists/domestic.m3u","playlists/hongkong.m3u")
     paths = sorted(contents,key=lambda p:core.index(p) if p in core else len(core))
     changed=[p for p in paths if hashes[p]!=previous.get(p)]
     start=time.monotonic()

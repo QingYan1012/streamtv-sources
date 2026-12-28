@@ -33,7 +33,15 @@ LABELS = {
     "cn_third": "其他中文频道|Other Chinese TV|その他の中国語放送|기타 중국어 채널",
     "cn_hq": "中文高清与高码率|Chinese HD and high bitrate|中国語 HD・高ビットレート|중국어 HD 및 고화질",
     "cn_ipv4": "中文 IPv4|Chinese IPv4|中国語 IPv4|중국어 IPv4",
-    "cn_ipv6": "中文 IPv6|Chinese IPv6|中国語 IPv6|중국어 IPv6",
+    "cn_ipv6": "中文 IPv6 全量候选|Chinese IPv6 candidates|中国語 IPv6 候補|중국어 IPv6 후보",
+    "cn_ipv6_best": "中文 IPv6 优选|Chinese IPv6 picks|中国語 IPv6 厳選|중국어 IPv6 추천",
+    "cn_ipv6_hq": "IPv6 高清|IPv6 HD|IPv6 高画質|IPv6 고화질",
+    "cn_ipv6_cctv": "IPv6 央视|IPv6 CCTV|IPv6 CCTV|IPv6 CCTV",
+    "cn_ipv6_satellite": "IPv6 卫视|IPv6 satellite|IPv6 衛星局|IPv6 위성",
+    "cn_ipv6_local": "IPv6 地方台|IPv6 local TV|IPv6 地方局|IPv6 지역 방송",
+    "overseas_ipv6": "海外 IPv6（非中文）|IPv6 non-Chinese|IPv6 中国語以外|IPv6 중국어 외",
+    "dualstack_best": "双栈优选|Dual-stack picks|デュアルスタック厳選|듀얼 스택 추천",
+
     "zh": "中文|Chinese|中国語|중국어",
     "en": "英语|English|英語|영어",
     "ja": "日语|Japanese|日本語|일본어",
@@ -263,6 +271,16 @@ def render(root: Path, status: dict, index: int) -> str:
                   image("distribution", t("主表线路分组与语言占比|Stream counts and language distribution|配信と使用言語の内訳|그룹 및 언어별 스트림 비율")),
                   t("左图按主表分组字段计数，右图按语言列表统计。同一频道可有多条线路，国际分组不代表检测节点所在地。|Left: streams by playlist group. Right: language breakdown. A channel can have multiple streams. International is a content group, not a probe location.|左は配信グループ別、右は言語別の内訳です。同じ局に複数の配信があります。国際は番組分類です。|왼쪽은 그룹별, 오른쪽은 언어별 스트림 수입니다. 채널마다 경로가 여러 개일 수 있습니다. 국제는 콘텐츠 분류입니다."),
                   table(("cn","cn_cctv","cn_local","cn_third","cn_hq","cn_ipv4","cn_ipv6","zh","en","ja","ko","multi"))])
+    summary = status.get("performance",{}).get("families",{})
+    if summary:
+        lines.append("### "+t("IPv6 专区与双栈优选|IPv6 and dual-stack|IPv6 とデュアルスタック|IPv6 및 듀얼 스택"))
+        lines.append(t("全量表含未验证候选。优选仅收本轮对应协议通过媒体检测的线路，双栈表合并两组结果。无 IPv6 出口时显示未检测。|The full list includes untested candidates. Picks passed this release’s per-family media check. Dual-stack combines both sets. No IPv6 connectivity means untested.|全候補には未検証の配信も含みます。厳選は今回の通信方式別検査に合格した配信のみ。デュアルは両方の合格分です。IPv6 未接続時は未検査。|전체 목록에는 미검증 후보가 포함됩니다. 추천 목록은 이번 프로토콜별 미디어 검사 통과분이며 듀얼은 두 목록의 합집합입니다. IPv6 미연결 시 미검사로 표시됩니다."))
+        for v in ("4","6"):
+            info=summary[v]
+            ratio=f"{info['passed']}/{info['tested']} ({info['pct']}%)" if info["tested"] else t("未检测|Untested|未検査|미검사")
+            trend=" → ".join("—" if row["v"+v] is None else str(row["v"+v])+"%" for row in summary["trend"])
+            lines.append(f"**IPv{v}** · {ratio} · "+t("近七轮|Last seven|直近 7 回|최근 7회")+" · "+trend)
+        lines.append(table(('cn_ipv6_best', 'cn_ipv6_hq', 'cn_ipv6_cctv', 'cn_ipv6_satellite', 'cn_ipv6_local', 'overseas_ipv6', 'dualstack_best')))
     provinces = cats.get("provinces", {})
     groups = []
     total = 0

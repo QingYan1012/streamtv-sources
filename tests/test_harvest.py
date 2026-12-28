@@ -99,7 +99,7 @@ class HarvestTests(unittest.TestCase):
             if url==self.url:
                 gate.wait()
             return "list","downloaded",.01
-        api = SimpleNamespace(discover_web_sources=web,discover_external_index_pages=index,
+        api = SimpleNamespace(_can_connect_v6=lambda:False,discover_web_sources=web,discover_external_index_pages=index,
             discover_public_forges=forge,discover_github_playlists=forge,
             dedupe_upstream_urls=lambda urls:list(dict.fromkeys(urls)))
         b = harvest.Harvest(self.root,[self.url],[])
@@ -205,6 +205,7 @@ class HarvestTests(unittest.TestCase):
               patch.dict(os.environ,STREAMTV_STAGE=str(self.root),STREAMTV_JOB="123-1",STREAMTV_SLOT="0"),
               patch.object(sys,"argv",["sync.py","--root","."]),
               patch.object(sync,"_can_connect_v6",return_value=False),
+              patch.object(harvest.ip_families,"probe",return_value={4:([],[]),6:([],[])}),
               patch.object(sync,"load_unified_logo_index",return_value={}),
               patch.object(sync,"fetch_text",side_effect=fetch),
               patch.object(v4_engine,"run_probes",side_effect=probe),

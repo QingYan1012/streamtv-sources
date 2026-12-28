@@ -15,6 +15,7 @@ import zlib
 
 import v4_engine as engine
 import source_insights as insights
+import ip_families
 
 MAX_TEXT = 12 * 1024 * 1024
 KEY = engine.url_stability_id
@@ -127,11 +128,14 @@ class Harvest:
     def __init__(self, root, manual, auto):
         self.start = time.monotonic()
         self.root = root
+        self.family_path = root/"playlists"/".ip-families.json"
+        self.family_history = insights.read(self.family_path,{})
         self.priority = configured(root,"priority")
         self.watch = configured(root,"observation")
         self.trials_file = root/"playlists"/".source-trials.json"
         self.trials = json.loads(self.trials_file.read_bytes()) if self.trials_file.is_file() else {}
         self.results = {}
+        self.deferred_v6 = set()
         self.promoted = set()
         self.summary = {}
         self.epoch = int(os.getenv("STREAMTV_SLOT") or time.time()) // 21600
@@ -214,11 +218,15 @@ class Harvest:
     def stream(self, api, args, pages, hits, epg, found, indexes):
         # Discovery overlaps the initial downloads. Only this thread mutates playlist state.
         global FOCUS
+        self.v6_online = api._can_connect_v6()
         queries,self.gaps,self.hosts = insights.target_queries(self.root,api,self.epoch)
+        ipv6 = ("IPTV IPv6 央视 卫视","IPv6 IPTV 地方台 m3u","IPv6 international live m3u","IPTV IPv6 高清")[self.epoch%4]
+        queries = [ipv6,*queries]
         FOCUS = (*queries,*BASE_FOCUS)
         self.summary.update(search_queries=queries,gaps=len(self.gaps))
         ordered = sorted(self.known+self.waiting, key=lambda u:(
             0 if u in self.priority else 1 if u in self.manual else 2 if u in self.watch else 3,
+            -self.family_history.get("sources",{}).get(KEY(u),.5) if self.v6_online else 0,
             -self.old.get(KEY(u),{}).get("new_channels",0),
             -self.old.get(KEY(u),{}).get("score",.5)))
         known = set(ordered)
@@ -367,7 +375,7 @@ class Harvest:
                         pass
         self.path.parent.mkdir(exist_ok=True)
         for url in self.waiting:
-            if digest(url.encode()) not in self.results:
+            if url not in self.deferred_v6 and digest(url.encode()) not in self.results:
                 self.qualify(url,0,0)
         self.trials_file.write_text(json.dumps(self.results,separators=(",",":")),encoding="utf8")
         self.summary.update(observed=len(self.results),promoted=len(self.promoted))
@@ -469,7 +477,8 @@ def fetch_text(api, url, timeout=10.0, headers=None, max_bytes=MAX_TEXT, cache_i
 def run_probe(api, batch, root, args, epg, entries, deadline):
     start = batch.probe_start = time.monotonic()
     batch.times["dedup_queue"] = batch.times["queue"] = round(start-batch.start-batch.times["collection"],2)
-    with ThreadPoolExecutor(1) as pool:
+    with ThreadPoolExecutor(2) as pool:
+        families = pool.submit(ip_families.probe,api,batch,deadline)
         future = (pool.submit(prefetch_epg,api,root,args.repo,epg)
                   if os.getenv("STREAMTV_STAGE") else None)
         passed, stats = api.regional.snapshot(entries,api.probe_streams_async,args.timeout,
@@ -480,6 +489,7 @@ def run_probe(api, batch, root, args, epg, entries, deadline):
         except Exception as exc:
             print("EPG prefetch unavailable",type(exc).__name__)
             feeds = None
+        batch.family_results = families.result()
     return passed, stats, feeds
 
 def retain(select, batch, valid, manual, auto, hits, previous, cap):
@@ -520,13 +530,19 @@ async def curate(api, groups, batch=None, hosts=None):
     async def check(group):
         urls,entries = group
         async with gate:
-            size = min(12,len(entries))
+            sample_pool = entries
+            if batch and not getattr(batch,"v6_online",True):
+                sample_pool = [e for e in entries if not ip_families.literal(e.url)]
+                if len(sample_pool)<10:
+                    batch.deferred_v6.update(urls)
+                    return None
+            size = min(12,len(sample_pool))
             if batch:
-                entries.sort(key=lambda e:(api.normalize_name(e.name) in batch.gaps,
+                sample_pool.sort(key=lambda e:(api.normalize_name(e.name) in batch.gaps,
                                            *candidate_value(api,e,batch.hosts or hosts)),reverse=True)
                 # Reserve a third of the sample for the largest coverage gaps.
                 head = size//3
-                sample = entries[:head]+[entries[head+i*(len(entries)-head)//(size-head)] for i in range(size-head)]
+                sample = sample_pool[:head]+[sample_pool[head+i*(len(sample_pool)-head)//(size-head)] for i in range(size-head)]
             else:
                 sample = [entries[i*len(entries)//size] for i in range(size)]
             good = await api.probe_streams_async(sample,timeout=3.5,concurrency=12,

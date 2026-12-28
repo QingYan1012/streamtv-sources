@@ -104,7 +104,7 @@
         <option value="playlists/cn_hq">🏆 国内 4K/1080P 高码精选 (cn_hq)</option>
         <option value="playlists/cn">🇨🇳 国内全量汇整 (cn)</option>
         <option value="playlists/cn_ipv4">🌐 国内纯 IPv4 源 (cn_ipv4)</option>
-        <option value="playlists/cn_ipv6">🚀 国内纯 IPv6 高速源 (cn_ipv6)</option>
+        <option value="playlists/cn_ipv6">🚀 中文 IPv6 全量候选 (cn_ipv6)</option>
         <option value="playlists/cn_cctv">🏛️ 央视频道专享 (cn_cctv)</option>
         <option value="playlists/cn_local">🏙️ 卫视与地方台 (cn_local)</option>
         <option value="live">🌍 全球全语种总表 (live)</option>
@@ -162,6 +162,7 @@
       <div style="overflow-x:auto"><table><thead><tr><th>镜像</th><th>可推荐</th><th>内容匹配</th><th>变更匹配</th><th>最大落后轮数</th><th>请求错误</th><th>30 天平均恢复</th><th>首选</th><th>耗时中位数</th><th>最大缓存年龄</th><th>最长连续失败</th><th>待二次确认</th><th>最近恢复</th><th>近七轮同步率</th><th>30 天恢复中位数</th></tr></thead><tbody id="mirrorRows"></tbody></table></div>
       <small>连续两次通过后恢复推荐。SHA 仅供当轮下载，长期使用请复制固定入口。</small>
     </section>
+    <div id="familySummary" style="line-height:1.8;margin:0 0 14px;white-space:pre-line"></div>
     <div id="regionSummary" style="line-height:1.8;margin:0 0 14px;white-space:pre-line"></div>
     <div class="cards" id="coreCards" style="margin-bottom:22px;"></div>
     <h3 style="margin:6px 0 10px;font-size:16px;">🗺️ 全国 31 省市独立分省源（含本省卫视 + 城市地面台）</h3>
@@ -218,12 +219,13 @@ const CORE_PACKS = [
   ["playlists/cn_hq","🏆 国内 4K/高码精选","SPS 比特流校验 4K/1080P/50fps"],
   ["playlists/cn","🇨🇳 国内全量汇整","央视 + 卫视 + 地方 + 港澳台"],
   ["playlists/cn_ipv4","🌐 国内纯 IPv4","无 IPv6 宽带兼容专享"],
-  ["playlists/cn_ipv6","🚀 国内纯 IPv6","家庭宽带/5G/高校骨干网直连"],
+  ["playlists/cn_ipv6","🚀 中文 IPv6 全量候选","含未验证线路，请在有 IPv6 网络时使用"],
   ["playlists/cn_cctv","🏛️ 央视频道全套","CCTV 1-17 + 4K/8K + CGTN"],
   ["playlists/cn_local","🏙️ 地方卫视汇整","全国省级卫视与城市台"],
   ["live","🌍 全球全量总表","全语种测活总表（已隔离 18+）"]
 ];
 
+const familyPacks = {"cn_ipv6_best": "中文 IPv6 优选", "cn_ipv6_hq": "IPv6 高清", "cn_ipv6_cctv": "IPv6 央视", "cn_ipv6_satellite": "IPv6 卫视", "cn_ipv6_local": "IPv6 地方台", "overseas_ipv6": "海外 IPv6（非中文）", "dualstack_best": "双栈优选"};
 let allChannels = [], filteredChannels = [], activeGroup = "", renderLimit = 200, statusObj = {}, hlsInst = null;
 
 const fixedBase = "https://qingyan1012.github.io/streamtv-sources/smart/";
@@ -463,6 +465,17 @@ async function loadCurrentList() {
 
 function renderMatrixCards() {
   const cats = (statusObj && statusObj.categories) || {};
+  const stats = statusObj.performance?.families;
+  const panel = document.getElementById("familySummary");
+  if (stats) {
+    panel.textContent = ["4","6"].map(v=>{
+      const x=stats[v];
+      const ratio=x.tested ? x.passed+"/"+x.tested+"（"+x.pct+"%）" :
+        x.state==="unsupported" ? "无可用 IPv6 出口，未检测" : "未检测";
+      const trend=stats.trend.map(row=>row["v"+v]==null?"—":row["v"+v]+"%").join(" → ");
+      return "IPv"+v+" 专项抽检 · "+ratio+" · 近七轮 "+trend;
+    }).join("\n")+"\nIPv6 稳定线路 "+(stats["6"].stable??"—")+" · 全量表含候选，双栈表合并本轮两种协议的通过线路。";
+  }
   const provMeta = cats.provinces || {};
   const states = statusObj.regions || {};
   const titles = {domestic:"内地节点", hongkong:"香港节点", hongkong_global:"香港与海外交集", overseas:"海外节点", global:"内地与海外交集"};
@@ -493,7 +506,7 @@ function renderMatrixCards() {
     ["playlists/domestic_hq","国内高清","国内节点通过的高清或高码率线路"],
     ["playlists/overseas_hq","海外高清","海外节点通过的高清或高码率线路"]
   ].filter(([stem]) => cats[stem.slice(10)]?.streams > 0);
-  document.getElementById("coreCards").innerHTML = [...regional, ...CORE_PACKS].map(([stem, title, desc]) => {
+  document.getElementById("coreCards").innerHTML = [...Object.entries(familyPacks).filter(([k])=>cats[k]?.streams).map(([k,t])=>["playlists/"+k,t,"本轮专项媒体检测通过"]), ...regional, ...CORE_PACKS].map(([stem, title, desc]) => {
     const key = stem.replace("playlists/", "");
     const cnt = stem === "live" ? (statusObj.published_streams || "-") : ((cats[key] && cats[key].streams) || "-");
     const m3u = address(stem+".m3u"), txt = address(stem+".txt");
@@ -588,7 +601,7 @@ async function initPortal() {
     }
     statusObj = JSON.parse((await fetchWithFallback("status.json")).text);
     const list = document.getElementById("listSelect");
-    for (const [key,label] of Object.entries({domestic:"国内优选",hongkong:"香港优选",hongkong_hq:"香港高清",hongkong_stable:"香港稳定版",hongkong_global:"香港与海外通用",overseas:"海外优选",global:"双区通用",domestic_hq:"国内高清",overseas_hq:"海外高清",domestic_stable:"国内稳定版",overseas_stable:"海外稳定版",global_stable:"双区稳定版"})) {
+    for (const [key,label] of Object.entries({...familyPacks,domestic:"国内优选",hongkong:"香港优选",hongkong_hq:"香港高清",hongkong_stable:"香港稳定版",hongkong_global:"香港与海外通用",overseas:"海外优选",global:"双区通用",domestic_hq:"国内高清",overseas_hq:"海外高清",domestic_stable:"国内稳定版",overseas_stable:"海外稳定版",global_stable:"双区稳定版"})) {
       if(statusObj.categories?.[key]?.streams) list.add(new Option(label,"playlists/"+key));
     }
     const dt = statusObj.updated_at ? new Date(statusObj.updated_at).toLocaleString("zh-CN", { hour12: false }) : "-";
