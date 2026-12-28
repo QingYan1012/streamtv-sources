@@ -2,9 +2,7 @@
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/anhui.m3u"
 #EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E5%A4%AE%E8%A7%86.png" x-bitrate="3759kbps" x-resolution="1920x1080" group-title="央视频道",安徽卫视【央视】
 http://115.29.242.38:9008/relay/ysp-ahws.m3u8
-#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E5%A4%AE%E8%A7%86%E9%A2%91.png" x-bitrate="3531kbps" x-resolution="1920x1080" group-title="央视频道",安徽卫视【央视频】
-http://180.130.116.166:8110/relay/ysp-ahws.m3u8
-#EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" x-bitrate="11199kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视
+#EXTINF:-1 tvg-name="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" x-bitrate="11199kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视
 http://120.211.62.180:8000/hls/33/index.m3u8
 #EXTINF:-1 tvg-id="147" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" x-bitrate="8816kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视
 http://120.238.84.45:9901/tsfile/live/1060_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -12,64 +10,56 @@ http://120.238.84.45:9901/tsfile/live/1060_1.m3u8?key=txiptv&playlive=1&authid=0
 http://180.154.73.187:58888/rtp/233.18.204.93:5140
 #EXTINF:-1 tvg-id="80" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视
 http://39.77.22.38:4002/rtp/239.253.254.87:8000
-#EXTINF:-1 tvg-id="139" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视
-http://39.77.161.195:4002/rtp/239.253.254.87:8000
 #EXTINF:-1 tvg-id="56" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视
 http://144.255.36.236:8288/udp/239.21.1.159:5002
-#EXTINF:-1 tvg-id="174" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视
-http://39.77.162.51:4002/rtp/239.253.254.87:8000
-#EXTINF:-1 tvg-id="23" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视
-http://171.213.139.149:8188/udp/239.94.0.85:5140
+#EXTINF:-1 tvg-id="139" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视
+http://39.77.161.195:4002/rtp/239.253.254.87:8000
 #EXTINF:-1 tvg-id="172" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视
 http://39.77.157.208:4002/rtp/239.253.254.87:8000
+#EXTINF:-1 tvg-id="63" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视
+http://111.122.65.130:4000/rtp/238.255.2.101:5999
 #EXTINF:-1 tvg-id="76" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视
 http://27.223.9.202:4001/rtp/239.253.254.87:8000
-#EXTINF:-1 tvg-id="115" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视
+#EXTINF:-1 tvg-id="23" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视
+http://171.213.139.149:8188/udp/239.94.0.85:5140
+#EXTINF:-1 tvg-id="50" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视
+http://111.226.232.87:10010/rtp/239.254.200.163:6000
+#EXTINF:-1 tvg-id="78" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视
+http://39.77.156.13:4002/rtp/239.253.254.87:8000
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ahwshd
-#EXTINF:-1 tvg-id="110" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" x-bitrate="3831kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" x-bitrate="3831kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视
 http://192.151.150.154/live/ahwshd.m3u8
-#EXTINF:-1 tvg-id="118" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" x-bitrate="3783kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" x-bitrate="3783kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视
 http://198.204.228.26/live/ahwshd.m3u8
-#EXTINF:-1 tvg-id="112" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" x-bitrate="3764kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" x-bitrate="3764kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视
 http://204.12.221.218:8181/3m1080p/ahws.m3u8
-#EXTINF:-1 tvg-id="111" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" x-bitrate="3666kbps" x-resolution="1280x720" group-title="卫视频道",安徽卫视
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" x-bitrate="3666kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视
 http://173.208.212.130:8181/720p/ahws.m3u8
 #EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" x-bitrate="3761kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视
 http://107.150.60.122/live/ahwshd.m3u8
-#EXTINF:-1 tvg-id="119" tvg-name="金鹰卡通" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" x-bitrate="2830kbps" x-resolution="720x576" group-title="卫视频道",安徽卫视
-http://118.122.144.115:8888/newlive/live/hls/40/live.m3u8
-#EXTINF:-1 tvg-id="136" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" x-bitrate="3544kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视
-http://sagrad.org:8181/3m1080p/ahws.m3u8
-#EXTINF:-1 tvg-id="50" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视
-http://111.226.232.87:10010/rtp/239.254.200.163:6000
-#EXTINF:-1 tvg-id="78" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视
-http://39.77.156.13:4002/rtp/239.253.254.87:8000
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" x-bitrate="3012kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视
+http://38.75.136.137:98/gslb/dsdqpub/ahwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" x-bitrate="2747kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视
+http://124.228.160.201:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="💚安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%F0%9F%92%9A%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" x-bitrate="5424kbps" x-resolution="1920x1080" group-title="卫视频道",💚安徽卫视
 http://112.27.5.218:9901/tsfile/live/0130_2.m3u8
-#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E5%AE%89%E5%BE%BD.png" x-bitrate="2762kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视【安徽】
-http://125.94.244.169:7004/proxy/anhui-ahwssx.m3u8
 #EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E5%AE%89%E5%BE%BD.png" x-bitrate="2566kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视【安徽】
 http://1.14.201.195:1905/proxy/anhui-ahwssx.m3u8
-#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E5%AE%89%E5%BE%BD.png" x-bitrate="2441kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视【安徽】
-http://123.115.207.84:5001/proxy/anhui-ahwssx.m3u8
-#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E5%AE%89%E5%BE%BD.png" x-bitrate="2474kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视【安徽】
-http://180.130.116.166:8110/proxy/anhui-ahwssx.m3u8
-#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E5%AE%89%E5%BE%BD.png" x-bitrate="2369kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视【安徽】
-http://115.29.242.38:9008/proxy/anhui-ahwssx.m3u8
-#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E5%AE%89%E5%BE%BD.png" x-bitrate="2463kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视【安徽】
-http://114.66.28.184:28804/proxy/anhui-ahwssx.m3u8
-#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E5%AE%89%E5%BE%BD.png" x-bitrate="2471kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视【安徽】
-http://139.155.176.95:1905/proxy/anhui-ahwssx.m3u8
-#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E5%AE%89%E5%BE%BD.png" x-bitrate="2447kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视【安徽】
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E5%AE%89%E5%BE%BD.png" x-bitrate="2616kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视【安徽】
 http://39.108.121.82:7004/proxy/anhui-ahwssx.m3u8
-#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E5%AE%89%E5%BE%BD.png" x-bitrate="2290kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视【安徽】
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E5%AE%89%E5%BE%BD.png" x-bitrate="2474kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视【安徽】
+http://115.29.242.38:9008/proxy/anhui-ahwssx.m3u8
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E5%AE%89%E5%BE%BD.png" x-bitrate="2553kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视【安徽】
 http://a.shushan.win:1905/proxy/anhui-ahwssx.m3u8
 #EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E5%AE%89%E5%BE%BD.png" x-bitrate="2499kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视【安徽】
 https://tv.ygo233.top/proxy/anhui-ahwssx.m3u8
-#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视HD" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86hd.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视HD
-http://222.92.94.26:9889/rtp/239.49.8.80:8000
-#EXTINF:-1 tvg-name="安徽卫视HD" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86hd.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视HD
-http://222.92.158.109:9889/rtp/239.49.8.80:8000
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E5%AE%89%E5%BE%BD.png" x-bitrate="2472kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视【安徽】
+http://114.66.28.184:28804/proxy/anhui-ahwssx.m3u8
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E5%AE%89%E5%BE%BD.png" x-bitrate="2493kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视【安徽】
+http://123.115.207.84:5001/proxy/anhui-ahwssx.m3u8
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E5%AE%89%E5%BE%BD.png" x-bitrate="2471kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视【安徽】
+http://139.155.176.95:1905/proxy/anhui-ahwssx.m3u8
 #EXTINF:-1 tvg-name="安徽卫视移动" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E7%A7%BB%E5%8A%A8.png" x-bitrate="4235kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视移动
 http://39.165.39.49:85/tsfile/live/1134_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E5%A4%AE%E5%8D%AB%E5%BF%AB%E6%92%AD.png" x-resolution="1920x1080" group-title="卫视频道",安徽卫视【央卫快播】
@@ -80,32 +70,36 @@ http://112.27.145.212:9902/tsfile/live/1522_1.m3u8?key=txiptv&playlive=1&authid=
 http://nicolethree.top:8188/rtp/238.1.79.41:4440
 #EXTINF:-1 tvg-name="安徽综艺体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E7%BB%BC%E8%89%BA%E4%BD%93%E8%82%B2.png" group-title="体育赛事",安徽综艺体育
 http://117.57.35.60:4022/rtp/238.1.79.41:4440
-#EXTINF:-1 tvg-id="2" tvg-name="安徽综艺体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E7%BB%BC%E8%89%BA%E4%BD%93%E8%82%B2.png" x-bitrate="2516kbps" x-resolution="1920x1080" group-title="体育赛事",安徽综艺体育
+#EXTINF:-1 tvg-id="安徽综艺体育" tvg-name="安徽综艺体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E7%BB%BC%E8%89%BA%E4%BD%93%E8%82%B2.png" x-bitrate="2516kbps" x-resolution="1920x1080" group-title="体育赛事",安徽综艺体育
 http://39.108.121.82:7004/proxy/anhui-zytytv.m3u8
 #EXTINF:-1 tvg-id="14" tvg-name="安徽综艺体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E7%BB%BC%E8%89%BA%E4%BD%93%E8%82%B2.png" x-bitrate="5341kbps" x-resolution="1920x1080" group-title="体育赛事",安徽综艺体育
 http://112.27.5.218:9901/tsfile/live/1006_1.m3u8
 #EXTINF:-1 tvg-name="安徽综艺体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E7%BB%BC%E8%89%BA%E4%BD%93%E8%82%B2.png" group-title="体育赛事",安徽综艺体育
+http://www.191919.xyz:8888/rtp/238.1.79.41:4440
+#EXTINF:-1 tvg-name="安徽综艺体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E7%BB%BC%E8%89%BA%E4%BD%93%E8%82%B2.png" group-title="体育赛事",安徽综艺体育
 http://183.164.63.139:5000/rtp/238.1.79.41:4440
-#EXTINF:-1 tvg-id="安徽综艺体育" tvg-name="安徽综艺体育" tvg-logo="http://125.94.244.169:7004/logo-cache/ca26ab53a4d70b7b7aa1.png?v=1797966605248&from=source" x-bitrate="2751kbps" x-resolution="1920x1080" group-title="体育赛事",安徽综艺体育【安徽】
-http://125.94.244.169:7004/proxy/anhui-zytytv.m3u8
-#EXTINF:-1 tvg-id="安徽综艺体育" tvg-name="安徽综艺体育" tvg-logo="http://1.14.201.195:1905/logo-cache/ca26ab53a4d70b7b7aa1.png?v=1797833342207&from=source" x-bitrate="2532kbps" x-resolution="1920x1080" group-title="体育赛事",安徽综艺体育【安徽】
-http://1.14.201.195:1905/proxy/anhui-zytytv.m3u8
-#EXTINF:-1 tvg-id="安徽综艺体育" tvg-name="安徽综艺体育" tvg-logo="http://139.155.176.95:1905/logo-cache/ca26ab53a4d70b7b7aa1.png?v=1798215003216&from=source" x-bitrate="2481kbps" x-resolution="1920x1080" group-title="体育赛事",安徽综艺体育【安徽】
-http://139.155.176.95:1905/proxy/anhui-zytytv.m3u8
-#EXTINF:-1 tvg-id="安徽综艺体育" tvg-name="安徽综艺体育" tvg-logo="http://123.115.207.84:5001/logo-cache/ca26ab53a4d70b7b7aa1.png?v=1798115527328&from=source" x-bitrate="2380kbps" x-resolution="1920x1080" group-title="体育赛事",安徽综艺体育【安徽】
-http://123.115.207.84:5001/proxy/anhui-zytytv.m3u8
-#EXTINF:-1 tvg-id="安徽综艺体育" tvg-name="安徽综艺体育" tvg-logo="https://image.ahsx.ahtv.cn/0/771d57f88da621c541053ca5be56cd7a/2023/12/27/05f013ea51614c88a95140df787d351f.png" x-bitrate="2473kbps" x-resolution="1920x1080" group-title="体育赛事",安徽综艺体育【安徽】
-http://180.130.116.166:8110/proxy/anhui-zytytv.m3u8
-#EXTINF:-1 tvg-id="安徽综艺体育" tvg-name="安徽综艺体育" tvg-logo="https://image.ahsx.ahtv.cn/0/771d57f88da621c541053ca5be56cd7a/2023/12/27/05f013ea51614c88a95140df787d351f.png" x-bitrate="2256kbps" x-resolution="1920x1080" group-title="体育赛事",安徽综艺体育【安徽】
-http://115.29.242.38:9008/proxy/anhui-zytytv.m3u8
-#EXTINF:-1 tvg-id="安徽综艺体育" tvg-name="安徽综艺体育" tvg-logo="http://114.66.28.184:28804/logo-cache/ca26ab53a4d70b7b7aa1.png?v=1798265323164&from=source" x-bitrate="2462kbps" x-resolution="1920x1080" group-title="体育赛事",安徽综艺体育【安徽】
+#EXTINF:-1 tvg-id="安徽综艺体育" tvg-name="安徽综艺体育" tvg-logo="http://114.66.28.184:28804/logo-cache/ca26ab53a4d70b7b7aa1.png?v=1798265323164&from=source" x-bitrate="2503kbps" x-resolution="1920x1080" group-title="体育赛事",安徽综艺体育【安徽】
 http://114.66.28.184:28804/proxy/anhui-zytytv.m3u8
+#EXTINF:-1 tvg-id="安徽综艺体育" tvg-name="安徽综艺体育" tvg-logo="http://1.14.201.195:1905/logo-cache/ca26ab53a4d70b7b7aa1.png?v=1797833342207&from=source" x-bitrate="2707kbps" x-resolution="1920x1080" group-title="体育赛事",安徽综艺体育【安徽】
+http://1.14.201.195:1905/proxy/anhui-zytytv.m3u8
+#EXTINF:-1 tvg-id="安徽综艺体育" tvg-name="安徽综艺体育" tvg-logo="http://123.115.207.84:5001/logo-cache/ca26ab53a4d70b7b7aa1.png?v=1798115527328&from=source" x-bitrate="2707kbps" x-resolution="1920x1080" group-title="体育赛事",安徽综艺体育【安徽】
+http://123.115.207.84:5001/proxy/anhui-zytytv.m3u8
 #EXTINF:-1 tvg-id="安徽综艺体育" tvg-name="安徽综艺体育" tvg-logo="https://tv.ygo233.top/logo-cache/ca26ab53a4d70b7b7aa1.png?v=1797879794991&from=source" x-bitrate="2565kbps" x-resolution="1920x1080" group-title="体育赛事",安徽综艺体育【安徽】
 https://tv.ygo233.top/proxy/anhui-zytytv.m3u8
+#EXTINF:-1 tvg-id="安徽综艺体育" tvg-name="安徽综艺体育" tvg-logo="https://image.ahsx.ahtv.cn/0/771d57f88da621c541053ca5be56cd7a/2023/12/27/05f013ea51614c88a95140df787d351f.png" x-bitrate="2472kbps" x-resolution="1920x1080" group-title="体育赛事",安徽综艺体育【安徽】
+http://115.29.242.38:9008/proxy/anhui-zytytv.m3u8
+#EXTINF:-1 tvg-id="安徽综艺体育" tvg-name="安徽综艺体育" tvg-logo="http://120.33.232.246:5000/logo-cache/ca26ab53a4d70b7b7aa1.png?v=1798215015486&from=source" x-bitrate="2465kbps" x-resolution="1920x1080" group-title="体育赛事",安徽综艺体育【安徽】
+http://120.33.232.246:5000/proxy/anhui-zytytv.m3u8
+#EXTINF:-1 tvg-id="安徽综艺体育" tvg-name="安徽综艺体育" tvg-logo="http://139.155.176.95:1905/logo-cache/ca26ab53a4d70b7b7aa1.png?v=1798215003216&from=source" x-bitrate="2481kbps" x-resolution="1920x1080" group-title="体育赛事",安徽综艺体育【安徽】
+http://139.155.176.95:1905/proxy/anhui-zytytv.m3u8
 #EXTINF:-1 tvg-id="安徽综艺体育" tvg-name="安徽综艺体育" tvg-logo="http://a.shushan.win:1905/logo-cache/ca26ab53a4d70b7b7aa1.png?v=1797549218615&from=source" x-bitrate="2642kbps" x-resolution="1920x1080" group-title="体育赛事",安徽综艺体育【体育】
 http://a.shushan.win:1905/proxy/anhui-zytytv.m3u8
+#EXTINF:-1 tvg-name="[BD]安徽综艺体育" x-bitrate="4000kbps" x-resolution="1280x720" group-title="体育赛事",[BD]安徽综艺体育
+https://epg.pw/stream/52a67a7e9039d1da74047e93f2e80984a72f6c4103046de2f54f89c6b9607514.m3u8
 #EXTINF:-1 tvg-name="安徽科教" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/安徽科教.png" x-bitrate="4939kbps" x-resolution="1920x1080" group-title="新闻财经",安徽科教
 http://112.27.5.218:9901/tsfile/live/1032_1.m3u8
+#EXTINF:-1 tvg-name="安徽科教" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/安徽科教.png" group-title="新闻财经",安徽科教
+http://hsza.f3322.net:4000/rtp/238.1.79.40:4432
 #EXTINF:-1 tvg-name="安徽科教" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/安徽科教.png" x-bitrate="4973kbps" x-resolution="1920x1080" group-title="新闻财经",安徽科教
 http://112.27.5.218:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="安徽农业科教" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%86%9C%E4%B8%9A%E7%A7%91%E6%95%99.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",安徽农业科教
@@ -118,34 +112,38 @@ http://nicolethree.top:8188/rtp/238.1.79.40:4432
 http://home.pinkfloyd.cn:5000/rtp/238.1.79.40:4432
 #EXTINF:-1 tvg-name="安徽农业科教" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%86%9C%E4%B8%9A%E7%A7%91%E6%95%99.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",安徽农业科教
 http://183.164.63.139:5000/rtp/238.1.79.40:4432
-#EXTINF:-1 tvg-id="安徽农业科教" tvg-name="安徽农业科教" tvg-logo="http://125.94.244.169:7004/logo-cache/317ffc32a80441365c31.png?v=1797966605248&from=source" x-bitrate="2621kbps" x-resolution="1920x1080" group-title="新闻财经",安徽农业科教【安徽】
-http://125.94.244.169:7004/proxy/anhui-nykjtv.m3u8
-#EXTINF:-1 tvg-id="安徽农业科教" tvg-name="安徽农业科教" tvg-logo="http://1.14.201.195:1905/logo-cache/317ffc32a80441365c31.png?v=1797833342207&from=source" x-bitrate="2475kbps" x-resolution="1920x1080" group-title="新闻财经",安徽农业科教【安徽】
-http://1.14.201.195:1905/proxy/anhui-nykjtv.m3u8
+#EXTINF:-1 tvg-name="安徽农业科教" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%86%9C%E4%B8%9A%E7%A7%91%E6%95%99.png" group-title="新闻财经",安徽农业科教
+http://www.191919.xyz:8888/rtp/238.1.79.40:4432
+#EXTINF:-1 tvg-id="安徽农业科教" tvg-name="安徽农业科教" tvg-logo="http://39.108.121.82:7004/logo-cache/317ffc32a80441365c31.png?v=1797946277375&from=source" x-bitrate="2676kbps" x-resolution="1920x1080" group-title="新闻财经",安徽农业科教【安徽】
+http://39.108.121.82:7004/proxy/anhui-nykjtv.m3u8
 #EXTINF:-1 tvg-id="安徽农业科教" tvg-name="安徽农业科教" tvg-logo="http://114.66.28.184:28804/logo-cache/317ffc32a80441365c31.png?v=1798265323164&from=source" x-bitrate="2463kbps" x-resolution="1920x1080" group-title="新闻财经",安徽农业科教【安徽】
 http://114.66.28.184:28804/proxy/anhui-nykjtv.m3u8
-#EXTINF:-1 tvg-id="安徽农业科教" tvg-name="安徽农业科教" tvg-logo="http://123.115.207.84:5001/logo-cache/317ffc32a80441365c31.png?v=1798115527328&from=source" x-bitrate="2086kbps" x-resolution="1920x1080" group-title="新闻财经",安徽农业科教【安徽】
+#EXTINF:-1 tvg-id="安徽农业科教" tvg-name="安徽农业科教" tvg-logo="http://123.115.207.84:5001/logo-cache/317ffc32a80441365c31.png?v=1798115527328&from=source" x-bitrate="2213kbps" x-resolution="1920x1080" group-title="新闻财经",安徽农业科教【安徽】
 http://123.115.207.84:5001/proxy/anhui-nykjtv.m3u8
-#EXTINF:-1 tvg-id="安徽农业科教" tvg-name="安徽农业科教" tvg-logo="https://image.ahsx.ahtv.cn/0/771d57f88da621c541053ca5be56cd7a/2023/12/27/294acfe672f246c782a412da98f1d044.png" x-bitrate="2553kbps" x-resolution="1920x1080" group-title="新闻财经",安徽农业科教【安徽】
-http://115.29.242.38:9008/proxy/anhui-nykjtv.m3u8
-#EXTINF:-1 tvg-id="安徽农业科教" tvg-name="安徽农业科教" tvg-logo="https://image.ahsx.ahtv.cn/0/771d57f88da621c541053ca5be56cd7a/2023/12/27/294acfe672f246c782a412da98f1d044.png" x-bitrate="2370kbps" x-resolution="1920x1080" group-title="新闻财经",安徽农业科教【安徽】
-http://180.130.116.166:8110/proxy/anhui-nykjtv.m3u8
-#EXTINF:-1 tvg-id="安徽农业科教" tvg-name="安徽农业科教" tvg-logo="http://139.155.176.95:1905/logo-cache/317ffc32a80441365c31.png?v=1798215003216&from=source" x-bitrate="2470kbps" x-resolution="1920x1080" group-title="新闻财经",安徽农业科教【安徽】
+#EXTINF:-1 tvg-id="安徽农业科教" tvg-name="安徽农业科教" tvg-logo="http://139.155.176.95:1905/logo-cache/317ffc32a80441365c31.png?v=1798215003216&from=source" x-bitrate="2498kbps" x-resolution="1920x1080" group-title="新闻财经",安徽农业科教【安徽】
 http://139.155.176.95:1905/proxy/anhui-nykjtv.m3u8
-#EXTINF:-1 tvg-id="安徽农业科教" tvg-name="安徽农业科教" tvg-logo="http://39.108.121.82:7004/logo-cache/317ffc32a80441365c31.png?v=1797946277375&from=source" x-bitrate="2565kbps" x-resolution="1920x1080" group-title="新闻财经",安徽农业科教【安徽】
-http://39.108.121.82:7004/proxy/anhui-nykjtv.m3u8
 #EXTINF:-1 tvg-id="安徽农业科教" tvg-name="安徽农业科教" tvg-logo="https://tv.ygo233.top/logo-cache/317ffc32a80441365c31.png?v=1797879794991&from=source" x-bitrate="2599kbps" x-resolution="1920x1080" group-title="新闻财经",安徽农业科教【安徽】
 https://tv.ygo233.top/proxy/anhui-nykjtv.m3u8
-#EXTINF:-1 tvg-id="安徽农业科教" tvg-name="安徽农业科教" tvg-logo="http://a.shushan.win:1905/logo-cache/317ffc32a80441365c31.png?v=1797549218615&from=source" x-bitrate="2374kbps" x-resolution="1920x1080" group-title="新闻财经",安徽农业科教【教育】
+#EXTINF:-1 tvg-id="安徽农业科教" tvg-name="安徽农业科教" tvg-logo="https://image.ahsx.ahtv.cn/0/771d57f88da621c541053ca5be56cd7a/2023/12/27/294acfe672f246c782a412da98f1d044.png" x-bitrate="2553kbps" x-resolution="1920x1080" group-title="新闻财经",安徽农业科教【安徽】
+http://115.29.242.38:9008/proxy/anhui-nykjtv.m3u8
+#EXTINF:-1 tvg-id="安徽农业科教" tvg-name="安徽农业科教" tvg-logo="http://1.14.201.195:1905/logo-cache/317ffc32a80441365c31.png?v=1797833342207&from=source" x-bitrate="2475kbps" x-resolution="1920x1080" group-title="新闻财经",安徽农业科教【安徽】
+http://1.14.201.195:1905/proxy/anhui-nykjtv.m3u8
+#EXTINF:-1 tvg-id="安徽农业科教" tvg-name="安徽农业科教" tvg-logo="http://120.33.232.246:5000/logo-cache/317ffc32a80441365c31.png?v=1798215015486&from=source" x-bitrate="2480kbps" x-resolution="1920x1080" group-title="新闻财经",安徽农业科教【安徽】
+http://120.33.232.246:5000/proxy/anhui-nykjtv.m3u8
+#EXTINF:-1 tvg-id="安徽农业科教" tvg-name="安徽农业科教" tvg-logo="http://a.shushan.win:1905/logo-cache/317ffc32a80441365c31.png?v=1797549218615&from=source" x-bitrate="2508kbps" x-resolution="1920x1080" group-title="新闻财经",安徽农业科教【教育】
 http://a.shushan.win:1905/proxy/anhui-nykjtv.m3u8
 #EXTINF:-1 tvg-name="安徽铜陵新闻" x-bitrate="4896kbps" x-resolution="1920x1080" group-title="新闻财经",安徽铜陵新闻
 http://8.134.101.151/ahtlxw
 #EXTINF:-1 tvg-name="安徽铜陵新闻" x-bitrate="8200kbps" x-resolution="1920x1080" group-title="新闻财经",安徽铜陵新闻
 http://8.138.7.223/so/tool/live/20261104220500_00011.m3u8
+#EXTINF:-1 tvg-name="安徽亳州蒙城新闻" x-bitrate="652kbps" x-resolution="1920x1080" group-title="新闻财经",安徽亳州蒙城新闻
+http://8.134.101.151/hzmcxw
 #EXTINF:-1 tvg-name="安徽亳州蒙城新闻" x-bitrate="8200kbps" x-resolution="1920x1080" group-title="新闻财经",安徽亳州蒙城新闻
 http://8.138.7.223/so/tool/live/20261104220500_00010.m3u8
-#EXTINF:-1 tvg-name="安徽亳州蒙城新闻" x-bitrate="630kbps" x-resolution="1920x1080" group-title="新闻财经",安徽亳州蒙城新闻
-http://8.134.101.151/hzmcxw
+#EXTINF:-1 tvg-name="安庆新闻" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/安庆新闻.png" group-title="新闻财经",安庆新闻
+http://hsza.f3322.net:4000/rtp/238.1.78.117:6808
+#EXTINF:-1 tvg-name="安庆新闻" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/安庆新闻.png" group-title="新闻财经",安庆新闻
+http://hsza.f3322.net:4000/rtp/238.1.78.118:6816
 #EXTINF:-1 tvg-name="安庆新闻综合" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/安庆新闻综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",安庆新闻综合
 http://117.57.35.60:4022/rtp/238.1.78.117:6808
 #EXTINF:-1 tvg-name="安庆新闻综合" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/安庆新闻综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",安庆新闻综合
@@ -153,39 +151,49 @@ http://nicolethree.top:8188/rtp/238.1.78.117:6808
 #EXTINF:-1 tvg-name="安庆新闻综合" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/安庆新闻综合.png" x-resolution="1920x1080" group-title="新闻财经",安庆新闻综合
 http://183.164.63.139:5000/rtp/238.1.78.117:6808
 #EXTINF:-1 tvg-name="安庆新闻综合" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/安庆新闻综合.png" group-title="新闻财经",安庆新闻综合
-http://home.pinkfloyd.cn:5000/rtp/238.1.78.117:6808
-#EXTINF:-1 tvg-id="安庆新闻综合" tvg-name="安庆新闻综合[1280*720]" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/安庆新闻综合.png" x-bitrate="1803kbps" x-resolution="1280x720" group-title="新闻财经",安庆新闻综合
+http://www.191919.xyz:8888/rtp/238.1.78.117:6808
+#EXTINF:-1 tvg-id="安庆新闻综合" tvg-name="安庆新闻综合" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/安庆新闻综合.png" x-bitrate="1803kbps" x-resolution="1280x720" group-title="新闻财经",安庆新闻综合
 https://aq-live.media.xinhuamm.net/r/252b77197b104e1aa2456481204fb656.m3u8?auth_key=2341308330-0-0-4e8ffbdb0c0dcfab23e1b8962730f59d
+#EXTINF:-1 tvg-name="安庆新闻综合" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/安庆新闻综合.png" group-title="新闻财经",安庆新闻综合
+http://home.pinkfloyd.cn:5000/rtp/238.1.78.117:6808
 #EXTINF:-1 tvg-name="蚌埠新闻" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/蚌埠新闻.png" group-title="新闻财经",蚌埠新闻
 http://hsza.f3322.net:4000/rtp/238.1.78.181:7320
-#EXTINF:-1 tvg-id="蚌埠新闻" tvg-name="蚌埠新闻" x-bitrate="4336kbps" x-resolution="1920x1080" group-title="新闻财经",蚌埠新闻【安徽】
-http://116.230.255.241:4010/relay/gdy-2201-2593.m3u8
+#EXTINF:-1 tvg-name="蚌埠新闻" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/蚌埠新闻.png" group-title="新闻财经",蚌埠新闻
+http://hsza.f3322.net:4000/rtp/238.1.78.180:7312
 #EXTINF:-1 tvg-id="蚌埠新闻" tvg-name="蚌埠新闻" x-bitrate="4379kbps" x-resolution="1920x1080" group-title="新闻财经",蚌埠新闻【安徽】
 https://tv.ygo233.top/relay/gdy-2201-2593.m3u8
+#EXTINF:-1 tvg-id="蚌埠新闻" tvg-name="蚌埠新闻" x-bitrate="4336kbps" x-resolution="1920x1080" group-title="新闻财经",蚌埠新闻【安徽】
+http://116.230.255.241:4010/relay/gdy-2201-2593.m3u8
 #EXTINF:-1 tvg-name="蚌埠新闻综合" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",蚌埠新闻综合
 http://nicolethree.top:8188/rtp/238.1.78.180:7312
 #EXTINF:-1 tvg-name="蚌埠新闻综合" x-resolution="720x576" group-title="新闻财经",蚌埠新闻综合
 http://117.57.35.60:4022/rtp/238.1.78.180:7312
 #EXTINF:-1 tvg-name="蚌埠新闻综合" group-title="新闻财经",蚌埠新闻综合
 http://183.164.63.139:5000/rtp/238.1.78.180:7312
-#EXTINF:-1 tvg-id="阜南新闻综合" tvg-name="阜南新闻综合" x-bitrate="3214kbps" x-resolution="1920x1080" group-title="新闻财经",阜南新闻综合【安徽】
+#EXTINF:-1 tvg-name="蚌埠新闻综合" group-title="新闻财经",蚌埠新闻综合
+http://www.191919.xyz:8888/rtp/238.1.78.180:7312
+#EXTINF:-1 tvg-id="阜南新闻综合" tvg-name="阜南新闻综合" x-bitrate="3328kbps" x-resolution="1920x1080" group-title="新闻财经",阜南新闻综合【安徽】
 http://116.230.255.241:4010/relay/gdy-3216-1469.m3u8
 #EXTINF:-1 tvg-id="阜南新闻综合" tvg-name="阜南新闻综合" x-bitrate="3404kbps" x-resolution="1920x1080" group-title="新闻财经",阜南新闻综合【安徽】
 https://tv.ygo233.top/relay/gdy-3216-1469.m3u8
-#EXTINF:-1 tvg-name="阜阳新闻" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/阜阳新闻.png" group-title="新闻财经",阜阳新闻
-http://hsza.f3322.net:4000/rtp/238.1.78.125:6872
 #EXTINF:-1 tvg-name="阜阳新闻" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/阜阳新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",阜阳新闻
 http://hsza.f3322.net:4000/rtp/238.1.78.124:6864
+#EXTINF:-1 tvg-name="阜阳新闻" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/阜阳新闻.png" group-title="新闻财经",阜阳新闻
+http://hsza.f3322.net:4000/rtp/238.1.78.125:6872
 #EXTINF:-1 tvg-name="阜阳新闻综合" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",阜阳新闻综合
 http://nicolethree.top:8188/rtp/238.1.78.124:6864
 #EXTINF:-1 tvg-name="阜阳新闻综合" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",阜阳新闻综合
 http://117.57.35.60:4022/rtp/238.1.78.124:6864
 #EXTINF:-1 tvg-name="阜阳新闻综合" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",阜阳新闻综合
 http://183.164.63.139:5000/rtp/238.1.78.124:6864
+#EXTINF:-1 tvg-name="阜阳新闻综合" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",阜阳新闻综合
+http://www.191919.xyz:8888/rtp/238.1.78.124:6864
 #EXTINF:-1 tvg-id="阜阳新闻综合" tvg-name="阜阳新闻综合" x-bitrate="1206kbps" x-resolution="720x576" group-title="新闻财经",阜阳新闻综合【安徽】
 http://116.230.255.241:4010/relay/gdy-2851-2577.m3u8
 #EXTINF:-1 tvg-id="阜阳新闻综合" tvg-name="阜阳新闻综合" x-bitrate="846kbps" x-resolution="720x576" group-title="新闻财经",阜阳新闻综合【安徽】
 https://tv.ygo233.top/relay/gdy-2851-2577.m3u8
+#EXTINF:-1 tvg-name="合肥新闻" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/合肥新闻.png" group-title="新闻财经",合肥新闻
+http://hsza.f3322.net:4000/rtp/238.1.78.111:6760
 #EXTINF:-1 tvg-name="合肥新闻频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",合肥新闻频道
 http://home.pinkfloyd.cn:5000/rtp/238.1.78.111:6760
 #EXTINF:-1 tvg-name="合肥新闻频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",合肥新闻频道
@@ -193,35 +201,47 @@ http://nicolethree.top:8188/rtp/238.1.78.111:6760
 #EXTINF:-1 tvg-name="合肥新闻频道" group-title="新闻财经",合肥新闻频道
 http://117.57.35.60:4022/rtp/238.1.78.111:6760
 #EXTINF:-1 tvg-name="合肥新闻频道" group-title="新闻财经",合肥新闻频道
+http://www.191919.xyz:8888/rtp/238.1.78.111:6760
+#EXTINF:-1 tvg-name="合肥新闻频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",合肥新闻频道
 http://183.164.63.139:5000/rtp/238.1.78.111:6760
 #EXTINF:-1 tvg-name="马鞍山科教生活" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/马鞍山科教生活.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",马鞍山科教生活
 http://nicolethree.top:8188/rtp/238.1.78.77:6488
-#EXTINF:-1 tvg-id="马鞍山科教生活" tvg-name="马鞍山科教生活" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/马鞍山科教生活.png" x-bitrate="7450kbps" x-resolution="1920x1080" group-title="新闻财经",马鞍山科教生活
-https://live.masbcx.cn/fe60c7f6a746404590186208394ceb43/935bce782af148c18a8048eabb0d7afa.m3u8?auth_key=2334657804-859d6a4ae6094480b20ff635612cd14d-0-8151ea4280c5f6a71fad438456ffa6df
-#EXTINF:-1 tvg-name="马鞍山科教生活" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/马鞍山科教生活.png" group-title="新闻财经",马鞍山科教生活
-http://117.57.35.60:4022/rtp/238.1.78.77:6488
 #EXTINF:-1 tvg-name="马鞍山科教生活" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/马鞍山科教生活.png" group-title="新闻财经",马鞍山科教生活
 http://183.164.63.139:5000/rtp/238.1.78.77:6488
+#EXTINF:-1 tvg-name="马鞍山科教生活" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/马鞍山科教生活.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",马鞍山科教生活
+http://www.191919.xyz:8888/rtp/238.1.78.77:6488
+#EXTINF:-1 tvg-name="马鞍山科教生活" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/马鞍山科教生活.png" x-resolution="720x576" group-title="新闻财经",马鞍山科教生活
+http://117.57.35.60:4022/rtp/238.1.78.77:6488
+#EXTINF:-1 tvg-id="马鞍山科教生活" tvg-name="马鞍山科教" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/马鞍山科教生活.png" x-bitrate="7450kbps" x-resolution="1920x1080" group-title="新闻财经",马鞍山科教生活
+https://live.masbcx.cn/fe60c7f6a746404590186208394ceb43/935bce782af148c18a8048eabb0d7afa.m3u8?auth_key=2334657804-859d6a4ae6094480b20ff635612cd14d-0-8151ea4280c5f6a71fad438456ffa6df
+#EXTINF:-1 tvg-name="马鞍山新闻" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/马鞍山新闻.png" group-title="新闻财经",马鞍山新闻
+http://hsza.f3322.net:4000/rtp/238.1.78.77:6488
 #EXTINF:-1 tvg-name="马鞍山新闻" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/马鞍山新闻.png" group-title="新闻财经",马鞍山新闻
 http://hsza.f3322.net:4000/rtp/238.1.79.15:4232
 #EXTINF:-1 tvg-name="马鞍山新闻综合" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/马鞍山新闻综合.png" group-title="新闻财经",马鞍山新闻综合
 http://nicolethree.top:8188/rtp/238.1.79.15:4232
+#EXTINF:-1 tvg-name="马鞍山新闻综合" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/马鞍山新闻综合.png" group-title="新闻财经",马鞍山新闻综合
+http://183.164.63.139:5000/rtp/238.1.79.15:4232
+#EXTINF:-1 tvg-name="马鞍山新闻综合" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/马鞍山新闻综合.png" group-title="新闻财经",马鞍山新闻综合
+http://www.191919.xyz:8888/rtp/238.1.79.15:4232
 #EXTINF:-1 tvg-name="马鞍山新闻综合" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/马鞍山新闻综合.png" x-resolution="720x576" group-title="新闻财经",马鞍山新闻综合
 http://117.57.35.60:4022/rtp/238.1.79.15:4232
-#EXTINF:-1 tvg-id="宁国新闻综合" tvg-name="宁国新闻综合" x-bitrate="1661kbps" x-resolution="720x576" group-title="新闻财经",宁国新闻综合【安徽】
-http://116.230.255.241:4010/relay/gdy-1588-2465.m3u8
 #EXTINF:-1 tvg-id="宁国新闻综合" tvg-name="宁国新闻综合" x-bitrate="1747kbps" x-resolution="720x576" group-title="新闻财经",宁国新闻综合【安徽】
 https://tv.ygo233.top/relay/gdy-1588-2465.m3u8
-#EXTINF:-1 tvg-name="芜湖新闻" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/芜湖新闻.png" group-title="新闻财经",芜湖新闻
-http://hsza.f3322.net:4000/rtp/238.1.78.152:7088
+#EXTINF:-1 tvg-id="宁国新闻综合" tvg-name="宁国新闻综合" x-bitrate="1700kbps" x-resolution="720x576" group-title="新闻财经",宁国新闻综合【安徽】
+http://116.230.255.241:4010/relay/gdy-1588-2465.m3u8
 #EXTINF:-1 tvg-name="芜湖新闻" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/芜湖新闻.png" group-title="新闻财经",芜湖新闻
 http://hsza.f3322.net:4000/rtp/238.1.78.167:7208
+#EXTINF:-1 tvg-name="芜湖新闻" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/芜湖新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",芜湖新闻
+http://hsza.f3322.net:4000/rtp/238.1.78.152:7088
 #EXTINF:-1 tvg-name="芜湖新闻综合" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",芜湖新闻综合
 http://nicolethree.top:8188/rtp/238.1.78.112:6768
 #EXTINF:-1 tvg-name="芜湖新闻综合" x-resolution="720x576" group-title="新闻财经",芜湖新闻综合
 http://117.57.35.60:4022/rtp/238.1.78.112:6768
 #EXTINF:-1 tvg-name="芜湖新闻综合" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",芜湖新闻综合
 http://183.164.63.139:5000/rtp/238.1.78.112:6768
+#EXTINF:-1 tvg-name="芜湖新闻综合" group-title="新闻财经",芜湖新闻综合
+http://www.191919.xyz:8888/rtp/238.1.78.112:6768
 #EXTINF:-1 tvg-name="安徽经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",安徽经济生活
 http://117.57.35.60:4022/rtp/238.1.79.44:4464
 #EXTINF:-1 tvg-name="安徽经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",安徽经济生活
@@ -230,178 +250,170 @@ http://nicolethree.top:8188/rtp/238.1.79.44:4464
 http://home.pinkfloyd.cn:5000/rtp/238.1.79.44:4464
 #EXTINF:-1 tvg-name="安徽经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",安徽经济生活
 http://183.164.63.139:5000/rtp/238.1.79.44:4464
-#EXTINF:-1 tvg-id="安徽经济生活" tvg-name="安徽经济生活" tvg-logo="http://123.115.207.84:5001/logo-cache/de6f77136172f07be05f.png?v=1798115527328&from=source" x-bitrate="2681kbps" x-resolution="1920x1080" group-title="音乐综艺",安徽经济生活【安徽】
-http://123.115.207.84:5001/proxy/anhui-jjshtv.m3u8
+#EXTINF:-1 tvg-name="安徽经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",安徽经济生活
+http://www.191919.xyz:8888/rtp/238.1.79.44:4464
 #EXTINF:-1 tvg-id="安徽经济生活" tvg-name="安徽经济生活" tvg-logo="http://1.14.201.195:1905/logo-cache/de6f77136172f07be05f.png?v=1797833342207&from=source" x-bitrate="2513kbps" x-resolution="1920x1080" group-title="音乐综艺",安徽经济生活【安徽】
 http://1.14.201.195:1905/proxy/anhui-jjshtv.m3u8
-#EXTINF:-1 tvg-id="安徽经济生活" tvg-name="安徽经济生活" tvg-logo="http://114.66.28.184:28804/logo-cache/de6f77136172f07be05f.png?v=1798265323164&from=source" x-bitrate="2582kbps" x-resolution="1920x1080" group-title="音乐综艺",安徽经济生活【安徽】
-http://114.66.28.184:28804/proxy/anhui-jjshtv.m3u8
-#EXTINF:-1 tvg-id="安徽经济生活" tvg-name="安徽经济生活" tvg-logo="https://image.ahsx.ahtv.cn/0/771d57f88da621c541053ca5be56cd7a/2023/12/27/3d5744f424364079b3ad3e3c4cabccf5.png" x-bitrate="2645kbps" x-resolution="1920x1080" group-title="音乐综艺",安徽经济生活【安徽】
-http://180.130.116.166:8110/proxy/anhui-jjshtv.m3u8
 #EXTINF:-1 tvg-id="安徽经济生活" tvg-name="安徽经济生活" tvg-logo="https://image.ahsx.ahtv.cn/0/771d57f88da621c541053ca5be56cd7a/2023/12/27/3d5744f424364079b3ad3e3c4cabccf5.png" x-bitrate="2514kbps" x-resolution="1920x1080" group-title="音乐综艺",安徽经济生活【安徽】
 http://115.29.242.38:9008/proxy/anhui-jjshtv.m3u8
-#EXTINF:-1 tvg-id="安徽经济生活" tvg-name="安徽经济生活" tvg-logo="http://125.94.244.169:7004/logo-cache/de6f77136172f07be05f.png?v=1797966605248&from=source" x-bitrate="2472kbps" x-resolution="1920x1080" group-title="音乐综艺",安徽经济生活【安徽】
-http://125.94.244.169:7004/proxy/anhui-jjshtv.m3u8
-#EXTINF:-1 tvg-id="安徽经济生活" tvg-name="安徽经济生活" tvg-logo="http://a.shushan.win:1905/logo-cache/de6f77136172f07be05f.png?v=1797549218615&from=source" x-bitrate="2457kbps" x-resolution="1920x1080" group-title="音乐综艺",安徽经济生活【安徽】
-http://a.shushan.win:1905/proxy/anhui-jjshtv.m3u8
-#EXTINF:-1 tvg-id="安徽经济生活" tvg-name="安徽经济生活" tvg-logo="http://139.155.176.95:1905/logo-cache/de6f77136172f07be05f.png?v=1798215003216&from=source" x-bitrate="2291kbps" x-resolution="1920x1080" group-title="音乐综艺",安徽经济生活【安徽】
-http://139.155.176.95:1905/proxy/anhui-jjshtv.m3u8
+#EXTINF:-1 tvg-id="安徽经济生活" tvg-name="安徽经济生活" tvg-logo="http://114.66.28.184:28804/logo-cache/de6f77136172f07be05f.png?v=1798265323164&from=source" x-bitrate="2582kbps" x-resolution="1920x1080" group-title="音乐综艺",安徽经济生活【安徽】
+http://114.66.28.184:28804/proxy/anhui-jjshtv.m3u8
+#EXTINF:-1 tvg-id="安徽经济生活" tvg-name="安徽经济生活" tvg-logo="http://39.108.121.82:7004/logo-cache/de6f77136172f07be05f.png?v=1797946277375&from=source" x-bitrate="2440kbps" x-resolution="1920x1080" group-title="音乐综艺",安徽经济生活【安徽】
+http://39.108.121.82:7004/proxy/anhui-jjshtv.m3u8
 #EXTINF:-1 tvg-id="安徽经济生活" tvg-name="安徽经济生活" tvg-logo="https://tv.ygo233.top/logo-cache/de6f77136172f07be05f.png?v=1797879794991&from=source" x-bitrate="2671kbps" x-resolution="1920x1080" group-title="音乐综艺",安徽经济生活【安徽】
 https://tv.ygo233.top/proxy/anhui-jjshtv.m3u8
+#EXTINF:-1 tvg-id="安徽经济生活" tvg-name="安徽经济生活" tvg-logo="http://a.shushan.win:1905/logo-cache/de6f77136172f07be05f.png?v=1797549218615&from=source" x-bitrate="2474kbps" x-resolution="1920x1080" group-title="音乐综艺",安徽经济生活【安徽】
+http://a.shushan.win:1905/proxy/anhui-jjshtv.m3u8
+#EXTINF:-1 tvg-id="安徽经济生活" tvg-name="安徽经济生活" tvg-logo="http://123.115.207.84:5001/logo-cache/de6f77136172f07be05f.png?v=1798115527328&from=source" x-bitrate="2681kbps" x-resolution="1920x1080" group-title="音乐综艺",安徽经济生活【安徽】
+http://123.115.207.84:5001/proxy/anhui-jjshtv.m3u8
+#EXTINF:-1 tvg-id="安徽经济生活" tvg-name="安徽经济生活" tvg-logo="http://120.33.232.246:5000/logo-cache/de6f77136172f07be05f.png?v=1798215015486&from=source" x-bitrate="2540kbps" x-resolution="1920x1080" group-title="音乐综艺",安徽经济生活【安徽】
+http://120.33.232.246:5000/proxy/anhui-jjshtv.m3u8
 #EXTINF:-1 tvg-name="安徽综艺" x-bitrate="5333kbps" x-resolution="1920x1080" group-title="音乐综艺",安徽综艺
 http://112.27.5.218:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="安庆经济生活" tvg-logo="http://tb.91kds.cn/tb/ahaqtv.jpg" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",安庆经济生活
 http://nicolethree.top:8188/rtp/238.1.78.118:6816
 #EXTINF:-1 tvg-name="安庆经济生活" tvg-logo="http://tb.91kds.cn/tb/ahaqtv.jpg" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",安庆经济生活
-http://www.191919.xyz:8888/rtp/238.1.78.118:6816
-#EXTINF:-1 tvg-name="安庆经济生活" tvg-logo="http://tb.91kds.cn/tb/ahaqtv.jpg" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",安庆经济生活
 http://117.57.35.60:4022/rtp/238.1.78.118:6816
+#EXTINF:-1 tvg-name="安庆经济生活" tvg-logo="http://tb.91kds.cn/tb/ahaqtv.jpg" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",安庆经济生活
+http://www.191919.xyz:8888/rtp/238.1.78.118:6816
 #EXTINF:-1 tvg-name="安庆经济生活" tvg-logo="http://tb.91kds.cn/tb/ahaqtv.jpg" group-title="音乐综艺",安庆经济生活
 http://183.164.63.139:5000/rtp/238.1.78.118:6816
-#EXTINF:-1 tvg-id="ahaqtv2" tvg-name="安庆经济生活[1280*720]" tvg-logo="http://tb.91kds.cn/tb/ahaqtv.jpg" x-bitrate="1836kbps" x-resolution="1280x720" group-title="音乐综艺",安庆经济生活
-https://aq-live.media.xinhuamm.net/r/ed093a3514bd4174b1dbd5af8a8e0a9c.m3u8?auth_key=2341308528-0-0-1d8df1d541b495f33875e247c9300fc1
 #EXTINF:-1 tvg-name="安庆经济生活" tvg-logo="http://tb.91kds.cn/tb/ahaqtv.jpg" x-bitrate="8200kbps" x-resolution="1280x720" group-title="音乐综艺",安庆经济生活
 http://8.138.7.223/so/tool/live/20261108082739_00003.m3u8
+#EXTINF:-1 tvg-id="ahaqtv2" tvg-name="安庆经济生活" tvg-logo="http://tb.91kds.cn/tb/ahaqtv.jpg" x-bitrate="1836kbps" x-resolution="1280x720" group-title="音乐综艺",安庆经济生活
+https://aq-live.media.xinhuamm.net/r/ed093a3514bd4174b1dbd5af8a8e0a9c.m3u8?auth_key=2341308528-0-0-1d8df1d541b495f33875e247c9300fc1
 #EXTINF:-1 tvg-name="蚌埠生活频道" group-title="音乐综艺",蚌埠生活频道
 http://nicolethree.top:8188/rtp/238.1.78.181:7320
 #EXTINF:-1 tvg-name="蚌埠生活频道" group-title="音乐综艺",蚌埠生活频道
-http://183.164.63.139:5000/rtp/238.1.78.181:7320
-#EXTINF:-1 tvg-name="蚌埠生活频道" group-title="音乐综艺",蚌埠生活频道
 http://117.57.35.60:4022/rtp/238.1.78.181:7320
 #EXTINF:-1 tvg-name="蚌埠生活频道" group-title="音乐综艺",蚌埠生活频道
+http://183.164.63.139:5000/rtp/238.1.78.181:7320
+#EXTINF:-1 tvg-name="蚌埠生活频道" group-title="音乐综艺",蚌埠生活频道
 http://www.191919.xyz:8888/rtp/238.1.78.181:7320
-#EXTINF:-1 tvg-id="阜阳生活" tvg-name="阜阳生活" x-bitrate="2712kbps" x-resolution="720x576" group-title="音乐综艺",阜阳生活【安徽】
-http://116.230.255.241:4010/relay/gdy-2853-2577.m3u8
 #EXTINF:-1 tvg-id="阜阳生活" tvg-name="阜阳生活" x-bitrate="933kbps" x-resolution="720x576" group-title="音乐综艺",阜阳生活【安徽】
 https://tv.ygo233.top/relay/gdy-2853-2577.m3u8
+#EXTINF:-1 tvg-id="阜阳生活" tvg-name="阜阳生活" x-bitrate="2712kbps" x-resolution="720x576" group-title="音乐综艺",阜阳生活【安徽】
+http://116.230.255.241:4010/relay/gdy-2853-2577.m3u8
 #EXTINF:-1 tvg-name="阜阳生活频道" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/阜阳生活频道.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",阜阳生活频道
 http://117.57.35.60:4022/rtp/238.1.78.125:6872
-#EXTINF:-1 tvg-name="阜阳生活频道" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/阜阳生活频道.png" group-title="音乐综艺",阜阳生活频道
-http://nicolethree.top:8188/rtp/238.1.78.125:6872
+#EXTINF:-1 tvg-name="阜阳生活频道" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/阜阳生活频道.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",阜阳生活频道
+http://www.191919.xyz:8888/rtp/238.1.78.125:6872
 #EXTINF:-1 tvg-name="阜阳生活频道" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/阜阳生活频道.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",阜阳生活频道
 http://183.164.63.139:5000/rtp/238.1.78.125:6872
+#EXTINF:-1 tvg-name="阜阳生活频道" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/阜阳生活频道.png" group-title="音乐综艺",阜阳生活频道
+http://nicolethree.top:8188/rtp/238.1.78.125:6872
 #EXTINF:-1 tvg-name="芜湖生活频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",芜湖生活频道
 http://117.57.35.60:4022/rtp/238.1.78.80:6512
 #EXTINF:-1 tvg-name="芜湖生活频道" group-title="音乐综艺",芜湖生活频道
 http://nicolethree.top:8188/rtp/238.1.78.152:7088
 #EXTINF:-1 tvg-name="芜湖生活频道" group-title="音乐综艺",芜湖生活频道
 http://183.164.63.139:5000/rtp/238.1.78.80:6512
-#EXTINF:-1 tvg-name="芜湖生活频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",芜湖生活频道
+#EXTINF:-1 tvg-name="芜湖生活频道" x-bitrate="6500kbps" x-resolution="1280x720" group-title="音乐综艺",芜湖生活频道
 http://117.57.35.60:4022/rtp/238.1.78.152:7088
 #EXTINF:-1 tvg-name="芜湖生活频道" group-title="音乐综艺",芜湖生活频道
 http://183.164.63.139:5000/rtp/238.1.78.152:7088
 #EXTINF:-1 tvg-name="2025安徽春晚" x-bitrate="3222kbps" x-resolution="1920x1080" group-title="地方频道",2025安徽春晚
 https://play.modujx11.com/20250128/WGs0Su67/index.m3u8
-#EXTINF:-1 tvg-name="安徽导视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/安徽导视.png" x-bitrate="3555kbps" x-resolution="1920x1080" group-title="地方频道",安徽导视
-http://dspdhls.appcoo.com:8888/live/dspd/index.m3u8?id=ahda&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1798413318&ev=20250113&sign=62f818d4fea274c51594e2e3a950269b
 #EXTINF:-1 tvg-id="安徽导视" tvg-name="安徽导视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%AE%89%E5%BE%BD%E5%AF%BC%E8%A7%86.png" x-bitrate="8200kbps" x-resolution="1920x1080" group-title="地方频道",安徽导视
 http://8.138.7.223/so/tool/live/20261108072217_00015.m3u8
-#EXTINF:-1 tvg-id="安徽导视" tvg-name="安徽导视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%AE%89%E5%BE%BD%E5%AF%BC%E8%A7%86.png" x-bitrate="3477kbps" x-resolution="1920x1080" group-title="地方频道",安徽导视
-http://dspdhls.appcoo.com:8888/live/dspd/index.m3u8
-#EXTINF:-1 tvg-id="4" tvg-name="4" tvg-logo="https://live.fanmingming.cn/tv/4.png" x-resolution="1920x1080" group-title="地方频道",安徽导视频道
-http://120.209.208.163:9003/hls/4/index.m3u8
 #EXTINF:-1 tvg-name="安徽公共" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%85%AC%E5%85%B1.png" x-bitrate="5259kbps" x-resolution="1920x1080" group-title="地方频道",安徽公共
 http://112.27.5.218:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="安徽公共" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%85%AC%E5%85%B1.png" x-bitrate="5232kbps" x-resolution="1920x1080" group-title="地方频道",安徽公共
 http://112.27.5.218:9901/tsfile/live/1008_1.m3u8
-#EXTINF:-1 tvg-id="安徽公共" tvg-name="安徽公共" tvg-logo="http://125.94.244.169:7004/logo-cache/5edfa3111cbf5d24a436.png?v=1797966605248&from=source" x-bitrate="2531kbps" x-resolution="1920x1080" group-title="地方频道",安徽公共【安徽】
-http://125.94.244.169:7004/proxy/anhui-ggtv.m3u8
-#EXTINF:-1 tvg-id="安徽公共" tvg-name="安徽公共" tvg-logo="https://image.ahsx.ahtv.cn/0/771d57f88da621c541053ca5be56cd7a/2023/12/27/55025591656d4a079c8b9d0c18324830.png" x-bitrate="2560kbps" x-resolution="1920x1080" group-title="地方频道",安徽公共【安徽】
-http://180.130.116.166:8110/proxy/anhui-ggtv.m3u8
-#EXTINF:-1 tvg-id="安徽公共" tvg-name="安徽公共" tvg-logo="https://image.ahsx.ahtv.cn/0/771d57f88da621c541053ca5be56cd7a/2023/12/27/55025591656d4a079c8b9d0c18324830.png" x-bitrate="2447kbps" x-resolution="1920x1080" group-title="地方频道",安徽公共【安徽】
-http://115.29.242.38:9008/proxy/anhui-ggtv.m3u8
-#EXTINF:-1 tvg-id="安徽公共" tvg-name="安徽公共" tvg-logo="http://a.shushan.win:1905/logo-cache/5edfa3111cbf5d24a436.png?v=1797549218615&from=source" x-bitrate="2504kbps" x-resolution="1920x1080" group-title="地方频道",安徽公共【安徽】
-http://a.shushan.win:1905/proxy/anhui-ggtv.m3u8
-#EXTINF:-1 tvg-id="安徽公共" tvg-name="安徽公共" tvg-logo="https://tv.ygo233.top/logo-cache/5edfa3111cbf5d24a436.png?v=1797879794991&from=source" x-bitrate="2494kbps" x-resolution="1920x1080" group-title="地方频道",安徽公共【安徽】
-https://tv.ygo233.top/proxy/anhui-ggtv.m3u8
-#EXTINF:-1 tvg-id="安徽公共" tvg-name="安徽公共" tvg-logo="http://139.155.176.95:1905/logo-cache/5edfa3111cbf5d24a436.png?v=1798215003216&from=source" x-bitrate="2477kbps" x-resolution="1920x1080" group-title="地方频道",安徽公共【安徽】
-http://139.155.176.95:1905/proxy/anhui-ggtv.m3u8
-#EXTINF:-1 tvg-id="安徽公共" tvg-name="安徽公共" tvg-logo="http://1.14.201.195:1905/logo-cache/5edfa3111cbf5d24a436.png?v=1797833342207&from=source" x-bitrate="2461kbps" x-resolution="1920x1080" group-title="地方频道",安徽公共【安徽】
-http://1.14.201.195:1905/proxy/anhui-ggtv.m3u8
-#EXTINF:-1 tvg-id="安徽公共" tvg-name="安徽公共" tvg-logo="http://123.115.207.84:5001/logo-cache/5edfa3111cbf5d24a436.png?v=1798115527328&from=source" x-bitrate="2426kbps" x-resolution="1920x1080" group-title="地方频道",安徽公共【安徽】
-http://123.115.207.84:5001/proxy/anhui-ggtv.m3u8
+#EXTINF:-1 tvg-id="安徽公共" tvg-name="安徽公共" tvg-logo="http://39.108.121.82:7004/logo-cache/5edfa3111cbf5d24a436.png?v=1797946277375&from=source" x-bitrate="2556kbps" x-resolution="1920x1080" group-title="地方频道",安徽公共【安徽】
+http://39.108.121.82:7004/proxy/anhui-ggtv.m3u8
 #EXTINF:-1 tvg-id="安徽公共" tvg-name="安徽公共" tvg-logo="http://114.66.28.184:28804/logo-cache/5edfa3111cbf5d24a436.png?v=1798265323164&from=source" x-bitrate="2424kbps" x-resolution="1920x1080" group-title="地方频道",安徽公共【安徽】
 http://114.66.28.184:28804/proxy/anhui-ggtv.m3u8
+#EXTINF:-1 tvg-id="安徽公共" tvg-name="安徽公共" tvg-logo="http://1.14.201.195:1905/logo-cache/5edfa3111cbf5d24a436.png?v=1797833342207&from=source" x-bitrate="2474kbps" x-resolution="1920x1080" group-title="地方频道",安徽公共【安徽】
+http://1.14.201.195:1905/proxy/anhui-ggtv.m3u8
+#EXTINF:-1 tvg-id="安徽公共" tvg-name="安徽公共" tvg-logo="https://tv.ygo233.top/logo-cache/5edfa3111cbf5d24a436.png?v=1797879794991&from=source" x-bitrate="2762kbps" x-resolution="1920x1080" group-title="地方频道",安徽公共【安徽】
+https://tv.ygo233.top/proxy/anhui-ggtv.m3u8
+#EXTINF:-1 tvg-id="安徽公共" tvg-name="安徽公共" tvg-logo="http://a.shushan.win:1905/logo-cache/5edfa3111cbf5d24a436.png?v=1797549218615&from=source" x-bitrate="2547kbps" x-resolution="1920x1080" group-title="地方频道",安徽公共【安徽】
+http://a.shushan.win:1905/proxy/anhui-ggtv.m3u8
+#EXTINF:-1 tvg-id="安徽公共" tvg-name="安徽公共" tvg-logo="http://139.155.176.95:1905/logo-cache/5edfa3111cbf5d24a436.png?v=1798215003216&from=source" x-bitrate="2547kbps" x-resolution="1920x1080" group-title="地方频道",安徽公共【安徽】
+http://139.155.176.95:1905/proxy/anhui-ggtv.m3u8
+#EXTINF:-1 tvg-id="安徽公共" tvg-name="安徽公共" tvg-logo="https://image.ahsx.ahtv.cn/0/771d57f88da621c541053ca5be56cd7a/2023/12/27/55025591656d4a079c8b9d0c18324830.png" x-bitrate="2447kbps" x-resolution="1920x1080" group-title="地方频道",安徽公共【安徽】
+http://115.29.242.38:9008/proxy/anhui-ggtv.m3u8
+#EXTINF:-1 tvg-id="安徽公共" tvg-name="安徽公共" tvg-logo="http://123.115.207.84:5001/logo-cache/5edfa3111cbf5d24a436.png?v=1798115527328&from=source" x-bitrate="2426kbps" x-resolution="1920x1080" group-title="地方频道",安徽公共【安徽】
+http://123.115.207.84:5001/proxy/anhui-ggtv.m3u8
 #EXTINF:-1 tvg-name="安徽公共频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%85%AC%E5%85%B1.png" x-bitrate="5120kbps" x-resolution="1920x1080" group-title="地方频道",安徽公共频道
 http://112.27.145.212:9902/tsfile/live/1523_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="安徽公共频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%85%AC%E5%85%B1.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",安徽公共频道
 http://nicolethree.top:8188/rtp/238.1.79.43:4456
 #EXTINF:-1 tvg-name="安徽公共频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%85%AC%E5%85%B1.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",安徽公共频道
 http://117.57.35.60:4022/rtp/238.1.79.43:4456
-#EXTINF:-1 tvg-name="安徽公共频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%85%AC%E5%85%B1.png" group-title="地方频道",安徽公共频道
+#EXTINF:-1 tvg-name="安徽公共频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%85%AC%E5%85%B1.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",安徽公共频道
 http://183.164.63.139:5000/rtp/238.1.79.43:4456
+#EXTINF:-1 tvg-name="安徽公共频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%85%AC%E5%85%B1.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",安徽公共频道
+http://home.pinkfloyd.cn:5000/rtp/238.1.79.43:4456
+#EXTINF:-1 tvg-name="安徽公共频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%85%AC%E5%85%B1.png" group-title="地方频道",安徽公共频道
+http://www.191919.xyz:8888/rtp/238.1.79.43:4456
 #EXTINF:-1 tvg-id="安徽国际" tvg-name="安徽国际" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%9B%BD%E9%99%85.png" x-bitrate="2726kbps" x-resolution="1920x1080" group-title="地方频道",安徽国际
 http://39.108.121.82:7004/proxy/anhui-gjtv.m3u8
-#EXTINF:-1 tvg-id="安徽国际" tvg-name="安徽国际" tvg-logo="https://image.ahsx.ahtv.cn/0/771d57f88da621c541053ca5be56cd7a/2023/12/27/4412c09c5ba64c7e8a251664e1c7ca79.png" x-bitrate="2817kbps" x-resolution="1920x1080" group-title="地方频道",安徽国际【安徽】
-http://180.130.116.166:8110/proxy/anhui-gjtv.m3u8
-#EXTINF:-1 tvg-id="安徽国际" tvg-name="安徽国际" tvg-logo="http://125.94.244.169:7004/logo-cache/6eb07c8eccf5be0488a4.png?v=1797966605248&from=source" x-bitrate="2147kbps" x-resolution="1920x1080" group-title="地方频道",安徽国际【安徽】
-http://125.94.244.169:7004/proxy/anhui-gjtv.m3u8
+#EXTINF:-1 tvg-id="安徽国际" tvg-name="安徽国际" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%9B%BD%E9%99%85.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",安徽国际
+http://hsza.f3322.net:4000/rtp/238.1.78.61:6360
+#EXTINF:-1 tvg-id="安徽国际" tvg-name="安徽国际" tvg-logo="http://114.66.28.184:28804/logo-cache/6eb07c8eccf5be0488a4.png?v=1798265323164&from=source" x-bitrate="2642kbps" x-resolution="1920x1080" group-title="地方频道",安徽国际【安徽】
+http://114.66.28.184:28804/proxy/anhui-gjtv.m3u8
+#EXTINF:-1 tvg-id="安徽国际" tvg-name="安徽国际" tvg-logo="http://123.115.207.84:5001/logo-cache/6eb07c8eccf5be0488a4.png?v=1798115527328&from=source" x-bitrate="2474kbps" x-resolution="1920x1080" group-title="地方频道",安徽国际【安徽】
+http://123.115.207.84:5001/proxy/anhui-gjtv.m3u8
 #EXTINF:-1 tvg-id="安徽国际" tvg-name="安徽国际" tvg-logo="https://tv.ygo233.top/logo-cache/6eb07c8eccf5be0488a4.png?v=1797879794991&from=source" x-bitrate="2391kbps" x-resolution="1920x1080" group-title="地方频道",安徽国际【安徽】
 https://tv.ygo233.top/proxy/anhui-gjtv.m3u8
-#EXTINF:-1 tvg-id="安徽国际" tvg-name="安徽国际" tvg-logo="http://a.shushan.win:1905/logo-cache/6eb07c8eccf5be0488a4.png?v=1797549218615&from=source" x-bitrate="2510kbps" x-resolution="1920x1080" group-title="地方频道",安徽国际【安徽】
-http://a.shushan.win:1905/proxy/anhui-gjtv.m3u8
-#EXTINF:-1 tvg-id="安徽国际" tvg-name="安徽国际" tvg-logo="http://114.66.28.184:28804/logo-cache/6eb07c8eccf5be0488a4.png?v=1798265323164&from=source" x-bitrate="2414kbps" x-resolution="1920x1080" group-title="地方频道",安徽国际【安徽】
-http://114.66.28.184:28804/proxy/anhui-gjtv.m3u8
-#EXTINF:-1 tvg-id="安徽国际" tvg-name="安徽国际" tvg-logo="http://123.115.207.84:5001/logo-cache/6eb07c8eccf5be0488a4.png?v=1798115527328&from=source" x-bitrate="2434kbps" x-resolution="1920x1080" group-title="地方频道",安徽国际【安徽】
-http://123.115.207.84:5001/proxy/anhui-gjtv.m3u8
+#EXTINF:-1 tvg-id="安徽国际" tvg-name="安徽国际" tvg-logo="https://image.ahsx.ahtv.cn/0/771d57f88da621c541053ca5be56cd7a/2023/12/27/4412c09c5ba64c7e8a251664e1c7ca79.png" x-bitrate="2594kbps" x-resolution="1920x1080" group-title="地方频道",安徽国际【安徽】
+http://115.29.242.38:9008/proxy/anhui-gjtv.m3u8
 #EXTINF:-1 tvg-id="安徽国际" tvg-name="安徽国际" tvg-logo="http://1.14.201.195:1905/logo-cache/6eb07c8eccf5be0488a4.png?v=1797833342207&from=source" x-bitrate="2498kbps" x-resolution="1920x1080" group-title="地方频道",安徽国际【安徽】
 http://1.14.201.195:1905/proxy/anhui-gjtv.m3u8
-#EXTINF:-1 tvg-id="安徽国际" tvg-name="安徽国际" tvg-logo="https://image.ahsx.ahtv.cn/0/771d57f88da621c541053ca5be56cd7a/2023/12/27/4412c09c5ba64c7e8a251664e1c7ca79.png" x-bitrate="2472kbps" x-resolution="1920x1080" group-title="地方频道",安徽国际【安徽】
-http://115.29.242.38:9008/proxy/anhui-gjtv.m3u8
-#EXTINF:-1 tvg-id="安徽国际" tvg-name="安徽国际" tvg-logo="http://139.155.176.95:1905/logo-cache/6eb07c8eccf5be0488a4.png?v=1798215003216&from=source" x-bitrate="1976kbps" x-resolution="1920x1080" group-title="地方频道",安徽国际【安徽】
+#EXTINF:-1 tvg-id="安徽国际" tvg-name="安徽国际" tvg-logo="http://a.shushan.win:1905/logo-cache/6eb07c8eccf5be0488a4.png?v=1797549218615&from=source" x-bitrate="2510kbps" x-resolution="1920x1080" group-title="地方频道",安徽国际【安徽】
+http://a.shushan.win:1905/proxy/anhui-gjtv.m3u8
+#EXTINF:-1 tvg-id="安徽国际" tvg-name="安徽国际" tvg-logo="http://139.155.176.95:1905/logo-cache/6eb07c8eccf5be0488a4.png?v=1798215003216&from=source" x-bitrate="2316kbps" x-resolution="1920x1080" group-title="地方频道",安徽国际【安徽】
 http://139.155.176.95:1905/proxy/anhui-gjtv.m3u8
 #EXTINF:-1 tvg-name="安徽国际频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",安徽国际频道
-http://nicolethree.top:8188/rtp/238.1.78.61:6360
-#EXTINF:-1 tvg-name="安徽国际频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",安徽国际频道
 http://117.57.35.60:4022/rtp/238.1.78.61:6360
+#EXTINF:-1 tvg-name="安徽国际频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",安徽国际频道
+http://nicolethree.top:8188/rtp/238.1.78.61:6360
 #EXTINF:-1 tvg-name="安徽国际频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",安徽国际频道
 http://home.pinkfloyd.cn:5000/rtp/238.1.78.61:6360
 #EXTINF:-1 tvg-name="安徽国际频道" group-title="地方频道",安徽国际频道
 http://183.164.63.139:5000/rtp/238.1.78.61:6360
+#EXTINF:-1 tvg-name="安徽国际频道" group-title="地方频道",安徽国际频道
+http://www.191919.xyz:8888/rtp/238.1.78.61:6360
 #EXTINF:-1 tvg-name="安徽经济" x-bitrate="5329kbps" x-resolution="1920x1080" group-title="地方频道",安徽经济
 http://112.27.145.212:9902/tsfile/live/1519_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="安徽经济" x-bitrate="5449kbps" x-resolution="1920x1080" group-title="地方频道",安徽经济
 http://112.27.5.218:9901/tsfile/live/1031_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="安徽经视" tvg-name="安徽经视" x-bitrate="2700kbps" x-resolution="1280x720" group-title="地方频道",安徽经视
-http://112.123.243.37:50085/tsfile/live/1003_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="安徽影视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%BD%B1%E8%A7%86.png" x-bitrate="5424kbps" x-resolution="1920x1080" group-title="地方频道",安徽影视
+#EXTINF:-1 tvg-name="安徽影视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%BD%B1%E8%A7%86.png" x-bitrate="5453kbps" x-resolution="1920x1080" group-title="地方频道",安徽影视
 http://112.27.5.218:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="安徽影视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%BD%B1%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",安徽影视
+http://hsza.f3322.net:4000/rtp/238.1.79.42:4448
 #EXTINF:-1 tvg-id="安徽影视" tvg-name="安徽影视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E5%BD%B1%E8%A7%86.png" x-bitrate="5447kbps" x-resolution="1920x1080" group-title="地方频道",安徽影视
 http://112.27.5.218:9901/tsfile/live/1009_1.m3u8
-#EXTINF:-1 tvg-id="安徽影视" tvg-name="安徽影视" tvg-logo="https://image.ahsx.ahtv.cn/0/771d57f88da621c541053ca5be56cd7a/2023/12/27/1f29ff31c44d4dd7b3e2e72af2534380.png" x-bitrate="2617kbps" x-resolution="1920x1080" group-title="地方频道",安徽影视【安徽】
-http://180.130.116.166:8110/proxy/anhui-ystv.m3u8
-#EXTINF:-1 tvg-id="安徽影视" tvg-name="安徽影视" tvg-logo="https://image.ahsx.ahtv.cn/0/771d57f88da621c541053ca5be56cd7a/2023/12/27/1f29ff31c44d4dd7b3e2e72af2534380.png" x-bitrate="2655kbps" x-resolution="1920x1080" group-title="地方频道",安徽影视【安徽】
-http://115.29.242.38:9008/proxy/anhui-ystv.m3u8
-#EXTINF:-1 tvg-id="安徽影视" tvg-name="安徽影视" tvg-logo="http://1.14.201.195:1905/logo-cache/b9835d20bfc4a2136024.png?v=1797833342207&from=source" x-bitrate="2431kbps" x-resolution="1920x1080" group-title="地方频道",安徽影视【安徽】
-http://1.14.201.195:1905/proxy/anhui-ystv.m3u8
-#EXTINF:-1 tvg-id="安徽影视" tvg-name="安徽影视" tvg-logo="http://125.94.244.169:7004/logo-cache/b9835d20bfc4a2136024.png?v=1797966605248&from=source" x-bitrate="2471kbps" x-resolution="1920x1080" group-title="地方频道",安徽影视【安徽】
-http://125.94.244.169:7004/proxy/anhui-ystv.m3u8
-#EXTINF:-1 tvg-id="安徽影视" tvg-name="安徽影视" tvg-logo="http://a.shushan.win:1905/logo-cache/b9835d20bfc4a2136024.png?v=1797549218615&from=source" x-bitrate="2477kbps" x-resolution="1920x1080" group-title="地方频道",安徽影视【安徽】
-http://a.shushan.win:1905/proxy/anhui-ystv.m3u8
-#EXTINF:-1 tvg-id="安徽影视" tvg-name="安徽影视" tvg-logo="https://tv.ygo233.top/logo-cache/b9835d20bfc4a2136024.png?v=1797879794991&from=source" x-bitrate="2474kbps" x-resolution="1920x1080" group-title="地方频道",安徽影视【安徽】
-https://tv.ygo233.top/proxy/anhui-ystv.m3u8
-#EXTINF:-1 tvg-id="安徽影视" tvg-name="安徽影视" tvg-logo="http://139.155.176.95:1905/logo-cache/b9835d20bfc4a2136024.png?v=1798215003216&from=source" x-bitrate="2549kbps" x-resolution="1920x1080" group-title="地方频道",安徽影视【安徽】
-http://139.155.176.95:1905/proxy/anhui-ystv.m3u8
-#EXTINF:-1 tvg-id="安徽影视" tvg-name="安徽影视" tvg-logo="http://123.115.207.84:5001/logo-cache/b9835d20bfc4a2136024.png?v=1798115527328&from=source" x-bitrate="2506kbps" x-resolution="1920x1080" group-title="地方频道",安徽影视【安徽】
-http://123.115.207.84:5001/proxy/anhui-ystv.m3u8
+#EXTINF:-1 tvg-id="安徽影视" tvg-name="安徽影视" tvg-logo="http://39.108.121.82:7004/logo-cache/b9835d20bfc4a2136024.png?v=1797946277375&from=source" x-bitrate="2506kbps" x-resolution="1920x1080" group-title="地方频道",安徽影视【安徽】
+http://39.108.121.82:7004/proxy/anhui-ystv.m3u8
 #EXTINF:-1 tvg-id="安徽影视" tvg-name="安徽影视" tvg-logo="http://114.66.28.184:28804/logo-cache/b9835d20bfc4a2136024.png?v=1798265323164&from=source" x-bitrate="2643kbps" x-resolution="1920x1080" group-title="地方频道",安徽影视【安徽】
 http://114.66.28.184:28804/proxy/anhui-ystv.m3u8
+#EXTINF:-1 tvg-id="安徽影视" tvg-name="安徽影视" tvg-logo="http://1.14.201.195:1905/logo-cache/b9835d20bfc4a2136024.png?v=1797833342207&from=source" x-bitrate="2456kbps" x-resolution="1920x1080" group-title="地方频道",安徽影视【安徽】
+http://1.14.201.195:1905/proxy/anhui-ystv.m3u8
+#EXTINF:-1 tvg-id="安徽影视" tvg-name="安徽影视" tvg-logo="https://tv.ygo233.top/logo-cache/b9835d20bfc4a2136024.png?v=1797879794991&from=source" x-bitrate="2474kbps" x-resolution="1920x1080" group-title="地方频道",安徽影视【安徽】
+https://tv.ygo233.top/proxy/anhui-ystv.m3u8
+#EXTINF:-1 tvg-id="安徽影视" tvg-name="安徽影视" tvg-logo="http://123.115.207.84:5001/logo-cache/b9835d20bfc4a2136024.png?v=1798115527328&from=source" x-bitrate="2506kbps" x-resolution="1920x1080" group-title="地方频道",安徽影视【安徽】
+http://123.115.207.84:5001/proxy/anhui-ystv.m3u8
+#EXTINF:-1 tvg-id="安徽影视" tvg-name="安徽影视" tvg-logo="https://image.ahsx.ahtv.cn/0/771d57f88da621c541053ca5be56cd7a/2023/12/27/1f29ff31c44d4dd7b3e2e72af2534380.png" x-bitrate="2655kbps" x-resolution="1920x1080" group-title="地方频道",安徽影视【安徽】
+http://115.29.242.38:9008/proxy/anhui-ystv.m3u8
+#EXTINF:-1 tvg-id="安徽影视" tvg-name="安徽影视" tvg-logo="http://139.155.176.95:1905/logo-cache/b9835d20bfc4a2136024.png?v=1798215003216&from=source" x-bitrate="2549kbps" x-resolution="1920x1080" group-title="地方频道",安徽影视【安徽】
+http://139.155.176.95:1905/proxy/anhui-ystv.m3u8
+#EXTINF:-1 tvg-id="安徽影视" tvg-name="安徽影视" tvg-logo="http://a.shushan.win:1905/logo-cache/b9835d20bfc4a2136024.png?v=1797549218615&from=source" x-bitrate="2477kbps" x-resolution="1920x1080" group-title="地方频道",安徽影视【安徽】
+http://a.shushan.win:1905/proxy/anhui-ystv.m3u8
 #EXTINF:-1 tvg-name="安徽影视频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%AE%89%E5%BE%BD%E5%BD%B1%E8%A7%86%E9%A2%91%E9%81%93.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",安徽影视频道
 http://117.57.35.60:4022/rtp/238.1.79.42:4448
-#EXTINF:-1 tvg-name="安徽影视频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%AE%89%E5%BE%BD%E5%BD%B1%E8%A7%86%E9%A2%91%E9%81%93.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",安徽影视频道
-http://183.164.63.139:5000/rtp/238.1.79.42:4448
 #EXTINF:-1 tvg-name="安徽影视频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%AE%89%E5%BE%BD%E5%BD%B1%E8%A7%86%E9%A2%91%E9%81%93.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",安徽影视频道
 http://nicolethree.top:8188/rtp/238.1.79.42:4448
 #EXTINF:-1 tvg-name="安徽影视频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%AE%89%E5%BE%BD%E5%BD%B1%E8%A7%86%E9%A2%91%E9%81%93.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",安徽影视频道
 http://www.191919.xyz:8888/rtp/238.1.79.42:4448
 #EXTINF:-1 tvg-id="安徽影视频道" tvg-name="安徽影视频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%AE%89%E5%BE%BD%E5%BD%B1%E8%A7%86%E9%A2%91%E9%81%93.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",安徽影视频道
 http://home.pinkfloyd.cn:5000/rtp/238.1.79.42:4448
-#EXTINF:-1 tvg-id="桐城综合" tvg-name="桐城综合" x-bitrate="1226kbps" x-resolution="1920x1080" group-title="地方频道",桐城综合【安徽】
-https://tv.ygo233.top/relay/gdy-3350-4104.m3u8
+#EXTINF:-1 tvg-id="桐城综合" tvg-name="桐城综合" x-bitrate="1217kbps" x-resolution="1920x1080" group-title="地方频道",桐城综合【安徽】
+http://116.230.255.241:4010/relay/gdy-3350-4104.m3u8
 #EXTINF:-1 tvg-name="安庆公共频道" group-title="其他频道",安庆公共频道
 http://home.pinkfloyd.cn:5000/rtp/238.1.78.118:6816
-#EXTINF:-1 tvg-name="蚌埠固镇影视" x-bitrate="8200kbps" x-resolution="720x576" group-title="其他频道",蚌埠固镇影视
-http://8.138.7.223/so/tool/live/20261108081654_00001.m3u8
 #EXTINF:-1 tvg-name="阜阳公共频道" x-resolution="1920x1080" group-title="其他频道",阜阳公共频道
 http://home.pinkfloyd.cn:5000/rtp/238.1.78.125:6872
 #EXTINF:-1 tvg-id="马鞍山新闻综合" tvg-name="马鞍山综合频道" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/马鞍山新闻综合.png" x-bitrate="7824kbps" x-resolution="1920x1080" group-title="其他频道",马鞍山综合频道
@@ -412,24 +424,34 @@ http://www.191919.xyz:8888/rtp/238.1.78.167:7208
 http://nicolethree.top:8188/rtp/238.1.78.167:7208
 #EXTINF:-1 tvg-name="芜湖教育频道" group-title="其他频道",芜湖教育频道
 http://117.57.35.60:4022/rtp/238.1.78.167:7208
+#EXTINF:-1 tvg-name="芜湖教育频道" group-title="其他频道",芜湖教育频道
+http://183.164.63.139:5000/rtp/238.1.78.167:7208
 #EXTINF:-1 tvg-id="安徽卫视伴音" tvg-name="安徽卫视伴音" tvg-logo="https://epg.112114.xyz/logo/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" x-bitrate="161kbps" x-resolution="1920x1080" group-title="卫视频道",安徽卫视伴音
 https://piccpndali.v.myalicdn.com/audio/anhui_2.m3u8
 #EXTINF:-1 tvg-name="安徽戏曲广播" x-bitrate="233kbps" x-resolution="1920x1080" group-title="影视剧场",安徽戏曲广播
 https://satellitepull.cnr.cn/live/wxahxqgb/playlist.m3u8
-#EXTINF:-1 tvg-name="安徽戏曲广播" x-bitrate="229kbps" x-resolution="1920x1080" group-title="影视剧场",安徽戏曲广播
+#EXTINF:-1 tvg-name="安徽戏曲广播" x-bitrate="231kbps" x-resolution="1920x1080" group-title="影视剧场",安徽戏曲广播
 http://satellitepull.cnr.cn/live/wxahxqgb/playlist.m3u8
+#EXTINF:-1 tvg-name="合肥新闻综合广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/合肥新闻综合广播.png" x-bitrate="132kbps" group-title="新闻财经",合肥新闻综合广播
+https://radio.0472.org/?id=3280
+#EXTINF:-1 tvg-name="安徽-安徽旅游广播" x-bitrate="221kbps" group-title="音乐综艺",安徽-安徽旅游广播
+http://satellitepull.cnr.cn/live/wxahlygb/playlist.m3u8
+#EXTINF:-1 tvg-name="安徽-安徽音乐广播" x-bitrate="227kbps" group-title="音乐综艺",安徽-安徽音乐广播
+http://satellitepull.cnr.cn/live/wxahyygb/playlist.m3u8
 #EXTINF:-1 tvg-name="安徽-黄山交通旅游广播" group-title="音乐综艺",安徽-黄山交通旅游广播
 http://ls.qingting.fm/live/1969.m3u8
 #EXTINF:-1 tvg-name="安徽旅游广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/安徽旅游广播.png" x-bitrate="140kbps" x-resolution="1920x1080" group-title="音乐综艺",安徽旅游广播
 https://radio.0472.org/?id=605
 #EXTINF:-1 tvg-name="安徽旅游广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/安徽旅游广播.png" x-bitrate="226kbps" group-title="音乐综艺",安徽旅游广播
 https://satellitepull.cnr.cn/live/wxahlygb/playlist.m3u8
+#EXTINF:-1 tvg-name="安徽生活广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/安徽生活广播.png" x-bitrate="230kbps" group-title="音乐综艺",安徽生活广播
+https://satellitepull.cnr.cn/live/wxahshgb/playlist.m3u8
 #EXTINF:-1 tvg-name="安徽生活广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/安徽生活广播.png" x-bitrate="140kbps" group-title="音乐综艺",安徽生活广播
 https://radio.0472.org/?id=602
+#EXTINF:-1 tvg-name="安徽音乐广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/安徽音乐广播.png" x-bitrate="228kbps" group-title="音乐综艺",安徽音乐广播
+https://satellitepull.cnr.cn/live/wxahyygb/playlist.m3u8
 #EXTINF:-1 tvg-name="安徽音乐广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/安徽音乐广播.png" x-bitrate="140kbps" x-resolution="1920x1080" group-title="音乐综艺",安徽音乐广播
 https://radio.0472.org/?id=601
-#EXTINF:-1 tvg-name="安徽音乐广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/安徽音乐广播.png" x-bitrate="224kbps" group-title="音乐综艺",安徽音乐广播
-https://satellitepull.cnr.cn/live/wxahyygb/playlist.m3u8
 #EXTINF:-1 tvg-name="马鞍山交通音乐广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/马鞍山交通音乐广播.png" x-bitrate="132kbps" group-title="音乐综艺",马鞍山交通音乐广播
 https://radio.0472.org/?id=1739
 #EXTINF:-1 tvg-name="马鞍山生活故事广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/马鞍山生活故事广播.png" x-bitrate="132kbps" group-title="音乐综艺",马鞍山生活故事广播
@@ -442,25 +464,31 @@ http://satellitepull.cnr.cn/live/wxahxxgb/playlist.m3u8
 http://ls.qingting.fm/live/1968.m3u8
 #EXTINF:-1 tvg-name="安徽经济广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/安徽经济广播.png" x-bitrate="228kbps" x-resolution="1920x1080" group-title="地方频道",安徽经济广播
 https://satellitepull.cnr.cn/live/wxahjjgb/playlist.m3u8
+#EXTINF:-1 tvg-name="安徽经济广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/安徽经济广播.png" x-bitrate="226kbps" group-title="地方频道",安徽经济广播
+http://45.192.97.170:8880/play/1206.m3u8
 #EXTINF:-1 tvg-name="安徽经济广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/安徽经济广播.png" x-bitrate="140kbps" group-title="地方频道",安徽经济广播
 https://radio.0472.org/?id=600
 #EXTINF:-1 tvg-name="安徽交通广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/安徽交通广播.png" x-bitrate="230kbps" x-resolution="1920x1080" group-title="地方频道",安徽交通广播
 https://satellitepull.cnr.cn/live/wxahjtgb/playlist.m3u8
-#EXTINF:-1 tvg-name="安徽交通广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/安徽交通广播.png" x-bitrate="132kbps" group-title="地方频道",安徽交通广播
-https://radio.0472.org/?id=603
 #EXTINF:-1 tvg-name="安徽老年广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/安徽老年广播.png" x-bitrate="140kbps" group-title="地方频道",安徽老年广播
 https://radio.0472.org/?id=606
 #EXTINF:-1 tvg-name="安徽农村广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/安徽农村广播.png" x-resolution="1920x1080" group-title="地方频道",安徽农村广播
 https://radio.0472.org/?id=604
 #EXTINF:-1 tvg-name="安徽农村广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/安徽农村广播.png" x-bitrate="231kbps" group-title="地方频道",安徽农村广播
 http://satellitepull.cnr.cn/live/wxahncgb/playlist.m3u8
-#EXTINF:-1 tvg-name="安徽小说评书" x-bitrate="228kbps" group-title="地方频道",安徽小说评书
+#EXTINF:-1 tvg-name="安徽农村广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/安徽农村广播.png" x-bitrate="218kbps" group-title="地方频道",安徽农村广播
+https://satellitepull.cnr.cn/live/wxahncgb/playlist.m3u8
+#EXTINF:-1 tvg-name="安徽小说评书" x-bitrate="228kbps" x-resolution="1920x1080" group-title="地方频道",安徽小说评书
 https://satellitepull.cnr.cn/live/wxahxspsgb/playlist.m3u8
 #EXTINF:-1 tvg-name="安徽之声" x-bitrate="231kbps" group-title="地方频道",安徽之声
 https://satellitepull.cnr.cn/live/wxahxxgb/playlist.m3u8
-#EXTINF:-1 tvg-name="阿姆威-安徽交通广播" x-bitrate="221kbps" x-resolution="1920x1080" group-title="地方频道",阿姆威-安徽交通广播
+#EXTINF:-1 tvg-name="阿姆威-安徽交通广播" x-bitrate="230kbps" x-resolution="1920x1080" group-title="地方频道",阿姆威-安徽交通广播
 http://satellitepull.cnr.cn/live/wxahjtgb/playlist.m3u8
 #EXTINF:-1 tvg-name="合肥文艺广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/合肥文艺广播.png" x-bitrate="128kbps" group-title="地方频道",合肥文艺广播
 https://radio.0472.org/?id=1277
+#EXTINF:-1 tvg-name="安庆综合广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/安庆综合广播.png" x-bitrate="132kbps" group-title="其他频道",安庆综合广播
+https://radio.0472.org/?id=1327
 #EXTINF:-1 tvg-name="阜阳经济广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/阜阳经济广播.png" x-bitrate="132kbps" group-title="其他频道",阜阳经济广播
 https://radio.0472.org/?id=1197
+#EXTINF:-1 tvg-name="阜阳综合广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/阜阳综合广播.png" x-bitrate="132kbps" group-title="其他频道",阜阳综合广播
+https://radio.0472.org/?id=2488
