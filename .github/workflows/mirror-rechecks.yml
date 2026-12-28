@@ -1,9 +1,13 @@
 name: Timed mirror recovery checks
 on:
-  workflow_run:
-    workflows: ["7x24h Global Discovery, Sync & Package IPTV Sources"]
-    types: [completed]
+  workflow_dispatch:
+  push:
     branches: [main]
+    paths: ['.github/workflows/mirror-rechecks.yml']
+
+concurrency:
+  group: streamtv-mirror-timer
+  cancel-in-progress: false
 
 permissions:
   actions: write
@@ -11,22 +15,27 @@ permissions:
 
 jobs:
   schedule:
-    if: github.event.workflow_run.conclusion != 'cancelled'
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 68
     steps:
       - name: Arm only after an actual publication
         env:
           GH_TOKEN: ${{ github.token }}
-          RUN_ID: ${{ github.event.workflow_run.id }}
         run: |
-          published=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN_ID/jobs" --jq '[.jobs[] | select(.name=="publish" and .conclusion=="success")] | length')
-          if [ "$published" = 0 ]; then exit 0; fi
           read_report() {
             gh api "repos/$GITHUB_REPOSITORY/contents/docs/dashboard/delivery.json?ref=main" -H 'Accept: application/vnd.github.raw+json'
           }
-          revision=$(read_report | jq -r .revision)
-          start=$(date -d "$(read_report | jq -r .release)" +%s)
+          report=$(read_report)
+          revision=$(jq -er .revision <<<"$report")
+          release=$(jq -er .release <<<"$report")
+          current=$(gh api "repos/$GITHUB_REPOSITORY/contents/status.json?ref=main" -H 'Accept: application/vnd.github.raw+json' --jq .updated_at)
+          [[ "$current" == "$release" ]] || exit 0
+          start=$(date -d "$release" +%s)
+          now=$(date +%s)
+          # A workflow update may resume an interrupted timer for the current hour only.
+          if (( now < start || now > start+3600 )); then exit 0; fi
+          last_request=0
           for minute in 5 15 30 60; do
             delay=$((start + minute*60 - $(date +%s)))
             if [ "$delay" -gt 0 ]; then sleep "$delay"; fi
@@ -34,6 +43,10 @@ jobs:
             if [ "$(jq -r .revision <<<"$report")" != "$revision" ]; then break; fi
             if jq -e 'all(.health[]; .ok == .total)' <<<"$report" >/dev/null; then break; fi
             if [ "$(date -d "$(jq -r .checked_at <<<"$report")" +%s)" -lt "$((start + minute*60))" ]; then
+              now=$(date +%s)
+              # Collapse overdue checkpoints into a single catch-up run.
+              if (( last_request >= start+minute*60 )); then continue; fi
+              last_request=$now
               gh workflow run sync-sources.yml -R "$GITHUB_REPOSITORY" --ref main
             fi
           done
