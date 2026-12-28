@@ -8,6 +8,7 @@ import hashlib
 import json
 import math
 import os
+import urllib.parse
 from pathlib import Path
 import time
 import zlib
@@ -16,6 +17,37 @@ import v4_engine as engine
 
 MAX_TEXT = 12 * 1024 * 1024
 KEY = engine.url_stability_id
+FOCUS = ("IPTV 央视 卫视 4K", "IPTV 地方台 高清", "IPTV 港澳台 m3u")
+
+
+def configured(root, name):
+    path = root/"sources"/(name+".txt")
+    if not path.exists():
+        return []
+    return [s.strip() for s in path.read_text(encoding="utf-8-sig").splitlines()
+            if s.strip() and not s.lstrip().startswith("#")]
+
+
+def inputs(api, root, file):
+    manual, auto = api.load_upstream_sections(file)
+    manual = api.dedupe_upstream_urls(configured(root,"priority")+manual)
+    return manual, [url for url in auto if url not in manual]
+
+
+def candidate_value(api, entry, hosts):
+    name = api.normalize_name(entry.name)
+    host = urllib.parse.urlsplit(entry.url).hostname
+    focus = (api.classify_cn_bucket(entry) in ("cctv","local","satellite")
+             or entry.group in ("卫视频道","4K/超高清","港澳台频道") or "4K" in entry.name.upper())
+    return (name not in hosts, host not in hosts.get(name,()), focus, entry.height or 0)
+
+
+def is_public_entry(api, entry):
+    return (entry.url.startswith(("http://","https://"))
+            and not api.is_invalid_or_private_stream(entry.url)
+            and not api.is_adult_entry(entry) and not api.is_ad_entry(entry)
+            and not engine.is_mismatched_channel_url(entry.name,entry.url))
+
 
 
 def grade(score):
@@ -87,9 +119,20 @@ def discover(api, args, pages, hits, epg):
 class Harvest:
     def __init__(self, root, manual, auto):
         self.start = time.monotonic()
+        self.root = root
+        self.priority = configured(root,"priority")
+        self.watch = configured(root,"observation")
+        self.trials_file = root/"playlists"/".source-trials.json"
+        self.trials = json.loads(self.trials_file.read_bytes()) if self.trials_file.is_file() else {}
+        self.results = {}
+        self.promoted = set()
+        self.summary = {}
         self.epoch = int(os.getenv("STREAMTV_SLOT") or time.time()) // 21600
         self.manual = set(manual)
         self.known = list(dict.fromkeys(manual + auto))
+        carry = [v["url"] for v in self.trials.values() if v.get("url")
+                 and v["epoch"]==self.epoch-1 and v.get("streak")==1]
+        self.waiting = [u for u in dict.fromkeys(self.watch+carry) if u not in self.known]
         self.path = root/"playlists"/".source-health.json"
         self.old = json.loads(self.path.read_bytes()) if self.path.exists() else {}
         self.cache = Path(os.environ["STREAMTV_HTTP_CACHE"])/"feeds-v1" if os.getenv("STREAMTV_HTTP_CACHE") else None
@@ -99,6 +142,7 @@ class Harvest:
         self.skipped = set()
         self.ingested = set()
         self.body_hashes = {}
+        self.known_bodies = set()
 
     def fetch(self, api, url):
         start = time.monotonic()
@@ -106,7 +150,7 @@ class Harvest:
         key = digest(url.encode())
         cache = self.cache/key if self.cache and url in self.known else None
         cached, meta = "", {}
-        period = interval(row) if url not in self.manual else 1
+        period = interval(row) if url not in self.manual and url not in self.waiting else 1
         deferred = (int(key[:8],16)+self.epoch)%period
         if period==8 and deferred:
             return "", "quarantined", 0
@@ -156,7 +200,9 @@ class Harvest:
 
     def stream(self, api, args, pages, hits, epg, found, indexes):
         # Discovery overlaps the initial downloads. Only this thread mutates playlist state.
-        ordered = sorted(self.known, key=lambda u:(u not in self.manual,-self.old.get(KEY(u),{}).get("score",.5)))
+        ordered = sorted(self.known+self.waiting, key=lambda u:(
+            0 if u in self.priority else 1 if u in self.manual else 2 if u in self.watch else 3,
+            -self.old.get(KEY(u),{}).get("score",.5)))
         known = set(ordered)
         todo = iter(ordered)
         limit = 32 if os.getenv("GITHUB_ACTIONS") else 16
@@ -203,8 +249,45 @@ class Harvest:
                         limit = max(24,limit-8) if sum(window)>6 else min(48,limit+4)
                         window.clear()
                     if text:
+                        if url in self.known:
+                            self.known_bodies.add(self.body_hashes.get(url) or digest(text.encode()))
                         yield url,text
         self.times["downloads"] = round(time.monotonic()-self.start,2)
+
+    def qualify(self,url,passed,total):
+        key = digest(url.encode())
+        prev = self.trials.get(key,{})
+        streak = prev.get("streak",0) if prev.get("epoch")==self.epoch-1 else 0
+        streak = streak+1 if total>=10 and passed*2>=total else 0
+        row = dict(epoch=self.epoch,streak=streak,passed=passed,sampled=total)
+        if streak==1 and url.startswith("https://raw.githubusercontent.com/") and "?" not in url:
+            row["url"] = url
+        self.results[key] = row
+        if streak>=2:
+            return True
+        return False
+
+    def contributions(self,api,selected,history):
+        # Compare final public lines with the prior release before live.m3u is replaced.
+        path = self.root/"live.m3u"
+        previous = api.parse_playlist(path.read_text(encoding="utf8")) if path.exists() else []
+        urls = {e.url for e in previous}
+        names = {api.normalize_name(e.name) for e in previous}
+        hosts = {(api.normalize_name(e.name),urllib.parse.urlsplit(e.url).hostname) for e in previous}
+        def counts(items):
+            return dict(published=len(items), new_routes=sum(e.url not in urls for e in items),
+                        new_channels=len({api.normalize_name(e.name) for e in items}-names),
+                        new_hosts=len({(api.normalize_name(e.name),urllib.parse.urlsplit(e.url).hostname)
+                                       for e in items}-hosts),
+                        stable=sum(engine.is_stable(history.get(KEY(e.url),(0,))[0]) for e in items))
+        by_source = {u:[] for u in self.priority+self.watch}
+        for e in selected:
+            for u in e.source_urls or [e.source_url]:
+                if u in by_source:
+                    by_source[u].append(e)
+        self.summary.update(counts(selected))
+        self.summary["sources"] = {u:dict(counts(items),**{k:v for k,v in self.results.get(
+            digest(u.encode()),{}).items() if k in ("sampled","passed","streak")}) for u,items in by_source.items()}
 
     def finish(self, entries, passed, valid):
         def sources(e):
@@ -242,9 +325,14 @@ class Harvest:
                     except OSError:
                         pass
         self.path.parent.mkdir(exist_ok=True)
+        for url in self.waiting:
+            if digest(url.encode()) not in self.results:
+                self.qualify(url,0,0)
+        self.trials_file.write_text(json.dumps(self.results,separators=(",",":")),encoding="utf8")
+        self.summary.update(observed=len(self.results),promoted=len(self.promoted))
         self.path.write_text(json.dumps(rows,separators=(",",":")),encoding="utf8")
         self.scores = {key:r["score"] for key,r in rows.items()}
-        return dict(seconds=self.times, duplicate_candidates=self.duplicates, tiers=dict(Counter(grade(r["score"]) for r in rows.values())),
+        return dict(seconds=self.times, contributions=self.summary, duplicate_candidates=self.duplicates, tiers=dict(Counter(grade(r["score"]) for r in rows.values())),
                     fetch=dict(Counter(kind for kind,_ in self.metrics.values())))
 
 
@@ -373,12 +461,15 @@ def candidate(api, batch, url, text, seen):
         if seen[key] is not None:
             seen[key][0].append(url)
         return
-    parsed = api.parse_playlist(text)
+    if key in batch.known_bodies:
+        batch.duplicates += 1
+        return
+    parsed = list({e.url:e for e in api.parse_playlist(text) if is_public_entry(api,e)}.values())
     seen[key] = ([url],parsed) if len(parsed)>=10 else None
 
 
-async def curate(api, groups):
-    """Keep the 2/12 media gate. Share host limits across candidate lists."""
+async def curate(api, groups, batch=None, hosts=None):
+    """Share host limits across samples. Production also checks consecutive slots."""
     if not groups:
         return []
     pool = api.AsyncHttpPool(max_per_host=8,verify_ssl=False)
@@ -386,21 +477,39 @@ async def curate(api, groups):
     async def check(group):
         urls,entries = group
         async with gate:
-            sample = entries[::max(1,len(entries)//12)][:12]
+            size = min(12,len(entries))
+            if batch:
+                entries.sort(key=lambda e:candidate_value(api,e,hosts),reverse=True)
+                # Reserve a third of the sample for the largest coverage gaps.
+                head = size//3
+                sample = entries[:head]+[entries[head+i*(len(entries)-head)//(size-head)] for i in range(size-head)]
+            else:
+                sample = [entries[i*len(entries)//size] for i in range(size)]
             good = await api.probe_streams_async(sample,timeout=3.5,concurrency=12,
                                                  log_progress=False,pool=pool)
-            return group if len(good)>=2 else None
+            if batch:
+                urls = [u for u in urls if batch.qualify(u,len(good),len(sample))]
+                if not urls:
+                    return None
+                # Keep one representative of identical auto-discovered repositories.
+                urls = [min(urls,key=lambda u:(u not in batch.watch,u))]
+            return (urls,entries) if len(good)>=2 else None
     try:
         return await asyncio.gather(*(check(g) for g in groups.values() if g))
     finally:
         await pool.close()
 
 
-def merge_candidates(api, groups, by_url, valid):
+def merge_candidates(api, groups, by_url, valid, batch=None):
     if not groups:
         return 0,0
     count = added = 0
-    for group in asyncio.run(curate(api,groups)):
+    hosts = {}
+    if batch:
+        groups = {k:v for k,v in groups.items() if k not in batch.known_bodies}
+        for entry in by_url.values():
+            hosts.setdefault(api.normalize_name(entry.name),set()).add(urllib.parse.urlsplit(entry.url).hostname)
+    for group in asyncio.run(curate(api,groups,batch,hosts)):
         if group is None:
             continue
         urls, entries = group
@@ -414,6 +523,8 @@ def merge_candidates(api, groups, by_url, valid):
             if merged:
                 for alternative in urls[1:]:
                     api._attribute_source(merged,alternative,api.is_adult_url(alternative))
+        if batch:
+            batch.promoted.update(urls)
         valid.update(urls)
         added += len(urls)
         count += len(entries)*len(urls)

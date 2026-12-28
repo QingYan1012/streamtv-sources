@@ -328,6 +328,21 @@ def quality(status, t, root=None):
             result.append("\n".join(rows))
             tiers = timed[-1]["performance"].get("tiers",{})
             result.append(t("上游分级|Source tiers|配信元ランク|소스 등급")+" · "+" / ".join(f"{k} {tiers.get(k,0)}" for k in "SABCD"))
+        gain = status.get("performance",{}).get("contributions",{})
+        if gain:
+            result.append("#### "+t("本轮主表贡献|Main playlist contributions|今回の貢献|이번 주기 기여도"))
+            fields = [("new_routes","新增线路|New routes|新規配信|새 경로"),
+                      ("new_channels","新增频道|New channels|新規局|새 채널"),
+                      ("new_hosts","新增频道与主机组合|New channel-host pairs|新規局とホストの組|새 채널·호스트 조합"),
+                      ("stable","稳定线路|Stable routes|安定配信|안정 경로")]
+            labels = [t(label) for key,label in fields]
+            lines = ["| "+t("来源|Source|配信元|출처")+" | "+" | ".join(labels)+" |","|---|---:|---:|---:|---:|"]
+            for name,stats in [(t("全表去重|Overall|全体|전체"),gain)]+list(gain.get("sources",{}).items()):
+                if name.startswith("https://raw.githubusercontent.com/"):
+                    name = "/".join(name.split("/")[3:5])
+                lines.append("| "+name+" | "+" | ".join(str(stats[k]) for k,_ in fields)+" |")
+            result.append("\n".join(lines))
+            result.append(t("新增指标与上轮主表比较。多个来源可贡献同一线路，分项不可相加。|New items are relative to the previous release. Sources may overlap.|前回比。配信元別の数値は重複します。|이전 배포 대비이며 출처별 수치는 중복될 수 있습니다."))
         delays = [p["delay"] for p in points if "delay" in p]
         ready = [p["domestic_ready"] for p in points if "domestic_ready" in p]
         if delays or ready:

@@ -343,7 +343,7 @@ def discover_external_index_pages(pages: list[str], *, max_pages: int = 36, max_
     return list(dict.fromkeys(playlists))[:max_links], list(dict.fromkeys(repos))
 def discover_web_sources(*, max_results_per_query: int = 15, epg_out: list[str] | None = None) -> tuple[list[str], list[str], list[str]]:
     playlists, index_pages, repos, hdrs, bad_h = [], [], [], {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36"}, ("duckduckgo.com", "google.com", "bing.com", "microsoft.com", "youtube.com", "bilibili.com", "zhihu.com")
-    kind_map = {**{f"https://github.com/topics/{t}": "topic" for t in GITHUB_TOPICS}, **{f"https://www.bing.com/search?q={urllib.parse.quote(q)}&format=rss": "rss" for q in WEB_SEARCH_QUERIES}, **{f"https://html.duckduckgo.com/html/?q={urllib.parse.quote(q)}": "ddg" for q in WEB_SEARCH_QUERIES}}
+    kind_map = {**{f"https://github.com/topics/{t}": "topic" for t in GITHUB_TOPICS}, **{f"https://www.bing.com/search?q={urllib.parse.quote(q)}&format=rss": "rss" for q in (*harvest.FOCUS,*WEB_SEARCH_QUERIES)}, **{f"https://html.duckduckgo.com/html/?q={urllib.parse.quote(q)}": "ddg" for q in (*harvest.FOCUS,*WEB_SEARCH_QUERIES)}}
     for u, body in ((u0, b0) for u0, b0 in _stream_fetches(list(kind_map), workers=8, timeout=9.0, headers=hdrs) if b0):
         if (kind := kind_map[u]) == "topic": repos.extend(_extract_github_repos(body)[:24])
         else:
@@ -381,7 +381,7 @@ def discover_github_playlists(*, deferred=None, own_repo: str, extra_repos: list
             for res, ef in (ex.map(_scan, items) if (items and len(candidates) < cap) else ()):
                 candidates.extend(res), epg_cands.extend(ef)
                 if len(candidates) >= cap: break
-    init, search_urls, disc = [(r, None) for r in dict.fromkeys([*CURATED_GITHUB_REPOS, *(r for r in (extra_repos or ()) if ":" not in r)]) if r and r.lower() not in seen], [*(f"https://api.github.com/search/repositories?q={urllib.parse.quote(q)}&sort=updated&order=desc&per_page={max_repos_per_query}" for q in DISCOVERY_QUERIES), *(f"https://api.github.com/search/repositories?q={urllib.parse.quote(q)}&sort=stars&order=desc&per_page={max_repos_per_query}" for q in DISCOVERY_QUERIES[:4])], []
+    init, search_urls, disc = [(r, None) for r in dict.fromkeys([*CURATED_GITHUB_REPOS, *(r for r in (extra_repos or ()) if ":" not in r)]) if r and r.lower() not in seen], [*(f"https://api.github.com/search/repositories?q={urllib.parse.quote(q)}&sort=updated&order=desc&per_page={max_repos_per_query}" for q in (*harvest.FOCUS,*DISCOVERY_QUERIES)), *(f"https://api.github.com/search/repositories?q={urllib.parse.quote(q)}&sort=stars&order=desc&per_page={max_repos_per_query}" for q in DISCOVERY_QUERIES[:4])], []
     seen.update(r.lower() for r, _ in init), _run_scans(init, max(120, max_total // 2))
     for r in (deferred() if deferred else ()):
         if ":" not in r and r.lower() not in seen: seen.add(r.lower()), disc.append((r,None))
@@ -442,23 +442,23 @@ def main() -> int:
     root, upstream_file, idx_file, status_file, by_url, seen_chunks = Path((args := ap.parse_args()).root), Path(args.root) / "upstream.txt", Path(args.root) / "index_pages.txt", Path(args.root) / "status.json", {}, {}
     (_ACTIVE_ALIASES, _EXTRA_BL, _EXTRA_WL, _LITE_ORDER), _STABILITY_MAP, _, _, _ = v4_engine.load_v4_rules(root), v4_engine.load_stability_table(root), normalize_name.cache_clear(), clean_channel_name.cache_clear(), is_invalid_or_private_stream.cache_clear()
     seed_txt, st_old = ((root / "seed.m3u").read_text(encoding="utf-8-sig", errors="replace") if (root / "seed.m3u").exists() else ""), (st_d if (status_file.exists() and isinstance(st_d := _json_obj(status_file.read_text(encoding="utf-8")), dict)) else {})
-    raw_count, disc_epg, (manual_urls, auto_urls), (manual_idx, auto_idx) = (ingest_playlist(seed_txt, by_url, seen_chunks=seen_chunks) if seed_txt else 0), extract_epg_links(seed_txt), load_upstream_sections(upstream_file), load_index_sections(idx_file)
+    raw_count, disc_epg, (manual_urls, auto_urls), (manual_idx, auto_idx) = (ingest_playlist(seed_txt, by_url, seen_chunks=seen_chunks) if seed_txt else 0), extract_epg_links(seed_txt), harvest.inputs(sys.modules[__name__],root,upstream_file), load_index_sections(idx_file)
     manual_set, auto_set, prev_streaks, prev_epg_streaks, valid_auto, discovered, w_idx, page_hits, new_curated = set(manual_urls), set(auto_urls), ({str(k): int(v) for k, v in rs.items()} if isinstance(rs := st_old.get("upstream_fail_streaks"), dict) else {}), ({str(k): int(v) for k, v in es.items()} if isinstance(es := st_old.get("epg_fail_streaks"), dict) else {}), list(auto_urls), [], [], {}, 0
     if not args.merge_only:
         load_unified_logo_index(), (seed_pages := list(dict.fromkeys([*manual_idx, *auto_idx])))
         batch, disc_cands, valid_auto_set = harvest.Harvest(root,manual_urls,auto_urls), {}, set(auto_urls)-manual_set
         for u, txt in batch.stream(sys.modules[__name__],args,seed_pages,page_hits,disc_epg,discovered,w_idx):
-            disc_epg.extend(extract_epg_links(txt[:8192]))
+            if u in manual_set or u in auto_set: disc_epg.extend(extract_epg_links(txt[:8192]))
             if u in manual_set or (u in auto_set and (txt.count("#EXTINF") >= 5 or txt.count(",http") >= 5)):
                 ingested = ingest_playlist(txt, by_url, source_url=u, is_adult=is_adult_url(u), seen_chunks=seen_chunks)
                 if ingested: batch.ingested.add(u)
                 raw_count += ingested
             elif u not in manual_set and u not in auto_set: harvest.candidate(sys.modules[__name__],batch,u,txt,disc_cands)
-        added, new_curated = harvest.merge_candidates(sys.modules[__name__],disc_cands,by_url,valid_auto_set)
+        added, new_curated = harvest.merge_candidates(sys.modules[__name__],disc_cands,by_url,valid_auto_set,batch)
         raw_count += added
         disc_cands.clear()
         batch.times["collection"] = round(time.monotonic()-batch.start,2)
-        valid_auto = [u for u in dict.fromkeys([*auto_urls, *discovered]) if u in valid_auto_set]
+        valid_auto = [u for u in dict.fromkeys([*auto_urls, *batch.waiting, *discovered]) if u in valid_auto_set]
     seen_chunks.clear(), _PL_TPL_CACHE.clear(), _PKG_CACHE.clear(), _RENDER_FAST.clear(), _parse_m3u_chunk.cache_clear(), _parse_m3u_pair.cache_clear(), infer_hint_quality.cache_clear()
     has_v6, url_unique_n, b_cap, c_cap, ad_q, ov_q, per_ch, unique_entries, v6_fb = (args.merge_only or _can_connect_v6()), len(by_url), max(48, args.max_per_channel * 3), max(80, args.max_per_channel * 5), 0, 0, {}, [], []
     for e in regional.order(root, by_url.values(), _STABILITY_MAP, _quality_tier, normalize_name, classify_cn_bucket):
@@ -482,6 +482,7 @@ def main() -> int:
         kept_auto, next_streaks = harvest.retain(_retain_with_grace, batch, valid_auto, manual_set, auto_set, h_counts, prev_streaks, args.max_auto_upstreams)
         save_upstream_sections(upstream_file, manual_urls, kept_auto), (save_index_sections(idx_file, manual_idx, kept_idx_auto := [p for p in dict.fromkeys([*auto_idx, *w_idx]) if p not in set(manual_idx) and (p in set(auto_idx) or any(h_counts.get(canonicalize_upstream_url(lu), 0) > 0 or h_counts.get(lu, 0) > 0 for lu in page_hits.get(p, ())))][:60]) if (idx_file.exists() or w_idx) else None)
     (final_norm, norm_ch), (final_adlt, adlt_ch) = _package_subset(normal_h, max_per_channel=args.max_per_channel, group_order=GROUP_ORDER), _package_subset(adult_h, max_per_channel=args.max_per_channel, group_order=GROUP_ORDER)
+    if not args.merge_only: batch.contributions(sys.modules[__name__],final_norm,_STABILITY_MAP)
     hdr_epg, epg_meta, next_epg_streaks = sync_epg_bundle(root, repo=args.repo, branch=args.branch, discovered_epg=disc_epg, channels=final_norm, prev_streaks=prev_epg_streaks, merge_only=args.merge_only, include_official=not args.merge_only, prefetched=feeds)
     sub_u, adlt_u = f"https://gcore.jsdelivr.net/gh/{args.repo}@{args.branch}/live.m3u", f"https://gcore.jsdelivr.net/gh/{args.repo}@{args.branch}/adult.m3u"
     [atomic_write_text(p, txt) for p, txt in ((root / "live.m3u", render_m3u(final_norm, sub_url=sub_u, epg_url=hdr_epg)), (root / "live.txt", render_txt(final_norm)), (root / "adult.m3u", render_m3u(final_adlt, sub_url=adlt_u, epg_url=hdr_epg)), (root / "adult.txt", render_txt(final_adlt)))]
