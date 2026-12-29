@@ -252,7 +252,7 @@ async def _probe_one_async(entry: ChannelEntry, pool: AsyncHttpPool, timeout: fl
             for hop in range(3):
                 t0, (status, hdrs, chunk, final_u) = time.monotonic(), await pool.fetch(cur_url, timeout=timeout, max_bytes=12288 if hop > 0 else 16384, use_range=(hop > 0 and not cur_url.lower().split("?", 1)[0].endswith((".m3u8", ".m3u"))), shared=(hop > 0))
                 dt0, resolved_first = max(0.005, time.monotonic() - t0), (final_u if hop == 0 else resolved_first)
-                if not (200 <= status < 300) or not chunk: return v4_engine.rejected(entry, budget, "http" if status >= 400 else "empty")
+                if not (200 <= status < 300) or not chunk or channel_guard.inspect_response(entry,budget,final_u,chunk,sys.modules[__name__]): return v4_engine.rejected(entry, budget, "http" if status >= 400 else "empty")
                 if chunk.lstrip(b"\xef\xbb\xbf \t\r\n")[:7].upper() == b"#EXTM3U":
                     if hop == 2 or not (res_t := _select_best_hls_target(chunk.decode("utf-8-sig", errors="ignore"), final_u))[0]: return v4_engine.rejected(entry, budget, "media")
                     entry.bitrate_kbps, entry.height, entry.fps, entry.resolution, cur_url, seg_dur = max(entry.bitrate_kbps, res_t[2]), max(entry.height, res_t[3]), max(entry.fps, res_t[4]), (entry.resolution or res_t[5]), (res_t[0] or ""), res_t[1]

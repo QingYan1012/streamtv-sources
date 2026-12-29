@@ -3,6 +3,9 @@ from collections import Counter
 from functools import lru_cache
 from hashlib import sha256
 import json
+import os
+import time
+from html import unescape
 import re
 import unicodedata
 from urllib.parse import unquote_plus, urlsplit
@@ -12,7 +15,7 @@ _CREDIT = re.compile(r"\s+[-|·]\s*(?:https?://)?github\.com/[\w.-]+(?:/[\w.-]+)
 _SEPARATORS = re.compile(r"[\s\W_]+",re.UNICODE)
 _TRANSLATE = str.maketrans("廣購訂閱閲請販賣網維護時間掃碼聯繫羣賞", "广购订阅阅请贩卖网维护时间扫码联系群赏")
 _PROMO = re.compile(
-    r"广告|推广码|扫码关注|关注公众号|添加微信|微信群|微信号|加群|qq群|售后qq|打赏长久|"
+    r"广告|扫码进群|扫码加微|扫描二维码|二维码推广|扫码领|博彩|真人赌场|体育投注|下注送彩金|包治百病|特效神药|招商加盟|直播源教程|推广码|扫码关注|关注公众号|添加微信|微信群|微信号|加群|qq群|售后qq|打赏长久|"
     r"订阅我就|免费订阅|请勿贩卖|官网地址|官网更新|^分享更新$|^公告栏?$|"
     r"维护时间20\d\d|频道添加教程|频道登录教程|添加频道教程|购买壮阳药|官方旗舰店|"
     r"加微咨询|防失联|永久地址|下载本软件|代理招募|扫码购买|欢迎订阅|联系客服")
@@ -20,7 +23,7 @@ _SHOP = re.compile(r"购物|电视导购|佰乐购|直播带货|^hsn$|^shoptv$|^
                    r"^qvc(?:[123]?(?:mirror\d+|unitedstates|uk|italia|japan|de)?)$|"
                    r"^(?:(?:gem|lottehome|gongyounghome|hyundaihome|shinsegaetv|加拿大the|home|tv|the)?"
                    r"shopping(?:live|nt|network|channel|shop)?)$")
-_TEST = re.compile(r"^(?:测试|测试频道|九屏测试|测试画面|信号测试|彩条测试|testcard|testpattern)\d{0,3}$")
+_TEST = re.compile(r"^(?:test|測試|測試頻道|测试|测试频道|九屏测试|测试画面|信号测试|彩条测试|testcard|testpattern)\d{0,3}$")
 _EXPLICIT = re.compile(r"fc2ppv\d{5,}|^carib(?:pr)?\d{9}|天然むすめ|^heyzo\d{3,}|"
                        r"成人视频|成人影片|性激情|性交|强奸|強姦|淫乱|自慰|情趣用品|av女优|av女優|"
                        r"色情片|裸聊|一本道|pornhub|xvideos|sexcam|爆乳|巨乳|无码|無碼|麻豆传媒")
@@ -33,6 +36,109 @@ _memory = {}
 _retired=set()
 
 
+
+_REVIEW="playlists/.channel-review.json"
+_review={}
+_prior=set()
+_initial=set()
+
+
+def slot():
+    return int(os.getenv("STREAMTV_SLOT") or time.time())//21600
+
+
+def merge_review(items):
+    until=slot()+2
+    for key,why in items.items():
+        if key not in _memory:
+            _review[key]=[until,why]
+
+
+def suspect(entry,budget,why):
+    key=fingerprint(entry.url)
+    merge_review({key:why})
+    if hasattr(budget,"review_routes"):
+        budget.review_routes[key]=why
+    return True
+
+
+def inspect_response(entry,budget,url,data,api):
+    # Never learn a shared segment host or an encryption key.
+    if url and (api._is_ad_str(url,True) or blocked(url)):
+        return suspect(entry,budget,"redirect")
+    if url and (known(url)=="adult" or api.is_adult_url(url)) and not api.is_adult_entry(entry):
+        return suspect(entry,budget,"restricted")
+    if not data.lstrip(b"\xef\xbb\xbf \t\r\n").startswith(b"#EXTM3U") or b"#EXTINF:" not in data or b"#EXT-X-BYTERANGE" in data:
+        return False
+    segments=re.findall(rb"(?m)^#EXTINF:([0-9.]+)[^\n]*\n(?:#[^\n]*\n)*([^#\r\n][^\r\n]*)",data)
+    if len(segments)>=6:
+        urls=[s.strip() for _,s in segments]
+        if len(set(urls))<=2 and urls[:4]==urls[2:6]:
+            return suspect(entry,budget,"loop")
+    if segments and b"#EXT-X-ENDLIST" in data:
+        try:
+            seconds=sum(float(d) for d,_ in segments)
+        except ValueError:
+            return False
+        if 0<seconds<=60:
+            return suspect(entry,budget,"clip")
+    return False
+
+
+def audit(api,text):
+    """Classify metadata before discovery discards unsuitable candidates."""
+    rows={}
+    if "#EXTINF" in text.upper():
+        def channels():
+            for chunk in api._EXTINF_NORM_RE.sub("#EXTINF:",text).split("#EXTINF:")[1:]:
+                header,_,tail=chunk.partition("\n")
+                raw,group=_extract_m3u_rest(tail,"")
+                if raw and (c:=api._parse_m3u_pair(header.rstrip("\r"),group,raw)):
+                    meta=api.v4_engine.split_extinf(header)[0]
+                    yield c[1],(c[0],c[4],api._fast_attr(meta,meta.lower(),"group-title") or group)
+        entries=channels()
+    else:
+        def plain():
+            group=""
+            for line in text.splitlines():
+                name,_,tail=line.strip().partition(",")
+                if tail.strip()=="#genre#":
+                    group=name
+                elif tail.strip().lower().startswith(("http://","https://")):
+                    for raw in tail.split("#"):
+                        if url:=api.normalize_stream_url(raw.strip()):
+                            yield url,(name,group)
+        entries=plain()
+    for url,labels in entries:
+        kind=next((reason(n) or "promo" for n in labels if n and api._is_ad_str(n)),"")
+        if not kind and api._is_ad_str(url,True):
+            kind="promo"
+        if not kind and (any(explicit(n) or api.is_adult_url(n) for n in labels if n)
+                         or api.is_adult_url(url) or catalog(labels[0],url)):
+            kind="adult"
+        key=fingerprint(url)
+        if kind:
+            remember(key,kind,url)
+        rows[key]=_memory.get(key) or kind or rows.get(key,"")
+    counts=Counter(rows.values())
+    return dict(total=len(rows),blocked=sum(counts[k] for k in ("promo","shopping","test")),
+                adult=counts["adult"])
+
+
+def remember(key,kind,url):
+    if kind!="adult":
+        _retired.add(url)
+    if (key in _prior or key in _review) and key not in _memory:
+        merge_review({key:"conflict"})
+    elif kind!="adult" or key not in _memory:
+        _memory[key]=kind
+
+
+def summary(feeds):
+    return dict(sources=len(feeds),new=len(_memory.keys()-_initial),quarantine=len(_review),
+                **{k:sum(row[k] for row in feeds.values()) for k in ("total","blocked","adult")})
+
+
 def clean(name):
     return _CREDIT.sub("",name).strip() or name
 
@@ -41,7 +147,7 @@ def clean(name):
 def reason(name):
     if not name:
         return ""
-    label = _SEPARATORS.sub("",unicodedata.normalize("NFKC",name).translate(_TRANSLATE)).casefold()
+    label = _SEPARATORS.sub("",unicodedata.normalize("NFKC",unescape(name)).translate(_TRANSLATE)).casefold()
     if _TEST.fullmatch(label):
         return "test"
     if _SHOP.search(label):
@@ -53,7 +159,7 @@ def reason(name):
 
 @lru_cache(65536)
 def explicit(name):
-    return bool(_EXPLICIT.search(_SEPARATORS.sub("",unicodedata.normalize("NFKC",name)).casefold()))
+    return bool(_EXPLICIT.search(_SEPARATORS.sub("",unicodedata.normalize("NFKC",unescape(name))).casefold()))
 
 
 def catalog(name,url):
@@ -86,31 +192,44 @@ def observe(name,url):
     if not kind and (explicit(name) or catalog(name,url)):
         kind="adult"
     if kind:
-        if kind!="adult":
-            _retired.add(url)
-        key=fingerprint(url)
-        if kind!="adult" or key not in _memory:
-            _memory[key]=kind
+        remember(fingerprint(url),kind,url)
     return kind
 
 
 def load(root):
     path=root/_PATH
     _memory.clear()
+    _prior.clear()
+    _initial.clear()
+    _review.clear()
+    review=root/_REVIEW
+    if review.is_file():
+        now=slot()
+        _review.update({k:v for k,v in json.loads(review.read_bytes()).items() if v[0]>now})
     _retired.clear()
     if path.is_file():
         _memory.update(json.loads(path.read_bytes()))
+    _initial.update(_memory)
 
 
 def save(root):
     path=root/_PATH
     path.parent.mkdir(exist_ok=True)
     path.write_text(json.dumps(_memory,sort_keys=True,separators=(",",":"))+"\n",encoding="utf8")
+    (root/_REVIEW).write_text(json.dumps(_review,sort_keys=True)+"\n",encoding="utf8")
     return dict(Counter(_memory.values()))
 
 
 def media_ad(entry,budget,label,check):
     """Carry ad service-name evidence back from isolated probe workers."""
+    if label and not check(label):
+        import v4_engine as engine
+        for identity in (engine.extract_cctv_id,engine.extract_sat_province):
+            a,b=identity(entry.name),identity(label)
+            if a and b and a!=b:
+                return suspect(entry,budget,"identity")
+        if explicit(label):
+            return suspect(entry,budget,"restricted")
     if not label or not check(label):
         return False
     key=fingerprint(entry.url)
@@ -128,7 +247,7 @@ def merge_evidence(keys):
 def verified(entries,root,stability,api):
     keep=[]
     for e in entries:
-        if api._is_ad_str(e.resolved_url,True) or blocked(e.resolved_url):
+        if api._is_ad_str(e.resolved_url,True) or known(e.resolved_url) in ("promo","shopping","test"):
             _memory[fingerprint(e.url)]="promo"
         if not api.is_ad_entry(e):
             keep.append(e)
@@ -140,7 +259,7 @@ def verified(entries,root,stability,api):
 
 
 def blocked(url):
-    return known(url) in ("promo","test","shopping")
+    return known(url) in ("promo","test","shopping") or bool(url and _review and fingerprint(url) in _review)
 
 
 def adult(name,url):
@@ -154,6 +273,8 @@ def begin(root,engine):
     if previous.is_file():
         for name,url,_ in records(previous.read_text(encoding="utf8",errors="replace"),engine):
             observe(name,url)
+            if not known(url):
+                _prior.add(fingerprint(url))
             if blocked(url):
                 _retired.add(url)
 
@@ -172,7 +293,7 @@ def prune(root,entries,stability,engine):
     _retired.clear()
     for url in list(entries):
         entry=entries[url]
-        kind=known(url)
+        kind="review" if blocked(url) else known(url)
         if kind:
             stability.pop(engine.url_stability_id(url),None)
             if kind=="adult":

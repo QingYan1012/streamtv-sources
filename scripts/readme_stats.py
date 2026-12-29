@@ -160,7 +160,11 @@ def render(root: Path, status: dict, index: int) -> str:
             label = t(LABELS[key])
             if state == "stale":
                 label += " 🟡"
-            if not total or not all((root / (stem + ext)).is_file() for ext in (".m3u", ".txt")):
+            ipv6=key.startswith("cn_ipv6_") or key=="overseas_ipv6"
+            if ipv6 and not total and key in cats:
+                tested=status.get("performance",{}).get("families",{}).get("6",{}).get("tested")
+                label+=" · "+(t("本轮无入选|No picks|該当なし|선정 없음") if tested else t("未检测|Untested|未検査|미검사"))
+            if (not total and not (ipv6 and key in cats)) or not all((root / (stem + ext)).is_file() for ext in (".m3u", ".txt")):
                 missing.append(label)
             else:
                 result.append(f"| {label} | {total:,} | {links(stem, hosts['smart'])} | {direct(stem)} | {direct(stem,1)} |")
@@ -274,7 +278,7 @@ def render(root: Path, status: dict, index: int) -> str:
     summary = status.get("performance",{}).get("families",{})
     if summary:
         lines.append("### "+t("IPv6 专区与双栈优选|IPv6 and dual-stack|IPv6 とデュアルスタック|IPv6 및 듀얼 스택"))
-        lines.append(t("全量表含未验证候选。优选仅收本轮对应协议通过媒体检测的线路，双栈表合并两组结果。无 IPv6 出口时显示未检测。|The full list includes untested candidates. Picks passed this release’s per-family media check. Dual-stack combines both sets. No IPv6 connectivity means untested.|全候補には未検証の配信も含みます。厳選は今回の通信方式別検査に合格した配信のみ。デュアルは両方の合格分です。IPv6 未接続時は未検査。|전체 목록에는 미검증 후보가 포함됩니다. 추천 목록은 이번 프로토콜별 미디어 검사 통과분이며 듀얼은 두 목록의 합집합입니다. IPv6 미연결 시 미검사로 표시됩니다."))
+        lines.append(t("六类 IPv6 订阅每轮同步发布，0 条表示本轮为空。全量表含未验证候选。优选仅收本轮对应协议通过媒体检测的线路，双栈表合并两组结果。无 IPv6 出口时显示未检测。|Six IPv6 feeds publish together each cycle. Zero means an empty feed. The full list includes untested candidates. Picks passed this release’s per-family media check. Dual-stack combines both sets. No IPv6 connectivity means untested.|IPv6 の 6 種類を毎回同時に公開します。0 件は空のリストです。全候補には未検証の配信も含みます。厳選は今回の通信方式別検査に合格した配信のみ。デュアルは両方の合格分です。IPv6 未接続時は未検査。|IPv6 목록 6개를 매번 함께 게시합니다. 0개는 빈 목록입니다. 전체 목록에는 미검증 후보가 포함됩니다. 추천 목록은 이번 프로토콜별 미디어 검사 통과분이며 듀얼은 두 목록의 합집합입니다. IPv6 미연결 시 미검사로 표시됩니다."))
         six=summary["6"]
         if "candidate_channels" in six:
             lines.append(t("中文候选频道 / 来源|Chinese candidate channels / sources|中国語候補局 / 配信元|중국어 후보 채널 / 출처")+
@@ -355,6 +359,9 @@ def quality(status, t, root=None):
         gain = status.get("performance",{}).get("contributions",{})
         if gain:
             result.append("#### "+t("本轮主表贡献|Main playlist contributions|今回の貢献|이번 주기 기여도"))
+            if audit:=gain.get("filtering"):
+                result.append(t("逐源过滤（异常 / 成人标记 / 新增指纹 / 暂时隔离）|Feed checks (blocked / adult flags / new fingerprints / temporary holds)|配信元別（除外 / 成人 / 新規指紋 / 一時保留）|소스별 (차단 / 성인 / 새 지문 / 임시 격리)")+
+                              " · "+" / ".join(str(audit[k]) for k in ("blocked","adult","new","quarantine")))
             if "channel_review" in gain:
                 rev=gain["channel_review"]
                 result.append(t("新增频道三轮跟踪（首轮 / 次轮 / 连续三轮入选 / 中断）|New channels (first / second / three consecutive releases / interrupted)|新規局（初回 / 2 回目 / 3 回連続 / 中断）|신규 채널(첫 회 / 두 번째 / 3회 연속 / 중단)")+

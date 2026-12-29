@@ -486,6 +486,9 @@ function renderMatrixCards() {
       " · 全语种通过频道 "+(six.verified_channels??"未检测")+"\\n候选线路运营商（上游标签） · "+
       Object.entries(labels).map(([k,n])=>n+" "+(six.provider_hints[k]||0)).join(" · ");
   }
+  const audit=statusObj.performance?.contributions?.filtering;
+  if (audit) panel.textContent+="\n逐源过滤 · 异常 "+audit.blocked+" · 成人标记 "+audit.adult+
+    " · 新增指纹 "+audit.new+" · 暂时隔离 "+audit.quarantine;
   const review=statusObj.performance?.contributions?.channel_review;
   if (review) panel.textContent+="\\n新增频道跟踪 · 首轮 "+review.started+" · 次轮 "+review.second+
     " · 连续三轮入选 "+review.confirmed+" · 中断 "+review.interrupted;
@@ -519,12 +522,13 @@ function renderMatrixCards() {
     ["playlists/domestic_hq","国内高清","国内节点通过的高清或高码率线路"],
     ["playlists/overseas_hq","海外高清","海外节点通过的高清或高码率线路"]
   ].filter(([stem]) => cats[stem.slice(10)]?.streams > 0);
-  document.getElementById("coreCards").innerHTML = [...Object.entries(familyPacks).filter(([k])=>cats[k]?.streams).map(([k,t])=>["playlists/"+k,t,"本轮专项媒体检测通过"]), ...regional, ...CORE_PACKS].map(([stem, title, desc]) => {
+  document.getElementById("coreCards").innerHTML = [...Object.entries(familyPacks).filter(([k])=>cats[k]?.streams || (k.includes("ipv6") && cats[k])).map(([k,t])=>["playlists/"+k,t,
+    cats[k].streams ? "本轮专项媒体检测通过" : (statusObj.performance?.families?.["6"]?.tested ? "同步发布 · 本轮无入选线路" : "同步发布 · IPv6 未检测，订阅为空")]), ...regional, ...CORE_PACKS].map(([stem, title, desc]) => {
     const key = stem.replace("playlists/", "");
-    const cnt = stem === "live" ? (statusObj.published_streams || "-") : ((cats[key] && cats[key].streams) || "-");
+    const cnt = stem === "live" ? (statusObj.published_streams || "-") : (cats[key]?.streams ?? "-");
     const m3u = address(stem+".m3u"), txt = address(stem+".txt");
     return `<div class="card">
-      <h3><span>${esc(title)}</span><span class="badge ok">${cnt} 条</span></h3>
+      <h3><span>${esc(title)}</span><span class="badge ${cnt === 0 ? "" : "ok"}">${cnt} 条</span></h3>
       <div style="font-size:12px;color:var(--muted);">${esc(desc)}</div>
       <div style="display:flex;gap:6px;margin-top:4px;flex-wrap:wrap;">
         <button style="padding:5px 10px;font-size:12px;" onclick="copyText('${fixedBase}${stem}.m3u')">固定 M3U</button>
@@ -615,7 +619,8 @@ async function initPortal() {
     statusObj = JSON.parse((await fetchWithFallback("status.json")).text);
     const list = document.getElementById("listSelect");
     for (const [key,label] of Object.entries({...familyPacks,domestic:"国内优选",hongkong:"香港优选",hongkong_hq:"香港高清",hongkong_stable:"香港稳定版",hongkong_global:"香港与海外通用",overseas:"海外优选",global:"双区通用",domestic_hq:"国内高清",overseas_hq:"海外高清",domestic_stable:"国内稳定版",overseas_stable:"海外稳定版",global_stable:"双区稳定版"})) {
-      if(statusObj.categories?.[key]?.streams) list.add(new Option(label,"playlists/"+key));
+      const pack=statusObj.categories?.[key];
+      if(pack?.streams || (key.includes("ipv6") && pack)) list.add(new Option(label+(pack.streams ? "" : "（本轮为空）"),"playlists/"+key));
     }
     const dt = statusObj.updated_at ? new Date(statusObj.updated_at).toLocaleString("zh-CN", { hour12: false }) : "-";
     document.getElementById("stTime").textContent = dt;

@@ -224,6 +224,14 @@ def measure(batch):
     return stats, routes
 
 
+def check_pair(key,entries,m3u,txt):
+    expected=[e.url for e in entries]
+    feeds=[line for line in m3u.splitlines() if line and not line.startswith("#")]
+    plain=[line.partition(",")[2] for line in txt.splitlines() if line and not line.endswith(",#genre#")]
+    if expected!=feeds or expected!=plain or m3u.count("#EXTINF:")!=len(expected):
+        raise ValueError(f"Inconsistent IPv6 subscription: {key}")
+
+
 def publish(api, batch, cats, repo, branch, epg, performance):
     def allowed(e):
         return not api.is_ad_entry(e) and not api.is_adult_entry(e)
@@ -271,8 +279,11 @@ def publish(api, batch, cats, repo, branch, epg, performance):
         entries.sort(key=lambda e:(api.GROUP_ORDER.get(e.group,999),api.normalize_name(e.name),score(e)))
         stem = batch.root/"playlists"/key
         url = f"https://gcore.jsdelivr.net/gh/{repo}@{branch}/playlists/{key}.m3u"
-        api.atomic_write_text(stem.with_suffix(".m3u"),api.render_m3u(entries,url,epg))
-        api.atomic_write_text(stem.with_suffix(".txt"),api.render_txt(entries))
+        m3u,txt=api.render_m3u(entries,url,epg),api.render_txt(entries)
+        if key in KEYS and "ipv6" in key:
+            check_pair(key,entries,m3u,txt)
+        api.atomic_write_text(stem.with_suffix(".m3u"),m3u)
+        api.atomic_write_text(stem.with_suffix(".txt"),txt)
         cats[key]=dict(streams=len(entries),subscription_url=url)
     performance["families"]=stats
     batch.times["total"]=round(time.monotonic()-batch.start,2)

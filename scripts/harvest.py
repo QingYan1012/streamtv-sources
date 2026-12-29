@@ -16,6 +16,7 @@ import zlib
 import v4_engine as engine
 import source_insights as insights
 import ip_families
+import channel_guard
 
 MAX_TEXT = 12 * 1024 * 1024
 KEY = engine.url_stability_id
@@ -138,6 +139,8 @@ class Harvest:
         self.deferred_v6 = set()
         self.promoted = set()
         self.summary = {}
+        self.audit = {}
+        self.audited = {}
         self.epoch = int(os.getenv("STREAMTV_SLOT") or time.time()) // 21600
         self.review_path=root/"playlists"/".new-channel-checks.json"
         review=insights.read(self.review_path,{})
@@ -283,6 +286,10 @@ class Harvest:
                     if text:
                         if url in self.known:
                             self.known_bodies.add(self.body_hashes.get(url) or digest(text.encode()))
+                        body=self.body_hashes.get(url) or digest(text.encode())
+                        if body not in self.audited:
+                            self.audited[body]=channel_guard.audit(api,text)
+                        self.audit[url]=self.audited[body]
                         yield url,text
         self.times["downloads"] = round(time.monotonic()-self.start,2)
 
@@ -366,9 +373,12 @@ class Harvest:
             raw = score(ok[url],checked[url],unique[url],stable,fresh,seconds) if kind!="failed" and (checked[url] or url in self.ingested) else 0
             if url in copies and url not in self.manual:
                 raw *= .8
+            evidence=self.audit.get(url,{})
+            penalty=min(.8,evidence.get("blocked",0)/(10+evidence.get("total",0)))
+            raw *= 1-penalty
             low = checked[url]>=20 and (url in copies or ok[url]*10<checked[url]) and not unique[url]
             streak = old.get("low_yield",0)+1 if low else 0
-            rows[key] = dict(low_yield=streak,score=round(.6*old.get("score",raw)+.4*raw,4),
+            rows[key] = dict(low_yield=streak,filter_penalty=round(penalty,4),score=round(.6*old.get("score",raw)+.4*raw,4),
                              stable=round(stable,4),changed=changed,runs=old.get("runs",0)+1,
                              body=self.body_hashes.get(url,old.get("body")))
         if self.cache and self.cache.is_dir():
@@ -385,6 +395,7 @@ class Harvest:
             if url not in self.deferred_v6 and digest(url.encode()) not in self.results:
                 self.qualify(url,0,0)
         self.trials_file.write_text(json.dumps(self.results,separators=(",",":")),encoding="utf8")
+        self.summary["filtering"]=channel_guard.summary(self.audit)
         self.summary.update(observed=len(self.results),promoted=len(self.promoted))
         self.path.write_text(json.dumps(rows,separators=(",",":")),encoding="utf8")
         self.scores = {key:r["score"] for key,r in rows.items()}

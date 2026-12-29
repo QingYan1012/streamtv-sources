@@ -972,6 +972,7 @@ class ProbeBudget:
         self.started = 0
         self.retry_limit = retry_limit
         self.blocked_routes = set()
+        self.review_routes = {}
         self.timeouts = []
         self.failures = collections.Counter()
 
@@ -1059,7 +1060,7 @@ def _run_partition(task):
         return passed, recovered
 
     passed, recovered = asyncio.run(scan())
-    return passed, budget.started, retry.started, recovered, budget.failures, budget.blocked_routes | retry.blocked_routes
+    return passed, budget.started, retry.started, recovered, budget.failures, budget.blocked_routes | retry.blocked_routes, budget.review_routes | retry.review_routes
 
 
 def probe_window(count, workers):
@@ -1123,8 +1124,9 @@ def run_probes(entries, probe, timeout, workers, deadline):
     attempts = recovered = 0
     failures = collections.Counter()
     import channel_guard
-    for task, (ok, started, retries, saved, errors, blocked) in zip(tasks, results):
+    for task, (ok, started, retries, saved, errors, blocked, review) in zip(tasks, results):
         channel_guard.merge_evidence(blocked)
+        channel_guard.merge_review(review)
         passed.extend(ok)
         failures.update(errors)
         checked.update(e.url for e in task[0][:started])
