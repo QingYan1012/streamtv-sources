@@ -1,9 +1,7 @@
 #EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/shandong.m3u"
-#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86%E5%A4%AE%E8%A7%86.png" x-bitrate="3821kbps" x-resolution="1920x1080" group-title="央视频道",山东卫视【央视】
-http://115.29.242.38:9008/relay/ysp-sdws.m3u8
-#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86%E5%A4%AE%E8%A7%86%E9%A2%91.png" x-bitrate="3245kbps" x-resolution="1920x1080" group-title="央视频道",山东卫视【央视频】
-http://180.130.116.166:8110/relay/ysp-sdws.m3u8
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86%E5%A4%AE%E8%A7%86%E9%A2%91.png" x-bitrate="3902kbps" x-resolution="1920x1080" group-title="央视频道",山东卫视【央视频】
+http://114.66.28.184:28804/relay/ysp-sdws.m3u8
 #EXTINF:-1 tvg-name="[BD]山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/bd%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="4000kbps" x-resolution="1280x720" group-title="卫视频道",[BD]山东卫视
 https://epg.pw/stream/4a343c7c4de4157d46c357cae28382364d74d1884942cf09bd212bfce4beeb7b.m3u8
 #EXTINF:-1 tvg-name="山东教育卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",山东教育卫视
@@ -13,13 +11,15 @@ http://39.77.157.208:4002/rtp/239.253.254.59:8000
 #EXTINF:-1 tvg-name="山东教育卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",山东教育卫视
 http://42.237.222.218:8899/rtp/225.1.4.164:1205
 #EXTINF:-1 tvg-name="山东教育卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",山东教育卫视
-http://223.10.164.163:8459/rtp/239.1.1.74:8074
+http://124.64.223.62:8686/rtp/239.3.1.52:4120
+#EXTINF:-1 tvg-name="山东教育卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="卫视频道",山东教育卫视
+http://123.112.181.227:4022/rtp/239.3.1.52:4120
 #EXTINF:-1 tvg-name="山东教育卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="卫视频道",山东教育卫视
 http://121.29.90.151:7077/rtp/239.253.92.106:6135
 #EXTINF:-1 tvg-name="山东教育卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",山东教育卫视
-http://202.99.136.208:8188/rtp/239.253.92.106:6135
-#EXTINF:-1 tvg-name="山东教育卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",山东教育卫视
 http://111.122.65.130:4000/rtp/238.255.2.79:5999
+#EXTINF:-1 tvg-name="山东教育卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",山东教育卫视
+http://202.99.136.208:8188/rtp/239.253.92.106:6135
 #EXTINF:-1 tvg-name="山东教育卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",山东教育卫视
 http://39.77.161.195:4002/rtp/239.253.254.59:8000
 #EXTINF:-1 tvg-name="山东教育卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="卫视频道",山东教育卫视
@@ -27,71 +27,69 @@ http://171.213.202.1:8188/udp/239.94.0.106:5140
 #EXTINF:-1 tvg-name="山东教育卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",山东教育卫视
 http://39.77.162.51:4002/rtp/239.253.254.59:8000
 #EXTINF:-1 tvg-name="山东教育卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",山东教育卫视
+http://ddns.55682750.xyz:18888/udp/239.94.0.106:5140
+#EXTINF:-1 tvg-name="山东教育卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",山东教育卫视
 http://vpn.ydcb.top:40000/udp/239.94.0.106:5140
 #EXTINF:-1 tvg-name="山东教育卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",山东教育卫视
 http://39.77.156.13:4002/rtp/239.253.254.59:8000
 #EXTINF:-1 tvg-name="山东教育卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",山东教育卫视
 http://27.223.9.202:4001/rtp/239.253.254.59:8000
-#EXTINF:-1 tvg-name="山东教育卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86.png" x-bitrate="4198kbps" x-resolution="720x576" group-title="卫视频道",山东教育卫视
+#EXTINF:-1 tvg-name="山东教育卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86.png" x-bitrate="4198kbps" x-resolution="1280x720" group-title="卫视频道",山东教育卫视
 http://204.12.221.218:8181/3m1080p/sdjy.m3u8
-#EXTINF:-1 tvg-name="山东教育卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",山东教育卫视
-http://124.64.223.62:8686/rtp/239.3.1.52:4120
-#EXTINF:-1 tvg-name="山东教育卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",山东教育卫视
-http://123.112.181.227:4022/rtp/239.3.1.52:4120
 #EXTINF:-1 tvg-name="山东教育卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",山东教育卫视
 http://171.213.211.193:8188/udp/239.94.0.106:5140
 #EXTINF:-1 tvg-name="山东教育卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86.png" x-resolution="720x576" group-title="卫视频道",山东教育卫视
 http://106.120.39.118:4022/rtp/225.1.8.190:4120
 #EXTINF:-1 tvg-name="山东教育卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",山东教育卫视
 http://171.105.179.47:4022/udp/239.81.0.93:4056
-#EXTINF:-1 tvg-name="山东教育卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",山东教育卫视
-http://ddns.55682750.xyz:18888/udp/239.94.0.106:5140
-#EXTINF:-1 tvg-name="山东教育卫视HD" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86hd.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",山东教育卫视HD
-http://222.92.158.110:9889/rtp/239.49.0.252:8000
+#EXTINF:-1 tvg-name="山东教育卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86.png" x-resolution="720x576" group-title="卫视频道",山东教育卫视
+http://111.196.133.116:20000/rtp/239.3.1.52:4120
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="1920x1080" group-title="卫视频道",山东卫视
 http://204.12.221.218:8181/3m1080p/sdws.m3u8
-#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="1920x1080" group-title="卫视频道",山东卫视
-http://198.204.228.26/live/sdws4k.m3u8
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="1920x1080" group-title="卫视频道",山东卫视
 http://192.187.124.34:81/live/sdws4k.m3u8
-#EXTINF:-1 tvg-id="120" tvg-name="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="1280x720" group-title="卫视频道",山东卫视
+#EXTINF:-1 tvg-id="120" tvg-name="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="1920x1080" group-title="卫视频道",山东卫视
 http://173.208.212.130:8181/1080p/sdwshd.m3u8
 #EXTINF:-1 tvg-id="122" tvg-name="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="卫视频道",山东卫视
 http://218.104.239.114:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="1280x720" group-title="卫视频道",山东卫视
+http://198.204.228.26/live/sdws4k.m3u8
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="1920x1080" group-title="卫视频道",山东卫视
 http://59.172.112.202:8000/hls/27/index.m3u8
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="1920x1080" group-title="卫视频道",山东卫视
 http://sagrad.org:8181/3m1080p/sdws.m3u8
-#EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="11035kbps" x-resolution="1920x1080" group-title="卫视频道",山东卫视
+#EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="11219kbps" x-resolution="1920x1080" group-title="卫视频道",山东卫视
 http://111.61.236.247:9081/hls/31/index.m3u8
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="11080kbps" x-resolution="1920x1080" group-title="卫视频道",山东卫视
 http://183.11.239.36:808/hls/43/index.m3u8
-#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="10698kbps" x-resolution="1920x1080" group-title="卫视频道",山东卫视
-http://27.129.145.110:4433/hls/31/index.m3u8
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="9565kbps" x-resolution="1920x1080" group-title="卫视频道",山东卫视
 http://118.122.144.115:8888/newlive/live/hls/35/live.m3u8
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="9000kbps" x-resolution="1920x1080" group-title="卫视频道",山东卫视
 http://112.123.243.37:50085/tsfile/live/0122_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="8803kbps" x-resolution="1920x1080" group-title="卫视频道",山东卫视
 http://221.221.137.78:8000/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="8341kbps" x-resolution="1920x1080" group-title="卫视频道",山东卫视
-http://221.226.51.220:50081/newlive/live/hls/34/live.m3u8
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="8801kbps" x-resolution="1920x1080" group-title="卫视频道",山东卫视
+http://120.238.84.45:9901/tsfile/live/1052_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="8065kbps" x-resolution="1920x1080" group-title="卫视频道",山东卫视
 http://222.90.21.30:9901/hls/26/index.m3u8
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="8362kbps" x-resolution="1920x1080" group-title="卫视频道",山东卫视
+http://221.226.51.220:50081/newlive/live/hls/34/live.m3u8
 #EXTINF:-1 tvg-id="162" tvg-name="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",山东卫视
 http://39.77.162.51:4002/rtp/239.253.254.78:8000
 #EXTINF:-1 tvg-id="75" tvg-name="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",山东卫视
 http://39.77.156.13:4002/rtp/239.253.254.78:8000
-#EXTINF:-1 tvg-id="60" tvg-name="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",山东卫视
-http://111.122.65.130:4000/rtp/238.255.2.97:5999
 #EXTINF:-1 tvg-id="77" tvg-name="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",山东卫视
 http://39.77.22.38:4002/rtp/239.253.254.78:8000
-#EXTINF:-1 tvg-id="59" tvg-name="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",山东卫视
-http://171.105.179.47:4022/udp/239.81.0.114:4056
+#EXTINF:-1 tvg-id="60" tvg-name="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",山东卫视
+http://111.122.65.130:4000/rtp/238.255.2.97:5999
+#EXTINF:-1 tvg-id="85" tvg-name="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",山东卫视
+http://27.223.9.202:4001/rtp/239.253.254.78:8000
 #EXTINF:-1 tvg-name="💚山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%F0%9F%92%9A%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" x-bitrate="8383kbps" x-resolution="1920x1080" group-title="卫视频道",💚山东卫视
 http://zh.sqitv.com:888/hls/49/index.m3u8
-#EXTINF:-1 tvg-name="山东卫视HD" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86hd.png" group-title="卫视频道",山东卫视HD
-http://222.92.158.110:9889/rtp/239.49.8.7:9306
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86%E9%A3%9E%E7%89%9B%E7%9B%B4%E6%92%AD.png" x-bitrate="3262kbps" x-resolution="1920x1080" group-title="卫视频道",山东卫视【飞牛直播】
+https://zhibo.matouyun.com:16666/sdws.m3u8
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86hd.png" group-title="卫视频道",山东卫视HD
+http://222.92.158.109:9889/rtp/239.49.8.7:9306
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视HD" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86hd.png" group-title="卫视频道",山东卫视HD
 http://222.92.94.26:9889/rtp/239.49.8.7:9306
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://live.fanmingming.com/tv/山东卫视.png" x-bitrate="9001kbps" x-resolution="1920x1080" group-title="卫视频道",山东卫视 [匹配: e.xml]
@@ -100,38 +98,36 @@ http://222.134.245.16:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=
 http://123.115.207.84:5001/iqilu-sdtv
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86%E5%B1%B1%E4%B8%9C.png" x-bitrate="5448kbps" x-resolution="1920x1080" group-title="卫视频道",山东卫视【山东】
 http://114.66.28.184:28804/iqilu-sdtv
-#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86%E5%B1%B1%E4%B8%9C.png" x-bitrate="5899kbps" x-resolution="1920x1080" group-title="卫视频道",山东卫视【山东】
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86%E5%B1%B1%E4%B8%9C.png" x-bitrate="6816kbps" x-resolution="1920x1080" group-title="卫视频道",山东卫视【山东】
 http://a.shushan.win:1905/iqilu-sdtv
-#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86%E5%B1%B1%E4%B8%9C.png" x-bitrate="5385kbps" x-resolution="1920x1080" group-title="卫视频道",山东卫视【山东】
-http://116.230.255.241:4010/iqilu-sdtv
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86%E5%B1%B1%E4%B8%9C.png" x-bitrate="5727kbps" x-resolution="1920x1080" group-title="卫视频道",山东卫视【山东】
 https://tv.ygo233.top/iqilu-sdtv
-#EXTINF:-1 tvg-name="山东卫视移动" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86%E7%A7%BB%E5%8A%A8.png" x-bitrate="4308kbps" x-resolution="1920x1080" group-title="卫视频道",山东卫视移动
-http://39.165.39.49:85/tsfile/live/1133_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86%E5%B1%B1%E4%B8%9C.png" x-bitrate="5928kbps" x-resolution="1920x1080" group-title="卫视频道",山东卫视【山东】
+http://116.230.255.241:4010/iqilu-sdtv
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86%E5%A4%AE%E5%8D%AB%E5%BF%AB%E6%92%AD.png" x-resolution="1920x1080" group-title="卫视频道",山东卫视【央卫快播】
 http://103.38.82.178:5009/hls/1099366.m3u8
 #EXTINF:-1 tvg-id="138" tvg-name="山东卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="1920x1080" group-title="4K/超高清",山东卫视4K
 http://192.151.150.154/live/sdws4k.m3u8
-#EXTINF:-1 tvg-id="山东卫视4K" tvg-name="山东卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="1280x720" group-title="4K/超高清",山东卫视4K
+#EXTINF:-1 tvg-id="山东卫视4K" tvg-name="山东卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="1920x1080" group-title="4K/超高清",山东卫视4K
 http://173.208.212.130:8181/1080p/sdws4k.m3u8
-#EXTINF:-1 tvg-id="山东卫视 4K" tvg-name="山东卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",山东卫视4K
-http://61.145.188.90:50055/udp/239.77.0.61:5146
 #EXTINF:-1 tvg-name="山东卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",山东卫视4K
 http://111.122.65.130:4000/rtp/238.255.2.130:5999
 #EXTINF:-1 tvg-id="山东卫视4K" tvg-name="山东卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",山东卫视4K
 http://111.193.235.136:23234/rtp/239.3.1.144:3005
 #EXTINF:-1 tvg-id="山东卫视 4K" tvg-name="山东卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",山东卫视4K
 http://124.165.232.26:8083/rtp/226.0.1.251:2124
+#EXTINF:-1 tvg-name="山东卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="1920x1080" group-title="4K/超高清",山东卫视4K
+http://38.75.136.137:98/gslb/dsdqbv/sdws4k.m3u8?auth=test20251009
+#EXTINF:-1 tvg-id="山东卫视 4K" tvg-name="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",山东卫视4K
+http://61.145.188.90:60033/udp/239.77.0.61:5146
 #EXTINF:-1 tvg-id="山东卫视 4K" tvg-name="山东卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",山东卫视4K
 http://121.10.7.16:4000/udp/239.77.0.61:5146
 #EXTINF:-1 tvg-name="山东卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",山东卫视4K
-http://180.154.73.187:58888/rtp/233.18.204.228:5140
-#EXTINF:-1 tvg-name="山东卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",山东卫视4K
 http://171.213.202.1:8188/udp/239.94.0.120:5140
+#EXTINF:-1 tvg-name="山东卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",山东卫视4K
+http://180.154.73.187:58888/rtp/233.18.204.228:5140
 #EXTINF:-1 tvg-name="山东卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="720x576" group-title="4K/超高清",山东卫视4K
 http://60.13.52.236:65500/newlive/live/hls/27/live.m3u8
-#EXTINF:-1 tvg-name="山东卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="1280x720" group-title="4K/超高清",山东卫视4K
-http://38.75.136.137:98/gslb/dsdqbv/sdws4k.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="山东卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",山东卫视4K
 http://njbobo.mycloudnas.com:4022/udp/239.49.1.72:8000
 #EXTINF:-1 tvg-id="山东卫视4K" tvg-name="山东卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",山东卫视4K
@@ -144,44 +140,42 @@ http://171.213.181.190:4022/udp/239.94.0.120:5140
 http://171.213.207.216:8188/udp/239.94.0.120:5140
 #EXTINF:-1 tvg-name="山东卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",山东卫视4K
 http://171.213.229.39:8188/udp/239.94.0.120:5140
-#EXTINF:-1 tvg-id="山东卫视 4K" tvg-name="山东卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",山东卫视4K
-http://222.92.94.26:9889/rtp/239.49.1.72:8000
-#EXTINF:-1 tvg-id="山东卫视4K" tvg-name="山东卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="1920x1080" group-title="4K/超高清",山东卫视4K
-http://111.230.238.223:1905/u/hukQA3yBfGka2ir5SWppdiN0/relay/ysp-sdws.m3u8
 #EXTINF:-1 tvg-name="山东卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",山东卫视4K
 http://183.222.15.202:4321/rtp/239.11.0.91:5140
+#EXTINF:-1 tvg-id="山东卫视4K超高清" tvg-name="山东卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",山东卫视4K
+http://125.94.180.48:8686/rtp/239.77.0.61:5146
+#EXTINF:-1 tvg-name="山东卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",山东卫视4K
+http://171.213.211.193:8188/udp/239.94.0.120:5140
 #EXTINF:-1 tvg-id="山东体育" tvg-name="山东体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E4%BD%93%E8%82%B2.png" x-bitrate="9003kbps" x-resolution="1920x1080" group-title="体育赛事",山东体育
 http://222.134.245.16:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="山东体育频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="体育赛事",山东体育频道
-http://144.255.36.236:8288/udp/239.21.1.141:5002
+http://144.255.36.236:8288/rtp/239.21.1.141:5002
 #EXTINF:-1 tvg-name="山东体育频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="体育赛事",山东体育频道
 http://123.168.210.194:6777/rtp/239.21.1.141:5002
-#EXTINF:-1 tvg-name="山东体育频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="体育赛事",山东体育频道
-http://144.255.36.236:8288/rtp/239.21.1.141:5002
+#EXTINF:-1 tvg-id="山东体育休闲" tvg-name="山东体育休闲" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/山东体育休闲.png" x-bitrate="9001kbps" x-resolution="1920x1080" group-title="体育赛事",山东体育休闲
+http://144.123.165.186:9901/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="山东体育休闲" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/山东体育.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="体育赛事",山东体育休闲
 http://39.77.157.208:4002/rtp/239.253.254.22:8000
 #EXTINF:-1 tvg-name="山东体育休闲" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/山东体育.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="体育赛事",山东体育休闲
-http://39.77.162.51:4002/rtp/239.253.254.22:8000
-#EXTINF:-1 tvg-name="山东体育休闲" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/山东体育.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="体育赛事",山东体育休闲
 http://39.77.156.13:4002/rtp/239.253.254.22:8000
+#EXTINF:-1 tvg-name="山东体育休闲" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/山东体育.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="体育赛事",山东体育休闲
+http://39.77.162.51:4002/rtp/239.253.254.22:8000
 #EXTINF:-1 tvg-name="山东体育休闲" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/山东体育.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="体育赛事",山东体育休闲
 http://39.77.22.38:4002/rtp/239.253.254.22:8000
 #EXTINF:-1 tvg-name="山东体育休闲" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/山东体育休闲.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="体育赛事",山东体育休闲
 http://27.223.9.202:4001/rtp/239.253.254.22:8000
-#EXTINF:-1 tvg-name="山东体育休闲" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/山东体育.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="体育赛事",山东体育休闲
-http://39.77.161.195:4002/rtp/239.253.254.22:8000
 #EXTINF:-1 tvg-name="山东体育休闲" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/山东体育休闲.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="体育赛事",山东体育休闲
 http://112.225.12.74:22222/rtp/239.253.254.22:8000
-#EXTINF:-1 tvg-id="山东体育休闲" tvg-name="山东体育休闲" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/山东体育休闲.png" x-bitrate="9001kbps" x-resolution="1920x1080" group-title="体育赛事",山东体育休闲
-http://144.123.165.186:9901/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="山东体育休闲" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/山东体育.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="体育赛事",山东体育休闲
+http://39.77.161.195:4002/rtp/239.253.254.22:8000
 #EXTINF:-1 tvg-name="山东体育休闲" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/山东体育.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="体育赛事",山东体育休闲
 http://39.77.158.102:4002/rtp/239.253.254.22:8000
 #EXTINF:-1 tvg-id="山东体育休闲频道" tvg-name="山东体育休闲频道" tvg-logo="https://gcore.jsdelivr.net/gh/jingzhonghua552/iptv-vstv@main/logos/_txt_dc40d890.png" x-bitrate="1297kbps" x-resolution="960x540" group-title="体育赛事",山东体育休闲频道
 https://live.laobaitv.net/qilu/24587
-#EXTINF:-1 tvg-id="山东体育休闲" tvg-name="山东体育休闲" tvg-logo="http://123.115.207.84:5001/logo-cache/d8a16b51b2eb8ac59d45.png?v=1798115527328&from=source" x-bitrate="1282kbps" x-resolution="960x540" group-title="体育赛事",山东体育休闲【山东】
-http://123.115.207.84:5001/iqilu-typd
-#EXTINF:-1 tvg-id="山东体育休闲" tvg-name="山东体育休闲" tvg-logo="http://114.66.28.184:28804/logo-cache/d8a16b51b2eb8ac59d45.png?v=1798265323164&from=source" x-bitrate="1252kbps" x-resolution="960x540" group-title="体育赛事",山东体育休闲【山东】
+#EXTINF:-1 tvg-id="山东体育休闲" tvg-name="山东体育休闲" tvg-logo="http://114.66.28.184:28804/logo-cache/d8a16b51b2eb8ac59d45.png?v=1798265323164&from=source" x-bitrate="1319kbps" x-resolution="960x540" group-title="体育赛事",山东体育休闲【山东】
 http://114.66.28.184:28804/iqilu-typd
+#EXTINF:-1 tvg-id="山东体育休闲" tvg-name="山东体育休闲" tvg-logo="http://123.115.207.84:5001/logo-cache/d8a16b51b2eb8ac59d45.png?v=1798115527328&from=source" x-bitrate="1343kbps" x-resolution="960x540" group-title="体育赛事",山东体育休闲【山东】
+http://123.115.207.84:5001/iqilu-typd
 #EXTINF:-1 tvg-id="山东体育休闲" tvg-name="山东体育休闲" tvg-logo="https://tv.ygo233.top/logo-cache/d8a16b51b2eb8ac59d45.png?v=1797879794991&from=source" x-bitrate="1293kbps" x-resolution="960x540" group-title="体育赛事",山东体育休闲【山东】
 https://tv.ygo233.top/iqilu-typd
 #EXTINF:-1 tvg-id="山东体育休闲" tvg-name="山东体育休闲" tvg-logo="http://116.230.255.241:4010/logo-cache/d8a16b51b2eb8ac59d45.png?v=1798473024382&from=source" x-bitrate="1312kbps" x-resolution="960x540" group-title="体育赛事",山东体育休闲【山东】
@@ -190,8 +184,10 @@ http://116.230.255.241:4010/iqilu-typd
 http://120.33.232.246:5000/iqilu-typd
 #EXTINF:-1 tvg-id="山东体育休闲" tvg-name="山东体育休闲" tvg-logo="http://a.shushan.win:1905/logo-cache/d8a16b51b2eb8ac59d45.png?v=1797549218615&from=source" x-bitrate="1325kbps" x-resolution="960x540" group-title="体育赛事",山东体育休闲【体育】
 http://a.shushan.win:1905/iqilu-typd
-#EXTINF:-1 tvg-id="山东少儿" tvg-name="山东少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B1%B1%E4%B8%9C%E5%B0%91%E5%84%BF.png" x-bitrate="9001kbps" x-resolution="1920x1080" group-title="少儿动画",山东少儿
+#EXTINF:-1 tvg-id="山东少儿" tvg-name="山东少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%B0%91%E5%84%BF.png" x-bitrate="9001kbps" x-resolution="1920x1080" group-title="少儿动画",山东少儿
 http://144.123.165.186:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="山东少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%B0%91%E5%84%BF.png" x-bitrate="9003kbps" x-resolution="1920x1080" group-title="少儿动画",山东少儿
+http://223.78.65.165:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="201" tvg-name="山东少儿频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E5%B0%91%E5%84%BF.png" x-bitrate="10732kbps" x-resolution="1920x1080" group-title="少儿动画",山东少儿频道
 http://120.224.84.170:8085/hls/10/index.m3u8
 #EXTINF:-1 tvg-id="201" tvg-name="山东少儿频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E5%B0%91%E5%84%BF.png" x-bitrate="10760kbps" x-resolution="1920x1080" group-title="少儿动画",山东少儿频道
@@ -199,62 +195,58 @@ http://111.14.186.11:5009/hls/24/index.m3u8
 #EXTINF:-1 tvg-name="山东少儿频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E5%B0%91%E5%84%BF.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",山东少儿频道
 http://39.77.157.208:4002/rtp/239.253.254.25:8000
 #EXTINF:-1 tvg-name="山东少儿频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E5%B0%91%E5%84%BF.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",山东少儿频道
+http://39.77.162.51:4002/rtp/239.253.254.25:8000
+#EXTINF:-1 tvg-name="山东少儿频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E5%B0%91%E5%84%BF.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",山东少儿频道
 http://39.77.156.13:4002/rtp/239.253.254.25:8000
 #EXTINF:-1 tvg-name="山东少儿频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E5%B0%91%E5%84%BF.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",山东少儿频道
 http://39.77.22.38:4002/rtp/239.253.254.25:8000
-#EXTINF:-1 tvg-name="山东少儿频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E5%B0%91%E5%84%BF.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",山东少儿频道
-http://39.77.162.51:4002/rtp/239.253.254.25:8000
 #EXTINF:-1 tvg-name="山东少儿频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E5%B0%91%E5%84%BF.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",山东少儿频道
 http://27.223.9.202:4001/rtp/239.253.254.25:8000
 #EXTINF:-1 tvg-name="山东少儿频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/山东少儿.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",山东少儿频道
 http://39.77.161.195:4002/rtp/239.253.254.25:8000
 #EXTINF:-1 tvg-name="山东少儿频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E5%B0%91%E5%84%BF.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",山东少儿频道
-http://144.255.36.236:8288/rtp/239.21.1.208:5002
-#EXTINF:-1 tvg-name="山东少儿频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E5%B0%91%E5%84%BF.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",山东少儿频道
-http://112.225.12.74:22222/rtp/239.253.254.25:8000
+http://144.255.36.236:8288/udp/239.21.1.208:5002
 #EXTINF:-1 tvg-name="山东少儿频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E5%B0%91%E5%84%BF.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",山东少儿频道
 http://123.168.210.194:6777/rtp/239.21.1.208:5002
+#EXTINF:-1 tvg-name="山东少儿频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E5%B0%91%E5%84%BF.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",山东少儿频道
+http://112.225.12.74:22222/rtp/239.253.254.25:8000
 #EXTINF:-1 tvg-name="山东少儿频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E5%B0%91%E5%84%BF.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="少儿动画",山东少儿频道
 http://39.77.158.102:4002/rtp/239.253.254.25:8000
 #EXTINF:-1 tvg-name="山东少儿频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E5%B0%91%E5%84%BF.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",山东少儿频道
-http://144.255.40.58:4022/rtp/239.21.1.208:5002
-#EXTINF:-1 tvg-name="山东少儿频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E5%B0%91%E5%84%BF.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",山东少儿频道
-http://144.255.36.236:8288/udp/239.21.1.208:5002
-#EXTINF:-1 tvg-id="山东少儿" tvg-name="山东少儿" tvg-logo="http://123.115.207.84:5001/logo-cache/cfec6bcf4b8dba4be9de.png?v=1798115527328&from=source" x-bitrate="6164kbps" x-resolution="1920x1080" group-title="少儿动画",山东少儿【山东】
-http://123.115.207.84:5001/iqilu-sepd
+http://144.255.36.236:8288/rtp/239.21.1.208:5002
 #EXTINF:-1 tvg-id="山东少儿" tvg-name="山东少儿" tvg-logo="http://114.66.28.184:28804/logo-cache/cfec6bcf4b8dba4be9de.png?v=1798265323164&from=source" x-bitrate="6179kbps" x-resolution="1920x1080" group-title="少儿动画",山东少儿【山东】
 http://114.66.28.184:28804/iqilu-sepd
-#EXTINF:-1 tvg-id="山东少儿" tvg-name="山东少儿" tvg-logo="https://tv.ygo233.top/logo-cache/cfec6bcf4b8dba4be9de.png?v=1797879794991&from=source" x-bitrate="5395kbps" x-resolution="1920x1080" group-title="少儿动画",山东少儿【山东】
-https://tv.ygo233.top/iqilu-sepd
-#EXTINF:-1 tvg-id="山东少儿" tvg-name="山东少儿" tvg-logo="http://116.230.255.241:4010/logo-cache/cfec6bcf4b8dba4be9de.png?v=1798473024382&from=source" x-bitrate="5694kbps" x-resolution="1920x1080" group-title="少儿动画",山东少儿【山东】
+#EXTINF:-1 tvg-id="山东少儿" tvg-name="山东少儿" tvg-logo="http://123.115.207.84:5001/logo-cache/cfec6bcf4b8dba4be9de.png?v=1798115527328&from=source" x-bitrate="6164kbps" x-resolution="1920x1080" group-title="少儿动画",山东少儿【山东】
+http://123.115.207.84:5001/iqilu-sepd
+#EXTINF:-1 tvg-id="山东少儿" tvg-name="山东少儿" tvg-logo="http://116.230.255.241:4010/logo-cache/cfec6bcf4b8dba4be9de.png?v=1798473024382&from=source" x-bitrate="5900kbps" x-resolution="1920x1080" group-title="少儿动画",山东少儿【山东】
 http://116.230.255.241:4010/iqilu-sepd
+#EXTINF:-1 tvg-id="山东少儿" tvg-name="山东少儿" tvg-logo="https://tv.ygo233.top/logo-cache/cfec6bcf4b8dba4be9de.png?v=1797879794991&from=source" x-bitrate="5602kbps" x-resolution="1920x1080" group-title="少儿动画",山东少儿【山东】
+https://tv.ygo233.top/iqilu-sepd
 #EXTINF:-1 tvg-id="山东少儿" tvg-name="山东少儿" tvg-logo="http://a.shushan.win:1905/logo-cache/cfec6bcf4b8dba4be9de.png?v=1797549218615&from=source" x-bitrate="5631kbps" x-resolution="1920x1080" group-title="少儿动画",山东少儿【少儿】
 http://a.shushan.win:1905/iqilu-sepd
 #EXTINF:-1 tvg-id="安丘新闻综合" tvg-name="安丘新闻综合" tvg-logo="http://116.230.255.241:4010/logo-cache/c07828f67eade785ef37.jpg?v=1797954625081&from=source" x-bitrate="5058kbps" x-resolution="1920x1080" group-title="新闻财经",安丘新闻综合【山东-潍坊】
 http://116.230.255.241:4010/sdcounty-137-3
 #EXTINF:-1 tvg-id="博山新闻" tvg-name="博山新闻" tvg-logo="http://116.230.255.241:4010/logo-cache/e3eb0e8239c3bce7b24f.jpg?v=1797954625081&from=source" x-bitrate="404kbps" x-resolution="1280x720" group-title="新闻财经",博山新闻【山东-淄博】
 http://116.230.255.241:4010/sdcounty-17-8
-#EXTINF:-1 tvg-id="东明新闻综合" tvg-name="东明新闻综合" tvg-logo="http://116.230.255.241:4010/logo-cache/751a62996de654c82eb0.jpg?v=1798041023898&from=source" x-bitrate="1246kbps" x-resolution="1280x720" group-title="新闻财经",东明新闻综合【山东-菏泽】
-http://116.230.255.241:4010/sdcounty-111-2
-#EXTINF:-1 tvg-id="东营科教" tvg-name="东营科教" tvg-logo="http://116.230.255.241:4010/logo-cache/a96cd80a9ed4c0d40078.png?v=1797954625081&from=source" x-bitrate="4534kbps" x-resolution="800x480" group-title="新闻财经",东营科教【山东-东营】
-http://116.230.255.241:4010/sdcounty-537-7
 #EXTINF:-1 tvg-id="东营区科教影视" tvg-name="东营区科教影视" x-bitrate="1111kbps" x-resolution="848x480" group-title="新闻财经",东营区科教影视【山东-东营】
 http://116.230.255.241:4010/sdcounty-163-7
+#EXTINF:-1 tvg-id="东营区新闻综合" tvg-name="东营区新闻综合" x-bitrate="799kbps" x-resolution="848x480" group-title="新闻财经",东营区新闻综合【山东-东营】
+http://116.230.255.241:4010/sdcounty-163-5
+#EXTINF:-1 tvg-id="东营新闻综合" tvg-name="东营新闻综合" tvg-logo="http://116.230.255.241:4010/logo-cache/ad1f2bbafc5f3f3056ae.png?v=1797954625081&from=source" x-bitrate="4046kbps" x-resolution="1920x1080" group-title="新闻财经",东营新闻综合【山东-东营】
+http://116.230.255.241:4010/sdcounty-537-1
 #EXTINF:-1 tvg-id="德州新闻综合" tvg-name="德州新闻综合" tvg-logo="http://116.230.255.241:4010/logo-cache/0ac243c2b3ea202c3236.jpg?v=1797954625081&from=source" x-bitrate="3049kbps" x-resolution="1920x1080" group-title="新闻财经",德州新闻综合【山东-德州】
 http://116.230.255.241:4010/sdcounty-179-1
-#EXTINF:-1 tvg-id="高密新闻综合" tvg-name="高密新闻综合" tvg-logo="http://116.230.255.241:4010/logo-cache/14ef68386972b4a33427.jpg?v=1797983422012&from=source" x-bitrate="1989kbps" x-resolution="1920x1080" group-title="新闻财经",高密新闻综合【山东-潍坊】
+#EXTINF:-1 tvg-id="高密新闻综合" tvg-name="高密新闻综合" tvg-logo="http://116.230.255.241:4010/logo-cache/14ef68386972b4a33427.jpg?v=1797983422012&from=source" x-bitrate="2002kbps" x-resolution="1920x1080" group-title="新闻财经",高密新闻综合【山东-潍坊】
 http://116.230.255.241:4010/sdcounty-71-24
-#EXTINF:-1 tvg-id="广饶科教文艺" tvg-name="广饶科教文艺" tvg-logo="http://116.230.255.241:4010/logo-cache/0d42f5a07f52ba98c6f8.png?v=1797954625081&from=source" x-bitrate="7370kbps" x-resolution="1920x1080" group-title="新闻财经",广饶科教文艺【山东-东营】
+#EXTINF:-1 tvg-id="广饶科教文艺" tvg-name="广饶科教文艺" tvg-logo="http://116.230.255.241:4010/logo-cache/0d42f5a07f52ba98c6f8.png?v=1797954625081&from=source" x-bitrate="7886kbps" x-resolution="1920x1080" group-title="新闻财经",广饶科教文艺【山东-东营】
 http://116.230.255.241:4010/sdcounty-237-5
 #EXTINF:-1 tvg-id="广饶新闻综合" tvg-name="广饶新闻综合" tvg-logo="http://116.230.255.241:4010/logo-cache/f371d31bc337326b8d62.png?v=1797954625081&from=source" x-bitrate="7833kbps" x-resolution="1920x1080" group-title="新闻财经",广饶新闻综合【山东-东营】
 http://116.230.255.241:4010/sdcounty-237-1
-#EXTINF:-1 tvg-name="济南新闻" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",济南新闻
-http://144.255.36.236:8288/rtp/239.21.1.62:5002
 #EXTINF:-1 tvg-name="济南新闻" x-bitrate="6500kbps" x-resolution="720x576" group-title="新闻财经",济南新闻
 http://123.168.210.194:6777/rtp/239.21.1.62:5002
-#EXTINF:-1 tvg-name="济南新闻" x-resolution="720x576" group-title="新闻财经",济南新闻
-http://144.255.40.58:4022/rtp/239.21.1.62:5002
-#EXTINF:-1 tvg-name="济南新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/济南新闻综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",济南新闻综合
+#EXTINF:-1 tvg-name="济南新闻" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",济南新闻
+http://144.255.36.236:8288/rtp/239.21.1.62:5002
+#EXTINF:-1 tvg-name="济南新闻综合频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/济南新闻综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",济南新闻综合
 http://144.255.36.236:8288/udp/239.21.1.94:5002
 #EXTINF:-1 tvg-name="济南新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/济南新闻综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",济南新闻综合
 http://wp.webzx.net:5050/udp/239.253.242.254:8000
@@ -262,45 +254,49 @@ http://wp.webzx.net:5050/udp/239.253.242.254:8000
 http://123.168.210.194:6777/rtp/239.21.1.94:5002
 #EXTINF:-1 tvg-name="济南新闻综合频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/济南新闻综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",济南新闻综合频道
 http://144.255.36.236:8288/rtp/239.21.1.94:5002
-#EXTINF:-1 tvg-name="济南新闻综合频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/济南新闻综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",济南新闻综合频道
-http://144.255.40.58:4022/rtp/239.21.1.94:5002
-#EXTINF:-1 tvg-id="乐陵新闻综合" tvg-name="乐陵新闻综合" tvg-logo="http://116.230.255.241:4010/logo-cache/1b7160802d6311eb365e.jpg?v=1797954625081&from=source" x-bitrate="1434kbps" x-resolution="1920x1080" group-title="新闻财经",乐陵新闻综合【山东-德州】
+#EXTINF:-1 tvg-id="乐陵新闻综合" tvg-name="乐陵新闻综合" tvg-logo="http://116.230.255.241:4010/logo-cache/1b7160802d6311eb365e.jpg?v=1797954625081&from=source" x-bitrate="1509kbps" x-resolution="1920x1080" group-title="新闻财经",乐陵新闻综合【山东-德州】
 http://116.230.255.241:4010/sdcounty-267-1
 #EXTINF:-1 tvg-name="临沂新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/临沂新闻综合.png" x-bitrate="2887kbps" x-resolution="1280x720" group-title="新闻财经",临沂新闻综合
 http://m3u8-channel.lytv.tv/nmip-media/channellive/channel111841/playlist.m3u8
 #EXTINF:-1 tvg-id="临淄新闻综合" tvg-name="临淄新闻综合" tvg-logo="http://116.230.255.241:4010/logo-cache/3fcb90c7ac52c3544cd2.jpg?v=1797954625081&from=source" x-bitrate="3034kbps" x-resolution="720x576" group-title="新闻财经",临淄新闻综合【山东-淄博】
 http://116.230.255.241:4010/sdcounty-151-6
-#EXTINF:-1 tvg-id="临朐新闻" tvg-name="临朐新闻" tvg-logo="http://116.230.255.241:4010/logo-cache/4f7329b42037a4786a07.png?v=1797954625081&from=source" x-bitrate="8788kbps" x-resolution="1920x1080" group-title="新闻财经",临朐新闻【山东-潍坊】
+#EXTINF:-1 tvg-id="临朐新闻" tvg-name="临朐新闻" tvg-logo="http://116.230.255.241:4010/logo-cache/4f7329b42037a4786a07.png?v=1797954625081&from=source" x-bitrate="9105kbps" x-resolution="1920x1080" group-title="新闻财经",临朐新闻【山东-潍坊】
 http://116.230.255.241:4010/sdcounty-205-39
-#EXTINF:-1 tvg-name="青岛新闻综合" x-bitrate="8200kbps" x-resolution="1280x720" group-title="新闻财经",青岛新闻综合
+#EXTINF:-1 tvg-name="青岛新闻综合" tvg-logo="https://raw.githubusercontent.com/XinMan939/iptv-api/master/config/logo/青岛新闻综合.png" x-bitrate="8200kbps" x-resolution="1280x720" group-title="新闻财经",青岛新闻综合
 http://8.138.7.223/so/tool/live/20261205081440_00027.m3u8
+#EXTINF:-1 tvg-id="青岛新闻综合" tvg-name="青岛新闻综合" tvg-logo="https://raw.githubusercontent.com/XinMan939/iptv-api/master/config/logo/青岛新闻综合.png" x-bitrate="708kbps" x-resolution="1280x720" group-title="新闻财经",青岛新闻综合
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sdqdtv1
 #EXTINF:-1 tvg-id="青岛新闻综合" tvg-name="青岛新闻综合" tvg-logo="http://106.54.17.86:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798027694910&from=source" x-bitrate="1185kbps" x-resolution="1280x720" group-title="新闻财经",青岛新闻综合【山东】
 http://106.54.17.86:1905/proxy/qingdao-1.m3u8
 #EXTINF:-1 tvg-id="青岛新闻综合" tvg-name="青岛新闻综合" tvg-logo="http://a.shushan.win:1905/logo-cache/200ac7529d8d0e866b96.png?v=1797549218615&from=source" x-bitrate="1237kbps" x-resolution="1280x720" group-title="新闻财经",青岛新闻综合【山东】
 http://a.shushan.win:1905/proxy/qingdao-1.m3u8
+#EXTINF:-1 tvg-id="青岛新闻综合" tvg-name="青岛新闻综合" tvg-logo="http://45.114.109.148:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798487551372&from=source" x-bitrate="1190kbps" x-resolution="1280x720" group-title="新闻财经",青岛新闻综合【山东】
+http://45.114.109.148:1905/proxy/qingdao-1.m3u8
+#EXTINF:-1 tvg-id="青岛新闻综合" tvg-name="青岛新闻综合" tvg-logo="http://201.5.97.247:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798487551372&from=source" x-bitrate="1195kbps" x-resolution="1280x720" group-title="新闻财经",青岛新闻综合【山东】
+http://201.5.97.247:1905/proxy/qingdao-1.m3u8
+#EXTINF:-1 tvg-id="青岛新闻综合" tvg-name="青岛新闻综合" tvg-logo="http://45.114.109.132:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798487551372&from=source" x-bitrate="1229kbps" x-resolution="1280x720" group-title="新闻财经",青岛新闻综合【山东】
+http://45.114.109.132:1905/proxy/qingdao-1.m3u8
+#EXTINF:-1 tvg-id="青岛新闻综合" tvg-name="青岛新闻综合" tvg-logo="http://123.115.207.84:5001/logo-cache/200ac7529d8d0e866b96.png?v=1798115527328&from=source" x-bitrate="1192kbps" x-resolution="1280x720" group-title="新闻财经",青岛新闻综合【山东】
+http://123.115.207.84:5001/proxy/qingdao-1.m3u8
 #EXTINF:-1 tvg-id="青岛新闻综合" tvg-name="青岛新闻综合" tvg-logo="http://1.14.201.195:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798438142246&from=source" x-bitrate="1192kbps" x-resolution="1280x720" group-title="新闻财经",青岛新闻综合【山东】
 http://1.14.201.195:1905/proxy/qingdao-1.m3u8
 #EXTINF:-1 tvg-id="青岛新闻综合" tvg-name="青岛新闻综合" tvg-logo="http://114.66.28.184:28804/logo-cache/200ac7529d8d0e866b96.png?v=1798265323164&from=source" x-bitrate="1166kbps" x-resolution="1280x720" group-title="新闻财经",青岛新闻综合【山东】
 http://114.66.28.184:28804/proxy/qingdao-1.m3u8
-#EXTINF:-1 tvg-id="青岛新闻综合" tvg-name="青岛新闻综合" tvg-logo="http://123.115.207.84:5001/logo-cache/200ac7529d8d0e866b96.png?v=1798115527328&from=source" x-bitrate="1192kbps" x-resolution="1280x720" group-title="新闻财经",青岛新闻综合【山东】
-http://123.115.207.84:5001/proxy/qingdao-1.m3u8
-#EXTINF:-1 tvg-id="青岛新闻综合" tvg-name="青岛新闻综合" tvg-logo="http://45.114.109.148:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798487551372&from=source" x-bitrate="1190kbps" x-resolution="1280x720" group-title="新闻财经",青岛新闻综合【山东】
-http://45.114.109.148:1905/proxy/qingdao-1.m3u8
-#EXTINF:-1 tvg-id="青岛新闻综合" tvg-name="青岛新闻综合" tvg-logo="http://201.5.97.247:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798487551372&from=source" x-bitrate="1166kbps" x-resolution="1280x720" group-title="新闻财经",青岛新闻综合【山东】
-http://201.5.97.247:1905/proxy/qingdao-1.m3u8
+#EXTINF:-1 tvg-id="青岛新闻综合" tvg-name="青岛新闻综合" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798387814315&from=source" x-bitrate="1166kbps" x-resolution="1280x720" group-title="新闻财经",青岛新闻综合【山东】
+http://ytwwtp.vicp.net:1905/proxy/qingdao-1.m3u8
 #EXTINF:-1 tvg-id="青岛新闻综合" tvg-name="青岛新闻综合" tvg-logo="http://116.230.255.241:4010/logo-cache/200ac7529d8d0e866b96.png?v=1798473024382&from=source" x-bitrate="1179kbps" x-resolution="1280x720" group-title="新闻财经",青岛新闻综合【山东】
 http://116.230.255.241:4010/proxy/qingdao-1.m3u8
 #EXTINF:-1 tvg-id="青岛新闻综合" tvg-name="青岛新闻综合" tvg-logo="http://43.155.30.104:31524/logo-cache/200ac7529d8d0e866b96.png?v=1798103079301&from=source" x-bitrate="1237kbps" x-resolution="1280x720" group-title="新闻财经",青岛新闻综合【山东】
 http://43.155.30.104:31524/proxy/qingdao-1.m3u8
-#EXTINF:-1 tvg-id="青岛新闻综合" tvg-name="青岛新闻综合" tvg-logo="http://39.108.121.82:7004/logo-cache/200ac7529d8d0e866b96.png?v=1797946277375&from=source" x-bitrate="1163kbps" x-resolution="1280x720" group-title="新闻财经",青岛新闻综合【山东】
-http://39.108.121.82:7004/proxy/qingdao-1.m3u8
-#EXTINF:-1 tvg-id="青岛新闻综合" tvg-name="青岛新闻综合" tvg-logo="http://45.114.109.132:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798487551372&from=source" x-bitrate="1229kbps" x-resolution="1280x720" group-title="新闻财经",青岛新闻综合【山东】
-http://45.114.109.132:1905/proxy/qingdao-1.m3u8
 #EXTINF:-1 tvg-id="青岛新闻综合" tvg-name="青岛新闻综合" tvg-logo="https://tv.ygo233.top/logo-pack/%E9%9D%92%E5%B2%9B%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png?v=d67ce29213" x-bitrate="1304kbps" x-resolution="1280x720" group-title="新闻财经",青岛新闻综合【山东】
 https://tv.ygo233.top/proxy/qingdao-1.m3u8
+#EXTINF:-1 tvg-id="青岛新闻综合" tvg-name="青岛新闻综合" tvg-logo="http://120.33.232.246:5000/logo-cache/200ac7529d8d0e866b96.png?v=1798215015486&from=source" x-bitrate="1192kbps" x-resolution="1280x720" group-title="新闻财经",青岛新闻综合【山东】
+http://120.33.232.246:5000/proxy/qingdao-1.m3u8
+#EXTINF:-1 tvg-id="青岛新闻综合" tvg-name="青岛新闻综合" tvg-logo="http://39.108.121.82:7004/logo-cache/200ac7529d8d0e866b96.png?v=1797946277375&from=source" x-bitrate="1163kbps" x-resolution="1280x720" group-title="新闻财经",青岛新闻综合【山东】
+http://39.108.121.82:7004/proxy/qingdao-1.m3u8
 #EXTINF:-1 tvg-id="任城新闻综合" tvg-name="任城新闻综合" tvg-logo="http://116.230.255.241:4010/logo-cache/106c4b849cc1edc3f6a6.jpg?v=1797954625081&from=source" x-bitrate="2460kbps" x-resolution="1920x1080" group-title="新闻财经",任城新闻综合【山东-济宁】
 http://116.230.255.241:4010/sdcounty-73-8
-#EXTINF:-1 tvg-name="山东曹县新闻" x-bitrate="2338kbps" x-resolution="1920x1080" group-title="新闻财经",山东曹县新闻
+#EXTINF:-1 tvg-name="山东曹县新闻" x-bitrate="2342kbps" x-resolution="1920x1080" group-title="新闻财经",山东曹县新闻
 https://jsylivealone302.iqilu.com/live/caoxian_tv01.m3u8
 #EXTINF:-1 tvg-id="山东新闻" tvg-name="山东新闻频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%96%B0%E9%97%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",山东新闻
 http://39.77.161.195:4002/rtp/239.253.254.23:8000
@@ -317,29 +313,25 @@ http://144.255.36.236:8288/udp/239.21.1.140:5002
 #EXTINF:-1 tvg-name="山东新闻频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山东新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",山东新闻频道
 http://27.223.9.202:4001/rtp/239.253.254.23:8000
 #EXTINF:-1 tvg-name="山东新闻频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山东新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",山东新闻频道
-http://39.77.156.13:4002/rtp/239.253.254.23:8000
+http://123.168.210.194:6777/rtp/239.21.1.140:5002
 #EXTINF:-1 tvg-name="山东新闻频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山东新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",山东新闻频道
 http://112.225.12.74:22222/rtp/239.253.254.23:8000
 #EXTINF:-1 tvg-name="山东新闻频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山东新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",山东新闻频道
-http://123.168.210.194:6777/rtp/239.21.1.140:5002
+http://39.77.156.13:4002/rtp/239.253.254.23:8000
 #EXTINF:-1 tvg-name="山东新闻频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山东新闻.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="新闻财经",山东新闻频道
 http://39.77.158.102:4002/rtp/239.253.254.23:8000
-#EXTINF:-1 tvg-name="山东新闻频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山东新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",山东新闻频道
-http://144.255.40.58:4022/rtp/239.21.1.140:5002
 #EXTINF:-1 tvg-name="山东新闻频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山东新闻.png" group-title="新闻财经",山东新闻频道
 http://144.255.36.236:8288/rtp/239.21.1.140:5002
-#EXTINF:-1 tvg-id="山东新闻" tvg-name="山东新闻" tvg-logo="http://116.230.255.241:4010/logo-cache/527b8f32a6623e7ea995.png?v=1798473024382&from=source" x-bitrate="1386kbps" x-resolution="1920x1080" group-title="新闻财经",山东新闻【山东】
-http://116.230.255.241:4010/iqilu-ggpd
-#EXTINF:-1 tvg-id="山东新闻" tvg-name="山东新闻" tvg-logo="http://114.66.28.184:28804/logo-cache/527b8f32a6623e7ea995.png?v=1798265323164&from=source" x-bitrate="1021kbps" x-resolution="1920x1080" group-title="新闻财经",山东新闻【山东】
-http://114.66.28.184:28804/iqilu-ggpd
-#EXTINF:-1 tvg-id="山东新闻" tvg-name="山东新闻" tvg-logo="http://123.115.207.84:5001/logo-cache/527b8f32a6623e7ea995.png?v=1798115527328&from=source" x-bitrate="1380kbps" x-resolution="1920x1080" group-title="新闻财经",山东新闻【山东】
-http://123.115.207.84:5001/iqilu-ggpd
 #EXTINF:-1 tvg-id="山东新闻" tvg-name="山东新闻" tvg-logo="http://a.shushan.win:1905/logo-cache/527b8f32a6623e7ea995.png?v=1797549218615&from=source" x-bitrate="1449kbps" x-resolution="1920x1080" group-title="新闻财经",山东新闻【山东】
 http://a.shushan.win:1905/iqilu-ggpd
-#EXTINF:-1 tvg-id="山东新闻" tvg-name="山东新闻" tvg-logo="https://tv.ygo233.top/logo-cache/527b8f32a6623e7ea995.png?v=1797879794991&from=source" x-bitrate="1237kbps" x-resolution="1920x1080" group-title="新闻财经",山东新闻【山东】
+#EXTINF:-1 tvg-id="山东新闻" tvg-name="山东新闻" tvg-logo="https://tv.ygo233.top/logo-cache/527b8f32a6623e7ea995.png?v=1797879794991&from=source" x-bitrate="1290kbps" x-resolution="1920x1080" group-title="新闻财经",山东新闻【山东】
 https://tv.ygo233.top/iqilu-ggpd
+#EXTINF:-1 tvg-id="山东新闻" tvg-name="山东新闻" tvg-logo="http://116.230.255.241:4010/logo-cache/527b8f32a6623e7ea995.png?v=1798473024382&from=source" x-bitrate="1386kbps" x-resolution="1920x1080" group-title="新闻财经",山东新闻【山东】
+http://116.230.255.241:4010/iqilu-ggpd
 #EXTINF:-1 tvg-id="山东新闻" tvg-name="山东新闻" tvg-logo="http://120.33.232.246:5000/logo-cache/527b8f32a6623e7ea995.png?v=1798241561864&from=source" x-bitrate="1344kbps" x-resolution="1920x1080" group-title="新闻财经",山东新闻【山东】
 http://120.33.232.246:5000/iqilu-ggpd
+#EXTINF:-1 tvg-id="山东新闻" tvg-name="山东新闻" tvg-logo="http://123.115.207.84:5001/logo-cache/527b8f32a6623e7ea995.png?v=1798115527328&from=source" x-bitrate="1436kbps" x-resolution="1920x1080" group-title="新闻财经",山东新闻【山东】
+http://123.115.207.84:5001/iqilu-ggpd
 #EXTINF:-1 tvg-name="潍坊滨海新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/潍坊滨海新闻综合.png" x-bitrate="2153kbps" x-resolution="1920x1080" group-title="新闻财经",潍坊滨海新闻综合
 https://tv.ygo233.top/sdcounty-199-1
 #EXTINF:-1 tvg-id="潍坊滨海新闻综合" tvg-name="潍坊滨海新闻综合" tvg-logo="http://116.230.255.241:4010/logo-cache/7384264a78fa273f8081.jpg?v=1797954625081&from=source" x-bitrate="1893kbps" x-resolution="1920x1080" group-title="新闻财经",潍坊滨海新闻综合【山东-潍坊】
@@ -352,17 +344,13 @@ http://116.230.255.241:4010/sdcounty-635-9
 http://123.168.210.194:6777/rtp/239.21.1.180:5002
 #EXTINF:-1 tvg-name="潍坊寿光新闻" x-bitrate="6500kbps" x-resolution="720x576" group-title="新闻财经",潍坊寿光新闻
 http://144.255.36.236:8288/rtp/239.21.1.180:5002
-#EXTINF:-1 tvg-name="潍坊寿光新闻" group-title="新闻财经",潍坊寿光新闻
-http://144.255.40.58:4022/rtp/239.21.1.180:5002
-#EXTINF:-1 tvg-name="潍坊寿光新闻" group-title="新闻财经",潍坊寿光新闻
+#EXTINF:-1 tvg-name="潍坊寿光新闻" x-resolution="720x576" group-title="新闻财经",潍坊寿光新闻
 http://144.255.36.236:8288/udp/239.21.1.180:5002
 #EXTINF:-1 tvg-name="潍坊新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/潍坊新闻综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",潍坊新闻综合
 http://123.168.210.194:6777/rtp/239.21.1.77:5002
 #EXTINF:-1 tvg-name="潍坊新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/潍坊新闻综合.png" group-title="新闻财经",潍坊新闻综合
 http://144.255.36.236:8288/udp/239.21.1.77:5002
-#EXTINF:-1 tvg-name="潍坊新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/潍坊新闻综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",潍坊新闻综合
-http://144.255.40.58:4022/rtp/239.21.1.77:5002
-#EXTINF:-1 tvg-id="潍坊新闻综合" tvg-name="潍坊新闻综合" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%BD%8D%E5%9D%8A%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" x-bitrate="2913kbps" x-resolution="1920x1080" group-title="新闻财经",潍坊新闻综合
+#EXTINF:-1 tvg-id="潍坊新闻综合" tvg-name="潍坊新闻综合" tvg-logo="https://live.fanmingming.cn/tv/潍坊新闻综合.png" x-bitrate="2927kbps" x-resolution="1920x1080" group-title="新闻财经",潍坊新闻综合
 http://1.94.31.214/php/qilu.php?id=wfxwzh
 #EXTINF:-1 tvg-name="潍坊新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/潍坊新闻综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",潍坊新闻综合
 http://144.255.36.236:8288/rtp/239.21.1.77:5002
@@ -370,44 +358,34 @@ http://144.255.36.236:8288/rtp/239.21.1.77:5002
 http://116.230.255.241:4010/sdcounty-635-1
 #EXTINF:-1 tvg-name="威海新闻综合频道" tvg-logo="http://www.nettvpro.xyz/uploads/26/1-26010100154R04.png" x-bitrate="1176kbps" x-resolution="800x450" group-title="新闻财经",威海新闻综合频道
 https://v.whnews.cn/hls2/0k9ludd7N4.m3u8
-#EXTINF:-1 tvg-id="薛城新闻综合" tvg-name="薛城新闻综合" tvg-logo="http://116.230.255.241:4010/logo-cache/2975b8b41d27d80e4def.png?v=1797954625081&from=source" x-bitrate="3516kbps" x-resolution="1920x1080" group-title="新闻财经",薛城新闻综合【山东-枣庄】
+#EXTINF:-1 tvg-id="薛城新闻综合" tvg-name="薛城新闻综合" tvg-logo="http://116.230.255.241:4010/logo-cache/2975b8b41d27d80e4def.png?v=1797954625081&from=source" x-bitrate="3526kbps" x-resolution="1920x1080" group-title="新闻财经",薛城新闻综合【山东-枣庄】
 http://116.230.255.241:4010/sdcounty-37-8
 #EXTINF:-1 tvg-name="烟台新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/烟台新闻综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",烟台新闻综合
 http://144.255.36.236:8288/rtp/239.21.1.116:5002
 #EXTINF:-1 tvg-name="烟台新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/烟台新闻综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",烟台新闻综合
 http://123.168.210.194:6777/rtp/239.21.1.116:5002
-#EXTINF:-1 tvg-name="烟台新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/烟台新闻综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",烟台新闻综合
-http://144.255.40.58:4022/rtp/239.21.1.116:5002
+#EXTINF:-1 tvg-name="烟台新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/烟台新闻综合.png" group-title="新闻财经",烟台新闻综合
+http://144.255.36.236:8288/udp/239.21.1.116:5002
 #EXTINF:-1 tvg-id="阳信新闻" tvg-name="阳信新闻" tvg-logo="http://116.230.255.241:4010/logo-cache/4cdb4fd4d91151d94caf.png?v=1797954625081&from=source" x-bitrate="2398kbps" x-resolution="1280x720" group-title="新闻财经",阳信新闻【山东-滨州】
 http://116.230.255.241:4010/sdcounty-217-1
-#EXTINF:-1 tvg-id="淄博新闻综合" tvg-name="淄博新闻综合" x-bitrate="1921kbps" x-resolution="1920x1080" group-title="新闻财经",淄博新闻综合【山东-淄博】
+#EXTINF:-1 tvg-id="淄博新闻综合" tvg-name="淄博新闻综合" x-bitrate="2097kbps" x-resolution="1920x1080" group-title="新闻财经",淄博新闻综合【山东-淄博】
 http://116.230.255.241:4010/relay/gdy-2308-3185.m3u8
-#EXTINF:-1 tvg-id="淄博新闻综合" tvg-name="淄博新闻综合" x-bitrate="1890kbps" x-resolution="1920x1080" group-title="新闻财经",淄博新闻综合【山东-淄博】
+#EXTINF:-1 tvg-id="淄博新闻综合" tvg-name="淄博新闻综合" x-bitrate="2097kbps" x-resolution="1920x1080" group-title="新闻财经",淄博新闻综合【山东-淄博】
 https://tv.ygo233.top/relay/gdy-2308-3185.m3u8
-#EXTINF:-1 tvg-id="淄川新闻" tvg-name="淄川新闻" tvg-logo="http://116.230.255.241:4010/logo-cache/18d69ed7c1d06a7edf2b.png?v=1798041023898&from=source" x-bitrate="1401kbps" x-resolution="1280x720" group-title="新闻财经",淄川新闻【山东-淄博】
-http://116.230.255.241:4010/sdcounty-75-1
 #EXTINF:-1 tvg-id="诸城新闻综合" tvg-name="诸城新闻综合" tvg-logo="http://116.230.255.241:4010/logo-cache/d078d0ec5628f2a8462b.jpg?v=1798185022500&from=source" x-bitrate="823kbps" x-resolution="864x480" group-title="新闻财经",诸城新闻综合【山东-潍坊】
 http://116.230.255.241:4010/sdcounty-115-23
-#EXTINF:-1 tvg-id="博兴生活" tvg-name="博兴生活" tvg-logo="http://116.230.255.241:4010/logo-cache/5cf5b9c9e7f6b9c5c703.jpg?v=1797954625081&from=source" x-bitrate="450kbps" x-resolution="480x270" group-title="音乐综艺",博兴生活【山东-滨州】
-http://116.230.255.241:4010/sdcounty-207-4
-#EXTINF:-1 tvg-id="成武综艺" tvg-name="成武综艺" tvg-logo="http://116.230.255.241:4010/logo-cache/a0fb4ee080b8e9fd09ae.jpg?v=1797954625081&from=source" x-bitrate="1277kbps" x-resolution="1280x720" group-title="音乐综艺",成武综艺【山东-菏泽】
-http://116.230.255.241:4010/sdcounty-131-2
+#EXTINF:-1 tvg-id="滕州新闻综合" tvg-name="滕州新闻综合" tvg-logo="http://116.230.255.241:4010/logo-cache/2a1d89371cc747821a03.jpg?v=1797954625081&from=source" x-bitrate="8569kbps" x-resolution="1920x1080" group-title="新闻财经",滕州新闻综合【山东-枣庄】
+http://116.230.255.241:4010/sdcounty-103-2
 #EXTINF:-1 tvg-id="德州经济生活" tvg-name="德州经济生活" tvg-logo="http://116.230.255.241:4010/logo-cache/940bc7a58e401902cbf1.jpg?v=1797954625081&from=source" x-bitrate="4199kbps" x-resolution="1920x1080" group-title="音乐综艺",德州经济生活【山东-德州】
 http://116.230.255.241:4010/sdcounty-179-2
 #EXTINF:-1 tvg-id="肥城生活" tvg-name="肥城生活" tvg-logo="http://116.230.255.241:4010/logo-cache/06279064b6ebdd343f91.jpg?v=1797954625081&from=source" x-bitrate="2186kbps" x-resolution="1920x1080" group-title="音乐综艺",肥城生活【山东-泰安】
 http://116.230.255.241:4010/sdcounty-51-6
 #EXTINF:-1 tvg-id="黄岛生活" tvg-name="黄岛生活" x-bitrate="3197kbps" x-resolution="1920x1080" group-title="音乐综艺",黄岛生活【山东-青岛】
 http://116.230.255.241:4010/sdcounty-227-3
-#EXTINF:-1 tvg-id="即墨生活服务" tvg-name="即墨生活服务" tvg-logo="http://116.230.255.241:4010/logo-cache/bb91e0ae4a47eebaa14a.jpg?v=1798300224323&from=source" x-bitrate="4110kbps" x-resolution="1920x1080" group-title="音乐综艺",即墨生活服务【山东-青岛】
-http://116.230.255.241:4010/sdcounty-221-3
-#EXTINF:-1 tvg-name="济南生活" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/济南生活.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",济南生活
-http://122.5.194.152:8899/rtp/239.21.1.64:5002
-#EXTINF:-1 tvg-name="济南生活" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/济南生活.png" x-resolution="720x576" group-title="音乐综艺",济南生活
+#EXTINF:-1 tvg-name="济南生活频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/济南生活.png" x-resolution="720x576" group-title="音乐综艺",济南生活
 http://144.255.36.236:8288/udp/239.21.1.64:5002
 #EXTINF:-1 tvg-name="济宁生活" x-bitrate="6500kbps" x-resolution="720x576" group-title="音乐综艺",济宁生活
 http://144.255.36.236:8288/udp/239.21.1.139:5002
-#EXTINF:-1 tvg-name="济宁生活" x-bitrate="6500kbps" x-resolution="720x576" group-title="音乐综艺",济宁生活
-http://144.255.40.58:4022/rtp/239.21.1.139:5002
 #EXTINF:-1 tvg-name="济宁生活" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",济宁生活
 http://123.168.210.194:6777/rtp/239.21.1.139:5002
 #EXTINF:-1 tvg-name="济宁生活" x-bitrate="6500kbps" x-resolution="720x576" group-title="音乐综艺",济宁生活
@@ -416,56 +394,58 @@ http://144.255.36.236:8288/rtp/239.21.1.139:5002
 http://123.168.210.194:6777/rtp/239.21.1.64:5002
 #EXTINF:-1 tvg-name="济南生活频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/济南生活.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",济南生活频道
 http://144.255.36.236:8288/rtp/239.21.1.64:5002
-#EXTINF:-1 tvg-name="济南生活频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/济南生活.png" group-title="音乐综艺",济南生活频道
-http://144.255.40.58:4022/rtp/239.21.1.64:5002
 #EXTINF:-1 tvg-id="嘉祥生活" tvg-name="嘉祥生活" tvg-logo="http://116.230.255.241:4010/logo-cache/14f951a0ac8472897586.jpg?v=1797954625081&from=source" x-bitrate="1244kbps" x-resolution="1920x1080" group-title="音乐综艺",嘉祥生活【山东-济宁】
 http://116.230.255.241:4010/sdcounty-273-3
-#EXTINF:-1 tvg-id="金乡生活" tvg-name="金乡生活" tvg-logo="http://116.230.255.241:4010/logo-cache/478b3ab6213b0d5f6fef.jpg?v=1797954625081&from=source" x-bitrate="2730kbps" x-resolution="1920x1080" group-title="音乐综艺",金乡生活【山东-济宁】
+#EXTINF:-1 tvg-id="金乡生活" tvg-name="金乡生活" tvg-logo="http://116.230.255.241:4010/logo-cache/478b3ab6213b0d5f6fef.jpg?v=1797954625081&from=source" x-bitrate="2998kbps" x-resolution="1920x1080" group-title="音乐综艺",金乡生活【山东-济宁】
 http://116.230.255.241:4010/sdcounty-129-4
-#EXTINF:-1 tvg-id="胶州生活" tvg-name="胶州生活" tvg-logo="http://116.230.255.241:4010/logo-cache/c3f7b74739049821b817.png?v=1797954625081&from=source" x-bitrate="485kbps" x-resolution="1920x1080" group-title="音乐综艺",胶州生活【山东-青岛】
-http://116.230.255.241:4010/sdcounty-305-3
-#EXTINF:-1 tvg-id="利津文化生活" tvg-name="利津文化生活" x-bitrate="3795kbps" x-resolution="1920x1080" group-title="音乐综艺",利津文化生活【山东-东营】
+#EXTINF:-1 tvg-id="利津文化生活" tvg-name="利津文化生活" x-bitrate="4028kbps" x-resolution="1920x1080" group-title="音乐综艺",利津文化生活【山东-东营】
 http://116.230.255.241:4010/sdcounty-153-3
 #EXTINF:-1 tvg-id="龙口生活" tvg-name="龙口生活" tvg-logo="http://116.230.255.241:4010/logo-cache/1117dc1ead85d0039be3.png?v=1797954625081&from=source" x-bitrate="3324kbps" x-resolution="1920x1080" group-title="音乐综艺",龙口生活【山东-烟台】
 http://116.230.255.241:4010/sdcounty-57-2
-#EXTINF:-1 tvg-id="乐陵城市生活" tvg-name="乐陵城市生活" tvg-logo="http://116.230.255.241:4010/logo-cache/ba4e898f1f2529ab9030.jpg?v=1797954625081&from=source" x-bitrate="1334kbps" x-resolution="1920x1080" group-title="音乐综艺",乐陵城市生活【山东-德州】
+#EXTINF:-1 tvg-id="乐陵城市生活" tvg-name="乐陵城市生活" tvg-logo="http://116.230.255.241:4010/logo-cache/ba4e898f1f2529ab9030.jpg?v=1797954625081&from=source" x-bitrate="1369kbps" x-resolution="1920x1080" group-title="音乐综艺",乐陵城市生活【山东-德州】
 http://116.230.255.241:4010/sdcounty-267-5
-#EXTINF:-1 tvg-id="莱西生活" tvg-name="莱西生活" tvg-logo="http://116.230.255.241:4010/logo-cache/3a29861c3ca3ed59ddba.png?v=1797954625081&from=source" x-bitrate="1580kbps" x-resolution="1920x1080" group-title="音乐综艺",莱西生活【山东-青岛】
+#EXTINF:-1 tvg-id="莱西生活" tvg-name="莱西生活" tvg-logo="http://116.230.255.241:4010/logo-cache/3a29861c3ca3ed59ddba.png?v=1797954625081&from=source" x-bitrate="1721kbps" x-resolution="1920x1080" group-title="音乐综艺",莱西生活【山东-青岛】
 http://116.230.255.241:4010/sdcounty-253-3
 #EXTINF:-1 tvg-id="临淄生活服务" tvg-name="临淄生活服务" tvg-logo="http://116.230.255.241:4010/logo-cache/6178d227e0b6e83bc88b.jpg?v=1797954625081&from=source" x-bitrate="928kbps" x-resolution="720x576" group-title="音乐综艺",临淄生活服务【山东-淄博】
 http://116.230.255.241:4010/sdcounty-151-7
-#EXTINF:-1 tvg-id="牡丹区综艺" tvg-name="牡丹区综艺" tvg-logo="http://116.230.255.241:4010/logo-cache/eda039c190d55d5fd000.jpg?v=1797954625081&from=source" x-bitrate="2346kbps" x-resolution="1920x1080" group-title="音乐综艺",牡丹区综艺【山东-菏泽】
-http://116.230.255.241:4010/sdcounty-219-17
 #EXTINF:-1 tvg-id="平度生活服务" tvg-name="平度生活服务" tvg-logo="http://116.230.255.241:4010/logo-cache/2dd86dfa9fa25051e29d.jpg?v=1797954625081&from=source" x-bitrate="4117kbps" x-resolution="1920x1080" group-title="音乐综艺",平度生活服务【山东-青岛】
 http://116.230.255.241:4010/sdcounty-45-5
-#EXTINF:-1 tvg-id="蓬莱综艺" tvg-name="蓬莱综艺" x-bitrate="1028kbps" x-resolution="1920x1080" group-title="音乐综艺",蓬莱综艺【山东-烟台】
+#EXTINF:-1 tvg-id="蓬莱综艺" tvg-name="蓬莱综艺" x-bitrate="1090kbps" x-resolution="1920x1080" group-title="音乐综艺",蓬莱综艺【山东-烟台】
 http://116.230.255.241:4010/sdcounty-109-2
+#EXTINF:-1 tvg-name="青岛生活服务" x-bitrate="405kbps" x-resolution="1280x720" group-title="音乐综艺",青岛生活服务
+http://38.75.136.137:98/gslb/dsdqpub/sdqdtv2.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="青岛生活服务" x-bitrate="8200kbps" x-resolution="1280x720" group-title="音乐综艺",青岛生活服务
 http://8.138.7.223/so/tool/live/20261205081440_00028.m3u8
+#EXTINF:-1 tvg-name="青岛生活服务" x-bitrate="326kbps" x-resolution="1280x720" group-title="音乐综艺",青岛生活服务
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sdqdtv2
 #EXTINF:-1 tvg-id="青岛生活服务" tvg-name="青岛生活服务" tvg-logo="http://106.54.17.86:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798027694910&from=source" x-bitrate="1286kbps" x-resolution="1280x720" group-title="音乐综艺",青岛生活服务【山东】
 http://106.54.17.86:1905/proxy/qingdao-2.m3u8
 #EXTINF:-1 tvg-id="青岛生活服务" tvg-name="青岛生活服务" tvg-logo="http://a.shushan.win:1905/logo-cache/200ac7529d8d0e866b96.png?v=1797549218615&from=source" x-bitrate="1158kbps" x-resolution="1280x720" group-title="音乐综艺",青岛生活服务【山东】
 http://a.shushan.win:1905/proxy/qingdao-2.m3u8
-#EXTINF:-1 tvg-id="青岛生活服务" tvg-name="青岛生活服务" tvg-logo="http://45.114.109.132:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798487551372&from=source" x-bitrate="1148kbps" x-resolution="1280x720" group-title="音乐综艺",青岛生活服务【山东】
+#EXTINF:-1 tvg-id="青岛生活服务" tvg-name="青岛生活服务" tvg-logo="http://45.114.109.132:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798487551372&from=source" x-bitrate="1151kbps" x-resolution="1280x720" group-title="音乐综艺",青岛生活服务【山东】
 http://45.114.109.132:1905/proxy/qingdao-2.m3u8
-#EXTINF:-1 tvg-id="青岛生活服务" tvg-name="青岛生活服务" tvg-logo="http://1.14.201.195:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798438142246&from=source" x-bitrate="1147kbps" x-resolution="1280x720" group-title="音乐综艺",青岛生活服务【山东】
-http://1.14.201.195:1905/proxy/qingdao-2.m3u8
 #EXTINF:-1 tvg-id="青岛生活服务" tvg-name="青岛生活服务" tvg-logo="http://123.115.207.84:5001/logo-cache/200ac7529d8d0e866b96.png?v=1798115527328&from=source" x-bitrate="1145kbps" x-resolution="1280x720" group-title="音乐综艺",青岛生活服务【山东】
 http://123.115.207.84:5001/proxy/qingdao-2.m3u8
+#EXTINF:-1 tvg-id="青岛生活服务" tvg-name="青岛生活服务" tvg-logo="http://1.14.201.195:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798438142246&from=source" x-bitrate="1147kbps" x-resolution="1280x720" group-title="音乐综艺",青岛生活服务【山东】
+http://1.14.201.195:1905/proxy/qingdao-2.m3u8
+#EXTINF:-1 tvg-id="青岛生活服务" tvg-name="青岛生活服务" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798387814315&from=source" x-bitrate="1114kbps" x-resolution="1280x720" group-title="音乐综艺",青岛生活服务【山东】
+http://ytwwtp.vicp.net:1905/proxy/qingdao-2.m3u8
+#EXTINF:-1 tvg-id="青岛生活服务" tvg-name="青岛生活服务" tvg-logo="http://201.5.97.247:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798487551372&from=source" x-bitrate="1151kbps" x-resolution="1280x720" group-title="音乐综艺",青岛生活服务【山东】
+http://201.5.97.247:1905/proxy/qingdao-2.m3u8
+#EXTINF:-1 tvg-id="青岛生活服务" tvg-name="青岛生活服务" tvg-logo="http://39.108.121.82:7004/logo-cache/200ac7529d8d0e866b96.png?v=1797946277375&from=source" x-bitrate="1180kbps" x-resolution="1280x720" group-title="音乐综艺",青岛生活服务【山东】
+http://39.108.121.82:7004/proxy/qingdao-2.m3u8
+#EXTINF:-1 tvg-id="青岛生活服务" tvg-name="青岛生活服务" tvg-logo="http://45.114.109.148:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798487551372&from=source" x-bitrate="1185kbps" x-resolution="1280x720" group-title="音乐综艺",青岛生活服务【山东】
+http://45.114.109.148:1905/proxy/qingdao-2.m3u8
 #EXTINF:-1 tvg-id="青岛生活服务" tvg-name="青岛生活服务" tvg-logo="http://43.155.30.104:31524/logo-cache/200ac7529d8d0e866b96.png?v=1798103079301&from=source" x-bitrate="1158kbps" x-resolution="1280x720" group-title="音乐综艺",青岛生活服务【山东】
 http://43.155.30.104:31524/proxy/qingdao-2.m3u8
 #EXTINF:-1 tvg-id="青岛生活服务" tvg-name="青岛生活服务" tvg-logo="http://114.66.28.184:28804/logo-cache/200ac7529d8d0e866b96.png?v=1798265323164&from=source" x-bitrate="1185kbps" x-resolution="1280x720" group-title="音乐综艺",青岛生活服务【山东】
 http://114.66.28.184:28804/proxy/qingdao-2.m3u8
-#EXTINF:-1 tvg-id="青岛生活服务" tvg-name="青岛生活服务" tvg-logo="http://201.5.97.247:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798487551372&from=source" x-bitrate="1145kbps" x-resolution="1280x720" group-title="音乐综艺",青岛生活服务【山东】
-http://201.5.97.247:1905/proxy/qingdao-2.m3u8
-#EXTINF:-1 tvg-id="青岛生活服务" tvg-name="青岛生活服务" tvg-logo="http://45.114.109.148:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798487551372&from=source" x-bitrate="1185kbps" x-resolution="1280x720" group-title="音乐综艺",青岛生活服务【山东】
-http://45.114.109.148:1905/proxy/qingdao-2.m3u8
 #EXTINF:-1 tvg-id="青岛生活服务" tvg-name="青岛生活服务" tvg-logo="http://120.33.232.246:5000/logo-cache/200ac7529d8d0e866b96.png?v=1798215015486&from=source" x-bitrate="1138kbps" x-resolution="1280x720" group-title="音乐综艺",青岛生活服务【山东】
 http://120.33.232.246:5000/proxy/qingdao-2.m3u8
+#EXTINF:-1 tvg-id="青岛生活服务" tvg-name="青岛生活服务" tvg-logo="http://116.230.255.241:4010/logo-cache/200ac7529d8d0e866b96.png?v=1798473024382&from=source" x-bitrate="1151kbps" x-resolution="1280x720" group-title="音乐综艺",青岛生活服务【山东】
+http://116.230.255.241:4010/proxy/qingdao-2.m3u8
 #EXTINF:-1 tvg-id="青岛生活服务" tvg-name="青岛生活服务" tvg-logo="https://tv.ygo233.top/logo-pack/%E9%9D%92%E5%B2%9B%E7%94%9F%E6%B4%BB%E6%9C%8D%E5%8A%A1.png?v=d67ce29213" x-bitrate="1136kbps" x-resolution="1280x720" group-title="音乐综艺",青岛生活服务【山东】
 https://tv.ygo233.top/proxy/qingdao-2.m3u8
-#EXTINF:-1 tvg-id="青岛生活服务" tvg-name="青岛生活服务" tvg-logo="http://39.108.121.82:7004/logo-cache/200ac7529d8d0e866b96.png?v=1797946277375&from=source" x-bitrate="1180kbps" x-resolution="1280x720" group-title="音乐综艺",青岛生活服务【山东】
-http://39.108.121.82:7004/proxy/qingdao-2.m3u8
 #EXTINF:-1 tvg-name="青岛生活频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/青岛生活.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",青岛生活频道
 http://39.77.162.51:4002/rtp/239.253.254.244:8000
 #EXTINF:-1 tvg-name="青岛生活频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/青岛生活.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",青岛生活频道
@@ -486,20 +466,22 @@ http://39.77.158.102:4002/rtp/239.253.254.244:8000
 http://116.230.255.241:4010/sdcounty-5-7
 #EXTINF:-1 tvg-id="青州文化旅游" tvg-name="青州文化旅游" x-bitrate="3675kbps" x-resolution="1920x1080" group-title="音乐综艺",青州文化旅游【山东-潍坊】
 http://116.230.255.241:4010/sdcounty-125-3
-#EXTINF:-1 tvg-id="任城影视娱乐" tvg-name="任城影视娱乐" tvg-logo="http://116.230.255.241:4010/logo-cache/2d3c025e8e724f5564f1.jpg?v=1797954625081&from=source" x-bitrate="2083kbps" x-resolution="1920x1080" group-title="音乐综艺",任城影视娱乐【山东-济宁】
+#EXTINF:-1 tvg-id="荣成生活" tvg-name="荣成生活" tvg-logo="http://116.230.255.241:4010/logo-cache/79bdedb8d9297e18ea1a.png?v=1797954625081&from=source" x-bitrate="1115kbps" x-resolution="848x480" group-title="音乐综艺",荣成生活【山东-威海】
+http://116.230.255.241:4010/sdcounty-77-11
+#EXTINF:-1 tvg-id="任城影视娱乐" tvg-name="任城影视娱乐" tvg-logo="http://116.230.255.241:4010/logo-cache/2d3c025e8e724f5564f1.jpg?v=1797954625081&from=source" x-bitrate="2310kbps" x-resolution="1920x1080" group-title="音乐综艺",任城影视娱乐【山东-济宁】
 http://116.230.255.241:4010/sdcounty-73-9
 #EXTINF:-1 tvg-id="乳山生活" tvg-name="乳山生活" tvg-logo="http://116.230.255.241:4010/logo-cache/36a9b5d6784f68d793d0.jpg?v=1797954625081&from=source" x-bitrate="8557kbps" x-resolution="1920x1080" group-title="音乐综艺",乳山生活【山东-威海】
 http://116.230.255.241:4010/sdcounty-143-9
 #EXTINF:-1 tvg-id="539682" tvg-name="山东生活频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E7%94%9F%E6%B4%BB.png" x-bitrate="10685kbps" x-resolution="1920x1080" group-title="音乐综艺",山东生活频道
 http://111.14.186.11:5009/hls/20/index.m3u8
 #EXTINF:-1 tvg-name="山东生活频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E7%94%9F%E6%B4%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",山东生活频道
-http://39.77.157.208:4002/rtp/239.253.254.151:8000
-#EXTINF:-1 tvg-name="山东生活频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E7%94%9F%E6%B4%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",山东生活频道
 http://39.77.22.38:4002/rtp/239.253.254.151:8000
 #EXTINF:-1 tvg-name="山东生活频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E7%94%9F%E6%B4%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",山东生活频道
-http://39.77.162.51:4002/rtp/239.253.254.151:8000
+http://39.77.157.208:4002/rtp/239.253.254.151:8000
 #EXTINF:-1 tvg-name="山东生活频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E7%94%9F%E6%B4%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",山东生活频道
 http://39.77.156.13:4002/rtp/239.253.254.151:8000
+#EXTINF:-1 tvg-name="山东生活频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E7%94%9F%E6%B4%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",山东生活频道
+http://39.77.162.51:4002/rtp/239.253.254.151:8000
 #EXTINF:-1 tvg-name="山东生活频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E7%94%9F%E6%B4%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",山东生活频道
 http://27.223.9.202:4001/rtp/239.253.254.151:8000
 #EXTINF:-1 tvg-name="山东生活频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E7%94%9F%E6%B4%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",山东生活频道
@@ -508,26 +490,22 @@ http://144.255.36.236:8288/rtp/239.21.1.175:5002
 http://39.77.161.195:4002/rtp/239.253.254.151:8000
 #EXTINF:-1 tvg-name="山东生活频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E7%94%9F%E6%B4%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",山东生活频道
 http://39.77.158.102:4002/rtp/239.253.254.151:8000
-#EXTINF:-1 tvg-id="539682" tvg-name="山东生活频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E7%94%9F%E6%B4%BB.png" x-bitrate="8993kbps" x-resolution="1920x1080" group-title="音乐综艺",山东生活频道
-http://223.78.65.165:9901/tsfile/live/1003_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-name="山东生活频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E7%94%9F%E6%B4%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",山东生活频道
-http://144.255.40.58:4022/rtp/239.21.1.175:5002
 #EXTINF:-1 tvg-name="山东生活频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E7%94%9F%E6%B4%BB.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="音乐综艺",山东生活频道
 http://112.225.12.74:22222/rtp/239.253.254.151:8000
 #EXTINF:-1 tvg-name="山东生活频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E7%94%9F%E6%B4%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",山东生活频道
 http://123.168.210.194:6777/rtp/239.21.1.175:5002
 #EXTINF:-1 tvg-name="山东生活频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E7%94%9F%E6%B4%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",山东生活频道
 http://144.255.36.236:8288/udp/239.21.1.175:5002
-#EXTINF:-1 tvg-id="山东生活" tvg-name="山东生活" tvg-logo="http://114.66.28.184:28804/logo-cache/7cb16dc5cacbf0138876.png?v=1798265323164&from=source" x-bitrate="1298kbps" x-resolution="960x540" group-title="音乐综艺",山东生活【山东】
-http://114.66.28.184:28804/iqilu-shpd
-#EXTINF:-1 tvg-id="山东生活" tvg-name="山东生活" tvg-logo="http://a.shushan.win:1905/logo-cache/7cb16dc5cacbf0138876.png?v=1797549218615&from=source" x-bitrate="1297kbps" x-resolution="960x540" group-title="音乐综艺",山东生活【山东】
-http://a.shushan.win:1905/iqilu-shpd
 #EXTINF:-1 tvg-id="山东生活" tvg-name="山东生活" tvg-logo="http://123.115.207.84:5001/logo-cache/7cb16dc5cacbf0138876.png?v=1798115527328&from=source" x-bitrate="1316kbps" x-resolution="960x540" group-title="音乐综艺",山东生活【山东】
 http://123.115.207.84:5001/iqilu-shpd
-#EXTINF:-1 tvg-id="山东生活" tvg-name="山东生活" tvg-logo="https://tv.ygo233.top/logo-cache/7cb16dc5cacbf0138876.png?v=1797879794991&from=source" x-bitrate="1257kbps" x-resolution="960x540" group-title="音乐综艺",山东生活【山东】
-https://tv.ygo233.top/iqilu-shpd
+#EXTINF:-1 tvg-id="山东生活" tvg-name="山东生活" tvg-logo="http://114.66.28.184:28804/logo-cache/7cb16dc5cacbf0138876.png?v=1798265323164&from=source" x-bitrate="1298kbps" x-resolution="960x540" group-title="音乐综艺",山东生活【山东】
+http://114.66.28.184:28804/iqilu-shpd
 #EXTINF:-1 tvg-id="山东生活" tvg-name="山东生活" tvg-logo="http://116.230.255.241:4010/logo-cache/7cb16dc5cacbf0138876.png?v=1798473024382&from=source" x-bitrate="1359kbps" x-resolution="960x540" group-title="音乐综艺",山东生活【山东】
 http://116.230.255.241:4010/iqilu-shpd
+#EXTINF:-1 tvg-id="山东生活" tvg-name="山东生活" tvg-logo="http://a.shushan.win:1905/logo-cache/7cb16dc5cacbf0138876.png?v=1797549218615&from=source" x-bitrate="1297kbps" x-resolution="960x540" group-title="音乐综艺",山东生活【山东】
+http://a.shushan.win:1905/iqilu-shpd
+#EXTINF:-1 tvg-id="山东生活" tvg-name="山东生活" tvg-logo="https://tv.ygo233.top/logo-cache/7cb16dc5cacbf0138876.png?v=1797879794991&from=source" x-bitrate="1265kbps" x-resolution="960x540" group-title="音乐综艺",山东生活【山东】
+https://tv.ygo233.top/iqilu-shpd
 #EXTINF:-1 tvg-id="山东生活" tvg-name="山东生活" tvg-logo="http://120.33.232.246:5000/logo-cache/7cb16dc5cacbf0138876.png?v=1798241561864&from=source" x-bitrate="1297kbps" x-resolution="960x540" group-title="音乐综艺",山东生活【山东】
 http://120.33.232.246:5000/iqilu-shpd
 #EXTINF:-1 tvg-id="山东综艺" tvg-name="山东综艺" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E7%BB%BC%E8%89%BA.png" x-bitrate="9523kbps" x-resolution="1920x1080" group-title="音乐综艺",山东综艺
@@ -546,55 +524,45 @@ http://39.77.156.13:4002/rtp/239.253.254.159:8000
 http://39.77.22.38:4002/rtp/239.253.254.159:8000
 #EXTINF:-1 tvg-name="山东综艺频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E7%BB%BC%E8%89%BA.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",山东综艺频道
 http://144.255.36.236:8288/udp/239.21.1.177:5002
-#EXTINF:-1 tvg-name="山东综艺频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/山东综艺.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",山东综艺频道
-http://39.77.161.195:4002/rtp/239.253.254.159:8000
 #EXTINF:-1 tvg-name="山东综艺频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E7%BB%BC%E8%89%BA.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",山东综艺频道
 http://27.223.9.202:4001/rtp/239.253.254.159:8000
+#EXTINF:-1 tvg-name="山东综艺频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/山东综艺.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",山东综艺频道
+http://39.77.161.195:4002/rtp/239.253.254.159:8000
 #EXTINF:-1 tvg-name="山东综艺频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E7%BB%BC%E8%89%BA.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",山东综艺频道
 http://123.168.210.194:6777/rtp/239.21.1.177:5002
 #EXTINF:-1 tvg-name="山东综艺频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E7%BB%BC%E8%89%BA.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",山东综艺频道
 http://39.77.158.102:4002/rtp/239.253.254.159:8000
-#EXTINF:-1 tvg-id="539668" tvg-name="山东综艺频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E7%BB%BC%E8%89%BA.png" x-bitrate="9007kbps" x-resolution="1920x1080" group-title="音乐综艺",山东综艺频道
-http://223.78.65.165:9901/tsfile/live/1004_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-name="山东综艺频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E7%BB%BC%E8%89%BA.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",山东综艺频道
-http://144.255.40.58:4022/rtp/239.21.1.177:5002
-#EXTINF:-1 tvg-name="山东综艺频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E7%BB%BC%E8%89%BA.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="音乐综艺",山东综艺频道
 http://112.225.12.74:22222/rtp/239.253.254.159:8000
 #EXTINF:-1 tvg-name="山东综艺频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E7%BB%BC%E8%89%BA.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",山东综艺频道
 http://144.255.36.236:8288/rtp/239.21.1.177:5002
-#EXTINF:-1 tvg-id="山东综艺" tvg-name="山东综艺" tvg-logo="http://123.115.207.84:5001/logo-cache/3589f447cec45f7556f6.png?v=1798115527328&from=source" x-bitrate="1367kbps" x-resolution="960x540" group-title="音乐综艺",山东综艺【山东】
-http://123.115.207.84:5001/iqilu-zypd
+#EXTINF:-1 tvg-id="山东综艺" tvg-name="山东综艺" tvg-logo="http://a.shushan.win:1905/logo-cache/3589f447cec45f7556f6.png?v=1797549218615&from=source" x-bitrate="1257kbps" x-resolution="960x540" group-title="音乐综艺",山东综艺【山东】
+http://a.shushan.win:1905/iqilu-zypd
 #EXTINF:-1 tvg-id="山东综艺" tvg-name="山东综艺" tvg-logo="http://114.66.28.184:28804/logo-cache/3589f447cec45f7556f6.png?v=1798265323164&from=source" x-bitrate="1303kbps" x-resolution="960x540" group-title="音乐综艺",山东综艺【山东】
 http://114.66.28.184:28804/iqilu-zypd
-#EXTINF:-1 tvg-id="山东综艺" tvg-name="山东综艺" tvg-logo="http://a.shushan.win:1905/logo-cache/3589f447cec45f7556f6.png?v=1797549218615&from=source" x-bitrate="1255kbps" x-resolution="960x540" group-title="音乐综艺",山东综艺【山东】
-http://a.shushan.win:1905/iqilu-zypd
-#EXTINF:-1 tvg-id="山东综艺" tvg-name="山东综艺" tvg-logo="https://tv.ygo233.top/logo-cache/3589f447cec45f7556f6.png?v=1797879794991&from=source" x-bitrate="1113kbps" x-resolution="960x540" group-title="音乐综艺",山东综艺【山东】
+#EXTINF:-1 tvg-id="山东综艺" tvg-name="山东综艺" tvg-logo="http://123.115.207.84:5001/logo-cache/3589f447cec45f7556f6.png?v=1798115527328&from=source" x-bitrate="1367kbps" x-resolution="960x540" group-title="音乐综艺",山东综艺【山东】
+http://123.115.207.84:5001/iqilu-zypd
+#EXTINF:-1 tvg-id="山东综艺" tvg-name="山东综艺" tvg-logo="https://tv.ygo233.top/logo-cache/3589f447cec45f7556f6.png?v=1797879794991&from=source" x-bitrate="1225kbps" x-resolution="960x540" group-title="音乐综艺",山东综艺【山东】
 https://tv.ygo233.top/iqilu-zypd
-#EXTINF:-1 tvg-id="山东综艺" tvg-name="山东综艺" tvg-logo="http://116.230.255.241:4010/logo-cache/3589f447cec45f7556f6.png?v=1798473024382&from=source" x-bitrate="1349kbps" x-resolution="960x540" group-title="音乐综艺",山东综艺【山东】
-http://116.230.255.241:4010/iqilu-zypd
-#EXTINF:-1 tvg-name="山东茌平生活" x-bitrate="1819kbps" x-resolution="1280x720" group-title="音乐综艺",山东茌平生活
+#EXTINF:-1 tvg-name="山东茌平生活" x-bitrate="1867kbps" x-resolution="1280x720" group-title="音乐综艺",山东茌平生活
 https://jsylivealone302.iqilu.com/live/chiping_tv02.m3u8
-#EXTINF:-1 tvg-id="武城综艺影视" tvg-name="武城综艺影视" tvg-logo="http://116.230.255.241:4010/logo-cache/bd3d6b143bf17da03f6f.jpg?v=1797954625081&from=source" x-bitrate="1370kbps" x-resolution="1920x1080" group-title="音乐综艺",武城综艺影视【山东-德州】
+#EXTINF:-1 tvg-id="武城综艺影视" tvg-name="武城综艺影视" tvg-logo="http://116.230.255.241:4010/logo-cache/bd3d6b143bf17da03f6f.jpg?v=1797954625081&from=source" x-bitrate="1831kbps" x-resolution="1920x1080" group-title="音乐综艺",武城综艺影视【山东-德州】
 http://116.230.255.241:4010/sdcounty-33-6
 #EXTINF:-1 tvg-name="潍坊经济生活" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",潍坊经济生活
 http://123.168.210.194:6777/rtp/239.21.1.78:5002
 #EXTINF:-1 tvg-name="潍坊经济生活" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",潍坊经济生活
 http://144.255.36.236:8288/udp/239.21.1.78:5002
-#EXTINF:-1 tvg-name="潍坊经济生活" group-title="音乐综艺",潍坊经济生活
-http://144.255.40.58:4022/rtp/239.21.1.78:5002
 #EXTINF:-1 tvg-name="潍坊经济生活" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",潍坊经济生活
 http://144.255.36.236:8288/rtp/239.21.1.78:5002
 #EXTINF:-1 tvg-id="潍坊经济生活" tvg-name="潍坊经济生活" tvg-logo="http://116.230.255.241:4010/logo-cache/edb0cb1595ba3c2d4af5.png?v=1797954625081&from=source" x-bitrate="3029kbps" x-resolution="1920x1080" group-title="音乐综艺",潍坊经济生活【山东-潍坊】
 http://116.230.255.241:4010/sdcounty-635-5
-#EXTINF:-1 tvg-name="潍坊生活" x-bitrate="3227kbps" x-resolution="1920x1080" group-title="音乐综艺",潍坊生活
-http://1.94.31.214/php/qilu.php?id=wfsh
 #EXTINF:-1 tvg-name="潍坊影视综艺" x-bitrate="3087kbps" x-resolution="1920x1080" group-title="音乐综艺",潍坊影视综艺
 http://1.94.31.214/php/qilu.php?id=wfyswy
-#EXTINF:-1 tvg-id="潍坊影视综艺" tvg-name="潍坊影视综艺" tvg-logo="http://116.230.255.241:4010/logo-cache/fe25de5c71d3a9783f0d.png?v=1797954625081&from=source" x-bitrate="2823kbps" x-resolution="1920x1080" group-title="音乐综艺",潍坊影视综艺【山东-潍坊】
+#EXTINF:-1 tvg-id="潍坊影视综艺" tvg-name="潍坊影视综艺" tvg-logo="http://116.230.255.241:4010/logo-cache/fe25de5c71d3a9783f0d.png?v=1797954625081&from=source" x-bitrate="2882kbps" x-resolution="1920x1080" group-title="音乐综艺",潍坊影视综艺【山东-潍坊】
 http://116.230.255.241:4010/sdcounty-635-7
 #EXTINF:-1 tvg-name="威海海洋生活频道" tvg-logo="http://www.nettvpro.xyz/uploads/26/1-260101000945643.png" x-bitrate="1379kbps" x-resolution="800x450" group-title="音乐综艺",威海海洋生活频道
 https://v.whnews.cn/hls1/y1Y8U3KWei.m3u8
-#EXTINF:-1 tvg-id="无棣综艺" tvg-name="无棣综艺" tvg-logo="http://116.230.255.241:4010/logo-cache/f65a51a8726e72f1b8e4.jpg?v=1797954625081&from=source" x-bitrate="4181kbps" x-resolution="1920x1080" group-title="音乐综艺",无棣综艺【山东-滨州】
+#EXTINF:-1 tvg-id="无棣综艺" tvg-name="无棣综艺" tvg-logo="http://116.230.255.241:4010/logo-cache/f65a51a8726e72f1b8e4.jpg?v=1797954625081&from=source" x-bitrate="4332kbps" x-resolution="1920x1080" group-title="音乐综艺",无棣综艺【山东-滨州】
 http://116.230.255.241:4010/sdcounty-169-21
 #EXTINF:-1 tvg-id="禹城综艺" tvg-name="禹城综艺" tvg-logo="http://116.230.255.241:4010/logo-cache/b912cfa9921d70c8010a.jpg?v=1797954625081&from=source" x-bitrate="571kbps" x-resolution="720x576" group-title="音乐综艺",禹城综艺【山东-德州】
 http://116.230.255.241:4010/sdcounty-235-3
@@ -604,6 +572,8 @@ http://116.230.255.241:4010/sdcounty-145-2
 http://116.230.255.241:4010/sdcounty-63-15
 #EXTINF:-1 tvg-id="沂源生活" tvg-name="沂源生活" tvg-logo="http://116.230.255.241:4010/logo-cache/21b470f85e466a986730.png?v=1797954625081&from=source" x-bitrate="3243kbps" x-resolution="1920x1080" group-title="音乐综艺",沂源生活【山东-淄博】
 http://116.230.255.241:4010/sdcounty-203-7
+#EXTINF:-1 tvg-id="周村生活" tvg-name="周村生活" x-bitrate="1276kbps" x-resolution="1280x720" group-title="音乐综艺",周村生活【山东-淄博】
+http://116.230.255.241:4010/sdcounty-259-3
 #EXTINF:-1 tvg-id="淄川生活" tvg-name="淄川生活" tvg-logo="http://116.230.255.241:4010/logo-cache/41890d934d9906ce7e6a.png?v=1798041023898&from=source" x-bitrate="12780kbps" x-resolution="1280x720" group-title="音乐综艺",淄川生活【山东-淄博】
 http://116.230.255.241:4010/sdcounty-75-2
 #EXTINF:-1 tvg-id="诸城生活娱乐" tvg-name="诸城生活娱乐" tvg-logo="http://116.230.255.241:4010/logo-cache/686b66927f789f9e0bcf.jpg?v=1798185022500&from=source" x-bitrate="918kbps" x-resolution="864x480" group-title="音乐综艺",诸城生活娱乐【山东-潍坊】
@@ -618,8 +588,12 @@ http://116.230.255.241:4010/sdcounty-117-6
 http://116.230.255.241:4010/sdcounty-31-8
 #EXTINF:-1 tvg-id="鄄城综艺" tvg-name="鄄城综艺" tvg-logo="http://116.230.255.241:4010/logo-cache/352db0a4c37a77994559.png?v=1797954625081&from=source" x-bitrate="3516kbps" x-resolution="1920x1080" group-title="音乐综艺",鄄城综艺【山东-菏泽】
 http://116.230.255.241:4010/sdcounty-141-274
+#EXTINF:-1 tvg-name="2025山东春晚" x-bitrate="2751kbps" x-resolution="1920x1080" group-title="地方频道",2025山东春晚
+https://play.modujx11.com/20250128/3lqQwrom/index.m3u8
 #EXTINF:-1 tvg-id="博山图文" tvg-name="博山图文" tvg-logo="http://116.230.255.241:4010/logo-cache/1d6882e074bac86feaac.jpg?v=1797954625081&from=source" x-bitrate="1400kbps" x-resolution="1280x720" group-title="地方频道",博山图文【山东-淄博】
 http://116.230.255.241:4010/sdcounty-17-9
+#EXTINF:-1 tvg-id="博兴综合" tvg-name="博兴综合" tvg-logo="http://116.230.255.241:4010/logo-cache/5fb93798fa9466099396.jpg?v=1798041023898&from=source" x-bitrate="410kbps" x-resolution="480x270" group-title="地方频道",博兴综合【山东-滨州】
+http://116.230.255.241:4010/sdcounty-207-3
 #EXTINF:-1 tvg-id="长岛电视台" tvg-name="长岛电视台" tvg-logo="http://116.230.255.241:4010/logo-cache/e0607ee1139a730e5b7d.png?v=1797954625081&from=source" x-bitrate="332kbps" x-resolution="480x268" group-title="地方频道",长岛电视台【山东-烟台】
 http://116.230.255.241:4010/sdcounty-175-1
 #EXTINF:-1 tvg-id="昌乐电视台" tvg-name="昌乐电视台" tvg-logo="http://116.230.255.241:4010/logo-cache/656378f9c01e28339fb5.jpg?v=1797954625081&from=source" x-bitrate="3662kbps" x-resolution="1920x1080" group-title="地方频道",昌乐电视台【山东-潍坊】
@@ -636,12 +610,14 @@ http://116.230.255.241:4010/sdcounty-403-5
 http://116.230.255.241:4010/sdcounty-265-1
 #EXTINF:-1 tvg-id="东平民生" tvg-name="东平民生" tvg-logo="http://116.230.255.241:4010/logo-cache/e27b9daa55a9a6aa65a3.jpg?v=1797954625081&from=source" x-bitrate="3258kbps" x-resolution="720x576" group-title="地方频道",东平民生【山东-泰安】
 http://116.230.255.241:4010/sdcounty-187-11
-#EXTINF:-1 tvg-id="东营公共" tvg-name="东营公共" tvg-logo="http://116.230.255.241:4010/logo-cache/7088311554c85da52dc5.png?v=1797954625081&from=source" x-bitrate="4476kbps" x-resolution="1920x1080" group-title="地方频道",东营公共【山东-东营】
+#EXTINF:-1 tvg-id="东平综合" tvg-name="东平综合" tvg-logo="http://116.230.255.241:4010/logo-cache/8cffb69ed46fdae189f9.jpg?v=1797954625081&from=source" x-bitrate="3237kbps" x-resolution="1920x1080" group-title="地方频道",东平综合【山东-泰安】
+http://116.230.255.241:4010/sdcounty-187-9
+#EXTINF:-1 tvg-id="东营公共" tvg-name="东营公共" tvg-logo="http://116.230.255.241:4010/logo-cache/7088311554c85da52dc5.png?v=1797954625081&from=source" x-bitrate="4600kbps" x-resolution="1920x1080" group-title="地方频道",东营公共【山东-东营】
 http://116.230.255.241:4010/sdcounty-537-3
 #EXTINF:-1 tvg-id="肥城综合" tvg-name="肥城综合" tvg-logo="http://116.230.255.241:4010/logo-cache/fc43e6533f009fde4d1b.jpg?v=1797954625081&from=source" x-bitrate="5662kbps" x-resolution="1920x1080" group-title="地方频道",肥城综合【山东-泰安】
 http://116.230.255.241:4010/sdcounty-51-18
-#EXTINF:-1 tvg-id="高密党建农科" tvg-name="高密党建农科" tvg-logo="http://116.230.255.241:4010/logo-cache/14ef68386972b4a33427.jpg?v=1797983422012&from=source" x-bitrate="2010kbps" x-resolution="1920x1080" group-title="地方频道",高密党建农科【山东-潍坊】
-http://116.230.255.241:4010/sdcounty-71-38
+#EXTINF:-1 tvg-id="费县综合" tvg-name="费县综合" tvg-logo="http://116.230.255.241:4010/logo-cache/6af1b5851c4979595f03.png?v=1797954625081&from=source" x-bitrate="747kbps" x-resolution="720x576" group-title="地方频道",费县综合【山东-临沂】
+http://116.230.255.241:4010/sdcounty-41-119
 #EXTINF:-1 tvg-id="高青二套" tvg-name="高青二套" x-bitrate="8130kbps" x-resolution="1920x1080" group-title="地方频道",高青二套【山东-淄博】
 http://116.230.255.241:4010/sdcounty-61-2
 #EXTINF:-1 tvg-id="高青一套" tvg-name="高青一套" x-bitrate="8887kbps" x-resolution="1920x1080" group-title="地方频道",高青一套【山东-淄博】
@@ -652,19 +628,15 @@ http://116.230.255.241:4010/sdcounty-79-1
 http://116.230.255.241:4010/sdcounty-213-5
 #EXTINF:-1 tvg-id="河东影视" tvg-name="河东影视" tvg-logo="http://116.230.255.241:4010/logo-cache/4af42554afc7524de41a.png?v=1797954625081&from=source" x-bitrate="1749kbps" x-resolution="1920x1080" group-title="地方频道",河东影视【山东-临沂】
 http://116.230.255.241:4010/sdcounty-191-2
-#EXTINF:-1 tvg-id="河东综合" tvg-name="河东综合" tvg-logo="http://116.230.255.241:4010/logo-cache/4af42554afc7524de41a.png?v=1797954625081&from=source" x-bitrate="1563kbps" x-resolution="1920x1080" group-title="地方频道",河东综合【山东-临沂】
-http://116.230.255.241:4010/sdcounty-191-1
 #EXTINF:-1 tvg-id="黄岛综合" tvg-name="黄岛综合" x-bitrate="3100kbps" x-resolution="1920x1080" group-title="地方频道",黄岛综合【山东-青岛】
 http://116.230.255.241:4010/sdcounty-227-1
-#EXTINF:-1 tvg-id="惠民公共文化" tvg-name="惠民公共文化" tvg-logo="http://116.230.255.241:4010/logo-cache/40a1270da653ec6f5c81.jpg?v=1797954625081&from=source" x-bitrate="355kbps" x-resolution="480x270" group-title="地方频道",惠民公共文化【山东-滨州】
-http://116.230.255.241:4010/sdcounty-211-3
 #EXTINF:-1 tvg-id="惠民综合" tvg-name="惠民综合" tvg-logo="http://116.230.255.241:4010/logo-cache/9ac6c82d6072cf5b17c4.jpg?v=1797954625081&from=source" x-bitrate="357kbps" x-resolution="480x270" group-title="地方频道",惠民综合【山东-滨州】
 http://116.230.255.241:4010/sdcounty-211-2
 #EXTINF:-1 tvg-id="桓台二套" tvg-name="桓台二套" x-bitrate="1501kbps" x-resolution="800x600" group-title="地方频道",桓台二套【山东-淄博】
 http://116.230.255.241:4010/sdcounty-23-16
-#EXTINF:-1 tvg-id="桓台一套" tvg-name="桓台一套" x-bitrate="1556kbps" x-resolution="800x600" group-title="地方频道",桓台一套【山东-淄博】
+#EXTINF:-1 tvg-id="桓台一套" tvg-name="桓台一套" x-bitrate="1624kbps" x-resolution="800x600" group-title="地方频道",桓台一套【山东-淄博】
 http://116.230.255.241:4010/sdcounty-23-15
-#EXTINF:-1 tvg-id="海阳综合" tvg-name="海阳综合" tvg-logo="http://116.230.255.241:4010/logo-cache/994684a87f949ccb8a27.png?v=1797954625081&from=source" x-bitrate="2313kbps" x-resolution="1280x720" group-title="地方频道",海阳综合【山东-烟台】
+#EXTINF:-1 tvg-id="海阳综合" tvg-name="海阳综合" tvg-logo="http://116.230.255.241:4010/logo-cache/994684a87f949ccb8a27.png?v=1797954625081&from=source" x-bitrate="3259kbps" x-resolution="1280x720" group-title="地方频道",海阳综合【山东-烟台】
 http://116.230.255.241:4010/sdcounty-255-1
 #EXTINF:-1 tvg-id="即墨综合" tvg-name="即墨综合" tvg-logo="http://116.230.255.241:4010/logo-cache/a05a0a49dff236d868fa.jpg?v=1797954625081&from=source" x-bitrate="5646kbps" x-resolution="1920x1080" group-title="地方频道",即墨综合【山东-青岛】
 http://116.230.255.241:4010/sdcounty-221-2
@@ -672,7 +644,7 @@ http://116.230.255.241:4010/sdcounty-221-2
 http://116.230.255.241:4010/sdcounty-303-1
 #EXTINF:-1 tvg-id="金乡综合" tvg-name="金乡综合" tvg-logo="http://116.230.255.241:4010/logo-cache/80aa4e0703f48611d224.jpg?v=1797954625081&from=source" x-bitrate="3175kbps" x-resolution="1920x1080" group-title="地方频道",金乡综合【山东-济宁】
 http://116.230.255.241:4010/sdcounty-129-2
-#EXTINF:-1 tvg-id="济阳影视" tvg-name="济阳影视" tvg-logo="http://116.230.255.241:4010/logo-cache/f40aa1e86e4f24604c90.jpg?v=1797954625081&from=source" x-bitrate="1334kbps" x-resolution="1920x1080" group-title="地方频道",济阳影视【山东-济南】
+#EXTINF:-1 tvg-id="济阳影视" tvg-name="济阳影视" tvg-logo="http://116.230.255.241:4010/logo-cache/f40aa1e86e4f24604c90.jpg?v=1797954625081&from=source" x-bitrate="1460kbps" x-resolution="1920x1080" group-title="地方频道",济阳影视【山东-济南】
 http://116.230.255.241:4010/sdcounty-85-2
 #EXTINF:-1 tvg-id="巨野综合" tvg-name="巨野综合" tvg-logo="http://116.230.255.241:4010/logo-cache/b30215dfc4c11504fc92.png?v=1797954625081&from=source" x-bitrate="674kbps" x-resolution="1280x720" group-title="地方频道",巨野综合【山东-菏泽】
 http://116.230.255.241:4010/sdcounty-139-1
@@ -680,15 +652,11 @@ http://116.230.255.241:4010/sdcounty-139-1
 http://116.230.255.241:4010/sdcounty-85-1
 #EXTINF:-1 tvg-id="胶州综合" tvg-name="胶州综合" tvg-logo="http://116.230.255.241:4010/logo-cache/4801de8574a7b07d1fb6.png?v=1797954625081&from=source" x-bitrate="2430kbps" x-resolution="1920x1080" group-title="地方频道",胶州综合【山东-青岛】
 http://116.230.255.241:4010/sdcounty-305-1
-#EXTINF:-1 tvg-id="奎文电视台" tvg-name="奎文电视台" tvg-logo="http://116.230.255.241:4010/logo-cache/bd3e4a088d47089bbfb0.png?v=1797954625081&from=source" x-bitrate="1803kbps" x-resolution="1280x720" group-title="地方频道",奎文电视台【山东-潍坊】
-http://116.230.255.241:4010/sdcounty-127-17
-#EXTINF:-1 tvg-id="陵城综合" tvg-name="陵城综合" tvg-logo="http://116.230.255.241:4010/logo-cache/9189591b2cffb9f6452c.jpg?v=1797954625081&from=source" x-bitrate="318kbps" x-resolution="480x270" group-title="地方频道",陵城综合【山东-德州】
-http://116.230.255.241:4010/sdcounty-215-6
 #EXTINF:-1 tvg-id="利津综合" tvg-name="利津综合" x-bitrate="3981kbps" x-resolution="1920x1080" group-title="地方频道",利津综合【山东-东营】
 http://116.230.255.241:4010/sdcounty-153-1
 #EXTINF:-1 tvg-id="龙口综合" tvg-name="龙口综合" tvg-logo="http://116.230.255.241:4010/logo-cache/418483e0c43f45cdc676.png?v=1797954625081&from=source" x-bitrate="3359kbps" x-resolution="1920x1080" group-title="地方频道",龙口综合【山东-烟台】
 http://116.230.255.241:4010/sdcounty-57-1
-#EXTINF:-1 tvg-id="兰陵公共" tvg-name="兰陵公共" tvg-logo="http://116.230.255.241:4010/logo-cache/e05829019db204359610.jpg?v=1797954625081&from=source" x-bitrate="2280kbps" x-resolution="720x576" group-title="地方频道",兰陵公共【山东-临沂】
+#EXTINF:-1 tvg-id="兰陵公共" tvg-name="兰陵公共" tvg-logo="http://116.230.255.241:4010/logo-cache/e05829019db204359610.jpg?v=1797954625081&from=source" x-bitrate="2345kbps" x-resolution="720x576" group-title="地方频道",兰陵公共【山东-临沂】
 http://116.230.255.241:4010/sdcounty-113-133
 #EXTINF:-1 tvg-id="兰陵综合" tvg-name="兰陵综合" tvg-logo="http://116.230.255.241:4010/logo-cache/e05829019db204359610.jpg?v=1797954625081&from=source" x-bitrate="2232kbps" x-resolution="720x576" group-title="地方频道",兰陵综合【山东-临沂】
 http://116.230.255.241:4010/sdcounty-113-131
@@ -708,7 +676,9 @@ http://116.230.255.241:4010/sdcounty-239-1
 http://116.230.255.241:4010/sdcounty-167-4
 #EXTINF:-1 tvg-id="临沭一套" tvg-name="临沭一套" tvg-logo="http://116.230.255.241:4010/logo-cache/b587ce8c38f851f6c6ce.jpg?v=1797954625081&from=source" x-bitrate="11756kbps" x-resolution="1920x1080" group-title="地方频道",临沭一套【山东-临沂】
 http://116.230.255.241:4010/sdcounty-167-3
-#EXTINF:-1 tvg-id="宁阳二套" tvg-name="宁阳二套" tvg-logo="http://116.230.255.241:4010/logo-cache/6fc69efea8bf7fe956e6.jpg?v=1797954625081&from=source" x-bitrate="1814kbps" x-resolution="1280x720" group-title="地方频道",宁阳二套【山东-泰安】
+#EXTINF:-1 tvg-id="牟平综合" tvg-name="牟平综合" tvg-logo="http://116.230.255.241:4010/logo-cache/a9eef890cd1c0a825baa.jpg?v=1797954625081&from=source" x-bitrate="3123kbps" x-resolution="1280x720" group-title="地方频道",牟平综合【山东-烟台】
+http://116.230.255.241:4010/sdcounty-281-1
+#EXTINF:-1 tvg-id="宁阳二套" tvg-name="宁阳二套" tvg-logo="http://116.230.255.241:4010/logo-cache/6fc69efea8bf7fe956e6.jpg?v=1797954625081&from=source" x-bitrate="1848kbps" x-resolution="1280x720" group-title="地方频道",宁阳二套【山东-泰安】
 http://116.230.255.241:4010/sdcounty-123-7
 #EXTINF:-1 tvg-id="宁阳综合" tvg-name="宁阳综合" tvg-logo="http://116.230.255.241:4010/logo-cache/33f8b800197ff188895c.jpg?v=1797954625081&from=source" x-bitrate="1796kbps" x-resolution="1280x720" group-title="地方频道",宁阳综合【山东-泰安】
 http://116.230.255.241:4010/sdcounty-123-1
@@ -726,96 +696,88 @@ http://116.230.255.241:4010/sdcounty-345-4
 http://123.168.210.194:6777/rtp/239.21.1.69:5002
 #EXTINF:-1 tvg-name="青岛1" x-resolution="720x576" group-title="地方频道",青岛1
 http://144.255.36.236:8288/rtp/239.21.1.69:5002
-#EXTINF:-1 tvg-name="青岛1" x-resolution="720x576" group-title="地方频道",青岛1
-http://144.255.40.58:4022/rtp/239.21.1.69:5002
+#EXTINF:-1 tvg-name="青岛1" group-title="地方频道",青岛1
+http://144.255.36.236:8288/udp/239.21.1.69:5002
 #EXTINF:-1 tvg-name="青岛2" x-bitrate="6500kbps" x-resolution="720x576" group-title="地方频道",青岛2
 http://144.255.36.236:8288/rtp/239.21.1.70:5002
 #EXTINF:-1 tvg-name="青岛2" x-bitrate="6500kbps" x-resolution="720x576" group-title="地方频道",青岛2
 http://123.168.210.194:6777/rtp/239.21.1.70:5002
-#EXTINF:-1 tvg-name="青岛2" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",青岛2
-http://144.255.40.58:4022/rtp/239.21.1.70:5002
 #EXTINF:-1 tvg-name="青岛2" x-bitrate="6500kbps" x-resolution="720x576" group-title="地方频道",青岛2
 http://144.255.36.236:8288/udp/239.21.1.70:5002
 #EXTINF:-1 tvg-name="青岛3" x-bitrate="6500kbps" x-resolution="720x576" group-title="地方频道",青岛3
-http://123.168.210.194:6777/rtp/239.21.1.71:5002
-#EXTINF:-1 tvg-name="青岛3" x-bitrate="6500kbps" x-resolution="720x576" group-title="地方频道",青岛3
 http://144.255.36.236:8288/udp/239.21.1.71:5002
-#EXTINF:-1 tvg-name="青岛3" x-resolution="720x576" group-title="地方频道",青岛3
-http://144.255.40.58:4022/rtp/239.21.1.71:5002
+#EXTINF:-1 tvg-name="青岛3" x-bitrate="6500kbps" x-resolution="720x576" group-title="地方频道",青岛3
+http://123.168.210.194:6777/rtp/239.21.1.71:5002
 #EXTINF:-1 tvg-name="青岛3" x-bitrate="6500kbps" x-resolution="720x576" group-title="地方频道",青岛3
 http://144.255.36.236:8288/rtp/239.21.1.71:5002
 #EXTINF:-1 tvg-name="青岛4" x-bitrate="6500kbps" x-resolution="720x576" group-title="地方频道",青岛4
-http://123.168.210.194:6777/rtp/239.21.1.72:5002
-#EXTINF:-1 tvg-name="青岛4" x-bitrate="6500kbps" x-resolution="720x576" group-title="地方频道",青岛4
 http://144.255.36.236:8288/udp/239.21.1.72:5002
-#EXTINF:-1 tvg-name="青岛4" x-resolution="720x576" group-title="地方频道",青岛4
-http://144.255.40.58:4022/rtp/239.21.1.72:5002
-#EXTINF:-1 tvg-name="青岛4" group-title="地方频道",青岛4
+#EXTINF:-1 tvg-name="青岛4" x-bitrate="6500kbps" x-resolution="720x576" group-title="地方频道",青岛4
+http://123.168.210.194:6777/rtp/239.21.1.72:5002
+#EXTINF:-1 tvg-name="青岛4" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",青岛4
 http://144.255.36.236:8288/rtp/239.21.1.72:5002
 #EXTINF:-1 tvg-name="青岛6" x-bitrate="6500kbps" x-resolution="720x576" group-title="地方频道",青岛6
 http://144.255.36.236:8288/rtp/239.21.1.74:5002
 #EXTINF:-1 tvg-name="青岛6" x-bitrate="6500kbps" x-resolution="720x576" group-title="地方频道",青岛6
 http://123.168.210.194:6777/rtp/239.21.1.74:5002
-#EXTINF:-1 tvg-name="青岛6" x-resolution="720x576" group-title="地方频道",青岛6
-http://144.255.40.58:4022/rtp/239.21.1.74:5002
 #EXTINF:-1 tvg-name="青岛6" x-bitrate="6500kbps" x-resolution="720x576" group-title="地方频道",青岛6
 http://144.255.36.236:8288/udp/239.21.1.74:5002
-#EXTINF:-1 tvg-name="青岛都市" x-bitrate="8200kbps" x-resolution="1920x1080" group-title="地方频道",青岛都市
+#EXTINF:-1 tvg-name="青岛都市" tvg-logo="https://raw.githubusercontent.com/XinMan939/iptv-api/master/config/logo/青岛都市.png" x-bitrate="8200kbps" x-resolution="1920x1080" group-title="地方频道",青岛都市
 http://8.138.7.223/so/tool/live/20261205081440_00030.m3u8
+#EXTINF:-1 tvg-id="青岛都市" tvg-name="青岛都市" tvg-logo="https://raw.githubusercontent.com/XinMan939/iptv-api/master/config/logo/青岛都市.png" x-bitrate="405kbps" x-resolution="1280x720" group-title="地方频道",青岛都市
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sdqdtv5
 #EXTINF:-1 tvg-id="青岛都市" tvg-name="青岛都市" tvg-logo="http://116.230.255.241:4010/logo-cache/200ac7529d8d0e866b96.png?v=1798473024382&from=source" x-bitrate="1149kbps" x-resolution="1920x1080" group-title="地方频道",青岛都市【山东】
 http://116.230.255.241:4010/proxy/qingdao-4.m3u8
-#EXTINF:-1 tvg-id="青岛都市" tvg-name="青岛都市" tvg-logo="http://106.54.17.86:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798027694910&from=source" x-bitrate="1146kbps" x-resolution="1920x1080" group-title="地方频道",青岛都市【山东】
-http://106.54.17.86:1905/proxy/qingdao-4.m3u8
 #EXTINF:-1 tvg-id="青岛都市" tvg-name="青岛都市" tvg-logo="http://45.114.109.148:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798487551372&from=source" x-bitrate="1147kbps" x-resolution="1920x1080" group-title="地方频道",青岛都市【山东】
 http://45.114.109.148:1905/proxy/qingdao-4.m3u8
+#EXTINF:-1 tvg-id="青岛都市" tvg-name="青岛都市" tvg-logo="http://106.54.17.86:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798027694910&from=source" x-bitrate="1146kbps" x-resolution="1920x1080" group-title="地方频道",青岛都市【山东】
+http://106.54.17.86:1905/proxy/qingdao-4.m3u8
 #EXTINF:-1 tvg-id="青岛都市" tvg-name="青岛都市" tvg-logo="http://1.14.201.195:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798438142246&from=source" x-bitrate="1145kbps" x-resolution="1920x1080" group-title="地方频道",青岛都市【山东】
 http://1.14.201.195:1905/proxy/qingdao-4.m3u8
-#EXTINF:-1 tvg-id="青岛都市" tvg-name="青岛都市" tvg-logo="http://123.115.207.84:5001/logo-cache/200ac7529d8d0e866b96.png?v=1798115527328&from=source" x-bitrate="1146kbps" x-resolution="1920x1080" group-title="地方频道",青岛都市【山东】
-http://123.115.207.84:5001/proxy/qingdao-4.m3u8
-#EXTINF:-1 tvg-id="青岛都市" tvg-name="青岛都市" tvg-logo="http://39.108.121.82:7004/logo-cache/200ac7529d8d0e866b96.png?v=1797946277375&from=source" x-bitrate="1146kbps" x-resolution="1920x1080" group-title="地方频道",青岛都市【山东】
-http://39.108.121.82:7004/proxy/qingdao-4.m3u8
-#EXTINF:-1 tvg-id="青岛都市" tvg-name="青岛都市" tvg-logo="http://114.66.28.184:28804/logo-cache/200ac7529d8d0e866b96.png?v=1798265323164&from=source" x-bitrate="1148kbps" x-resolution="1920x1080" group-title="地方频道",青岛都市【山东】
-http://114.66.28.184:28804/proxy/qingdao-4.m3u8
-#EXTINF:-1 tvg-id="青岛都市" tvg-name="青岛都市" tvg-logo="http://a.shushan.win:1905/logo-cache/200ac7529d8d0e866b96.png?v=1797549218615&from=source" x-bitrate="1145kbps" x-resolution="1920x1080" group-title="地方频道",青岛都市【山东】
-http://a.shushan.win:1905/proxy/qingdao-4.m3u8
-#EXTINF:-1 tvg-id="青岛都市" tvg-name="青岛都市" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798387814315&from=source" x-bitrate="1146kbps" x-resolution="1920x1080" group-title="地方频道",青岛都市【山东】
-http://ytwwtp.vicp.net:1905/proxy/qingdao-4.m3u8
 #EXTINF:-1 tvg-id="青岛都市" tvg-name="青岛都市" tvg-logo="http://201.5.97.247:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798487551372&from=source" x-bitrate="1150kbps" x-resolution="1920x1080" group-title="地方频道",青岛都市【山东】
 http://201.5.97.247:1905/proxy/qingdao-4.m3u8
 #EXTINF:-1 tvg-id="青岛都市" tvg-name="青岛都市" tvg-logo="http://45.114.109.132:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798487551372&from=source" x-bitrate="1147kbps" x-resolution="1920x1080" group-title="地方频道",青岛都市【山东】
 http://45.114.109.132:1905/proxy/qingdao-4.m3u8
+#EXTINF:-1 tvg-id="青岛都市" tvg-name="青岛都市" tvg-logo="http://39.108.121.82:7004/logo-cache/200ac7529d8d0e866b96.png?v=1797946277375&from=source" x-bitrate="1148kbps" x-resolution="1920x1080" group-title="地方频道",青岛都市【山东】
+http://39.108.121.82:7004/proxy/qingdao-4.m3u8
+#EXTINF:-1 tvg-id="青岛都市" tvg-name="青岛都市" tvg-logo="http://123.115.207.84:5001/logo-cache/200ac7529d8d0e866b96.png?v=1798115527328&from=source" x-bitrate="1148kbps" x-resolution="1920x1080" group-title="地方频道",青岛都市【山东】
+http://123.115.207.84:5001/proxy/qingdao-4.m3u8
+#EXTINF:-1 tvg-id="青岛都市" tvg-name="青岛都市" tvg-logo="http://114.66.28.184:28804/logo-cache/200ac7529d8d0e866b96.png?v=1798265323164&from=source" x-bitrate="1148kbps" x-resolution="1920x1080" group-title="地方频道",青岛都市【山东】
+http://114.66.28.184:28804/proxy/qingdao-4.m3u8
+#EXTINF:-1 tvg-id="青岛都市" tvg-name="青岛都市" tvg-logo="http://a.shushan.win:1905/logo-cache/200ac7529d8d0e866b96.png?v=1797549218615&from=source" x-bitrate="1145kbps" x-resolution="1920x1080" group-title="地方频道",青岛都市【山东】
+http://a.shushan.win:1905/proxy/qingdao-4.m3u8
 #EXTINF:-1 tvg-id="青岛都市" tvg-name="青岛都市" tvg-logo="https://tv.ygo233.top/logo-pack/%E9%9D%92%E5%B2%9B%E9%83%BD%E5%B8%82.png?v=d67ce29213" x-bitrate="1149kbps" x-resolution="1920x1080" group-title="地方频道",青岛都市【山东】
 https://tv.ygo233.top/proxy/qingdao-4.m3u8
 #EXTINF:-1 tvg-name="青岛教育" x-bitrate="8200kbps" x-resolution="1280x720" group-title="地方频道",青岛教育
 http://8.138.7.223/so/tool/live/20261205074539_00001.m3u8
 #EXTINF:-1 tvg-id="青岛教育" tvg-name="青岛教育" tvg-logo="http://a.shushan.win:1905/logo-cache/200ac7529d8d0e866b96.png?v=1797549218615&from=source" x-bitrate="1196kbps" x-resolution="1280x720" group-title="地方频道",青岛教育【教育】
 http://a.shushan.win:1905/proxy/qingdao-5.m3u8
-#EXTINF:-1 tvg-id="青岛教育" tvg-name="青岛教育" tvg-logo="http://106.54.17.86:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798027694910&from=source" x-bitrate="1175kbps" x-resolution="1280x720" group-title="地方频道",青岛教育【山东】
+#EXTINF:-1 tvg-id="青岛教育" tvg-name="青岛教育" tvg-logo="http://106.54.17.86:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798027694910&from=source" x-bitrate="1186kbps" x-resolution="1280x720" group-title="地方频道",青岛教育【山东】
 http://106.54.17.86:1905/proxy/qingdao-5.m3u8
 #EXTINF:-1 tvg-id="青岛教育" tvg-name="青岛教育" tvg-logo="http://201.5.97.247:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798487551372&from=source" x-bitrate="1149kbps" x-resolution="1280x720" group-title="地方频道",青岛教育【山东】
 http://201.5.97.247:1905/proxy/qingdao-5.m3u8
-#EXTINF:-1 tvg-id="青岛教育" tvg-name="青岛教育" tvg-logo="http://116.230.255.241:4010/logo-cache/200ac7529d8d0e866b96.png?v=1798473024382&from=source" x-bitrate="1235kbps" x-resolution="1280x720" group-title="地方频道",青岛教育【山东】
-http://116.230.255.241:4010/proxy/qingdao-5.m3u8
 #EXTINF:-1 tvg-id="青岛教育" tvg-name="青岛教育" tvg-logo="http://123.115.207.84:5001/logo-cache/200ac7529d8d0e866b96.png?v=1798115527328&from=source" x-bitrate="1148kbps" x-resolution="1280x720" group-title="地方频道",青岛教育【山东】
 http://123.115.207.84:5001/proxy/qingdao-5.m3u8
+#EXTINF:-1 tvg-id="青岛教育" tvg-name="青岛教育" tvg-logo="http://45.114.109.132:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798487551372&from=source" x-bitrate="1148kbps" x-resolution="1280x720" group-title="地方频道",青岛教育【山东】
+http://45.114.109.132:1905/proxy/qingdao-5.m3u8
 #EXTINF:-1 tvg-id="青岛教育" tvg-name="青岛教育" tvg-logo="http://1.14.201.195:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798438142246&from=source" x-bitrate="1151kbps" x-resolution="1280x720" group-title="地方频道",青岛教育【山东】
 http://1.14.201.195:1905/proxy/qingdao-5.m3u8
 #EXTINF:-1 tvg-id="青岛教育" tvg-name="青岛教育" tvg-logo="http://114.66.28.184:28804/logo-cache/200ac7529d8d0e866b96.png?v=1798265323164&from=source" x-bitrate="1174kbps" x-resolution="1280x720" group-title="地方频道",青岛教育【山东】
 http://114.66.28.184:28804/proxy/qingdao-5.m3u8
-#EXTINF:-1 tvg-id="青岛教育" tvg-name="青岛教育" tvg-logo="http://43.155.30.104:31524/logo-cache/200ac7529d8d0e866b96.png?v=1798103079301&from=source" x-bitrate="1148kbps" x-resolution="1280x720" group-title="地方频道",青岛教育【山东】
-http://43.155.30.104:31524/proxy/qingdao-5.m3u8
-#EXTINF:-1 tvg-id="青岛教育" tvg-name="青岛教育" tvg-logo="http://45.114.109.132:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798487551372&from=source" x-bitrate="1148kbps" x-resolution="1280x720" group-title="地方频道",青岛教育【山东】
-http://45.114.109.132:1905/proxy/qingdao-5.m3u8
 #EXTINF:-1 tvg-id="青岛教育" tvg-name="青岛教育" tvg-logo="http://45.114.109.148:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798487551372&from=source" x-bitrate="1149kbps" x-resolution="1280x720" group-title="地方频道",青岛教育【山东】
 http://45.114.109.148:1905/proxy/qingdao-5.m3u8
-#EXTINF:-1 tvg-id="青岛教育" tvg-name="青岛教育" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798387814315&from=source" x-bitrate="1151kbps" x-resolution="1280x720" group-title="地方频道",青岛教育【山东】
-http://ytwwtp.vicp.net:1905/proxy/qingdao-5.m3u8
-#EXTINF:-1 tvg-name="青岛QTV1" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/青岛QTV1.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",青岛QTV1
-http://39.77.157.208:4002/rtp/239.253.254.249:8000
+#EXTINF:-1 tvg-id="青岛教育" tvg-name="青岛教育" tvg-logo="http://116.230.255.241:4010/logo-cache/200ac7529d8d0e866b96.png?v=1798473024382&from=source" x-bitrate="1235kbps" x-resolution="1280x720" group-title="地方频道",青岛教育【山东】
+http://116.230.255.241:4010/proxy/qingdao-5.m3u8
+#EXTINF:-1 tvg-id="青岛教育" tvg-name="青岛教育" tvg-logo="http://39.108.121.82:7004/logo-cache/200ac7529d8d0e866b96.png?v=1797946277375&from=source" x-bitrate="1167kbps" x-resolution="1280x720" group-title="地方频道",青岛教育【山东】
+http://39.108.121.82:7004/proxy/qingdao-5.m3u8
+#EXTINF:-1 tvg-id="青岛教育" tvg-name="青岛教育" tvg-logo="https://tv.ygo233.top/logo-pack/%E9%9D%92%E5%B2%9B%E6%95%99%E8%82%B2.png?v=d67ce29213" x-bitrate="1146kbps" x-resolution="1280x720" group-title="地方频道",青岛教育【山东】
+https://tv.ygo233.top/proxy/qingdao-5.m3u8
 #EXTINF:-1 tvg-name="青岛QTV1" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/青岛QTV1.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",青岛QTV1
 http://39.77.22.38:4002/rtp/239.253.254.249:8000
 #EXTINF:-1 tvg-name="青岛QTV1" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/青岛QTV1.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",青岛QTV1
 http://39.77.162.51:4002/rtp/239.253.254.249:8000
+#EXTINF:-1 tvg-name="青岛QTV1" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/青岛QTV1.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",青岛QTV1
+http://39.77.157.208:4002/rtp/239.253.254.249:8000
 #EXTINF:-1 tvg-name="青岛QTV1" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/青岛QTV1.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",青岛QTV1
 http://27.223.9.202:4001/rtp/239.253.254.249:8000
 #EXTINF:-1 tvg-name="青岛QTV1" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/青岛QTV1.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",青岛QTV1
@@ -836,20 +798,18 @@ http://27.223.9.202:4001/rtp/239.253.254.250:8000
 http://39.77.22.38:4002/rtp/239.253.254.250:8000
 #EXTINF:-1 tvg-name="青岛QTV2" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/青岛QTV2.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",青岛QTV2
 http://39.77.161.195:4002/rtp/239.253.254.250:8000
-#EXTINF:-1 tvg-name="青岛QTV2" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/青岛QTV2.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",青岛QTV2
-http://39.77.156.13:4002/rtp/239.253.254.250:8000
 #EXTINF:-1 tvg-name="青岛QTV2" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/青岛QTV2.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",青岛QTV2
 http://39.77.158.102:4002/rtp/239.253.254.250:8000
 #EXTINF:-1 tvg-name="青岛QTV2" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/青岛QTV2.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",青岛QTV2
 http://112.225.12.74:22222/rtp/239.253.254.250:8000
 #EXTINF:-1 tvg-name="青岛QTV3" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/青岛QTV3.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",青岛QTV3
+http://39.77.162.51:4002/rtp/239.253.254.251:8000
+#EXTINF:-1 tvg-name="青岛QTV3" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/青岛QTV3.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",青岛QTV3
 http://39.77.22.38:4002/rtp/239.253.254.251:8000
 #EXTINF:-1 tvg-name="青岛QTV3" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/青岛QTV3.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",青岛QTV3
-http://39.77.162.51:4002/rtp/239.253.254.251:8000
-#EXTINF:-1 tvg-name="青岛QTV3" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/青岛QTV3.png" x-bitrate="6500kbps" x-resolution="1280x720" group-title="地方频道",青岛QTV3
-http://39.77.156.13:4002/rtp/239.253.254.251:8000
-#EXTINF:-1 tvg-name="青岛QTV3" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/青岛QTV3.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",青岛QTV3
 http://39.77.157.208:4002/rtp/239.253.254.251:8000
+#EXTINF:-1 tvg-name="青岛QTV3" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/青岛QTV3.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",青岛QTV3
+http://39.77.156.13:4002/rtp/239.253.254.251:8000
 #EXTINF:-1 tvg-name="青岛QTV3" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/青岛QTV3.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",青岛QTV3
 http://39.77.161.195:4002/rtp/239.253.254.251:8000
 #EXTINF:-1 tvg-name="青岛QTV3" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/青岛QTV3.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",青岛QTV3
@@ -863,45 +823,49 @@ http://39.77.22.38:4002/rtp/239.253.254.252:8000
 #EXTINF:-1 tvg-name="青岛QTV4" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/青岛QTV4.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",青岛QTV4
 http://39.77.157.208:4002/rtp/239.253.254.252:8000
 #EXTINF:-1 tvg-name="青岛QTV4" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/青岛QTV4.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",青岛QTV4
-http://39.77.161.195:4002/rtp/239.253.254.252:8000
-#EXTINF:-1 tvg-name="青岛QTV4" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/青岛QTV4.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",青岛QTV4
 http://27.223.9.202:4001/rtp/239.253.254.252:8000
 #EXTINF:-1 tvg-name="青岛QTV4" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/青岛QTV4.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",青岛QTV4
 http://112.225.12.74:22222/rtp/239.253.254.252:8000
+#EXTINF:-1 tvg-name="青岛QTV4" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/青岛QTV4.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",青岛QTV4
+http://39.77.161.195:4002/rtp/239.253.254.252:8000
 #EXTINF:-1 tvg-name="青岛QTV4" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/青岛QTV4.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",青岛QTV4
 http://39.77.156.13:4002/rtp/239.253.254.252:8000
 #EXTINF:-1 tvg-name="青岛QTV4" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/青岛QTV4.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",青岛QTV4
 http://39.77.158.102:4002/rtp/239.253.254.252:8000
 #EXTINF:-1 tvg-name="青岛QTV4" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/青岛QTV4.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",青岛QTV4
 http://39.77.162.51:4002/rtp/239.253.254.252:8000
-#EXTINF:-1 tvg-name="青岛影视" x-bitrate="8200kbps" x-resolution="720x404" group-title="地方频道",青岛影视
+#EXTINF:-1 tvg-id="青岛影视" tvg-name="青岛影视" tvg-logo="https://raw.githubusercontent.com/XinMan939/iptv-api/master/config/logo/青岛影视.png" x-bitrate="689kbps" x-resolution="1280x720" group-title="地方频道",青岛影视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sdqdtv3
+#EXTINF:-1 tvg-name="青岛影视" tvg-logo="https://raw.githubusercontent.com/XinMan939/iptv-api/master/config/logo/青岛影视.png" x-bitrate="8200kbps" x-resolution="720x404" group-title="地方频道",青岛影视
 http://8.138.7.223/so/tool/live/20261205081440_00029.m3u8
-#EXTINF:-1 tvg-name="青岛影视频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/青岛影视频道.png" x-bitrate="283kbps" x-resolution="1280x720" group-title="地方频道",青岛影视频道
-http://38.75.136.137:98/gslb/dsdqpub/sdqdtv3.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="青岛影视" tvg-name="青岛影视" tvg-logo="http://116.230.255.241:4010/logo-cache/200ac7529d8d0e866b96.png?v=1798473024382&from=source" x-bitrate="1194kbps" x-resolution="720x404" group-title="地方频道",青岛影视【山东】
 http://116.230.255.241:4010/proxy/qingdao-3.m3u8
-#EXTINF:-1 tvg-id="青岛影视" tvg-name="青岛影视" tvg-logo="http://123.115.207.84:5001/logo-cache/200ac7529d8d0e866b96.png?v=1798115527328&from=source" x-bitrate="1194kbps" x-resolution="720x404" group-title="地方频道",青岛影视【山东】
-http://123.115.207.84:5001/proxy/qingdao-3.m3u8
-#EXTINF:-1 tvg-id="青岛影视" tvg-name="青岛影视" tvg-logo="http://1.14.201.195:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798438142246&from=source" x-bitrate="1125kbps" x-resolution="720x404" group-title="地方频道",青岛影视【山东】
-http://1.14.201.195:1905/proxy/qingdao-3.m3u8
-#EXTINF:-1 tvg-id="青岛影视" tvg-name="青岛影视" tvg-logo="http://45.114.109.148:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798487551372&from=source" x-bitrate="1134kbps" x-resolution="720x404" group-title="地方频道",青岛影视【山东】
+#EXTINF:-1 tvg-id="青岛影视" tvg-name="青岛影视" tvg-logo="http://201.5.97.247:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798487551372&from=source" x-bitrate="1144kbps" x-resolution="720x404" group-title="地方频道",青岛影视【山东】
+http://201.5.97.247:1905/proxy/qingdao-3.m3u8
+#EXTINF:-1 tvg-id="青岛影视" tvg-name="青岛影视" tvg-logo="http://45.114.109.148:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798487551372&from=source" x-bitrate="1144kbps" x-resolution="720x404" group-title="地方频道",青岛影视【山东】
 http://45.114.109.148:1905/proxy/qingdao-3.m3u8
-#EXTINF:-1 tvg-id="青岛影视" tvg-name="青岛影视" tvg-logo="http://39.108.121.82:7004/logo-cache/200ac7529d8d0e866b96.png?v=1797946277375&from=source" x-bitrate="1154kbps" x-resolution="720x404" group-title="地方频道",青岛影视【山东】
-http://39.108.121.82:7004/proxy/qingdao-3.m3u8
-#EXTINF:-1 tvg-id="青岛影视" tvg-name="青岛影视" tvg-logo="http://106.54.17.86:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798027694910&from=source" x-bitrate="1175kbps" x-resolution="720x404" group-title="地方频道",青岛影视【山东】
-http://106.54.17.86:1905/proxy/qingdao-3.m3u8
 #EXTINF:-1 tvg-id="青岛影视" tvg-name="青岛影视" tvg-logo="http://45.114.109.132:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798487551372&from=source" x-bitrate="1171kbps" x-resolution="720x404" group-title="地方频道",青岛影视【山东】
 http://45.114.109.132:1905/proxy/qingdao-3.m3u8
-#EXTINF:-1 tvg-id="青岛影视" tvg-name="青岛影视" tvg-logo="http://43.155.30.104:31524/logo-cache/200ac7529d8d0e866b96.png?v=1798103079301&from=source" x-bitrate="1181kbps" x-resolution="720x404" group-title="地方频道",青岛影视【山东】
-http://43.155.30.104:31524/proxy/qingdao-3.m3u8
-#EXTINF:-1 tvg-id="青岛影视" tvg-name="青岛影视" tvg-logo="http://201.5.97.247:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798487551372&from=source" x-bitrate="1142kbps" x-resolution="720x404" group-title="地方频道",青岛影视【山东】
-http://201.5.97.247:1905/proxy/qingdao-3.m3u8
+#EXTINF:-1 tvg-id="青岛影视" tvg-name="青岛影视" tvg-logo="http://106.54.17.86:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798027694910&from=source" x-bitrate="1175kbps" x-resolution="720x404" group-title="地方频道",青岛影视【山东】
+http://106.54.17.86:1905/proxy/qingdao-3.m3u8
+#EXTINF:-1 tvg-id="青岛影视" tvg-name="青岛影视" tvg-logo="http://123.115.207.84:5001/logo-cache/200ac7529d8d0e866b96.png?v=1798115527328&from=source" x-bitrate="1194kbps" x-resolution="720x404" group-title="地方频道",青岛影视【山东】
+http://123.115.207.84:5001/proxy/qingdao-3.m3u8
 #EXTINF:-1 tvg-id="青岛影视" tvg-name="青岛影视" tvg-logo="http://114.66.28.184:28804/logo-cache/200ac7529d8d0e866b96.png?v=1798265323164&from=source" x-bitrate="1153kbps" x-resolution="720x404" group-title="地方频道",青岛影视【山东】
 http://114.66.28.184:28804/proxy/qingdao-3.m3u8
 #EXTINF:-1 tvg-id="青岛影视" tvg-name="青岛影视" tvg-logo="http://a.shushan.win:1905/logo-cache/200ac7529d8d0e866b96.png?v=1797549218615&from=source" x-bitrate="1160kbps" x-resolution="720x404" group-title="地方频道",青岛影视【山东】
 http://a.shushan.win:1905/proxy/qingdao-3.m3u8
-#EXTINF:-1 tvg-id="青岛影视" tvg-name="青岛影视" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798387814315&from=source" x-bitrate="1141kbps" x-resolution="720x404" group-title="地方频道",青岛影视【山东】
+#EXTINF:-1 tvg-id="青岛影视" tvg-name="青岛影视" tvg-logo="http://1.14.201.195:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798438142246&from=source" x-bitrate="1125kbps" x-resolution="720x404" group-title="地方频道",青岛影视【山东】
+http://1.14.201.195:1905/proxy/qingdao-3.m3u8
+#EXTINF:-1 tvg-id="青岛影视" tvg-name="青岛影视" tvg-logo="http://39.108.121.82:7004/logo-cache/200ac7529d8d0e866b96.png?v=1797946277375&from=source" x-bitrate="1154kbps" x-resolution="720x404" group-title="地方频道",青岛影视【山东】
+http://39.108.121.82:7004/proxy/qingdao-3.m3u8
+#EXTINF:-1 tvg-id="青岛影视" tvg-name="青岛影视" tvg-logo="http://43.155.30.104:31524/logo-cache/200ac7529d8d0e866b96.png?v=1798103079301&from=source" x-bitrate="1181kbps" x-resolution="720x404" group-title="地方频道",青岛影视【山东】
+http://43.155.30.104:31524/proxy/qingdao-3.m3u8
+#EXTINF:-1 tvg-id="青岛影视" tvg-name="青岛影视" tvg-logo="http://120.33.232.246:5000/logo-cache/200ac7529d8d0e866b96.png?v=1798215015486&from=source" x-bitrate="1146kbps" x-resolution="720x404" group-title="地方频道",青岛影视【山东】
+http://120.33.232.246:5000/proxy/qingdao-3.m3u8
+#EXTINF:-1 tvg-id="青岛影视" tvg-name="青岛影视" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/200ac7529d8d0e866b96.png?v=1798387814315&from=source" x-bitrate="1144kbps" x-resolution="720x404" group-title="地方频道",青岛影视【山东】
 http://ytwwtp.vicp.net:1905/proxy/qingdao-3.m3u8
+#EXTINF:-1 tvg-id="青岛影视" tvg-name="青岛影视" tvg-logo="https://tv.ygo233.top/logo-pack/%E9%9D%92%E5%B2%9B%E5%BD%B1%E8%A7%86.png?v=d67ce29213" x-bitrate="1082kbps" x-resolution="720x404" group-title="地方频道",青岛影视【山东】
+https://tv.ygo233.top/proxy/qingdao-3.m3u8
 #EXTINF:-1 tvg-name="青岛综合频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/青岛综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",青岛综合频道
 http://39.77.22.38:4002/rtp/239.253.254.243:8000
 #EXTINF:-1 tvg-name="青岛综合频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/青岛综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",青岛综合频道
@@ -913,28 +877,26 @@ http://27.223.9.202:4001/rtp/239.253.254.243:8000
 #EXTINF:-1 tvg-name="青岛综合频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/青岛综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",青岛综合频道
 http://123.168.210.194:6777/rtp/239.21.2.57:5002
 #EXTINF:-1 tvg-name="青岛综合频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/青岛综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",青岛综合频道
-http://144.255.36.236:8288/rtp/239.21.2.57:5002
-#EXTINF:-1 tvg-name="青岛综合频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/青岛综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",青岛综合频道
 http://39.77.161.195:4002/rtp/239.253.254.243:8000
 #EXTINF:-1 tvg-name="青岛综合频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/青岛综合.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",青岛综合频道
 http://39.77.158.102:4002/rtp/239.253.254.243:8000
-#EXTINF:-1 tvg-name="青岛综合频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/青岛综合.png" group-title="地方频道",青岛综合频道
-http://144.255.40.58:4022/rtp/239.21.2.57:5002
+#EXTINF:-1 tvg-name="青岛综合频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/青岛综合.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",青岛综合频道
+http://39.77.156.13:4002/rtp/239.253.254.243:8000
 #EXTINF:-1 tvg-name="青岛综合频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/青岛综合.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",青岛综合频道
 http://112.225.12.74:22222/rtp/239.253.254.243:8000
 #EXTINF:-1 tvg-id="曲阜综合" tvg-name="曲阜综合" tvg-logo="http://116.230.255.241:4010/logo-cache/232dd450efc8dfa0276e.png?v=1797954625081&from=source" x-bitrate="3222kbps" x-resolution="1920x1080" group-title="地方频道",曲阜综合【山东-济宁】
 http://116.230.255.241:4010/sdcounty-13-1
-#EXTINF:-1 tvg-id="齐河综合" tvg-name="齐河综合" tvg-logo="http://116.230.255.241:4010/logo-cache/5866985e5229bc7ff66a.jpg?v=1797954625081&from=source" x-bitrate="2500kbps" x-resolution="1920x1080" group-title="地方频道",齐河综合【山东-德州】
-http://116.230.255.241:4010/sdcounty-251-8
 #EXTINF:-1 tvg-id="齐鲁频道" tvg-name="齐鲁频道" tvg-logo="http://123.115.207.84:5001/logo-cache/f29cbd6c0fa313da1c61.png?v=1798115527328&from=source" x-bitrate="1392kbps" x-resolution="960x540" group-title="地方频道",齐鲁频道【山东】
 http://123.115.207.84:5001/iqilu-qlpd
 #EXTINF:-1 tvg-id="齐鲁频道" tvg-name="齐鲁频道" tvg-logo="http://114.66.28.184:28804/logo-cache/f29cbd6c0fa313da1c61.png?v=1798265323164&from=source" x-bitrate="1394kbps" x-resolution="960x540" group-title="地方频道",齐鲁频道【山东】
 http://114.66.28.184:28804/iqilu-qlpd
-#EXTINF:-1 tvg-id="齐鲁频道" tvg-name="齐鲁频道" tvg-logo="http://116.230.255.241:4010/logo-cache/f29cbd6c0fa313da1c61.png?v=1798473024382&from=source" x-bitrate="1317kbps" x-resolution="960x540" group-title="地方频道",齐鲁频道【山东】
-http://116.230.255.241:4010/iqilu-qlpd
 #EXTINF:-1 tvg-id="齐鲁频道" tvg-name="齐鲁频道" tvg-logo="http://a.shushan.win:1905/logo-cache/f29cbd6c0fa313da1c61.png?v=1797549218615&from=source" x-bitrate="1327kbps" x-resolution="960x540" group-title="地方频道",齐鲁频道【山东】
 http://a.shushan.win:1905/iqilu-qlpd
-#EXTINF:-1 tvg-id="栖霞苹果" tvg-name="栖霞苹果" x-bitrate="1403kbps" x-resolution="1280x720" group-title="地方频道",栖霞苹果【山东-烟台】
+#EXTINF:-1 tvg-id="齐鲁频道" tvg-name="齐鲁频道" tvg-logo="http://116.230.255.241:4010/logo-cache/f29cbd6c0fa313da1c61.png?v=1798473024382&from=source" x-bitrate="1317kbps" x-resolution="960x540" group-title="地方频道",齐鲁频道【山东】
+http://116.230.255.241:4010/iqilu-qlpd
+#EXTINF:-1 tvg-id="齐鲁频道" tvg-name="齐鲁频道" tvg-logo="https://tv.ygo233.top/logo-cache/f29cbd6c0fa313da1c61.png?v=1797879794991&from=source" x-bitrate="1200kbps" x-resolution="960x540" group-title="地方频道",齐鲁频道【山东】
+https://tv.ygo233.top/iqilu-qlpd
+#EXTINF:-1 tvg-id="栖霞苹果" tvg-name="栖霞苹果" x-bitrate="1414kbps" x-resolution="1280x720" group-title="地方频道",栖霞苹果【山东-烟台】
 http://116.230.255.241:4010/sdcounty-165-14
 #EXTINF:-1 tvg-id="栖霞综合" tvg-name="栖霞综合" x-bitrate="1812kbps" x-resolution="1280x720" group-title="地方频道",栖霞综合【山东-烟台】
 http://116.230.255.241:4010/sdcounty-165-12
@@ -944,7 +906,7 @@ http://116.230.255.241:4010/sdcounty-5-9
 http://116.230.255.241:4010/sdcounty-125-2
 #EXTINF:-1 tvg-id="荣成综合" tvg-name="荣成综合" tvg-logo="http://116.230.255.241:4010/logo-cache/317e8d78befa141ff1a9.png?v=1797954625081&from=source" x-bitrate="1219kbps" x-resolution="848x480" group-title="地方频道",荣成综合【山东-威海】
 http://116.230.255.241:4010/sdcounty-77-10
-#EXTINF:-1 tvg-id="乳山综合" tvg-name="乳山综合" tvg-logo="http://116.230.255.241:4010/logo-cache/8722d90865143be2719e.jpg?v=1797954625081&from=source" x-bitrate="8076kbps" x-resolution="1920x1080" group-title="地方频道",乳山综合【山东-威海】
+#EXTINF:-1 tvg-id="乳山综合" tvg-name="乳山综合" tvg-logo="http://116.230.255.241:4010/logo-cache/8722d90865143be2719e.jpg?v=1797954625081&from=source" x-bitrate="8733kbps" x-resolution="1920x1080" group-title="地方频道",乳山综合【山东-威海】
 http://116.230.255.241:4010/sdcounty-143-8
 #EXTINF:-1 tvg-name="山东" tvg-logo="https://live.fanmingming.com/tv/%E5%B1%B1%E4%B8%9C.png" x-bitrate="11366kbps" x-resolution="1920x1080" group-title="地方频道",山东
 http://110.72.85.118:808/hls/1011/index.m3u8
@@ -952,32 +914,30 @@ http://110.72.85.118:808/hls/1011/index.m3u8
 http://live.hznet.tv:1935/live/live918/32K/tzwj_video.m3u8
 #EXTINF:-1 tvg-name="山东-HotseNewsRadio" x-bitrate="144kbps" group-title="地方频道",山东-HotseNewsRadio
 http://live.hznet.tv:1935/live/live875/32K/tzwj_video.m3u8
-#EXTINF:-1 tvg-name="山东-HotseTrafficRadio" x-bitrate="143kbps" group-title="地方频道",山东-HotseTrafficRadio
+#EXTINF:-1 tvg-name="山东-HotseTrafficRadio" x-bitrate="146kbps" group-title="地方频道",山东-HotseTrafficRadio
 http://live.hznet.tv:1935/live/live948/32K/tzwj_video.m3u8
 #EXTINF:-1 tvg-id="山东教育" tvg-name="山东教育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" x-bitrate="8410kbps" x-resolution="1920x1080" group-title="地方频道",山东教育
 http://110.72.85.118:808/hls/36/index.m3u8
 #EXTINF:-1 tvg-name="山东教育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" x-bitrate="4204kbps" x-resolution="720x576" group-title="地方频道",山东教育
 http://107.150.60.122/live/sdjy.m3u8
-#EXTINF:-1 tvg-id="山东教育" tvg-name="山东教育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" x-bitrate="3508kbps" x-resolution="720x576" group-title="地方频道",山东教育
-http://183.11.239.36:808/hls/72/index.m3u8
-#EXTINF:-1 tvg-id="山东教育" tvg-name="山东教育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" x-bitrate="2800kbps" x-resolution="720x576" group-title="地方频道",山东教育
+#EXTINF:-1 tvg-id="山东教育" tvg-name="山东教育频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" x-bitrate="2800kbps" x-resolution="720x576" group-title="地方频道",山东教育
 http://120.238.84.45:9901/tsfile/live/1062_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="山东教育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" x-bitrate="2792kbps" x-resolution="720x576" group-title="地方频道",山东教育
 http://120.198.84.146:9901/tsfile/live/1095_1.m3u8
-#EXTINF:-1 tvg-id="山东教育" tvg-name="山东教育卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" x-bitrate="2941kbps" x-resolution="720x576" group-title="地方频道",山东教育
+#EXTINF:-1 tvg-id="山东教育" tvg-name="山东教育卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" x-bitrate="2941kbps" x-resolution="720x576" group-title="地方频道",山东教育
 http://dassby.qqff.top:99/live/山东教育卫视/index.m3u8
+#EXTINF:-1 tvg-id="山东教育" tvg-name="山东教育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" x-bitrate="3508kbps" x-resolution="720x576" group-title="地方频道",山东教育
+http://183.11.239.36:808/hls/72/index.m3u8
 #EXTINF:-1 tvg-name="山东教育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山东教育
 http://114.254.36.150:8888/rtp/239.3.1.52:4120
 #EXTINF:-1 tvg-name="山东教育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" x-bitrate="4000kbps" x-resolution="1280x720" group-title="地方频道",山东教育
 https://epg.pw/stream/67911f1285034e2069916410b1758afbe35aa5930be8eb67a09c995cd5e1243e.m3u8
-#EXTINF:-1 tvg-id="山东教育" tvg-name="山东教育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" x-bitrate="3798kbps" x-resolution="1920x1080" group-title="地方频道",山东教育
-http://112.99.193.34:9901/tsfile/live/1035_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="山东教育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" group-title="地方频道",山东教育
 http://112.109.206.250:9999/rtp/239.255.40.32:8208
-#EXTINF:-1 tvg-id="山东教育" tvg-name="山东教育" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/山东教育.png" group-title="地方频道",山东教育
+#EXTINF:-1 tvg-id="山东教育" tvg-name="山东教育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" group-title="地方频道",山东教育
 http://14.155.185.202:8888/rtp/239.77.0.83:5146
-#EXTINF:-1 tvg-id="山东教育" tvg-name="山东教育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" x-bitrate="2084kbps" x-resolution="1280x720" group-title="地方频道",山东教育
-http://www.ikerobot.com:1234/609154353
+#EXTINF:-1 tvg-name="山东教育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" x-bitrate="2709kbps" x-resolution="1280x720" group-title="地方频道",山东教育
+http://183.10.180.218:202/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-name="山东教育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" x-bitrate="2789kbps" x-resolution="1280x720" group-title="地方频道",山东教育
 http://120.198.84.146:9901/tsfile/live/1095_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="山东教育频道" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山东教育频道
@@ -986,14 +946,14 @@ http://144.255.36.236:8288/udp/239.21.1.169:5002
 http://120.198.86.251:9901/tsfile/live/1084_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="山东农科" tvg-name="山东农科频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%86%9C%E7%A7%91.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山东农科
 http://39.77.161.195:4002/rtp/239.253.254.24:8000
-#EXTINF:-1 tvg-name="山东农科" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/山东农科.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",山东农科
+#EXTINF:-1 tvg-name="山东农科" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%86%9C%E7%A7%91.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",山东农科
 http://wp.webzx.net:5050/udp/239.253.242.24:8000
 #EXTINF:-1 tvg-id="200" tvg-name="山东农科频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E5%86%9C%E7%A7%91.png" x-bitrate="10789kbps" x-resolution="1920x1080" group-title="地方频道",山东农科频道
 http://111.14.186.11:5009/hls/23/index.m3u8
 #EXTINF:-1 tvg-name="山东农科频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E5%86%9C%E7%A7%91.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山东农科频道
-http://39.77.157.208:4002/rtp/239.253.254.24:8000
-#EXTINF:-1 tvg-name="山东农科频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E5%86%9C%E7%A7%91.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山东农科频道
 http://39.77.22.38:4002/rtp/239.253.254.24:8000
+#EXTINF:-1 tvg-name="山东农科频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E5%86%9C%E7%A7%91.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山东农科频道
+http://39.77.157.208:4002/rtp/239.253.254.24:8000
 #EXTINF:-1 tvg-name="山东农科频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E5%86%9C%E7%A7%91.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山东农科频道
 http://39.77.162.51:4002/rtp/239.253.254.24:8000
 #EXTINF:-1 tvg-name="山东农科频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E5%86%9C%E7%A7%91.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山东农科频道
@@ -1003,23 +963,21 @@ http://144.255.36.236:8288/rtp/239.21.1.183:5002
 #EXTINF:-1 tvg-name="山东农科频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E5%86%9C%E7%A7%91.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山东农科频道
 http://123.168.210.194:6777/rtp/239.21.1.183:5002
 #EXTINF:-1 tvg-name="山东农科频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E5%86%9C%E7%A7%91.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山东农科频道
-http://39.77.156.13:4002/rtp/239.253.254.24:8000
-#EXTINF:-1 tvg-name="山东农科频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E5%86%9C%E7%A7%91.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山东农科频道
 http://39.77.158.102:4002/rtp/239.253.254.24:8000
-#EXTINF:-1 tvg-name="山东农科频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E5%86%9C%E7%A7%91.png" group-title="地方频道",山东农科频道
-http://144.255.40.58:4022/rtp/239.21.1.183:5002
 #EXTINF:-1 tvg-name="山东农科频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E5%86%9C%E7%A7%91.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",山东农科频道
 http://112.225.12.74:22222/rtp/239.253.254.24:8000
+#EXTINF:-1 tvg-name="山东农科频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E5%86%9C%E7%A7%91.png" group-title="地方频道",山东农科频道
+http://144.255.36.236:8288/udp/239.21.1.183:5002
 #EXTINF:-1 tvg-id="山东农科" tvg-name="山东农科" tvg-logo="http://123.115.207.84:5001/logo-cache/8bc01d0782f985da9121.png?v=1798115527328&from=source" x-bitrate="1254kbps" x-resolution="960x540" group-title="地方频道",山东农科【山东】
 http://123.115.207.84:5001/iqilu-nkpd
-#EXTINF:-1 tvg-id="山东农科" tvg-name="山东农科" tvg-logo="http://a.shushan.win:1905/logo-cache/8bc01d0782f985da9121.png?v=1797549218615&from=source" x-bitrate="1232kbps" x-resolution="960x540" group-title="地方频道",山东农科【山东】
-http://a.shushan.win:1905/iqilu-nkpd
 #EXTINF:-1 tvg-id="山东农科" tvg-name="山东农科" tvg-logo="http://114.66.28.184:28804/logo-cache/8bc01d0782f985da9121.png?v=1798265323164&from=source" x-bitrate="1263kbps" x-resolution="960x540" group-title="地方频道",山东农科【山东】
 http://114.66.28.184:28804/iqilu-nkpd
+#EXTINF:-1 tvg-id="山东农科" tvg-name="山东农科" tvg-logo="http://a.shushan.win:1905/logo-cache/8bc01d0782f985da9121.png?v=1797549218615&from=source" x-bitrate="1251kbps" x-resolution="960x540" group-title="地方频道",山东农科【山东】
+http://a.shushan.win:1905/iqilu-nkpd
+#EXTINF:-1 tvg-id="山东农科" tvg-name="山东农科" tvg-logo="https://tv.ygo233.top/logo-cache/8bc01d0782f985da9121.png?v=1797879794991&from=source" x-bitrate="1276kbps" x-resolution="960x540" group-title="地方频道",山东农科【山东】
+https://tv.ygo233.top/iqilu-nkpd
 #EXTINF:-1 tvg-id="山东农科" tvg-name="山东农科" tvg-logo="http://116.230.255.241:4010/logo-cache/8bc01d0782f985da9121.png?v=1798473024382&from=source" x-bitrate="1328kbps" x-resolution="960x540" group-title="地方频道",山东农科【山东】
 http://116.230.255.241:4010/iqilu-nkpd
-#EXTINF:-1 tvg-id="山东农科" tvg-name="山东农科" tvg-logo="https://tv.ygo233.top/logo-cache/8bc01d0782f985da9121.png?v=1797879794991&from=source" x-bitrate="1218kbps" x-resolution="960x540" group-title="地方频道",山东农科【山东】
-https://tv.ygo233.top/iqilu-nkpd
 #EXTINF:-1 tvg-name="山东齐鲁" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E9%BD%90%E9%B2%81.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山东齐鲁
 http://wp.webzx.net:5050/udp/239.253.242.18:8000
 #EXTINF:-1 tvg-id="山东齐鲁" tvg-name="山东齐鲁" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E9%BD%90%E9%B2%81.png" x-bitrate="9001kbps" x-resolution="1920x1080" group-title="地方频道",山东齐鲁
@@ -1027,9 +985,9 @@ http://222.134.245.16:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=
 #EXTINF:-1 tvg-id="539901" tvg-name="山东齐鲁频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E9%BD%90%E9%B2%81.png" x-bitrate="10614kbps" x-resolution="1920x1080" group-title="地方频道",山东齐鲁频道
 http://120.224.84.170:8085/hls/9/index.m3u8
 #EXTINF:-1 tvg-name="山东齐鲁频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E9%BD%90%E9%B2%81.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山东齐鲁频道
-http://39.77.157.208:4002/rtp/239.253.254.114:8000
-#EXTINF:-1 tvg-name="山东齐鲁频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E9%BD%90%E9%B2%81.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山东齐鲁频道
 http://39.77.162.51:4002/rtp/239.253.254.114:8000
+#EXTINF:-1 tvg-name="山东齐鲁频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E9%BD%90%E9%B2%81.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山东齐鲁频道
+http://39.77.157.208:4002/rtp/239.253.254.114:8000
 #EXTINF:-1 tvg-name="山东齐鲁频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E9%BD%90%E9%B2%81.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山东齐鲁频道
 http://39.77.156.13:4002/rtp/239.253.254.114:8000
 #EXTINF:-1 tvg-name="山东齐鲁频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E9%BD%90%E9%B2%81.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山东齐鲁频道
@@ -1040,32 +998,30 @@ http://123.168.210.194:6777/rtp/239.21.1.134:5002
 http://39.77.22.38:4002/rtp/239.253.254.114:8000
 #EXTINF:-1 tvg-name="山东齐鲁频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E9%BD%90%E9%B2%81.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山东齐鲁频道
 http://27.223.9.202:4001/rtp/239.253.254.114:8000
-#EXTINF:-1 tvg-name="山东齐鲁频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/山东齐鲁.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山东齐鲁频道
-http://39.77.161.195:4002/rtp/239.253.254.114:8000
 #EXTINF:-1 tvg-name="山东齐鲁频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E9%BD%90%E9%B2%81.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",山东齐鲁频道
 http://112.225.12.74:22222/rtp/239.253.254.114:8000
+#EXTINF:-1 tvg-name="山东齐鲁频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/山东齐鲁.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山东齐鲁频道
+http://39.77.161.195:4002/rtp/239.253.254.114:8000
 #EXTINF:-1 tvg-name="山东齐鲁频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E9%BD%90%E9%B2%81.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山东齐鲁频道
 http://39.77.158.102:4002/rtp/239.253.254.114:8000
-#EXTINF:-1 tvg-name="山东齐鲁频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E9%BD%90%E9%B2%81.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山东齐鲁频道
-http://144.255.40.58:4022/rtp/239.21.1.134:5002
 #EXTINF:-1 tvg-name="山东齐鲁频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E9%BD%90%E9%B2%81.png" group-title="地方频道",山东齐鲁频道
 http://144.255.36.236:8288/rtp/239.21.1.134:5002
 #EXTINF:-1 tvg-name="山东文旅" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%96%87%E6%97%85.png" x-bitrate="9009kbps" x-resolution="1920x1080" group-title="地方频道",山东文旅
 http://218.56.123.244:85/tsfile/live/1002_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="山东文旅" tvg-name="山东文旅" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%96%87%E6%97%85.png" x-bitrate="9003kbps" x-resolution="1920x1080" group-title="地方频道",山东文旅
 http://144.123.165.186:9901/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="山东文旅" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/山东文旅.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",山东文旅
+#EXTINF:-1 tvg-name="山东文旅" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%96%87%E6%97%85.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",山东文旅
 http://wp.webzx.net:5050/udp/239.253.242.19:8000
 #EXTINF:-1 tvg-name="山东文旅频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/山东文旅.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山东文旅频道
-http://39.77.157.208:4002/rtp/239.253.254.160:8000
-#EXTINF:-1 tvg-name="山东文旅频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/山东文旅.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山东文旅频道
 http://39.77.22.38:4002/rtp/239.253.254.160:8000
+#EXTINF:-1 tvg-name="山东文旅频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/山东文旅.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山东文旅频道
+http://39.77.157.208:4002/rtp/239.253.254.160:8000
 #EXTINF:-1 tvg-name="山东文旅频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/山东文旅.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山东文旅频道
 http://39.77.162.51:4002/rtp/239.253.254.160:8000
 #EXTINF:-1 tvg-name="山东文旅频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/山东文旅.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山东文旅频道
 http://39.77.156.13:4002/rtp/239.253.254.160:8000
 #EXTINF:-1 tvg-name="山东文旅频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/山东文旅.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山东文旅频道
-http://144.255.36.236:8288/udp/239.21.1.176:5002
+http://144.255.36.236:8288/rtp/239.21.1.176:5002
 #EXTINF:-1 tvg-name="山东文旅频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/山东文旅.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山东文旅频道
 http://123.168.210.194:6777/rtp/239.21.1.176:5002
 #EXTINF:-1 tvg-name="山东文旅频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/山东文旅.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山东文旅频道
@@ -1075,19 +1031,19 @@ http://39.77.161.195:4002/rtp/239.253.254.160:8000
 #EXTINF:-1 tvg-name="山东文旅频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/山东文旅.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山东文旅频道
 http://39.77.158.102:4002/rtp/239.253.254.160:8000
 #EXTINF:-1 tvg-name="山东文旅频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/山东文旅.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山东文旅频道
-http://144.255.40.58:4022/rtp/239.21.1.176:5002
-#EXTINF:-1 tvg-name="山东文旅频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/山东文旅.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山东文旅频道
 http://112.225.12.74:22222/rtp/239.253.254.160:8000
 #EXTINF:-1 tvg-name="山东文旅频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/山东文旅.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",山东文旅频道
-http://144.255.36.236:8288/rtp/239.21.1.176:5002
+http://144.255.36.236:8288/udp/239.21.1.176:5002
+#EXTINF:-1 tvg-id="山东文旅" tvg-name="山东文旅" tvg-logo="http://a.shushan.win:1905/logo-cache/65a4d6017c0bbd651807.png?v=1797549218615&from=source" x-bitrate="1324kbps" x-resolution="960x540" group-title="地方频道",山东文旅【山东】
+http://a.shushan.win:1905/iqilu-yspd
+#EXTINF:-1 tvg-id="山东文旅" tvg-name="山东文旅" tvg-logo="http://123.115.207.84:5001/logo-cache/65a4d6017c0bbd651807.png?v=1798115527328&from=source" x-bitrate="1349kbps" x-resolution="960x540" group-title="地方频道",山东文旅【山东】
+http://123.115.207.84:5001/iqilu-yspd
 #EXTINF:-1 tvg-id="山东文旅" tvg-name="山东文旅" tvg-logo="http://116.230.255.241:4010/logo-cache/65a4d6017c0bbd651807.png?v=1798473024382&from=source" x-bitrate="1279kbps" x-resolution="960x540" group-title="地方频道",山东文旅【山东】
 http://116.230.255.241:4010/iqilu-yspd
 #EXTINF:-1 tvg-id="山东文旅" tvg-name="山东文旅" tvg-logo="http://114.66.28.184:28804/logo-cache/65a4d6017c0bbd651807.png?v=1798265323164&from=source" x-bitrate="1317kbps" x-resolution="960x540" group-title="地方频道",山东文旅【山东】
 http://114.66.28.184:28804/iqilu-yspd
-#EXTINF:-1 tvg-id="山东文旅" tvg-name="山东文旅" tvg-logo="http://123.115.207.84:5001/logo-cache/65a4d6017c0bbd651807.png?v=1798115527328&from=source" x-bitrate="1349kbps" x-resolution="960x540" group-title="地方频道",山东文旅【山东】
-http://123.115.207.84:5001/iqilu-yspd
-#EXTINF:-1 tvg-id="山东文旅" tvg-name="山东文旅" tvg-logo="http://a.shushan.win:1905/logo-cache/65a4d6017c0bbd651807.png?v=1797549218615&from=source" x-bitrate="1324kbps" x-resolution="960x540" group-title="地方频道",山东文旅【山东】
-http://a.shushan.win:1905/iqilu-yspd
+#EXTINF:-1 tvg-id="山东文旅" tvg-name="山东文旅" tvg-logo="https://tv.ygo233.top/logo-cache/65a4d6017c0bbd651807.png?v=1797879794991&from=source" x-bitrate="1243kbps" x-resolution="960x540" group-title="地方频道",山东文旅【山东】
+https://tv.ygo233.top/iqilu-yspd
 #EXTINF:-1 tvg-name="山东影视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/山东影视.png" x-bitrate="9001kbps" x-resolution="1920x1080" group-title="地方频道",山东影视
 http://144.123.165.186:9901/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="山东张店图文" x-bitrate="5246kbps" x-resolution="720x404" group-title="地方频道",山东张店图文
@@ -1096,15 +1052,11 @@ https://jsylivealone302.iqilu.com/zhangdian/zhangdian_tv02.m3u8
 https://jsylivealone302.iqilu.com/zhangdian/zhangdian_tv01.m3u8
 #EXTINF:-1 tvg-name="山东茌平综合" x-bitrate="1879kbps" x-resolution="1280x720" group-title="地方频道",山东茌平综合
 https://jsylivealone302.iqilu.com/live/chiping_tv01.m3u8
-#EXTINF:-1 tvg-id="寿光综合" tvg-name="寿光综合" tvg-logo="http://116.230.255.241:4010/logo-cache/5ad6b753b52a1e73dd8c.jpg?v=1797954625081&from=source" x-bitrate="1565kbps" x-resolution="1280x720" group-title="地方频道",寿光综合【山东-潍坊】
-http://116.230.255.241:4010/sdcounty-279-1
 #EXTINF:-1 tvg-id="商河影视" tvg-name="商河影视" tvg-logo="http://116.230.255.241:4010/logo-cache/5627a6c7ae382bbfea0d.jpg?v=1797954625081&from=source" x-bitrate="2160kbps" x-resolution="1280x720" group-title="地方频道",商河影视【山东-济南】
 http://116.230.255.241:4010/sdcounty-97-2
-#EXTINF:-1 tvg-id="商河综合" tvg-name="商河综合" tvg-logo="http://116.230.255.241:4010/logo-cache/d4ce0460afdf04340aee.jpg?v=1797954625081&from=source" x-bitrate="2144kbps" x-resolution="1280x720" group-title="地方频道",商河综合【山东-济南】
-http://116.230.255.241:4010/sdcounty-97-1
-#EXTINF:-1 tvg-id="山亭综合" tvg-name="山亭综合" tvg-logo="http://116.230.255.241:4010/logo-cache/0324f2deea83b6e6e182.jpg?v=1797954625081&from=source" x-bitrate="1039kbps" x-resolution="1920x1080" group-title="地方频道",山亭综合【山东-枣庄】
+#EXTINF:-1 tvg-id="山亭综合" tvg-name="山亭综合" tvg-logo="http://116.230.255.241:4010/logo-cache/0324f2deea83b6e6e182.jpg?v=1797954625081&from=source" x-bitrate="1145kbps" x-resolution="1920x1080" group-title="地方频道",山亭综合【山东-枣庄】
 http://116.230.255.241:4010/sdcounty-243-1
-#EXTINF:-1 tvg-id="泰山频道" tvg-name="泰山频道" x-bitrate="3731kbps" x-resolution="1920x1080" group-title="地方频道",泰山频道【山东-泰安】
+#EXTINF:-1 tvg-id="泰山频道" tvg-name="泰山频道" x-bitrate="5150kbps" x-resolution="1920x1080" group-title="地方频道",泰山频道【山东-泰安】
 http://116.230.255.241:4010/sdcounty-263-1
 #EXTINF:-1 tvg-id="潍城电视台" tvg-name="潍城电视台" x-bitrate="1201kbps" x-resolution="1920x1080" group-title="地方频道",潍城电视台【山东-潍坊】
 http://116.230.255.241:4010/sdcounty-15-3
@@ -1112,32 +1064,24 @@ http://116.230.255.241:4010/sdcounty-15-3
 http://116.230.255.241:4010/sdcounty-33-4
 #EXTINF:-1 tvg-id="潍坊高新区" tvg-name="潍坊高新区" tvg-logo="http://116.230.255.241:4010/logo-cache/d57403efcc2b36cea9b6.jpg?v=1797954625081&from=source" x-bitrate="3310kbps" x-resolution="1920x1080" group-title="地方频道",潍坊高新区【山东-潍坊】
 http://116.230.255.241:4010/sdcounty-421-14
-#EXTINF:-1 tvg-id="无棣综合" tvg-name="无棣综合" tvg-logo="http://116.230.255.241:4010/logo-cache/c1bc6161edad46591c63.jpg?v=1797954625081&from=source" x-bitrate="4456kbps" x-resolution="1920x1080" group-title="地方频道",无棣综合【山东-滨州】
+#EXTINF:-1 tvg-id="无棣综合" tvg-name="无棣综合" tvg-logo="http://116.230.255.241:4010/logo-cache/c1bc6161edad46591c63.jpg?v=1797954625081&from=source" x-bitrate="4494kbps" x-resolution="1920x1080" group-title="地方频道",无棣综合【山东-滨州】
 http://116.230.255.241:4010/sdcounty-169-1
 #EXTINF:-1 tvg-id="夏津公共" tvg-name="夏津公共" tvg-logo="http://116.230.255.241:4010/logo-cache/11b42cb4d04af3600e8c.jpg?v=1797954625081&from=source" x-bitrate="1693kbps" x-resolution="800x600" group-title="地方频道",夏津公共【山东-德州】
 http://116.230.255.241:4010/sdcounty-223-2
-#EXTINF:-1 tvg-id="夏津综合" tvg-name="夏津综合" tvg-logo="http://116.230.255.241:4010/logo-cache/44b35c38252ed28c9589.jpg?v=1797954625081&from=source" x-bitrate="1649kbps" x-resolution="800x600" group-title="地方频道",夏津综合【山东-德州】
+#EXTINF:-1 tvg-id="夏津综合" tvg-name="夏津综合" tvg-logo="http://116.230.255.241:4010/logo-cache/44b35c38252ed28c9589.jpg?v=1797954625081&from=source" x-bitrate="1675kbps" x-resolution="800x600" group-title="地方频道",夏津综合【山东-德州】
 http://116.230.255.241:4010/sdcounty-223-1
-#EXTINF:-1 tvg-id="新泰乡村" tvg-name="新泰乡村" x-bitrate="1234kbps" x-resolution="1920x1080" group-title="地方频道",新泰乡村【山东-泰安】
-http://116.230.255.241:4010/sdcounty-59-3
 #EXTINF:-1 tvg-id="禹城综合" tvg-name="禹城综合" tvg-logo="http://116.230.255.241:4010/logo-cache/b912cfa9921d70c8010a.jpg?v=1797954625081&from=source" x-bitrate="444kbps" x-resolution="800x600" group-title="地方频道",禹城综合【山东-德州】
 http://116.230.255.241:4010/sdcounty-235-1
 #EXTINF:-1 tvg-id="阳谷影视" tvg-name="阳谷影视" tvg-logo="http://116.230.255.241:4010/logo-cache/805180b7c1506ea2ec5b.jpg?v=1797954625081&from=source" x-bitrate="1902kbps" x-resolution="720x576" group-title="地方频道",阳谷影视【山东-聊城】
 http://116.230.255.241:4010/sdcounty-81-10
-#EXTINF:-1 tvg-id="阳谷综合" tvg-name="阳谷综合" tvg-logo="http://116.230.255.241:4010/logo-cache/7ed5b5bfc11b71ab01ce.jpg?v=1797954625081&from=source" x-bitrate="1941kbps" x-resolution="720x576" group-title="地方频道",阳谷综合【山东-聊城】
-http://116.230.255.241:4010/sdcounty-81-1
 #EXTINF:-1 tvg-id="沂南红色影视" tvg-name="沂南红色影视" tvg-logo="http://116.230.255.241:4010/logo-cache/843dd7c953b0564ef797.jpg?v=1798041023898&from=source" x-bitrate="1886kbps" x-resolution="1920x1080" group-title="地方频道",沂南红色影视【山东-临沂】
 http://116.230.255.241:4010/sdcounty-177-7
-#EXTINF:-1 tvg-id="沂南综合" tvg-name="沂南综合" tvg-logo="http://116.230.255.241:4010/logo-cache/017f400021ffad9d15ad.jpg?v=1798041023898&from=source" x-bitrate="1720kbps" x-resolution="1920x1080" group-title="地方频道",沂南综合【山东-临沂】
+#EXTINF:-1 tvg-id="沂南综合" tvg-name="沂南综合" tvg-logo="http://116.230.255.241:4010/logo-cache/017f400021ffad9d15ad.jpg?v=1798041023898&from=source" x-bitrate="1750kbps" x-resolution="1920x1080" group-title="地方频道",沂南综合【山东-临沂】
 http://116.230.255.241:4010/sdcounty-177-6
 #EXTINF:-1 tvg-id="沂水综合" tvg-name="沂水综合" tvg-logo="http://116.230.255.241:4010/logo-cache/7e8b969db0066ae95609.jpg?v=1797954625081&from=source" x-bitrate="3700kbps" x-resolution="1920x1080" group-title="地方频道",沂水综合【山东-临沂】
 http://116.230.255.241:4010/sdcounty-145-1
-#EXTINF:-1 tvg-id="鱼台综合" tvg-name="鱼台综合" tvg-logo="http://116.230.255.241:4010/logo-cache/f9b129c2fc2f0a11c87b.png?v=1797954625081&from=source" x-bitrate="2427kbps" x-resolution="1920x1080" group-title="地方频道",鱼台综合【山东-济宁】
-http://116.230.255.241:4010/sdcounty-63-5
 #EXTINF:-1 tvg-id="沂源综合" tvg-name="沂源综合" tvg-logo="http://116.230.255.241:4010/logo-cache/0cd646c092e599b74898.png?v=1797954625081&from=source" x-bitrate="3291kbps" x-resolution="1920x1080" group-title="地方频道",沂源综合【山东-淄博】
 http://116.230.255.241:4010/sdcounty-203-6
-#EXTINF:-1 tvg-id="邹城综合" tvg-name="邹城综合" x-bitrate="2473kbps" x-resolution="1920x1080" group-title="地方频道",邹城综合【山东-济宁】
-http://116.230.255.241:4010/sdcounty-181-1
 #EXTINF:-1 tvg-id="张店二套" tvg-name="张店二套" tvg-logo="http://116.230.255.241:4010/logo-cache/0945e49e994937580c82.jpg?v=1797954625081&from=source" x-bitrate="7262kbps" x-resolution="720x404" group-title="地方频道",张店二套【山东-淄博】
 http://116.230.255.241:4010/sdcounty-101-6
 #EXTINF:-1 tvg-id="张店一套" tvg-name="张店一套" tvg-logo="http://116.230.255.241:4010/logo-cache/b1c39379671758240cde.jpg?v=1797954625081&from=source" x-bitrate="3106kbps" x-resolution="720x404" group-title="地方频道",张店一套【山东-淄博】
@@ -1150,10 +1094,6 @@ http://116.230.255.241:4010/sdcounty-11-15
 http://116.230.255.241:4010/sdcounty-195-2
 #EXTINF:-1 tvg-id="章丘综合" tvg-name="章丘综合" x-bitrate="1805kbps" x-resolution="1280x720" group-title="地方频道",章丘综合【山东-济南】
 http://116.230.255.241:4010/sdcounty-195-1
-#EXTINF:-1 tvg-id="招远综合" tvg-name="招远综合" tvg-logo="http://116.230.255.241:4010/logo-cache/95023be81ef9a38a6e82.jpg?v=1798357822780&from=source" x-bitrate="1274kbps" x-resolution="1920x1080" group-title="地方频道",招远综合【山东-烟台】
-http://116.230.255.241:4010/sdcounty-55-2
-#EXTINF:-1 tvg-id="枣庄市中" tvg-name="枣庄市中" tvg-logo="http://116.230.255.241:4010/logo-cache/ddef2c779641b95cea81.png?v=1797954625081&from=source" x-bitrate="1654kbps" x-resolution="1920x1080" group-title="地方频道",枣庄市中【山东-枣庄】
-http://116.230.255.241:4010/sdcounty-233-1
 #EXTINF:-1 tvg-id="兖州综合" tvg-name="兖州综合" tvg-logo="http://116.230.255.241:4010/logo-cache/54bd221e8ab3a3399e43.jpg?v=1797954625081&from=source" x-bitrate="934kbps" x-resolution="640x360" group-title="地方频道",兖州综合【山东-济宁】
 http://116.230.255.241:4010/sdcounty-231-1
 #EXTINF:-1 tvg-id="岱岳电视台" tvg-name="岱岳电视台" tvg-logo="http://116.230.255.241:4010/logo-cache/a7eda1495370d456578d.png?v=1797954625081&from=source" x-bitrate="917kbps" x-resolution="960x540" group-title="地方频道",岱岳电视台【山东-泰安】
@@ -1168,49 +1108,35 @@ http://116.230.255.241:4010/sdcounty-301-1
 http://116.230.255.241:4010/sdcounty-117-5
 #EXTINF:-1 tvg-id="茌平综合" tvg-name="茌平综合" tvg-logo="http://116.230.255.241:4010/logo-cache/631af2aa379aa6481778.jpg?v=1797954625081&from=source" x-bitrate="1858kbps" x-resolution="720x404" group-title="地方频道",茌平综合【山东-聊城】
 http://116.230.255.241:4010/sdcounty-31-6
-#EXTINF:-1 tvg-id="莒南影视" tvg-name="莒南影视" tvg-logo="http://116.230.255.241:4010/logo-cache/3efe1f98dab81de714fe.jpg?v=1797954625081&from=source" x-bitrate="2229kbps" x-resolution="720x480" group-title="地方频道",莒南影视【山东-临沂】
-http://116.230.255.241:4010/sdcounty-105-5
-#EXTINF:-1 tvg-id="莒南综合" tvg-name="莒南综合" tvg-logo="http://116.230.255.241:4010/logo-cache/93b98933f9efb8cf9fc6.jpg?v=1797954625081&from=source" x-bitrate="2215kbps" x-resolution="720x480" group-title="地方频道",莒南综合【山东-临沂】
-http://116.230.255.241:4010/sdcounty-105-4
-#EXTINF:-1 tvg-id="莘县二台" tvg-name="莘县二台" tvg-logo="http://116.230.255.241:4010/logo-cache/993f5ce7de619dd8133d.png?v=1797954625081&from=source" x-bitrate="788kbps" x-resolution="1920x1080" group-title="地方频道",莘县二台【山东-聊城】
-http://116.230.255.241:4010/sdcounty-183-5
 #EXTINF:-1 tvg-id="莘县综合" tvg-name="莘县综合" tvg-logo="http://116.230.255.241:4010/logo-cache/04e59cf4ba461c4fdb22.jpg?v=1797954625081&from=source" x-bitrate="886kbps" x-resolution="1280x720" group-title="地方频道",莘县综合【山东-聊城】
 http://116.230.255.241:4010/sdcounty-183-1
-#EXTINF:-1 tvg-id="郓城综合" tvg-name="郓城综合" tvg-logo="http://116.230.255.241:4010/logo-cache/b91da3b91e2a42e4ae8c.png?v=1798156222091&from=source" x-bitrate="2353kbps" x-resolution="1920x1080" group-title="地方频道",郓城综合【山东-菏泽】
-http://116.230.255.241:4010/sdcounty-135-3
+#EXTINF:-1 tvg-id="郯城二套" tvg-name="郯城二套" tvg-logo="http://116.230.255.241:4010/logo-cache/360e9dbd72f59db83819.jpg?v=1797954625081&from=source" x-bitrate="2911kbps" x-resolution="1920x1080" group-title="地方频道",郯城二套【山东-临沂】
+http://116.230.255.241:4010/sdcounty-83-2
 #EXTINF:-1 tvg-id="郯城一套" tvg-name="郯城一套" tvg-logo="http://116.230.255.241:4010/logo-cache/93c137e0eafbd3b474c2.jpg?v=1797954625081&from=source" x-bitrate="3511kbps" x-resolution="1920x1080" group-title="地方频道",郯城一套【山东-临沂】
 http://116.230.255.241:4010/sdcounty-83-1
 #EXTINF:-1 tvg-id="鄄城综合" tvg-name="鄄城综合" tvg-logo="http://116.230.255.241:4010/logo-cache/772e6eefef7d72691818.png?v=1797954625081&from=source" x-bitrate="3511kbps" x-resolution="1920x1080" group-title="地方频道",鄄城综合【山东-菏泽】
 http://116.230.255.241:4010/sdcounty-141-186
-#EXTINF:-1 tvg-name="济南都市" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/济南都市.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",济南都市
+#EXTINF:-1 tvg-name="济南都市" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/济南都市.png" x-bitrate="4500kbps" x-resolution="720x576" group-title="其他频道",济南都市
 http://wp.webzx.net:5050/udp/239.253.242.248:8000
-#EXTINF:-1 tvg-name="济南都市" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/济南都市.png" x-resolution="720x576" group-title="其他频道",济南都市
-http://122.5.194.152:8899/rtp/239.21.1.63:5002
-#EXTINF:-1 tvg-name="济南都市" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/济南都市.png" x-resolution="720x576" group-title="其他频道",济南都市
+#EXTINF:-1 tvg-name="济南都市频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/济南都市.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",济南都市
 http://144.255.36.236:8288/udp/239.21.1.63:5002
-#EXTINF:-1 tvg-name="济南都市频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/济南都市.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="其他频道",济南都市频道
+#EXTINF:-1 tvg-name="济南都市频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",济南都市频道
 http://144.255.36.236:8288/rtp/239.21.1.63:5002
-#EXTINF:-1 tvg-name="济南都市频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/济南都市.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="其他频道",济南都市频道
+#EXTINF:-1 tvg-name="济南都市频道" group-title="其他频道",济南都市频道
 http://123.168.210.194:6777/rtp/239.21.1.63:5002
-#EXTINF:-1 tvg-name="济南都市频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/济南都市.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="其他频道",济南都市频道
-http://144.255.40.58:4022/rtp/239.21.1.63:5002
 #EXTINF:-1 tvg-name="济宁公共" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/济宁公共.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",济宁公共
-http://122.5.194.152:8899/rtp/239.21.2.20:5002
-#EXTINF:-1 tvg-name="济宁公共" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/济宁公共.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="其他频道",济宁公共
-http://123.168.210.194:6777/rtp/239.21.2.20:5002
-#EXTINF:-1 tvg-name="济宁公共" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/济宁公共.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="其他频道",济宁公共
 http://144.255.36.236:8288/rtp/239.21.2.20:5002
-#EXTINF:-1 tvg-name="济宁公共" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/济宁公共.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="其他频道",济宁公共
-http://144.255.40.58:4022/rtp/239.21.2.20:5002
+#EXTINF:-1 tvg-name="济宁公共" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/济宁公共.png" group-title="其他频道",济宁公共
+http://123.168.210.194:6777/rtp/239.21.2.20:5002
+#EXTINF:-1 tvg-name="济宁公共" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/济宁公共.png" group-title="其他频道",济宁公共
+http://144.255.36.236:8288/udp/239.21.2.20:5002
 #EXTINF:-1 tvg-name="济南教育频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",济南教育频道
 http://144.255.36.236:8288/udp/239.21.1.133:5002
-#EXTINF:-1 tvg-name="济南教育频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",济南教育频道
+#EXTINF:-1 tvg-name="济南教育频道" group-title="其他频道",济南教育频道
 http://123.168.210.194:6777/rtp/239.21.1.133:5002
-#EXTINF:-1 tvg-name="济南教育频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",济南教育频道
-http://144.255.40.58:4022/rtp/239.21.1.133:5002
 #EXTINF:-1 tvg-name="济南教育频道" group-title="其他频道",济南教育频道
 http://144.255.36.236:8288/rtp/239.21.1.133:5002
-#EXTINF:-1 tvg-name="济南历下融媒1" x-resolution="1920x1080" group-title="其他频道",济南历下融媒1
+#EXTINF:-1 tvg-name="济南历下融媒1" group-title="其他频道",济南历下融媒1
 https://jsylivealone302.iqilu.com/lixia/lixia_tv01/index.m3u8
 #EXTINF:-1 tvg-name="济南历下融媒2" x-bitrate="2447kbps" x-resolution="1920x1080" group-title="其他频道",济南历下融媒2
 https://jsylivealone302.iqilu.com/lixia/lixia_tv02/index.m3u8
@@ -1218,83 +1144,61 @@ https://jsylivealone302.iqilu.com/lixia/lixia_tv02/index.m3u8
 https://jsylivealone302.iqilu.com/lixia/lixia_tv03/index.m3u8
 #EXTINF:-1 tvg-name="济南历下融媒4" tvg-logo="https://live.fanmingming.cn/tv/中国教育4台.png" x-bitrate="4459kbps" x-resolution="1920x1080" group-title="其他频道",济南历下融媒4
 https://jsylivealone302.iqilu.com/lixia/lixia_tv04/index.m3u8
-#EXTINF:-1 tvg-name="济南鲁中" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/济南鲁中.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",济南鲁中
+#EXTINF:-1 tvg-name="济南鲁中频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/济南鲁中.png" x-resolution="720x576" group-title="其他频道",济南鲁中
 http://144.255.36.236:8288/udp/239.21.1.149:5002
-#EXTINF:-1 tvg-name="济南鲁中" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/济南鲁中.png" group-title="其他频道",济南鲁中
-http://122.5.194.152:8899/rtp/239.21.1.149:5002
 #EXTINF:-1 tvg-name="济南鲁中" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/济南鲁中.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="其他频道",济南鲁中
 http://wp.webzx.net:5050/udp/239.253.242.244:8000
-#EXTINF:-1 tvg-name="济南鲁中频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/济南鲁中.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="其他频道",济南鲁中频道
-http://144.255.36.236:8288/rtp/239.21.1.149:5002
-#EXTINF:-1 tvg-name="济南鲁中频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/济南鲁中.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="其他频道",济南鲁中频道
+#EXTINF:-1 tvg-name="济南鲁中频道" group-title="其他频道",济南鲁中频道
 http://123.168.210.194:6777/rtp/239.21.1.149:5002
-#EXTINF:-1 tvg-name="济南影视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/济南影视.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",济南影视
-http://122.5.194.152:8899/rtp/239.21.1.65:5002
-#EXTINF:-1 tvg-name="济南影视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/济南影视.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="其他频道",济南影视
+#EXTINF:-1 tvg-name="济南鲁中频道" group-title="其他频道",济南鲁中频道
+http://144.255.36.236:8288/rtp/239.21.1.149:5002
+#EXTINF:-1 tvg-name="济南影视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/济南影视.png" group-title="其他频道",济南影视
 http://123.168.210.194:6777/rtp/239.21.1.65:5002
-#EXTINF:-1 tvg-name="济南影视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/济南影视.png" group-title="其他频道",济南影视
+#EXTINF:-1 tvg-name="济南影视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/济南影视.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",济南影视
 http://144.255.36.236:8288/rtp/239.21.1.65:5002
-#EXTINF:-1 tvg-name="济南影视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/济南影视.png" group-title="其他频道",济南影视
-http://144.255.40.58:4022/rtp/239.21.1.65:5002
+#EXTINF:-1 tvg-name="济南影视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/济南影视.png" x-resolution="720x576" group-title="其他频道",济南影视
+http://144.255.36.236:8288/udp/239.21.1.65:5002
 #EXTINF:-1 tvg-name="济宁综合频道" group-title="其他频道",济宁综合频道
 http://144.255.36.236:8288/rtp/239.21.2.19:5002
-#EXTINF:-1 tvg-name="济宁综合频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",济宁综合频道
-http://144.255.40.58:4022/rtp/239.21.2.19:5002
 #EXTINF:-1 tvg-name="济宁综合频道" group-title="其他频道",济宁综合频道
 http://123.168.210.194:6777/rtp/239.21.2.19:5002
 #EXTINF:-1 tvg-name="济宁综合频道" group-title="其他频道",济宁综合频道
 http://144.255.36.236:8288/udp/239.21.2.19:5002
-#EXTINF:-1 tvg-id="sdlytv2" tvg-name="临沂公共" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/东营综合.png" x-bitrate="3048kbps" x-resolution="1280x720" group-title="其他频道",临沂公共
+#EXTINF:-1 tvg-id="sdlytv2" tvg-name="临沂公共" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/东营综合.png" x-bitrate="1795kbps" x-resolution="1280x720" group-title="其他频道",临沂公共
 https://m3u8-channel.lytv.tv/nmip-media/channellive/channel113571/playlist.m3u8
-#EXTINF:-1 tvg-id="临沂农科" tvg-name="临沂农科" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/临沂农科.png" x-bitrate="1773kbps" x-resolution="1280x720" group-title="其他频道",临沂农科
+#EXTINF:-1 tvg-name="临沂农科" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/临沂农科.png" x-bitrate="1773kbps" x-resolution="1280x720" group-title="其他频道",临沂农科
 http://m3u8-channel.lytv.tv/nmip-media/channellive/channel115062/playlist.m3u8
 #EXTINF:-1 tvg-id="sdlytv3" tvg-name="临沂农科" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/临沂农科.png" x-bitrate="1773kbps" x-resolution="1280x720" group-title="其他频道",临沂农科
 https://m3u8-channel.lytv.tv/nmip-media/channellive/channel115062/playlist.m3u8
-#EXTINF:-1 tvg-name="潍坊高新区" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/潍坊高新区.png" x-bitrate="3081kbps" x-resolution="1920x1080" group-title="其他频道",潍坊高新区
+#EXTINF:-1 tvg-name="潍坊高新区" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/潍坊高新区.png" x-bitrate="3290kbps" x-resolution="1920x1080" group-title="其他频道",潍坊高新区
 http://1.94.31.214/php/qilu.php?id=wfgxq
-#EXTINF:-1 tvg-name="威海环翠综合" x-bitrate="8731kbps" x-resolution="1920x1080" group-title="其他频道",威海环翠综合
-http://1.94.31.214/php/qilu.php?id=whhczh
-#EXTINF:-1 tvg-name="烟台公共" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/烟台公共.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",烟台公共
-http://144.255.36.236:8288/udp/239.21.1.117:5002
-#EXTINF:-1 tvg-name="烟台公共" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/烟台公共.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",烟台公共
-http://123.168.210.194:6777/rtp/239.21.1.117:5002
-#EXTINF:-1 tvg-name="烟台公共" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/烟台公共.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",烟台公共
-http://144.255.40.58:4022/rtp/239.21.1.117:5002
 #EXTINF:-1 tvg-name="烟台公共" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/烟台公共.png" group-title="其他频道",烟台公共
-http://122.5.194.152:8899/rtp/239.21.1.117:5002
+http://144.255.36.236:8288/udp/239.21.1.117:5002
+#EXTINF:-1 tvg-name="烟台公共" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/烟台公共.png" group-title="其他频道",烟台公共
+http://123.168.210.194:6777/rtp/239.21.1.117:5002
 #EXTINF:-1 tvg-name="烟台公共" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/烟台公共.png" group-title="其他频道",烟台公共
 http://144.255.36.236:8288/rtp/239.21.1.117:5002
-#EXTINF:-1 tvg-name="烟台经济科技" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/烟台经济科技.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",烟台经济科技
-http://144.255.36.236:8288/rtp/239.21.1.205:5002
 #EXTINF:-1 tvg-name="烟台经济科技" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/烟台经济科技.png" group-title="其他频道",烟台经济科技
-http://144.255.40.58:4022/rtp/239.21.1.205:5002
+http://144.255.36.236:8288/rtp/239.21.1.205:5002
+#EXTINF:-1 tvg-name="烟台经济科技" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/烟台经济科技.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",烟台经济科技
+http://123.168.210.194:6777/rtp/239.21.1.205:5002
 #EXTINF:-1 tvg-name="烟台经济科技" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/烟台经济科技.png" group-title="其他频道",烟台经济科技
 http://144.255.36.236:8288/udp/239.21.1.205:5002
 #EXTINF:-1 tvg-name="烟台影视频道" group-title="其他频道",烟台影视频道
 http://123.168.210.194:6777/rtp/239.21.1.204:5002
-#EXTINF:-1 tvg-name="烟台影视频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",烟台影视频道
-http://144.255.36.236:8288/rtp/239.21.1.204:5002
 #EXTINF:-1 tvg-name="烟台影视频道" group-title="其他频道",烟台影视频道
-http://144.255.40.58:4022/rtp/239.21.1.204:5002
+http://144.255.36.236:8288/rtp/239.21.1.204:5002
 #EXTINF:-1 tvg-name="烟台影视频道" group-title="其他频道",烟台影视频道
 http://144.255.36.236:8288/udp/239.21.1.204:5002
 #EXTINF:-1 tvg-id="山东卫视伴音" tvg-name="山东卫视伴音" x-bitrate="157kbps" x-resolution="1920x1080" group-title="卫视频道",山东卫视伴音
 https://piccpndali.v.myalicdn.com/audio/shandong_2.m3u8
 #EXTINF:-1 tvg-name="山东经典音乐" x-bitrate="163kbps" x-resolution="1920x1080" group-title="影视剧场",山东经典音乐
 https://audiolive302.iqilu.com/sdradioShenghuo/sdradio04/playlist.m3u8
-#EXTINF:-1 tvg-name="山东经典音乐广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/山东经典音乐广播.png" x-bitrate="140kbps" x-resolution="1920x1080" group-title="影视剧场",山东经典音乐广播
-https://radio.0472.org/?id=703
-#EXTINF:-1 tvg-name="山东经典音乐广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/山东经典音乐广播.png" x-bitrate="216kbps" group-title="影视剧场",山东经典音乐广播
-http://45.192.97.170:8880/play/1295.m3u8
 #EXTINF:-1 tvg-name="山东-烟台经典音乐广播" group-title="影视剧场",山东-烟台经典音乐广播
 http://live.xmcdn.com/live/2718/64.m3u8
-#EXTINF:-1 tvg-id="山东体育" tvg-name="山东体育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B1%B1%E4%B8%9C%E4%BD%93%E8%82%B2.png" x-bitrate="221kbps" x-resolution="1920x1080" group-title="体育赛事",山东体育
-https://satellitepull.cnr.cn/live/wxsdtyxxgb/playlist.m3u8
 #EXTINF:-1 tvg-name="青岛音乐体育广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/青岛音乐体育广播.png" x-bitrate="127kbps" group-title="体育赛事",青岛音乐体育广播
 https://radio.0472.org/?id=1005
-#EXTINF:-1 tvg-name="山东体育休闲广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/山东体育休闲广播.png" x-bitrate="140kbps" group-title="体育赛事",山东体育休闲广播
-https://radio.0472.org/?id=520
-#EXTINF:-1 tvg-id="山东新闻" tvg-name="山东新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B1%B1%E4%B8%9C%E6%96%B0%E9%97%BB.png" group-title="新闻财经",山东新闻
+#EXTINF:-1 tvg-id="山东新闻" tvg-name="山东新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E6%96%B0%E9%97%BB.png" group-title="新闻财经",山东新闻
 http://ls.qingting.fm/live/60180.m3u8
 #EXTINF:-1 tvg-name="济南新闻广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/济南新闻广播.png" x-bitrate="128kbps" group-title="新闻财经",济南新闻广播
 https://radio.0472.org/?id=718
@@ -1314,11 +1218,9 @@ https://radio.0472.org/?id=1695
 http://ls.qingting.fm/live/1671.m3u8
 #EXTINF:-1 tvg-name="青岛西海岸城市生活广播 FM92.6" group-title="音乐综艺",青岛西海岸城市生活广播 FM92.6
 http://ls.qingting.fm/live/33446.m3u8
-#EXTINF:-1 tvg-name="山东-济南音乐广播" group-title="音乐综艺",山东-济南音乐广播
-http://live.xmcdn.com/live/799/64.m3u8
-#EXTINF:-1 tvg-id="山东生活" tvg-name="山东生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B1%B1%E4%B8%9C%E7%94%9F%E6%B4%BB.png" group-title="音乐综艺",山东生活
+#EXTINF:-1 tvg-id="山东生活" tvg-name="山东生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E7%94%9F%E6%B4%BB.png" group-title="音乐综艺",山东生活
 http://live.xmcdn.com/live/802/64.m3u8
-#EXTINF:-1 tvg-id="山东生活" tvg-name="山东生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B1%B1%E4%B8%9C%E7%94%9F%E6%B4%BB.png" group-title="音乐综艺",山东生活
+#EXTINF:-1 tvg-id="山东生活" tvg-name="山东生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E7%94%9F%E6%B4%BB.png" group-title="音乐综艺",山东生活
 http://ls.qingting.fm/live/60260.m3u8
 #EXTINF:-1 tvg-name="山东音乐广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/山东音乐广播.png" x-bitrate="232kbps" group-title="音乐综艺",山东音乐广播
 https://satellitepull.cnr.cn/live/wxsdyygb/playlist.m3u8
@@ -1326,8 +1228,6 @@ https://satellitepull.cnr.cn/live/wxsdyygb/playlist.m3u8
 https://radio.0472.org/?id=702
 #EXTINF:-1 tvg-name="山东音乐广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/山东音乐广播.png" x-bitrate="232kbps" x-resolution="1920x1080" group-title="音乐综艺",山东音乐广播
 http://45.192.97.170:8880/play/1294.m3u8
-#EXTINF:-1 tvg-name="山东-烟台音乐广播" group-title="音乐综艺",山东-烟台音乐广播
-http://live.xmcdn.com/live/2716/64.m3u8
 #EXTINF:-1 tvg-name="潍坊音乐广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/潍坊音乐广播.png" x-bitrate="128kbps" group-title="音乐综艺",潍坊音乐广播
 https://radio.0472.org/?id=2179
 #EXTINF:-1 tvg-name="威海音乐广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/威海音乐广播.png" x-bitrate="132kbps" group-title="音乐综艺",威海音乐广播
@@ -1340,11 +1240,13 @@ https://radio.0472.org/?id=1007
 https://radio.0472.org/?id=1401
 #EXTINF:-1 tvg-name="青岛西海岸综合广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/青岛西海岸综合广播.png" x-bitrate="132kbps" group-title="地方频道",青岛西海岸综合广播
 https://radio.0472.org/?id=1573
+#EXTINF:-1 tvg-name="山东经济广播" x-bitrate="234kbps" group-title="地方频道",山东经济广播
+https://satellitepull.cnr.cn/live/wxsdjjgb/playlist.m3u8
 #EXTINF:-1 tvg-name="山东-济南经济广播" group-title="地方频道",山东-济南经济广播
 http://live.xmcdn.com/live/800/64.m3u8
 #EXTINF:-1 tvg-name="山东交通广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/山东交通广播.png" x-bitrate="204kbps" x-resolution="1920x1080" group-title="地方频道",山东交通广播
 http://audiolive302.iqilu.com/sdradioJiaotong/sdradio05/playlist.m3u8
-#EXTINF:-1 tvg-name="山东交通广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/山东交通广播.png" x-bitrate="220kbps" group-title="地方频道",山东交通广播
+#EXTINF:-1 tvg-name="山东交通广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/山东交通广播.png" x-bitrate="220kbps" x-resolution="1920x1080" group-title="地方频道",山东交通广播
 https://satellitepull.cnr.cn/live/wxsdjtgb/playlist.m3u8
 #EXTINF:-1 tvg-name="山东交通广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/山东交通广播.png" x-bitrate="140kbps" group-title="地方频道",山东交通广播
 https://radio.0472.org/?id=516
@@ -1366,10 +1268,10 @@ http://ls.qingting.fm/live/1676.m3u8
 http://ls.qingting.fm/live/4865.m3u8
 #EXTINF:-1 tvg-name="山东-WeifangTrafficRadio" group-title="地方频道",山东-WeifangTrafficRadio
 http://ls.qingting.fm/live/4014.m3u8
-#EXTINF:-1 tvg-name="山东文艺广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/山东文艺广播.png" x-bitrate="230kbps" x-resolution="1920x1080" group-title="地方频道",山东文艺广播
-https://satellitepull.cnr.cn/live/wxsdwyssgb/playlist.m3u8
 #EXTINF:-1 tvg-name="山东文艺广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/山东文艺广播.png" x-bitrate="128kbps" group-title="地方频道",山东文艺广播
 https://radio.0472.org/?id=701
+#EXTINF:-1 tvg-name="山东文艺广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/山东文艺广播.png" x-bitrate="230kbps" x-resolution="1920x1080" group-title="地方频道",山东文艺广播
+https://satellitepull.cnr.cn/live/wxsdwyssgb/playlist.m3u8
 #EXTINF:-1 tvg-name="山东乡村广播" x-bitrate="219kbps" x-resolution="1920x1080" group-title="地方频道",山东乡村广播
 https://satellitepull.cnr.cn/live/wxsdxcgb/playlist.m3u8
 #EXTINF:-1 tvg-name="山东乡村广播" x-bitrate="218kbps" group-title="地方频道",山东乡村广播
@@ -1378,17 +1280,19 @@ http://45.192.97.170:8880/play/1394.m3u8
 http://live.xmcdn.com/live/2715/64.m3u8
 #EXTINF:-1 tvg-name="山东-烟台综合广播" group-title="地方频道",山东-烟台综合广播
 http://live.xmcdn.com/live/2717/64.m3u8
-#EXTINF:-1 tvg-name="山东综合广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/山东综合广播.png" x-bitrate="140kbps" group-title="地方频道",山东综合广播
+#EXTINF:-1 tvg-name="山东综合广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/山东综合广播.png" x-bitrate="140kbps" x-resolution="1920x1080" group-title="地方频道",山东综合广播
 https://radio.0472.org/?id=699
 #EXTINF:-1 tvg-name="济南都市广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/济南都市广播.png" x-bitrate="127kbps" group-title="其他频道",济南都市广播
 https://radio.0472.org/?id=724
+#EXTINF:-1 tvg-name="济南故事广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/济南故事广播.png" group-title="其他频道",济南故事广播
+https://radio.0472.org/?id=1693
 #EXTINF:-1 tvg-name="济南故事广播 FM104.3" group-title="其他频道",济南故事广播 FM104.3
 http://ls.qingting.fm/live/1672.m3u8
 #EXTINF:-1 tvg-name="济南经济广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/济南经济广播.png" x-bitrate="128kbps" group-title="其他频道",济南经济广播
 https://radio.0472.org/?id=719
 #EXTINF:-1 tvg-name="济南经济广播 FM90.9" group-title="其他频道",济南经济广播 FM90.9
 http://ls.qingting.fm/live/1668.m3u8
-#EXTINF:-1 tvg-name="济南交通广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/济南交通广播.png" x-bitrate="128kbps" group-title="其他频道",济南交通广播
+#EXTINF:-1 tvg-name="济南交通广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/济南交通广播.png" x-bitrate="127kbps" group-title="其他频道",济南交通广播
 https://radio.0472.org/?id=1692
 #EXTINF:-1 tvg-name="济宁交通文艺广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/济宁交通文艺广播.png" x-bitrate="132kbps" group-title="其他频道",济宁交通文艺广播
 https://radio.0472.org/?id=1237
@@ -1396,11 +1300,11 @@ https://radio.0472.org/?id=1237
 https://radio.0472.org/?id=723
 #EXTINF:-1 tvg-name="济南私家车广播 FM93.6" group-title="其他频道",济南私家车广播 FM93.6
 http://ls.qingting.fm/live/1670.m3u8
-#EXTINF:-1 tvg-name="临沂都市101经济广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/临沂都市101经济广播.png" x-bitrate="127kbps" group-title="其他频道",临沂都市101经济广播
-https://radio.0472.org/?id=1012
 #EXTINF:-1 tvg-name="临沂综合广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/临沂综合广播.png" x-bitrate="127kbps" group-title="其他频道",临沂综合广播
 https://radio.0472.org/?id=1004
-#EXTINF:-1 tvg-name="潍坊经济广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/潍坊经济广播.png" x-bitrate="128kbps" group-title="其他频道",潍坊经济广播
+#EXTINF:-1 tvg-name="潍坊FM100.8城市之声" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/潍坊FM100.8城市之声.png" group-title="其他频道",潍坊FM100.8城市之声
+https://radio.0472.org/?id=1774
+#EXTINF:-1 tvg-name="潍坊经济广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/潍坊经济广播.png" x-bitrate="127kbps" group-title="其他频道",潍坊经济广播
 https://radio.0472.org/?id=1979
 #EXTINF:-1 tvg-name="潍坊交通广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/潍坊交通广播.png" x-bitrate="127kbps" group-title="其他频道",潍坊交通广播
 https://radio.0472.org/?id=995

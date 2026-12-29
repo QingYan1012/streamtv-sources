@@ -1,19 +1,11 @@
 #EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/guangxi.m3u"
-#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%A4%AE%E8%A7%86.png" x-bitrate="3177kbps" x-resolution="1920x1080" group-title="央视频道",广西卫视【央视】
-http://115.29.242.38:9008/relay/ysp-gxws.m3u8
-#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%A4%AE%E8%A7%86%E9%A2%91.png" x-bitrate="3032kbps" x-resolution="1920x1080" group-title="央视频道",广西卫视【央视频】
-http://180.130.116.166:8110/relay/ysp-gxws.m3u8
-#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%A4%AE%E8%A7%86%E9%A2%91.png" x-bitrate="2690kbps" x-resolution="1920x1080" group-title="央视频道",广西卫视【央视频】
-http://116.230.255.241:4010/relay/ysp-gxws.m3u8
 #EXTINF:-1 tvg-name="云观柳州慢直播[1920*1080]" x-bitrate="3720kbps" x-resolution="1920x1080" group-title="央视频道",云观柳州慢直播[1920*1080]
 http://live.lzxinwenwang.com/live/yunguanliuzhou2.m3u8
-#EXTINF:-1 tvg-id="118" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="10948kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视
+#EXTINF:-1 tvg-id="118" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="11031kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视
 http://111.61.236.247:9081/hls/44/index.m3u8
 #EXTINF:-1 tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="10887kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视
 http://120.211.62.180:8000/hls/34/index.m3u8
-#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="10487kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视
-http://183.11.239.36:808/hls/56/index.m3u8
 #EXTINF:-1 tvg-id="212" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="8908kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视
 http://120.238.84.45:9901/tsfile/live/1067_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="8803kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视
@@ -24,12 +16,10 @@ http://222.223.41.27:8888/hls/46/index.m3u8
 http://39.77.22.38:4002/rtp/239.253.254.197:8000
 #EXTINF:-1 tvg-id="164" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视
 http://39.77.162.51:4002/rtp/239.253.254.197:8000
-#EXTINF:-1 tvg-id="55" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视
-http://111.122.65.130:4000/rtp/238.255.2.64:5999
 #EXTINF:-1 tvg-id="162" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视
 http://39.77.157.208:4002/rtp/239.253.254.197:8000
-#EXTINF:-1 tvg-id="67" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视
-http://27.223.9.202:4001/rtp/239.253.254.197:8000
+#EXTINF:-1 tvg-id="55" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视
+http://111.122.65.130:4000/rtp/238.255.2.64:5999
 #EXTINF:-1 tvg-id="1" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视
 http://220.169.100.41:10087/udp/239.76.254.54:9000
 #EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视
@@ -38,48 +28,56 @@ http://home.amucn.net:8800/rtp/239.49.8.10:8000
 http://173.208.212.130:8181/1080p/gxwshd.m3u8
 #EXTINF:-1 tvg-id="133" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视
 http://39.77.161.195:4002/rtp/239.253.254.197:8000
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="卫视频道",广西卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxwshd
 #EXTINF:-1 tvg-id="69" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视
 http://39.77.156.13:4002/rtp/239.253.254.197:8000
-#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="3713kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视
-http://38.75.136.137:98/gslb/dsdqpub/gxwshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="3621kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视
 http://192.151.150.154/live/gxwshd.m3u8
-#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="3347kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视
-http://107.150.60.122/live/gxwshd.m3u8
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="3713kbps" x-resolution="1280x720" group-title="卫视频道",广西卫视
+http://38.75.136.137:98/gslb/dsdqpub/gxwshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="3471kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视
 http://204.12.221.218:8181/3m1080p/gxws.m3u8
-#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%B9%BF%E8%A5%BF.png" x-bitrate="3380kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视【广西】
-http://1.14.201.195:1905/proxy/gxtv-gxws.m3u8
-#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%B9%BF%E8%A5%BF.png" x-bitrate="4525kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视【广西】
-http://106.54.17.86:1905/proxy/gxtv-gxws.m3u8
-#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%B9%BF%E8%A5%BF.png" x-bitrate="4092kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视【广西】
-http://43.155.30.104:31524/proxy/gxtv-gxws.m3u8
-#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%B9%BF%E8%A5%BF.png" x-bitrate="3448kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视【广西】
-http://114.66.28.184:28804/proxy/gxtv-gxws.m3u8
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="3347kbps" x-resolution="1280x720" group-title="卫视频道",广西卫视
+http://107.150.60.122/live/gxwshd.m3u8
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" x-bitrate="2675kbps" x-resolution="1280x720" group-title="卫视频道",广西卫视
+http://36.136.38.87:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86%E9%A3%9E%E7%89%9B%E7%9B%B4%E6%92%AD.png" x-bitrate="3096kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视【飞牛直播】
+https://zhibo.matouyun.com:16666/gxws.m3u8
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%B9%BF%E8%A5%BF.png" x-bitrate="3660kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视【广西】
+http://123.115.207.84:5001/proxy/gxtv-gxws.m3u8
 #EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%B9%BF%E8%A5%BF.png" x-bitrate="3335kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视【广西】
 http://115.29.242.38:9008/proxy/gxtv-gxws.m3u8
-#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%B9%BF%E8%A5%BF.png" x-bitrate="3197kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视【广西】
-http://116.230.255.241:4010/proxy/gxtv-gxws.m3u8
-#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%B9%BF%E8%A5%BF.png" x-bitrate="2966kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视【广西】
-http://180.130.116.166:8110/proxy/gxtv-gxws.m3u8
-#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%B9%BF%E8%A5%BF.png" x-bitrate="2463kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视【广西】
-http://45.114.109.132:1905/proxy/gxtv-gxws.m3u8
-#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%B9%BF%E8%A5%BF.png" x-bitrate="4100kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视【广西】
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%B9%BF%E8%A5%BF.png" x-bitrate="4327kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视【广西】
+http://43.155.30.104:31524/proxy/gxtv-gxws.m3u8
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%B9%BF%E8%A5%BF.png" x-bitrate="4327kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视【广西】
 http://a.shushan.win:1905/proxy/gxtv-gxws.m3u8
 #EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%B9%BF%E8%A5%BF.png" x-bitrate="3191kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视【广西】
 http://ytwwtp.vicp.net:1905/proxy/gxtv-gxws.m3u8
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%B9%BF%E8%A5%BF.png" x-bitrate="4525kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视【广西】
+http://106.54.17.86:1905/proxy/gxtv-gxws.m3u8
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%B9%BF%E8%A5%BF.png" x-bitrate="3197kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视【广西】
+http://116.230.255.241:4010/proxy/gxtv-gxws.m3u8
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%B9%BF%E8%A5%BF.png" x-bitrate="3723kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视【广西】
+https://tv.ygo233.top/proxy/gxtv-gxws.m3u8
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%B9%BF%E8%A5%BF.png" x-bitrate="3907kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视【广西】
+http://114.66.28.184:28804/proxy/gxtv-gxws.m3u8
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%B9%BF%E8%A5%BF.png" x-bitrate="3680kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视【广西】
+http://180.130.116.166:8110/proxy/gxtv-gxws.m3u8
 #EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%B9%BF%E8%A5%BF.png" x-bitrate="3141kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视【广西】
 http://201.5.97.247:1905/proxy/gxtv-gxws.m3u8
 #EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%B9%BF%E8%A5%BF.png" x-bitrate="3167kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视【广西】
 http://120.33.232.246:5000/proxy/gxtv-gxws.m3u8
-#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%B9%BF%E8%A5%BF.png" x-bitrate="3346kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视【广西】
-http://123.115.207.84:5001/proxy/gxtv-gxws.m3u8
-#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%B9%BF%E8%A5%BF.png" x-bitrate="3723kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视【广西】
-https://tv.ygo233.top/proxy/gxtv-gxws.m3u8
-#EXTINF:-1 tvg-name="广西卫视HD" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86hd.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视HD
-http://222.92.158.110:9889/rtp/239.49.8.10:8000
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%B9%BF%E8%A5%BF.png" x-bitrate="3211kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视【广西】
+http://45.114.109.148:1905/proxy/gxtv-gxws.m3u8
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%B9%BF%E8%A5%BF.png" x-bitrate="3391kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视【广西】
+http://140.238.203.92:1900/proxy/gxtv-gxws.m3u8
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%B9%BF%E8%A5%BF.png" x-bitrate="2001kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视【广西】
+http://119.3.157.228:1905/proxy/gxtv-gxws.m3u8
 #EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视HD" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86hd.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视HD
 http://222.92.94.26:9889/rtp/239.49.8.10:8000
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86hd.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",广西卫视HD
+http://222.92.158.109:9889/rtp/239.49.8.10:8000
 #EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86%E5%A4%AE%E5%8D%AB%E5%BF%AB%E6%92%AD.png" x-resolution="720x576" group-title="卫视频道",广西卫视【央卫快播】
 http://103.38.82.178:5009/hls/1099379.m3u8
 #EXTINF:-1 tvg-name="北海新闻" group-title="新闻财经",北海新闻
@@ -96,63 +94,65 @@ http://124.226.132.59:19090/udp/239.81.0.135:4056
 http://171.105.179.47:4022/udp/239.81.0.135:4056
 #EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E6%96%B0%E9%97%BB.png" x-bitrate="13585kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻
 http://110.72.85.118:808/hls/206/index.m3u8
-#EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B9%BF%E8%A5%BF%E6%96%B0%E9%97%BB.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻
+#EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E6%96%B0%E9%97%BB.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻
 http://192.151.150.154/live/gxxw.m3u8
-#EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="https://cdn.jsdelivr.net/gh/Hawaiine/Oasisic-IPTV@main/logo/%E5%B9%BF%E8%A5%BF%E6%96%B0%E9%97%BB.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻
+#EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E6%96%B0%E9%97%BB.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻
 http://107.150.60.122/live/gxxw.m3u8
-#EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B9%BF%E8%A5%BF%E6%96%B0%E9%97%BB.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxxw
-#EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B9%BF%E8%A5%BF%E6%96%B0%E9%97%BB.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="新闻财经",广西新闻
+#EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E6%96%B0%E9%97%BB.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻
 http://173.208.212.130:8181/1080p/gxxw.m3u8
-#EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B9%BF%E8%A5%BF%E6%96%B0%E9%97%BB.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻
+#EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E6%96%B0%E9%97%BB.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="新闻财经",广西新闻
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxxw
+#EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E6%96%B0%E9%97%BB.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="新闻财经",广西新闻
 http://38.75.136.137:98/gslb/dsdqpub/gxxw.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B9%BF%E8%A5%BF%E6%96%B0%E9%97%BB.png" x-bitrate="4018kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻
+#EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E6%96%B0%E9%97%BB.png" x-bitrate="4018kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻
 http://204.12.221.218:8181/3m1080p/gxxw.m3u8
-#EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B9%BF%E8%A5%BF%E6%96%B0%E9%97%BB.png" x-bitrate="3959kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻
+#EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E6%96%B0%E9%97%BB.png" x-bitrate="3959kbps" x-resolution="1280x720" group-title="新闻财经",广西新闻
 http://198.204.228.26/live/gxxw.m3u8
-#EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻频道" tvg-logo="http://192.168.1.3:8080/logo/e3290d01986bcbb3.png" x-bitrate="2804kbps" x-resolution="720x576" group-title="新闻财经",广西新闻
+#EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E6%96%B0%E9%97%BB.png" x-bitrate="2820kbps" x-resolution="720x576" group-title="新闻财经",广西新闻
 http://36.136.38.87:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="广西新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B9%BF%E8%A5%BF%E6%96%B0%E9%97%BB.png" x-bitrate="8200kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻
-http://8.138.7.223/so/tool/live/20261205081917_00021.m3u8
-#EXTINF:-1 tvg-name="广西新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B9%BF%E8%A5%BF%E6%96%B0%E9%97%BB.png" x-bitrate="4012kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻
+#EXTINF:-1 tvg-name="广西新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E6%96%B0%E9%97%BB.png" x-bitrate="4012kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻
 http://8.138.214.88:1905/proxy/gxtv-xw.m3u8
-#EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B9%BF%E8%A5%BF%E6%96%B0%E9%97%BB.png" x-bitrate="4145kbps" x-resolution="1280x720" group-title="新闻财经",广西新闻
-http://38.75.136.137:98/gslb/dsdqbv/gxxw.m3u8?auth=test20251009
-#EXTINF:-1 tvg-name="广西新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B9%BF%E8%A5%BF%E6%96%B0%E9%97%BB.png" x-bitrate="3959kbps" x-resolution="1280x720" group-title="新闻财经",广西新闻
+#EXTINF:-1 tvg-name="广西新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E6%96%B0%E9%97%BB.png" x-bitrate="8200kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻
+http://8.138.7.223/so/tool/live/20261205081917_00021.m3u8
+#EXTINF:-1 tvg-name="广西新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E6%96%B0%E9%97%BB.png" x-bitrate="3959kbps" x-resolution="1280x720" group-title="新闻财经",广西新闻
 http://173.208.212.130:8181/720p/gxxw.m3u8
-#EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="http://106.54.17.86:1905/logo-cache/de3c32747f0982cc59fe.png?v=1798027694910&from=source" x-bitrate="4043kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻【广西】
-http://106.54.17.86:1905/proxy/gxtv-xw.m3u8
+#EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E6%96%B0%E9%97%BB.png" x-bitrate="4145kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻
+http://38.75.136.137:98/gslb/dsdqbv/gxxw.m3u8?auth=test20251009
 #EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="https://picture.gxtv.cn/gxtvImg/2022/6/28//fa4603c252be4cfe8ee60ac1f345f7ce.png" x-bitrate="4012kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻【广西】
 http://115.29.242.38:9008/proxy/gxtv-xw.m3u8
-#EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="https://picture.gxtv.cn/gxtvImg/2022/6/28//fa4603c252be4cfe8ee60ac1f345f7ce.png" x-bitrate="4012kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻【广西】
-http://180.130.116.166:8110/proxy/gxtv-xw.m3u8
 #EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="http://123.115.207.84:5001/logo-cache/de3c32747f0982cc59fe.png?v=1798115527328&from=source" x-bitrate="4487kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻【广西】
 http://123.115.207.84:5001/proxy/gxtv-xw.m3u8
-#EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="http://39.108.121.82:7004/logo-cache/de3c32747f0982cc59fe.png?v=1797946277375&from=source" x-bitrate="3949kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻【广西】
-http://39.108.121.82:7004/proxy/gxtv-xw.m3u8
-#EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="http://116.230.255.241:4010/logo-cache/de3c32747f0982cc59fe.png?v=1798473024382&from=source" x-bitrate="3967kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻【广西】
-http://116.230.255.241:4010/proxy/gxtv-xw.m3u8
 #EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="http://1.14.201.195:1905/logo-cache/de3c32747f0982cc59fe.png?v=1798438142246&from=source" x-bitrate="3776kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻【广西】
 http://1.14.201.195:1905/proxy/gxtv-xw.m3u8
+#EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="http://39.108.121.82:7004/logo-cache/de3c32747f0982cc59fe.png?v=1797946277375&from=source" x-bitrate="3949kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻【广西】
+http://39.108.121.82:7004/proxy/gxtv-xw.m3u8
+#EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="http://116.230.255.241:4010/logo-cache/de3c32747f0982cc59fe.png?v=1798473024382&from=source" x-bitrate="4049kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻【广西】
+http://116.230.255.241:4010/proxy/gxtv-xw.m3u8
 #EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="http://114.66.28.184:28804/logo-cache/de3c32747f0982cc59fe.png?v=1798265323164&from=source" x-bitrate="3557kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻【广西】
 http://114.66.28.184:28804/proxy/gxtv-xw.m3u8
-#EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/de3c32747f0982cc59fe.png?v=1798387814315&from=source" x-bitrate="4077kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻【广西】
-http://ytwwtp.vicp.net:1905/proxy/gxtv-xw.m3u8
-#EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="https://tv.ygo233.top/logo-cache/de3c32747f0982cc59fe.png?v=1797879794991&from=source" x-bitrate="4074kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻【广西】
-https://tv.ygo233.top/proxy/gxtv-xw.m3u8
+#EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="http://119.3.157.228:1905/logo-cache/de3c32747f0982cc59fe.png?v=1798387814087&from=source" x-bitrate="2964kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻【广西】
+http://119.3.157.228:1905/proxy/gxtv-xw.m3u8
 #EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="http://a.shushan.win:1905/logo-cache/de3c32747f0982cc59fe.png?v=1797549218615&from=source" x-bitrate="3716kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻【广西】
 http://a.shushan.win:1905/proxy/gxtv-xw.m3u8
-#EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="http://43.155.30.104:31524/logo-cache/de3c32747f0982cc59fe.png?v=1798016678980&from=source" x-bitrate="3970kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻【广西】
+#EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="http://106.54.17.86:1905/logo-cache/de3c32747f0982cc59fe.png?v=1798027694910&from=source" x-bitrate="4043kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻【广西】
+http://106.54.17.86:1905/proxy/gxtv-xw.m3u8
+#EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="http://45.114.109.148:1905/logo-cache/de3c32747f0982cc59fe.png?v=1798487551372&from=source" x-bitrate="3351kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻【广西】
+http://45.114.109.148:1905/proxy/gxtv-xw.m3u8
+#EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="https://tv.ygo233.top/logo-cache/de3c32747f0982cc59fe.png?v=1797879794991&from=source" x-bitrate="4074kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻【广西】
+https://tv.ygo233.top/proxy/gxtv-xw.m3u8
+#EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="http://43.155.30.104:31524/logo-cache/de3c32747f0982cc59fe.png?v=1798016678980&from=source" x-bitrate="4512kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻【广西】
 http://43.155.30.104:31524/proxy/gxtv-xw.m3u8
+#EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="https://picture.gxtv.cn/gxtvImg/2022/6/28//fa4603c252be4cfe8ee60ac1f345f7ce.png" x-bitrate="4012kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻【广西】
+http://180.130.116.166:8110/proxy/gxtv-xw.m3u8
 #EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="http://45.114.109.132:1905/logo-cache/de3c32747f0982cc59fe.png?v=1798487551372&from=source" x-bitrate="3717kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻【广西】
 http://45.114.109.132:1905/proxy/gxtv-xw.m3u8
 #EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="http://201.5.97.247:1905/logo-cache/de3c32747f0982cc59fe.png?v=1798487551372&from=source" x-bitrate="3338kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻【广西】
 http://201.5.97.247:1905/proxy/gxtv-xw.m3u8
-#EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="http://45.114.109.148:1905/logo-cache/de3c32747f0982cc59fe.png?v=1798487551372&from=source" x-bitrate="3351kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻【广西】
-http://45.114.109.148:1905/proxy/gxtv-xw.m3u8
+#EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻" tvg-logo="http://140.238.203.92:1900/logo-cache/de3c32747f0982cc59fe.png?v=1797932221493&from=source" x-bitrate="3080kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻【广西】
+http://140.238.203.92:1900/proxy/gxtv-xw.m3u8
 #EXTINF:-1 tvg-name="广西新闻频道" tvg-logo="https://raw.githubusercontent.com/XinMan939/iptv-api/master/config/logo/广西新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",广西新闻频道
 http://171.105.179.47:4022/udp/239.81.0.248:4056
-#EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻频道" tvg-logo="https://raw.githubusercontent.com/XinMan939/iptv-api/master/config/logo/广西新闻.png" x-bitrate="2593kbps" x-resolution="1280x720" group-title="新闻财经",广西新闻频道
+#EXTINF:-1 tvg-id="广西新闻" tvg-name="广西新闻频道" tvg-logo="https://raw.githubusercontent.com/XinMan939/iptv-api/master/config/logo/广西新闻.png" x-bitrate="2783kbps" x-resolution="1280x720" group-title="新闻财经",广西新闻频道
 http://36.136.38.87:85/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="柳州新闻" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",柳州新闻
 http://171.105.179.47:4022/udp/239.81.0.134:4056
@@ -162,32 +162,20 @@ http://124.226.132.59:19090/udp/239.81.0.134:4056
 https://f19c39863acf2b2ee2e9fcab372e578c.livehwc4.com/hls.nntv.cn/nnlive/XWZH_24.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=7014afb208852adf28cc6f78b989a3aa
 #EXTINF:-1 tvg-name="南宁新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8D%97%E5%AE%81%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="新闻财经",南宁新闻综合
 http://124.226.132.59:19090/udp/239.81.0.241:4056
-#EXTINF:-1 tvg-name="南宁新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/南宁新闻综合.png" group-title="新闻财经",南宁新闻综合
+#EXTINF:-1 tvg-name="南宁新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8D%97%E5%AE%81%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="新闻财经",南宁新闻综合
 http://171.105.179.47:4022/udp/239.81.0.241:4056
-#EXTINF:-1 tvg-id="南宁新闻综合" tvg-name="南宁新闻综合" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8D%97%E5%AE%81%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" x-bitrate="2560kbps" x-resolution="1280x720" group-title="新闻财经",南宁新闻综合
-http://hls.nntv.cn/nnlive/XWZH_24.m3u8
-#EXTINF:-1 tvg-id="gxnntv1" tvg-name="南宁新闻综合" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/南宁新闻.png" x-bitrate="2560kbps" x-resolution="1280x720" group-title="新闻财经",南宁新闻综合
-https://hls.nntv.cn/nnlive/XWZH_24.m3u8
 #EXTINF:-1 tvg-name="玉林新闻" group-title="新闻财经",玉林新闻
 http://171.105.179.47:4022/udp/239.81.0.138:4056
 #EXTINF:-1 tvg-name="玉林新闻" group-title="新闻财经",玉林新闻
 http://124.226.132.59:19090/udp/239.81.0.138:4056
-#EXTINF:-1 tvg-id="玉林新闻综合" tvg-name="玉林新闻综合" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/玉林新闻综合.png" x-bitrate="1210kbps" x-resolution="1920x1080" group-title="新闻财经",玉林新闻综合
-http://51742.hlsplay.aodianyun.com/tv_radio_51742/tv_channel_3289.m3u8?auth_key=4846965841-0-0-9764667fa15da8675d9343a9d685e93b&extra_key=3G7phQNujucfjDfVZX7XtFsfMjeELWIZpjNRADdYpRWOUdAykIw7RkxbAmiF9U934MKf8LNlRPUVp9ooT4UEvKJQlaJrZuMqJnw-UvayII5G4kw7jFgAqhhjpD4DC7gyZEtynT7zMnF8xzE3J1g6soaagSkmkag_tsjqRTH1zeM
-#EXTINF:-1 tvg-id="玉林新闻综合" tvg-name="玉林新闻综合" x-bitrate="1375kbps" x-resolution="1920x1080" group-title="新闻财经",玉林新闻综合【广西】
-https://tv.ygo233.top/relay/gdy-3289-4042.m3u8
-#EXTINF:-1 tvg-id="玉林新闻综合" tvg-name="玉林新闻综合" x-bitrate="1220kbps" x-resolution="1920x1080" group-title="新闻财经",玉林新闻综合【广西】
-http://116.230.255.241:4010/relay/gdy-3289-4042.m3u8
+#EXTINF:-1 tvg-name="广西音乐台" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/广西音乐台.png" x-bitrate="140kbps" group-title="音乐综艺",广西音乐台
+https://radio.0472.org/?id=590
 #EXTINF:-1 tvg-id="892" tvg-name="广西综艺" tvg-logo="https://live.fanmingming.com/tv/%E5%B9%BF%E8%A5%BF%E7%BB%BC%E8%89%BA.png" x-bitrate="12688kbps" x-resolution="1920x1080" group-title="音乐综艺",广西综艺
 http://110.72.85.118:808/hls/334/index.m3u8
 #EXTINF:-1 tvg-name="广西综艺" tvg-logo="https://live.fanmingming.com/tv/%E5%B9%BF%E8%A5%BF%E7%BB%BC%E8%89%BA.png" x-bitrate="2777kbps" x-resolution="1280x720" group-title="音乐综艺",广西综艺
 http://36.136.38.87:85/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="广西综艺" tvg-name="广西综艺" tvg-logo="https://live.fanmingming.com/tv/%E5%B9%BF%E8%A5%BF%E7%BB%BC%E8%89%BA.png" x-bitrate="2629kbps" x-resolution="1280x720" group-title="音乐综艺",广西综艺
 http://36.136.38.87:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="广西综艺B" tvg-logo="https://live.fanmingming.com/tv/%E5%B9%BF%E8%A5%BF%E7%BB%BC%E8%89%BAB.png" x-bitrate="3432kbps" x-resolution="1280x720" group-title="音乐综艺",广西综艺B
-http://110.72.58.126:8181/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="广西综艺旅游" tvg-name="广西综艺旅游" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E7%BB%BC%E8%89%BA%E6%97%85%E6%B8%B8.png" x-bitrate="4439kbps" x-resolution="1920x1080" group-title="音乐综艺",广西综艺旅游
-http://107.150.60.122/live/gxzy.m3u8
 #EXTINF:-1 tvg-id="539742" tvg-name="广西综艺旅游" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E7%BB%BC%E8%89%BA%E6%97%85%E6%B8%B8.png" x-bitrate="4447kbps" x-resolution="1920x1080" group-title="音乐综艺",广西综艺旅游
 http://192.151.150.154/live/gxzy.m3u8
 #EXTINF:-1 tvg-name="广西综艺旅游" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E7%BB%BC%E8%89%BA%E6%97%85%E6%B8%B8.png" x-bitrate="4401kbps" x-resolution="1920x1080" group-title="音乐综艺",广西综艺旅游
@@ -196,7 +184,9 @@ http://38.75.136.137:98/gslb/dsdqpub/gxzy.m3u8?auth=testpub
 http://204.12.221.218:8181/3m1080p/gxzy.m3u8
 #EXTINF:-1 tvg-id="广西综艺旅游" tvg-name="广西综艺旅游" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E7%BB%BC%E8%89%BA%E6%97%85%E6%B8%B8.png" x-bitrate="4374kbps" x-resolution="1920x1080" group-title="音乐综艺",广西综艺旅游
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxzy
-#EXTINF:-1 tvg-name="广西综艺旅游" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E7%BB%BC%E8%89%BA%E6%97%85%E6%B8%B8.png" x-bitrate="4342kbps" x-resolution="1920x1080" group-title="音乐综艺",广西综艺旅游
+#EXTINF:-1 tvg-id="广西综艺旅游" tvg-name="广西综艺旅游" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E7%BB%BC%E8%89%BA%E6%97%85%E6%B8%B8.png" x-bitrate="4439kbps" x-resolution="1280x720" group-title="音乐综艺",广西综艺旅游
+http://107.150.60.122/live/gxzy.m3u8
+#EXTINF:-1 tvg-name="广西综艺旅游" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E7%BB%BC%E8%89%BA%E6%97%85%E6%B8%B8.png" x-bitrate="4342kbps" x-resolution="1280x720" group-title="音乐综艺",广西综艺旅游
 http://198.204.228.26/live/gxzy.m3u8
 #EXTINF:-1 tvg-name="广西综艺旅游" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E7%BB%BC%E8%89%BA%E6%97%85%E6%B8%B8.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",广西综艺旅游
 http://171.105.179.47:4022/udp/239.81.0.214:4056
@@ -204,100 +194,88 @@ http://171.105.179.47:4022/udp/239.81.0.214:4056
 http://124.226.132.59:19090/udp/239.81.0.214:4056
 #EXTINF:-1 tvg-name="广西综艺旅游" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E7%BB%BC%E8%89%BA%E6%97%85%E6%B8%B8.png" x-bitrate="8200kbps" x-resolution="1920x1080" group-title="音乐综艺",广西综艺旅游
 http://8.138.7.223/so/tool/live/20261205081917_00018.m3u8
-#EXTINF:-1 tvg-id="广西综艺旅游" tvg-name="广西综艺旅游" tvg-logo="http://106.54.17.86:1905/logo-cache/abb3fd22502207b54c2f.png?v=1798027694910&from=source" x-bitrate="4230kbps" x-resolution="1920x1080" group-title="音乐综艺",广西综艺旅游【广西】
-http://106.54.17.86:1905/proxy/gxtv-zyly.m3u8
 #EXTINF:-1 tvg-id="广西综艺旅游" tvg-name="广西综艺旅游" tvg-logo="https://picture.gxtv.cn/gxtvImg/2022/6/28//baf5883b0c3f4d008a0eb959de1d698a.png" x-bitrate="4173kbps" x-resolution="1920x1080" group-title="音乐综艺",广西综艺旅游【广西】
 http://115.29.242.38:9008/proxy/gxtv-zyly.m3u8
+#EXTINF:-1 tvg-id="广西综艺旅游" tvg-name="广西综艺旅游" tvg-logo="http://123.115.207.84:5001/logo-cache/abb3fd22502207b54c2f.png?v=1798115527328&from=source" x-bitrate="4263kbps" x-resolution="1920x1080" group-title="音乐综艺",广西综艺旅游【广西】
+http://123.115.207.84:5001/proxy/gxtv-zyly.m3u8
 #EXTINF:-1 tvg-id="广西综艺旅游" tvg-name="广西综艺旅游" tvg-logo="http://114.66.28.184:28804/logo-cache/abb3fd22502207b54c2f.png?v=1798265323164&from=source" x-bitrate="4173kbps" x-resolution="1920x1080" group-title="音乐综艺",广西综艺旅游【广西】
 http://114.66.28.184:28804/proxy/gxtv-zyly.m3u8
+#EXTINF:-1 tvg-id="广西综艺旅游" tvg-name="广西综艺旅游" tvg-logo="http://106.54.17.86:1905/logo-cache/abb3fd22502207b54c2f.png?v=1798027694910&from=source" x-bitrate="4230kbps" x-resolution="1920x1080" group-title="音乐综艺",广西综艺旅游【广西】
+http://106.54.17.86:1905/proxy/gxtv-zyly.m3u8
 #EXTINF:-1 tvg-id="广西综艺旅游" tvg-name="广西综艺旅游" tvg-logo="http://39.108.121.82:7004/logo-cache/abb3fd22502207b54c2f.png?v=1797946277375&from=source" x-bitrate="3839kbps" x-resolution="1920x1080" group-title="音乐综艺",广西综艺旅游【广西】
 http://39.108.121.82:7004/proxy/gxtv-zyly.m3u8
 #EXTINF:-1 tvg-id="广西综艺旅游" tvg-name="广西综艺旅游" tvg-logo="http://1.14.201.195:1905/logo-cache/abb3fd22502207b54c2f.png?v=1798438142246&from=source" x-bitrate="3100kbps" x-resolution="1920x1080" group-title="音乐综艺",广西综艺旅游【广西】
 http://1.14.201.195:1905/proxy/gxtv-zyly.m3u8
-#EXTINF:-1 tvg-id="广西综艺旅游" tvg-name="广西综艺旅游" tvg-logo="https://picture.gxtv.cn/gxtvImg/2022/6/28//baf5883b0c3f4d008a0eb959de1d698a.png" x-bitrate="1917kbps" x-resolution="1920x1080" group-title="音乐综艺",广西综艺旅游【广西】
+#EXTINF:-1 tvg-id="广西综艺旅游" tvg-name="广西综艺旅游" tvg-logo="https://picture.gxtv.cn/gxtvImg/2022/6/28//baf5883b0c3f4d008a0eb959de1d698a.png" x-bitrate="2401kbps" x-resolution="1920x1080" group-title="音乐综艺",广西综艺旅游【广西】
 http://180.130.116.166:8110/proxy/gxtv-zyly.m3u8
-#EXTINF:-1 tvg-id="广西综艺旅游" tvg-name="广西综艺旅游" tvg-logo="https://tv.ygo233.top/logo-cache/abb3fd22502207b54c2f.png?v=1797879794991&from=source" x-bitrate="1888kbps" x-resolution="1920x1080" group-title="音乐综艺",广西综艺旅游【广西】
-https://tv.ygo233.top/proxy/gxtv-zyly.m3u8
-#EXTINF:-1 tvg-id="广西综艺旅游" tvg-name="广西综艺旅游" tvg-logo="http://45.114.109.132:1905/logo-cache/abb3fd22502207b54c2f.png?v=1798487551372&from=source" x-bitrate="4013kbps" x-resolution="1920x1080" group-title="音乐综艺",广西综艺旅游【广西】
-http://45.114.109.132:1905/proxy/gxtv-zyly.m3u8
-#EXTINF:-1 tvg-id="广西综艺旅游" tvg-name="广西综艺旅游" tvg-logo="http://a.shushan.win:1905/logo-cache/abb3fd22502207b54c2f.png?v=1797549218615&from=source" x-bitrate="3746kbps" x-resolution="1920x1080" group-title="音乐综艺",广西综艺旅游【广西】
-http://a.shushan.win:1905/proxy/gxtv-zyly.m3u8
-#EXTINF:-1 tvg-id="广西综艺旅游" tvg-name="广西综艺旅游" tvg-logo="http://123.115.207.84:5001/logo-cache/abb3fd22502207b54c2f.png?v=1798115527328&from=source" x-bitrate="4263kbps" x-resolution="1920x1080" group-title="音乐综艺",广西综艺旅游【广西】
-http://123.115.207.84:5001/proxy/gxtv-zyly.m3u8
+#EXTINF:-1 tvg-id="广西综艺旅游" tvg-name="广西综艺旅游" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/abb3fd22502207b54c2f.png?v=1798387814315&from=source" x-bitrate="2202kbps" x-resolution="1920x1080" group-title="音乐综艺",广西综艺旅游【广西】
+http://ytwwtp.vicp.net:1905/proxy/gxtv-zyly.m3u8
 #EXTINF:-1 tvg-id="广西综艺旅游" tvg-name="广西综艺旅游" tvg-logo="http://43.155.30.104:31524/logo-cache/abb3fd22502207b54c2f.png?v=1798016678980&from=source" x-bitrate="3869kbps" x-resolution="1920x1080" group-title="音乐综艺",广西综艺旅游【广西】
 http://43.155.30.104:31524/proxy/gxtv-zyly.m3u8
-#EXTINF:-1 tvg-id="广西综艺旅游" tvg-name="广西综艺旅游" tvg-logo="http://45.114.109.148:1905/logo-cache/abb3fd22502207b54c2f.png?v=1798487551372&from=source" x-bitrate="3958kbps" x-resolution="1920x1080" group-title="音乐综艺",广西综艺旅游【广西】
-http://45.114.109.148:1905/proxy/gxtv-zyly.m3u8
-#EXTINF:-1 tvg-id="广西综艺旅游" tvg-name="广西综艺旅游" tvg-logo="http://201.5.97.247:1905/logo-cache/abb3fd22502207b54c2f.png?v=1798487551372&from=source" x-bitrate="2727kbps" x-resolution="1920x1080" group-title="音乐综艺",广西综艺旅游【广西】
-http://201.5.97.247:1905/proxy/gxtv-zyly.m3u8
-#EXTINF:-1 tvg-id="南宁都市生活" tvg-name="南宁都市生活" tvg-logo="https://www.xn--rgv465a.top/tvlogo/南宁都市生活.png" x-bitrate="2200kbps" x-resolution="1280x720" group-title="音乐综艺",南宁都市生活
+#EXTINF:-1 tvg-id="广西综艺旅游" tvg-name="广西综艺旅游" tvg-logo="http://116.230.255.241:4010/logo-cache/abb3fd22502207b54c2f.png?v=1798473024382&from=source" x-bitrate="1667kbps" x-resolution="1920x1080" group-title="音乐综艺",广西综艺旅游【广西】
+http://116.230.255.241:4010/proxy/gxtv-zyly.m3u8
+#EXTINF:-1 tvg-id="广西综艺旅游" tvg-name="广西综艺旅游" tvg-logo="https://tv.ygo233.top/logo-cache/abb3fd22502207b54c2f.png?v=1797879794991&from=source" x-bitrate="2401kbps" x-resolution="1920x1080" group-title="音乐综艺",广西综艺旅游【广西】
+https://tv.ygo233.top/proxy/gxtv-zyly.m3u8
+#EXTINF:-1 tvg-id="南宁都市生活" tvg-name="南宁都市生活" tvg-logo="https://livecdn.zbds.org/logo/南宁都市生活.png" x-bitrate="2200kbps" x-resolution="1280x720" group-title="音乐综艺",南宁都市生活
 http://615bbf179ba53515dccad7b1da5d1ad9.livehwc3.cn/hls.nntv.cn/nnlive/WLSH_24.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=2598844eaee8a4265e706fc14b3fc11d
-#EXTINF:-1 tvg-id="南宁都市生活" tvg-name="南宁文旅" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8D%97%E5%AE%81%E9%83%BD%E5%B8%82%E7%94%9F%E6%B4%BB.png" x-bitrate="2560kbps" x-resolution="1280x720" group-title="音乐综艺",南宁都市生活
-http://hls.nntv.cn/nnlive/WLSH_24.m3u8
+#EXTINF:-1 tvg-name="南宁文旅生活" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/南宁文旅.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",南宁文旅生活
+http://171.105.179.47:4022/udp/239.81.0.127:4056
+#EXTINF:-1 tvg-name="南宁文旅生活" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/南宁文旅.png" group-title="音乐综艺",南宁文旅生活
+http://124.226.132.59:19090/rtp/239.81.0.139:4056
 #EXTINF:-1 tvg-name="南宁文旅生活" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/南宁文旅.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",南宁文旅生活
 http://171.105.179.47:4022/rtp/239.81.0.139:4056
 #EXTINF:-1 tvg-name="南宁文旅生活" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/南宁文旅.png" group-title="音乐综艺",南宁文旅生活
 http://124.226.132.59:19090/udp/239.81.0.127:4056
-#EXTINF:-1 tvg-id="gxnntv3" tvg-name="南宁文旅生活" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/南宁文旅.png" x-bitrate="2560kbps" x-resolution="1280x720" group-title="音乐综艺",南宁文旅生活
-https://hls.nntv.cn/nnlive/WLSH_24.m3u8
-#EXTINF:-1 tvg-name="南宁文旅生活" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/南宁文旅.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",南宁文旅生活
-http://171.105.179.47:4022/udp/239.81.0.127:4056
-#EXTINF:-1 tvg-name="南宁影视娱乐" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8D%97%E5%AE%81%E5%BD%B1%E8%A7%86%E5%A8%B1%E4%B9%90.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",南宁影视娱乐
-http://171.105.179.47:4022/rtp/239.81.0.140:4056
-#EXTINF:-1 tvg-name="南宁影视娱乐" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8D%97%E5%AE%81%E5%BD%B1%E8%A7%86%E5%A8%B1%E4%B9%90.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",南宁影视娱乐
-http://124.226.132.59:19090/rtp/239.81.0.140:4056
-#EXTINF:-1 tvg-name="南宁影视娱乐" tvg-logo="https://www.xn--rgv465a.top/tvlogo/南宁影视娱乐.png" x-resolution="1280x720" group-title="音乐综艺",南宁影视娱乐
-http://14769ccad573a2388a716f2ade587c96.livehwc4.com/hls.nntv.cn/nnlive/YSYL_244.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=d50a29dc9c1f4831f7fe1766df54ac20
-#EXTINF:-1 tvg-id="南宁影视娱乐" tvg-name="南宁影视娱乐" tvg-logo="https://www.xn--rgv465a.top/tvlogo/南宁影视娱乐.png" x-bitrate="2560kbps" x-resolution="1280x720" group-title="音乐综艺",南宁影视娱乐
-http://hls.nntv.cn/nnlive/YSYL_244.m3u8
 #EXTINF:-1 tvg-name="南宁影视娱乐" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8D%97%E5%AE%81%E5%BD%B1%E8%A7%86%E5%A8%B1%E4%B9%90.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",南宁影视娱乐
 http://171.105.179.47:4022/udp/239.81.0.128:4056
 #EXTINF:-1 tvg-name="南宁影视娱乐" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8D%97%E5%AE%81%E5%BD%B1%E8%A7%86%E5%A8%B1%E4%B9%90.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",南宁影视娱乐
+http://124.226.132.59:19090/rtp/239.81.0.140:4056
+#EXTINF:-1 tvg-name="南宁影视娱乐" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8D%97%E5%AE%81%E5%BD%B1%E8%A7%86%E5%A8%B1%E4%B9%90.png" x-resolution="1280x720" group-title="音乐综艺",南宁影视娱乐
+http://7b232e9a7ece13f936b4e19cb1594132.livehwc4.com/hls.nntv.cn/nnlive/YSYL_244.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=9ab3ca69bca6c01b35f88e55ecd71ef4
+#EXTINF:-1 tvg-name="南宁影视娱乐" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8D%97%E5%AE%81%E5%BD%B1%E8%A7%86%E5%A8%B1%E4%B9%90.png" x-resolution="1280x720" group-title="音乐综艺",南宁影视娱乐
+http://14769ccad573a2388a716f2ade587c96.livehwc4.com/hls.nntv.cn/nnlive/YSYL_244.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=d50a29dc9c1f4831f7fe1766df54ac20
+#EXTINF:-1 tvg-name="南宁影视娱乐" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8D%97%E5%AE%81%E5%BD%B1%E8%A7%86%E5%A8%B1%E4%B9%90.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",南宁影视娱乐
+http://171.105.179.47:4022/rtp/239.81.0.140:4056
+#EXTINF:-1 tvg-name="南宁影视娱乐" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8D%97%E5%AE%81%E5%BD%B1%E8%A7%86%E5%A8%B1%E4%B9%90.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",南宁影视娱乐
 http://124.226.132.59:19090/udp/239.81.0.128:4056
-#EXTINF:-1 tvg-id="南宁影视娱乐" tvg-name="南宁影视娱乐" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8D%97%E5%AE%81%E5%BD%B1%E8%A7%86%E5%A8%B1%E4%B9%90.png" x-bitrate="2560kbps" x-resolution="1280x720" group-title="音乐综艺",南宁影视娱乐
-https://hls.nntv.cn/nnlive/YSYL_244.m3u8
 #EXTINF:-1 tvg-name="广西都市" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E9%83%BD%E5%B8%82.png" x-bitrate="4303kbps" x-resolution="1920x1080" group-title="地方频道",广西都市
 http://38.75.136.137:98/gslb/dsdqpub/gxds.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="广西都市" tvg-name="广西都市" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E9%83%BD%E5%B8%82.png" x-bitrate="4319kbps" x-resolution="1920x1080" group-title="地方频道",广西都市
+#EXTINF:-1 tvg-id="广西都市" tvg-name="广西都市" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E9%83%BD%E5%B8%82.png" x-bitrate="4319kbps" x-resolution="1280x720" group-title="地方频道",广西都市
 http://107.150.60.122/live/gxds.m3u8
-#EXTINF:-1 tvg-id="539687" tvg-name="广西都市" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E9%83%BD%E5%B8%82.png" x-bitrate="4376kbps" x-resolution="1920x1080" group-title="地方频道",广西都市
-http://192.151.150.154/live/gxds.m3u8
+#EXTINF:-1 tvg-name="广西都市" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E9%83%BD%E5%B8%82.png" x-bitrate="4332kbps" x-resolution="1280x720" group-title="地方频道",广西都市
+http://198.204.228.26/live/gxds.m3u8
 #EXTINF:-1 tvg-name="广西都市" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E9%83%BD%E5%B8%82.png" x-bitrate="4332kbps" x-resolution="1920x1080" group-title="地方频道",广西都市
 http://204.12.221.218:8181/3m1080p/gxds.m3u8
-#EXTINF:-1 tvg-name="广西都市" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E9%83%BD%E5%B8%82.png" x-bitrate="4332kbps" x-resolution="1920x1080" group-title="地方频道",广西都市
-http://198.204.228.26/live/gxds.m3u8
-#EXTINF:-1 tvg-id="广西都市" tvg-name="广西都市" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E9%83%BD%E5%B8%82.png" x-bitrate="4332kbps" x-resolution="1920x1080" group-title="地方频道",广西都市
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxds
-#EXTINF:-1 tvg-id="广西都市" tvg-name="广西都市频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E9%83%BD%E5%B8%82.png" x-bitrate="2530kbps" x-resolution="1280x720" group-title="地方频道",广西都市
+#EXTINF:-1 tvg-id="539687" tvg-name="广西都市" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E9%83%BD%E5%B8%82.png" x-bitrate="4376kbps" x-resolution="1920x1080" group-title="地方频道",广西都市
+http://192.151.150.154/live/gxds.m3u8
+#EXTINF:-1 tvg-id="广西都市" tvg-name="广西都市" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E9%83%BD%E5%B8%82.png" x-bitrate="2530kbps" x-resolution="1280x720" group-title="地方频道",广西都市
 http://36.136.38.87:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="广西都市" tvg-name="广西都市" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E9%83%BD%E5%B8%82.png" x-bitrate="10731kbps" x-resolution="1920x1080" group-title="地方频道",广西都市
+#EXTINF:-1 tvg-id="广西都市" tvg-name="广西都市" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E9%83%BD%E5%B8%82.png" x-bitrate="10964kbps" x-resolution="1920x1080" group-title="地方频道",广西都市
 http://110.72.85.118:808/hls/204/index.m3u8
 #EXTINF:-1 tvg-name="广西都市" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E9%83%BD%E5%B8%82.png" x-bitrate="8200kbps" x-resolution="1920x1080" group-title="地方频道",广西都市
 http://8.138.7.223/so/tool/live/20261205081917_00019.m3u8
 #EXTINF:-1 tvg-id="广西都市" tvg-name="广西都市" tvg-logo="http://116.230.255.241:4010/logo-cache/62447228101ab1971183.png?v=1798473024382&from=source" x-bitrate="3847kbps" x-resolution="1920x1080" group-title="地方频道",广西都市【广西】
 http://116.230.255.241:4010/proxy/gxtv-ds.m3u8
-#EXTINF:-1 tvg-id="广西都市" tvg-name="广西都市" tvg-logo="http://123.115.207.84:5001/logo-cache/62447228101ab1971183.png?v=1798115527328&from=source" x-bitrate="4446kbps" x-resolution="1920x1080" group-title="地方频道",广西都市【广西】
-http://123.115.207.84:5001/proxy/gxtv-ds.m3u8
+#EXTINF:-1 tvg-id="广西都市" tvg-name="广西都市" tvg-logo="http://106.54.17.86:1905/logo-cache/62447228101ab1971183.png?v=1798027694910&from=source" x-bitrate="4387kbps" x-resolution="1920x1080" group-title="地方频道",广西都市【广西】
+http://106.54.17.86:1905/proxy/gxtv-ds.m3u8
+#EXTINF:-1 tvg-id="广西都市" tvg-name="广西都市" tvg-logo="http://114.66.28.184:28804/logo-cache/62447228101ab1971183.png?v=1798265323164&from=source" x-bitrate="4039kbps" x-resolution="1920x1080" group-title="地方频道",广西都市【广西】
+http://114.66.28.184:28804/proxy/gxtv-ds.m3u8
+#EXTINF:-1 tvg-id="广西都市" tvg-name="广西都市" tvg-logo="https://picture.gxtv.cn/gxtvImg/2022/6/28//8d2361268e264e178f76bc1d42bca6e2.png" x-bitrate="3929kbps" x-resolution="1920x1080" group-title="地方频道",广西都市【广西】
+http://115.29.242.38:9008/proxy/gxtv-ds.m3u8
 #EXTINF:-1 tvg-id="广西都市" tvg-name="广西都市" tvg-logo="http://1.14.201.195:1905/logo-cache/62447228101ab1971183.png?v=1798438142246&from=source" x-bitrate="3945kbps" x-resolution="1920x1080" group-title="地方频道",广西都市【广西】
 http://1.14.201.195:1905/proxy/gxtv-ds.m3u8
-#EXTINF:-1 tvg-id="广西都市" tvg-name="广西都市" tvg-logo="http://114.66.28.184:28804/logo-cache/62447228101ab1971183.png?v=1798265323164&from=source" x-bitrate="3847kbps" x-resolution="1920x1080" group-title="地方频道",广西都市【广西】
-http://114.66.28.184:28804/proxy/gxtv-ds.m3u8
-#EXTINF:-1 tvg-id="广西都市" tvg-name="广西都市" tvg-logo="http://106.54.17.86:1905/logo-cache/62447228101ab1971183.png?v=1798027694910&from=source" x-bitrate="3484kbps" x-resolution="1920x1080" group-title="地方频道",广西都市【广西】
-http://106.54.17.86:1905/proxy/gxtv-ds.m3u8
-#EXTINF:-1 tvg-id="广西都市" tvg-name="广西都市" tvg-logo="http://39.108.121.82:7004/logo-cache/62447228101ab1971183.png?v=1797946277375&from=source" x-bitrate="3365kbps" x-resolution="1920x1080" group-title="地方频道",广西都市【广西】
+#EXTINF:-1 tvg-id="广西都市" tvg-name="广西都市" tvg-logo="http://123.115.207.84:5001/logo-cache/62447228101ab1971183.png?v=1798115527328&from=source" x-bitrate="4446kbps" x-resolution="1920x1080" group-title="地方频道",广西都市【广西】
+http://123.115.207.84:5001/proxy/gxtv-ds.m3u8
+#EXTINF:-1 tvg-id="广西都市" tvg-name="广西都市" tvg-logo="http://39.108.121.82:7004/logo-cache/62447228101ab1971183.png?v=1797946277375&from=source" x-bitrate="3929kbps" x-resolution="1920x1080" group-title="地方频道",广西都市【广西】
 http://39.108.121.82:7004/proxy/gxtv-ds.m3u8
-#EXTINF:-1 tvg-id="广西都市" tvg-name="广西都市" tvg-logo="https://picture.gxtv.cn/gxtvImg/2022/6/28//8d2361268e264e178f76bc1d42bca6e2.png" x-bitrate="3373kbps" x-resolution="1920x1080" group-title="地方频道",广西都市【广西】
-http://115.29.242.38:9008/proxy/gxtv-ds.m3u8
-#EXTINF:-1 tvg-id="广西都市" tvg-name="广西都市" tvg-logo="http://45.114.109.148:1905/logo-cache/62447228101ab1971183.png?v=1798487551372&from=source" x-bitrate="1511kbps" x-resolution="1920x1080" group-title="地方频道",广西都市【广西】
-http://45.114.109.148:1905/proxy/gxtv-ds.m3u8
+#EXTINF:-1 tvg-id="广西都市" tvg-name="广西都市" tvg-logo="https://picture.gxtv.cn/gxtvImg/2022/6/28//8d2361268e264e178f76bc1d42bca6e2.png" x-bitrate="3362kbps" x-resolution="1920x1080" group-title="地方频道",广西都市【广西】
+http://180.130.116.166:8110/proxy/gxtv-ds.m3u8
 #EXTINF:-1 tvg-id="广西都市" tvg-name="广西都市" tvg-logo="http://a.shushan.win:1905/logo-cache/62447228101ab1971183.png?v=1797549218615&from=source" x-bitrate="4143kbps" x-resolution="1920x1080" group-title="地方频道",广西都市【广西】
 http://a.shushan.win:1905/proxy/gxtv-ds.m3u8
-#EXTINF:-1 tvg-id="广西都市" tvg-name="广西都市" tvg-logo="http://140.238.203.92:1900/logo-cache/62447228101ab1971183.png?v=1797932221493&from=source" x-bitrate="3847kbps" x-resolution="1920x1080" group-title="地方频道",广西都市【广西】
-http://140.238.203.92:1900/proxy/gxtv-ds.m3u8
-#EXTINF:-1 tvg-id="广西都市" tvg-name="广西都市" tvg-logo="http://43.155.30.104:31524/logo-cache/62447228101ab1971183.png?v=1798477478686&from=source" x-bitrate="2645kbps" x-resolution="1920x1080" group-title="地方频道",广西都市【广西】
-http://43.155.30.104:31524/proxy/gxtv-ds.m3u8
-#EXTINF:-1 tvg-id="广西都市" tvg-name="广西都市" tvg-logo="https://picture.gxtv.cn/gxtvImg/2022/6/28//8d2361268e264e178f76bc1d42bca6e2.png" x-bitrate="1544kbps" x-resolution="1920x1080" group-title="地方频道",广西都市【广西】
-http://180.130.116.166:8110/proxy/gxtv-ds.m3u8
+#EXTINF:-1 tvg-id="广西都市" tvg-name="广西都市" tvg-logo="http://45.114.109.132:1905/logo-cache/62447228101ab1971183.png?v=1798487551372&from=source" x-bitrate="3310kbps" x-resolution="1920x1080" group-title="地方频道",广西都市【广西】
+http://45.114.109.132:1905/proxy/gxtv-ds.m3u8
+#EXTINF:-1 tvg-id="广西都市" tvg-name="广西都市" tvg-logo="https://tv.ygo233.top/logo-cache/62447228101ab1971183.png?v=1797879794991&from=source" x-bitrate="2728kbps" x-resolution="1920x1080" group-title="地方频道",广西都市【广西】
+https://tv.ygo233.top/proxy/gxtv-ds.m3u8
 #EXTINF:-1 tvg-name="广西都市频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B9%BF%E8%A5%BF%E9%83%BD%E5%B8%82.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",广西都市频道
 http://171.105.179.47:4022/udp/239.81.0.247:4056
 #EXTINF:-1 tvg-name="广西都市频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B9%BF%E8%A5%BF%E9%83%BD%E5%B8%82.png" x-bitrate="2509kbps" x-resolution="720x576" group-title="地方频道",广西都市频道
@@ -305,55 +283,57 @@ http://36.136.38.87:85/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="广西公共" tvg-logo="https://live.fanmingming.com/tv/%E5%B9%BF%E8%A5%BF%E5%85%AC%E5%85%B1.png" x-bitrate="9893kbps" x-resolution="1920x1080" group-title="地方频道",广西公共
 http://110.72.85.118:808/hls/202/index.m3u8
 #EXTINF:-1 tvg-id="广西国际" tvg-name="广西国际" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%9B%BD%E9%99%85.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",广西国际
-http://38.75.136.137:98/gslb/dsdqpub/gxgj.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="广西国际" tvg-name="广西国际" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%9B%BD%E9%99%85.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",广西国际
-http://173.208.212.130:8181/1080p/gxgj.m3u8
-#EXTINF:-1 tvg-id="539656" tvg-name="广西国际" tvg-logo="https://livecdn.zbds.org/logo/广西国际.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",广西国际
-http://198.204.228.26/live/gxgj.m3u8
-#EXTINF:-1 tvg-id="广西国际" tvg-name="广西国际" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%9B%BD%E9%99%85.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",广西国际
 http://107.150.60.122/live/gxgj.m3u8
 #EXTINF:-1 tvg-id="广西国际" tvg-name="广西国际" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%9B%BD%E9%99%85.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",广西国际
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxgj
+#EXTINF:-1 tvg-id="广西国际" tvg-name="广西国际" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%9B%BD%E9%99%85.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="地方频道",广西国际
+http://38.75.136.137:98/gslb/dsdqpub/gxgj.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="广西国际" tvg-name="广西国际" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%9B%BD%E9%99%85.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",广西国际
+http://173.208.212.130:8181/1080p/gxgj.m3u8
+#EXTINF:-1 tvg-id="539656" tvg-name="广西国际" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%9B%BD%E9%99%85.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="地方频道",广西国际
+http://198.204.228.26/live/gxgj.m3u8
 #EXTINF:-1 tvg-id="广西国际" tvg-name="广西国际" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%9B%BD%E9%99%85.png" x-bitrate="4413kbps" x-resolution="1920x1080" group-title="地方频道",广西国际
 http://204.12.221.218:8181/3m1080p/gxgj.m3u8
-#EXTINF:-1 tvg-id="539656" tvg-name="广西国际" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%9B%BD%E9%99%85.png" x-bitrate="4411kbps" x-resolution="1920x1080" group-title="地方频道",广西国际
+#EXTINF:-1 tvg-id="广西国际" tvg-name="广西国际" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%9B%BD%E9%99%85.png" x-bitrate="4411kbps" x-resolution="1280x720" group-title="地方频道",广西国际
 http://192.151.150.154/live/gxgj.m3u8
-#EXTINF:-1 tvg-name="广西国际" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%9B%BD%E9%99%85.png" x-bitrate="3872kbps" x-resolution="1920x1080" group-title="地方频道",广西国际
-http://hlscdn.liangtv.cn/live/0234c48e0bc24fe1b41b9999a253e581/1075ee38e04f490690f6a36a16e09c79.m3u8
-#EXTINF:-1 tvg-name="广西国际" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%9B%BD%E9%99%85.png" x-bitrate="8200kbps" x-resolution="1920x1080" group-title="地方频道",广西国际
-http://8.138.7.223/so/tool/live/20261205081917_00022.m3u8
-#EXTINF:-1 tvg-id="广西国际" tvg-name="广西国际" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%9B%BD%E9%99%85.png" x-bitrate="4407kbps" x-resolution="1280x720" group-title="地方频道",广西国际
-http://38.75.136.137:98/gslb/dsdqbv/gxgj.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="广西国际" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%9B%BD%E9%99%85.png" x-bitrate="3923kbps" x-resolution="1920x1080" group-title="地方频道",广西国际
 https://hlscdn.liangtv.cn/live/0234c48e0bc24fe1b41b9999a253e581/1075ee38e04f490690f6a36a16e09c79-1.m3u8
-#EXTINF:-1 tvg-id="广西国际" tvg-name="广西国际" tvg-logo="https://livecdn.zbds.org/logo/广西国际.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",广西国际
+#EXTINF:-1 tvg-name="广西国际" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%9B%BD%E9%99%85.png" x-bitrate="8200kbps" x-resolution="1920x1080" group-title="地方频道",广西国际
+http://8.138.7.223/so/tool/live/20261205081917_00022.m3u8
+#EXTINF:-1 tvg-id="广西国际" tvg-name="广西国际" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%9B%BD%E9%99%85.png" x-bitrate="4407kbps" x-resolution="1920x1080" group-title="地方频道",广西国际
+http://38.75.136.137:98/gslb/dsdqbv/gxgj.m3u8?auth=test20251009
+#EXTINF:-1 tvg-name="广西国际" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%9B%BD%E9%99%85.png" x-bitrate="3872kbps" x-resolution="1920x1080" group-title="地方频道",广西国际
+http://hlscdn.liangtv.cn/live/0234c48e0bc24fe1b41b9999a253e581/1075ee38e04f490690f6a36a16e09c79.m3u8
+#EXTINF:-1 tvg-id="广西国际" tvg-name="广西国际" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%9B%BD%E9%99%85.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",广西国际
 https://hlscdn.liangtv.cn/live/0234c48e0bc24fe1b41b9999a253e581/1075ee38e04f490690f6a36a16e09c79.m3u8
-#EXTINF:-1 tvg-name="广西国际频道" tvg-logo="https://gh.catmak.name/https://raw.githubusercontent.com/fanmingming/live/main/tv/广西国际.png" x-bitrate="4073kbps" x-resolution="1920x1080" group-title="地方频道",广西国际
+#EXTINF:-1 tvg-name="广西国际频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%9B%BD%E9%99%85.png" x-bitrate="4073kbps" x-resolution="1920x1080" group-title="地方频道",广西国际
 http://hlscdn.liangtv.cn/live/0234c48e0bc24fe1b41b9999a253e581/1075ee38e04f490690f6a36a16e09c79.m3u8?fbl=
 #EXTINF:-1 tvg-id="广西国际" tvg-name="广西国际" tvg-logo="http://39.108.121.82:7004/logo-cache/a318b3ab3d5e6cc64973.png?v=1797946277375&from=source" x-bitrate="4169kbps" x-resolution="1920x1080" group-title="地方频道",广西国际【广西】
 http://39.108.121.82:7004/proxy/gxtv-gj.m3u8
+#EXTINF:-1 tvg-id="广西国际" tvg-name="广西国际" tvg-logo="https://picture.gxtv.cn/gxtvImg/2022/6/28//1bc6f775a4fa469cb19bddbe33028a7b.png" x-bitrate="4092kbps" x-resolution="1920x1080" group-title="地方频道",广西国际【广西】
+http://115.29.242.38:9008/proxy/gxtv-gj.m3u8
 #EXTINF:-1 tvg-id="广西国际" tvg-name="广西国际" tvg-logo="http://106.54.17.86:1905/logo-cache/a318b3ab3d5e6cc64973.png?v=1798027694910&from=source" x-bitrate="3443kbps" x-resolution="1920x1080" group-title="地方频道",广西国际【广西】
 http://106.54.17.86:1905/proxy/gxtv-gj.m3u8
-#EXTINF:-1 tvg-id="广西国际" tvg-name="广西国际" tvg-logo="http://1.14.201.195:1905/logo-cache/a318b3ab3d5e6cc64973.png?v=1798438142246&from=source" x-bitrate="3243kbps" x-resolution="1920x1080" group-title="地方频道",广西国际【广西】
-http://1.14.201.195:1905/proxy/gxtv-gj.m3u8
-#EXTINF:-1 tvg-id="广西国际" tvg-name="广西国际" tvg-logo="http://116.230.255.241:4010/logo-cache/a318b3ab3d5e6cc64973.png?v=1798473024382&from=source" x-bitrate="2799kbps" x-resolution="1920x1080" group-title="地方频道",广西国际【广西】
-http://116.230.255.241:4010/proxy/gxtv-gj.m3u8
-#EXTINF:-1 tvg-id="广西国际" tvg-name="广西国际" tvg-logo="http://114.66.28.184:28804/logo-cache/a318b3ab3d5e6cc64973.png?v=1798265323164&from=source" x-bitrate="2889kbps" x-resolution="1920x1080" group-title="地方频道",广西国际【广西】
-http://114.66.28.184:28804/proxy/gxtv-gj.m3u8
-#EXTINF:-1 tvg-id="广西国际" tvg-name="广西国际" tvg-logo="https://picture.gxtv.cn/gxtvImg/2022/6/28//1bc6f775a4fa469cb19bddbe33028a7b.png" x-bitrate="2858kbps" x-resolution="1920x1080" group-title="地方频道",广西国际【广西】
-http://115.29.242.38:9008/proxy/gxtv-gj.m3u8
 #EXTINF:-1 tvg-id="广西国际" tvg-name="广西国际" tvg-logo="http://a.shushan.win:1905/logo-cache/a318b3ab3d5e6cc64973.png?v=1797549218615&from=source" x-bitrate="3443kbps" x-resolution="1920x1080" group-title="地方频道",广西国际【广西】
 http://a.shushan.win:1905/proxy/gxtv-gj.m3u8
-#EXTINF:-1 tvg-id="广西国际" tvg-name="广西国际" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/a318b3ab3d5e6cc64973.png?v=1798387814315&from=source" x-bitrate="2352kbps" x-resolution="1920x1080" group-title="地方频道",广西国际【广西】
-http://ytwwtp.vicp.net:1905/proxy/gxtv-gj.m3u8
-#EXTINF:-1 tvg-id="广西国际" tvg-name="广西国际" tvg-logo="http://45.114.109.148:1905/logo-cache/a318b3ab3d5e6cc64973.png?v=1798487551372&from=source" x-bitrate="3021kbps" x-resolution="1920x1080" group-title="地方频道",广西国际【广西】
-http://45.114.109.148:1905/proxy/gxtv-gj.m3u8
-#EXTINF:-1 tvg-id="广西国际" tvg-name="广西国际" tvg-logo="http://201.5.97.247:1905/logo-cache/a318b3ab3d5e6cc64973.png?v=1798487551372&from=source" x-bitrate="3443kbps" x-resolution="1920x1080" group-title="地方频道",广西国际【广西】
-http://201.5.97.247:1905/proxy/gxtv-gj.m3u8
-#EXTINF:-1 tvg-id="广西国际" tvg-name="广西国际" tvg-logo="http://45.114.109.132:1905/logo-cache/a318b3ab3d5e6cc64973.png?v=1798487551372&from=source" x-bitrate="3443kbps" x-resolution="1920x1080" group-title="地方频道",广西国际【广西】
-http://45.114.109.132:1905/proxy/gxtv-gj.m3u8
-#EXTINF:-1 tvg-id="广西国际" tvg-name="广西国际" tvg-logo="https://picture.gxtv.cn/gxtvImg/2022/6/28//1bc6f775a4fa469cb19bddbe33028a7b.png" x-bitrate="3113kbps" x-resolution="1920x1080" group-title="地方频道",广西国际【广西】
+#EXTINF:-1 tvg-id="广西国际" tvg-name="广西国际" tvg-logo="https://picture.gxtv.cn/gxtvImg/2022/6/28//1bc6f775a4fa469cb19bddbe33028a7b.png" x-bitrate="4058kbps" x-resolution="1920x1080" group-title="地方频道",广西国际【广西】
 http://180.130.116.166:8110/proxy/gxtv-gj.m3u8
+#EXTINF:-1 tvg-id="广西国际" tvg-name="广西国际" tvg-logo="http://123.115.207.84:5001/logo-cache/a318b3ab3d5e6cc64973.png?v=1798115527328&from=source" x-bitrate="4054kbps" x-resolution="1920x1080" group-title="地方频道",广西国际【广西】
+http://123.115.207.84:5001/proxy/gxtv-gj.m3u8
+#EXTINF:-1 tvg-id="广西国际" tvg-name="广西国际" tvg-logo="http://114.66.28.184:28804/logo-cache/a318b3ab3d5e6cc64973.png?v=1798265323164&from=source" x-bitrate="2889kbps" x-resolution="1920x1080" group-title="地方频道",广西国际【广西】
+http://114.66.28.184:28804/proxy/gxtv-gj.m3u8
+#EXTINF:-1 tvg-id="广西国际" tvg-name="广西国际" tvg-logo="http://116.230.255.241:4010/logo-cache/a318b3ab3d5e6cc64973.png?v=1798473024382&from=source" x-bitrate="4058kbps" x-resolution="1920x1080" group-title="地方频道",广西国际【广西】
+http://116.230.255.241:4010/proxy/gxtv-gj.m3u8
+#EXTINF:-1 tvg-id="广西国际" tvg-name="广西国际" tvg-logo="http://201.5.97.247:1905/logo-cache/a318b3ab3d5e6cc64973.png?v=1798487551372&from=source" x-bitrate="4235kbps" x-resolution="1920x1080" group-title="地方频道",广西国际【广西】
+http://201.5.97.247:1905/proxy/gxtv-gj.m3u8
+#EXTINF:-1 tvg-id="广西国际" tvg-name="广西国际" tvg-logo="http://45.114.109.148:1905/logo-cache/a318b3ab3d5e6cc64973.png?v=1798487551372&from=source" x-bitrate="4058kbps" x-resolution="1920x1080" group-title="地方频道",广西国际【广西】
+http://45.114.109.148:1905/proxy/gxtv-gj.m3u8
+#EXTINF:-1 tvg-id="广西国际" tvg-name="广西国际" tvg-logo="http://1.14.201.195:1905/logo-cache/a318b3ab3d5e6cc64973.png?v=1798438142246&from=source" x-bitrate="4235kbps" x-resolution="1920x1080" group-title="地方频道",广西国际【广西】
+http://1.14.201.195:1905/proxy/gxtv-gj.m3u8
+#EXTINF:-1 tvg-id="广西国际" tvg-name="广西国际" tvg-logo="http://45.114.109.132:1905/logo-cache/a318b3ab3d5e6cc64973.png?v=1798487551372&from=source" x-bitrate="4106kbps" x-resolution="1920x1080" group-title="地方频道",广西国际【广西】
+http://45.114.109.132:1905/proxy/gxtv-gj.m3u8
+#EXTINF:-1 tvg-id="广西国际" tvg-name="广西国际" tvg-logo="https://tv.ygo233.top/logo-cache/a318b3ab3d5e6cc64973.png?v=1797879794991&from=source" x-bitrate="3414kbps" x-resolution="1920x1080" group-title="地方频道",广西国际【广西】
+https://tv.ygo233.top/proxy/gxtv-gj.m3u8
 #EXTINF:-1 tvg-name="广西IPTV7" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",广西IPTV7
 http://171.105.179.47:4022/udp/239.81.0.253:4056
 #EXTINF:-1 tvg-name="广西IPTV7" group-title="地方频道",广西IPTV7
@@ -367,120 +347,118 @@ http://171.105.179.47:4022/rtp/239.81.0.79:4056
 #EXTINF:-1 tvg-name="广西IPTV宣传" group-title="地方频道",广西IPTV宣传
 http://124.226.132.59:19090/rtp/239.81.0.79:4056
 #EXTINF:-1 tvg-name="广西IPTV宣传" group-title="地方频道",广西IPTV宣传
-http://171.105.179.47:4022/rtp/239.81.0.251:4056
+http://124.226.132.59:19090/rtp/239.81.0.205:4056
+#EXTINF:-1 tvg-name="广西IPTV宣传" group-title="地方频道",广西IPTV宣传
+http://124.226.132.59:19090/rtp/239.81.0.251:4056
 #EXTINF:-1 tvg-name="广西IPTV宣传" group-title="地方频道",广西IPTV宣传
 http://171.105.179.47:4022/rtp/239.81.0.205:4056
+#EXTINF:-1 tvg-name="广西IPTV宣传" group-title="地方频道",广西IPTV宣传
+http://171.105.179.47:4022/rtp/239.81.0.251:4056
 #EXTINF:-1 tvg-name="广西南宁横州电视" x-bitrate="8200kbps" x-resolution="1920x1080" group-title="地方频道",广西南宁横州电视
 http://8.138.7.223/so/tool/live/20261104220500_00025.m3u8
-#EXTINF:-1 tvg-name="广西南宁横州电视" x-bitrate="6852kbps" x-resolution="1920x1080" group-title="地方频道",广西南宁横州电视
-http://8.134.101.151/gxnnhz
-#EXTINF:-1 tvg-name="广西移动" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E7%A7%BB%E5%8A%A8.png" x-bitrate="4055kbps" x-resolution="1920x1080" group-title="地方频道",广西移动
-http://38.75.136.137:98/gslb/dsdqpub/gxyd.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="广西移动" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E7%A7%BB%E5%8A%A8.png" x-bitrate="4137kbps" x-resolution="1920x1080" group-title="地方频道",广西移动
+#EXTINF:-1 tvg-name="广西移动" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E7%A7%BB%E5%8A%A8.png" x-bitrate="4137kbps" x-resolution="960x540" group-title="地方频道",广西移动
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxyd
+#EXTINF:-1 tvg-name="广西移动" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E7%A7%BB%E5%8A%A8.png" x-bitrate="4055kbps" x-resolution="1280x720" group-title="地方频道",广西移动
+http://38.75.136.137:98/gslb/dsdqpub/gxyd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="广西移动" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E7%A7%BB%E5%8A%A8.png" x-bitrate="8200kbps" x-resolution="1920x1080" group-title="地方频道",广西移动
 http://8.138.7.223/so/tool/live/20261205081917_00023.m3u8
 #EXTINF:-1 tvg-name="广西移动电视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/广西移动.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",广西移动电视
 http://171.105.179.47:4022/rtp/239.81.0.216:4056
-#EXTINF:-1 tvg-name="广西移动电视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/广西移动.png" x-bitrate="4132kbps" x-resolution="1920x1080" group-title="地方频道",广西移动电视
+#EXTINF:-1 tvg-name="广西移动电视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/广西移动.png" x-bitrate="4132kbps" x-resolution="960x540" group-title="地方频道",广西移动电视
 http://192.151.150.154/live/gxyd.m3u8
 #EXTINF:-1 tvg-name="广西移动电视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/广西移动.png" x-bitrate="2669kbps" x-resolution="1280x720" group-title="地方频道",广西移动电视
 http://120.196.235.42:9901/tsfile/live/1105_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="广西移动电视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/广西移动.png" group-title="地方频道",广西移动电视
+http://124.226.132.59:19090/rtp/239.81.0.216:4056
 #EXTINF:-1 tvg-name="广西移动电视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/广西移动.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="地方频道",广西移动电视
 http://171.105.179.47:4022/udp/239.81.0.10:4056
-#EXTINF:-1 tvg-id="广西移动" tvg-name="广西移动" tvg-logo="http://1.14.201.195:1905/logo-cache/7133baa02a56619234a2.png?v=1798438142246&from=source" x-bitrate="4079kbps" x-resolution="1920x1080" group-title="地方频道",广西移动【广西】
-http://1.14.201.195:1905/proxy/gxtv-yd.m3u8
 #EXTINF:-1 tvg-id="广西移动" tvg-name="广西移动" tvg-logo="http://106.54.17.86:1905/logo-cache/7133baa02a56619234a2.png?v=1798027694910&from=source" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="地方频道",广西移动【广西】
 http://106.54.17.86:1905/proxy/gxtv-yd.m3u8
-#EXTINF:-1 tvg-id="广西移动" tvg-name="广西移动" tvg-logo="http://123.115.207.84:5001/logo-cache/7133baa02a56619234a2.png?v=1798115527328&from=source" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="地方频道",广西移动【广西】
-http://123.115.207.84:5001/proxy/gxtv-yd.m3u8
+#EXTINF:-1 tvg-id="广西移动" tvg-name="广西移动" tvg-logo="https://picture.gxtv.cn/gxtvImg/2022/6/28//f11ba1142b7647158e14b21b6d362fcb.png" x-bitrate="2345kbps" x-resolution="1920x1080" group-title="地方频道",广西移动【广西】
+http://180.130.116.166:8110/proxy/gxtv-yd.m3u8
 #EXTINF:-1 tvg-id="广西移动" tvg-name="广西移动" tvg-logo="http://39.108.121.82:7004/logo-cache/7133baa02a56619234a2.png?v=1797946277375&from=source" x-bitrate="4078kbps" x-resolution="1920x1080" group-title="地方频道",广西移动【广西】
 http://39.108.121.82:7004/proxy/gxtv-yd.m3u8
-#EXTINF:-1 tvg-id="广西移动" tvg-name="广西移动" tvg-logo="http://116.230.255.241:4010/logo-cache/7133baa02a56619234a2.png?v=1798473024382&from=source" x-bitrate="4079kbps" x-resolution="1920x1080" group-title="地方频道",广西移动【广西】
-http://116.230.255.241:4010/proxy/gxtv-yd.m3u8
-#EXTINF:-1 tvg-id="广西移动" tvg-name="广西移动" tvg-logo="http://119.3.157.228:1905/logo-cache/7133baa02a56619234a2.png?v=1798387814087&from=source" x-bitrate="4208kbps" x-resolution="1920x1080" group-title="地方频道",广西移动【广西】
-http://119.3.157.228:1905/proxy/gxtv-yd.m3u8
+#EXTINF:-1 tvg-id="广西移动" tvg-name="广西移动" tvg-logo="http://123.115.207.84:5001/logo-cache/7133baa02a56619234a2.png?v=1798115527328&from=source" x-bitrate="4000kbps" x-resolution="1920x1080" group-title="地方频道",广西移动【广西】
+http://123.115.207.84:5001/proxy/gxtv-yd.m3u8
 #EXTINF:-1 tvg-id="广西移动" tvg-name="广西移动" tvg-logo="https://picture.gxtv.cn/gxtvImg/2022/6/28//f11ba1142b7647158e14b21b6d362fcb.png" x-bitrate="4078kbps" x-resolution="1920x1080" group-title="地方频道",广西移动【广西】
 http://115.29.242.38:9008/proxy/gxtv-yd.m3u8
-#EXTINF:-1 tvg-id="广西移动" tvg-name="广西移动" tvg-logo="http://43.155.30.104:31524/logo-cache/7133baa02a56619234a2.png?v=1798218287620&from=source" x-bitrate="4079kbps" x-resolution="1920x1080" group-title="地方频道",广西移动【广西】
-http://43.155.30.104:31524/proxy/gxtv-yd.m3u8
 #EXTINF:-1 tvg-id="广西移动" tvg-name="广西移动" tvg-logo="http://114.66.28.184:28804/logo-cache/7133baa02a56619234a2.png?v=1798265323164&from=source" x-bitrate="3949kbps" x-resolution="1920x1080" group-title="地方频道",广西移动【广西】
 http://114.66.28.184:28804/proxy/gxtv-yd.m3u8
 #EXTINF:-1 tvg-id="广西移动" tvg-name="广西移动" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/7133baa02a56619234a2.png?v=1798387814315&from=source" x-bitrate="4241kbps" x-resolution="1920x1080" group-title="地方频道",广西移动【广西】
 http://ytwwtp.vicp.net:1905/proxy/gxtv-yd.m3u8
 #EXTINF:-1 tvg-id="广西移动" tvg-name="广西移动" tvg-logo="http://a.shushan.win:1905/logo-cache/7133baa02a56619234a2.png?v=1797549218615&from=source" x-bitrate="3949kbps" x-resolution="1920x1080" group-title="地方频道",广西移动【广西】
 http://a.shushan.win:1905/proxy/gxtv-yd.m3u8
-#EXTINF:-1 tvg-id="广西移动" tvg-name="广西移动" tvg-logo="http://45.114.109.132:1905/logo-cache/7133baa02a56619234a2.png?v=1798487551372&from=source" x-bitrate="4078kbps" x-resolution="1920x1080" group-title="地方频道",广西移动【广西】
-http://45.114.109.132:1905/proxy/gxtv-yd.m3u8
+#EXTINF:-1 tvg-id="广西移动" tvg-name="广西移动" tvg-logo="http://43.155.30.104:31524/logo-cache/7133baa02a56619234a2.png?v=1798218287620&from=source" x-bitrate="4079kbps" x-resolution="1920x1080" group-title="地方频道",广西移动【广西】
+http://43.155.30.104:31524/proxy/gxtv-yd.m3u8
+#EXTINF:-1 tvg-id="广西移动" tvg-name="广西移动" tvg-logo="http://116.230.255.241:4010/logo-cache/7133baa02a56619234a2.png?v=1798473024382&from=source" x-bitrate="4079kbps" x-resolution="1920x1080" group-title="地方频道",广西移动【广西】
+http://116.230.255.241:4010/proxy/gxtv-yd.m3u8
+#EXTINF:-1 tvg-id="广西移动" tvg-name="广西移动" tvg-logo="http://140.238.203.92:1900/logo-cache/7133baa02a56619234a2.png?v=1797932221493&from=source" x-bitrate="4078kbps" x-resolution="1920x1080" group-title="地方频道",广西移动【广西】
+http://140.238.203.92:1900/proxy/gxtv-yd.m3u8
 #EXTINF:-1 tvg-id="广西移动" tvg-name="广西移动" tvg-logo="http://45.114.109.148:1905/logo-cache/7133baa02a56619234a2.png?v=1798487551372&from=source" x-bitrate="3958kbps" x-resolution="1920x1080" group-title="地方频道",广西移动【广西】
 http://45.114.109.148:1905/proxy/gxtv-yd.m3u8
 #EXTINF:-1 tvg-id="广西移动" tvg-name="广西移动" tvg-logo="http://201.5.97.247:1905/logo-cache/7133baa02a56619234a2.png?v=1798487551372&from=source" x-bitrate="2363kbps" x-resolution="1920x1080" group-title="地方频道",广西移动【广西】
 http://201.5.97.247:1905/proxy/gxtv-yd.m3u8
-#EXTINF:-1 tvg-id="广西移动" tvg-name="广西移动" tvg-logo="http://140.238.203.92:1900/logo-cache/7133baa02a56619234a2.png?v=1797932221493&from=source" x-bitrate="4078kbps" x-resolution="1920x1080" group-title="地方频道",广西移动【广西】
-http://140.238.203.92:1900/proxy/gxtv-yd.m3u8
-#EXTINF:-1 tvg-id="广西移动" tvg-name="广西移动" tvg-logo="https://picture.gxtv.cn/gxtvImg/2022/6/28//f11ba1142b7647158e14b21b6d362fcb.png" x-bitrate="2345kbps" x-resolution="1920x1080" group-title="地方频道",广西移动【广西】
-http://180.130.116.166:8110/proxy/gxtv-yd.m3u8
+#EXTINF:-1 tvg-id="广西移动" tvg-name="广西移动" tvg-logo="http://120.33.232.246:5000/logo-cache/7133baa02a56619234a2.png?v=1798241561864&from=source" x-bitrate="1074kbps" x-resolution="1920x1080" group-title="地方频道",广西移动【广西】
+http://120.33.232.246:5000/proxy/gxtv-yd.m3u8
 #EXTINF:-1 tvg-id="广西影视" tvg-name="广西影视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%BD%B1%E8%A7%86.png" x-bitrate="11168kbps" x-resolution="1920x1080" group-title="地方频道",广西影视
 http://110.72.85.118:808/hls/201/index.m3u8
 #EXTINF:-1 tvg-name="广西影视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%BD%B1%E8%A7%86.png" x-bitrate="4061kbps" x-resolution="1920x1080" group-title="地方频道",广西影视
 http://192.151.150.154/live/gxys.m3u8
-#EXTINF:-1 tvg-id="广西影视" tvg-name="广西影视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%BD%B1%E8%A7%86.png" x-bitrate="4112kbps" x-resolution="1920x1080" group-title="地方频道",广西影视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxys
-#EXTINF:-1 tvg-id="广西影视" tvg-name="广西影视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%BD%B1%E8%A7%86.png" x-bitrate="3524kbps" x-resolution="1920x1080" group-title="地方频道",广西影视
+#EXTINF:-1 tvg-id="广西影视" tvg-name="广西影视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%BD%B1%E8%A7%86.png" x-bitrate="3524kbps" x-resolution="1280x720" group-title="地方频道",广西影视
 http://107.150.60.122/live/gxys.m3u8
-#EXTINF:-1 tvg-name="广西影视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%BD%B1%E8%A7%86.png" x-bitrate="3973kbps" x-resolution="1920x1080" group-title="地方频道",广西影视
+#EXTINF:-1 tvg-name="广西影视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%BD%B1%E8%A7%86.png" x-bitrate="3973kbps" x-resolution="1280x720" group-title="地方频道",广西影视
 http://198.204.228.26/live/gxys.m3u8
-#EXTINF:-1 tvg-name="广西影视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%BD%B1%E8%A7%86.png" x-bitrate="3435kbps" x-resolution="1920x1080" group-title="地方频道",广西影视
+#EXTINF:-1 tvg-name="广西影视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%BD%B1%E8%A7%86.png" x-bitrate="3435kbps" x-resolution="1280x720" group-title="地方频道",广西影视
 http://38.75.136.137:98/gslb/dsdqpub/gxys.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="广西影视" tvg-name="广西影视频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%BD%B1%E8%A7%86.png" x-bitrate="2773kbps" x-resolution="720x576" group-title="地方频道",广西影视
+#EXTINF:-1 tvg-id="广西影视" tvg-name="广西影视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%BD%B1%E8%A7%86.png" x-bitrate="2773kbps" x-resolution="720x576" group-title="地方频道",广西影视
 http://36.136.38.87:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="广西影视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%BD%B1%E8%A7%86.png" x-bitrate="4112kbps" x-resolution="1920x1080" group-title="地方频道",广西影视
 http://sagrad.org:8181/3m1080p/gxys.m3u8
+#EXTINF:-1 tvg-id="广西影视" tvg-name="广西影视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%BD%B1%E8%A7%86.png" x-bitrate="4112kbps" x-resolution="1280x720" group-title="地方频道",广西影视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxys
 #EXTINF:-1 tvg-name="广西影视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%BD%B1%E8%A7%86.png" x-bitrate="8200kbps" x-resolution="1920x1080" group-title="地方频道",广西影视
 http://8.138.7.223/so/tool/live/20261205081917_00020.m3u8
 #EXTINF:-1 tvg-id="广西影视" tvg-name="广西影视" tvg-logo="http://1.14.201.195:1905/logo-cache/eee07facd914746271ee.png?v=1798438142246&from=source" x-bitrate="4491kbps" x-resolution="1920x1080" group-title="地方频道",广西影视【广西】
 http://1.14.201.195:1905/proxy/gxtv-ys.m3u8
-#EXTINF:-1 tvg-id="广西影视" tvg-name="广西影视" tvg-logo="http://116.230.255.241:4010/logo-cache/eee07facd914746271ee.png?v=1798473024382&from=source" x-bitrate="4433kbps" x-resolution="1920x1080" group-title="地方频道",广西影视【广西】
-http://116.230.255.241:4010/proxy/gxtv-ys.m3u8
-#EXTINF:-1 tvg-id="广西影视" tvg-name="广西影视" tvg-logo="http://39.108.121.82:7004/logo-cache/eee07facd914746271ee.png?v=1797946277375&from=source" x-bitrate="3933kbps" x-resolution="1920x1080" group-title="地方频道",广西影视【广西】
+#EXTINF:-1 tvg-id="广西影视" tvg-name="广西影视" tvg-logo="http://114.66.28.184:28804/logo-cache/eee07facd914746271ee.png?v=1798265323164&from=source" x-bitrate="3834kbps" x-resolution="1920x1080" group-title="地方频道",广西影视【广西】
+http://114.66.28.184:28804/proxy/gxtv-ys.m3u8
+#EXTINF:-1 tvg-id="广西影视" tvg-name="广西影视" tvg-logo="http://39.108.121.82:7004/logo-cache/eee07facd914746271ee.png?v=1797946277375&from=source" x-bitrate="3962kbps" x-resolution="1920x1080" group-title="地方频道",广西影视【广西】
 http://39.108.121.82:7004/proxy/gxtv-ys.m3u8
-#EXTINF:-1 tvg-id="广西影视" tvg-name="广西影视" tvg-logo="http://123.115.207.84:5001/logo-cache/eee07facd914746271ee.png?v=1798115527328&from=source" x-bitrate="3617kbps" x-resolution="1920x1080" group-title="地方频道",广西影视【广西】
-http://123.115.207.84:5001/proxy/gxtv-ys.m3u8
 #EXTINF:-1 tvg-id="广西影视" tvg-name="广西影视" tvg-logo="http://106.54.17.86:1905/logo-cache/eee07facd914746271ee.png?v=1798027694910&from=source" x-bitrate="3133kbps" x-resolution="1920x1080" group-title="地方频道",广西影视【广西】
 http://106.54.17.86:1905/proxy/gxtv-ys.m3u8
-#EXTINF:-1 tvg-id="广西影视" tvg-name="广西影视" tvg-logo="http://114.66.28.184:28804/logo-cache/eee07facd914746271ee.png?v=1798265323164&from=source" x-bitrate="3374kbps" x-resolution="1920x1080" group-title="地方频道",广西影视【广西】
-http://114.66.28.184:28804/proxy/gxtv-ys.m3u8
-#EXTINF:-1 tvg-id="广西影视" tvg-name="广西影视" tvg-logo="http://45.114.109.148:1905/logo-cache/eee07facd914746271ee.png?v=1798487551372&from=source" x-bitrate="2633kbps" x-resolution="1920x1080" group-title="地方频道",广西影视【广西】
-http://45.114.109.148:1905/proxy/gxtv-ys.m3u8
+#EXTINF:-1 tvg-id="广西影视" tvg-name="广西影视" tvg-logo="http://116.230.255.241:4010/logo-cache/eee07facd914746271ee.png?v=1798473024382&from=source" x-bitrate="4433kbps" x-resolution="1920x1080" group-title="地方频道",广西影视【广西】
+http://116.230.255.241:4010/proxy/gxtv-ys.m3u8
+#EXTINF:-1 tvg-id="广西影视" tvg-name="广西影视" tvg-logo="http://123.115.207.84:5001/logo-cache/eee07facd914746271ee.png?v=1798115527328&from=source" x-bitrate="3834kbps" x-resolution="1920x1080" group-title="地方频道",广西影视【广西】
+http://123.115.207.84:5001/proxy/gxtv-ys.m3u8
+#EXTINF:-1 tvg-id="广西影视" tvg-name="广西影视" tvg-logo="https://picture.gxtv.cn/gxtvImg/2022/6/28//3ba6ee90a9bf4626a37e12c5345fb963.png" x-bitrate="3239kbps" x-resolution="1920x1080" group-title="地方频道",广西影视【广西】
+http://115.29.242.38:9008/proxy/gxtv-ys.m3u8
 #EXTINF:-1 tvg-id="广西影视" tvg-name="广西影视" tvg-logo="http://a.shushan.win:1905/logo-cache/eee07facd914746271ee.png?v=1797549218615&from=source" x-bitrate="4491kbps" x-resolution="1920x1080" group-title="地方频道",广西影视【广西】
 http://a.shushan.win:1905/proxy/gxtv-ys.m3u8
-#EXTINF:-1 tvg-id="广西影视" tvg-name="广西影视" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/eee07facd914746271ee.png?v=1798387814315&from=source" x-bitrate="2319kbps" x-resolution="1920x1080" group-title="地方频道",广西影视【广西】
+#EXTINF:-1 tvg-id="广西影视" tvg-name="广西影视" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/eee07facd914746271ee.png?v=1798387814315&from=source" x-bitrate="3171kbps" x-resolution="1920x1080" group-title="地方频道",广西影视【广西】
 http://ytwwtp.vicp.net:1905/proxy/gxtv-ys.m3u8
 #EXTINF:-1 tvg-id="广西影视" tvg-name="广西影视" tvg-logo="http://43.155.30.104:31524/logo-cache/eee07facd914746271ee.png?v=1798477478686&from=source" x-bitrate="4463kbps" x-resolution="1920x1080" group-title="地方频道",广西影视【广西】
 http://43.155.30.104:31524/proxy/gxtv-ys.m3u8
-#EXTINF:-1 tvg-id="广西影视" tvg-name="广西影视" tvg-logo="http://140.238.203.92:1900/logo-cache/eee07facd914746271ee.png?v=1797932221493&from=source" x-bitrate="2256kbps" x-resolution="1920x1080" group-title="地方频道",广西影视【广西】
-http://140.238.203.92:1900/proxy/gxtv-ys.m3u8
-#EXTINF:-1 tvg-id="广西影视" tvg-name="广西影视" tvg-logo="http://45.114.109.132:1905/logo-cache/eee07facd914746271ee.png?v=1798487551372&from=source" x-bitrate="2410kbps" x-resolution="1920x1080" group-title="地方频道",广西影视【广西】
-http://45.114.109.132:1905/proxy/gxtv-ys.m3u8
-#EXTINF:-1 tvg-id="广西影视" tvg-name="广西影视" tvg-logo="http://201.5.97.247:1905/logo-cache/eee07facd914746271ee.png?v=1798487551372&from=source" x-bitrate="2410kbps" x-resolution="1920x1080" group-title="地方频道",广西影视【广西】
-http://201.5.97.247:1905/proxy/gxtv-ys.m3u8
 #EXTINF:-1 tvg-id="广西影视" tvg-name="广西影视" tvg-logo="https://picture.gxtv.cn/gxtvImg/2022/6/28//3ba6ee90a9bf4626a37e12c5345fb963.png" x-bitrate="4463kbps" x-resolution="1920x1080" group-title="地方频道",广西影视【广西】
 http://180.130.116.166:8110/proxy/gxtv-ys.m3u8
-#EXTINF:-1 tvg-id="广西影视" tvg-name="广西影视" tvg-logo="https://tv.ygo233.top/logo-cache/eee07facd914746271ee.png?v=1797879794991&from=source" x-bitrate="2407kbps" x-resolution="1920x1080" group-title="地方频道",广西影视【广西】
+#EXTINF:-1 tvg-id="广西影视" tvg-name="广西影视" tvg-logo="http://45.114.109.132:1905/logo-cache/eee07facd914746271ee.png?v=1798487551372&from=source" x-bitrate="3192kbps" x-resolution="1920x1080" group-title="地方频道",广西影视【广西】
+http://45.114.109.132:1905/proxy/gxtv-ys.m3u8
+#EXTINF:-1 tvg-id="广西影视" tvg-name="广西影视" tvg-logo="https://tv.ygo233.top/logo-cache/eee07facd914746271ee.png?v=1797879794991&from=source" x-bitrate="3489kbps" x-resolution="1920x1080" group-title="地方频道",广西影视【广西】
 https://tv.ygo233.top/proxy/gxtv-ys.m3u8
-#EXTINF:-1 tvg-name="广西影视J" x-bitrate="2968kbps" x-resolution="1280x720" group-title="地方频道",广西影视J
-http://110.72.58.126:8181/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="广西影视" tvg-name="广西影视" tvg-logo="http://140.238.203.92:1900/logo-cache/eee07facd914746271ee.png?v=1797932221493&from=source" x-bitrate="3652kbps" x-resolution="1920x1080" group-title="地方频道",广西影视【广西】
+http://140.238.203.92:1900/proxy/gxtv-ys.m3u8
+#EXTINF:-1 tvg-id="广西影视" tvg-name="广西影视" tvg-logo="http://45.114.109.148:1905/logo-cache/eee07facd914746271ee.png?v=1798487551372&from=source" x-bitrate="3192kbps" x-resolution="1920x1080" group-title="地方频道",广西影视【广西】
+http://45.114.109.148:1905/proxy/gxtv-ys.m3u8
+#EXTINF:-1 tvg-id="广西影视" tvg-name="广西影视" tvg-logo="http://120.33.232.246:5000/logo-cache/eee07facd914746271ee.png?v=1798241561864&from=source" x-bitrate="3130kbps" x-resolution="1920x1080" group-title="地方频道",广西影视【广西】
+http://120.33.232.246:5000/proxy/gxtv-ys.m3u8
 #EXTINF:-1 tvg-name="广西影视频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/广西影视.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",广西影视频道
 http://171.105.179.47:4022/udp/239.81.0.250:4056
 #EXTINF:-1 tvg-id="广西影视" tvg-name="广西影视频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E8%A5%BF%E5%BD%B1%E8%A7%86.png" x-bitrate="2761kbps" x-resolution="720x576" group-title="地方频道",广西影视频道
 http://36.136.38.87:85/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="广西耀象导视[1920*1080]" x-bitrate="3391kbps" x-resolution="1920x1080" group-title="地方频道",广西耀象导视[1920*1080]
+#EXTINF:-1 tvg-name="广西耀象导视[1920*1080]" x-bitrate="3897kbps" x-resolution="1920x1080" group-title="地方频道",广西耀象导视[1920*1080]
 http://gxcbn.ks-cdn.gitv.tv/gitv_live/G_GUANGXISZDH-HQ/G_GUANGXISZDH-HQ.m3u8
-#EXTINF:-1 tvg-name="象棋-广西棋王陈建昌" tvg-logo="https://github.chinamm.cn/https://raw.githubusercontent.com/fanmingming/live/main/tv/象棋-广西棋王陈建昌.png" group-title="地方频道",象棋-广西棋王陈建昌
-http://lunbo.ottiptv.cc/huya/21359045
 #EXTINF:-1 tvg-id="hokkaido" tvg-name="北海道" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/hokkaido/channel_logo" x-bitrate="36631kbps" x-resolution="1920x1080" group-title="国际频道",北海道
 https://live2.fastv.jp/channel_assembly/69998D0964B83951E552/master.m3u8
-#EXTINF:-1 tvg-name="北海综合" group-title="其他频道",北海综合
+#EXTINF:-1 tvg-name="北海综合" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",北海综合
 http://171.105.179.47:4022/rtp/239.81.0.154:4056
 #EXTINF:-1 tvg-name="北海综合" group-title="其他频道",北海综合
 http://124.226.132.59:19090/rtp/239.81.0.154:4056
@@ -490,42 +468,34 @@ https://radio.0472.org/?id=1080
 http://171.105.179.47:4022/rtp/239.81.0.174:4056
 #EXTINF:-1 tvg-name="桂林综合" group-title="其他频道",桂林综合
 http://124.226.132.59:19090/rtp/239.81.0.174:4056
-#EXTINF:-1 tvg-name="柳州综合" x-resolution="1920x1080" group-title="其他频道",柳州综合
-http://124.226.132.59:19090/rtp/239.81.0.175:4056
+#EXTINF:-1 tvg-name="李少红版贾宝玉林黛玉" group-title="其他频道",李少红版贾宝玉林黛玉
+https://yg.ygbox.de5.net/huya.php?id=20985783
 #EXTINF:-1 tvg-name="柳州综合" group-title="其他频道",柳州综合
 http://171.105.179.47:4022/rtp/239.81.0.175:4056
-#EXTINF:-1 tvg-name="南宁公共频道" x-bitrate="2578kbps" x-resolution="720x576" group-title="其他频道",南宁公共频道
+#EXTINF:-1 tvg-name="柳州综合" group-title="其他频道",柳州综合
+http://124.226.132.59:19090/rtp/239.81.0.175:4056
+#EXTINF:-1 tvg-name="南宁公共频道" x-bitrate="2298kbps" x-resolution="720x576" group-title="其他频道",南宁公共频道
 http://39.165.39.49:19901/tsfile/live/1158_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="南宁文旅" x-resolution="1280x720" group-title="其他频道",南宁文旅
 https://cb31e2526da6f06f5ceb3048d5a98912.livehwc4.com/hls.nntv.cn/nnlive/WLSH_24.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=05f2b4c07f23b4072ec24ca096cebef3
-#EXTINF:-1 tvg-name="南宁影视" tvg-logo="https://live.fanmingming.com/tv/%E5%8D%97%E5%AE%81%E5%BD%B1%E8%A7%86.png" x-bitrate="4002kbps" x-resolution="1920x1080" group-title="其他频道",南宁影视
-http://110.72.58.126:8181/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="梧州综合" group-title="其他频道",梧州综合
-http://171.105.179.47:4022/rtp/239.81.0.176:4056
-#EXTINF:-1 tvg-name="梧州综合" group-title="其他频道",梧州综合
-http://124.226.132.59:19090/rtp/239.81.0.176:4056
 #EXTINF:-1 tvg-name="玉林综合" group-title="其他频道",玉林综合
 http://171.105.179.47:4022/rtp/239.81.0.177:4056
-#EXTINF:-1 tvg-name="南宁新闻综合" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8D%97%E5%AE%81%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="新闻财经",南宁新闻综合
+#EXTINF:-1 tvg-name="南宁新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8D%97%E5%AE%81%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="新闻财经",南宁新闻综合
 http://live.xmcdn.com/live/305/64.m3u8?aac
 #EXTINF:-1 tvg-name="桂林新闻综合广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/桂林新闻综合广播.png" x-bitrate="132kbps" group-title="新闻财经",桂林新闻综合广播
 https://radio.0472.org/?id=1077
 #EXTINF:-1 tvg-name="广西新闻910 FM91.0" group-title="新闻财经",广西新闻910 FM91.0
 http://ls.qingting.fm/live/1753.m3u8
-#EXTINF:-1 tvg-name="广西新闻广播" group-title="新闻财经",广西新闻广播
-http://live.xmcdn.com/live/299/64.m3u8
 #EXTINF:-1 tvg-name="广西教育生活" x-bitrate="235kbps" x-resolution="1920x1080" group-title="音乐综艺",广西教育生活
 https://satellitepull.cnr.cn/live/wx32gbjyshgb/playlist.m3u8
-#EXTINF:-1 tvg-name="广西音乐广播" group-title="音乐综艺",广西音乐广播
-http://live.xmcdn.com/live/301/64.m3u8
+#EXTINF:-1 tvg-name="广西音乐广播" x-bitrate="230kbps" group-title="音乐综艺",广西音乐广播
+http://45.192.97.170:8880/play/1492.m3u8
 #EXTINF:-1 tvg-name="广西音乐台 FM95.0" group-title="音乐综艺",广西音乐台 FM95.0
 http://ls.qingting.fm/live/4875.m3u8
 #EXTINF:-1 tvg-name="南宁交通音乐广播 FM107.4" group-title="音乐综艺",南宁交通音乐广播 FM107.4
 http://ls.qingting.fm/live/80793.m3u8?aac
 #EXTINF:-1 tvg-name="广西北部湾之声" group-title="地方频道",广西北部湾之声
 http://live.xmcdn.com/live/303/64.m3u8
-#EXTINF:-1 tvg-name="广西北部湾之声" x-bitrate="230kbps" x-resolution="1920x1080" group-title="地方频道",广西北部湾之声
-http://45.192.97.170:8880/play/1470.m3u8
 #EXTINF:-1 tvg-name="广西北部湾之声 FM96.4" group-title="地方频道",广西北部湾之声 FM96.4
 http://ls.qingting.fm/live/1757.m3u8
 #EXTINF:-1 tvg-name="广西对外广播" x-bitrate="234kbps" x-resolution="1920x1080" group-title="地方频道",广西对外广播
@@ -534,37 +504,27 @@ https://satellitepull.cnr.cn/live/wx32gxdwgb/playlist.m3u8
 http://live.xmcdn.com/live/302/64.m3u8
 #EXTINF:-1 tvg-name="广西经济广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/广西经济广播.png" x-bitrate="236kbps" group-title="地方频道",广西经济广播
 https://satellitepull.cnr.cn/live/wx32gxjjgb/playlist.m3u8
-#EXTINF:-1 tvg-name="广西经济广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/广西经济广播.png" x-bitrate="140kbps" group-title="地方频道",广西经济广播
-https://radio.0472.org/?id=587
 #EXTINF:-1 tvg-name="广西经济广播·女主播电台" x-bitrate="236kbps" x-resolution="1920x1080" group-title="地方频道",广西经济广播·女主播电台
 http://45.192.97.170:8880/play/1304.m3u8
 #EXTINF:-1 tvg-name="广西交通广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/广西交通广播.png" x-bitrate="231kbps" group-title="地方频道",广西交通广播
 https://satellitepull.cnr.cn/live/wx32gxjtgb/playlist.m3u8
-#EXTINF:-1 tvg-name="广西交通广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/广西交通广播.png" x-bitrate="140kbps" x-resolution="1920x1080" group-title="地方频道",广西交通广播
-https://radio.0472.org/?id=585
 #EXTINF:-1 tvg-name="广西交通广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/广西交通广播.png" x-bitrate="233kbps" group-title="地方频道",广西交通广播
 http://45.192.97.170:8880/play/1471.m3u8
 #EXTINF:-1 tvg-name="广西交通广播FM100.3" group-title="地方频道",广西交通广播FM100.3
 http://live.xmcdn.com/live/304/64.m3u8
 #EXTINF:-1 tvg-name="广西交通台 FM100.3" group-title="地方频道",广西交通台 FM100.3
 http://ls.qingting.fm/live/1758.m3u8
-#EXTINF:-1 tvg-name="广西教育广播" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/靖天戏剧.png" x-bitrate="228kbps" group-title="地方频道",广西教育广播
-http://45.192.97.170:8880/play/1268.m3u8
-#EXTINF:-1 tvg-name="广西教育广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/广西教育广播.png" x-bitrate="140kbps" group-title="地方频道",广西教育广播
-https://radio.0472.org/?id=586
 #EXTINF:-1 tvg-name="广西女主播电台 FM97.0" group-title="地方频道",广西女主播电台 FM97.0
 http://ls.qingting.fm/live/1754.m3u8
 #EXTINF:-1 tvg-name="广西人民广播" x-bitrate="227kbps" x-resolution="1920x1080" group-title="地方频道",广西人民广播
 https://satellitepull.cnr.cn/live/wx32gxrmgb/playlist.m3u8
 #EXTINF:-1 tvg-name="广西私家车930 FM93.0" group-title="地方频道",广西私家车930 FM93.0
 http://ls.qingting.fm/live/1756.m3u8
-#EXTINF:-1 tvg-name="广西文艺广播" x-bitrate="234kbps" group-title="地方频道",广西文艺广播
+#EXTINF:-1 tvg-name="广西文艺广播" x-bitrate="234kbps" x-resolution="1920x1080" group-title="地方频道",广西文艺广播
 https://satellitepull.cnr.cn/live/wx32gxwygb/playlist.m3u8
 #EXTINF:-1 tvg-name="广西综合广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/广西综合广播.png" x-bitrate="227kbps" x-resolution="1920x1080" group-title="地方频道",广西综合广播
 http://45.192.97.170:8880/play/1269.m3u8
 #EXTINF:-1 tvg-name="广西综合广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/广西综合广播.png" x-bitrate="140kbps" group-title="地方频道",广西综合广播
 https://radio.0472.org/?id=2054
-#EXTINF:-1 tvg-name="中国交通广播（广西）" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/中国交通广播（广西）.png" x-bitrate="132kbps" group-title="地方频道",中国交通广播（广西）
-https://radio.0472.org/?id=1366
 #EXTINF:-1 tvg-name="柳州交通广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/柳州交通广播.png" x-bitrate="132kbps" group-title="其他频道",柳州交通广播
 https://radio.0472.org/?id=1083
