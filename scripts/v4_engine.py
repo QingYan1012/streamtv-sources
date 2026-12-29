@@ -718,7 +718,7 @@ def select_backup_probe_entries(
                 e.url,
             ),
         )
-        seen_hosts: set[str] = set()
+        seen_hosts = {_backup_host(sole[key].url)} if counts.get(key)==1 else set()
         primary, secondary = [], []
         for entry in ordered:
             host = _backup_host(entry.url)
@@ -1012,7 +1012,7 @@ def _run_partition(task):
         recovered = 0
         pending = []
         speed = workers
-        size = max(512, workers * 32)
+        size = probe_window(len(entries),workers)
         for pos in range(0, len(entries), size):
             if time.monotonic() >= cutoff:
                 break
@@ -1061,6 +1061,12 @@ def _run_partition(task):
     return passed, budget.started, retry.started, recovered, budget.failures
 
 
+def probe_window(count, workers):
+    # Larger batches reduce repeated pool setup and slow-tail waits. Keep
+    # the existing concurrency limit and feedback interval on small jobs.
+    return max(512, workers * (48 if count>=workers*128 and workers>=32 else 32))
+
+
 def spread_hosts(entries, size):
     """Distribute large bursts across the same priority window, in host-local order."""
     for pos in range(0,len(entries),size):
@@ -1104,7 +1110,7 @@ def run_probes(entries, probe, timeout, workers, deadline):
     tasks = [(part, probe, timeout, max(16, workers // active), deadline, max(1, min(2400, max(600, queued // 50)) // active))
              for part in parts if part]
     for part, _, _, speed, _, _ in tasks:
-        spread_hosts(part,max(512,speed*32))
+        spread_hosts(part,probe_window(len(part),speed))
     if len(tasks) > 1:
         with concurrent.futures.ProcessPoolExecutor(
                 max_workers=active, mp_context=multiprocessing.get_context("spawn")) as executor:

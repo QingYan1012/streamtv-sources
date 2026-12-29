@@ -1,5 +1,7 @@
 """Family-specific verification for public, non-adult subscription entries."""
 import asyncio
+import errno
+import socket
 import copy
 import ipaddress
 import json
@@ -13,6 +15,23 @@ from source_insights import source_set, read, save
 
 KEYS = ("cn_ipv6_best", "cn_ipv6_hq", "cn_ipv6_cctv", "cn_ipv6_satellite",
         "cn_ipv6_local", "overseas_ipv6", "dualstack_best")
+
+
+def connectivity(results=None):
+    """Keep the existing destinations and timeout. Expose no addresses in diagnostics."""
+    outcomes=results if results is not None else []
+    for host in ("2400:3200::1","2606:4700:4700::1111"):
+        try:
+            with socket.create_connection((host,443),timeout=.8):
+                outcomes.append("ok")
+                return True
+        except TimeoutError:
+            outcomes.append("timeout")
+        except OSError as exc:
+            outcomes.append({errno.ENETUNREACH:"no_route",errno.EHOSTUNREACH:"unreachable",
+                             errno.EAFNOSUPPORT:"unsupported",errno.ECONNREFUSED:"refused",
+                             errno.EACCES:"denied",errno.EADDRNOTAVAIL:"no_address"}.get(exc.errno,"other"))
+    return False
 
 
 def family(host):
@@ -154,6 +173,18 @@ def unique(entries):
             yield e
 
 
+def provider_hints(entries):
+    # Labels are supplied by upstream playlists. They do not prove ASN ownership.
+    counts=Counter()
+    for e in entries:
+        label=(e.name+" "+e.group).lower()
+        matched=[k for k,terms in (("telecom",("电信","china telecom")),
+                 ("unicom",("联通","china unicom")),("mobile",("移动","china mobile")),
+                 ("education",("教育网","cernet"))) if any(t in label for t in terms)]
+        counts[matched[0] if len(matched)==1 else "unknown"]+=1
+    return dict(counts)
+
+
 def measure(batch):
     old = batch.family_history
     stats = {}
@@ -182,7 +213,7 @@ def measure(batch):
             scores[uid] += hit
     for uid,n in counts.items():
         state["sources"][uid] = round(.6*state["sources"].get(uid,.5)+.4*scores[uid]/n,4)
-    stats["6"].update(stable=sum(routes[engine.url_stability_id(e.url)].bit_count()>=3 for e in good) if tested else None,
+    stats["6"].update(connectivity=getattr(batch,"v6_diagnostics",[]),stable=sum(routes[engine.url_stability_id(e.url)].bit_count()>=3 for e in good) if tested else None,
                       sources=sum(n>0 for n in scores.values()))
     trend = [x for x in old.get("trend",[]) if x["slot"]<batch.epoch][-6:]
     trend.append(dict(slot=batch.epoch,v4=stats["4"]["pct"],v6=stats["6"]["pct"]))
@@ -224,7 +255,13 @@ def publish(api, batch, cats, repo, branch, epg, performance):
     # The full list is explicitly a candidate catalogue, never an input to ranking.
     full = batch.v6_candidates
     lists["cn_ipv6"]=list(unique([*chinese,*full]))
-    stats["6"]["candidates"]=len(lists["cn_ipv6"])
+    candidates=lists["cn_ipv6"]
+    stats["6"].update(candidates=len(candidates),
+        candidate_channels=len({api.normalize_name(e.name) for e in candidates}),
+        verified_channels=len({api.normalize_name(e.name) for e in six}) if stats["6"]["tested"] else None,
+        candidate_sources=len({u for e in candidates for u in source_set(e)}),
+        provider_hints=provider_hints(candidates),
+        verified_provider_hints=provider_hints(six) if stats["6"]["tested"] else None)
     for key,entries in lists.items():
         entries.sort(key=lambda e:(api.GROUP_ORDER.get(e.group,999),api.normalize_name(e.name),score(e)))
         stem = batch.root/"playlists"/key

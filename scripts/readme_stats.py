@@ -275,6 +275,12 @@ def render(root: Path, status: dict, index: int) -> str:
     if summary:
         lines.append("### "+t("IPv6 专区与双栈优选|IPv6 and dual-stack|IPv6 とデュアルスタック|IPv6 및 듀얼 스택"))
         lines.append(t("全量表含未验证候选。优选仅收本轮对应协议通过媒体检测的线路，双栈表合并两组结果。无 IPv6 出口时显示未检测。|The full list includes untested candidates. Picks passed this release’s per-family media check. Dual-stack combines both sets. No IPv6 connectivity means untested.|全候補には未検証の配信も含みます。厳選は今回の通信方式別検査に合格した配信のみ。デュアルは両方の合格分です。IPv6 未接続時は未検査。|전체 목록에는 미검증 후보가 포함됩니다. 추천 목록은 이번 프로토콜별 미디어 검사 통과분이며 듀얼은 두 목록의 합집합입니다. IPv6 미연결 시 미검사로 표시됩니다."))
+        six=summary["6"]
+        if "candidate_channels" in six:
+            lines.append(t("中文候选频道 / 来源|Chinese candidate channels / sources|中国語候補局 / 配信元|중국어 후보 채널 / 출처")+
+                         f" · {six['candidate_channels']} / {six['candidate_sources']} · "+
+                         t("全语种实测通过频道|Verified channels, all languages|全言語の合格局|전체 언어 통과 채널")+
+                         " · "+str(six["verified_channels"] if six["verified_channels"] is not None else "—"))
         for v in ("4","6"):
             info=summary[v]
             ratio=f"{info['passed']}/{info['tested']} ({info['pct']}%)" if info["tested"] else t("未检测|Untested|未検査|미검사")
@@ -349,6 +355,10 @@ def quality(status, t, root=None):
         gain = status.get("performance",{}).get("contributions",{})
         if gain:
             result.append("#### "+t("本轮主表贡献|Main playlist contributions|今回の貢献|이번 주기 기여도"))
+            if "channel_review" in gain:
+                rev=gain["channel_review"]
+                result.append(t("新增频道三轮跟踪（首轮 / 次轮 / 连续三轮入选 / 中断）|New channels (first / second / three consecutive releases / interrupted)|新規局（初回 / 2 回目 / 3 回連続 / 中断）|신규 채널(첫 회 / 두 번째 / 3회 연속 / 중단)")+
+                              " · "+" / ".join(str(rev[k]) for k in ("started","second","confirmed","interrupted")))
             fields = [("published","入选线路|Published|掲載|게시"),
                       ("exclusive","独立贡献|Exclusive|独自|단독"),
                       ("fetch_seconds","获取秒数|Fetch seconds|取得秒数|수집 초"),

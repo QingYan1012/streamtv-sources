@@ -434,7 +434,7 @@ def _update_readmes(root: Path, status: dict) -> None:
         if (path := root / name).exists():
             original = path.read_text(encoding="utf-8")
             if (updated := _STATS_BLOCK_RE.sub(lambda _: readme_stats.render(root, status, index), original)) != original: atomic_write_text(path, updated)
-_can_connect_v6 = lambda: any(_try(lambda h=host: (s := socket.create_connection((h, 443), timeout=0.8), s.close(), True)[2], False, OSError) for host in ("2400:3200::1", "2606:4700:4700::1111"))
+_can_connect_v6 = ip_families.connectivity
 def main() -> int:
     global _ACTIVE_ALIASES, _EXTRA_BL, _EXTRA_WL, _LITE_ORDER, _STABILITY_MAP
     deadline, ap = regional.deadline(32 * 60, 150), argparse.ArgumentParser(description="High-throughput async IPTV & EPG aggregator, prober & packager.")

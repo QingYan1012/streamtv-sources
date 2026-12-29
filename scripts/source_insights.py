@@ -17,6 +17,40 @@ def save(path, data):
     path.write_text(json.dumps(data,ensure_ascii=False,separators=(",",":")),encoding="utf8")
 
 
+def review_key(name):
+    return hashlib.sha256(name.encode()).hexdigest()[:24]
+
+
+def review_channels(batch,api,selected,previous):
+    """Require three adjacent published slots. Persist no stream credentials."""
+    current={}
+    for entry in selected:
+        name=api.normalize_name(entry.name)
+        current.setdefault(name,entry)
+    rows={}
+    started=confirmed=interrupted=0
+    present=set()
+    for name,entry in current.items():
+        key=review_key(name)
+        present.add(key)
+        prior=batch.reviews.get(key)
+        if prior:
+            streak=prior["streak"]+1
+        elif name not in previous:
+            streak=1
+            started+=1
+        else:
+            continue
+        if streak>=3:
+            confirmed+=1
+        else:
+            rows[key]=dict(streak=streak,route=engine.url_stability_id(entry.url))
+    interrupted=len(batch.reviews.keys()-present)
+    save(batch.review_path,dict(epoch=batch.epoch,channels=rows))
+    batch.summary["channel_review"]=dict(started=started,second=len(rows)-started,
+                                         confirmed=confirmed,interrupted=interrupted)
+
+
 def target_queries(root,api,epoch):
     playlist = root/"live.m3u"
     if not playlist.exists():

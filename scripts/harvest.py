@@ -139,6 +139,10 @@ class Harvest:
         self.promoted = set()
         self.summary = {}
         self.epoch = int(os.getenv("STREAMTV_SLOT") or time.time()) // 21600
+        self.review_path=root/"playlists"/".new-channel-checks.json"
+        review=insights.read(self.review_path,{})
+        self.reviews=review.get("channels",{}) if review.get("epoch")==self.epoch-1 else {}
+        self.review_routes={r["route"] for r in self.reviews.values()}
         self.manual = set(manual)
         self.known = list(dict.fromkeys(manual + auto))
         carry = [v["url"] for v in self.trials.values() if v.get("url")
@@ -218,10 +222,12 @@ class Harvest:
     def stream(self, api, args, pages, hits, epg, found, indexes):
         # Discovery overlaps the initial downloads. Only this thread mutates playlist state.
         global FOCUS
-        self.v6_online = api._can_connect_v6()
+        self.v6_diagnostics=[]
+        self.v6_online = api._can_connect_v6(self.v6_diagnostics)
         queries,self.gaps,self.hosts = insights.target_queries(self.root,api,self.epoch)
         ipv6 = ("IPTV IPv6 央视 卫视","IPv6 IPTV 地方台 m3u","IPv6 international live m3u","IPTV IPv6 高清")[self.epoch%4]
-        queries = [ipv6,*queries]
+        region=("China Telecom 电信","China Unicom 联通","China Mobile 移动","教育网 CERNET")[(self.epoch//4+self.epoch)%4]
+        queries = [ipv6,"IPTV IPv6 "+region+" m3u",*queries]
         FOCUS = (*queries,*BASE_FOCUS)
         self.summary.update(search_queries=queries,gaps=len(self.gaps))
         ordered = sorted(self.known+self.waiting, key=lambda u:(
@@ -321,6 +327,7 @@ class Harvest:
             kind,elapsed = self.metrics.get(url,("not_fetched",0))
             item.update(fetch_seconds=round(elapsed,2),fetch_state=kind,
                         exclusive=sum(len(set(insights.source_set(e)))==1 for e in by_source[url]))
+        insights.review_channels(self,api,selected,names)
         insights.leaderboard(self,api,selected,names,history)
 
     def record_package(self):

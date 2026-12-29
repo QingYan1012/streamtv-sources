@@ -471,11 +471,24 @@ function renderMatrixCards() {
     panel.textContent = ["4","6"].map(v=>{
       const x=stats[v];
       const ratio=x.tested ? x.passed+"/"+x.tested+"（"+x.pct+"%）" :
-        x.state==="unsupported" ? "无可用 IPv6 出口，未检测" : "未检测";
+        x.state==="unsupported" ? "IPv6 连通性检查未通过，未检测" : "未检测";
       const trend=stats.trend.map(row=>row["v"+v]==null?"—":row["v"+v]+"%").join(" → ");
       return "IPv"+v+" 专项抽检 · "+ratio+" · 近七轮 "+trend;
     }).join("\n")+"\nIPv6 稳定线路 "+(stats["6"].stable??"—")+" · 全量表含候选，双栈表合并本轮两种协议的通过线路。";
   }
+  const six=stats?.["6"];
+  if (six?.provider_hints) {
+    const reasons={no_route:"无路由",unreachable:"目标不可达",no_address:"本机无可用地址",timeout:"超时",
+      unsupported:"不支持 IPv6",refused:"连接被拒绝",denied:"访问受限",other:"其他网络错误",ok:"可达"};
+    if (six.connectivity?.length) panel.textContent+="\\nIPv6 连通性 · "+six.connectivity.map(x=>reasons[x]||"未知").join(" / ");
+    const labels={telecom:"电信",unicom:"联通",mobile:"移动",education:"教育网",unknown:"未标明或混合"};
+    panel.textContent+="\\n中文 IPv6 候选频道 "+six.candidate_channels+" · 来源 "+six.candidate_sources+
+      " · 全语种通过频道 "+(six.verified_channels??"未检测")+"\\n候选线路运营商（上游标签） · "+
+      Object.entries(labels).map(([k,n])=>n+" "+(six.provider_hints[k]||0)).join(" · ");
+  }
+  const review=statusObj.performance?.contributions?.channel_review;
+  if (review) panel.textContent+="\\n新增频道跟踪 · 首轮 "+review.started+" · 次轮 "+review.second+
+    " · 连续三轮入选 "+review.confirmed+" · 中断 "+review.interrupted;
   const provMeta = cats.provinces || {};
   const states = statusObj.regions || {};
   const titles = {domestic:"内地节点", hongkong:"香港节点", hongkong_global:"香港与海外交集", overseas:"海外节点", global:"内地与海外交集"};

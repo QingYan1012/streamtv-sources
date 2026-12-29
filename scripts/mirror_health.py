@@ -137,7 +137,7 @@ def summarize(report):
 
 
 def scan(contents, repo, branch, revision, release, old, *, retry=False,
-         fetch=read_url, budget=490, purge=None, workers=16, confirm_after=None):
+         fetch=read_url, budget=490, purge=None, workers=16, confirm_after=None, snapshot_after=None):
     hosts=smart.bases(repo,branch,revision)
     if "pinned" not in hosts:
         raise ValueError("Full publication commit required")
@@ -242,6 +242,7 @@ def scan(contents, repo, branch, revision, release, old, *, retry=False,
     slots=max(1,workers//2)
     with (concurrent.futures.ThreadPoolExecutor(5) as purges,
           concurrent.futures.ThreadPoolExecutor(slots) as snapshots,
+          concurrent.futures.ThreadPoolExecutor(1) as timer,
           concurrent.futures.ThreadPoolExecutor(max(1,workers-slots)) as pool):
         def submit(job):
             executor=snapshots if job[1] in ("pinned","fastly_sha") else pool
@@ -257,11 +258,31 @@ def scan(contents, repo, branch, revision, release, old, *, retry=False,
         # SHA and Raw do not depend on the branch cache. Drain refreshes in
         # bounded batches and reduce concurrency immediately on throttling.
         futures=[]
+        pinned=[]
         for job in tasks:
             if job[0] in queue and job[1] in ("gcore","fastly","cdn"):
                 gated[job[0]].append(job)
             else:
                 futures.append(submit(job))
+                if job[1] in ("pinned","fastly_sha"):
+                    pinned.append(futures[-1])
+        def snapshot_retry(initial):
+            if retry or snapshot_after is None:
+                return []
+            due=dt.datetime.fromisoformat(release).timestamp()+snapshot_after
+            failed=[]
+            for future in initial:
+                p,key,row=future.result()
+                if row["state"] in ("mismatch","unavailable"):
+                    failed.append((p,key,row))
+            delay=max(0,due-time.time())
+            if not failed or time.monotonic()+delay+24>=deadline:
+                return []
+            time.sleep(delay)
+            return [submit(job) for job in failed]
+
+        # The single timer never occupies a probe worker or waits for a purge.
+        checkpoint=timer.submit(snapshot_retry,pinned)
         width=5
         strikes=0
         while queue:
@@ -287,6 +308,10 @@ def scan(contents, repo, branch, revision, release, old, *, retry=False,
                 strikes=0
         for future in concurrent.futures.as_completed(futures):
             record(future)
+        extra=checkpoint.result()
+        for future in extra:
+            record(future)
+        report["snapshot_rechecks"]=len(extra) if not retry else old.get("snapshot_rechecks",0)
         # Only repeat the first matching responses, within this release.
         second=[]
         for due,job in sorted(confirmations,key=lambda item:item[0]):

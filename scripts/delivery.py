@@ -68,12 +68,13 @@ def main():
         revision = subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()
     contents = {p:(root/p).read_bytes() for p in files(root)}
     report = mh.scan(contents,repo,branch,revision,status["updated_at"],previous,
-                     retry=retry,purge=request,confirm_after=60,budget=420 if retry else 540)
+                     retry=retry,purge=request,confirm_after=60,snapshot_after=90,budget=420 if retry else 540)
     report["timings"]=timing_history(previous,status,os.environ)
     save_report(root,status,report)
     if report["failures"]:
         print("::warning::CDN pending or different:",len(report["failures"]), "See docs/dashboard/delivery.json")
     with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf8") as out:
+        print("SHA 90s rechecks",report["snapshot_rechecks"],file=out)
         print("Quick confirmations",report["quick_checks"],file=out)
         for key,stats in report["health"].items():
             print("-",key,stats["match_pct"],"% matched,",stats["eligible_pct"],"% eligible",file=out)

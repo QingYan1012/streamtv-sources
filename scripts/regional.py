@@ -57,8 +57,13 @@ def order(root, entries, history, quality, normalize, bucket, batch=None):
     # Spread repeat failures over slots. New hosts still get exploration capacity.
     epoch = int(os.getenv("STREAMTV_SLOT") or time.time()) // 21600
     core, regular, fresh = [], [], []
+    follow_up=getattr(batch,"review_routes",set())
+    review=[]
     for e in engine.probe_order(entries, history, quality, normalize, bucket):
         uid = route_id(e.url)
+        if follow_up and engine.url_stability_id(e.url) in follow_up:
+            review.append(e)
+            continue
         record = rates.get("routes", {}).get(uid)
         if record and quarantined(*record) and (int(uid,16)+epoch)%cooldown(*record):
             continue
@@ -81,8 +86,9 @@ def order(root, entries, history, quality, normalize, bucket, batch=None):
     # Preserve room for general channels when the time budget is short.
     # One in ten slots for unseen candidates, backfill unused quotas.
     core, regular, fresh = map(collections.deque,(core,regular,fresh))
-    while core or regular:
-        for group in (core,regular,core,regular,core,regular,core,regular,core,fresh):
+    review=collections.deque(review)
+    while core or regular or review:
+        for group in (core,regular,core,regular,core,regular,core,regular,review if review else core,fresh):
             if group:
                 yield group.popleft()
     yield from fresh

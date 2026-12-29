@@ -99,7 +99,7 @@ class HarvestTests(unittest.TestCase):
             if url==self.url:
                 gate.wait()
             return "list","downloaded",.01
-        api = SimpleNamespace(_can_connect_v6=lambda:False,discover_web_sources=web,discover_external_index_pages=index,
+        api = SimpleNamespace(_can_connect_v6=lambda results:False,discover_web_sources=web,discover_external_index_pages=index,
             discover_public_forges=forge,discover_github_playlists=forge,
             dedupe_upstream_urls=lambda urls:list(dict.fromkeys(urls)))
         b = harvest.Harvest(self.root,[self.url],[])
