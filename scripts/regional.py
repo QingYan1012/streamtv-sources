@@ -18,6 +18,7 @@ import tempfile
 import time
 
 import v4_engine as engine
+import channel_guard
 
 REQUEST = "candidates.json.gz"
 RESPONSE = "domestic.json.gz"
@@ -490,7 +491,7 @@ def package(root, status, rows, hits, history, region, votes=None):
         name, url, group, tvg, logo = rows[i]
         e = sync.ChannelEntry(name, url, group, tvg_id=tvg, tvg_logo=logo,
                               latency_ms=ms, bitrate_kbps=kb, height=height, fps=fps)
-        if not sync.is_adult_entry(e):
+        if not sync.is_adult_entry(e) and not sync.is_ad_entry(e):
             entries.append(e)
     prev = sync._STABILITY_MAP
     try:
@@ -511,6 +512,7 @@ def package(root, status, rows, hits, history, region, votes=None):
 def combine(root, previous, rows, foreign, domestic=None, *, stages=None, hongkong=None):
     path = root / "status.json"
     status = json.loads(path.read_text(encoding="utf8"))
+    channel_guard.load(root)
     states = status["regions"] = {}
     for key in PACKS + STABLE + HK_PACKS:
         if key in previous.get("categories", {}):
@@ -565,6 +567,9 @@ def combine(root, previous, rows, foreign, domestic=None, *, stages=None, hongko
     else:
         old = previous.get("regions", {}).get("global", {})
         states["global"] = {**old, "state": "stale" if old.get("checked_at") else "unavailable"}
+    import sync
+    channel_guard.clean_retained(root,status,PACKS+STABLE+HK_PACKS,sync,engine)
+    channel_guard.final_check(root,engine)
     status["retest"] = foreign.get("retest", {})
     if states["domestic"]["state"] != "ready":
         status["domestic_alert"] = ("rejected" if domestic else

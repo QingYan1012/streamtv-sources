@@ -225,6 +225,11 @@ def measure(batch):
 
 
 def publish(api, batch, cats, repo, branch, epg, performance):
+    def allowed(e):
+        return not api.is_ad_entry(e) and not api.is_adult_entry(e)
+    batch.v6_candidates=[e for e in batch.v6_candidates if allowed(e)]
+    batch.family_results={v:(tested,[e for e in good if allowed(e)])
+                          for v,(tested,good) in batch.family_results.items()}
     stats, bits = measure(batch)
     def score(e):
         return (-bits.get(engine.url_stability_id(e.url),0).bit_count(),-min(e.height,2160),
