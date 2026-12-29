@@ -161,7 +161,11 @@ def render(root: Path, status: dict, index: int) -> str:
             if state == "stale":
                 label += " 🟡"
             ipv6=key.startswith("cn_ipv6_") or key=="overseas_ipv6"
-            if ipv6 and not total and key in cats:
+            if ipv6 and meta.get("state")=="stale":
+                label+=" · "+t("沿用，验证于|Retained, verified|前回検証|이전 검증")+" "+stamp(meta.get("verified_at"))+" UTC+8"
+            elif ipv6 and meta.get("state")=="expired":
+                label+=" · "+t("已过期|Expired|期限切れ|만료")
+            elif ipv6 and not total and key in cats:
                 tested=status.get("performance",{}).get("families",{}).get("6",{}).get("tested")
                 label+=" · "+(t("本轮无入选|No picks|該当なし|선정 없음") if tested else t("未检测|Untested|未検査|미검사"))
             if (not total and not (ipv6 and key in cats)) or not all((root / (stem + ext)).is_file() for ext in (".m3u", ".txt")):
@@ -278,8 +282,12 @@ def render(root: Path, status: dict, index: int) -> str:
     summary = status.get("performance",{}).get("families",{})
     if summary:
         lines.append("### "+t("IPv6 专区与双栈优选|IPv6 and dual-stack|IPv6 とデュアルスタック|IPv6 및 듀얼 스택"))
-        lines.append(t("六类 IPv6 订阅每轮同步发布，0 条表示本轮为空。全量表含未验证候选。优选仅收本轮对应协议通过媒体检测的线路，双栈表合并两组结果。无 IPv6 出口时显示未检测。|Six IPv6 feeds publish together each cycle. Zero means an empty feed. The full list includes untested candidates. Picks passed this release’s per-family media check. Dual-stack combines both sets. No IPv6 connectivity means untested.|IPv6 の 6 種類を毎回同時に公開します。0 件は空のリストです。全候補には未検証の配信も含みます。厳選は今回の通信方式別検査に合格した配信のみ。デュアルは両方の合格分です。IPv6 未接続時は未検査。|IPv6 목록 6개를 매번 함께 게시합니다. 0개는 빈 목록입니다. 전체 목록에는 미검증 후보가 포함됩니다. 추천 목록은 이번 프로토콜별 미디어 검사 통과분이며 듀얼은 두 목록의 합집합입니다. IPv6 미연결 시 미검사로 표시됩니다."))
+        lines.append(t("六类 IPv6 订阅每轮同步发布，0 条表示本轮为空。全量表含未验证候选。新入选线路须通过本轮对应协议的媒体检测，双栈表合并两组结果。无 IPv6 出口时显示未检测。|Six IPv6 feeds publish together each cycle. Zero means an empty feed. The full list includes untested candidates. New picks must pass this release’s per-family media check. Dual-stack combines both sets. No IPv6 connectivity means untested.|IPv6 の 6 種類を毎回同時に公開します。0 件は空のリストです。全候補には未検証の配信も含みます。新規採用は今回の通信方式別検査に合格した配信のみ。デュアルは両方の合格分です。IPv6 未接続時は未検査。|IPv6 목록 6개를 매번 함께 게시합니다. 0개는 빈 목록입니다. 전체 목록에는 미검증 후보가 포함됩니다. 새 추천은 이번 프로토콜별 미디어 검사 통과분이며 듀얼은 두 목록의 합집합입니다. IPv6 미연결 시 미검사로 표시됩니다."))
         six=summary["6"]
+        if six.get("alert"):
+            lines.append(t("⚠️ IPv6 连续至少两轮未检测|⚠️ IPv6 untested for two or more releases|⚠️ IPv6 は 2 回以上未検査|⚠️ IPv6 연속 2회 이상 미검사"))
+        if "network" in six:
+            lines.append(t("出口不可用时可沿用上次验证结果，满 24 小时停用。|During outages verified feeds expire after 24 hours.|接続障害時は検証済みの配信を最長 24 時間維持します。|연결 장애 시 검증 목록은 24시간 후 만료됩니다."))
         if "candidate_channels" in six:
             lines.append(t("中文候选频道 / 来源|Chinese candidate channels / sources|中国語候補局 / 配信元|중국어 후보 채널 / 출처")+
                          f" · {six['candidate_channels']} / {six['candidate_sources']} · "+
@@ -454,6 +462,12 @@ def delivery(root,status,t,raw):
                 rows.append("| "+" | ".join([smart.NAMES[k],metric("match_pct"),metric("eligible_pct"),
                     metric("changed_pct"),str(x["confirming"]),metric("max_lag",""),errors or "—",metric("recovery_mean"," s")])+" |")
             result.append(chr(10).join(rows))
+        if data.get("checkpoints"):
+            labels=t("复查分钟 / 实际开始（UTC+8） / 合并节点 / 切换文件数|Minute / start (UTC+8) / merged / switches|分 / 開始 (UTC+8) / 統合 / 切替数|분 / 시작 (UTC+8) / 병합 / 전환 수")
+            result.append(labels+"\n\n"+"\n".join(
+                f"- {row['minute'] if row['minute'] is not None else '—'} / {stamp(row['started'])} / "+
+                (','.join(map(str,row['merged'])) or "—")+f" / {sum(row['switches'].values())}"
+                for row in data["checkpoints"]))
         if data.get("ranking"):
             result.append(t("近七轮同步率|Last seven releases|直近 7 回の同期率|최근 7회 동기화율")+" · "+
                           " / ".join(f"{smart.NAMES[k]} {data['recent_pct'][k]}%" for k in data["ranking"]))

@@ -53,6 +53,8 @@ def transition(old, result, now, elapsed, age):
     row = dict(state=result,ms=elapsed,age=age,time=now,errors=0)
     if old.get("recovered"):
         row["recovered"] = old["recovered"]
+    if result=="ok" and old.get("state")=="confirming" and not old.get("failure_since"):
+        return row
     if result!="ok" or recovering:
         row["failure_since"] = old.get("failure_since") or (old.get("time") if recovering else None) or now
     if result != "ok":
@@ -80,13 +82,15 @@ def rank(report, history):
         rates = [snapshot[k]["ok"]/snapshot[k]["total"] for snapshot in recent
                  if snapshot.get(k,{}).get("total")]
         ratios[k] = round(100*statistics.mean(rates),2) if rates else 0
-    # Never promote an immutable snapshot over a verified rolling subscription.
+    # Per-file confirmation in smart.order overrides this rolling baseline.
     preferred = ["gcore","raw","cdn","fastly"]
     # A repeatedly stale branch loses priority even for its remaining valid files.
     penalty = {k:min(30,5*report["health"].get(k,{}).get("persistent",0)) for k in preferred}
     report["branch_penalty"]=penalty
     report["ranking"] = sorted(preferred,key=lambda k:penalty[k]-ratios[k])+sorted(("pinned","fastly_sha"),key=lambda k:-ratios[k])
     report["recent_pct"] = ratios
+    if report.get("dynamic_sha"):
+        report["routes"]={p:smart.order(report,p)[:-1] for p in report["measurements"]}
     samples = {}
     now = dt.datetime.fromisoformat(report["checked_at"])
     for k in KEYS:
@@ -137,7 +141,7 @@ def summarize(report):
 
 
 def scan(contents, repo, branch, revision, release, old, *, retry=False,
-         fetch=read_url, budget=490, purge=None, workers=16, confirm_after=None, snapshot_after=None):
+         fetch=read_url, budget=490, purge=None, workers=16, confirm_after=None, snapshot_after=None, dynamic_sha=False):
     hosts=smart.bases(repo,branch,revision)
     if "pinned" not in hosts:
         raise ValueError("Full publication commit required")
@@ -153,6 +157,8 @@ def scan(contents, repo, branch, revision, release, old, *, retry=False,
         raise ValueError("Release changed, refusing to mix reports")
     report=dict(schema=2,revision=revision,release=release,total=len(contents),hashes=hashes,
                 measurements={},purge=dict(old.get("purge",{})) if retry else {})
+    report["dynamic_sha"]=dynamic_sha
+    report["started_at"]=timestamp()
     same = old.get("revision")==revision and old.get("release")==release and hashes==previous
     report["changed"] = old.get("changed",list(report["purge"])) if retry else changed
     past = old.get("past_hashes",[])
@@ -200,7 +206,8 @@ def scan(contents, repo, branch, revision, release, old, *, retry=False,
                     prior={}
                 else:
                     prior=dict(state="pending",errors=prior.get("errors",0))
-            if retry and prior.get("state")=="ok":
+            refresh_sha=dynamic_sha and key in ("pinned","fastly_sha","raw")
+            if retry and prior.get("state")=="ok" and not refresh_sha:
                 current[key]={k:v for k,v in prior.items() if k!="fresh_recovery"}
             else:
                 tasks.append((p,key,prior))
@@ -231,6 +238,11 @@ def scan(contents, repo, branch, revision, release, old, *, retry=False,
         row.update(extra)
         if result=="ok" and key in ("pinned","fastly_sha"):
             row["first_match"]=prior.get("first_match") or row["time"]
+            row["matches"]=min(2,prior.get("matches",int(prior.get("state") in ("ok","confirming")))+1)
+            if dynamic_sha and row["matches"]==1:
+                row["state"]="confirming"
+            if row["state"]=="ok":
+                row["ready_at"]=prior.get("ready_at") or row["time"]
         if "recovery_seconds" in row:
             row["fresh_recovery"] = True
         return p,key,row
@@ -339,11 +351,41 @@ def snapshot_times(report):
         def elapsed(t):
             return round(max(0,dt.datetime.fromisoformat(t).timestamp()-published),2)
         first=[elapsed(r["first_match"]) for r in rows.values() if r.get("first_match")]
-        ready={p:elapsed(r["time"]) for p,r in rows.items() if r.get("state")=="ok" and r.get("time")}
+        ready={p:elapsed(r.get("ready_at",r["time"])) for p,r in rows.items() if r.get("state")=="ok" and r.get("time")}
         core=report["core_files"]
         report["health"][k].update(first_match_s=min(first,default=min(ready.values(),default=None)),
             core_ready_s=max(ready[p] for p in core) if core and all(p in ready for p in core) else None,
             all_ready_s=max(ready.values()) if ready and len(ready)==len(rows) else None)
+
+
+def checkpoint(report,old,retry,run_id):
+    """Record actual checks, not scheduled requests, in the current release only."""
+    base=dt.datetime.fromisoformat(report["release"])
+    start=dt.datetime.fromisoformat(report["started_at"])
+    elapsed=int((start-base).total_seconds())
+    previous=old.get("checkpoints",[]) if retry else []
+    accounted={m for row in previous for m in [row["minute"],*row["merged"]]}
+    due=[m for m in MINUTES if m*60<=elapsed and m not in accounted] if retry else []
+    minute=due[-1] if due else (None if retry else 0)
+    moves=collections.Counter()
+    if retry:
+        for p in report["measurements"]:
+            before,after=smart.order(old,p)[0],smart.order(report,p)[0]
+            if before!=after:
+                moves[before+"->"+after]+=1
+    row=dict(minute=minute,merged=due[:-1],started=report["started_at"],finished=report["checked_at"],
+             delay_s=elapsed-minute*60 if minute is not None else None,run=run_id,
+             switches=dict(moves),preferred=report["preferred"],
+             confirmed={k:sum(v[k].get("matches",0)>=2 for v in report["measurements"].values())
+                        for k in ("pinned","fastly_sha")})
+    report["checkpoints"]=[*previous,row]
+    finished=(dt.datetime.fromisoformat(report["checked_at"])-base).total_seconds()
+    report["check_schedule"]={str(m):("checked" if any(x["minute"]==m for x in report["checkpoints"])
+        else "merged" if any(m in x["merged"] for x in report["checkpoints"])
+        else "covered_on_completion" if m*60<=finished
+        else "all_ready" if all(x["ok"]==x["total"] for x in report["health"].values())
+        else "pending") for m in MINUTES}
+    return row
 
 
 def history(previous,report):
@@ -351,7 +393,7 @@ def history(previous,report):
     lower=now-dt.timedelta(days=30)
     keep=[x for x in previous if lower<=dt.datetime.fromisoformat(x["time"])<now]
     keep.append(dict(time=report["checked_at"],release=report["release"],revision=report["revision"],
-                     health=report["health"],preferred=report["preferred"],recoveries=report.get("recoveries",{})))
+                     checkpoint=(report.get("checkpoints") or [None])[-1],health=report["health"],preferred=report["preferred"],recoveries=report.get("recoveries",{})))
     return keep
 
 

@@ -225,12 +225,14 @@ class Harvest:
     def stream(self, api, args, pages, hits, epg, found, indexes):
         # Discovery overlaps the initial downloads. Only this thread mutates playlist state.
         global FOCUS
+        self.v6_network=ip_families.policy.network()
         self.v6_diagnostics=[]
         self.v6_online = api._can_connect_v6(self.v6_diagnostics)
         queries,self.gaps,self.hosts = insights.target_queries(self.root,api,self.epoch)
         ipv6 = ("IPTV IPv6 央视 卫视","IPv6 IPTV 地方台 m3u","IPv6 international live m3u","IPTV IPv6 高清")[self.epoch%4]
         region=("China Telecom 电信","China Unicom 联通","China Mobile 移动","教育网 CERNET")[(self.epoch//4+self.epoch)%4]
-        queries = [ipv6,"IPTV IPv6 "+region+" m3u",*queries]
+        dual=("IPv6 IPv4 双栈 m3u","native IPv6 live playlist","IPTV IPv6 地方卫视 m3u","dual stack international iptv")[self.epoch%4]
+        queries = [ipv6,"IPTV IPv6 "+region+" m3u",*queries[:2],dual,*queries[2:]]
         FOCUS = (*queries,*BASE_FOCUS)
         self.summary.update(search_queries=queries,gaps=len(self.gaps))
         ordered = sorted(self.known+self.waiting, key=lambda u:(
@@ -585,6 +587,12 @@ def merge_candidates(api, groups, by_url, valid, batch=None):
     hosts = {}
     if batch:
         groups = {k:v for k,v in groups.items() if k not in batch.known_bodies}
+        # A failed control probe must not suppress every newly discovered IPv6 feed.
+        if getattr(batch,"v6_diagnostics",None) and not batch.v6_online:
+            direct=(e for group in groups.values() if group for e in group[1]
+                    if ip_families.literal(e.url) and is_public_entry(api,e))
+            batch.discovery_sample=ip_families.policy.sample(itertools.islice(direct,256))
+            batch.v6_online=bool(batch.discovery_sample["outcomes"].get("ok"))
         for entry in by_url.values():
             hosts.setdefault(api.normalize_name(entry.name),set()).add(urllib.parse.urlsplit(entry.url).hostname)
     for group in asyncio.run(curate(api,groups,batch,hosts)):

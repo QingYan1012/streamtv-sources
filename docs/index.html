@@ -158,6 +158,7 @@
     <h3 style="margin:6px 0 10px;font-size:16px;">📦 核心分类与双栈订阅包</h3>
     <section class="card" style="margin-bottom:16px">
       <h3>镜像健康度 <a href="routes.json" style="font-size:12px">路由清单</a></h3>
+      <div id="checkpoints" style="white-space:pre-line"></div>
       <div id="mirrorTime">暂无本轮镜像数据</div>
       <div style="overflow-x:auto"><table><thead><tr><th>镜像</th><th>可推荐</th><th>内容匹配</th><th>变更匹配</th><th>最大落后轮数</th><th>请求错误</th><th>30 天平均恢复</th><th>首选</th><th>耗时中位数</th><th>最大缓存年龄</th><th>最长连续失败</th><th>待二次确认</th><th>最近恢复</th><th>近七轮同步率</th><th>30 天恢复中位数</th></tr></thead><tbody id="mirrorRows"></tbody></table></div>
       <small>连续两次通过后恢复推荐。SHA 仅供当轮下载，长期使用请复制固定入口。</small>
@@ -481,6 +482,18 @@ function renderMatrixCards() {
     const reasons={no_route:"无路由",unreachable:"目标不可达",no_address:"本机无可用地址",timeout:"超时",
       unsupported:"不支持 IPv6",refused:"连接被拒绝",denied:"访问受限",other:"其他网络错误",ok:"可达"};
     if (six.connectivity?.length) panel.textContent+="\\nIPv6 连通性 · "+six.connectivity.map(x=>reasons[x]||"未知").join(" / ");
+    if (six.alert) panel.textContent+="\n⚠️ IPv6 已连续至少两轮未检测";
+    if (six.network) {
+      const n=six.network, c=six.checks||{};
+      panel.textContent+="\nIPv6 接口 "+(n.interfaces??"未知")+" · 全局地址 "+(n.global_addresses??"未知")+
+        " · 默认路由 "+(n.default_route==null?"未知":n.default_route?"有":"无")+
+        " · 候选 TCP 可达 "+(six.sample?.outcomes ? six.sample.outcomes.ok||0 : "—")+" · AAAA 可用主机 "+(c.resolved_hosts??"—")+
+        " · 重试恢复 "+(c.recovered??0)+" / "+(c.retries??0);
+      const groups={cctv:"央视",satellite:"卫视",local:"地方",overseas:"海外",other:"其他"};
+      panel.textContent+="\n本轮通过线路 · "+Object.entries(groups).map(([k,v])=>v+" "+(six.coverage?.types?.[k]??0)).join(" / ");
+      if (six.ranking?.length) panel.textContent+="\nIPv6 来源排行（通过 / 抽检） · "+
+        six.ranking.slice(0,5).map(x=>x.source+" "+x.passed+"/"+x.tested).join(" · ");
+    }
     const labels={telecom:"电信",unicom:"联通",mobile:"移动",education:"教育网",unknown:"未标明或混合"};
     panel.textContent+="\\n中文 IPv6 候选频道 "+six.candidate_channels+" · 来源 "+six.candidate_sources+
       " · 全语种通过频道 "+(six.verified_channels??"未检测")+"\\n候选线路运营商（上游标签） · "+
@@ -523,6 +536,8 @@ function renderMatrixCards() {
     ["playlists/overseas_hq","海外高清","海外节点通过的高清或高码率线路"]
   ].filter(([stem]) => cats[stem.slice(10)]?.streams > 0);
   document.getElementById("coreCards").innerHTML = [...Object.entries(familyPacks).filter(([k])=>cats[k]?.streams || (k.includes("ipv6") && cats[k])).map(([k,t])=>["playlists/"+k,t,
+    cats[k].state==="stale" ? "沿用已验证订阅 · 上次验证 "+new Date(cats[k].verified_at).toLocaleString("zh-CN",{timeZone:"Asia/Shanghai"})+" 北京时间，24 小时有效" :
+    cats[k].state==="expired" ? "上次验证已满 24 小时，暂停推荐" :
     cats[k].streams ? "本轮专项媒体检测通过" : (statusObj.performance?.families?.["6"]?.tested ? "同步发布 · 本轮无入选线路" : "同步发布 · IPv6 未检测，订阅为空")]), ...regional, ...CORE_PACKS].map(([stem, title, desc]) => {
     const key = stem.replace("playlists/", "");
     const cnt = stem === "live" ? (statusObj.published_streams || "-") : (cats[key]?.streams ?? "-");
@@ -564,7 +579,7 @@ function latestManifest(page, report) {
     const old = page?.files?.[path];
     const allowed = ["gcore","raw","fastly","cdn","pinned","fastly_sha"];
     const ranking = Array.isArray(report.ranking) && report.ranking.length ? report.ranking : allowed;
-    const order = ranking.filter(k=>allowed.includes(k) && report.measurements[path]?.[k]?.state==="ok");
+    const order = (report.routes?.[path] || ranking).filter(k=>allowed.includes(k) && report.measurements[path]?.[k]?.state==="ok");
     const smart = old?.sha256===sha256 ? old.smart : null;
     if (smart) order.push("smart");
     if (!order.length) order.push("raw");
@@ -600,6 +615,13 @@ async function initPortal() {
         routes = manifest.files || {};
         const localTime = v => v ? new Date(v).toLocaleString("zh-CN",{timeZone:"Asia/Shanghai",hour12:false}) : "—";
         if (manifest.health?.gcore) {
+          document.getElementById("checkpoints").textContent=(manifest.checkpoints||[]).map(r=>
+            (r.minute===0?"首检":r.minute==null?"补查":"+"+r.minute+" 分钟")+" · 开始 "+localTime(r.started)+
+            (r.merged.length?" · 合并 "+r.merged.join("/")+" 分钟":"")+
+            " · 切换 "+Object.values(r.switches).reduce((a,b)=>a+b,0)+" 个文件").join("\n");
+          const stages={pending:"待复查",checked:"已复查",merged:"已合并",covered_on_completion:"前次检查跨过节点",all_ready:"已全部同步"};
+          if (manifest.check_schedule) document.getElementById("checkpoints").textContent+="\n"+
+            Object.entries(manifest.check_schedule).map(([m,s])=>m+" 分钟 "+(stages[s]||s)).join(" · ");
           document.getElementById("mirrorTime").textContent = "最近检查 · 北京时间 "+localTime(manifest.checked_at);
           document.getElementById("mirrorRows").innerHTML = Object.entries(manifest.health).sort((a,b)=>
             (a[1].recovery_median??Infinity)-(b[1].recovery_median??Infinity)).map(([key,x])=>{
@@ -620,7 +642,7 @@ async function initPortal() {
     const list = document.getElementById("listSelect");
     for (const [key,label] of Object.entries({...familyPacks,domestic:"国内优选",hongkong:"香港优选",hongkong_hq:"香港高清",hongkong_stable:"香港稳定版",hongkong_global:"香港与海外通用",overseas:"海外优选",global:"双区通用",domestic_hq:"国内高清",overseas_hq:"海外高清",domestic_stable:"国内稳定版",overseas_stable:"海外稳定版",global_stable:"双区稳定版"})) {
       const pack=statusObj.categories?.[key];
-      if(pack?.streams || (key.includes("ipv6") && pack)) list.add(new Option(label+(pack.streams ? "" : "（本轮为空）"),"playlists/"+key));
+      if(pack?.streams || (key.includes("ipv6") && pack)) list.add(new Option(label+(pack.state==="stale" ? "（沿用）" : pack.streams ? "" : "（本轮为空）"),"playlists/"+key));
     }
     const dt = statusObj.updated_at ? new Date(statusObj.updated_at).toLocaleString("zh-CN", { hour12: false }) : "-";
     document.getElementById("stTime").textContent = dt;

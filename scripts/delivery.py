@@ -27,13 +27,15 @@ def request(url):
     return body
 
 
-def save_report(root, status, report):
+def save_report(root, status, report, old=None, retry=False):
     import sync
     folder = root/"docs/dashboard"
     target = folder/"delivery.json"
     history = folder/"mirror-history.json"
     previous = json.loads(history.read_bytes()) if history.is_file() else []
     mh.rank(report,previous)
+    if old is not None:
+        mh.checkpoint(report,old,retry,os.getenv("GITHUB_RUN_ID"))
     history.write_text(json.dumps(mh.history(previous,report),ensure_ascii=False,separators=(",",":"))+chr(10),encoding="utf8")
     target.write_text(json.dumps(report,indent=2,ensure_ascii=False)+chr(10),encoding="utf8")
     sync._update_readmes(root,status)
@@ -68,12 +70,13 @@ def main():
         revision = subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()
     contents = {p:(root/p).read_bytes() for p in files(root)}
     report = mh.scan(contents,repo,branch,revision,status["updated_at"],previous,
-                     retry=retry,purge=request,confirm_after=60,snapshot_after=90,budget=420 if retry else 540)
+                     retry=retry,dynamic_sha=True,purge=request,confirm_after=60,snapshot_after=90,budget=420 if retry else 540)
     report["timings"]=timing_history(previous,status,os.environ)
-    save_report(root,status,report)
+    save_report(root,status,report,previous,retry)
     if report["failures"]:
         print("::warning::CDN pending or different:",len(report["failures"]), "See docs/dashboard/delivery.json")
     with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf8") as out:
+        print("Checkpoint",json.dumps(report["checkpoints"][-1]),file=out)
         print("SHA 90s rechecks",report["snapshot_rechecks"],file=out)
         print("Quick confirmations",report["quick_checks"],file=out)
         for key,stats in report["health"].items():

@@ -1,7 +1,6 @@
 """Family-specific verification for public, non-adult subscription entries."""
 import asyncio
-import errno
-import socket
+import v6_policy as policy
 import copy
 import ipaddress
 import json
@@ -18,20 +17,10 @@ KEYS = ("cn_ipv6_best", "cn_ipv6_hq", "cn_ipv6_cctv", "cn_ipv6_satellite",
 
 
 def connectivity(results=None):
-    """Keep the existing destinations and timeout. Expose no addresses in diagnostics."""
-    outcomes=results if results is not None else []
-    for host in ("2400:3200::1","2606:4700:4700::1111"):
-        try:
-            with socket.create_connection((host,443),timeout=.8):
-                outcomes.append("ok")
-                return True
-        except TimeoutError:
-            outcomes.append("timeout")
-        except OSError as exc:
-            outcomes.append({errno.ENETUNREACH:"no_route",errno.EHOSTUNREACH:"unreachable",
-                             errno.EAFNOSUPPORT:"unsupported",errno.ECONNREFUSED:"refused",
-                             errno.EACCES:"denied",errno.EADDRNOTAVAIL:"no_address"}.get(exc.errno,"other"))
-    return False
+    outcomes=policy.parallel([("2400:3200::1",443),("2606:4700:4700::1111",443)])
+    if results is not None:
+        results.extend(outcomes)
+    return "ok" in outcomes
 
 
 def family(host):
@@ -89,7 +78,8 @@ def initial(batch, api, entries):
         groups[version].append(entry)
     def priority(e):
         quality = max((ratings.get(engine.url_stability_id(u), .5) for u in source_set(e)), default=.5)
-        return (-quality, api.normalize_name(e.name) not in batch.gaps,
+        history=batch.family_history.get("routes",{}).get(engine.url_stability_id(e.url),0)
+        return (-history.bit_count(), api.normalize_name(e.name) not in batch.gaps,-quality,
                 (int(engine.url_stability_id(e.url)[:8],16)+batch.epoch*2654435761) % 2**32)
     # Rotate domain samples without inferring AAAA support from the URL path.
     names = sorted(groups[None], key=priority)
@@ -108,20 +98,32 @@ def initial(batch, api, entries):
             batch.v6_candidates.append(copy.copy(e))
             if len(batch.v6_candidates)==3600:
                 break
-    sample = names[:256] + [e for e in names[256:] if "ipv6" in urlsplit(e.url).hostname][:128]
+    sample = names[:512] + [e for e in names[512:] if "ipv6" in urlsplit(e.url).hostname][:128]
+    domain_sample=policy.distribute(api,sample,len(sample))
+    if not online and getattr(batch,"v6_diagnostics",None):
+        batch.v6_sample=policy.sample(direct)
+        online=bool(batch.v6_sample["outcomes"].get("ok"))
+    # The normal queue remains independent. Try AAAA-only media when the
+    # external controls fail but the runner has a plausible IPv6 route.
+    net=getattr(batch,"v6_network",{})
+    limited=not online and net.get("global_addresses") and net.get("default_route")
+    six=policy.distribute(api,direct,2400)
+    candidates=domain_sample+six if online else (domain_sample[:64]+six[:32] if limited else [])
+    if getattr(batch,"v6_adapter",None) is not None and not online:
+        candidates=sample+six
     batch.family_inputs = {
         4:[copy.copy(e) for e in groups[4][:128]+sample[:128]],
-        6:[copy.copy(e) for e in sample+direct[:2400]] if online else [],
+        6:[copy.copy(e) for e in candidates],
     }
     batch.v6_online = online
     return online
 
 
-async def check(api, entries, version, deadline):
+async def check(api, entries, version, deadline, diagnostics=None):
     if not entries or time.monotonic() >= deadline:
         return [], []
     pool = pool_for(api, version)
-    budget = engine.ProbeBudget(deadline)
+    budget = engine.ProbeBudget(deadline,retry_limit=48 if version==6 else 0)
     try:
         # Hosts without this family are ineligible, not broken streams.
         eligible = set()
@@ -132,19 +134,34 @@ async def check(api, entries, version, deadline):
                     return
                 try:
                     await pool._resolve(host,443)
-                except OSError:
+                except OSError as exc:
+                    if diagnostics is not None:
+                        key="no_aaaa" if "requested family" in str(exc) else "dns_failure"
+                        diagnostics[key]=diagnostics.get(key,0)+1
                     return
                 eligible.add(host)
         hosts={urlsplit(e.url).hostname for e in entries}
         await asyncio.gather(*(resolve(h) for h in hosts if family(h) is None))
         entries=[e for e in entries if family(urlsplit(e.url).hostname)==version
                  or urlsplit(e.url).hostname in eligible]
+        if diagnostics is not None:
+            diagnostics.update(domain_hosts=len(hosts)-sum(family(h) is not None for h in hosts),
+                               resolved_hosts=len(eligible),eligible=len(entries))
         for e in entries:
             # Reset resolution hints supplied by playlists before media checks.
             e.height=e.fps=e.bitrate_kbps=0
             e.resolution=""
         passed = await api.probe_streams_async(entries, timeout=2.8, concurrency=32,
                                               log_progress=False, pool=pool, budget=budget)
+        if diagnostics is not None:
+            diagnostics.update(failures=dict(budget.failures),retries=0,recovered=0)
+            if budget.timeouts and time.monotonic()+3<deadline:
+                retry=engine.ProbeBudget(deadline)
+                failed=set(budget.timeouts)
+                recovered=await api.probe_streams_async([copy.copy(e) for e in entries[:budget.started] if e.url in failed],
+                    timeout=2.8,concurrency=12,log_progress=False,pool=pool,budget=retry)
+                passed.extend(recovered)
+                diagnostics.update(retries=retry.started,recovered=len(recovered))
         return entries[:budget.started], [e for e in passed if not api.is_adult_entry(e) and not api.is_ad_entry(e)]
     finally:
         await pool.close()
@@ -156,7 +173,32 @@ def probe(api, batch, deadline):
 
 async def run(api, batch, deadline):
     until = min(deadline, time.monotonic()+90)
-    results = await asyncio.gather(*(check(api,batch.family_inputs[v],v,until) for v in (4,6)))
+    batch.v6_checks={}
+    # Optional trusted async adapter with the same media-check contract as check.
+    # Nothing is loaded from upstream feeds or environment-provided code.
+    adapter=getattr(batch,"v6_adapter",None) if not batch.v6_online else None
+    async def verify():
+        if adapter is None:
+            return await check(api,batch.family_inputs[6],6,until,batch.v6_checks)
+        try:
+            async with asyncio.timeout(max(.01,until-time.monotonic())):
+                tested,good=await adapter(api,batch.family_inputs[6],6,until,batch.v6_checks)
+                offered={e.url for e in batch.family_inputs[6]}
+                if not {e.url for e in good}<={e.url for e in tested}<=offered:
+                    raise ValueError("Unexpected IPv6 adapter result")
+                batch.v6_checks["adapter"]=True
+                return tested,good
+        except (OSError,TimeoutError,ValueError):
+            batch.v6_checks["adapter_error"]=True
+            return [],[]
+    results = await asyncio.gather(check(api,batch.family_inputs[4],4,until),verify())
+    if not batch.v6_online and results[1][0]:
+        failures=batch.v6_checks.get("failures",{})
+        if results[1][1] or failures.get("media") or failures.get("http"):
+            batch.v6_online=True
+        else:
+            batch.v6_checks["inconclusive"]=len(results[1][0])
+            results[1]=([],[])
     return dict(zip((4,6),results))
 
 
@@ -218,6 +260,12 @@ def measure(batch):
     trend = [x for x in old.get("trend",[]) if x["slot"]<batch.epoch][-6:]
     trend.append(dict(slot=batch.epoch,v4=stats["4"]["pct"],v6=stats["6"]["pct"]))
     stats["trend"]=state["trend"]=trend
+    stats["6"].update(network=getattr(batch,"v6_network",{}),sample=getattr(batch,"v6_sample",{}),
+        checks=getattr(batch,"v6_checks",{}),alert=len(trend)>=2 and all(x["v6"] is None for x in trend[-2:]),
+        discovery_sample=getattr(batch,"discovery_sample",{}),
+        node="adapter" if getattr(batch,"v6_checks",{}).get("adapter") else "actions",ranking=sorted((dict(source=k[:12],tested=n,passed=scores[k],
+            pct=round(100*scores[k]/n,2)) for k,n in counts.items()),
+            key=lambda x:(-x["passed"],-x["pct"]))[:10])
     if len(state["sources"])>3000:
         state["sources"]=dict(sorted(state["sources"].items(),key=lambda item:-item[1])[:3000])
     save(batch.family_path,state)
@@ -275,6 +323,9 @@ def publish(api, batch, cats, repo, branch, epg, performance):
         candidate_sources=len({u for e in candidates for u in source_set(e)}),
         provider_hints=provider_hints(candidates),
         verified_provider_hints=provider_hints(six) if stats["6"]["tested"] else None)
+    stats["6"].update(coverage=policy.breakdown(api,six),queued_mix=policy.breakdown(api,batch.family_inputs[6]),
+                      scanned_mix=policy.breakdown(api,batch.family_results[6][0]))
+    metadata=policy.retain(api,batch.root,lists,stats["6"],allowed)
     for key,entries in lists.items():
         entries.sort(key=lambda e:(api.GROUP_ORDER.get(e.group,999),api.normalize_name(e.name),score(e)))
         stem = batch.root/"playlists"/key
@@ -284,6 +335,6 @@ def publish(api, batch, cats, repo, branch, epg, performance):
             check_pair(key,entries,m3u,txt)
         api.atomic_write_text(stem.with_suffix(".m3u"),m3u)
         api.atomic_write_text(stem.with_suffix(".txt"),txt)
-        cats[key]=dict(streams=len(entries),subscription_url=url)
+        cats[key]=dict(streams=len(entries),subscription_url=url,**metadata.get(key,{}))
     performance["families"]=stats
     batch.times["total"]=round(time.monotonic()-batch.start,2)

@@ -38,9 +38,19 @@ def order(data, name):
     if data.get("schema")==2:
         choices = data.get("measurements",{}).get(name,{})
         ranking = data.get("ranking") or ("gcore","raw","fastly","cdn","pinned","fastly_sha")
-        return [key for key in ranking if key in ("gcore","raw","cdn","fastly","pinned","fastly_sha")
+        available = [key for key in ranking if key in ("gcore","raw","cdn","fastly","pinned","fastly_sha")
                 if choices.get(key,{}).get("state")=="ok"
-                and (key not in ("pinned","fastly_sha") or key in bases(revision=data.get("revision")))] + ["smart"]
+                and (key not in ("pinned","fastly_sha") or key in bases(revision=data.get("revision")))]
+        if data.get("dynamic_sha"):
+            available=[k for k in available if k not in ("pinned","fastly_sha") or choices[k].get("matches",0)>=2]
+            stable=[k for k in available if k in ("pinned","fastly_sha") and choices[k].get("matches",0)>=2]
+            if stable:
+                first=stable[0]
+                available=[first]+[k for k in ("raw",*stable[1:]) if k in available]+[
+                    k for k in available if k not in stable and k!="raw"]
+            elif "raw" in available:
+                available=["raw"]+[k for k in available if k!="raw"]
+        return available+["smart"]
     alternatives = data.get("alternatives",{}).get(name,{})
     options = [] if name in data.get("failures",{}) else ["gcore"]
     if not options and alternatives.get("raw") is not False:
@@ -57,7 +67,7 @@ def build(root, site, repo=REPO):
     status = json.loads((root/"status.json").read_bytes())
     report = current(root,status)
     urls = bases(repo)
-    manifest = {"ranking":report.get("ranking",[]),"recent_pct":report.get("recent_pct",{}),"revision":report.get("revision"),"health":report.get("health",{}),"preferred":report.get("preferred",{}),"release":status["updated_at"],"checked_at":report.get("checked_at"),"files":{}}
+    manifest = {"check_schedule":report.get("check_schedule",{}),"checkpoints":report.get("checkpoints",[]),"ranking":report.get("ranking",[]),"recent_pct":report.get("recent_pct",{}),"revision":report.get("revision"),"health":report.get("health",{}),"preferred":report.get("preferred",{}),"release":status["updated_at"],"checked_at":report.get("checked_at"),"files":{}}
     for name in delivery.files(root):
         if name not in ("epg.xml.gz","status.json") and not (
                 (name.startswith("playlists/") or name.startswith(("live.","adult.")))
