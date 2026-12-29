@@ -2,13 +2,15 @@
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/guizhou.m3u"
 #EXTINF:-1 tvg-id="贵州科教健康" tvg-name="贵州科教健康" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E8%B4%B5%E5%B7%9E%E7%A7%91%E6%95%99%E5%81%A5%E5%BA%B7.png" x-bitrate="1996kbps" x-resolution="640x360" group-title="央视频道",贵州科教健康【央视】
 http://115.29.242.38:9008/proxy/gzstv-science-health.m3u8
-#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86%E5%A4%AE%E8%A7%86%E9%A2%91.png" x-bitrate="3286kbps" x-resolution="1920x1080" group-title="央视频道",贵州卫视【央视频】
-http://140.238.203.92:1900/relay/ysp-gzhws.m3u8
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86%E5%A4%AE%E8%A7%86.png" x-bitrate="3629kbps" x-resolution="1920x1080" group-title="央视频道",贵州卫视【央视】
+http://115.29.242.38:9008/relay/ysp-gzhws.m3u8
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86%E5%A4%AE%E8%A7%86%E9%A2%91.png" x-bitrate="3618kbps" x-resolution="1920x1080" group-title="央视频道",贵州卫视【央视频】
+http://180.130.116.166:8110/relay/ysp-gzhws.m3u8
 #EXTINF:-1 tvg-name="[BD]贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/bd%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" x-bitrate="3769kbps" x-resolution="1920x1080" group-title="卫视频道",[BD]贵州卫视
 https://epg.pw/stream/cc54b485fc3912265c9dbb24fe2b6d1ba2b65412d0ff45b904bc4d53ea02bf67.ctv
 #EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" x-bitrate="10700kbps" x-resolution="1920x1080" group-title="卫视频道",贵州卫视
 http://27.129.145.110:4433/hls/37/index.m3u8
-#EXTINF:-1 tvg-id="贵州卫视" tvg-name="百事通" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" x-bitrate="9419kbps" x-resolution="1920x1080" group-title="卫视频道",贵州卫视
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="BesTV电影" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" x-bitrate="9419kbps" x-resolution="1920x1080" group-title="卫视频道",贵州卫视
 http://118.122.144.115:8888/newlive/live/hls/39/live.m3u8
 #EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" x-bitrate="9054kbps" x-resolution="1920x1080" group-title="卫视频道",贵州卫视
 http://112.123.243.37:50085/tsfile/live/0130_2.m3u8?key=txiptv&playlive=0&authid=0
@@ -16,36 +18,36 @@ http://112.123.243.37:50085/tsfile/live/0130_2.m3u8?key=txiptv&playlive=0&authid
 http://111.122.65.130:4000/rtp/238.255.2.1:5999
 #EXTINF:-1 tvg-id="1" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",贵州卫视
 http://220.169.100.41:10087/udp/239.76.252.198:9000
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",贵州卫视
+http://123.117.173.7:8118/rtp/239.3.1.149:8076
 #EXTINF:-1 tvg-id="99" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",贵州卫视
 http://121.10.7.16:4000/udp/239.77.1.221:5146
-#EXTINF:-1 tvg-id="53" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",贵州卫视
-http://60.4.28.142:4000/rtp/239.253.92.105:6055
 #EXTINF:-1 tvg-id="54" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",贵州卫视
 http://202.99.136.208:8188/rtp/239.253.92.105:6055
-#EXTINF:-1 tvg-id="136" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",贵州卫视
-http://39.77.161.195:4002/rtp/239.253.254.113:8000
-#EXTINF:-1 tvg-id="77" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",贵州卫视
-http://39.77.156.13:4002/rtp/239.253.254.113:8000
-#EXTINF:-1 tvg-id="171" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",贵州卫视
-http://39.77.162.51:4002/rtp/239.253.254.113:8000
 #EXTINF:-1 tvg-id="79" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",贵州卫视
 http://39.77.22.38:4002/rtp/239.253.254.113:8000
 #EXTINF:-1 tvg-id="16" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",贵州卫视
 http://111.196.133.116:20000/rtp/239.3.1.149:8076
-#EXTINF:-1 tvg-id="23" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",贵州卫视
-http://171.213.139.149:8188/udp/239.94.0.83:5140
-#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",贵州卫视
-http://173.208.212.130:8181/1080p/gzwshd.m3u8
+#EXTINF:-1 tvg-id="136" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",贵州卫视
+http://39.77.161.195:4002/rtp/239.253.254.113:8000
 #EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",贵州卫视
 http://204.12.221.218:8181/3m1080p/gzws.m3u8
 #EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",贵州卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gzwshd
 #EXTINF:-1 tvg-id="169" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",贵州卫视
 http://39.77.157.208:4002/rtp/239.253.254.113:8000
+#EXTINF:-1 tvg-id="75" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",贵州卫视
+http://27.223.9.202:4001/rtp/239.253.254.113:8000
 #EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" x-bitrate="3719kbps" x-resolution="1920x1080" group-title="卫视频道",贵州卫视
 http://192.151.150.154/live/gzwshd.m3u8
-#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" x-bitrate="3682kbps" x-resolution="1920x1080" group-title="卫视频道",贵州卫视
-http://38.75.136.137:98/gslb/dsdqpub/gzwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" x-bitrate="3024kbps" x-resolution="1920x1080" group-title="卫视频道",贵州卫视
+http://198.204.228.26/live/gzwshd.m3u8
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" x-bitrate="3024kbps" x-resolution="1920x1080" group-title="卫视频道",贵州卫视
+http://107.150.60.122/live/gzwshd.m3u8
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" x-bitrate="2691kbps" x-resolution="1920x1080" group-title="卫视频道",贵州卫视
+http://36.136.38.87:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="167" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" x-resolution="1920x1080" group-title="卫视频道",贵州卫视
+http://223.10.164.163:8459/udp/239.1.1.43:8043
 #EXTINF:-1 tvg-name="贵州卫视2" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%862.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",贵州卫视2
 http://111.122.65.130:4000/rtp/238.255.2.2:5999
 #EXTINF:-1 tvg-name="贵州卫视3" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%863.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",贵州卫视3
@@ -58,40 +60,40 @@ http://111.122.65.130:4000/rtp/238.255.2.5:5999
 http://111.122.65.130:4000/rtp/238.255.2.6:5999
 #EXTINF:-1 tvg-name="贵州卫视7" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%867.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",贵州卫视7
 http://111.122.65.130:4000/rtp/238.255.2.9:5999
-#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86%E8%B4%B5%E5%B7%9E.png" x-bitrate="1054kbps" x-resolution="1024x576" group-title="卫视频道",贵州卫视【贵州】
-http://115.29.242.38:9008/proxy/gzstv-satellite.m3u8
-#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86%E8%B4%B5%E5%B7%9E.png" x-bitrate="1074kbps" x-resolution="1024x576" group-title="卫视频道",贵州卫视【贵州】
-http://1.14.201.195:1905/proxy/gzstv-satellite.m3u8
-#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86%E8%B4%B5%E5%B7%9E.png" x-bitrate="1074kbps" x-resolution="1024x576" group-title="卫视频道",贵州卫视【贵州】
-http://123.115.207.84:5001/proxy/gzstv-satellite.m3u8
-#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86%E8%B4%B5%E5%B7%9E.png" x-bitrate="1033kbps" x-resolution="1024x576" group-title="卫视频道",贵州卫视【贵州】
-http://a.shushan.win:1905/proxy/gzstv-satellite.m3u8
-#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86%E8%B4%B5%E5%B7%9E.png" x-bitrate="1045kbps" x-resolution="1024x576" group-title="卫视频道",贵州卫视【贵州】
-http://ytwwtp.vicp.net:1905/proxy/gzstv-satellite.m3u8
-#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86%E8%B4%B5%E5%B7%9E.png" x-bitrate="1071kbps" x-resolution="1024x576" group-title="卫视频道",贵州卫视【贵州】
-http://139.155.176.95:1905/proxy/gzstv-satellite.m3u8
-#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86%E8%B4%B5%E5%B7%9E.png" x-bitrate="1071kbps" x-resolution="1024x576" group-title="卫视频道",贵州卫视【贵州】
-http://116.230.255.241:4010/proxy/gzstv-satellite.m3u8
 #EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86%E8%B4%B5%E5%B7%9E.png" x-bitrate="1074kbps" x-resolution="1024x576" group-title="卫视频道",贵州卫视【贵州】
 http://106.54.17.86:1905/proxy/gzstv-satellite.m3u8
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86%E8%B4%B5%E5%B7%9E.png" x-bitrate="1084kbps" x-resolution="1024x576" group-title="卫视频道",贵州卫视【贵州】
+http://43.155.30.104:31524/proxy/gzstv-satellite.m3u8
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86%E8%B4%B5%E5%B7%9E.png" x-bitrate="1074kbps" x-resolution="1024x576" group-title="卫视频道",贵州卫视【贵州】
+http://1.14.201.195:1905/proxy/gzstv-satellite.m3u8
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86%E8%B4%B5%E5%B7%9E.png" x-bitrate="1059kbps" x-resolution="1024x576" group-title="卫视频道",贵州卫视【贵州】
+http://180.130.116.166:8110/proxy/gzstv-satellite.m3u8
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86%E8%B4%B5%E5%B7%9E.png" x-bitrate="1071kbps" x-resolution="1024x576" group-title="卫视频道",贵州卫视【贵州】
+http://116.230.255.241:4010/proxy/gzstv-satellite.m3u8
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86%E8%B4%B5%E5%B7%9E.png" x-bitrate="1071kbps" x-resolution="1024x576" group-title="卫视频道",贵州卫视【贵州】
+http://139.155.176.95:1905/proxy/gzstv-satellite.m3u8
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86%E8%B4%B5%E5%B7%9E.png" x-bitrate="1100kbps" x-resolution="1024x576" group-title="卫视频道",贵州卫视【贵州】
+http://39.108.121.82:7004/proxy/gzstv-satellite.m3u8
 #EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86%E8%B4%B5%E5%B7%9E.png" x-bitrate="1067kbps" x-resolution="1024x576" group-title="卫视频道",贵州卫视【贵州】
 http://119.3.157.228:1905/proxy/gzstv-satellite.m3u8
 #EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86%E8%B4%B5%E5%B7%9E.png" x-bitrate="1084kbps" x-resolution="1024x576" group-title="卫视频道",贵州卫视【贵州】
-http://43.155.30.104:31524/proxy/gzstv-satellite.m3u8
-#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86%E8%B4%B5%E5%B7%9E.png" x-bitrate="1100kbps" x-resolution="1024x576" group-title="卫视频道",贵州卫视【贵州】
-http://39.108.121.82:7004/proxy/gzstv-satellite.m3u8
-#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86%E8%B4%B5%E5%B7%9E.png" x-bitrate="1084kbps" x-resolution="1024x576" group-title="卫视频道",贵州卫视【贵州】
 http://114.66.28.184:28804/proxy/gzstv-satellite.m3u8
-#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86%E8%B4%B5%E5%B7%9E.png" x-bitrate="1090kbps" x-resolution="1024x576" group-title="卫视频道",贵州卫视【贵州】
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86%E8%B4%B5%E5%B7%9E.png" x-bitrate="1074kbps" x-resolution="1024x576" group-title="卫视频道",贵州卫视【贵州】
+http://123.115.207.84:5001/proxy/gzstv-satellite.m3u8
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86%E8%B4%B5%E5%B7%9E.png" x-bitrate="1042kbps" x-resolution="1024x576" group-title="卫视频道",贵州卫视【贵州】
+http://a.shushan.win:1905/proxy/gzstv-satellite.m3u8
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86%E8%B4%B5%E5%B7%9E.png" x-bitrate="1117kbps" x-resolution="1024x576" group-title="卫视频道",贵州卫视【贵州】
 http://120.33.232.246:5000/proxy/gzstv-satellite.m3u8
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86%E8%B4%B5%E5%B7%9E.png" x-bitrate="1080kbps" x-resolution="1024x576" group-title="卫视频道",贵州卫视【贵州】
+http://115.29.242.38:9008/proxy/gzstv-satellite.m3u8
+#EXTINF:-1 tvg-name="贵州卫视HD" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86hd.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",贵州卫视HD
+http://222.92.158.110:9889/rtp/239.49.8.49:8000
 #EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86%E5%A4%AE%E5%8D%AB%E5%BF%AB%E6%92%AD.png" x-resolution="720x576" group-title="卫视频道",贵州卫视【央卫快播】
 http://103.38.82.178:5009/hls/1099378.m3u8
 #EXTINF:-1 tvg-name="贵州卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",贵州卫视4K
 http://180.154.73.187:58888/rtp/233.18.204.237:5140
 #EXTINF:-1 tvg-name="贵州卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",贵州卫视4K
 http://180.165.58.191:4022/rtp/233.18.204.237:5140
-#EXTINF:-1 tvg-name="贵州卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",贵州卫视4K
-http://180.165.56.206:4022/rtp/233.18.204.237:5140
 #EXTINF:-1 tvg-name="贵州卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",贵州卫视4K
 http://180.165.22.192:4022/rtp/233.18.204.237:5140
 #EXTINF:-1 tvg-name="安顺新闻" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/安顺新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",安顺新闻
@@ -100,64 +102,66 @@ http://xzh.gzoa.top:8881/rtp/238.255.2.157:5999
 http://111.122.65.130:4000/rtp/238.255.2.157:5999
 #EXTINF:-1 tvg-name="贵阳新闻" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/贵阳新闻综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",贵阳新闻
 http://xzh.gzoa.top:8881/rtp/238.255.2.19:5999
-#EXTINF:-1 tvg-name="贵阳新闻综合" x-bitrate="8200kbps" x-resolution="1280x720" group-title="新闻财经",贵阳新闻综合
-http://8.138.7.223/so/tool/live/20261205081917_00017.m3u8
 #EXTINF:-1 tvg-id="贵阳新闻综合" tvg-name="贵阳新闻综合" x-bitrate="2293kbps" x-resolution="1280x720" group-title="新闻财经",贵阳新闻综合【贵州】
 http://116.230.255.241:4010/relay/gdy-4007-4814.m3u8
+#EXTINF:-1 tvg-id="贵阳新闻综合" tvg-name="贵阳新闻综合" x-bitrate="2278kbps" x-resolution="1280x720" group-title="新闻财经",贵阳新闻综合【贵州】
+https://tv.ygo233.top/relay/gdy-4007-4814.m3u8
 #EXTINF:-1 tvg-name="贵州科教" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",贵州科教
 http://xzh.gzoa.top:8881/rtp/238.255.2.6:5999
 #EXTINF:-1 tvg-name="贵州科教健康" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/贵州科教.png" x-bitrate="8200kbps" x-resolution="640x360" group-title="新闻财经",贵州科教健康
 http://8.138.7.223/so/tool/live/20261205082215_00020.m3u8
 #EXTINF:-1 tvg-id="贵州科教" tvg-name="贵州科教健康" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/贵州科教.png" x-bitrate="1994kbps" x-resolution="1280x720" group-title="新闻财经",贵州科教健康
 https://qnhi-hls.gzstv.com/livegztv-hi/CH06_hi.m3u8
-#EXTINF:-1 tvg-id="贵州科教健康" tvg-name="贵州科教健康" tvg-logo="http://139.155.176.95:1905/logo-cache/4dc2642ec665fb36b722.jpg?v=1798215003216&from=source" x-bitrate="647kbps" x-resolution="640x360" group-title="新闻财经",贵州科教健康【贵州】
-http://139.155.176.95:1905/proxy/gzstv-science-health.m3u8
-#EXTINF:-1 tvg-id="贵州科教健康" tvg-name="贵州科教健康" tvg-logo="http://106.54.17.86:1905/logo-cache/4dc2642ec665fb36b722.jpg?v=1798027694910&from=source" x-bitrate="621kbps" x-resolution="640x360" group-title="新闻财经",贵州科教健康【贵州】
-http://106.54.17.86:1905/proxy/gzstv-science-health.m3u8
-#EXTINF:-1 tvg-id="贵州科教健康" tvg-name="贵州科教健康" tvg-logo="http://1.14.201.195:1905/logo-cache/4dc2642ec665fb36b722.jpg?v=1797833342207&from=source" x-bitrate="770kbps" x-resolution="640x360" group-title="新闻财经",贵州科教健康【贵州】
+#EXTINF:-1 tvg-id="贵州科教健康" tvg-name="贵州科教健康" tvg-logo="http://1.14.201.195:1905/logo-cache/4dc2642ec665fb36b722.jpg?v=1798438142246&from=source" x-bitrate="770kbps" x-resolution="640x360" group-title="新闻财经",贵州科教健康【贵州】
 http://1.14.201.195:1905/proxy/gzstv-science-health.m3u8
+#EXTINF:-1 tvg-id="贵州科教健康" tvg-name="贵州科教健康" tvg-logo="http://116.230.255.241:4010/logo-cache/4dc2642ec665fb36b722.jpg?v=1798473024382&from=source" x-bitrate="760kbps" x-resolution="640x360" group-title="新闻财经",贵州科教健康【贵州】
+http://116.230.255.241:4010/proxy/gzstv-science-health.m3u8
 #EXTINF:-1 tvg-id="贵州科教健康" tvg-name="贵州科教健康" tvg-logo="http://123.115.207.84:5001/logo-cache/4dc2642ec665fb36b722.jpg?v=1798115527328&from=source" x-bitrate="774kbps" x-resolution="640x360" group-title="新闻财经",贵州科教健康【贵州】
 http://123.115.207.84:5001/proxy/gzstv-science-health.m3u8
-#EXTINF:-1 tvg-id="贵州科教健康" tvg-name="贵州科教健康" tvg-logo="http://116.230.255.241:4010/logo-cache/4dc2642ec665fb36b722.jpg?v=1797868222584&from=source" x-bitrate="760kbps" x-resolution="640x360" group-title="新闻财经",贵州科教健康【贵州】
-http://116.230.255.241:4010/proxy/gzstv-science-health.m3u8
-#EXTINF:-1 tvg-id="贵州科教健康" tvg-name="贵州科教健康" tvg-logo="http://114.66.28.184:28804/logo-cache/4dc2642ec665fb36b722.jpg?v=1798265323164&from=source" x-bitrate="865kbps" x-resolution="640x360" group-title="新闻财经",贵州科教健康【贵州】
-http://114.66.28.184:28804/proxy/gzstv-science-health.m3u8
-#EXTINF:-1 tvg-id="贵州科教健康" tvg-name="贵州科教健康" tvg-logo="http://43.155.30.104:31524/logo-cache/4dc2642ec665fb36b722.jpg?v=1798045478975&from=source" x-bitrate="781kbps" x-resolution="640x360" group-title="新闻财经",贵州科教健康【贵州】
-http://43.155.30.104:31524/proxy/gzstv-science-health.m3u8
-#EXTINF:-1 tvg-id="贵州科教健康" tvg-name="贵州科教健康" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/4dc2642ec665fb36b722.jpg?v=1798387814315&from=source" x-bitrate="1102kbps" x-resolution="640x360" group-title="新闻财经",贵州科教健康【贵州】
-http://ytwwtp.vicp.net:1905/proxy/gzstv-science-health.m3u8
+#EXTINF:-1 tvg-id="贵州科教健康" tvg-name="贵州科教健康" tvg-logo="http://139.155.176.95:1905/logo-cache/4dc2642ec665fb36b722.jpg?v=1798215003216&from=source" x-bitrate="647kbps" x-resolution="640x360" group-title="新闻财经",贵州科教健康【贵州】
+http://139.155.176.95:1905/proxy/gzstv-science-health.m3u8
 #EXTINF:-1 tvg-id="贵州科教健康" tvg-name="贵州科教健康" tvg-logo="http://39.108.121.82:7004/logo-cache/4dc2642ec665fb36b722.jpg?v=1797946277375&from=source" x-bitrate="568kbps" x-resolution="640x360" group-title="新闻财经",贵州科教健康【贵州】
 http://39.108.121.82:7004/proxy/gzstv-science-health.m3u8
-#EXTINF:-1 tvg-id="贵州科教健康" tvg-name="贵州科教健康" tvg-logo="http://120.33.232.246:5000/logo-cache/4dc2642ec665fb36b722.jpg?v=1798215015486&from=source" x-bitrate="830kbps" x-resolution="640x360" group-title="新闻财经",贵州科教健康【贵州】
-http://120.33.232.246:5000/proxy/gzstv-science-health.m3u8
+#EXTINF:-1 tvg-id="贵州科教健康" tvg-name="贵州科教健康" tvg-logo="http://43.155.30.104:31524/logo-cache/4dc2642ec665fb36b722.jpg?v=1798045478975&from=source" x-bitrate="781kbps" x-resolution="640x360" group-title="新闻财经",贵州科教健康【贵州】
+http://43.155.30.104:31524/proxy/gzstv-science-health.m3u8
+#EXTINF:-1 tvg-id="贵州科教健康" tvg-name="贵州科教健康" tvg-logo="http://106.54.17.86:1905/logo-cache/4dc2642ec665fb36b722.jpg?v=1798027694910&from=source" x-bitrate="621kbps" x-resolution="640x360" group-title="新闻财经",贵州科教健康【贵州】
+http://106.54.17.86:1905/proxy/gzstv-science-health.m3u8
+#EXTINF:-1 tvg-id="贵州科教健康" tvg-name="贵州科教健康" tvg-logo="http://114.66.28.184:28804/logo-cache/4dc2642ec665fb36b722.jpg?v=1798265323164&from=source" x-bitrate="865kbps" x-resolution="640x360" group-title="新闻财经",贵州科教健康【贵州】
+http://114.66.28.184:28804/proxy/gzstv-science-health.m3u8
+#EXTINF:-1 tvg-id="贵州科教健康" tvg-name="贵州科教健康" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E8%B4%B5%E5%B7%9E%E7%A7%91%E6%95%99%E5%81%A5%E5%BA%B7.png" x-bitrate="349kbps" x-resolution="640x360" group-title="新闻财经",贵州科教健康【贵州】
+http://180.130.116.166:8110/proxy/gzstv-science-health.m3u8
+#EXTINF:-1 tvg-id="贵州科教健康" tvg-name="贵州科教健康" tvg-logo="https://tv.ygo233.top/logo-cache/4dc2642ec665fb36b722.jpg?v=1797879794991&from=source" x-bitrate="346kbps" x-resolution="640x360" group-title="新闻财经",贵州科教健康【贵州】
+https://tv.ygo233.top/proxy/gzstv-science-health.m3u8
 #EXTINF:-1 tvg-id="贵州科教健康" tvg-name="贵州科教健康" tvg-logo="http://a.shushan.win:1905/logo-cache/4dc2642ec665fb36b722.jpg?v=1797549218615&from=source" x-bitrate="683kbps" x-resolution="640x360" group-title="新闻财经",贵州科教健康【教育】
 http://a.shushan.win:1905/proxy/gzstv-science-health.m3u8
+#EXTINF:-1 tvg-name="贵州大众生活" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/贵州大众生活.png" x-bitrate="8200kbps" x-resolution="640x360" group-title="音乐综艺",贵州大众生活
+http://8.138.7.223/so/tool/live/20261205081917_00012.m3u8
 #EXTINF:-1 tvg-id="贵州大众生活" tvg-name="贵州大众生活" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/贵州大众生活.png" x-bitrate="1757kbps" x-resolution="1280x720" group-title="音乐综艺",贵州大众生活
 https://qnhi-hls.gzstv.com/livegztv-hi/CH04_hi.m3u8
-#EXTINF:-1 tvg-id="贵州大众生活" tvg-name="贵州大众生活" tvg-logo="http://1.14.201.195:1905/logo-cache/bf9748621442157d2a9e.jpg?v=1797833342207&from=source" x-bitrate="589kbps" x-resolution="640x360" group-title="音乐综艺",贵州大众生活【贵州】
-http://1.14.201.195:1905/proxy/gzstv-life.m3u8
-#EXTINF:-1 tvg-id="贵州大众生活" tvg-name="贵州大众生活" tvg-logo="http://a.shushan.win:1905/logo-cache/bf9748621442157d2a9e.jpg?v=1797549218615&from=source" x-bitrate="582kbps" x-resolution="640x360" group-title="音乐综艺",贵州大众生活【贵州】
-http://a.shushan.win:1905/proxy/gzstv-life.m3u8
-#EXTINF:-1 tvg-id="贵州大众生活" tvg-name="贵州大众生活" tvg-logo="http://139.155.176.95:1905/logo-cache/bf9748621442157d2a9e.jpg?v=1798215003216&from=source" x-bitrate="564kbps" x-resolution="640x360" group-title="音乐综艺",贵州大众生活【贵州】
-http://139.155.176.95:1905/proxy/gzstv-life.m3u8
-#EXTINF:-1 tvg-id="贵州大众生活" tvg-name="贵州大众生活" tvg-logo="http://116.230.255.241:4010/logo-cache/bf9748621442157d2a9e.jpg?v=1797868222584&from=source" x-bitrate="588kbps" x-resolution="640x360" group-title="音乐综艺",贵州大众生活【贵州】
-http://116.230.255.241:4010/proxy/gzstv-life.m3u8
-#EXTINF:-1 tvg-id="贵州大众生活" tvg-name="贵州大众生活" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E8%B4%B5%E5%B7%9E%E5%A4%A7%E4%BC%97%E7%94%9F%E6%B4%BB.png" x-bitrate="588kbps" x-resolution="640x360" group-title="音乐综艺",贵州大众生活【贵州】
-http://115.29.242.38:9008/proxy/gzstv-life.m3u8
-#EXTINF:-1 tvg-id="贵州大众生活" tvg-name="贵州大众生活" tvg-logo="http://114.66.28.184:28804/logo-cache/bf9748621442157d2a9e.jpg?v=1798265323164&from=source" x-bitrate="588kbps" x-resolution="640x360" group-title="音乐综艺",贵州大众生活【贵州】
-http://114.66.28.184:28804/proxy/gzstv-life.m3u8
-#EXTINF:-1 tvg-id="贵州大众生活" tvg-name="贵州大众生活" tvg-logo="http://123.115.207.84:5001/logo-cache/bf9748621442157d2a9e.jpg?v=1798115527328&from=source" x-bitrate="594kbps" x-resolution="640x360" group-title="音乐综艺",贵州大众生活【贵州】
-http://123.115.207.84:5001/proxy/gzstv-life.m3u8
-#EXTINF:-1 tvg-id="贵州大众生活" tvg-name="贵州大众生活" tvg-logo="http://43.155.30.104:31524/logo-cache/bf9748621442157d2a9e.jpg?v=1798160679945&from=source" x-bitrate="588kbps" x-resolution="640x360" group-title="音乐综艺",贵州大众生活【贵州】
-http://43.155.30.104:31524/proxy/gzstv-life.m3u8
-#EXTINF:-1 tvg-id="贵州大众生活" tvg-name="贵州大众生活" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/bf9748621442157d2a9e.jpg?v=1798387814315&from=source" x-bitrate="594kbps" x-resolution="640x360" group-title="音乐综艺",贵州大众生活【贵州】
-http://ytwwtp.vicp.net:1905/proxy/gzstv-life.m3u8
+#EXTINF:-1 tvg-id="贵州大众生活" tvg-name="贵州大众生活" tvg-logo="https://tv.ygo233.top/logo-cache/bf9748621442157d2a9e.jpg?v=1797879794991&from=source" x-bitrate="555kbps" x-resolution="640x360" group-title="音乐综艺",贵州大众生活【贵州】
+https://tv.ygo233.top/proxy/gzstv-life.m3u8
+#EXTINF:-1 tvg-id="贵州大众生活" tvg-name="贵州大众生活" tvg-logo="http://39.108.121.82:7004/logo-cache/bf9748621442157d2a9e.jpg?v=1797946277375&from=source" x-bitrate="574kbps" x-resolution="640x360" group-title="音乐综艺",贵州大众生活【贵州】
+http://39.108.121.82:7004/proxy/gzstv-life.m3u8
 #EXTINF:-1 tvg-id="贵州大众生活" tvg-name="贵州大众生活" tvg-logo="http://106.54.17.86:1905/logo-cache/bf9748621442157d2a9e.jpg?v=1798027694910&from=source" x-bitrate="569kbps" x-resolution="640x360" group-title="音乐综艺",贵州大众生活【贵州】
 http://106.54.17.86:1905/proxy/gzstv-life.m3u8
-#EXTINF:-1 tvg-id="贵州大众生活" tvg-name="贵州大众生活" tvg-logo="http://39.108.121.82:7004/logo-cache/bf9748621442157d2a9e.jpg?v=1797946277375&from=source" x-bitrate="556kbps" x-resolution="640x360" group-title="音乐综艺",贵州大众生活【贵州】
-http://39.108.121.82:7004/proxy/gzstv-life.m3u8
-#EXTINF:-1 tvg-id="贵州大众生活" tvg-name="贵州大众生活" tvg-logo="http://120.33.232.246:5000/logo-cache/bf9748621442157d2a9e.jpg?v=1798241561864&from=source" x-bitrate="573kbps" x-resolution="640x360" group-title="音乐综艺",贵州大众生活【贵州】
-http://120.33.232.246:5000/proxy/gzstv-life.m3u8
+#EXTINF:-1 tvg-id="贵州大众生活" tvg-name="贵州大众生活" tvg-logo="http://43.155.30.104:31524/logo-cache/bf9748621442157d2a9e.jpg?v=1798160679945&from=source" x-bitrate="588kbps" x-resolution="640x360" group-title="音乐综艺",贵州大众生活【贵州】
+http://43.155.30.104:31524/proxy/gzstv-life.m3u8
+#EXTINF:-1 tvg-id="贵州大众生活" tvg-name="贵州大众生活" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E8%B4%B5%E5%B7%9E%E5%A4%A7%E4%BC%97%E7%94%9F%E6%B4%BB.png" x-bitrate="545kbps" x-resolution="640x360" group-title="音乐综艺",贵州大众生活【贵州】
+http://180.130.116.166:8110/proxy/gzstv-life.m3u8
+#EXTINF:-1 tvg-id="贵州大众生活" tvg-name="贵州大众生活" tvg-logo="http://1.14.201.195:1905/logo-cache/bf9748621442157d2a9e.jpg?v=1798438142246&from=source" x-bitrate="589kbps" x-resolution="640x360" group-title="音乐综艺",贵州大众生活【贵州】
+http://1.14.201.195:1905/proxy/gzstv-life.m3u8
+#EXTINF:-1 tvg-id="贵州大众生活" tvg-name="贵州大众生活" tvg-logo="http://116.230.255.241:4010/logo-cache/bf9748621442157d2a9e.jpg?v=1798473024382&from=source" x-bitrate="588kbps" x-resolution="640x360" group-title="音乐综艺",贵州大众生活【贵州】
+http://116.230.255.241:4010/proxy/gzstv-life.m3u8
+#EXTINF:-1 tvg-id="贵州大众生活" tvg-name="贵州大众生活" tvg-logo="http://123.115.207.84:5001/logo-cache/bf9748621442157d2a9e.jpg?v=1798115527328&from=source" x-bitrate="594kbps" x-resolution="640x360" group-title="音乐综艺",贵州大众生活【贵州】
+http://123.115.207.84:5001/proxy/gzstv-life.m3u8
+#EXTINF:-1 tvg-id="贵州大众生活" tvg-name="贵州大众生活" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E8%B4%B5%E5%B7%9E%E5%A4%A7%E4%BC%97%E7%94%9F%E6%B4%BB.png" x-bitrate="588kbps" x-resolution="640x360" group-title="音乐综艺",贵州大众生活【贵州】
+http://115.29.242.38:9008/proxy/gzstv-life.m3u8
+#EXTINF:-1 tvg-id="贵州大众生活" tvg-name="贵州大众生活" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/bf9748621442157d2a9e.jpg?v=1798387814315&from=source" x-bitrate="594kbps" x-resolution="640x360" group-title="音乐综艺",贵州大众生活【贵州】
+http://ytwwtp.vicp.net:1905/proxy/gzstv-life.m3u8
+#EXTINF:-1 tvg-id="贵州大众生活" tvg-name="贵州大众生活" tvg-logo="http://139.155.176.95:1905/logo-cache/bf9748621442157d2a9e.jpg?v=1798215003216&from=source" x-bitrate="575kbps" x-resolution="640x360" group-title="音乐综艺",贵州大众生活【贵州】
+http://139.155.176.95:1905/proxy/gzstv-life.m3u8
+#EXTINF:-1 tvg-id="贵州大众生活" tvg-name="贵州大众生活" tvg-logo="http://a.shushan.win:1905/logo-cache/bf9748621442157d2a9e.jpg?v=1797549218615&from=source" x-bitrate="583kbps" x-resolution="640x360" group-title="音乐综艺",贵州大众生活【贵州】
+http://a.shushan.win:1905/proxy/gzstv-life.m3u8
 #EXTINF:-1 tvg-name="贵州-3" x-bitrate="6500kbps" x-resolution="480x320" group-title="地方频道",贵州-3
 http://111.122.65.130:4000/rtp/238.255.2.183:5999
 #EXTINF:-1 tvg-name="贵州-3" x-bitrate="6500kbps" x-resolution="480x320" group-title="地方频道",贵州-3
@@ -168,84 +172,96 @@ http://111.122.65.130:4000/rtp/238.255.2.159:5999
 http://111.122.65.130:4000/rtp/238.255.2.200:5999
 #EXTINF:-1 tvg-name="贵州大众" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",贵州大众
 http://xzh.gzoa.top:8881/rtp/238.255.2.4:5999
+#EXTINF:-1 tvg-id="贵州法制频道" tvg-name="贵州法制" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/贵州法制频道.png" x-bitrate="560kbps" x-resolution="1280x720" group-title="地方频道",贵州法制频道
+https://qnhi-hls.gzstv.com/livegztv-hi/CH05_hi.m3u8
 #EXTINF:-1 tvg-name="贵州公共" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",贵州公共
 http://xzh.gzoa.top:8881/rtp/238.255.2.2:5999
 #EXTINF:-1 tvg-name="贵州公共" x-bitrate="8200kbps" x-resolution="640x360" group-title="地方频道",贵州公共
 http://8.138.7.223/so/tool/live/20261205081917_00010.m3u8
-#EXTINF:-1 tvg-name="贵州公共" x-bitrate="1489kbps" x-resolution="1280x720" group-title="地方频道",贵州公共
+#EXTINF:-1 tvg-name="贵州公共" x-bitrate="1673kbps" x-resolution="1280x720" group-title="地方频道",贵州公共
 https://qnhi-hls.gzstv.com/livegztv-hi/CH02_hi.m3u8
-#EXTINF:-1 tvg-id="贵州公共" tvg-name="贵州公共" tvg-logo="http://39.108.121.82:7004/logo-cache/5d6c3c2e3d150a2aab57.jpg?v=1797946277375&from=source" x-bitrate="586kbps" x-resolution="640x360" group-title="地方频道",贵州公共【贵州】
-http://39.108.121.82:7004/proxy/gzstv-public.m3u8
-#EXTINF:-1 tvg-id="贵州公共" tvg-name="贵州公共" tvg-logo="http://116.230.255.241:4010/logo-cache/5d6c3c2e3d150a2aab57.jpg?v=1797868222584&from=source" x-bitrate="566kbps" x-resolution="640x360" group-title="地方频道",贵州公共【贵州】
-http://116.230.255.241:4010/proxy/gzstv-public.m3u8
-#EXTINF:-1 tvg-id="贵州公共" tvg-name="贵州公共" tvg-logo="http://106.54.17.86:1905/logo-cache/5d6c3c2e3d150a2aab57.jpg?v=1798027694910&from=source" x-bitrate="585kbps" x-resolution="640x360" group-title="地方频道",贵州公共【贵州】
-http://106.54.17.86:1905/proxy/gzstv-public.m3u8
+#EXTINF:-1 tvg-id="贵州公共" tvg-name="贵州公共" tvg-logo="http://a.shushan.win:1905/logo-cache/5d6c3c2e3d150a2aab57.jpg?v=1797549218615&from=source" x-bitrate="577kbps" x-resolution="640x360" group-title="地方频道",贵州公共【贵州】
+http://a.shushan.win:1905/proxy/gzstv-public.m3u8
 #EXTINF:-1 tvg-id="贵州公共" tvg-name="贵州公共" tvg-logo="http://139.155.176.95:1905/logo-cache/5d6c3c2e3d150a2aab57.jpg?v=1798215003216&from=source" x-bitrate="571kbps" x-resolution="640x360" group-title="地方频道",贵州公共【贵州】
 http://139.155.176.95:1905/proxy/gzstv-public.m3u8
-#EXTINF:-1 tvg-id="贵州公共" tvg-name="贵州公共" tvg-logo="http://1.14.201.195:1905/logo-cache/5d6c3c2e3d150a2aab57.jpg?v=1797833342207&from=source" x-bitrate="581kbps" x-resolution="640x360" group-title="地方频道",贵州公共【贵州】
-http://1.14.201.195:1905/proxy/gzstv-public.m3u8
-#EXTINF:-1 tvg-id="贵州公共" tvg-name="贵州公共" tvg-logo="http://114.66.28.184:28804/logo-cache/5d6c3c2e3d150a2aab57.jpg?v=1798265323164&from=source" x-bitrate="562kbps" x-resolution="640x360" group-title="地方频道",贵州公共【贵州】
+#EXTINF:-1 tvg-id="贵州公共" tvg-name="贵州公共" tvg-logo="http://114.66.28.184:28804/logo-cache/5d6c3c2e3d150a2aab57.jpg?v=1798265323164&from=source" x-bitrate="569kbps" x-resolution="640x360" group-title="地方频道",贵州公共【贵州】
 http://114.66.28.184:28804/proxy/gzstv-public.m3u8
+#EXTINF:-1 tvg-id="贵州公共" tvg-name="贵州公共" tvg-logo="http://106.54.17.86:1905/logo-cache/5d6c3c2e3d150a2aab57.jpg?v=1798027694910&from=source" x-bitrate="585kbps" x-resolution="640x360" group-title="地方频道",贵州公共【贵州】
+http://106.54.17.86:1905/proxy/gzstv-public.m3u8
 #EXTINF:-1 tvg-id="贵州公共" tvg-name="贵州公共" tvg-logo="http://119.3.157.228:1905/logo-cache/5d6c3c2e3d150a2aab57.jpg?v=1798387814087&from=source" x-bitrate="570kbps" x-resolution="640x360" group-title="地方频道",贵州公共【贵州】
 http://119.3.157.228:1905/proxy/gzstv-public.m3u8
+#EXTINF:-1 tvg-id="贵州公共" tvg-name="贵州公共" tvg-logo="http://1.14.201.195:1905/logo-cache/5d6c3c2e3d150a2aab57.jpg?v=1798438142246&from=source" x-bitrate="581kbps" x-resolution="640x360" group-title="地方频道",贵州公共【贵州】
+http://1.14.201.195:1905/proxy/gzstv-public.m3u8
+#EXTINF:-1 tvg-id="贵州公共" tvg-name="贵州公共" tvg-logo="http://116.230.255.241:4010/logo-cache/5d6c3c2e3d150a2aab57.jpg?v=1798473024382&from=source" x-bitrate="566kbps" x-resolution="640x360" group-title="地方频道",贵州公共【贵州】
+http://116.230.255.241:4010/proxy/gzstv-public.m3u8
+#EXTINF:-1 tvg-id="贵州公共" tvg-name="贵州公共" tvg-logo="http://39.108.121.82:7004/logo-cache/5d6c3c2e3d150a2aab57.jpg?v=1797946277375&from=source" x-bitrate="586kbps" x-resolution="640x360" group-title="地方频道",贵州公共【贵州】
+http://39.108.121.82:7004/proxy/gzstv-public.m3u8
 #EXTINF:-1 tvg-id="贵州公共" tvg-name="贵州公共" tvg-logo="http://123.115.207.84:5001/logo-cache/5d6c3c2e3d150a2aab57.jpg?v=1798115527328&from=source" x-bitrate="570kbps" x-resolution="640x360" group-title="地方频道",贵州公共【贵州】
 http://123.115.207.84:5001/proxy/gzstv-public.m3u8
 #EXTINF:-1 tvg-id="贵州公共" tvg-name="贵州公共" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E8%B4%B5%E5%B7%9E%E5%85%AC%E5%85%B1.png" x-bitrate="575kbps" x-resolution="640x360" group-title="地方频道",贵州公共【贵州】
 http://115.29.242.38:9008/proxy/gzstv-public.m3u8
+#EXTINF:-1 tvg-id="贵州公共" tvg-name="贵州公共" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/5d6c3c2e3d150a2aab57.jpg?v=1798387814315&from=source" x-bitrate="574kbps" x-resolution="640x360" group-title="地方频道",贵州公共【贵州】
+http://ytwwtp.vicp.net:1905/proxy/gzstv-public.m3u8
 #EXTINF:-1 tvg-id="贵州公共" tvg-name="贵州公共" tvg-logo="http://43.155.30.104:31524/logo-cache/5d6c3c2e3d150a2aab57.jpg?v=1798016678980&from=source" x-bitrate="591kbps" x-resolution="640x360" group-title="地方频道",贵州公共【贵州】
 http://43.155.30.104:31524/proxy/gzstv-public.m3u8
-#EXTINF:-1 tvg-id="贵州公共" tvg-name="贵州公共" tvg-logo="http://a.shushan.win:1905/logo-cache/5d6c3c2e3d150a2aab57.jpg?v=1797549218615&from=source" x-bitrate="577kbps" x-resolution="640x360" group-title="地方频道",贵州公共【贵州】
-http://a.shushan.win:1905/proxy/gzstv-public.m3u8
-#EXTINF:-1 tvg-id="贵州公共" tvg-name="贵州公共" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/5d6c3c2e3d150a2aab57.jpg?v=1798387814315&from=source" x-bitrate="547kbps" x-resolution="640x360" group-title="地方频道",贵州公共【贵州】
-http://ytwwtp.vicp.net:1905/proxy/gzstv-public.m3u8
+#EXTINF:-1 tvg-id="贵州公共" tvg-name="贵州公共" tvg-logo="https://tv.ygo233.top/logo-cache/5d6c3c2e3d150a2aab57.jpg?v=1797879794991&from=source" x-bitrate="544kbps" x-resolution="640x360" group-title="地方频道",贵州公共【贵州】
+https://tv.ygo233.top/proxy/gzstv-public.m3u8
 #EXTINF:-1 tvg-name="贵州经济" x-bitrate="8200kbps" x-resolution="640x360" group-title="地方频道",贵州经济
 http://8.138.7.223/so/tool/live/20261205081917_00014.m3u8
-#EXTINF:-1 tvg-id="贵州经济" tvg-name="贵州经济" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/0950e7ccbec673cca7b7.jpg?v=1798387814315&from=source" x-bitrate="615kbps" x-resolution="640x360" group-title="地方频道",贵州经济【贵州】
-http://ytwwtp.vicp.net:1905/proxy/gzstv-economy.m3u8
-#EXTINF:-1 tvg-id="贵州经济" tvg-name="贵州经济" tvg-logo="http://106.54.17.86:1905/logo-cache/0950e7ccbec673cca7b7.jpg?v=1798027694910&from=source" x-bitrate="676kbps" x-resolution="640x360" group-title="地方频道",贵州经济【贵州】
-http://106.54.17.86:1905/proxy/gzstv-economy.m3u8
-#EXTINF:-1 tvg-id="贵州经济" tvg-name="贵州经济" tvg-logo="http://1.14.201.195:1905/logo-cache/0950e7ccbec673cca7b7.jpg?v=1797833342207&from=source" x-bitrate="913kbps" x-resolution="640x360" group-title="地方频道",贵州经济【贵州】
-http://1.14.201.195:1905/proxy/gzstv-economy.m3u8
 #EXTINF:-1 tvg-id="贵州经济" tvg-name="贵州经济" tvg-logo="http://114.66.28.184:28804/logo-cache/0950e7ccbec673cca7b7.jpg?v=1798265323164&from=source" x-bitrate="931kbps" x-resolution="640x360" group-title="地方频道",贵州经济【贵州】
 http://114.66.28.184:28804/proxy/gzstv-economy.m3u8
-#EXTINF:-1 tvg-id="贵州经济" tvg-name="贵州经济" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E8%B4%B5%E5%B7%9E%E7%BB%8F%E6%B5%8E.png" x-bitrate="781kbps" x-resolution="640x360" group-title="地方频道",贵州经济【贵州】
-http://115.29.242.38:9008/proxy/gzstv-economy.m3u8
-#EXTINF:-1 tvg-id="贵州经济" tvg-name="贵州经济" tvg-logo="http://123.115.207.84:5001/logo-cache/0950e7ccbec673cca7b7.jpg?v=1798115527328&from=source" x-bitrate="702kbps" x-resolution="640x360" group-title="地方频道",贵州经济【贵州】
-http://123.115.207.84:5001/proxy/gzstv-economy.m3u8
-#EXTINF:-1 tvg-id="贵州经济" tvg-name="贵州经济" tvg-logo="http://116.230.255.241:4010/logo-cache/0950e7ccbec673cca7b7.jpg?v=1797868222584&from=source" x-bitrate="968kbps" x-resolution="640x360" group-title="地方频道",贵州经济【贵州】
-http://116.230.255.241:4010/proxy/gzstv-economy.m3u8
 #EXTINF:-1 tvg-id="贵州经济" tvg-name="贵州经济" tvg-logo="http://139.155.176.95:1905/logo-cache/0950e7ccbec673cca7b7.jpg?v=1798215003216&from=source" x-bitrate="879kbps" x-resolution="640x360" group-title="地方频道",贵州经济【贵州】
 http://139.155.176.95:1905/proxy/gzstv-economy.m3u8
-#EXTINF:-1 tvg-id="贵州经济" tvg-name="贵州经济" tvg-logo="http://39.108.121.82:7004/logo-cache/0950e7ccbec673cca7b7.jpg?v=1797946277375&from=source" x-bitrate="676kbps" x-resolution="640x360" group-title="地方频道",贵州经济【贵州】
-http://39.108.121.82:7004/proxy/gzstv-economy.m3u8
-#EXTINF:-1 tvg-id="贵州经济" tvg-name="贵州经济" tvg-logo="http://a.shushan.win:1905/logo-cache/0950e7ccbec673cca7b7.jpg?v=1797549218615&from=source" x-bitrate="859kbps" x-resolution="640x360" group-title="地方频道",贵州经济【贵州】
-http://a.shushan.win:1905/proxy/gzstv-economy.m3u8
 #EXTINF:-1 tvg-id="贵州经济" tvg-name="贵州经济" tvg-logo="http://43.155.30.104:31524/logo-cache/0950e7ccbec673cca7b7.jpg?v=1798016678980&from=source" x-bitrate="494kbps" x-resolution="640x360" group-title="地方频道",贵州经济【贵州】
 http://43.155.30.104:31524/proxy/gzstv-economy.m3u8
-#EXTINF:-1 tvg-id="贵州经济频道" tvg-name="贵州经济生活" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/贵州经济频道.png" x-bitrate="696kbps" x-resolution="1280x720" group-title="地方频道",贵州经济频道
+#EXTINF:-1 tvg-id="贵州经济" tvg-name="贵州经济" tvg-logo="http://39.108.121.82:7004/logo-cache/0950e7ccbec673cca7b7.jpg?v=1797946277375&from=source" x-bitrate="676kbps" x-resolution="640x360" group-title="地方频道",贵州经济【贵州】
+http://39.108.121.82:7004/proxy/gzstv-economy.m3u8
+#EXTINF:-1 tvg-id="贵州经济" tvg-name="贵州经济" tvg-logo="http://1.14.201.195:1905/logo-cache/0950e7ccbec673cca7b7.jpg?v=1798438142246&from=source" x-bitrate="913kbps" x-resolution="640x360" group-title="地方频道",贵州经济【贵州】
+http://1.14.201.195:1905/proxy/gzstv-economy.m3u8
+#EXTINF:-1 tvg-id="贵州经济" tvg-name="贵州经济" tvg-logo="http://106.54.17.86:1905/logo-cache/0950e7ccbec673cca7b7.jpg?v=1798027694910&from=source" x-bitrate="676kbps" x-resolution="640x360" group-title="地方频道",贵州经济【贵州】
+http://106.54.17.86:1905/proxy/gzstv-economy.m3u8
+#EXTINF:-1 tvg-id="贵州经济" tvg-name="贵州经济" tvg-logo="http://123.115.207.84:5001/logo-cache/0950e7ccbec673cca7b7.jpg?v=1798115527328&from=source" x-bitrate="702kbps" x-resolution="640x360" group-title="地方频道",贵州经济【贵州】
+http://123.115.207.84:5001/proxy/gzstv-economy.m3u8
+#EXTINF:-1 tvg-id="贵州经济" tvg-name="贵州经济" tvg-logo="http://116.230.255.241:4010/logo-cache/0950e7ccbec673cca7b7.jpg?v=1798473024382&from=source" x-bitrate="968kbps" x-resolution="640x360" group-title="地方频道",贵州经济【贵州】
+http://116.230.255.241:4010/proxy/gzstv-economy.m3u8
+#EXTINF:-1 tvg-id="贵州经济" tvg-name="贵州经济" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E8%B4%B5%E5%B7%9E%E7%BB%8F%E6%B5%8E.png" x-bitrate="781kbps" x-resolution="640x360" group-title="地方频道",贵州经济【贵州】
+http://115.29.242.38:9008/proxy/gzstv-economy.m3u8
+#EXTINF:-1 tvg-id="贵州经济" tvg-name="贵州经济" tvg-logo="http://a.shushan.win:1905/logo-cache/0950e7ccbec673cca7b7.jpg?v=1797549218615&from=source" x-bitrate="859kbps" x-resolution="640x360" group-title="地方频道",贵州经济【贵州】
+http://a.shushan.win:1905/proxy/gzstv-economy.m3u8
+#EXTINF:-1 tvg-id="贵州经济" tvg-name="贵州经济" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E8%B4%B5%E5%B7%9E%E7%BB%8F%E6%B5%8E.png" x-bitrate="354kbps" x-resolution="640x360" group-title="地方频道",贵州经济【贵州】
+http://180.130.116.166:8110/proxy/gzstv-economy.m3u8
+#EXTINF:-1 tvg-id="贵州经济" tvg-name="贵州经济" tvg-logo="https://tv.ygo233.top/logo-cache/0950e7ccbec673cca7b7.jpg?v=1797879794991&from=source" x-bitrate="433kbps" x-resolution="640x360" group-title="地方频道",贵州经济【贵州】
+https://tv.ygo233.top/proxy/gzstv-economy.m3u8
+#EXTINF:-1 tvg-id="贵州经济频道" tvg-name="贵州经济生活" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/贵州经济频道.png" x-bitrate="1003kbps" x-resolution="1280x720" group-title="地方频道",贵州经济频道
 https://qnhi-hls.gzstv.com/livegztv-hi/CH09_hi.m3u8
 #EXTINF:-1 tvg-name="贵州生态乡村" x-bitrate="8200kbps" x-resolution="640x360" group-title="地方频道",贵州生态乡村
 http://8.138.7.223/so/tool/live/20261205081917_00013.m3u8
-#EXTINF:-1 tvg-id="贵州生态乡村" tvg-name="贵州生态乡村" tvg-logo="http://116.230.255.241:4010/logo-cache/6974c96676d03190ba75.jpg?v=1797868222584&from=source" x-bitrate="366kbps" x-resolution="640x360" group-title="地方频道",贵州生态乡村【贵州】
-http://116.230.255.241:4010/proxy/gzstv-eco-rural.m3u8
-#EXTINF:-1 tvg-id="贵州生态乡村" tvg-name="贵州生态乡村" tvg-logo="http://114.66.28.184:28804/logo-cache/6974c96676d03190ba75.jpg?v=1798265323164&from=source" x-bitrate="366kbps" x-resolution="640x360" group-title="地方频道",贵州生态乡村【贵州】
+#EXTINF:-1 tvg-id="贵州生态乡村" tvg-name="贵州生态乡村" tvg-logo="http://119.3.157.228:1905/logo-cache/6974c96676d03190ba75.jpg?v=1798387814087&from=source" x-bitrate="846kbps" x-resolution="640x360" group-title="地方频道",贵州生态乡村【贵州】
+http://119.3.157.228:1905/proxy/gzstv-eco-rural.m3u8
+#EXTINF:-1 tvg-id="贵州生态乡村" tvg-name="贵州生态乡村" tvg-logo="http://114.66.28.184:28804/logo-cache/6974c96676d03190ba75.jpg?v=1798265323164&from=source" x-bitrate="846kbps" x-resolution="640x360" group-title="地方频道",贵州生态乡村【贵州】
 http://114.66.28.184:28804/proxy/gzstv-eco-rural.m3u8
-#EXTINF:-1 tvg-id="贵州生态乡村" tvg-name="贵州生态乡村" tvg-logo="http://a.shushan.win:1905/logo-cache/6974c96676d03190ba75.jpg?v=1797549218615&from=source" x-bitrate="555kbps" x-resolution="640x360" group-title="地方频道",贵州生态乡村【贵州】
-http://a.shushan.win:1905/proxy/gzstv-eco-rural.m3u8
+#EXTINF:-1 tvg-id="贵州生态乡村" tvg-name="贵州生态乡村" tvg-logo="http://139.155.176.95:1905/logo-cache/6974c96676d03190ba75.jpg?v=1798215003216&from=source" x-bitrate="878kbps" x-resolution="640x360" group-title="地方频道",贵州生态乡村【贵州】
+http://139.155.176.95:1905/proxy/gzstv-eco-rural.m3u8
+#EXTINF:-1 tvg-id="贵州生态乡村" tvg-name="贵州生态乡村" tvg-logo="http://1.14.201.195:1905/logo-cache/6974c96676d03190ba75.jpg?v=1798438142246&from=source" x-bitrate="708kbps" x-resolution="640x360" group-title="地方频道",贵州生态乡村【贵州】
+http://1.14.201.195:1905/proxy/gzstv-eco-rural.m3u8
 #EXTINF:-1 tvg-id="贵州生态乡村" tvg-name="贵州生态乡村" tvg-logo="http://106.54.17.86:1905/logo-cache/6974c96676d03190ba75.jpg?v=1798027694910&from=source" x-bitrate="653kbps" x-resolution="640x360" group-title="地方频道",贵州生态乡村【贵州】
 http://106.54.17.86:1905/proxy/gzstv-eco-rural.m3u8
-#EXTINF:-1 tvg-id="贵州生态乡村" tvg-name="贵州生态乡村" tvg-logo="http://123.115.207.84:5001/logo-cache/6974c96676d03190ba75.jpg?v=1798115527328&from=source" x-bitrate="540kbps" x-resolution="640x360" group-title="地方频道",贵州生态乡村【贵州】
+#EXTINF:-1 tvg-id="贵州生态乡村" tvg-name="贵州生态乡村" tvg-logo="http://123.115.207.84:5001/logo-cache/6974c96676d03190ba75.jpg?v=1798115527328&from=source" x-bitrate="878kbps" x-resolution="640x360" group-title="地方频道",贵州生态乡村【贵州】
 http://123.115.207.84:5001/proxy/gzstv-eco-rural.m3u8
-#EXTINF:-1 tvg-id="贵州生态乡村" tvg-name="贵州生态乡村" tvg-logo="http://119.3.157.228:1905/logo-cache/6974c96676d03190ba75.jpg?v=1798387814087&from=source" x-bitrate="540kbps" x-resolution="640x360" group-title="地方频道",贵州生态乡村【贵州】
-http://119.3.157.228:1905/proxy/gzstv-eco-rural.m3u8
-#EXTINF:-1 tvg-id="贵州生态乡村" tvg-name="贵州生态乡村" tvg-logo="http://1.14.201.195:1905/logo-cache/6974c96676d03190ba75.jpg?v=1797833342207&from=source" x-bitrate="610kbps" x-resolution="640x360" group-title="地方频道",贵州生态乡村【贵州】
-http://1.14.201.195:1905/proxy/gzstv-eco-rural.m3u8
-#EXTINF:-1 tvg-id="贵州生态乡村" tvg-name="贵州生态乡村" tvg-logo="http://139.155.176.95:1905/logo-cache/6974c96676d03190ba75.jpg?v=1798215003216&from=source" x-bitrate="653kbps" x-resolution="640x360" group-title="地方频道",贵州生态乡村【贵州】
-http://139.155.176.95:1905/proxy/gzstv-eco-rural.m3u8
-#EXTINF:-1 tvg-id="贵州生态乡村" tvg-name="贵州生态乡村" tvg-logo="http://39.108.121.82:7004/logo-cache/6974c96676d03190ba75.jpg?v=1797946277375&from=source" x-bitrate="411kbps" x-resolution="640x360" group-title="地方频道",贵州生态乡村【贵州】
+#EXTINF:-1 tvg-id="贵州生态乡村" tvg-name="贵州生态乡村" tvg-logo="http://39.108.121.82:7004/logo-cache/6974c96676d03190ba75.jpg?v=1797946277375&from=source" x-bitrate="465kbps" x-resolution="640x360" group-title="地方频道",贵州生态乡村【贵州】
 http://39.108.121.82:7004/proxy/gzstv-eco-rural.m3u8
-#EXTINF:-1 tvg-id="贵州生态乡村" tvg-name="贵州生态乡村" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/6974c96676d03190ba75.jpg?v=1798387814315&from=source" x-bitrate="672kbps" x-resolution="640x360" group-title="地方频道",贵州生态乡村【贵州】
-http://ytwwtp.vicp.net:1905/proxy/gzstv-eco-rural.m3u8
+#EXTINF:-1 tvg-id="贵州生态乡村" tvg-name="贵州生态乡村" tvg-logo="http://43.155.30.104:31524/logo-cache/6974c96676d03190ba75.jpg?v=1798016678980&from=source" x-bitrate="296kbps" x-resolution="640x360" group-title="地方频道",贵州生态乡村【贵州】
+http://43.155.30.104:31524/proxy/gzstv-eco-rural.m3u8
+#EXTINF:-1 tvg-id="贵州生态乡村" tvg-name="贵州生态乡村" tvg-logo="http://a.shushan.win:1905/logo-cache/6974c96676d03190ba75.jpg?v=1797549218615&from=source" x-bitrate="555kbps" x-resolution="640x360" group-title="地方频道",贵州生态乡村【贵州】
+http://a.shushan.win:1905/proxy/gzstv-eco-rural.m3u8
+#EXTINF:-1 tvg-id="贵州生态乡村" tvg-name="贵州生态乡村" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E8%B4%B5%E5%B7%9E%E7%94%9F%E6%80%81%E4%B9%A1%E6%9D%91.png" x-bitrate="321kbps" x-resolution="640x360" group-title="地方频道",贵州生态乡村【贵州】
+http://115.29.242.38:9008/proxy/gzstv-eco-rural.m3u8
+#EXTINF:-1 tvg-id="贵州生态乡村" tvg-name="贵州生态乡村" tvg-logo="http://116.230.255.241:4010/logo-cache/6974c96676d03190ba75.jpg?v=1798473024382&from=source" x-bitrate="679kbps" x-resolution="640x360" group-title="地方频道",贵州生态乡村【贵州】
+http://116.230.255.241:4010/proxy/gzstv-eco-rural.m3u8
+#EXTINF:-1 tvg-id="贵州生态乡村" tvg-name="贵州生态乡村" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E8%B4%B5%E5%B7%9E%E7%94%9F%E6%80%81%E4%B9%A1%E6%9D%91.png" x-bitrate="319kbps" x-resolution="640x360" group-title="地方频道",贵州生态乡村【贵州】
+http://180.130.116.166:8110/proxy/gzstv-eco-rural.m3u8
+#EXTINF:-1 tvg-id="贵州生态乡村" tvg-name="贵州生态乡村" tvg-logo="https://tv.ygo233.top/logo-cache/6974c96676d03190ba75.jpg?v=1797879794991&from=source" x-bitrate="321kbps" x-resolution="640x360" group-title="地方频道",贵州生态乡村【贵州】
+https://tv.ygo233.top/proxy/gzstv-eco-rural.m3u8
 #EXTINF:-1 tvg-name="贵州天元围棋" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/天元围棋.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",贵州天元围棋
 http://ddns.55682750.xyz:18888/udp/239.94.1.152:5140
 #EXTINF:-1 tvg-name="贵州天元围棋" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/天元围棋.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",贵州天元围棋
@@ -262,68 +278,76 @@ http://xzh.gzoa.top:8881/rtp/238.255.2.117:5999
 http://111.122.65.130:4000/rtp/238.255.2.117:5999
 #EXTINF:-1 tvg-name="贵州移动电视" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/贵州移动电视.png" x-bitrate="8200kbps" x-resolution="640x360" group-title="地方频道",贵州移动电视
 http://8.138.7.223/so/tool/live/20261205081917_00015.m3u8
+#EXTINF:-1 tvg-id="贵州移动电视" tvg-name="贵州移动电视" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/贵州移动电视.png" x-bitrate="1483kbps" x-resolution="1280x720" group-title="地方频道",贵州移动电视
+https://qnhi-hls.gzstv.com/livegztv-hi/CH13_hi.m3u8
 #EXTINF:-1 tvg-id="贵州移动电视" tvg-name="贵州移动电视" tvg-logo="http://39.108.121.82:7004/logo-cache/8f5362c517436ce1f15d.jpg?v=1797946277375&from=source" x-bitrate="518kbps" x-resolution="640x360" group-title="地方频道",贵州移动电视【贵州】
 http://39.108.121.82:7004/proxy/gzstv-mobile.m3u8
 #EXTINF:-1 tvg-id="贵州移动电视" tvg-name="贵州移动电视" tvg-logo="http://139.155.176.95:1905/logo-cache/8f5362c517436ce1f15d.jpg?v=1798215003216&from=source" x-bitrate="506kbps" x-resolution="640x360" group-title="地方频道",贵州移动电视【贵州】
 http://139.155.176.95:1905/proxy/gzstv-mobile.m3u8
-#EXTINF:-1 tvg-id="贵州移动电视" tvg-name="贵州移动电视" tvg-logo="http://1.14.201.195:1905/logo-cache/8f5362c517436ce1f15d.jpg?v=1797833342207&from=source" x-bitrate="499kbps" x-resolution="640x360" group-title="地方频道",贵州移动电视【贵州】
-http://1.14.201.195:1905/proxy/gzstv-mobile.m3u8
-#EXTINF:-1 tvg-id="贵州移动电视" tvg-name="贵州移动电视" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/8f5362c517436ce1f15d.jpg?v=1798387814315&from=source" x-bitrate="499kbps" x-resolution="640x360" group-title="地方频道",贵州移动电视【贵州】
-http://ytwwtp.vicp.net:1905/proxy/gzstv-mobile.m3u8
-#EXTINF:-1 tvg-id="贵州移动电视" tvg-name="贵州移动电视" tvg-logo="http://106.54.17.86:1905/logo-cache/8f5362c517436ce1f15d.jpg?v=1798027694910&from=source" x-bitrate="506kbps" x-resolution="640x360" group-title="地方频道",贵州移动电视【贵州】
-http://106.54.17.86:1905/proxy/gzstv-mobile.m3u8
 #EXTINF:-1 tvg-id="贵州移动电视" tvg-name="贵州移动电视" tvg-logo="http://123.115.207.84:5001/logo-cache/8f5362c517436ce1f15d.jpg?v=1798115527328&from=source" x-bitrate="506kbps" x-resolution="640x360" group-title="地方频道",贵州移动电视【贵州】
 http://123.115.207.84:5001/proxy/gzstv-mobile.m3u8
-#EXTINF:-1 tvg-id="贵州移动电视" tvg-name="贵州移动电视" tvg-logo="http://116.230.255.241:4010/logo-cache/8f5362c517436ce1f15d.jpg?v=1797868222584&from=source" x-bitrate="481kbps" x-resolution="640x360" group-title="地方频道",贵州移动电视【贵州】
-http://116.230.255.241:4010/proxy/gzstv-mobile.m3u8
-#EXTINF:-1 tvg-id="贵州移动电视" tvg-name="贵州移动电视" tvg-logo="http://114.66.28.184:28804/logo-cache/8f5362c517436ce1f15d.jpg?v=1798265323164&from=source" x-bitrate="487kbps" x-resolution="640x360" group-title="地方频道",贵州移动电视【贵州】
-http://114.66.28.184:28804/proxy/gzstv-mobile.m3u8
-#EXTINF:-1 tvg-id="贵州移动电视" tvg-name="贵州移动电视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E8%B4%B5%E5%B7%9E%E7%A7%BB%E5%8A%A8%E7%94%B5%E8%A7%86.png" x-bitrate="473kbps" x-resolution="640x360" group-title="地方频道",贵州移动电视【贵州】
-http://115.29.242.38:9008/proxy/gzstv-mobile.m3u8
 #EXTINF:-1 tvg-id="贵州移动电视" tvg-name="贵州移动电视" tvg-logo="http://119.3.157.228:1905/logo-cache/8f5362c517436ce1f15d.jpg?v=1798387814087&from=source" x-bitrate="454kbps" x-resolution="640x360" group-title="地方频道",贵州移动电视【贵州】
 http://119.3.157.228:1905/proxy/gzstv-mobile.m3u8
+#EXTINF:-1 tvg-id="贵州移动电视" tvg-name="贵州移动电视" tvg-logo="http://114.66.28.184:28804/logo-cache/8f5362c517436ce1f15d.jpg?v=1798265323164&from=source" x-bitrate="487kbps" x-resolution="640x360" group-title="地方频道",贵州移动电视【贵州】
+http://114.66.28.184:28804/proxy/gzstv-mobile.m3u8
+#EXTINF:-1 tvg-id="贵州移动电视" tvg-name="贵州移动电视" tvg-logo="http://1.14.201.195:1905/logo-cache/8f5362c517436ce1f15d.jpg?v=1798438142246&from=source" x-bitrate="499kbps" x-resolution="640x360" group-title="地方频道",贵州移动电视【贵州】
+http://1.14.201.195:1905/proxy/gzstv-mobile.m3u8
 #EXTINF:-1 tvg-id="贵州移动电视" tvg-name="贵州移动电视" tvg-logo="http://43.155.30.104:31524/logo-cache/8f5362c517436ce1f15d.jpg?v=1798016678980&from=source" x-bitrate="494kbps" x-resolution="640x360" group-title="地方频道",贵州移动电视【贵州】
 http://43.155.30.104:31524/proxy/gzstv-mobile.m3u8
+#EXTINF:-1 tvg-id="贵州移动电视" tvg-name="贵州移动电视" tvg-logo="http://116.230.255.241:4010/logo-cache/8f5362c517436ce1f15d.jpg?v=1798473024382&from=source" x-bitrate="481kbps" x-resolution="640x360" group-title="地方频道",贵州移动电视【贵州】
+http://116.230.255.241:4010/proxy/gzstv-mobile.m3u8
+#EXTINF:-1 tvg-id="贵州移动电视" tvg-name="贵州移动电视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E8%B4%B5%E5%B7%9E%E7%A7%BB%E5%8A%A8%E7%94%B5%E8%A7%86.png" x-bitrate="473kbps" x-resolution="640x360" group-title="地方频道",贵州移动电视【贵州】
+http://115.29.242.38:9008/proxy/gzstv-mobile.m3u8
 #EXTINF:-1 tvg-id="贵州移动电视" tvg-name="贵州移动电视" tvg-logo="http://a.shushan.win:1905/logo-cache/8f5362c517436ce1f15d.jpg?v=1797549218615&from=source" x-bitrate="506kbps" x-resolution="640x360" group-title="地方频道",贵州移动电视【贵州】
 http://a.shushan.win:1905/proxy/gzstv-mobile.m3u8
+#EXTINF:-1 tvg-id="贵州移动电视" tvg-name="贵州移动电视" tvg-logo="http://106.54.17.86:1905/logo-cache/8f5362c517436ce1f15d.jpg?v=1798027694910&from=source" x-bitrate="506kbps" x-resolution="640x360" group-title="地方频道",贵州移动电视【贵州】
+http://106.54.17.86:1905/proxy/gzstv-mobile.m3u8
 #EXTINF:-1 tvg-id="贵州移动电视" tvg-name="贵州移动电视" tvg-logo="http://120.33.232.246:5000/logo-cache/8f5362c517436ce1f15d.jpg?v=1798241561864&from=source" x-bitrate="486kbps" x-resolution="640x360" group-title="地方频道",贵州移动电视【贵州】
 http://120.33.232.246:5000/proxy/gzstv-mobile.m3u8
+#EXTINF:-1 tvg-id="贵州移动电视" tvg-name="贵州移动电视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E8%B4%B5%E5%B7%9E%E7%A7%BB%E5%8A%A8%E7%94%B5%E8%A7%86.png" x-bitrate="472kbps" x-resolution="640x360" group-title="地方频道",贵州移动电视【贵州】
+http://180.130.116.166:8110/proxy/gzstv-mobile.m3u8
+#EXTINF:-1 tvg-id="贵州移动电视" tvg-name="贵州移动电视" tvg-logo="https://tv.ygo233.top/logo-cache/8f5362c517436ce1f15d.jpg?v=1797879794991&from=source" x-bitrate="490kbps" x-resolution="640x360" group-title="地方频道",贵州移动电视【贵州】
+https://tv.ygo233.top/proxy/gzstv-mobile.m3u8
 #EXTINF:-1 tvg-name="贵州影视" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",贵州影视
 http://xzh.gzoa.top:8881/rtp/238.255.2.3:5999
 #EXTINF:-1 tvg-name="贵州影视文艺" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/贵州影视文艺.png" x-bitrate="8200kbps" x-resolution="640x360" group-title="地方频道",贵州影视文艺
 http://8.138.7.223/so/tool/live/20261205081917_00011.m3u8
-#EXTINF:-1 tvg-id="贵州影视文艺" tvg-name="贵州影视文艺" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/贵州影视文艺.png" x-bitrate="1569kbps" x-resolution="1280x720" group-title="地方频道",贵州影视文艺
+#EXTINF:-1 tvg-id="贵州影视文艺" tvg-name="贵州影视文艺" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/贵州影视文艺.png" x-bitrate="1734kbps" x-resolution="1280x720" group-title="地方频道",贵州影视文艺
 https://qnhi-hls.gzstv.com/livegztv-hi/CH03_hi.m3u8
-#EXTINF:-1 tvg-id="贵州影视文艺" tvg-name="贵州影视文艺" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E8%B4%B5%E5%B7%9E%E5%BD%B1%E8%A7%86%E6%96%87%E8%89%BA.png" x-bitrate="566kbps" x-resolution="640x360" group-title="地方频道",贵州影视文艺【贵州】
-http://115.29.242.38:9008/proxy/gzstv-film-arts.m3u8
-#EXTINF:-1 tvg-id="贵州影视文艺" tvg-name="贵州影视文艺" tvg-logo="http://116.230.255.241:4010/logo-cache/dab3de6aed27d1beb193.jpg?v=1797868222584&from=source" x-bitrate="578kbps" x-resolution="640x360" group-title="地方频道",贵州影视文艺【贵州】
-http://116.230.255.241:4010/proxy/gzstv-film-arts.m3u8
-#EXTINF:-1 tvg-id="贵州影视文艺" tvg-name="贵州影视文艺" tvg-logo="http://39.108.121.82:7004/logo-cache/dab3de6aed27d1beb193.jpg?v=1797946277375&from=source" x-bitrate="592kbps" x-resolution="640x360" group-title="地方频道",贵州影视文艺【贵州】
-http://39.108.121.82:7004/proxy/gzstv-film-arts.m3u8
 #EXTINF:-1 tvg-id="贵州影视文艺" tvg-name="贵州影视文艺" tvg-logo="http://123.115.207.84:5001/logo-cache/dab3de6aed27d1beb193.jpg?v=1798115527328&from=source" x-bitrate="592kbps" x-resolution="640x360" group-title="地方频道",贵州影视文艺【贵州】
 http://123.115.207.84:5001/proxy/gzstv-film-arts.m3u8
-#EXTINF:-1 tvg-id="贵州影视文艺" tvg-name="贵州影视文艺" tvg-logo="http://106.54.17.86:1905/logo-cache/dab3de6aed27d1beb193.jpg?v=1798027694910&from=source" x-bitrate="575kbps" x-resolution="640x360" group-title="地方频道",贵州影视文艺【贵州】
-http://106.54.17.86:1905/proxy/gzstv-film-arts.m3u8
-#EXTINF:-1 tvg-id="贵州影视文艺" tvg-name="贵州影视文艺" tvg-logo="http://1.14.201.195:1905/logo-cache/dab3de6aed27d1beb193.jpg?v=1797833342207&from=source" x-bitrate="577kbps" x-resolution="640x360" group-title="地方频道",贵州影视文艺【贵州】
-http://1.14.201.195:1905/proxy/gzstv-film-arts.m3u8
+#EXTINF:-1 tvg-id="贵州影视文艺" tvg-name="贵州影视文艺" tvg-logo="http://116.230.255.241:4010/logo-cache/dab3de6aed27d1beb193.jpg?v=1798473024382&from=source" x-bitrate="578kbps" x-resolution="640x360" group-title="地方频道",贵州影视文艺【贵州】
+http://116.230.255.241:4010/proxy/gzstv-film-arts.m3u8
 #EXTINF:-1 tvg-id="贵州影视文艺" tvg-name="贵州影视文艺" tvg-logo="http://114.66.28.184:28804/logo-cache/dab3de6aed27d1beb193.jpg?v=1798265323164&from=source" x-bitrate="578kbps" x-resolution="640x360" group-title="地方频道",贵州影视文艺【贵州】
 http://114.66.28.184:28804/proxy/gzstv-film-arts.m3u8
-#EXTINF:-1 tvg-id="贵州影视文艺" tvg-name="贵州影视文艺" tvg-logo="http://a.shushan.win:1905/logo-cache/dab3de6aed27d1beb193.jpg?v=1797549218615&from=source" x-bitrate="564kbps" x-resolution="640x360" group-title="地方频道",贵州影视文艺【贵州】
-http://a.shushan.win:1905/proxy/gzstv-film-arts.m3u8
-#EXTINF:-1 tvg-id="贵州影视文艺" tvg-name="贵州影视文艺" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/dab3de6aed27d1beb193.jpg?v=1798387814315&from=source" x-bitrate="573kbps" x-resolution="640x360" group-title="地方频道",贵州影视文艺【贵州】
-http://ytwwtp.vicp.net:1905/proxy/gzstv-film-arts.m3u8
-#EXTINF:-1 tvg-id="贵州影视文艺" tvg-name="贵州影视文艺" tvg-logo="http://43.155.30.104:31524/logo-cache/dab3de6aed27d1beb193.jpg?v=1797815086275&from=source" x-bitrate="592kbps" x-resolution="640x360" group-title="地方频道",贵州影视文艺【贵州】
-http://43.155.30.104:31524/proxy/gzstv-film-arts.m3u8
 #EXTINF:-1 tvg-id="贵州影视文艺" tvg-name="贵州影视文艺" tvg-logo="http://139.155.176.95:1905/logo-cache/dab3de6aed27d1beb193.jpg?v=1798215003216&from=source" x-bitrate="577kbps" x-resolution="640x360" group-title="地方频道",贵州影视文艺【贵州】
 http://139.155.176.95:1905/proxy/gzstv-film-arts.m3u8
+#EXTINF:-1 tvg-id="贵州影视文艺" tvg-name="贵州影视文艺" tvg-logo="http://43.155.30.104:31524/logo-cache/dab3de6aed27d1beb193.jpg?v=1798448679139&from=source" x-bitrate="592kbps" x-resolution="640x360" group-title="地方频道",贵州影视文艺【贵州】
+http://43.155.30.104:31524/proxy/gzstv-film-arts.m3u8
+#EXTINF:-1 tvg-id="贵州影视文艺" tvg-name="贵州影视文艺" tvg-logo="http://106.54.17.86:1905/logo-cache/dab3de6aed27d1beb193.jpg?v=1798027694910&from=source" x-bitrate="575kbps" x-resolution="640x360" group-title="地方频道",贵州影视文艺【贵州】
+http://106.54.17.86:1905/proxy/gzstv-film-arts.m3u8
+#EXTINF:-1 tvg-id="贵州影视文艺" tvg-name="贵州影视文艺" tvg-logo="http://1.14.201.195:1905/logo-cache/dab3de6aed27d1beb193.jpg?v=1798438142246&from=source" x-bitrate="577kbps" x-resolution="640x360" group-title="地方频道",贵州影视文艺【贵州】
+http://1.14.201.195:1905/proxy/gzstv-film-arts.m3u8
+#EXTINF:-1 tvg-id="贵州影视文艺" tvg-name="贵州影视文艺" tvg-logo="http://39.108.121.82:7004/logo-cache/dab3de6aed27d1beb193.jpg?v=1797946277375&from=source" x-bitrate="592kbps" x-resolution="640x360" group-title="地方频道",贵州影视文艺【贵州】
+http://39.108.121.82:7004/proxy/gzstv-film-arts.m3u8
+#EXTINF:-1 tvg-id="贵州影视文艺" tvg-name="贵州影视文艺" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E8%B4%B5%E5%B7%9E%E5%BD%B1%E8%A7%86%E6%96%87%E8%89%BA.png" x-bitrate="566kbps" x-resolution="640x360" group-title="地方频道",贵州影视文艺【贵州】
+http://115.29.242.38:9008/proxy/gzstv-film-arts.m3u8
+#EXTINF:-1 tvg-id="贵州影视文艺" tvg-name="贵州影视文艺" tvg-logo="http://a.shushan.win:1905/logo-cache/dab3de6aed27d1beb193.jpg?v=1797549218615&from=source" x-bitrate="564kbps" x-resolution="640x360" group-title="地方频道",贵州影视文艺【贵州】
+http://a.shushan.win:1905/proxy/gzstv-film-arts.m3u8
+#EXTINF:-1 tvg-id="贵州影视文艺" tvg-name="贵州影视文艺" tvg-logo="https://tv.ygo233.top/logo-cache/dab3de6aed27d1beb193.jpg?v=1797879794991&from=source" x-bitrate="595kbps" x-resolution="640x360" group-title="地方频道",贵州影视文艺【贵州】
+https://tv.ygo233.top/proxy/gzstv-film-arts.m3u8
 #EXTINF:-1 tvg-id="印江电视台" tvg-name="印江电视台" x-bitrate="2132kbps" x-resolution="1920x1080" group-title="地方频道",印江电视台【贵州】
 http://116.230.255.241:4010/relay/gdy-3043-4088.m3u8
+#EXTINF:-1 tvg-id="印江电视台" tvg-name="印江电视台" x-bitrate="968kbps" x-resolution="1920x1080" group-title="地方频道",印江电视台【贵州】
+https://tv.ygo233.top/relay/gdy-3043-4088.m3u8
 #EXTINF:-1 tvg-name="贵阳-1" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",贵阳-1
 http://111.122.65.130:4000/rtp/238.255.2.19:5999
 #EXTINF:-1 tvg-name="六盘水-1" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/六盘水新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",六盘水-1
 http://111.122.65.130:4000/rtp/238.255.2.115:5999
-#EXTINF:-1 tvg-name="六盘水-1" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/六盘水新闻.png" group-title="其他频道",六盘水-1
+#EXTINF:-1 tvg-name="六盘水-1" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/六盘水新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",六盘水-1
 http://xzh.gzoa.top:8881/rtp/238.255.2.115:5999
+#EXTINF:-1 tvg-name="Poison丶冰冰-【冰】平安顺遂~~~" tvg-logo="https://rpic.douyucdn.cn/asrpic/261228/74374_src_0458.avif/dy1" group-title="其他频道",Poison丶冰冰-【冰】平安顺遂~~~
+https://astar.cc.cd/douyu/74374
 #EXTINF:-1 tvg-name="黔南-1" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",黔南-1
 http://111.122.65.130:4000/rtp/238.255.2.150:5999
 #EXTINF:-1 tvg-name="黔南综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/黔南新闻.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",黔南综合
@@ -332,7 +356,7 @@ http://xzh.gzoa.top:8881/rtp/238.255.2.150:5999
 http://xzh.gzoa.top:8881/rtp/238.255.2.153:5999
 #EXTINF:-1 tvg-name="遵义综合频道" group-title="其他频道",遵义综合频道
 http://111.122.65.130:4000/rtp/238.255.2.153:5999
-#EXTINF:-1 tvg-id="安顺新闻" tvg-name="安顺新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/安顺新闻.png" group-title="新闻财经",安顺新闻
+#EXTINF:-1 tvg-id="安顺新闻" tvg-name="安顺新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%AE%89%E9%A1%BA%E6%96%B0%E9%97%BB.png" x-resolution="1920x1080" group-title="新闻财经",安顺新闻
 https://ls.qingting.fm/live/5022203/64k.m3u8
 #EXTINF:-1 tvg-id="安顺新闻" tvg-name="安顺新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%AE%89%E9%A1%BA%E6%96%B0%E9%97%BB.png" x-resolution="1920x1080" group-title="新闻财经",安顺新闻
 http://ls.qingting.fm/live/5022203/64k.m3u8
@@ -346,6 +370,8 @@ https://satellitepull.cnr.cn/live/wx32gzlygb/playlist.m3u8
 http://satellitepull.cnr.cn/live/wx32gzyygb/playlist.m3u8
 #EXTINF:-1 tvg-name="贵州音乐广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/贵州音乐广播.png" x-bitrate="140kbps" group-title="音乐综艺",贵州音乐广播
 https://radio.0472.org/?id=435
+#EXTINF:-1 tvg-name="贵州音乐广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/贵州音乐广播.png" x-bitrate="226kbps" group-title="音乐综艺",贵州音乐广播
+https://satellitepull.cnr.cn/live/wx32gzyygb/playlist.m3u8
 #EXTINF:-1 tvg-name="贵州都市广播" x-bitrate="224kbps" x-resolution="1920x1080" group-title="地方频道",贵州都市广播
 https://satellitepull.cnr.cn/live/wx32gzqcgb/playlist.m3u8
 #EXTINF:-1 tvg-name="贵州电台交通广播 FM95.2" group-title="地方频道",贵州电台交通广播 FM95.2
@@ -354,16 +380,16 @@ http://ls.qingting.fm/live/23927.m3u8
 https://satellitepull.cnr.cn/live/wx32gzgsgb/playlist.m3u8
 #EXTINF:-1 tvg-name="贵州-贵州茅台之声" x-bitrate="214kbps" group-title="地方频道",贵州-贵州茅台之声
 http://satellitepull.cnr.cn/live/wx32gzgsgb/playlist.m3u8
+#EXTINF:-1 tvg-name="贵州经济广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/贵州经济广播.png" group-title="地方频道",贵州经济广播
+https://radio.0472.org/?id=433
 #EXTINF:-1 tvg-name="贵州经济广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/贵州经济广播.png" x-bitrate="225kbps" x-resolution="1920x1080" group-title="地方频道",贵州经济广播
 https://satellitepull.cnr.cn/live/wx32gzjjgb/playlist.m3u8
 #EXTINF:-1 tvg-name="贵州经济广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/贵州经济广播.png" x-bitrate="225kbps" group-title="地方频道",贵州经济广播
 http://45.192.97.170:8880/play/1241.m3u8
 #EXTINF:-1 tvg-name="贵州-KweiyangNewsRadio" group-title="地方频道",贵州-KweiyangNewsRadio
 http://ls.qingting.fm/live/1773.m3u8
-#EXTINF:-1 tvg-name="贵州综合广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/贵州综合广播.png" x-bitrate="140kbps" group-title="地方频道",贵州综合广播
-https://radio.0472.org/?id=438
-#EXTINF:-1 tvg-name="贵州综合广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/贵州综合广播.png" x-bitrate="235kbps" x-resolution="1920x1080" group-title="地方频道",贵州综合广播
-https://satellitepull.cnr.cn/live/wx32gzwxwzhgb/playlist.m3u8
+#EXTINF:-1 tvg-name="贵州汽车广播" x-bitrate="224kbps" group-title="地方频道",贵州汽车广播
+http://satellitepull.cnr.cn/live/wx32gzqcgb/playlist.m3u8
 #EXTINF:-1 tvg-name="贵州综合广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/贵州综合广播.png" x-bitrate="231kbps" group-title="地方频道",贵州综合广播
 http://45.192.97.170:8880/play/1427.m3u8
 #EXTINF:-1 tvg-name="中国交通广播（贵州）" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/中国交通广播（贵州）.png" x-bitrate="132kbps" group-title="地方频道",中国交通广播（贵州）
