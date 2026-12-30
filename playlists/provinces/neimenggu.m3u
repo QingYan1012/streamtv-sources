@@ -1,11 +1,17 @@
-#EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://raw.githubusercontent.com/fanmingming/live/main/e.xml,https://epg.pw/xmltv/epg_CN.xml.gz,https://epg.pw/xmltv/epg_JP.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://raw.githubusercontent.com/fanmingming/live/main/e.xml,https://epg.pw/xmltv/epg_CN.xml.gz,https://epg.pw/xmltv/epg_JP.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
+#EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/neimenggu.m3u"
-#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86%E5%A4%AE%E8%A7%86%E9%A2%91.png" x-bitrate="3371kbps" x-resolution="1920x1080" group-title="央视频道",内蒙古卫视【央视频】
-http://39.108.121.82:7004/relay/ysp-nmgws.m3u8
-#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86%E5%A4%AE%E8%A7%86%E9%A2%91.png" x-bitrate="3207kbps" x-resolution="1920x1080" group-title="央视频道",内蒙古卫视【央视频】
-http://116.230.255.241:4010/relay/ysp-nmgws.m3u8
-#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86%E5%A4%AE%E8%A7%86%E9%A2%91.png" x-bitrate="3248kbps" x-resolution="1920x1080" group-title="央视频道",内蒙古卫视【央视频】
-http://140.238.203.92:1900/relay/ysp-nmgws.m3u8
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86%E5%A4%AE%E8%A7%86.png" x-bitrate="3328kbps" x-resolution="1920x1080" group-title="央视频道",内蒙古卫视【央视】
+http://115.29.242.38:9008/relay/ysp-nmgws.m3u8
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86%E5%A4%AE%E8%A7%86%E9%A2%91.png" x-bitrate="3453kbps" x-resolution="1920x1080" group-title="央视频道",内蒙古卫视【央视频】
+http://180.130.116.166:8110/relay/ysp-nmgws.m3u8
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86%E5%A4%AE%E8%A7%86%E9%A2%91.png" x-bitrate="2366kbps" x-resolution="1920x1080" group-title="央视频道",内蒙古卫视【央视频】
+http://114.66.28.184:28804/relay/ysp-nmgws.m3u8
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86%E5%A4%AE%E8%A7%86%E9%A2%91.png" x-bitrate="3557kbps" x-resolution="1920x1080" group-title="央视频道",内蒙古卫视【央视频】
+http://120.33.232.246:5000/relay/ysp-nmgws.m3u8
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86%E5%A4%AE%E8%A7%86%E9%A2%91.png" x-bitrate="3276kbps" x-resolution="1920x1080" group-title="央视频道",内蒙古卫视【央视频】
+http://1.14.201.195:1905/relay/ysp-nmgws.m3u8
+#EXTINF:-1 tvg-name="[BD]内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/bd%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="4000kbps" x-resolution="1280x720" group-title="卫视频道",[BD]内蒙古卫视
+https://epg.pw/stream/257b62e44b49294fba69f1d5689725632ae7d24594234533f23ee7cc1cc49c63.m3u8
 #EXTINF:-1 tvg-name="内蒙古蒙古语卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E8%92%99%E5%8F%A4%E8%AF%AD%E5%8D%AB%E8%A7%86.png" x-bitrate="2193kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古蒙古语卫视
 http://45.192.97.170:8880/play/401619.m3u8
 #EXTINF:-1 tvg-id="内蒙古蒙语卫视" tvg-name="内蒙古蒙古语卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E8%92%99%E5%8F%A4%E8%AF%AD%E5%8D%AB%E8%A7%86.png" x-bitrate="8200kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古蒙古语卫视
@@ -14,76 +20,70 @@ http://8.138.7.223/so/tool/live/20261205082241_00014.m3u8
 http://201.5.97.247:1905/proxy/nmtv-mongolian-satellite.m3u8
 #EXTINF:-1 tvg-id="内蒙古蒙古语卫视" tvg-name="内蒙古蒙古语卫视" tvg-logo="http://45.114.109.148:1905/logo-cache/d0dab72595036d8aadbf.png?v=1798487551372&from=source" x-bitrate="2031kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古蒙古语卫视【内蒙古】
 http://45.114.109.148:1905/proxy/nmtv-mongolian-satellite.m3u8
-#EXTINF:-1 tvg-id="内蒙古蒙古语卫视" tvg-name="内蒙古蒙古语卫视" tvg-logo="http://39.108.121.82:7004/logo-cache/d0dab72595036d8aadbf.png?v=1798560600935&from=source" x-bitrate="2316kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古蒙古语卫视【内蒙古】
-http://39.108.121.82:7004/proxy/nmtv-mongolian-satellite.m3u8
+#EXTINF:-1 tvg-id="内蒙古蒙古语卫视" tvg-name="内蒙古蒙古语卫视" tvg-logo="http://106.54.17.86:1905/logo-cache/d0dab72595036d8aadbf.png?v=1798027694910&from=source" x-bitrate="2063kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古蒙古语卫视【内蒙古】
+http://106.54.17.86:1905/proxy/nmtv-mongolian-satellite.m3u8
 #EXTINF:-1 tvg-id="内蒙古蒙古语卫视" tvg-name="内蒙古蒙古语卫视" tvg-logo="http://1.14.201.195:1905/logo-cache/d0dab72595036d8aadbf.png?v=1798438142246&from=source" x-bitrate="2120kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古蒙古语卫视【内蒙古】
 http://1.14.201.195:1905/proxy/nmtv-mongolian-satellite.m3u8
-#EXTINF:-1 tvg-id="内蒙古蒙古语卫视" tvg-name="内蒙古蒙古语卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E5%86%85%E8%92%99%E5%8F%A4%E8%92%99%E8%AF%AD%E5%8D%AB%E8%A7%86.png" x-bitrate="2130kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古蒙古语卫视【内蒙古】
-http://115.29.242.38:9008/proxy/nmtv-mongolian-satellite.m3u8
 #EXTINF:-1 tvg-id="内蒙古蒙古语卫视" tvg-name="内蒙古蒙古语卫视" tvg-logo="http://45.114.109.132:1905/logo-cache/d0dab72595036d8aadbf.png?v=1798487551372&from=source" x-bitrate="2471kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古蒙古语卫视【内蒙古】
 http://45.114.109.132:1905/proxy/nmtv-mongolian-satellite.m3u8
-#EXTINF:-1 tvg-id="内蒙古蒙古语卫视" tvg-name="内蒙古蒙古语卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E5%86%85%E8%92%99%E5%8F%A4%E8%92%99%E8%AF%AD%E5%8D%AB%E8%A7%86.png" x-bitrate="2121kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古蒙古语卫视【内蒙古】
-http://180.130.116.166:8110/proxy/nmtv-mongolian-satellite.m3u8
 #EXTINF:-1 tvg-id="内蒙古蒙古语卫视" tvg-name="内蒙古蒙古语卫视" tvg-logo="http://114.66.28.184:28804/logo-cache/d0dab72595036d8aadbf.png?v=1798265323164&from=source" x-bitrate="2102kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古蒙古语卫视【内蒙古】
 http://114.66.28.184:28804/proxy/nmtv-mongolian-satellite.m3u8
+#EXTINF:-1 tvg-id="内蒙古蒙古语卫视" tvg-name="内蒙古蒙古语卫视" tvg-logo="http://39.108.121.82:7004/logo-cache/d0dab72595036d8aadbf.png?v=1798560600935&from=source" x-bitrate="2316kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古蒙古语卫视【内蒙古】
+http://39.108.121.82:7004/proxy/nmtv-mongolian-satellite.m3u8
+#EXTINF:-1 tvg-id="内蒙古蒙古语卫视" tvg-name="内蒙古蒙古语卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E5%86%85%E8%92%99%E5%8F%A4%E8%92%99%E8%AF%AD%E5%8D%AB%E8%A7%86.png" x-bitrate="2121kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古蒙古语卫视【内蒙古】
+http://180.130.116.166:8110/proxy/nmtv-mongolian-satellite.m3u8
+#EXTINF:-1 tvg-id="内蒙古蒙古语卫视" tvg-name="内蒙古蒙古语卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E5%86%85%E8%92%99%E5%8F%A4%E8%92%99%E8%AF%AD%E5%8D%AB%E8%A7%86.png" x-bitrate="2130kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古蒙古语卫视【内蒙古】
+http://115.29.242.38:9008/proxy/nmtv-mongolian-satellite.m3u8
 #EXTINF:-1 tvg-id="内蒙古蒙古语卫视" tvg-name="内蒙古蒙古语卫视" tvg-logo="http://a.shushan.win:1905/logo-cache/d0dab72595036d8aadbf.png?v=1797549218615&from=source" x-bitrate="2204kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古蒙古语卫视【内蒙古】
 http://a.shushan.win:1905/proxy/nmtv-mongolian-satellite.m3u8
-#EXTINF:-1 tvg-id="内蒙古蒙古语卫视" tvg-name="内蒙古蒙古语卫视" tvg-logo="https://tv.ygo233.top/logo-cache/d0dab72595036d8aadbf.png?v=1798500572253&from=source" x-bitrate="2043kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古蒙古语卫视【内蒙古】
+#EXTINF:-1 tvg-id="内蒙古蒙古语卫视" tvg-name="内蒙古蒙古语卫视" tvg-logo="https://tv.ygo233.top/logo-cache/d0dab72595036d8aadbf.png?v=1798500572253&from=source" x-bitrate="2063kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古蒙古语卫视【内蒙古】
 https://tv.ygo233.top/proxy/nmtv-mongolian-satellite.m3u8
-#EXTINF:-1 tvg-id="内蒙古蒙古语卫视" tvg-name="内蒙古蒙古语卫视" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/d0dab72595036d8aadbf.png?v=1798387814315&from=source" x-bitrate="2161kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古蒙古语卫视【内蒙古】
-http://ytwwtp.vicp.net:1905/proxy/nmtv-mongolian-satellite.m3u8
 #EXTINF:-1 tvg-id="内蒙古蒙古语卫视" tvg-name="内蒙古蒙古语卫视" tvg-logo="http://116.230.255.241:4010/logo-cache/d0dab72595036d8aadbf.png?v=1798473024382&from=source" x-bitrate="2471kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古蒙古语卫视【内蒙古】
 http://116.230.255.241:4010/proxy/nmtv-mongolian-satellite.m3u8
-#EXTINF:-1 tvg-id="内蒙古蒙古语卫视" tvg-name="内蒙古蒙古语卫视" tvg-logo="http://106.54.17.86:1905/logo-cache/d0dab72595036d8aadbf.png?v=1798027694910&from=source" x-bitrate="2024kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古蒙古语卫视【内蒙古】
-http://106.54.17.86:1905/proxy/nmtv-mongolian-satellite.m3u8
-#EXTINF:-1 tvg-id="内蒙古蒙古语卫视" tvg-name="内蒙古蒙古语卫视" tvg-logo="http://43.155.30.104:31524/logo-cache/d0dab72595036d8aadbf.png?v=1797987878523&from=source" x-bitrate="2033kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古蒙古语卫视【内蒙古】
-http://43.155.30.104:31524/proxy/nmtv-mongolian-satellite.m3u8
-#EXTINF:-1 tvg-id="内蒙古蒙古语卫视" tvg-name="内蒙古蒙古语卫视" tvg-logo="http://119.3.157.228:1905/logo-cache/d0dab72595036d8aadbf.png?v=1798392660121&from=source" x-bitrate="1985kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古蒙古语卫视【内蒙古】
-http://119.3.157.228:1905/proxy/nmtv-mongolian-satellite.m3u8
+#EXTINF:-1 tvg-id="内蒙古蒙古语卫视" tvg-name="内蒙古蒙古语卫视" tvg-logo="http://120.33.232.246:5000/logo-cache/d0dab72595036d8aadbf.png?v=1798241561864&from=source" x-bitrate="2165kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古蒙古语卫视【内蒙古】
+http://120.33.232.246:5000/proxy/nmtv-mongolian-satellite.m3u8
 #EXTINF:-1 tvg-name="内蒙古蒙语卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E8%92%99%E8%AF%AD%E5%8D%AB%E8%A7%86.png" x-bitrate="2847kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古蒙语卫视
 https://play1-qk.nmtv.cn/live/1769652109096027.m3u8
-#EXTINF:-1 tvg-name="内蒙古蒙语卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E8%92%99%E8%AF%AD%E5%8D%AB%E8%A7%86.png" x-bitrate="2355kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古蒙语卫视
-http://8.138.214.88:1905/proxy/nmtv-mongolian-satellite.m3u8
-#EXTINF:-1 tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="10001kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视
-http://221.7.175.127:9901/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="8169kbps" x-resolution="720x576" group-title="卫视频道",内蒙古卫视
 http://121.57.88.206:898/hls/19/index.m3u8
 #EXTINF:-1 tvg-id="26" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视
 http://42.237.222.218:8899/rtp/225.1.4.45:1074
-#EXTINF:-1 tvg-id="89" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视
-http://171.213.202.1:8188/udp/239.94.0.94:5140
-#EXTINF:-1 tvg-id="12" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视
-http://171.213.220.79:8188/udp/239.94.0.94:5140
 #EXTINF:-1 tvg-id="17" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视
 http://180.154.73.187:58888/rtp/233.18.204.217:5140
-#EXTINF:-1 tvg-id="10" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视
-http://171.213.181.190:4022/udp/239.94.0.94:5140
-#EXTINF:-1 tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="6000kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视
-http://183.62.8.58:50085/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="12" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视
+http://171.213.220.79:8188/udp/239.94.0.94:5140
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视
 https://mursor.ottiptv.cc/mcp/neimenggu.m3u8?userid=625559087&sign=5ae2f9f13dacafe2d8618cd964233dccd28e46b120447172cbd4500ebdb5ee55c1453aa244305b3b90e6a4401aca96ea801daf7b87ff5cac0e7a24d7befad5e60fabfc4fe0b4bc0f228a47391549d510&auth_token=b53cabde7cf057c80eee65d5c77f0978
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="720x576" group-title="卫视频道",内蒙古卫视
 http://107.150.60.122/live/nmgws.m3u8
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="4683kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视
 http://39.108.121.82:7004/proxy/nmtv-satellite.m3u8
-#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="3590kbps" x-resolution="720x576" group-title="卫视频道",内蒙古卫视
-http://38.75.136.137:98/gslb/dsdqpub/nmgws.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="3626kbps" x-resolution="720x576" group-title="卫视频道",内蒙古卫视
 http://198.204.228.26/live/nmgws.m3u8
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="3590kbps" x-resolution="720x576" group-title="卫视频道",内蒙古卫视
+http://38.75.136.137:98/gslb/dsdqpub/nmgws.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="2760kbps" x-resolution="1280x720" group-title="卫视频道",内蒙古卫视
 http://120.198.86.186:9901/tsfile/live/1085_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="2220kbps" x-resolution="1280x720" group-title="卫视频道",内蒙古卫视
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708827.m3u8
 #EXTINF:-1 tvg-id="109" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",内蒙古卫视
 http://112.109.206.250:9999/rtp/239.255.40.14:8208
-#EXTINF:-1 tvg-id="14" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",内蒙古卫视
-http://171.213.207.216:8188/udp/239.94.0.94:5140
 #EXTINF:-1 tvg-id="41" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",内蒙古卫视
 http://111.122.65.130:4000/rtp/238.255.2.53:5999
-#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="3289kbps" x-resolution="1280x720" group-title="卫视频道",内蒙古卫视
+#EXTINF:-1 tvg-id="14" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",内蒙古卫视
+http://171.213.207.216:8188/udp/239.94.0.94:5140
+#EXTINF:-1 tvg-id="12" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视
+http://171.213.229.39:8188/udp/239.94.0.94:5140
+#EXTINF:-1 tvg-id="10" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视
+http://171.213.181.190:4022/udp/239.94.0.94:5140
+#EXTINF:-1 tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="6000kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视
+http://183.62.8.58:50085/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="3346kbps" x-resolution="1280x720" group-title="卫视频道",内蒙古卫视
 http://183.11.239.36:808/hls/60/index.m3u8
-#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="2749kbps" x-resolution="1280x720" group-title="卫视频道",内蒙古卫视
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="2749kbps" x-resolution="720x576" group-title="卫视频道",内蒙古卫视
 http://118.193.115.2:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",内蒙古卫视
+http://123.117.173.7:8118/rtp/239.3.1.43:8176
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86%E5%86%85%E8%92%99%E5%8F%A4.png" x-bitrate="5410kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视【内蒙古】
 http://45.114.109.132:1905/proxy/nmtv-satellite.m3u8
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86%E5%86%85%E8%92%99%E5%8F%A4.png" x-bitrate="5502kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视【内蒙古】
@@ -95,25 +95,27 @@ http://1.14.201.195:1905/proxy/nmtv-satellite.m3u8
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86%E5%86%85%E8%92%99%E5%8F%A4.png" x-bitrate="5502kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视【内蒙古】
 http://115.29.242.38:9008/proxy/nmtv-satellite.m3u8
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86%E5%86%85%E8%92%99%E5%8F%A4.png" x-bitrate="5580kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视【内蒙古】
-http://201.5.97.247:1905/proxy/nmtv-satellite.m3u8
-#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86%E5%86%85%E8%92%99%E5%8F%A4.png" x-bitrate="5580kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视【内蒙古】
 http://114.66.28.184:28804/proxy/nmtv-satellite.m3u8
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86%E5%86%85%E8%92%99%E5%8F%A4.png" x-bitrate="5580kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视【内蒙古】
+http://201.5.97.247:1905/proxy/nmtv-satellite.m3u8
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86%E5%86%85%E8%92%99%E5%8F%A4.png" x-bitrate="5025kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视【内蒙古】
 http://180.130.116.166:8110/proxy/nmtv-satellite.m3u8
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86%E5%86%85%E8%92%99%E5%8F%A4.png" x-bitrate="5297kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视【内蒙古】
 http://ytwwtp.vicp.net:1905/proxy/nmtv-satellite.m3u8
-#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86%E5%86%85%E8%92%99%E5%8F%A4.png" x-bitrate="4723kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视【内蒙古】
-http://43.155.30.104:31524/proxy/nmtv-satellite.m3u8
-#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86%E5%86%85%E8%92%99%E5%8F%A4.png" x-bitrate="4794kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视【内蒙古】
-http://106.54.17.86:1905/proxy/nmtv-satellite.m3u8
-#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86%E5%86%85%E8%92%99%E5%8F%A4.png" x-bitrate="4727kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视【内蒙古】
-https://tv.ygo233.top/proxy/nmtv-satellite.m3u8
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86%E5%86%85%E8%92%99%E5%8F%A4.png" x-bitrate="4997kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视【内蒙古】
 http://a.shushan.win:1905/proxy/nmtv-satellite.m3u8
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86%E5%86%85%E8%92%99%E5%8F%A4.png" x-bitrate="5431kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视【内蒙古】
 http://119.3.157.228:1905/proxy/nmtv-satellite.m3u8
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86%E5%86%85%E8%92%99%E5%8F%A4.png" x-bitrate="4794kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视【内蒙古】
+http://106.54.17.86:1905/proxy/nmtv-satellite.m3u8
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86%E5%86%85%E8%92%99%E5%8F%A4.png" x-bitrate="4727kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视【内蒙古】
+https://tv.ygo233.top/proxy/nmtv-satellite.m3u8
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86%E5%86%85%E8%92%99%E5%8F%A4.png" x-bitrate="4606kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙古卫视【内蒙古】
+http://120.33.232.246:5000/proxy/nmtv-satellite.m3u8
 #EXTINF:-1 tvg-name="内蒙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="卫视频道",内蒙卫视
 http://106.59.3.189:55555/rtp/239.200.200.57:8296
+#EXTINF:-1 tvg-name="内蒙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",内蒙卫视
+http://106.57.0.82:55555/rtp/239.200.200.57:8296
 #EXTINF:-1 tvg-name="呼和浩特足球" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="体育赛事",呼和浩特足球
 http://vpn.ydcb.top:40000/udp/239.94.1.47:5140
 #EXTINF:-1 tvg-name="呼和浩特足球" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="体育赛事",呼和浩特足球
@@ -122,16 +124,16 @@ http://pp.ydcb.top:40000/udp/239.94.1.47:5140
 http://ddns.55682750.xyz:18888/udp/239.94.1.47:5140
 #EXTINF:-1 tvg-name="呼和浩特足球" group-title="体育赛事",呼和浩特足球
 http://xmzj.f3322.net:8188/udp/239.94.1.47:5140
-#EXTINF:-1 tvg-id="内蒙古少儿" tvg-name="内蒙古少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%B0%91%E5%84%BF.png" x-bitrate="2346kbps" x-resolution="1920x1080" group-title="少儿动画",内蒙古少儿
-http://39.108.121.82:7004/proxy/nmtv-kids.m3u8
 #EXTINF:-1 tvg-id="内蒙古少儿" tvg-name="内蒙古少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%B0%91%E5%84%BF.png" x-bitrate="14260kbps" x-resolution="1920x1080" group-title="少儿动画",内蒙古少儿
 http://61.138.99.166:1080/hls/36/index.m3u8
+#EXTINF:-1 tvg-id="内蒙古少儿" tvg-name="内蒙古少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%B0%91%E5%84%BF.png" x-bitrate="2346kbps" x-resolution="1920x1080" group-title="少儿动画",内蒙古少儿
+http://39.108.121.82:7004/proxy/nmtv-kids.m3u8
 #EXTINF:-1 tvg-id="内蒙古少儿" tvg-name="内蒙古少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%B0%91%E5%84%BF.png" x-bitrate="2042kbps" x-resolution="1920x1080" group-title="少儿动画",内蒙古少儿
 http://45.192.97.170:8880/play/401622.m3u8
-#EXTINF:-1 tvg-id="内蒙古少儿" tvg-name="内蒙古少儿" tvg-logo="http://1.14.201.195:1905/logo-cache/1703c66264bc93861341.png?v=1798438142246&from=source" x-bitrate="2263kbps" x-resolution="1920x1080" group-title="少儿动画",内蒙古少儿【内蒙古】
-http://1.14.201.195:1905/proxy/nmtv-kids.m3u8
 #EXTINF:-1 tvg-id="内蒙古少儿" tvg-name="内蒙古少儿" tvg-logo="http://106.54.17.86:1905/logo-cache/1703c66264bc93861341.png?v=1798027694910&from=source" x-bitrate="2282kbps" x-resolution="1920x1080" group-title="少儿动画",内蒙古少儿【内蒙古】
 http://106.54.17.86:1905/proxy/nmtv-kids.m3u8
+#EXTINF:-1 tvg-id="内蒙古少儿" tvg-name="内蒙古少儿" tvg-logo="http://1.14.201.195:1905/logo-cache/1703c66264bc93861341.png?v=1798438142246&from=source" x-bitrate="2263kbps" x-resolution="1920x1080" group-title="少儿动画",内蒙古少儿【内蒙古】
+http://1.14.201.195:1905/proxy/nmtv-kids.m3u8
 #EXTINF:-1 tvg-id="内蒙古少儿" tvg-name="内蒙古少儿" tvg-logo="http://45.114.109.132:1905/logo-cache/1703c66264bc93861341.png?v=1798487551372&from=source" x-bitrate="2290kbps" x-resolution="1920x1080" group-title="少儿动画",内蒙古少儿【内蒙古】
 http://45.114.109.132:1905/proxy/nmtv-kids.m3u8
 #EXTINF:-1 tvg-id="内蒙古少儿" tvg-name="内蒙古少儿" tvg-logo="http://201.5.97.247:1905/logo-cache/1703c66264bc93861341.png?v=1798487551372&from=source" x-bitrate="2195kbps" x-resolution="1920x1080" group-title="少儿动画",内蒙古少儿【内蒙古】
@@ -140,69 +142,81 @@ http://201.5.97.247:1905/proxy/nmtv-kids.m3u8
 http://45.114.109.148:1905/proxy/nmtv-kids.m3u8
 #EXTINF:-1 tvg-id="内蒙古少儿" tvg-name="内蒙古少儿" tvg-logo="http://116.230.255.241:4010/logo-cache/1703c66264bc93861341.png?v=1798473024382&from=source" x-bitrate="2195kbps" x-resolution="1920x1080" group-title="少儿动画",内蒙古少儿【内蒙古】
 http://116.230.255.241:4010/proxy/nmtv-kids.m3u8
-#EXTINF:-1 tvg-id="内蒙古少儿" tvg-name="内蒙古少儿" tvg-logo="http://43.155.30.104:31524/logo-cache/1703c66264bc93861341.png?v=1797987878523&from=source" x-bitrate="1921kbps" x-resolution="1920x1080" group-title="少儿动画",内蒙古少儿【内蒙古】
-http://43.155.30.104:31524/proxy/nmtv-kids.m3u8
-#EXTINF:-1 tvg-id="内蒙古少儿" tvg-name="内蒙古少儿" tvg-logo="https://tv.ygo233.top/logo-cache/1703c66264bc93861341.png?v=1798500572253&from=source" x-bitrate="2158kbps" x-resolution="1920x1080" group-title="少儿动画",内蒙古少儿【内蒙古】
-https://tv.ygo233.top/proxy/nmtv-kids.m3u8
 #EXTINF:-1 tvg-id="内蒙古少儿" tvg-name="内蒙古少儿" tvg-logo="http://114.66.28.184:28804/logo-cache/1703c66264bc93861341.png?v=1798265323164&from=source" x-bitrate="2250kbps" x-resolution="1920x1080" group-title="少儿动画",内蒙古少儿【内蒙古】
 http://114.66.28.184:28804/proxy/nmtv-kids.m3u8
+#EXTINF:-1 tvg-id="内蒙古少儿" tvg-name="内蒙古少儿" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/1703c66264bc93861341.png?v=1798387814315&from=source" x-bitrate="1921kbps" x-resolution="1920x1080" group-title="少儿动画",内蒙古少儿【内蒙古】
+http://ytwwtp.vicp.net:1905/proxy/nmtv-kids.m3u8
+#EXTINF:-1 tvg-id="内蒙古少儿" tvg-name="内蒙古少儿" tvg-logo="http://43.155.30.104:31524/logo-cache/1703c66264bc93861341.png?v=1797987878523&from=source" x-bitrate="2039kbps" x-resolution="1920x1080" group-title="少儿动画",内蒙古少儿【内蒙古】
+http://43.155.30.104:31524/proxy/nmtv-kids.m3u8
+#EXTINF:-1 tvg-id="内蒙古少儿" tvg-name="内蒙古少儿" tvg-logo="http://120.33.232.246:5000/logo-cache/1703c66264bc93861341.png?v=1798215015486&from=source" x-bitrate="2187kbps" x-resolution="1920x1080" group-title="少儿动画",内蒙古少儿【内蒙古】
+http://120.33.232.246:5000/proxy/nmtv-kids.m3u8
 #EXTINF:-1 tvg-id="内蒙古少儿" tvg-name="内蒙古少儿" tvg-logo="http://a.shushan.win:1905/logo-cache/1703c66264bc93861341.png?v=1797549218615&from=source" x-bitrate="2258kbps" x-resolution="1920x1080" group-title="少儿动画",内蒙古少儿【少儿】
 http://a.shushan.win:1905/proxy/nmtv-kids.m3u8
-#EXTINF:-1 tvg-id="内蒙古少儿频道" tvg-name="内蒙古少儿频道" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/内蒙古少儿频道.png" x-bitrate="2680kbps" x-resolution="1920x1080" group-title="少儿动画",内蒙少儿
+#EXTINF:-1 tvg-id="内蒙古少儿频道" tvg-name="内蒙少儿" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/内蒙古少儿频道.png" x-bitrate="2680kbps" x-resolution="1920x1080" group-title="少儿动画",内蒙少儿
 http://play1-qk.nmtv.cn/live/1769652083789030.m3u8
-#EXTINF:-1 tvg-name="内蒙少儿" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙少儿.png" x-bitrate="12709kbps" x-resolution="1920x1080" group-title="少儿动画",内蒙少儿
+#EXTINF:-1 tvg-name="内蒙少儿" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙少儿.png" x-bitrate="12979kbps" x-resolution="1920x1080" group-title="少儿动画",内蒙少儿
 http://61.138.99.166:10080/hls/36/index.m3u8
+#EXTINF:-1 tvg-name="内蒙少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%86%85%E8%92%99%E5%B0%91%E5%84%BF.png" x-bitrate="1886kbps" x-resolution="1920x1080" group-title="少儿动画",内蒙少儿
+http://8.138.214.88:1905/proxy/nmtv-kids.m3u8
+#EXTINF:-1 tvg-id="内蒙少儿" tvg-name="内蒙古少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%86%85%E8%92%99%E5%B0%91%E5%84%BF.png" x-bitrate="8200kbps" x-resolution="1920x1080" group-title="少儿动画",内蒙少儿
+http://8.138.7.223/so/tool/live/20261205082215_00013.m3u8
 #EXTINF:-1 tvg-id="少儿频道" tvg-name="少儿频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E5%86%85%E8%92%99%E5%8F%A4%E5%B0%91%E5%84%BF.png" x-bitrate="2266kbps" x-resolution="1920x1080" group-title="少儿动画",少儿频道【内蒙古】
 http://180.130.116.166:8110/proxy/nmtv-kids.m3u8
+#EXTINF:-1 tvg-id="少儿频道" tvg-name="少儿频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E5%86%85%E8%92%99%E5%8F%A4%E5%B0%91%E5%84%BF.png" x-bitrate="1970kbps" x-resolution="1920x1080" group-title="少儿动画",少儿频道【内蒙古】
+http://115.29.242.38:9008/proxy/nmtv-kids.m3u8
+#EXTINF:-1 tvg-id="nmbttv1" tvg-name="内蒙包头新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%85%E5%A4%B4%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" x-bitrate="2285kbps" x-resolution="1920x1080" group-title="新闻财经",包头新闻综合
+http://play1-qk.nmtv.cn/live/1735546150395017.m3u8
 #EXTINF:-1 tvg-id="包头新闻综合" tvg-name="包头新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%85%E5%A4%B4%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" x-bitrate="4195kbps" x-resolution="1920x1080" group-title="新闻财经",包头新闻综合
 http://61.138.99.166:1080/hls/26/index.m3u8
-#EXTINF:-1 tvg-id="nmbttv1" tvg-name="包头新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%85%E5%A4%B4%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" x-bitrate="2285kbps" x-resolution="1920x1080" group-title="新闻财经",包头新闻综合
-http://play1-qk.nmtv.cn/live/1735546150395017.m3u8
 #EXTINF:-1 tvg-name="包头新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%85%E5%A4%B4%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" x-bitrate="4219kbps" x-resolution="1920x1080" group-title="新闻财经",包头新闻综合
 http://61.138.99.166:10080/hls/26/index.m3u8
 #EXTINF:-1 tvg-name="赤峰新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B5%A4%E5%B3%B0%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" x-bitrate="2176kbps" x-resolution="1920x1080" group-title="新闻财经",赤峰新闻综合
 http://45.192.97.170:8880/play/6396.m3u8
-#EXTINF:-1 tvg-id="鄂尔多斯新闻综合" tvg-name="鄂尔多斯新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%84%82%E5%B0%94%E5%A4%9A%E6%96%AF%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" x-bitrate="2231kbps" x-resolution="1920x1080" group-title="新闻财经",鄂尔多斯新闻综合
-http://play1-qk.nmtv.cn/live/1735546299241021.m3u8
-#EXTINF:-1 tvg-name="呼和浩特新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%91%BC%E5%92%8C%E6%B5%A9%E7%89%B9%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" x-bitrate="2101kbps" x-resolution="1920x1080" group-title="新闻财经",呼和浩特新闻综合
+#EXTINF:-1 tvg-name="鄂尔多斯新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%84%82%E5%B0%94%E5%A4%9A%E6%96%AF%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" x-bitrate="2172kbps" x-resolution="1920x1080" group-title="新闻财经",鄂尔多斯新闻综合
+http://45.192.97.170:8880/play/6397.m3u8
+#EXTINF:-1 tvg-name="呼和浩特新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%91%BC%E5%92%8C%E6%B5%A9%E7%89%B9%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" x-bitrate="2167kbps" x-resolution="1920x1080" group-title="新闻财经",呼和浩特新闻综合
 http://45.192.97.170:8880/play/6394.m3u8
-#EXTINF:-1 tvg-name="呼和浩特新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%91%BC%E5%92%8C%E6%B5%A9%E7%89%B9%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" x-bitrate="4174kbps" x-resolution="480x270" group-title="新闻财经",呼和浩特新闻综合
-https://ltech.0471tv.org.cn:8088/xwzh/xinwenzonghe.m3u8
-#EXTINF:-1 tvg-name="内蒙古新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" x-bitrate="12093kbps" x-resolution="1920x1080" group-title="新闻财经",内蒙古新闻综合
+#EXTINF:-1 tvg-id="内蒙古新闻综合" tvg-name="内蒙古新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" x-bitrate="12093kbps" x-resolution="1920x1080" group-title="新闻财经",内蒙古新闻综合
 http://61.138.99.166:1080/hls/32/index.m3u8
-#EXTINF:-1 tvg-name="内蒙古新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" x-bitrate="2008kbps" x-resolution="1920x1080" group-title="新闻财经",内蒙古新闻综合
+#EXTINF:-1 tvg-name="内蒙古新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" x-bitrate="2106kbps" x-resolution="1920x1080" group-title="新闻财经",内蒙古新闻综合
 http://45.192.97.170:8880/play/401620.m3u8
-#EXTINF:-1 tvg-name="内蒙古新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" x-bitrate="11152kbps" x-resolution="1920x1080" group-title="新闻财经",内蒙古新闻综合
+#EXTINF:-1 tvg-name="内蒙古新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" x-bitrate="11450kbps" x-resolution="1920x1080" group-title="新闻财经",内蒙古新闻综合
 http://61.138.99.166:10080/hls/32/index.m3u8
-#EXTINF:-1 tvg-id="内蒙古新闻综合" tvg-name="内蒙古新闻综合" tvg-logo="http://45.114.109.132:1905/logo-cache/dd62e3834590987ed086.png?v=1798487551372&from=source" x-bitrate="2003kbps" x-resolution="1920x1080" group-title="新闻财经",内蒙古新闻综合【内蒙古】
+#EXTINF:-1 tvg-id="内蒙古新闻综合" tvg-name="内蒙古新闻综合" tvg-logo="http://45.114.109.132:1905/logo-cache/dd62e3834590987ed086.png?v=1798487551372&from=source" x-bitrate="2083kbps" x-resolution="1920x1080" group-title="新闻财经",内蒙古新闻综合【内蒙古】
 http://45.114.109.132:1905/proxy/nmtv-news-general.m3u8
 #EXTINF:-1 tvg-id="内蒙古新闻综合" tvg-name="内蒙古新闻综合" tvg-logo="http://1.14.201.195:1905/logo-cache/dd62e3834590987ed086.png?v=1798438142246&from=source" x-bitrate="2066kbps" x-resolution="1920x1080" group-title="新闻财经",内蒙古新闻综合【内蒙古】
 http://1.14.201.195:1905/proxy/nmtv-news-general.m3u8
 #EXTINF:-1 tvg-id="内蒙古新闻综合" tvg-name="内蒙古新闻综合" tvg-logo="http://114.66.28.184:28804/logo-cache/dd62e3834590987ed086.png?v=1798265323164&from=source" x-bitrate="2159kbps" x-resolution="1920x1080" group-title="新闻财经",内蒙古新闻综合【内蒙古】
 http://114.66.28.184:28804/proxy/nmtv-news-general.m3u8
-#EXTINF:-1 tvg-id="内蒙古新闻综合" tvg-name="内蒙古新闻综合" tvg-logo="http://39.108.121.82:7004/logo-cache/dd62e3834590987ed086.png?v=1798560600935&from=source" x-bitrate="2138kbps" x-resolution="1920x1080" group-title="新闻财经",内蒙古新闻综合【内蒙古】
-http://39.108.121.82:7004/proxy/nmtv-news-general.m3u8
+#EXTINF:-1 tvg-id="内蒙古新闻综合" tvg-name="内蒙古新闻综合" tvg-logo="http://116.230.255.241:4010/logo-cache/dd62e3834590987ed086.png?v=1798473024382&from=source" x-bitrate="2191kbps" x-resolution="1920x1080" group-title="新闻财经",内蒙古新闻综合【内蒙古】
+http://116.230.255.241:4010/proxy/nmtv-news-general.m3u8
 #EXTINF:-1 tvg-id="内蒙古新闻综合" tvg-name="内蒙古新闻综合" tvg-logo="http://106.54.17.86:1905/logo-cache/dd62e3834590987ed086.png?v=1798027694910&from=source" x-bitrate="2304kbps" x-resolution="1920x1080" group-title="新闻财经",内蒙古新闻综合【内蒙古】
 http://106.54.17.86:1905/proxy/nmtv-news-general.m3u8
 #EXTINF:-1 tvg-id="内蒙古新闻综合" tvg-name="内蒙古新闻综合" tvg-logo="http://43.155.30.104:31524/logo-cache/dd62e3834590987ed086.png?v=1798074280626&from=source" x-bitrate="2179kbps" x-resolution="1920x1080" group-title="新闻财经",内蒙古新闻综合【内蒙古】
 http://43.155.30.104:31524/proxy/nmtv-news-general.m3u8
-#EXTINF:-1 tvg-id="内蒙古新闻综合" tvg-name="内蒙古新闻综合" tvg-logo="http://116.230.255.241:4010/logo-cache/dd62e3834590987ed086.png?v=1798473024382&from=source" x-bitrate="1998kbps" x-resolution="1920x1080" group-title="新闻财经",内蒙古新闻综合【内蒙古】
-http://116.230.255.241:4010/proxy/nmtv-news-general.m3u8
-#EXTINF:-1 tvg-id="内蒙古新闻综合" tvg-name="内蒙古新闻综合" tvg-logo="https://tv.ygo233.top/logo-cache/dd62e3834590987ed086.png?v=1798500572253&from=source" x-bitrate="2138kbps" x-resolution="1920x1080" group-title="新闻财经",内蒙古新闻综合【内蒙古】
-https://tv.ygo233.top/proxy/nmtv-news-general.m3u8
-#EXTINF:-1 tvg-id="内蒙古新闻综合" tvg-name="内蒙古新闻综合" tvg-logo="http://a.shushan.win:1905/logo-cache/dd62e3834590987ed086.png?v=1797549218615&from=source" x-bitrate="2159kbps" x-resolution="1920x1080" group-title="新闻财经",内蒙古新闻综合【内蒙古】
-http://a.shushan.win:1905/proxy/nmtv-news-general.m3u8
 #EXTINF:-1 tvg-id="内蒙古新闻综合" tvg-name="内蒙古新闻综合" tvg-logo="http://45.114.109.148:1905/logo-cache/dd62e3834590987ed086.png?v=1798487551372&from=source" x-bitrate="2154kbps" x-resolution="1920x1080" group-title="新闻财经",内蒙古新闻综合【内蒙古】
 http://45.114.109.148:1905/proxy/nmtv-news-general.m3u8
-#EXTINF:-1 tvg-id="内蒙古新闻综合" tvg-name="内蒙古新闻综合" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/内蒙古新闻综合.png" x-bitrate="3045kbps" x-resolution="1920x1080" group-title="新闻财经",内蒙新闻
+#EXTINF:-1 tvg-id="内蒙古新闻综合" tvg-name="内蒙古新闻综合" tvg-logo="http://a.shushan.win:1905/logo-cache/dd62e3834590987ed086.png?v=1797549218615&from=source" x-bitrate="2160kbps" x-resolution="1920x1080" group-title="新闻财经",内蒙古新闻综合【内蒙古】
+http://a.shushan.win:1905/proxy/nmtv-news-general.m3u8
+#EXTINF:-1 tvg-id="内蒙古新闻综合" tvg-name="内蒙古新闻综合" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/dd62e3834590987ed086.png?v=1798387814315&from=source" x-bitrate="2039kbps" x-resolution="1920x1080" group-title="新闻财经",内蒙古新闻综合【内蒙古】
+http://ytwwtp.vicp.net:1905/proxy/nmtv-news-general.m3u8
+#EXTINF:-1 tvg-id="内蒙古新闻综合" tvg-name="内蒙古新闻综合" tvg-logo="http://201.5.97.247:1905/logo-cache/dd62e3834590987ed086.png?v=1798487551372&from=source" x-bitrate="2118kbps" x-resolution="1920x1080" group-title="新闻财经",内蒙古新闻综合【内蒙古】
+http://201.5.97.247:1905/proxy/nmtv-news-general.m3u8
+#EXTINF:-1 tvg-id="内蒙古新闻综合" tvg-name="内蒙古新闻综合" tvg-logo="https://tv.ygo233.top/logo-cache/dd62e3834590987ed086.png?v=1798500572253&from=source" x-bitrate="2160kbps" x-resolution="1920x1080" group-title="新闻财经",内蒙古新闻综合【内蒙古】
+https://tv.ygo233.top/proxy/nmtv-news-general.m3u8
+#EXTINF:-1 tvg-id="内蒙古新闻综合" tvg-name="内蒙新闻" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/内蒙古新闻综合.png" x-bitrate="3045kbps" x-resolution="1920x1080" group-title="新闻财经",内蒙新闻
 http://play1-qk.nmtv.cn/live/1769652054950003.m3u8
+#EXTINF:-1 tvg-id="内蒙新闻" tvg-name="内蒙古新闻综合" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%86%85%E8%92%99%E6%96%B0%E9%97%BB.png" x-bitrate="8200kbps" x-resolution="1920x1080" group-title="新闻财经",内蒙新闻
+http://8.138.7.223/so/tool/live/20261205081408_00001.m3u8
+#EXTINF:-1 tvg-name="内蒙新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%86%85%E8%92%99%E6%96%B0%E9%97%BB.png" x-bitrate="2118kbps" x-resolution="1920x1080" group-title="新闻财经",内蒙新闻
+http://8.138.214.88:1905/proxy/nmtv-news-general.m3u8
 #EXTINF:-1 tvg-id="新闻综合" tvg-name="新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E5%86%85%E8%92%99%E5%8F%A4%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" x-bitrate="2079kbps" x-resolution="1920x1080" group-title="新闻财经",新闻综合【内蒙古】
 http://115.29.242.38:9008/proxy/nmtv-news-general.m3u8
 #EXTINF:-1 tvg-id="新闻综合" tvg-name="新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E5%86%85%E8%92%99%E5%8F%A4%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" x-bitrate="2098kbps" x-resolution="1920x1080" group-title="新闻财经",新闻综合【内蒙古】
 http://180.130.116.166:8110/proxy/nmtv-news-general.m3u8
-#EXTINF:-1 tvg-id="新闻综合" tvg-name="新闻综合" tvg-logo="http://140.238.203.92:1900/logo-cache/dd62e3834590987ed086.png?v=1798191418310&from=source" x-bitrate="2327kbps" x-resolution="1920x1080" group-title="新闻财经",新闻综合【内蒙古】
-http://140.238.203.92:1900/proxy/nmtv-news-general.m3u8
-#EXTINF:-1 tvg-name="呼和浩特影视娱乐" x-bitrate="2158kbps" x-resolution="480x270" group-title="音乐综艺",呼和浩特影视娱乐
+#EXTINF:-1 tvg-name="包头生活服务" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%85%E5%A4%B4%E7%94%9F%E6%B4%BB%E6%9C%8D%E5%8A%A1.png" x-bitrate="551kbps" group-title="音乐综艺",包头生活服务
+http://61.138.99.166:1080/hls/27/index.m3u8
+#EXTINF:-1 tvg-name="呼和浩特影视娱乐" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%91%BC%E5%92%8C%E6%B5%A9%E7%89%B9%E5%BD%B1%E8%A7%86%E5%A8%B1%E4%B9%90.png" x-bitrate="2158kbps" x-resolution="480x270" group-title="音乐综艺",呼和浩特影视娱乐
 https://ltech.0471tv.org.cn:8088/ysyl/yingshiyule.m3u8
 #EXTINF:-1 tvg-id="经济生活" tvg-name="经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E5%86%85%E8%92%99%E5%8F%A4%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="2084kbps" x-resolution="1920x1080" group-title="音乐综艺",经济生活【内蒙古】
 http://180.130.116.166:8110/proxy/nmtv-economy-life.m3u8
@@ -210,7 +224,7 @@ http://180.130.116.166:8110/proxy/nmtv-economy-life.m3u8
 http://115.29.242.38:9008/proxy/nmtv-economy-life.m3u8
 #EXTINF:-1 tvg-id="经济生活" tvg-name="经济生活" tvg-logo="http://140.238.203.92:1900/logo-cache/4a1134b47fc911b2299c.png?v=1798277821197&from=source" x-bitrate="2019kbps" x-resolution="1920x1080" group-title="音乐综艺",经济生活【内蒙古】
 http://140.238.203.92:1900/proxy/nmtv-economy-life.m3u8
-#EXTINF:-1 tvg-name="内蒙古经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="12666kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古经济生活
+#EXTINF:-1 tvg-id="内蒙古经济生活" tvg-name="内蒙古经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="12666kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古经济生活
 http://61.138.99.166:1080/hls/34/index.m3u8
 #EXTINF:-1 tvg-name="内蒙古经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="2767kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古经济生活
 http://play1-qk.nmtv.cn/live/1769652200508020.m3u8?id=nmjj&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1797807127&ev=20250113&sign=d55fb4c7e986901913c26af271ca2119
@@ -224,28 +238,22 @@ http://45.114.109.148:1905/proxy/nmtv-economy-life.m3u8
 http://114.66.28.184:28804/proxy/nmtv-economy-life.m3u8
 #EXTINF:-1 tvg-id="内蒙古经济生活" tvg-name="内蒙古经济生活" tvg-logo="http://201.5.97.247:1905/logo-cache/4a1134b47fc911b2299c.png?v=1798487551372&from=source" x-bitrate="2255kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古经济生活【内蒙古】
 http://201.5.97.247:1905/proxy/nmtv-economy-life.m3u8
-#EXTINF:-1 tvg-id="内蒙古经济生活" tvg-name="内蒙古经济生活" tvg-logo="http://39.108.121.82:7004/logo-cache/4a1134b47fc911b2299c.png?v=1798560600935&from=source" x-bitrate="2314kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古经济生活【内蒙古】
-http://39.108.121.82:7004/proxy/nmtv-economy-life.m3u8
-#EXTINF:-1 tvg-id="内蒙古经济生活" tvg-name="内蒙古经济生活" tvg-logo="http://1.14.201.195:1905/logo-cache/4a1134b47fc911b2299c.png?v=1798438142246&from=source" x-bitrate="2255kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古经济生活【内蒙古】
-http://1.14.201.195:1905/proxy/nmtv-economy-life.m3u8
-#EXTINF:-1 tvg-id="内蒙古经济生活" tvg-name="内蒙古经济生活" tvg-logo="http://106.54.17.86:1905/logo-cache/4a1134b47fc911b2299c.png?v=1798027694910&from=source" x-bitrate="1845kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古经济生活【内蒙古】
-http://106.54.17.86:1905/proxy/nmtv-economy-life.m3u8
-#EXTINF:-1 tvg-id="内蒙古经济生活" tvg-name="内蒙古经济生活" tvg-logo="http://116.230.255.241:4010/logo-cache/4a1134b47fc911b2299c.png?v=1798473024382&from=source" x-bitrate="2338kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古经济生活【内蒙古】
-http://116.230.255.241:4010/proxy/nmtv-economy-life.m3u8
-#EXTINF:-1 tvg-id="内蒙古经济生活" tvg-name="内蒙古经济生活" tvg-logo="http://43.155.30.104:31524/logo-cache/4a1134b47fc911b2299c.png?v=1797987878523&from=source" x-bitrate="1913kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古经济生活【内蒙古】
-http://43.155.30.104:31524/proxy/nmtv-economy-life.m3u8
-#EXTINF:-1 tvg-id="内蒙古经济生活" tvg-name="内蒙古经济生活" tvg-logo="https://tv.ygo233.top/logo-cache/4a1134b47fc911b2299c.png?v=1798500572253&from=source" x-bitrate="2314kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古经济生活【内蒙古】
-https://tv.ygo233.top/proxy/nmtv-economy-life.m3u8
-#EXTINF:-1 tvg-id="内蒙古经济生活" tvg-name="内蒙古经济生活" tvg-logo="http://a.shushan.win:1905/logo-cache/4a1134b47fc911b2299c.png?v=1797549218615&from=source" x-bitrate="2264kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古经济生活【内蒙古】
-http://a.shushan.win:1905/proxy/nmtv-economy-life.m3u8
-#EXTINF:-1 tvg-id="内蒙古经济生活" tvg-name="内蒙古经济生活" tvg-logo="http://120.33.232.246:5000/logo-cache/4a1134b47fc911b2299c.png?v=1798241561864&from=source" x-bitrate="2204kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古经济生活【内蒙古】
-http://120.33.232.246:5000/proxy/nmtv-economy-life.m3u8
 #EXTINF:-1 tvg-id="内蒙古经济生活" tvg-name="内蒙古经济生活" tvg-logo="http://45.114.109.132:1905/logo-cache/4a1134b47fc911b2299c.png?v=1798487551372&from=source" x-bitrate="2276kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古经济生活【内蒙古】
 http://45.114.109.132:1905/proxy/nmtv-economy-life.m3u8
+#EXTINF:-1 tvg-id="内蒙古经济生活" tvg-name="内蒙古经济生活" tvg-logo="http://1.14.201.195:1905/logo-cache/4a1134b47fc911b2299c.png?v=1798438142246&from=source" x-bitrate="2255kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古经济生活【内蒙古】
+http://1.14.201.195:1905/proxy/nmtv-economy-life.m3u8
+#EXTINF:-1 tvg-id="内蒙古经济生活" tvg-name="内蒙古经济生活" tvg-logo="http://39.108.121.82:7004/logo-cache/4a1134b47fc911b2299c.png?v=1798560600935&from=source" x-bitrate="2314kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古经济生活【内蒙古】
+http://39.108.121.82:7004/proxy/nmtv-economy-life.m3u8
+#EXTINF:-1 tvg-id="内蒙古经济生活" tvg-name="内蒙古经济生活" tvg-logo="http://116.230.255.241:4010/logo-cache/4a1134b47fc911b2299c.png?v=1798473024382&from=source" x-bitrate="2338kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古经济生活【内蒙古】
+http://116.230.255.241:4010/proxy/nmtv-economy-life.m3u8
+#EXTINF:-1 tvg-id="内蒙古经济生活" tvg-name="内蒙古经济生活" tvg-logo="http://a.shushan.win:1905/logo-cache/4a1134b47fc911b2299c.png?v=1797549218615&from=source" x-bitrate="2264kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古经济生活【内蒙古】
+http://a.shushan.win:1905/proxy/nmtv-economy-life.m3u8
+#EXTINF:-1 tvg-id="内蒙古经济生活" tvg-name="内蒙古经济生活" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/4a1134b47fc911b2299c.png?v=1798387814315&from=source" x-bitrate="1846kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古经济生活【内蒙古】
+http://ytwwtp.vicp.net:1905/proxy/nmtv-economy-life.m3u8
+#EXTINF:-1 tvg-id="内蒙古文体娱乐" tvg-name="内蒙古文体娱乐" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E6%96%87%E4%BD%93%E5%A8%B1%E4%B9%90.png" x-bitrate="13442kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古文体娱乐
+http://61.138.99.166:1080/hls/33/index.m3u8
 #EXTINF:-1 tvg-id="内蒙古文体娱乐" tvg-name="内蒙古文体娱乐" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E6%96%87%E4%BD%93%E5%A8%B1%E4%B9%90.png" x-bitrate="2266kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古文体娱乐
 http://39.108.121.82:7004/proxy/nmtv-culture-sports.m3u8
-#EXTINF:-1 tvg-name="内蒙古文体娱乐" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E6%96%87%E4%BD%93%E5%A8%B1%E4%B9%90.png" x-bitrate="13442kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古文体娱乐
-http://61.138.99.166:1080/hls/33/index.m3u8
 #EXTINF:-1 tvg-name="内蒙古文体娱乐" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E6%96%87%E4%BD%93%E5%A8%B1%E4%B9%90.png" x-bitrate="3247kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古文体娱乐
 http://play1-qk.nmtv.cn/live/1769652136365000.m3u8?id=nmwt&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1798414183&ev=20250113&sign=cb82fb996939c0e3c31033b9197b770d
 #EXTINF:-1 tvg-name="内蒙古文体娱乐" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E6%96%87%E4%BD%93%E5%A8%B1%E4%B9%90.png" x-bitrate="2200kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古文体娱乐
@@ -254,62 +262,60 @@ http://45.192.97.170:8880/play/401623.m3u8
 http://play1-qk.nmtv.cn/live/1769652136365000.m3u8?id=nmwt&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1797807126&ev=20250113&sign=3f4bac7a63919dde19d7f742bf858638
 #EXTINF:-1 tvg-id="内蒙古文体娱乐" tvg-name="内蒙古文体娱乐" tvg-logo="http://45.114.109.132:1905/logo-cache/303bc059077d42ed7ca9.png?v=1798487551372&from=source" x-bitrate="2204kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古文体娱乐【内蒙古】
 http://45.114.109.132:1905/proxy/nmtv-culture-sports.m3u8
-#EXTINF:-1 tvg-id="内蒙古文体娱乐" tvg-name="内蒙古文体娱乐" tvg-logo="http://201.5.97.247:1905/logo-cache/303bc059077d42ed7ca9.png?v=1798487551372&from=source" x-bitrate="2111kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古文体娱乐【内蒙古】
+#EXTINF:-1 tvg-id="内蒙古文体娱乐" tvg-name="内蒙古文体娱乐" tvg-logo="http://201.5.97.247:1905/logo-cache/303bc059077d42ed7ca9.png?v=1798487551372&from=source" x-bitrate="2125kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古文体娱乐【内蒙古】
 http://201.5.97.247:1905/proxy/nmtv-culture-sports.m3u8
 #EXTINF:-1 tvg-id="内蒙古文体娱乐" tvg-name="内蒙古文体娱乐" tvg-logo="http://1.14.201.195:1905/logo-cache/303bc059077d42ed7ca9.png?v=1798438142246&from=source" x-bitrate="2111kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古文体娱乐【内蒙古】
 http://1.14.201.195:1905/proxy/nmtv-culture-sports.m3u8
-#EXTINF:-1 tvg-id="内蒙古文体娱乐" tvg-name="内蒙古文体娱乐" tvg-logo="http://45.114.109.148:1905/logo-cache/303bc059077d42ed7ca9.png?v=1798487551372&from=source" x-bitrate="2111kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古文体娱乐【内蒙古】
+#EXTINF:-1 tvg-id="内蒙古文体娱乐" tvg-name="内蒙古文体娱乐" tvg-logo="http://45.114.109.148:1905/logo-cache/303bc059077d42ed7ca9.png?v=1798487551372&from=source" x-bitrate="2133kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古文体娱乐【内蒙古】
 http://45.114.109.148:1905/proxy/nmtv-culture-sports.m3u8
-#EXTINF:-1 tvg-id="内蒙古文体娱乐" tvg-name="内蒙古文体娱乐" tvg-logo="http://114.66.28.184:28804/logo-cache/303bc059077d42ed7ca9.png?v=1798265323164&from=source" x-bitrate="2111kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古文体娱乐【内蒙古】
-http://114.66.28.184:28804/proxy/nmtv-culture-sports.m3u8
 #EXTINF:-1 tvg-id="内蒙古文体娱乐" tvg-name="内蒙古文体娱乐" tvg-logo="http://106.54.17.86:1905/logo-cache/303bc059077d42ed7ca9.png?v=1798027694910&from=source" x-bitrate="2283kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古文体娱乐【内蒙古】
 http://106.54.17.86:1905/proxy/nmtv-culture-sports.m3u8
+#EXTINF:-1 tvg-id="内蒙古文体娱乐" tvg-name="内蒙古文体娱乐" tvg-logo="http://114.66.28.184:28804/logo-cache/303bc059077d42ed7ca9.png?v=1798265323164&from=source" x-bitrate="2111kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古文体娱乐【内蒙古】
+http://114.66.28.184:28804/proxy/nmtv-culture-sports.m3u8
+#EXTINF:-1 tvg-id="内蒙古文体娱乐" tvg-name="内蒙古文体娱乐" tvg-logo="http://116.230.255.241:4010/logo-cache/303bc059077d42ed7ca9.png?v=1798473024382&from=source" x-bitrate="2002kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古文体娱乐【内蒙古】
+http://116.230.255.241:4010/proxy/nmtv-culture-sports.m3u8
 #EXTINF:-1 tvg-id="内蒙古文体娱乐" tvg-name="内蒙古文体娱乐" tvg-logo="http://43.155.30.104:31524/logo-cache/303bc059077d42ed7ca9.png?v=1797987878523&from=source" x-bitrate="2240kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古文体娱乐【内蒙古】
 http://43.155.30.104:31524/proxy/nmtv-culture-sports.m3u8
-#EXTINF:-1 tvg-id="内蒙古文体娱乐" tvg-name="内蒙古文体娱乐" tvg-logo="http://116.230.255.241:4010/logo-cache/303bc059077d42ed7ca9.png?v=1798473024382&from=source" x-bitrate="1983kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古文体娱乐【内蒙古】
-http://116.230.255.241:4010/proxy/nmtv-culture-sports.m3u8
-#EXTINF:-1 tvg-id="内蒙古文体娱乐" tvg-name="内蒙古文体娱乐" tvg-logo="https://tv.ygo233.top/logo-cache/303bc059077d42ed7ca9.png?v=1798500572253&from=source" x-bitrate="2086kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古文体娱乐【内蒙古】
-https://tv.ygo233.top/proxy/nmtv-culture-sports.m3u8
 #EXTINF:-1 tvg-id="内蒙古文体娱乐" tvg-name="内蒙古文体娱乐" tvg-logo="http://a.shushan.win:1905/logo-cache/303bc059077d42ed7ca9.png?v=1797549218615&from=source" x-bitrate="2156kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古文体娱乐【内蒙古】
 http://a.shushan.win:1905/proxy/nmtv-culture-sports.m3u8
-#EXTINF:-1 tvg-id="文体娱乐" tvg-name="文体娱乐" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E5%86%85%E8%92%99%E5%8F%A4%E6%96%87%E4%BD%93%E5%A8%B1%E4%B9%90.png" x-bitrate="2227kbps" x-resolution="1920x1080" group-title="音乐综艺",文体娱乐【内蒙古】
+#EXTINF:-1 tvg-id="内蒙古文体娱乐" tvg-name="内蒙古文体娱乐" tvg-logo="https://tv.ygo233.top/logo-cache/303bc059077d42ed7ca9.png?v=1798500572253&from=source" x-bitrate="2130kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古文体娱乐【内蒙古】
+https://tv.ygo233.top/proxy/nmtv-culture-sports.m3u8
+#EXTINF:-1 tvg-id="内蒙古文体娱乐" tvg-name="内蒙古文体娱乐" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/303bc059077d42ed7ca9.png?v=1798387814315&from=source" x-bitrate="2062kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古文体娱乐【内蒙古】
+http://ytwwtp.vicp.net:1905/proxy/nmtv-culture-sports.m3u8
+#EXTINF:-1 tvg-id="内蒙古文体娱乐" tvg-name="内蒙古文体娱乐" tvg-logo="http://120.33.232.246:5000/logo-cache/303bc059077d42ed7ca9.png?v=1798241561864&from=source" x-bitrate="1973kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古文体娱乐【内蒙古】
+http://120.33.232.246:5000/proxy/nmtv-culture-sports.m3u8
+#EXTINF:-1 tvg-id="文体娱乐" tvg-name="文体娱乐" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E5%86%85%E8%92%99%E5%8F%A4%E6%96%87%E4%BD%93%E5%A8%B1%E4%B9%90.png" x-bitrate="2258kbps" x-resolution="1920x1080" group-title="音乐综艺",文体娱乐【内蒙古】
 http://115.29.242.38:9008/proxy/nmtv-culture-sports.m3u8
 #EXTINF:-1 tvg-id="文体娱乐" tvg-name="文体娱乐" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E5%86%85%E8%92%99%E5%8F%A4%E6%96%87%E4%BD%93%E5%A8%B1%E4%B9%90.png" x-bitrate="2388kbps" x-resolution="1920x1080" group-title="音乐综艺",文体娱乐【内蒙古】
 http://180.130.116.166:8110/proxy/nmtv-culture-sports.m3u8
-#EXTINF:-1 tvg-id="文体娱乐" tvg-name="文体娱乐" tvg-logo="http://140.238.203.92:1900/logo-cache/303bc059077d42ed7ca9.png?v=1798249017859&from=source" x-bitrate="2304kbps" x-resolution="1920x1080" group-title="音乐综艺",文体娱乐【内蒙古】
-http://140.238.203.92:1900/proxy/nmtv-culture-sports.m3u8
 #EXTINF:-1 tvg-id="阿拉善" tvg-name="阿拉善" tvg-logo="http://45.114.109.148:1905/logo-cache/8e9a66156c563ac58643.png?v=1798487551372&from=source" x-bitrate="2181kbps" x-resolution="1920x1080" group-title="地方频道",阿拉善【内蒙古】
 http://45.114.109.148:1905/proxy/nmtv-alxa.m3u8
 #EXTINF:-1 tvg-id="阿拉善" tvg-name="阿拉善" tvg-logo="http://201.5.97.247:1905/logo-cache/8e9a66156c563ac58643.png?v=1798487551372&from=source" x-bitrate="2577kbps" x-resolution="1920x1080" group-title="地方频道",阿拉善【内蒙古】
 http://201.5.97.247:1905/proxy/nmtv-alxa.m3u8
-#EXTINF:-1 tvg-id="阿拉善" tvg-name="阿拉善" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E9%98%BF%E6%8B%89%E5%96%84.png" x-bitrate="2233kbps" x-resolution="1920x1080" group-title="地方频道",阿拉善【内蒙古】
-http://115.29.242.38:9008/proxy/nmtv-alxa.m3u8
-#EXTINF:-1 tvg-id="阿拉善" tvg-name="阿拉善" tvg-logo="http://39.108.121.82:7004/logo-cache/8e9a66156c563ac58643.png?v=1798560600935&from=source" x-bitrate="2182kbps" x-resolution="1920x1080" group-title="地方频道",阿拉善【内蒙古】
-http://39.108.121.82:7004/proxy/nmtv-alxa.m3u8
-#EXTINF:-1 tvg-id="阿拉善" tvg-name="阿拉善" tvg-logo="http://45.114.109.132:1905/logo-cache/8e9a66156c563ac58643.png?v=1798487551372&from=source" x-bitrate="2289kbps" x-resolution="1920x1080" group-title="地方频道",阿拉善【内蒙古】
-http://45.114.109.132:1905/proxy/nmtv-alxa.m3u8
-#EXTINF:-1 tvg-id="阿拉善" tvg-name="阿拉善" tvg-logo="http://106.54.17.86:1905/logo-cache/8e9a66156c563ac58643.png?v=1798027694910&from=source" x-bitrate="2166kbps" x-resolution="1920x1080" group-title="地方频道",阿拉善【内蒙古】
-http://106.54.17.86:1905/proxy/nmtv-alxa.m3u8
-#EXTINF:-1 tvg-id="阿拉善" tvg-name="阿拉善" tvg-logo="http://119.3.157.228:1905/logo-cache/8e9a66156c563ac58643.png?v=1798421453000&from=source" x-bitrate="2181kbps" x-resolution="1920x1080" group-title="地方频道",阿拉善【内蒙古】
-http://119.3.157.228:1905/proxy/nmtv-alxa.m3u8
-#EXTINF:-1 tvg-id="阿拉善" tvg-name="阿拉善" tvg-logo="http://114.66.28.184:28804/logo-cache/8e9a66156c563ac58643.png?v=1798265323164&from=source" x-bitrate="2248kbps" x-resolution="1920x1080" group-title="地方频道",阿拉善【内蒙古】
-http://114.66.28.184:28804/proxy/nmtv-alxa.m3u8
-#EXTINF:-1 tvg-id="阿拉善" tvg-name="阿拉善" tvg-logo="http://a.shushan.win:1905/logo-cache/8e9a66156c563ac58643.png?v=1797549218615&from=source" x-bitrate="2182kbps" x-resolution="1920x1080" group-title="地方频道",阿拉善【内蒙古】
-http://a.shushan.win:1905/proxy/nmtv-alxa.m3u8
-#EXTINF:-1 tvg-id="阿拉善" tvg-name="阿拉善" tvg-logo="https://tv.ygo233.top/logo-cache/8e9a66156c563ac58643.png?v=1798500572253&from=source" x-bitrate="2210kbps" x-resolution="1920x1080" group-title="地方频道",阿拉善【内蒙古】
-https://tv.ygo233.top/proxy/nmtv-alxa.m3u8
-#EXTINF:-1 tvg-id="阿拉善" tvg-name="阿拉善" tvg-logo="http://116.230.255.241:4010/logo-cache/8e9a66156c563ac58643.png?v=1798473024382&from=source" x-bitrate="2221kbps" x-resolution="1920x1080" group-title="地方频道",阿拉善【内蒙古】
-http://116.230.255.241:4010/proxy/nmtv-alxa.m3u8
-#EXTINF:-1 tvg-id="阿拉善" tvg-name="阿拉善" tvg-logo="http://140.238.203.92:1900/logo-cache/8e9a66156c563ac58643.png?v=1798162617301&from=source" x-bitrate="2182kbps" x-resolution="1920x1080" group-title="地方频道",阿拉善【内蒙古】
-http://140.238.203.92:1900/proxy/nmtv-alxa.m3u8
 #EXTINF:-1 tvg-id="阿拉善" tvg-name="阿拉善" tvg-logo="http://1.14.201.195:1905/logo-cache/8e9a66156c563ac58643.png?v=1798438142246&from=source" x-bitrate="2231kbps" x-resolution="1920x1080" group-title="地方频道",阿拉善【内蒙古】
 http://1.14.201.195:1905/proxy/nmtv-alxa.m3u8
-#EXTINF:-1 tvg-id="阿拉善" tvg-name="阿拉善" tvg-logo="http://43.155.30.104:31524/logo-cache/8e9a66156c563ac58643.png?v=1797987878523&from=source" x-bitrate="2161kbps" x-resolution="1920x1080" group-title="地方频道",阿拉善【内蒙古】
-http://43.155.30.104:31524/proxy/nmtv-alxa.m3u8
-#EXTINF:-1 tvg-id="阿拉善" tvg-name="阿拉善" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E9%98%BF%E6%8B%89%E5%96%84.png" x-bitrate="2190kbps" x-resolution="1920x1080" group-title="地方频道",阿拉善【内蒙古】
-http://180.130.116.166:8110/proxy/nmtv-alxa.m3u8
-#EXTINF:-1 tvg-id="阿拉善" tvg-name="阿拉善" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/8e9a66156c563ac58643.png?v=1798395652188&from=source" x-bitrate="2231kbps" x-resolution="1920x1080" group-title="地方频道",阿拉善【内蒙古】
-http://ytwwtp.vicp.net:1905/proxy/nmtv-alxa.m3u8
+#EXTINF:-1 tvg-id="阿拉善" tvg-name="阿拉善" tvg-logo="http://45.114.109.132:1905/logo-cache/8e9a66156c563ac58643.png?v=1798487551372&from=source" x-bitrate="2289kbps" x-resolution="1920x1080" group-title="地方频道",阿拉善【内蒙古】
+http://45.114.109.132:1905/proxy/nmtv-alxa.m3u8
+#EXTINF:-1 tvg-id="阿拉善" tvg-name="阿拉善" tvg-logo="http://116.230.255.241:4010/logo-cache/8e9a66156c563ac58643.png?v=1798473024382&from=source" x-bitrate="2221kbps" x-resolution="1920x1080" group-title="地方频道",阿拉善【内蒙古】
+http://116.230.255.241:4010/proxy/nmtv-alxa.m3u8
+#EXTINF:-1 tvg-id="阿拉善" tvg-name="阿拉善" tvg-logo="http://106.54.17.86:1905/logo-cache/8e9a66156c563ac58643.png?v=1798027694910&from=source" x-bitrate="2166kbps" x-resolution="1920x1080" group-title="地方频道",阿拉善【内蒙古】
+http://106.54.17.86:1905/proxy/nmtv-alxa.m3u8
+#EXTINF:-1 tvg-id="阿拉善" tvg-name="阿拉善" tvg-logo="http://39.108.121.82:7004/logo-cache/8e9a66156c563ac58643.png?v=1798560600935&from=source" x-bitrate="2182kbps" x-resolution="1920x1080" group-title="地方频道",阿拉善【内蒙古】
+http://39.108.121.82:7004/proxy/nmtv-alxa.m3u8
+#EXTINF:-1 tvg-id="阿拉善" tvg-name="阿拉善" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E9%98%BF%E6%8B%89%E5%96%84.png" x-bitrate="2233kbps" x-resolution="1920x1080" group-title="地方频道",阿拉善【内蒙古】
+http://115.29.242.38:9008/proxy/nmtv-alxa.m3u8
+#EXTINF:-1 tvg-id="阿拉善" tvg-name="阿拉善" tvg-logo="http://140.238.203.92:1900/logo-cache/8e9a66156c563ac58643.png?v=1798162617301&from=source" x-bitrate="2182kbps" x-resolution="1920x1080" group-title="地方频道",阿拉善【内蒙古】
+http://140.238.203.92:1900/proxy/nmtv-alxa.m3u8
+#EXTINF:-1 tvg-id="阿拉善" tvg-name="阿拉善" tvg-logo="https://tv.ygo233.top/logo-cache/8e9a66156c563ac58643.png?v=1798500572253&from=source" x-bitrate="2210kbps" x-resolution="1920x1080" group-title="地方频道",阿拉善【内蒙古】
+https://tv.ygo233.top/proxy/nmtv-alxa.m3u8
+#EXTINF:-1 tvg-id="阿拉善" tvg-name="阿拉善" tvg-logo="http://a.shushan.win:1905/logo-cache/8e9a66156c563ac58643.png?v=1797549218615&from=source" x-bitrate="2182kbps" x-resolution="1920x1080" group-title="地方频道",阿拉善【内蒙古】
+http://a.shushan.win:1905/proxy/nmtv-alxa.m3u8
+#EXTINF:-1 tvg-id="阿拉善" tvg-name="阿拉善" tvg-logo="http://114.66.28.184:28804/logo-cache/8e9a66156c563ac58643.png?v=1798265323164&from=source" x-bitrate="2248kbps" x-resolution="1920x1080" group-title="地方频道",阿拉善【内蒙古】
+http://114.66.28.184:28804/proxy/nmtv-alxa.m3u8
+#EXTINF:-1 tvg-id="阿拉善" tvg-name="阿拉善" tvg-logo="http://119.3.157.228:1905/logo-cache/8e9a66156c563ac58643.png?v=1798421453000&from=source" x-bitrate="2181kbps" x-resolution="1920x1080" group-title="地方频道",阿拉善【内蒙古】
+http://119.3.157.228:1905/proxy/nmtv-alxa.m3u8
+#EXTINF:-1 tvg-id="阿拉善" tvg-name="阿拉善" tvg-logo="http://120.33.232.246:5000/logo-cache/8e9a66156c563ac58643.png?v=1798241561864&from=source" x-bitrate="2166kbps" x-resolution="1920x1080" group-title="地方频道",阿拉善【内蒙古】
+http://120.33.232.246:5000/proxy/nmtv-alxa.m3u8
 #EXTINF:-1 tvg-id="包头" tvg-name="包头" tvg-logo="http://201.5.97.247:1905/logo-cache/5bf914edf3eb4398432a.png?v=1798487551372&from=source" x-bitrate="2186kbps" x-resolution="1920x1080" group-title="地方频道",包头【内蒙古】
 http://201.5.97.247:1905/proxy/nmtv-baotou.m3u8
 #EXTINF:-1 tvg-id="包头" tvg-name="包头" tvg-logo="http://1.14.201.195:1905/logo-cache/5bf914edf3eb4398432a.png?v=1798438142246&from=source" x-bitrate="2367kbps" x-resolution="1920x1080" group-title="地方频道",包头【内蒙古】
@@ -318,392 +324,402 @@ http://1.14.201.195:1905/proxy/nmtv-baotou.m3u8
 http://45.114.109.132:1905/proxy/nmtv-baotou.m3u8
 #EXTINF:-1 tvg-id="包头" tvg-name="包头" tvg-logo="http://201.5.97.247:1905/logo-cache/5bf914edf3eb4398432a.png?v=1798487551372&from=source" x-bitrate="2192kbps" x-resolution="1920x1080" group-title="地方频道",包头【内蒙古】
 http://180.130.116.166:8110/proxy/nmtv-baotou.m3u8
-#EXTINF:-1 tvg-id="包头" tvg-name="包头" tvg-logo="http://125.94.244.169:7004/logo-cache/5bf914edf3eb4398432a.png?v=1797966605248&from=source" x-bitrate="2171kbps" x-resolution="1920x1080" group-title="地方频道",包头【内蒙古】
-http://115.29.242.38:9008/proxy/nmtv-baotou.m3u8
+#EXTINF:-1 tvg-id="包头" tvg-name="包头" tvg-logo="http://140.238.203.92:1900/logo-cache/5bf914edf3eb4398432a.png?v=1798249017859&from=source" x-bitrate="2171kbps" x-resolution="1920x1080" group-title="地方频道",包头【内蒙古】
+http://140.238.203.92:1900/proxy/nmtv-baotou.m3u8
+#EXTINF:-1 tvg-id="包头" tvg-name="包头" tvg-logo="http://43.155.30.104:31524/logo-cache/5bf914edf3eb4398432a.png?v=1797987878523&from=source" x-bitrate="2172kbps" x-resolution="1920x1080" group-title="地方频道",包头【内蒙古】
+http://43.155.30.104:31524/proxy/nmtv-baotou.m3u8
 #EXTINF:-1 tvg-id="包头" tvg-name="包头" tvg-logo="http://39.108.121.82:7004/logo-cache/5bf914edf3eb4398432a.png?v=1798560600935&from=source" x-bitrate="2172kbps" x-resolution="1920x1080" group-title="地方频道",包头【内蒙古】
 http://39.108.121.82:7004/proxy/nmtv-baotou.m3u8
+#EXTINF:-1 tvg-id="包头" tvg-name="包头" tvg-logo="http://106.54.17.86:1905/logo-cache/5bf914edf3eb4398432a.png?v=1798027694910&from=source" x-bitrate="2318kbps" x-resolution="1920x1080" group-title="地方频道",包头【内蒙古】
+http://106.54.17.86:1905/proxy/nmtv-baotou.m3u8
 #EXTINF:-1 tvg-id="包头" tvg-name="包头" tvg-logo="http://114.66.28.184:28804/logo-cache/5bf914edf3eb4398432a.png?v=1798265323164&from=source" x-bitrate="2242kbps" x-resolution="1920x1080" group-title="地方频道",包头【内蒙古】
 http://114.66.28.184:28804/proxy/nmtv-baotou.m3u8
 #EXTINF:-1 tvg-id="包头" tvg-name="包头" tvg-logo="http://116.230.255.241:4010/logo-cache/5bf914edf3eb4398432a.png?v=1798473024382&from=source" x-bitrate="2217kbps" x-resolution="1920x1080" group-title="地方频道",包头【内蒙古】
 http://116.230.255.241:4010/proxy/nmtv-baotou.m3u8
-#EXTINF:-1 tvg-id="包头" tvg-name="包头" tvg-logo="http://45.114.109.148:1905/logo-cache/5bf914edf3eb4398432a.png?v=1798487551372&from=source" x-bitrate="2172kbps" x-resolution="1920x1080" group-title="地方频道",包头【内蒙古】
-http://45.114.109.148:1905/proxy/nmtv-baotou.m3u8
-#EXTINF:-1 tvg-id="包头" tvg-name="包头" tvg-logo="http://106.54.17.86:1905/logo-cache/5bf914edf3eb4398432a.png?v=1798027694910&from=source" x-bitrate="2318kbps" x-resolution="1920x1080" group-title="地方频道",包头【内蒙古】
-http://106.54.17.86:1905/proxy/nmtv-baotou.m3u8
-#EXTINF:-1 tvg-id="包头" tvg-name="包头" tvg-logo="http://43.155.30.104:31524/logo-cache/5bf914edf3eb4398432a.png?v=1797987878523&from=source" x-bitrate="2160kbps" x-resolution="1920x1080" group-title="地方频道",包头【内蒙古】
-http://43.155.30.104:31524/proxy/nmtv-baotou.m3u8
-#EXTINF:-1 tvg-id="包头" tvg-name="包头" tvg-logo="https://tv.ygo233.top/logo-cache/5bf914edf3eb4398432a.png?v=1798500572253&from=source" x-bitrate="2199kbps" x-resolution="1920x1080" group-title="地方频道",包头【内蒙古】
-https://tv.ygo233.top/proxy/nmtv-baotou.m3u8
+#EXTINF:-1 tvg-id="包头" tvg-name="包头" tvg-logo="http://125.94.244.169:7004/logo-cache/5bf914edf3eb4398432a.png?v=1797966605248&from=source" x-bitrate="2172kbps" x-resolution="1920x1080" group-title="地方频道",包头【内蒙古】
+http://115.29.242.38:9008/proxy/nmtv-baotou.m3u8
 #EXTINF:-1 tvg-id="包头" tvg-name="包头" tvg-logo="http://a.shushan.win:1905/logo-cache/5bf914edf3eb4398432a.png?v=1797549218615&from=source" x-bitrate="2242kbps" x-resolution="1920x1080" group-title="地方频道",包头【内蒙古】
 http://a.shushan.win:1905/proxy/nmtv-baotou.m3u8
-#EXTINF:-1 tvg-id="包头" tvg-name="包头" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/5bf914edf3eb4398432a.png?v=1798387814315&from=source" x-bitrate="2124kbps" x-resolution="1920x1080" group-title="地方频道",包头【内蒙古】
-http://ytwwtp.vicp.net:1905/proxy/nmtv-baotou.m3u8
+#EXTINF:-1 tvg-id="包头" tvg-name="包头" tvg-logo="https://tv.ygo233.top/logo-cache/5bf914edf3eb4398432a.png?v=1798500572253&from=source" x-bitrate="2199kbps" x-resolution="1920x1080" group-title="地方频道",包头【内蒙古】
+https://tv.ygo233.top/proxy/nmtv-baotou.m3u8
+#EXTINF:-1 tvg-id="包头" tvg-name="包头" tvg-logo="http://45.114.109.148:1905/logo-cache/5bf914edf3eb4398432a.png?v=1798487551372&from=source" x-bitrate="2172kbps" x-resolution="1920x1080" group-title="地方频道",包头【内蒙古】
+http://45.114.109.148:1905/proxy/nmtv-baotou.m3u8
 #EXTINF:-1 tvg-id="赤峰" tvg-name="赤峰" tvg-logo="http://45.114.109.132:1905/logo-cache/d97b375bb4811749e97f.png?v=1798487551372&from=source" x-bitrate="2182kbps" x-resolution="1920x1080" group-title="地方频道",赤峰【内蒙古】
 http://45.114.109.132:1905/proxy/nmtv-chifeng.m3u8
-#EXTINF:-1 tvg-id="赤峰" tvg-name="赤峰" tvg-logo="http://39.108.121.82:7004/logo-cache/d97b375bb4811749e97f.png?v=1798560600935&from=source" x-bitrate="2165kbps" x-resolution="1920x1080" group-title="地方频道",赤峰【内蒙古】
+#EXTINF:-1 tvg-id="赤峰" tvg-name="赤峰" tvg-logo="http://39.108.121.82:7004/logo-cache/d97b375bb4811749e97f.png?v=1798560600935&from=source" x-bitrate="2171kbps" x-resolution="1920x1080" group-title="地方频道",赤峰【内蒙古】
 http://39.108.121.82:7004/proxy/nmtv-chifeng.m3u8
 #EXTINF:-1 tvg-id="赤峰" tvg-name="赤峰" tvg-logo="http://45.114.109.148:1905/logo-cache/d97b375bb4811749e97f.png?v=1798487551372&from=source" x-bitrate="2292kbps" x-resolution="1920x1080" group-title="地方频道",赤峰【内蒙古】
 http://45.114.109.148:1905/proxy/nmtv-chifeng.m3u8
-#EXTINF:-1 tvg-id="赤峰" tvg-name="赤峰" tvg-logo="http://201.5.97.247:1905/logo-cache/d97b375bb4811749e97f.png?v=1798487551372&from=source" x-bitrate="2238kbps" x-resolution="1920x1080" group-title="地方频道",赤峰【内蒙古】
-http://201.5.97.247:1905/proxy/nmtv-chifeng.m3u8
-#EXTINF:-1 tvg-id="赤峰" tvg-name="赤峰" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E8%B5%A4%E5%B3%B0.png" x-bitrate="2268kbps" x-resolution="1920x1080" group-title="地方频道",赤峰【内蒙古】
-http://180.130.116.166:8110/proxy/nmtv-chifeng.m3u8
 #EXTINF:-1 tvg-id="赤峰" tvg-name="赤峰" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E8%B5%A4%E5%B3%B0.png" x-bitrate="2292kbps" x-resolution="1920x1080" group-title="地方频道",赤峰【内蒙古】
 http://115.29.242.38:9008/proxy/nmtv-chifeng.m3u8
+#EXTINF:-1 tvg-id="赤峰" tvg-name="赤峰" tvg-logo="http://116.230.255.241:4010/logo-cache/d97b375bb4811749e97f.png?v=1798473024382&from=source" x-bitrate="2182kbps" x-resolution="1920x1080" group-title="地方频道",赤峰【内蒙古】
+http://116.230.255.241:4010/proxy/nmtv-chifeng.m3u8
+#EXTINF:-1 tvg-id="赤峰" tvg-name="赤峰" tvg-logo="http://140.238.203.92:1900/logo-cache/d97b375bb4811749e97f.png?v=1798191418310&from=source" x-bitrate="2171kbps" x-resolution="1920x1080" group-title="地方频道",赤峰【内蒙古】
+http://140.238.203.92:1900/proxy/nmtv-chifeng.m3u8
+#EXTINF:-1 tvg-id="赤峰" tvg-name="赤峰" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E8%B5%A4%E5%B3%B0.png" x-bitrate="2268kbps" x-resolution="1920x1080" group-title="地方频道",赤峰【内蒙古】
+http://180.130.116.166:8110/proxy/nmtv-chifeng.m3u8
+#EXTINF:-1 tvg-id="赤峰" tvg-name="赤峰" tvg-logo="http://106.54.17.86:1905/logo-cache/d97b375bb4811749e97f.png?v=1798027694910&from=source" x-bitrate="2144kbps" x-resolution="1920x1080" group-title="地方频道",赤峰【内蒙古】
+http://106.54.17.86:1905/proxy/nmtv-chifeng.m3u8
+#EXTINF:-1 tvg-id="赤峰" tvg-name="赤峰" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/d97b375bb4811749e97f.png?v=1798387814315&from=source" x-bitrate="2200kbps" x-resolution="1920x1080" group-title="地方频道",赤峰【内蒙古】
+http://ytwwtp.vicp.net:1905/proxy/nmtv-chifeng.m3u8
+#EXTINF:-1 tvg-id="赤峰" tvg-name="赤峰" tvg-logo="http://a.shushan.win:1905/logo-cache/d97b375bb4811749e97f.png?v=1797549218615&from=source" x-bitrate="2145kbps" x-resolution="1920x1080" group-title="地方频道",赤峰【内蒙古】
+http://a.shushan.win:1905/proxy/nmtv-chifeng.m3u8
+#EXTINF:-1 tvg-id="赤峰" tvg-name="赤峰" tvg-logo="http://201.5.97.247:1905/logo-cache/d97b375bb4811749e97f.png?v=1798487551372&from=source" x-bitrate="2238kbps" x-resolution="1920x1080" group-title="地方频道",赤峰【内蒙古】
+http://201.5.97.247:1905/proxy/nmtv-chifeng.m3u8
+#EXTINF:-1 tvg-id="赤峰" tvg-name="赤峰" tvg-logo="http://120.33.232.246:5000/logo-cache/d97b375bb4811749e97f.png?v=1798241561864&from=source" x-bitrate="2174kbps" x-resolution="1920x1080" group-title="地方频道",赤峰【内蒙古】
+http://120.33.232.246:5000/proxy/nmtv-chifeng.m3u8
 #EXTINF:-1 tvg-id="赤峰" tvg-name="赤峰" tvg-logo="http://1.14.201.195:1905/logo-cache/d97b375bb4811749e97f.png?v=1798438142246&from=source" x-bitrate="2182kbps" x-resolution="1920x1080" group-title="地方频道",赤峰【内蒙古】
 http://1.14.201.195:1905/proxy/nmtv-chifeng.m3u8
 #EXTINF:-1 tvg-id="赤峰" tvg-name="赤峰" tvg-logo="http://114.66.28.184:28804/logo-cache/d97b375bb4811749e97f.png?v=1798265323164&from=source" x-bitrate="2174kbps" x-resolution="1920x1080" group-title="地方频道",赤峰【内蒙古】
 http://114.66.28.184:28804/proxy/nmtv-chifeng.m3u8
-#EXTINF:-1 tvg-id="赤峰" tvg-name="赤峰" tvg-logo="http://116.230.255.241:4010/logo-cache/d97b375bb4811749e97f.png?v=1798473024382&from=source" x-bitrate="2182kbps" x-resolution="1920x1080" group-title="地方频道",赤峰【内蒙古】
-http://116.230.255.241:4010/proxy/nmtv-chifeng.m3u8
-#EXTINF:-1 tvg-id="赤峰" tvg-name="赤峰" tvg-logo="http://43.155.30.104:31524/logo-cache/d97b375bb4811749e97f.png?v=1797987878523&from=source" x-bitrate="2127kbps" x-resolution="1920x1080" group-title="地方频道",赤峰【内蒙古】
-http://43.155.30.104:31524/proxy/nmtv-chifeng.m3u8
-#EXTINF:-1 tvg-id="赤峰" tvg-name="赤峰" tvg-logo="http://120.33.232.246:5000/logo-cache/d97b375bb4811749e97f.png?v=1798241561864&from=source" x-bitrate="2174kbps" x-resolution="1920x1080" group-title="地方频道",赤峰【内蒙古】
-http://120.33.232.246:5000/proxy/nmtv-chifeng.m3u8
-#EXTINF:-1 tvg-id="赤峰" tvg-name="赤峰" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/d97b375bb4811749e97f.png?v=1798387814315&from=source" x-bitrate="2200kbps" x-resolution="1920x1080" group-title="地方频道",赤峰【内蒙古】
-http://ytwwtp.vicp.net:1905/proxy/nmtv-chifeng.m3u8
-#EXTINF:-1 tvg-id="鄂尔多斯" tvg-name="鄂尔多斯" tvg-logo="http://45.114.109.148:1905/logo-cache/fbfbb33bda1201a38ab0.png?v=1798487551372&from=source" x-bitrate="2289kbps" x-resolution="1920x1080" group-title="地方频道",鄂尔多斯【内蒙古】
-http://45.114.109.148:1905/proxy/nmtv-ordos.m3u8
 #EXTINF:-1 tvg-id="鄂尔多斯" tvg-name="鄂尔多斯" tvg-logo="http://201.5.97.247:1905/logo-cache/fbfbb33bda1201a38ab0.png?v=1798487551372&from=source" x-bitrate="2192kbps" x-resolution="1920x1080" group-title="地方频道",鄂尔多斯【内蒙古】
 http://201.5.97.247:1905/proxy/nmtv-ordos.m3u8
+#EXTINF:-1 tvg-id="鄂尔多斯" tvg-name="鄂尔多斯" tvg-logo="http://45.114.109.148:1905/logo-cache/fbfbb33bda1201a38ab0.png?v=1798487551372&from=source" x-bitrate="2289kbps" x-resolution="1920x1080" group-title="地方频道",鄂尔多斯【内蒙古】
+http://45.114.109.148:1905/proxy/nmtv-ordos.m3u8
 #EXTINF:-1 tvg-id="鄂尔多斯" tvg-name="鄂尔多斯" tvg-logo="http://45.114.109.132:1905/logo-cache/fbfbb33bda1201a38ab0.png?v=1798487551372&from=source" x-bitrate="2176kbps" x-resolution="1920x1080" group-title="地方频道",鄂尔多斯【内蒙古】
 http://45.114.109.132:1905/proxy/nmtv-ordos.m3u8
 #EXTINF:-1 tvg-id="鄂尔多斯" tvg-name="鄂尔多斯" tvg-logo="http://1.14.201.195:1905/logo-cache/fbfbb33bda1201a38ab0.png?v=1798438142246&from=source" x-bitrate="2219kbps" x-resolution="1920x1080" group-title="地方频道",鄂尔多斯【内蒙古】
 http://1.14.201.195:1905/proxy/nmtv-ordos.m3u8
 #EXTINF:-1 tvg-id="鄂尔多斯" tvg-name="鄂尔多斯" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E9%84%82%E5%B0%94%E5%A4%9A%E6%96%AF.png" x-bitrate="2322kbps" x-resolution="1920x1080" group-title="地方频道",鄂尔多斯【内蒙古】
 http://180.130.116.166:8110/proxy/nmtv-ordos.m3u8
-#EXTINF:-1 tvg-id="鄂尔多斯" tvg-name="鄂尔多斯" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E9%84%82%E5%B0%94%E5%A4%9A%E6%96%AF.png" x-bitrate="2139kbps" x-resolution="1920x1080" group-title="地方频道",鄂尔多斯【内蒙古】
-http://115.29.242.38:9008/proxy/nmtv-ordos.m3u8
-#EXTINF:-1 tvg-id="鄂尔多斯" tvg-name="鄂尔多斯" tvg-logo="http://39.108.121.82:7004/logo-cache/fbfbb33bda1201a38ab0.png?v=1798560600935&from=source" x-bitrate="2178kbps" x-resolution="1920x1080" group-title="地方频道",鄂尔多斯【内蒙古】
-http://39.108.121.82:7004/proxy/nmtv-ordos.m3u8
-#EXTINF:-1 tvg-id="鄂尔多斯" tvg-name="鄂尔多斯" tvg-logo="http://116.230.255.241:4010/logo-cache/fbfbb33bda1201a38ab0.png?v=1798473024382&from=source" x-bitrate="2156kbps" x-resolution="1920x1080" group-title="地方频道",鄂尔多斯【内蒙古】
-http://116.230.255.241:4010/proxy/nmtv-ordos.m3u8
-#EXTINF:-1 tvg-id="鄂尔多斯" tvg-name="鄂尔多斯" tvg-logo="http://114.66.28.184:28804/logo-cache/fbfbb33bda1201a38ab0.png?v=1798265323164&from=source" x-bitrate="2233kbps" x-resolution="1920x1080" group-title="地方频道",鄂尔多斯【内蒙古】
-http://114.66.28.184:28804/proxy/nmtv-ordos.m3u8
-#EXTINF:-1 tvg-id="鄂尔多斯" tvg-name="鄂尔多斯" tvg-logo="http://a.shushan.win:1905/logo-cache/fbfbb33bda1201a38ab0.png?v=1797549218615&from=source" x-bitrate="2207kbps" x-resolution="1920x1080" group-title="地方频道",鄂尔多斯【内蒙古】
-http://a.shushan.win:1905/proxy/nmtv-ordos.m3u8
 #EXTINF:-1 tvg-id="鄂尔多斯" tvg-name="鄂尔多斯" tvg-logo="http://106.54.17.86:1905/logo-cache/fbfbb33bda1201a38ab0.png?v=1798027694910&from=source" x-bitrate="2182kbps" x-resolution="1920x1080" group-title="地方频道",鄂尔多斯【内蒙古】
 http://106.54.17.86:1905/proxy/nmtv-ordos.m3u8
+#EXTINF:-1 tvg-id="鄂尔多斯" tvg-name="鄂尔多斯" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E9%84%82%E5%B0%94%E5%A4%9A%E6%96%AF.png" x-bitrate="2172kbps" x-resolution="1920x1080" group-title="地方频道",鄂尔多斯【内蒙古】
+http://115.29.242.38:9008/proxy/nmtv-ordos.m3u8
+#EXTINF:-1 tvg-id="鄂尔多斯" tvg-name="鄂尔多斯" tvg-logo="http://114.66.28.184:28804/logo-cache/fbfbb33bda1201a38ab0.png?v=1798265323164&from=source" x-bitrate="2233kbps" x-resolution="1920x1080" group-title="地方频道",鄂尔多斯【内蒙古】
+http://114.66.28.184:28804/proxy/nmtv-ordos.m3u8
+#EXTINF:-1 tvg-id="鄂尔多斯" tvg-name="鄂尔多斯" tvg-logo="http://39.108.121.82:7004/logo-cache/fbfbb33bda1201a38ab0.png?v=1798560600935&from=source" x-bitrate="2178kbps" x-resolution="1920x1080" group-title="地方频道",鄂尔多斯【内蒙古】
+http://39.108.121.82:7004/proxy/nmtv-ordos.m3u8
+#EXTINF:-1 tvg-id="鄂尔多斯" tvg-name="鄂尔多斯" tvg-logo="http://116.230.255.241:4010/logo-cache/fbfbb33bda1201a38ab0.png?v=1798473024382&from=source" x-bitrate="2172kbps" x-resolution="1920x1080" group-title="地方频道",鄂尔多斯【内蒙古】
+http://116.230.255.241:4010/proxy/nmtv-ordos.m3u8
+#EXTINF:-1 tvg-id="鄂尔多斯" tvg-name="鄂尔多斯" tvg-logo="http://140.238.203.92:1900/logo-cache/fbfbb33bda1201a38ab0.png?v=1798133820986&from=source" x-bitrate="2172kbps" x-resolution="1920x1080" group-title="地方频道",鄂尔多斯【内蒙古】
+http://140.238.203.92:1900/proxy/nmtv-ordos.m3u8
 #EXTINF:-1 tvg-id="鄂尔多斯" tvg-name="鄂尔多斯" tvg-logo="https://tv.ygo233.top/logo-cache/fbfbb33bda1201a38ab0.png?v=1798500572253&from=source" x-bitrate="2212kbps" x-resolution="1920x1080" group-title="地方频道",鄂尔多斯【内蒙古】
 https://tv.ygo233.top/proxy/nmtv-ordos.m3u8
-#EXTINF:-1 tvg-id="鄂尔多斯" tvg-name="鄂尔多斯" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/fbfbb33bda1201a38ab0.png?v=1798387814315&from=source" x-bitrate="2147kbps" x-resolution="1920x1080" group-title="地方频道",鄂尔多斯【内蒙古】
-http://ytwwtp.vicp.net:1905/proxy/nmtv-ordos.m3u8
+#EXTINF:-1 tvg-id="鄂尔多斯" tvg-name="鄂尔多斯" tvg-logo="http://a.shushan.win:1905/logo-cache/fbfbb33bda1201a38ab0.png?v=1797549218615&from=source" x-bitrate="2207kbps" x-resolution="1920x1080" group-title="地方频道",鄂尔多斯【内蒙古】
+http://a.shushan.win:1905/proxy/nmtv-ordos.m3u8
+#EXTINF:-1 tvg-id="鄂尔多斯" tvg-name="鄂尔多斯" tvg-logo="http://43.155.30.104:31524/logo-cache/fbfbb33bda1201a38ab0.png?v=1797987878523&from=source" x-bitrate="2172kbps" x-resolution="1920x1080" group-title="地方频道",鄂尔多斯【内蒙古】
+http://43.155.30.104:31524/proxy/nmtv-ordos.m3u8
 #EXTINF:-1 tvg-id="鄂尔多斯" tvg-name="鄂尔多斯" tvg-logo="http://120.33.232.246:5000/logo-cache/fbfbb33bda1201a38ab0.png?v=1798241561864&from=source" x-bitrate="2322kbps" x-resolution="1920x1080" group-title="地方频道",鄂尔多斯【内蒙古】
 http://120.33.232.246:5000/proxy/nmtv-ordos.m3u8
-#EXTINF:-1 tvg-id="鄂尔多斯" tvg-name="鄂尔多斯" tvg-logo="http://43.155.30.104:31524/logo-cache/fbfbb33bda1201a38ab0.png?v=1797987878523&from=source" x-bitrate="2064kbps" x-resolution="1920x1080" group-title="地方频道",鄂尔多斯【内蒙古】
-http://43.155.30.104:31524/proxy/nmtv-ordos.m3u8
 #EXTINF:-1 tvg-id="呼和浩特" tvg-name="呼和浩特" tvg-logo="http://45.114.109.148:1905/logo-cache/eadffbf44e038adfc41f.png?v=1798487551372&from=source" x-bitrate="4416kbps" x-resolution="1920x1080" group-title="地方频道",呼和浩特【内蒙古】
 http://45.114.109.148:1905/proxy/nmtv-hohhot.m3u8
 #EXTINF:-1 tvg-id="呼和浩特" tvg-name="呼和浩特" tvg-logo="http://201.5.97.247:1905/logo-cache/eadffbf44e038adfc41f.png?v=1798487551372&from=source" x-bitrate="4416kbps" x-resolution="1920x1080" group-title="地方频道",呼和浩特【内蒙古】
 http://201.5.97.247:1905/proxy/nmtv-hohhot.m3u8
 #EXTINF:-1 tvg-id="呼和浩特" tvg-name="呼和浩特" tvg-logo="http://114.66.28.184:28804/logo-cache/eadffbf44e038adfc41f.png?v=1798265323164&from=source" x-bitrate="2186kbps" x-resolution="1920x1080" group-title="地方频道",呼和浩特【内蒙古】
 http://114.66.28.184:28804/proxy/nmtv-hohhot.m3u8
+#EXTINF:-1 tvg-id="呼和浩特" tvg-name="呼和浩特" tvg-logo="http://45.114.109.132:1905/logo-cache/eadffbf44e038adfc41f.png?v=1798487551372&from=source" x-bitrate="4416kbps" x-resolution="1920x1080" group-title="地方频道",呼和浩特【内蒙古】
+http://45.114.109.132:1905/proxy/nmtv-hohhot.m3u8
 #EXTINF:-1 tvg-id="呼和浩特" tvg-name="呼和浩特" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E5%91%BC%E5%92%8C%E6%B5%A9%E7%89%B9.png" x-bitrate="4416kbps" x-resolution="1920x1080" group-title="地方频道",呼和浩特【内蒙古】
 http://115.29.242.38:9008/proxy/nmtv-hohhot.m3u8
 #EXTINF:-1 tvg-id="呼和浩特" tvg-name="呼和浩特" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E5%91%BC%E5%92%8C%E6%B5%A9%E7%89%B9.png" x-bitrate="4416kbps" x-resolution="1920x1080" group-title="地方频道",呼和浩特【内蒙古】
 http://180.130.116.166:8110/proxy/nmtv-hohhot.m3u8
-#EXTINF:-1 tvg-id="呼和浩特" tvg-name="呼和浩特" tvg-logo="http://116.230.255.241:4010/logo-cache/eadffbf44e038adfc41f.png?v=1798473024382&from=source" x-bitrate="4416kbps" x-resolution="1920x1080" group-title="地方频道",呼和浩特【内蒙古】
-http://116.230.255.241:4010/proxy/nmtv-hohhot.m3u8
-#EXTINF:-1 tvg-id="呼和浩特" tvg-name="呼和浩特" tvg-logo="http://45.114.109.132:1905/logo-cache/eadffbf44e038adfc41f.png?v=1798487551372&from=source" x-bitrate="4416kbps" x-resolution="1920x1080" group-title="地方频道",呼和浩特【内蒙古】
-http://45.114.109.132:1905/proxy/nmtv-hohhot.m3u8
-#EXTINF:-1 tvg-id="呼和浩特" tvg-name="呼和浩特" tvg-logo="http://43.155.30.104:31524/logo-cache/eadffbf44e038adfc41f.png?v=1797987878523&from=source" x-bitrate="2238kbps" x-resolution="1920x1080" group-title="地方频道",呼和浩特【内蒙古】
-http://43.155.30.104:31524/proxy/nmtv-hohhot.m3u8
 #EXTINF:-1 tvg-id="呼和浩特" tvg-name="呼和浩特" tvg-logo="http://106.54.17.86:1905/logo-cache/eadffbf44e038adfc41f.png?v=1798027694910&from=source" x-bitrate="2169kbps" x-resolution="1920x1080" group-title="地方频道",呼和浩特【内蒙古】
 http://106.54.17.86:1905/proxy/nmtv-hohhot.m3u8
+#EXTINF:-1 tvg-id="呼和浩特" tvg-name="呼和浩特" tvg-logo="http://39.108.121.82:7004/logo-cache/eadffbf44e038adfc41f.png?v=1798560600935&from=source" x-bitrate="2219kbps" x-resolution="1920x1080" group-title="地方频道",呼和浩特【内蒙古】
+http://39.108.121.82:7004/proxy/nmtv-hohhot.m3u8
+#EXTINF:-1 tvg-id="呼和浩特" tvg-name="呼和浩特" tvg-logo="http://1.14.201.195:1905/logo-cache/eadffbf44e038adfc41f.png?v=1798438142246&from=source" x-bitrate="2101kbps" x-resolution="1920x1080" group-title="地方频道",呼和浩特【内蒙古】
+http://1.14.201.195:1905/proxy/nmtv-hohhot.m3u8
 #EXTINF:-1 tvg-id="呼和浩特" tvg-name="呼和浩特" tvg-logo="http://a.shushan.win:1905/logo-cache/eadffbf44e038adfc41f.png?v=1797549218615&from=source" x-bitrate="4416kbps" x-resolution="1920x1080" group-title="地方频道",呼和浩特【内蒙古】
 http://a.shushan.win:1905/proxy/nmtv-hohhot.m3u8
-#EXTINF:-1 tvg-id="呼和浩特" tvg-name="呼和浩特" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/eadffbf44e038adfc41f.png?v=1798387814315&from=source" x-bitrate="2139kbps" x-resolution="1920x1080" group-title="地方频道",呼和浩特【内蒙古】
-http://ytwwtp.vicp.net:1905/proxy/nmtv-hohhot.m3u8
+#EXTINF:-1 tvg-id="呼和浩特" tvg-name="呼和浩特" tvg-logo="http://116.230.255.241:4010/logo-cache/eadffbf44e038adfc41f.png?v=1798473024382&from=source" x-bitrate="4416kbps" x-resolution="1920x1080" group-title="地方频道",呼和浩特【内蒙古】
+http://116.230.255.241:4010/proxy/nmtv-hohhot.m3u8
+#EXTINF:-1 tvg-id="呼和浩特" tvg-name="呼和浩特" tvg-logo="http://140.238.203.92:1900/logo-cache/eadffbf44e038adfc41f.png?v=1798162617301&from=source" x-bitrate="2188kbps" x-resolution="1920x1080" group-title="地方频道",呼和浩特【内蒙古】
+http://140.238.203.92:1900/proxy/nmtv-hohhot.m3u8
+#EXTINF:-1 tvg-id="呼和浩特" tvg-name="呼和浩特" tvg-logo="http://43.155.30.104:31524/logo-cache/eadffbf44e038adfc41f.png?v=1797987878523&from=source" x-bitrate="2238kbps" x-resolution="1920x1080" group-title="地方频道",呼和浩特【内蒙古】
+http://43.155.30.104:31524/proxy/nmtv-hohhot.m3u8
+#EXTINF:-1 tvg-id="呼和浩特" tvg-name="呼和浩特" tvg-logo="http://120.33.232.246:5000/logo-cache/eadffbf44e038adfc41f.png?v=1798241561864&from=source" x-bitrate="2219kbps" x-resolution="1920x1080" group-title="地方频道",呼和浩特【内蒙古】
+http://120.33.232.246:5000/proxy/nmtv-hohhot.m3u8
 #EXTINF:-1 tvg-id="呼伦贝尔" tvg-name="呼伦贝尔" tvg-logo="http://1.14.201.195:1905/logo-cache/51075d04bb5981918a17.png?v=1798438142246&from=source" x-bitrate="1536kbps" x-resolution="1920x1080" group-title="地方频道",呼伦贝尔【内蒙古】
 http://1.14.201.195:1905/proxy/nmtv-hulunbuir.m3u8
 #EXTINF:-1 tvg-id="呼伦贝尔" tvg-name="呼伦贝尔" tvg-logo="http://45.114.109.148:1905/logo-cache/51075d04bb5981918a17.png?v=1798487551372&from=source" x-bitrate="1495kbps" x-resolution="1920x1080" group-title="地方频道",呼伦贝尔【内蒙古】
 http://45.114.109.148:1905/proxy/nmtv-hulunbuir.m3u8
 #EXTINF:-1 tvg-id="呼伦贝尔" tvg-name="呼伦贝尔" tvg-logo="http://45.114.109.132:1905/logo-cache/51075d04bb5981918a17.png?v=1798487551372&from=source" x-bitrate="1443kbps" x-resolution="1920x1080" group-title="地方频道",呼伦贝尔【内蒙古】
 http://45.114.109.132:1905/proxy/nmtv-hulunbuir.m3u8
-#EXTINF:-1 tvg-id="呼伦贝尔" tvg-name="呼伦贝尔" tvg-logo="http://201.5.97.247:1905/logo-cache/51075d04bb5981918a17.png?v=1798487551372&from=source" x-bitrate="1072kbps" x-resolution="1920x1080" group-title="地方频道",呼伦贝尔【内蒙古】
-http://201.5.97.247:1905/proxy/nmtv-hulunbuir.m3u8
 #EXTINF:-1 tvg-id="呼伦贝尔" tvg-name="呼伦贝尔" tvg-logo="http://39.108.121.82:7004/logo-cache/51075d04bb5981918a17.png?v=1798560600935&from=source" x-bitrate="1536kbps" x-resolution="1920x1080" group-title="地方频道",呼伦贝尔【内蒙古】
 http://39.108.121.82:7004/proxy/nmtv-hulunbuir.m3u8
-#EXTINF:-1 tvg-id="呼伦贝尔" tvg-name="呼伦贝尔" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E5%91%BC%E4%BC%A6%E8%B4%9D%E5%B0%94.png" x-bitrate="1069kbps" x-resolution="1920x1080" group-title="地方频道",呼伦贝尔【内蒙古】
-http://180.130.116.166:8110/proxy/nmtv-hulunbuir.m3u8
-#EXTINF:-1 tvg-id="呼伦贝尔" tvg-name="呼伦贝尔" tvg-logo="http://106.54.17.86:1905/logo-cache/51075d04bb5981918a17.png?v=1798027694910&from=source" x-bitrate="1088kbps" x-resolution="1920x1080" group-title="地方频道",呼伦贝尔【内蒙古】
-http://106.54.17.86:1905/proxy/nmtv-hulunbuir.m3u8
 #EXTINF:-1 tvg-id="呼伦贝尔" tvg-name="呼伦贝尔" tvg-logo="http://114.66.28.184:28804/logo-cache/51075d04bb5981918a17.png?v=1798265323164&from=source" x-bitrate="1536kbps" x-resolution="1920x1080" group-title="地方频道",呼伦贝尔【内蒙古】
 http://114.66.28.184:28804/proxy/nmtv-hulunbuir.m3u8
-#EXTINF:-1 tvg-id="呼伦贝尔" tvg-name="呼伦贝尔" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E5%91%BC%E4%BC%A6%E8%B4%9D%E5%B0%94.png" x-bitrate="1443kbps" x-resolution="1920x1080" group-title="地方频道",呼伦贝尔【内蒙古】
-http://115.29.242.38:9008/proxy/nmtv-hulunbuir.m3u8
-#EXTINF:-1 tvg-id="呼伦贝尔" tvg-name="呼伦贝尔" tvg-logo="http://43.155.30.104:31524/logo-cache/51075d04bb5981918a17.png?v=1797987878523&from=source" x-bitrate="1085kbps" x-resolution="1920x1080" group-title="地方频道",呼伦贝尔【内蒙古】
-http://43.155.30.104:31524/proxy/nmtv-hulunbuir.m3u8
-#EXTINF:-1 tvg-id="呼伦贝尔" tvg-name="呼伦贝尔" tvg-logo="https://tv.ygo233.top/logo-cache/51075d04bb5981918a17.png?v=1798500572253&from=source" x-bitrate="1069kbps" x-resolution="1920x1080" group-title="地方频道",呼伦贝尔【内蒙古】
-https://tv.ygo233.top/proxy/nmtv-hulunbuir.m3u8
-#EXTINF:-1 tvg-id="呼伦贝尔" tvg-name="呼伦贝尔" tvg-logo="http://a.shushan.win:1905/logo-cache/51075d04bb5981918a17.png?v=1797549218615&from=source" x-bitrate="1064kbps" x-resolution="1920x1080" group-title="地方频道",呼伦贝尔【内蒙古】
-http://a.shushan.win:1905/proxy/nmtv-hulunbuir.m3u8
+#EXTINF:-1 tvg-id="呼伦贝尔" tvg-name="呼伦贝尔" tvg-logo="http://106.54.17.86:1905/logo-cache/51075d04bb5981918a17.png?v=1798027694910&from=source" x-bitrate="1088kbps" x-resolution="1920x1080" group-title="地方频道",呼伦贝尔【内蒙古】
+http://106.54.17.86:1905/proxy/nmtv-hulunbuir.m3u8
 #EXTINF:-1 tvg-id="呼伦贝尔" tvg-name="呼伦贝尔" tvg-logo="http://116.230.255.241:4010/logo-cache/51075d04bb5981918a17.png?v=1798473024382&from=source" x-bitrate="1072kbps" x-resolution="1920x1080" group-title="地方频道",呼伦贝尔【内蒙古】
 http://116.230.255.241:4010/proxy/nmtv-hulunbuir.m3u8
+#EXTINF:-1 tvg-id="呼伦贝尔" tvg-name="呼伦贝尔" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E5%91%BC%E4%BC%A6%E8%B4%9D%E5%B0%94.png" x-bitrate="1069kbps" x-resolution="1920x1080" group-title="地方频道",呼伦贝尔【内蒙古】
+http://180.130.116.166:8110/proxy/nmtv-hulunbuir.m3u8
+#EXTINF:-1 tvg-id="呼伦贝尔" tvg-name="呼伦贝尔" tvg-logo="http://a.shushan.win:1905/logo-cache/51075d04bb5981918a17.png?v=1797549218615&from=source" x-bitrate="1064kbps" x-resolution="1920x1080" group-title="地方频道",呼伦贝尔【内蒙古】
+http://a.shushan.win:1905/proxy/nmtv-hulunbuir.m3u8
+#EXTINF:-1 tvg-id="呼伦贝尔" tvg-name="呼伦贝尔" tvg-logo="https://tv.ygo233.top/logo-cache/51075d04bb5981918a17.png?v=1798500572253&from=source" x-bitrate="1069kbps" x-resolution="1920x1080" group-title="地方频道",呼伦贝尔【内蒙古】
+https://tv.ygo233.top/proxy/nmtv-hulunbuir.m3u8
 #EXTINF:-1 tvg-id="呼伦贝尔" tvg-name="呼伦贝尔" tvg-logo="http://140.238.203.92:1900/logo-cache/51075d04bb5981918a17.png?v=1798133820986&from=source" x-bitrate="1072kbps" x-resolution="1920x1080" group-title="地方频道",呼伦贝尔【内蒙古】
 http://140.238.203.92:1900/proxy/nmtv-hulunbuir.m3u8
-#EXTINF:-1 tvg-id="呼伦贝尔" tvg-name="呼伦贝尔" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/51075d04bb5981918a17.png?v=1798387814315&from=source" x-bitrate="1042kbps" x-resolution="1920x1080" group-title="地方频道",呼伦贝尔【内蒙古】
-http://ytwwtp.vicp.net:1905/proxy/nmtv-hulunbuir.m3u8
+#EXTINF:-1 tvg-id="呼伦贝尔" tvg-name="呼伦贝尔" tvg-logo="http://120.33.232.246:5000/logo-cache/51075d04bb5981918a17.png?v=1798241561864&from=source" x-bitrate="1057kbps" x-resolution="1920x1080" group-title="地方频道",呼伦贝尔【内蒙古】
+http://120.33.232.246:5000/proxy/nmtv-hulunbuir.m3u8
+#EXTINF:-1 tvg-id="呼伦贝尔" tvg-name="呼伦贝尔" tvg-logo="http://43.155.30.104:31524/logo-cache/51075d04bb5981918a17.png?v=1797987878523&from=source" x-bitrate="1085kbps" x-resolution="1920x1080" group-title="地方频道",呼伦贝尔【内蒙古】
+http://43.155.30.104:31524/proxy/nmtv-hulunbuir.m3u8
+#EXTINF:-1 tvg-id="呼伦贝尔" tvg-name="呼伦贝尔" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E5%91%BC%E4%BC%A6%E8%B4%9D%E5%B0%94.png" x-bitrate="1443kbps" x-resolution="1920x1080" group-title="地方频道",呼伦贝尔【内蒙古】
+http://115.29.242.38:9008/proxy/nmtv-hulunbuir.m3u8
 #EXTINF:-1 tvg-name="内蒙古" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="2777kbps" x-resolution="720x576" group-title="地方频道",内蒙古
 http://120.238.84.45:9901/tsfile/live/1072_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="内蒙古" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="2800kbps" x-resolution="720x576" group-title="地方频道",内蒙古
 http://120.196.235.42:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="内蒙古" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" x-bitrate="2749kbps" x-resolution="1280x720" group-title="地方频道",内蒙古
 http://183.10.180.218:202/tsfile/live/1025_1.m3u8?key=txiptv&playlive=1&down=1
-#EXTINF:-1 tvg-name="内蒙古蒙古语文化频道" x-bitrate="1825kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古蒙古语文化频道
+#EXTINF:-1 tvg-name="内蒙古蒙古语文化频道" x-bitrate="2002kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古蒙古语文化频道
 http://45.192.97.170:8880/play/401625.m3u8
 #EXTINF:-1 tvg-id="内蒙古蒙古语文化频道" tvg-name="内蒙古蒙古语文化频道" tvg-logo="http://201.5.97.247:1905/logo-cache/07cefeb03e5bd25bafaa.png?v=1798487551372&from=source" x-bitrate="2069kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古蒙古语文化频道【内蒙古】
 http://201.5.97.247:1905/proxy/nmtv-mongolian-culture.m3u8
-#EXTINF:-1 tvg-id="内蒙古蒙古语文化频道" tvg-name="内蒙古蒙古语文化频道" tvg-logo="http://45.114.109.132:1905/logo-cache/07cefeb03e5bd25bafaa.png?v=1798487551372&from=source" x-bitrate="1911kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古蒙古语文化频道【内蒙古】
+#EXTINF:-1 tvg-id="内蒙古蒙古语文化频道" tvg-name="内蒙古蒙古语文化频道" tvg-logo="http://45.114.109.132:1905/logo-cache/07cefeb03e5bd25bafaa.png?v=1798487551372&from=source" x-bitrate="1978kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古蒙古语文化频道【内蒙古】
 http://45.114.109.132:1905/proxy/nmtv-mongolian-culture.m3u8
 #EXTINF:-1 tvg-id="内蒙古蒙古语文化频道" tvg-name="内蒙古蒙古语文化频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E5%86%85%E8%92%99%E5%8F%A4%E8%92%99%E8%AF%AD%E6%96%87%E5%8C%96.png" x-bitrate="2101kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古蒙古语文化频道【内蒙古】
 http://115.29.242.38:9008/proxy/nmtv-mongolian-culture.m3u8
-#EXTINF:-1 tvg-id="内蒙古蒙古语文化频道" tvg-name="内蒙古蒙古语文化频道" tvg-logo="http://106.54.17.86:1905/logo-cache/07cefeb03e5bd25bafaa.png?v=1798027694910&from=source" x-bitrate="1874kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古蒙古语文化频道【内蒙古】
+#EXTINF:-1 tvg-id="内蒙古蒙古语文化频道" tvg-name="内蒙古蒙古语文化频道" tvg-logo="http://106.54.17.86:1905/logo-cache/07cefeb03e5bd25bafaa.png?v=1798027694910&from=source" x-bitrate="1917kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古蒙古语文化频道【内蒙古】
 http://106.54.17.86:1905/proxy/nmtv-mongolian-culture.m3u8
-#EXTINF:-1 tvg-id="内蒙古蒙古语文化频道" tvg-name="内蒙古蒙古语文化频道" tvg-logo="http://1.14.201.195:1905/logo-cache/07cefeb03e5bd25bafaa.png?v=1798438142246&from=source" x-bitrate="1957kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古蒙古语文化频道【内蒙古】
+#EXTINF:-1 tvg-id="内蒙古蒙古语文化频道" tvg-name="内蒙古蒙古语文化频道" tvg-logo="http://114.66.28.184:28804/logo-cache/07cefeb03e5bd25bafaa.png?v=1798265323164&from=source" x-bitrate="2014kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古蒙古语文化频道【内蒙古】
+http://114.66.28.184:28804/proxy/nmtv-mongolian-culture.m3u8
+#EXTINF:-1 tvg-id="内蒙古蒙古语文化频道" tvg-name="内蒙古蒙古语文化频道" tvg-logo="http://1.14.201.195:1905/logo-cache/07cefeb03e5bd25bafaa.png?v=1798438142246&from=source" x-bitrate="2014kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古蒙古语文化频道【内蒙古】
 http://1.14.201.195:1905/proxy/nmtv-mongolian-culture.m3u8
-#EXTINF:-1 tvg-id="内蒙古蒙古语文化频道" tvg-name="内蒙古蒙古语文化频道" tvg-logo="http://116.230.255.241:4010/logo-cache/07cefeb03e5bd25bafaa.png?v=1798473024382&from=source" x-bitrate="1946kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古蒙古语文化频道【内蒙古】
+#EXTINF:-1 tvg-id="内蒙古蒙古语文化频道" tvg-name="内蒙古蒙古语文化频道" tvg-logo="http://116.230.255.241:4010/logo-cache/07cefeb03e5bd25bafaa.png?v=1798473024382&from=source" x-bitrate="2014kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古蒙古语文化频道【内蒙古】
 http://116.230.255.241:4010/proxy/nmtv-mongolian-culture.m3u8
+#EXTINF:-1 tvg-id="内蒙古蒙古语文化频道" tvg-name="内蒙古蒙古语文化频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E5%86%85%E8%92%99%E5%8F%A4%E8%92%99%E8%AF%AD%E6%96%87%E5%8C%96.png" x-bitrate="2002kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古蒙古语文化频道【内蒙古】
+http://180.130.116.166:8110/proxy/nmtv-mongolian-culture.m3u8
 #EXTINF:-1 tvg-id="内蒙古蒙古语文化频道" tvg-name="内蒙古蒙古语文化频道" tvg-logo="http://39.108.121.82:7004/logo-cache/07cefeb03e5bd25bafaa.png?v=1798560600935&from=source" x-bitrate="1934kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古蒙古语文化频道【内蒙古】
 http://39.108.121.82:7004/proxy/nmtv-mongolian-culture.m3u8
-#EXTINF:-1 tvg-id="内蒙古蒙古语文化频道" tvg-name="内蒙古蒙古语文化频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E5%86%85%E8%92%99%E5%8F%A4%E8%92%99%E8%AF%AD%E6%96%87%E5%8C%96.png" x-bitrate="1928kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古蒙古语文化频道【内蒙古】
-http://180.130.116.166:8110/proxy/nmtv-mongolian-culture.m3u8
 #EXTINF:-1 tvg-id="内蒙古蒙古语文化频道" tvg-name="内蒙古蒙古语文化频道" tvg-logo="http://45.114.109.148:1905/logo-cache/07cefeb03e5bd25bafaa.png?v=1798487551372&from=source" x-bitrate="1979kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古蒙古语文化频道【内蒙古】
 http://45.114.109.148:1905/proxy/nmtv-mongolian-culture.m3u8
-#EXTINF:-1 tvg-id="内蒙古蒙古语文化频道" tvg-name="内蒙古蒙古语文化频道" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/07cefeb03e5bd25bafaa.png?v=1798387814315&from=source" x-bitrate="2192kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古蒙古语文化频道【内蒙古】
-http://ytwwtp.vicp.net:1905/proxy/nmtv-mongolian-culture.m3u8
 #EXTINF:-1 tvg-id="内蒙古蒙古语文化频道" tvg-name="内蒙古蒙古语文化频道" tvg-logo="https://tv.ygo233.top/logo-cache/07cefeb03e5bd25bafaa.png?v=1798500572253&from=source" x-bitrate="1942kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古蒙古语文化频道【内蒙古】
 https://tv.ygo233.top/proxy/nmtv-mongolian-culture.m3u8
-#EXTINF:-1 tvg-id="内蒙古蒙古语文化频道" tvg-name="内蒙古蒙古语文化频道" tvg-logo="http://114.66.28.184:28804/logo-cache/07cefeb03e5bd25bafaa.png?v=1798265323164&from=source" x-bitrate="1891kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古蒙古语文化频道【内蒙古】
-http://114.66.28.184:28804/proxy/nmtv-mongolian-culture.m3u8
-#EXTINF:-1 tvg-id="内蒙古蒙古语文化频道" tvg-name="内蒙古蒙古语文化频道" tvg-logo="http://a.shushan.win:1905/logo-cache/07cefeb03e5bd25bafaa.png?v=1797549218615&from=source" x-bitrate="1977kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古蒙古语文化频道【内蒙古】
-http://a.shushan.win:1905/proxy/nmtv-mongolian-culture.m3u8
-#EXTINF:-1 tvg-id="内蒙古蒙古语文化频道" tvg-name="内蒙古蒙古语文化频道" tvg-logo="http://120.33.232.246:5000/logo-cache/07cefeb03e5bd25bafaa.png?v=1798241561864&from=source" x-bitrate="1790kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古蒙古语文化频道【内蒙古】
+#EXTINF:-1 tvg-id="内蒙古蒙古语文化频道" tvg-name="内蒙古蒙古语文化频道" tvg-logo="http://140.238.203.92:1900/logo-cache/07cefeb03e5bd25bafaa.png?v=1798162617301&from=source" x-bitrate="2036kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古蒙古语文化频道【内蒙古】
+http://140.238.203.92:1900/proxy/nmtv-mongolian-culture.m3u8
+#EXTINF:-1 tvg-id="内蒙古蒙古语文化频道" tvg-name="内蒙古蒙古语文化频道" tvg-logo="http://120.33.232.246:5000/logo-cache/07cefeb03e5bd25bafaa.png?v=1798241561864&from=source" x-bitrate="1806kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古蒙古语文化频道【内蒙古】
 http://120.33.232.246:5000/proxy/nmtv-mongolian-culture.m3u8
-#EXTINF:-1 tvg-id="内蒙古蒙古语文化频道" tvg-name="内蒙古蒙古语文化频道" tvg-logo="http://43.155.30.104:31524/logo-cache/07cefeb03e5bd25bafaa.png?v=1798074280626&from=source" x-bitrate="1777kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古蒙古语文化频道【内蒙古】
-http://43.155.30.104:31524/proxy/nmtv-mongolian-culture.m3u8
-#EXTINF:-1 tvg-name="内蒙古蒙语" tvg-logo="https://live.fanmingming.com/tv/%E5%86%85%E8%92%99%E5%8F%A4%E8%92%99%E8%AF%AD.png" x-bitrate="9467kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古蒙语
+#EXTINF:-1 tvg-name="内蒙古蒙语" tvg-logo="https://live.fanmingming.com/tv/%E5%86%85%E8%92%99%E5%8F%A4%E8%92%99%E8%AF%AD.png" x-bitrate="9527kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古蒙语
 http://61.138.99.166:1080/hls/39/index.m3u8
+#EXTINF:-1 tvg-name="内蒙古蒙语II" x-bitrate="13717kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古蒙语II
+http://61.138.99.166:1080/hls/40/index.m3u8
 #EXTINF:-1 tvg-id="内蒙古农牧" tvg-name="内蒙古农牧" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%86%9C%E7%89%A7.png" x-bitrate="12893kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古农牧
 http://61.138.99.166:1080/hls/35/index.m3u8
-#EXTINF:-1 tvg-id="内蒙古农牧" tvg-name="内蒙古农牧" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%86%9C%E7%89%A7.png" x-bitrate="2012kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古农牧
+#EXTINF:-1 tvg-id="内蒙古农牧" tvg-name="内蒙古农牧" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%86%9C%E7%89%A7.png" x-bitrate="2251kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古农牧
 http://45.192.97.170:8880/play/401624.m3u8
+#EXTINF:-1 tvg-name="内蒙古农牧" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%86%9C%E7%89%A7.png" x-bitrate="4000kbps" x-resolution="1280x720" group-title="地方频道",内蒙古农牧
+https://epg.pw/stream/f426a12024c3d2a6271d7b4e1514b8da71aeef77a9033c211e1e49a8386a8668.m3u8
 #EXTINF:-1 tvg-id="内蒙古农牧" tvg-name="内蒙古农牧" tvg-logo="http://45.114.109.132:1905/logo-cache/7d7a4284bb9433567510.png?v=1798487551372&from=source" x-bitrate="2064kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古农牧【内蒙古】
 http://45.114.109.132:1905/proxy/nmtv-agriculture.m3u8
-#EXTINF:-1 tvg-id="内蒙古农牧" tvg-name="内蒙古农牧" tvg-logo="http://45.114.109.148:1905/logo-cache/7d7a4284bb9433567510.png?v=1798487551372&from=source" x-bitrate="2239kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古农牧【内蒙古】
-http://45.114.109.148:1905/proxy/nmtv-agriculture.m3u8
-#EXTINF:-1 tvg-id="内蒙古农牧" tvg-name="内蒙古农牧" tvg-logo="http://106.54.17.86:1905/logo-cache/7d7a4284bb9433567510.png?v=1798027694910&from=source" x-bitrate="2008kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古农牧【内蒙古】
-http://106.54.17.86:1905/proxy/nmtv-agriculture.m3u8
 #EXTINF:-1 tvg-id="内蒙古农牧" tvg-name="内蒙古农牧" tvg-logo="http://1.14.201.195:1905/logo-cache/7d7a4284bb9433567510.png?v=1798438142246&from=source" x-bitrate="2219kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古农牧【内蒙古】
 http://1.14.201.195:1905/proxy/nmtv-agriculture.m3u8
-#EXTINF:-1 tvg-id="内蒙古农牧" tvg-name="内蒙古农牧" tvg-logo="http://114.66.28.184:28804/logo-cache/7d7a4284bb9433567510.png?v=1798265323164&from=source" x-bitrate="2163kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古农牧【内蒙古】
-http://114.66.28.184:28804/proxy/nmtv-agriculture.m3u8
-#EXTINF:-1 tvg-id="内蒙古农牧" tvg-name="内蒙古农牧" tvg-logo="http://39.108.121.82:7004/logo-cache/7d7a4284bb9433567510.png?v=1798560600935&from=source" x-bitrate="2287kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古农牧【内蒙古】
-http://39.108.121.82:7004/proxy/nmtv-agriculture.m3u8
+#EXTINF:-1 tvg-id="内蒙古农牧" tvg-name="内蒙古农牧" tvg-logo="http://45.114.109.148:1905/logo-cache/7d7a4284bb9433567510.png?v=1798487551372&from=source" x-bitrate="2298kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古农牧【内蒙古】
+http://45.114.109.148:1905/proxy/nmtv-agriculture.m3u8
 #EXTINF:-1 tvg-id="内蒙古农牧" tvg-name="内蒙古农牧" tvg-logo="http://116.230.255.241:4010/logo-cache/7d7a4284bb9433567510.png?v=1798473024382&from=source" x-bitrate="2231kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古农牧【内蒙古】
 http://116.230.255.241:4010/proxy/nmtv-agriculture.m3u8
-#EXTINF:-1 tvg-id="内蒙古农牧" tvg-name="内蒙古农牧" tvg-logo="http://43.155.30.104:31524/logo-cache/7d7a4284bb9433567510.png?v=1798074280626&from=source" x-bitrate="1878kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古农牧【内蒙古】
-http://43.155.30.104:31524/proxy/nmtv-agriculture.m3u8
-#EXTINF:-1 tvg-id="内蒙古农牧" tvg-name="内蒙古农牧" tvg-logo="http://a.shushan.win:1905/logo-cache/7d7a4284bb9433567510.png?v=1797549218615&from=source" x-bitrate="2104kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古农牧【内蒙古】
-http://a.shushan.win:1905/proxy/nmtv-agriculture.m3u8
 #EXTINF:-1 tvg-id="内蒙古农牧" tvg-name="内蒙古农牧" tvg-logo="http://201.5.97.247:1905/logo-cache/7d7a4284bb9433567510.png?v=1798487551372&from=source" x-bitrate="2179kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古农牧【内蒙古】
 http://201.5.97.247:1905/proxy/nmtv-agriculture.m3u8
-#EXTINF:-1 tvg-id="内蒙古农牧" tvg-name="内蒙古农牧" tvg-logo="https://tv.ygo233.top/logo-cache/7d7a4284bb9433567510.png?v=1798500572253&from=source" x-bitrate="2144kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古农牧【内蒙古】
-https://tv.ygo233.top/proxy/nmtv-agriculture.m3u8
+#EXTINF:-1 tvg-id="内蒙古农牧" tvg-name="内蒙古农牧" tvg-logo="http://114.66.28.184:28804/logo-cache/7d7a4284bb9433567510.png?v=1798265323164&from=source" x-bitrate="2163kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古农牧【内蒙古】
+http://114.66.28.184:28804/proxy/nmtv-agriculture.m3u8
+#EXTINF:-1 tvg-id="内蒙古农牧" tvg-name="内蒙古农牧" tvg-logo="http://106.54.17.86:1905/logo-cache/7d7a4284bb9433567510.png?v=1798027694910&from=source" x-bitrate="2261kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古农牧【内蒙古】
+http://106.54.17.86:1905/proxy/nmtv-agriculture.m3u8
+#EXTINF:-1 tvg-id="内蒙古农牧" tvg-name="内蒙古农牧" tvg-logo="http://39.108.121.82:7004/logo-cache/7d7a4284bb9433567510.png?v=1798560600935&from=source" x-bitrate="2287kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古农牧【内蒙古】
+http://39.108.121.82:7004/proxy/nmtv-agriculture.m3u8
 #EXTINF:-1 tvg-id="内蒙古农牧" tvg-name="内蒙古农牧" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/7d7a4284bb9433567510.png?v=1798387814315&from=source" x-bitrate="2298kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古农牧【内蒙古】
 http://ytwwtp.vicp.net:1905/proxy/nmtv-agriculture.m3u8
-#EXTINF:-1 tvg-id="内蒙古农牧" tvg-name="内蒙古农牧" tvg-logo="http://120.33.232.246:5000/logo-cache/7d7a4284bb9433567510.png?v=1798241561864&from=source" x-bitrate="2196kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古农牧【内蒙古】
+#EXTINF:-1 tvg-id="内蒙古农牧" tvg-name="内蒙古农牧" tvg-logo="http://a.shushan.win:1905/logo-cache/7d7a4284bb9433567510.png?v=1797549218615&from=source" x-bitrate="2104kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古农牧【内蒙古】
+http://a.shushan.win:1905/proxy/nmtv-agriculture.m3u8
+#EXTINF:-1 tvg-id="内蒙古农牧" tvg-name="内蒙古农牧" tvg-logo="https://tv.ygo233.top/logo-cache/7d7a4284bb9433567510.png?v=1798500572253&from=source" x-bitrate="2144kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古农牧【内蒙古】
+https://tv.ygo233.top/proxy/nmtv-agriculture.m3u8
+#EXTINF:-1 tvg-id="内蒙古农牧" tvg-name="内蒙古农牧" tvg-logo="http://120.33.232.246:5000/logo-cache/7d7a4284bb9433567510.png?v=1798241561864&from=source" x-bitrate="2332kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古农牧【内蒙古】
 http://120.33.232.246:5000/proxy/nmtv-agriculture.m3u8
-#EXTINF:-1 tvg-name="内蒙古视" x-bitrate="2494kbps" x-resolution="720x576" group-title="地方频道",内蒙古视
-http://45.192.97.170:8880/play/1777.m3u8
 #EXTINF:-1 tvg-name="内蒙经济" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙经济.png" x-bitrate="12586kbps" x-resolution="1920x1080" group-title="地方频道",内蒙经济
 http://61.138.99.166:10080/hls/34/index.m3u8
-#EXTINF:-1 tvg-name="内蒙古经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="8200kbps" x-resolution="1920x1080" group-title="地方频道",内蒙经济
-http://8.138.7.223/so/tool/live/20261205081408_00002.m3u8
-#EXTINF:-1 tvg-id="内蒙古经济生活" tvg-name="内蒙经济" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙经济.png" x-bitrate="2731kbps" x-resolution="1920x1080" group-title="地方频道",内蒙经济
+#EXTINF:-1 tvg-id="内蒙古经济生活" tvg-name="内蒙古经济生活" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙经济.png" x-bitrate="2731kbps" x-resolution="1920x1080" group-title="地方频道",内蒙经济
 http://play1-qk.nmtv.cn/live/1769652200508020.m3u8
+#EXTINF:-1 tvg-id="内蒙经济" tvg-name="内蒙古经济生活" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" x-bitrate="8200kbps" x-resolution="1920x1080" group-title="地方频道",内蒙经济
+http://8.138.7.223/so/tool/live/20261205081408_00002.m3u8
 #EXTINF:-1 tvg-name="内蒙卡秋" tvg-logo="https://apic.douyucdn.cn/upload/avatar_v3/202008/b093863a89b749d19124b7fef97240ff_big.jpg" group-title="地方频道",内蒙卡秋
 https://lunbo.ottiptv.cc/douyu/9067858
 #EXTINF:-1 tvg-name="内蒙卡秋" tvg-logo="https://apic.douyucdn.cn/upload/avatar_v3/202008/b093863a89b749d19124b7fef97240ff_big.jpg" group-title="地方频道",内蒙卡秋
 https://mursor.ottiptv.cc/douyu/9067858
-#EXTINF:-1 tvg-name="内蒙卡秋" tvg-logo="https://apic.douyucdn.cn/upload/avatar_v3/202008/b093863a89b749d19124b7fef97240ff_big.jpg" group-title="地方频道",内蒙卡秋
-https://www.goodiptv.club/douyu/9067858
-#EXTINF:-1 tvg-id="内蒙卡秋" tvg-name="内蒙卡秋" tvg-logo="https://tb.zbds.top/logo/内蒙卡秋.png" group-title="地方频道",内蒙卡秋
-https://goodiptv.club/douyu/9067858
-#EXTINF:-1 tvg-name="内蒙农牧" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙农牧.png" x-bitrate="12893kbps" x-resolution="1920x1080" group-title="地方频道",内蒙农牧
+#EXTINF:-1 tvg-id="内蒙农牧" tvg-name="内蒙农牧" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙农牧.png" x-bitrate="12893kbps" x-resolution="1920x1080" group-title="地方频道",内蒙农牧
 http://61.138.99.166:10080/hls/35/index.m3u8
+#EXTINF:-1 tvg-id="内蒙古农牧频道" tvg-name="内蒙农牧" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙农牧.png" x-bitrate="2675kbps" x-resolution="1920x1080" group-title="地方频道",内蒙农牧
+http://play1-qk.nmtv.cn/live/1769652168071023.m3u8
 #EXTINF:-1 tvg-id="内蒙农牧" tvg-name="内蒙古农牧" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%86%85%E8%92%99%E5%86%9C%E7%89%A7.png" x-bitrate="8200kbps" x-resolution="1920x1080" group-title="地方频道",内蒙农牧
 http://8.138.7.223/so/tool/live/20261205081408_00004.m3u8
-#EXTINF:-1 tvg-id="内蒙古农牧频道" tvg-name="内蒙古农牧频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙农牧.png" x-bitrate="2675kbps" x-resolution="1920x1080" group-title="地方频道",内蒙农牧
-http://play1-qk.nmtv.cn/live/1769652168071023.m3u8
 #EXTINF:-1 tvg-id="农牧频道" tvg-name="农牧频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E5%86%85%E8%92%99%E5%8F%A4%E5%86%9C%E7%89%A7.png" x-bitrate="2100kbps" x-resolution="1920x1080" group-title="地方频道",农牧频道【内蒙古】
 http://115.29.242.38:9008/proxy/nmtv-agriculture.m3u8
-#EXTINF:-1 tvg-id="农牧频道" tvg-name="农牧频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E5%86%85%E8%92%99%E5%8F%A4%E5%86%9C%E7%89%A7.png" x-bitrate="2071kbps" x-resolution="1920x1080" group-title="地方频道",农牧频道【内蒙古】
+#EXTINF:-1 tvg-id="农牧频道" tvg-name="农牧频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E5%86%85%E8%92%99%E5%8F%A4%E5%86%9C%E7%89%A7.png" x-bitrate="2251kbps" x-resolution="1920x1080" group-title="地方频道",农牧频道【内蒙古】
 http://180.130.116.166:8110/proxy/nmtv-agriculture.m3u8
-#EXTINF:-1 tvg-id="农牧频道" tvg-name="农牧频道" tvg-logo="http://140.238.203.92:1900/logo-cache/7d7a4284bb9433567510.png?v=1798249017859&from=source" x-bitrate="2037kbps" x-resolution="1920x1080" group-title="地方频道",农牧频道【内蒙古】
+#EXTINF:-1 tvg-id="农牧频道" tvg-name="农牧频道" tvg-logo="http://140.238.203.92:1900/logo-cache/7d7a4284bb9433567510.png?v=1798249017859&from=source" x-bitrate="2090kbps" x-resolution="1920x1080" group-title="地方频道",农牧频道【内蒙古】
 http://140.238.203.92:1900/proxy/nmtv-agriculture.m3u8
 #EXTINF:-1 tvg-name="内蒙文体" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙文体.png" x-bitrate="13700kbps" x-resolution="1920x1080" group-title="地方频道",内蒙文体
 http://61.138.99.166:10080/hls/33/index.m3u8
+#EXTINF:-1 tvg-id="内蒙文体" tvg-name="内蒙古文体娱乐" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%86%85%E8%92%99%E6%96%87%E4%BD%93.png" x-bitrate="8200kbps" x-resolution="1920x1080" group-title="地方频道",内蒙文体
+http://8.138.7.223/so/tool/live/20261205081408_00003.m3u8
 #EXTINF:-1 tvg-id="内蒙古文体娱乐" tvg-name="内蒙文体" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙文体.png" x-bitrate="3627kbps" x-resolution="1920x1080" group-title="地方频道",内蒙文体
 http://play1-qk.nmtv.cn/live/1769652136365000.m3u8
 #EXTINF:-1 tvg-id="通辽" tvg-name="通辽" tvg-logo="http://45.114.109.132:1905/logo-cache/e5b7f0d7a23dfa319edd.png?v=1798487551372&from=source" x-bitrate="2183kbps" x-resolution="1920x1080" group-title="地方频道",通辽【内蒙古】
 http://45.114.109.132:1905/proxy/nmtv-tongliao.m3u8
 #EXTINF:-1 tvg-id="通辽" tvg-name="通辽" tvg-logo="http://1.14.201.195:1905/logo-cache/e5b7f0d7a23dfa319edd.png?v=1798438142246&from=source" x-bitrate="2209kbps" x-resolution="1920x1080" group-title="地方频道",通辽【内蒙古】
 http://1.14.201.195:1905/proxy/nmtv-tongliao.m3u8
-#EXTINF:-1 tvg-id="通辽" tvg-name="通辽" tvg-logo="http://106.54.17.86:1905/logo-cache/e5b7f0d7a23dfa319edd.png?v=1798027694910&from=source" x-bitrate="2107kbps" x-resolution="1920x1080" group-title="地方频道",通辽【内蒙古】
+#EXTINF:-1 tvg-id="通辽" tvg-name="通辽" tvg-logo="http://106.54.17.86:1905/logo-cache/e5b7f0d7a23dfa319edd.png?v=1798027694910&from=source" x-bitrate="2147kbps" x-resolution="1920x1080" group-title="地方频道",通辽【内蒙古】
 http://106.54.17.86:1905/proxy/nmtv-tongliao.m3u8
+#EXTINF:-1 tvg-id="通辽" tvg-name="通辽" tvg-logo="http://201.5.97.247:1905/logo-cache/e5b7f0d7a23dfa319edd.png?v=1798487551372&from=source" x-bitrate="2183kbps" x-resolution="1920x1080" group-title="地方频道",通辽【内蒙古】
+http://201.5.97.247:1905/proxy/nmtv-tongliao.m3u8
+#EXTINF:-1 tvg-id="通辽" tvg-name="通辽" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E9%80%9A%E8%BE%BD.png" x-bitrate="2198kbps" x-resolution="1920x1080" group-title="地方频道",通辽【内蒙古】
+http://180.130.116.166:8110/proxy/nmtv-tongliao.m3u8
+#EXTINF:-1 tvg-id="通辽" tvg-name="通辽" tvg-logo="http://140.238.203.92:1900/logo-cache/e5b7f0d7a23dfa319edd.png?v=1798162617301&from=source" x-bitrate="2175kbps" x-resolution="1920x1080" group-title="地方频道",通辽【内蒙古】
+http://140.238.203.92:1900/proxy/nmtv-tongliao.m3u8
+#EXTINF:-1 tvg-id="通辽" tvg-name="通辽" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E9%80%9A%E8%BE%BD.png" x-bitrate="2169kbps" x-resolution="1920x1080" group-title="地方频道",通辽【内蒙古】
+http://115.29.242.38:9008/proxy/nmtv-tongliao.m3u8
+#EXTINF:-1 tvg-id="通辽" tvg-name="通辽" tvg-logo="http://114.66.28.184:28804/logo-cache/e5b7f0d7a23dfa319edd.png?v=1798265323164&from=source" x-bitrate="2176kbps" x-resolution="1920x1080" group-title="地方频道",通辽【内蒙古】
+http://114.66.28.184:28804/proxy/nmtv-tongliao.m3u8
+#EXTINF:-1 tvg-id="通辽" tvg-name="通辽" tvg-logo="http://116.230.255.241:4010/logo-cache/e5b7f0d7a23dfa319edd.png?v=1798473024382&from=source" x-bitrate="2187kbps" x-resolution="1920x1080" group-title="地方频道",通辽【内蒙古】
+http://116.230.255.241:4010/proxy/nmtv-tongliao.m3u8
+#EXTINF:-1 tvg-id="通辽" tvg-name="通辽" tvg-logo="http://45.114.109.148:1905/logo-cache/e5b7f0d7a23dfa319edd.png?v=1798487551372&from=source" x-bitrate="2154kbps" x-resolution="1920x1080" group-title="地方频道",通辽【内蒙古】
+http://45.114.109.148:1905/proxy/nmtv-tongliao.m3u8
+#EXTINF:-1 tvg-id="通辽" tvg-name="通辽" tvg-logo="http://a.shushan.win:1905/logo-cache/e5b7f0d7a23dfa319edd.png?v=1797549218615&from=source" x-bitrate="2163kbps" x-resolution="1920x1080" group-title="地方频道",通辽【内蒙古】
+http://a.shushan.win:1905/proxy/nmtv-tongliao.m3u8
+#EXTINF:-1 tvg-id="通辽" tvg-name="通辽" tvg-logo="https://tv.ygo233.top/logo-cache/e5b7f0d7a23dfa319edd.png?v=1798500572253&from=source" x-bitrate="2156kbps" x-resolution="1920x1080" group-title="地方频道",通辽【内蒙古】
+https://tv.ygo233.top/proxy/nmtv-tongliao.m3u8
 #EXTINF:-1 tvg-id="通辽" tvg-name="通辽" tvg-logo="http://39.108.121.82:7004/logo-cache/e5b7f0d7a23dfa319edd.png?v=1798560600935&from=source" x-bitrate="2203kbps" x-resolution="1920x1080" group-title="地方频道",通辽【内蒙古】
 http://39.108.121.82:7004/proxy/nmtv-tongliao.m3u8
 #EXTINF:-1 tvg-id="通辽" tvg-name="通辽" tvg-logo="http://119.3.157.228:1905/logo-cache/e5b7f0d7a23dfa319edd.png?v=1798392660121&from=source" x-bitrate="2180kbps" x-resolution="1920x1080" group-title="地方频道",通辽【内蒙古】
 http://119.3.157.228:1905/proxy/nmtv-tongliao.m3u8
-#EXTINF:-1 tvg-id="通辽" tvg-name="通辽" tvg-logo="http://201.5.97.247:1905/logo-cache/e5b7f0d7a23dfa319edd.png?v=1798487551372&from=source" x-bitrate="2183kbps" x-resolution="1920x1080" group-title="地方频道",通辽【内蒙古】
-http://201.5.97.247:1905/proxy/nmtv-tongliao.m3u8
-#EXTINF:-1 tvg-id="通辽" tvg-name="通辽" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E9%80%9A%E8%BE%BD.png" x-bitrate="2163kbps" x-resolution="1920x1080" group-title="地方频道",通辽【内蒙古】
-http://115.29.242.38:9008/proxy/nmtv-tongliao.m3u8
-#EXTINF:-1 tvg-id="通辽" tvg-name="通辽" tvg-logo="http://116.230.255.241:4010/logo-cache/e5b7f0d7a23dfa319edd.png?v=1798473024382&from=source" x-bitrate="2187kbps" x-resolution="1920x1080" group-title="地方频道",通辽【内蒙古】
-http://116.230.255.241:4010/proxy/nmtv-tongliao.m3u8
-#EXTINF:-1 tvg-id="通辽" tvg-name="通辽" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E9%80%9A%E8%BE%BD.png" x-bitrate="2198kbps" x-resolution="1920x1080" group-title="地方频道",通辽【内蒙古】
-http://180.130.116.166:8110/proxy/nmtv-tongliao.m3u8
-#EXTINF:-1 tvg-id="通辽" tvg-name="通辽" tvg-logo="http://a.shushan.win:1905/logo-cache/e5b7f0d7a23dfa319edd.png?v=1797549218615&from=source" x-bitrate="2163kbps" x-resolution="1920x1080" group-title="地方频道",通辽【内蒙古】
-http://a.shushan.win:1905/proxy/nmtv-tongliao.m3u8
-#EXTINF:-1 tvg-id="通辽" tvg-name="通辽" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/e5b7f0d7a23dfa319edd.png?v=1798387814315&from=source" x-bitrate="2209kbps" x-resolution="1920x1080" group-title="地方频道",通辽【内蒙古】
-http://ytwwtp.vicp.net:1905/proxy/nmtv-tongliao.m3u8
-#EXTINF:-1 tvg-id="通辽" tvg-name="通辽" tvg-logo="http://114.66.28.184:28804/logo-cache/e5b7f0d7a23dfa319edd.png?v=1798265323164&from=source" x-bitrate="2176kbps" x-resolution="1920x1080" group-title="地方频道",通辽【内蒙古】
-http://114.66.28.184:28804/proxy/nmtv-tongliao.m3u8
-#EXTINF:-1 tvg-id="通辽" tvg-name="通辽" tvg-logo="http://43.155.30.104:31524/logo-cache/e5b7f0d7a23dfa319edd.png?v=1797987878523&from=source" x-bitrate="2154kbps" x-resolution="1920x1080" group-title="地方频道",通辽【内蒙古】
-http://43.155.30.104:31524/proxy/nmtv-tongliao.m3u8
-#EXTINF:-1 tvg-id="通辽" tvg-name="通辽" tvg-logo="https://tv.ygo233.top/logo-cache/e5b7f0d7a23dfa319edd.png?v=1798500572253&from=source" x-bitrate="2151kbps" x-resolution="1920x1080" group-title="地方频道",通辽【内蒙古】
-https://tv.ygo233.top/proxy/nmtv-tongliao.m3u8
-#EXTINF:-1 tvg-id="乌海" tvg-name="乌海" tvg-logo="http://125.94.244.169:7004/logo-cache/12aea292a9c82c72f42f.png?v=1797966605248&from=source" x-bitrate="2187kbps" x-resolution="1920x1080" group-title="地方频道",乌海【内蒙古】
-http://115.29.242.38:9008/proxy/nmtv-wuhai.m3u8
+#EXTINF:-1 tvg-id="通辽" tvg-name="通辽" tvg-logo="http://120.33.232.246:5000/logo-cache/e5b7f0d7a23dfa319edd.png?v=1798241561864&from=source" x-bitrate="2159kbps" x-resolution="1920x1080" group-title="地方频道",通辽【内蒙古】
+http://120.33.232.246:5000/proxy/nmtv-tongliao.m3u8
+#EXTINF:-1 tvg-id="乌海" tvg-name="乌海" tvg-logo="http://1.14.201.195:1905/logo-cache/12aea292a9c82c72f42f.png?v=1798438142246&from=source" x-bitrate="2160kbps" x-resolution="1920x1080" group-title="地方频道",乌海【内蒙古】
+http://1.14.201.195:1905/proxy/nmtv-wuhai.m3u8
 #EXTINF:-1 tvg-id="乌海" tvg-name="乌海" tvg-logo="http://201.5.97.247:1905/logo-cache/12aea292a9c82c72f42f.png?v=1798487551372&from=source" x-bitrate="2187kbps" x-resolution="1920x1080" group-title="地方频道",乌海【内蒙古】
 http://201.5.97.247:1905/proxy/nmtv-wuhai.m3u8
 #EXTINF:-1 tvg-id="乌海" tvg-name="乌海" tvg-logo="http://45.114.109.132:1905/logo-cache/12aea292a9c82c72f42f.png?v=1798487551372&from=source" x-bitrate="2166kbps" x-resolution="1920x1080" group-title="地方频道",乌海【内蒙古】
 http://45.114.109.132:1905/proxy/nmtv-wuhai.m3u8
-#EXTINF:-1 tvg-id="乌海" tvg-name="乌海" tvg-logo="http://1.14.201.195:1905/logo-cache/12aea292a9c82c72f42f.png?v=1798438142246&from=source" x-bitrate="2024kbps" x-resolution="1920x1080" group-title="地方频道",乌海【内蒙古】
-http://1.14.201.195:1905/proxy/nmtv-wuhai.m3u8
-#EXTINF:-1 tvg-id="乌海" tvg-name="乌海" tvg-logo="http://39.108.121.82:7004/logo-cache/12aea292a9c82c72f42f.png?v=1798560600935&from=source" x-bitrate="2189kbps" x-resolution="1920x1080" group-title="地方频道",乌海【内蒙古】
-http://39.108.121.82:7004/proxy/nmtv-wuhai.m3u8
-#EXTINF:-1 tvg-id="乌海" tvg-name="乌海" tvg-logo="http://43.155.30.104:31524/logo-cache/12aea292a9c82c72f42f.png?v=1797987878523&from=source" x-bitrate="2135kbps" x-resolution="1920x1080" group-title="地方频道",乌海【内蒙古】
-http://43.155.30.104:31524/proxy/nmtv-wuhai.m3u8
-#EXTINF:-1 tvg-id="乌海" tvg-name="乌海" tvg-logo="http://114.66.28.184:28804/logo-cache/12aea292a9c82c72f42f.png?v=1798265323164&from=source" x-bitrate="2166kbps" x-resolution="1920x1080" group-title="地方频道",乌海【内蒙古】
-http://114.66.28.184:28804/proxy/nmtv-wuhai.m3u8
-#EXTINF:-1 tvg-id="乌海" tvg-name="乌海" tvg-logo="https://tv.ygo233.top/logo-cache/12aea292a9c82c72f42f.png?v=1798500572253&from=source" x-bitrate="2197kbps" x-resolution="1920x1080" group-title="地方频道",乌海【内蒙古】
-https://tv.ygo233.top/proxy/nmtv-wuhai.m3u8
-#EXTINF:-1 tvg-id="乌海" tvg-name="乌海" tvg-logo="http://116.230.255.241:4010/logo-cache/12aea292a9c82c72f42f.png?v=1798473024382&from=source" x-bitrate="2180kbps" x-resolution="1920x1080" group-title="地方频道",乌海【内蒙古】
-http://116.230.255.241:4010/proxy/nmtv-wuhai.m3u8
 #EXTINF:-1 tvg-id="乌海" tvg-name="乌海" tvg-logo="http://106.54.17.86:1905/logo-cache/12aea292a9c82c72f42f.png?v=1798027694910&from=source" x-bitrate="2190kbps" x-resolution="1920x1080" group-title="地方频道",乌海【内蒙古】
 http://106.54.17.86:1905/proxy/nmtv-wuhai.m3u8
-#EXTINF:-1 tvg-id="乌海" tvg-name="乌海" tvg-logo="http://125.94.244.169:7004/logo-cache/12aea292a9c82c72f42f.png?v=1797966605248&from=source" x-bitrate="2166kbps" x-resolution="1920x1080" group-title="地方频道",乌海【内蒙古】
-http://180.130.116.166:8110/proxy/nmtv-wuhai.m3u8
-#EXTINF:-1 tvg-id="乌海" tvg-name="乌海" tvg-logo="http://45.114.109.148:1905/logo-cache/12aea292a9c82c72f42f.png?v=1798487551372&from=source" x-bitrate="2187kbps" x-resolution="1920x1080" group-title="地方频道",乌海【内蒙古】
-http://45.114.109.148:1905/proxy/nmtv-wuhai.m3u8
 #EXTINF:-1 tvg-id="乌海" tvg-name="乌海" tvg-logo="http://a.shushan.win:1905/logo-cache/12aea292a9c82c72f42f.png?v=1797549218615&from=source" x-bitrate="2189kbps" x-resolution="1920x1080" group-title="地方频道",乌海【内蒙古】
 http://a.shushan.win:1905/proxy/nmtv-wuhai.m3u8
-#EXTINF:-1 tvg-id="乌海" tvg-name="乌海" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/12aea292a9c82c72f42f.png?v=1798387814315&from=source" x-bitrate="2238kbps" x-resolution="1920x1080" group-title="地方频道",乌海【内蒙古】
-http://ytwwtp.vicp.net:1905/proxy/nmtv-wuhai.m3u8
-#EXTINF:-1 tvg-id="乌兰察布" tvg-name="乌兰察布" tvg-logo="http://a.shushan.win:1905/logo-cache/20087eede44e2b52c1a1.png?v=1797549218615&from=source" x-bitrate="2217kbps" x-resolution="1920x1080" group-title="地方频道",乌兰察布【内蒙古】
-http://a.shushan.win:1905/proxy/nmtv-ulanqab.m3u8
+#EXTINF:-1 tvg-id="乌海" tvg-name="乌海" tvg-logo="https://tv.ygo233.top/logo-cache/12aea292a9c82c72f42f.png?v=1798500572253&from=source" x-bitrate="2197kbps" x-resolution="1920x1080" group-title="地方频道",乌海【内蒙古】
+https://tv.ygo233.top/proxy/nmtv-wuhai.m3u8
+#EXTINF:-1 tvg-id="乌海" tvg-name="乌海" tvg-logo="http://39.108.121.82:7004/logo-cache/12aea292a9c82c72f42f.png?v=1798560600935&from=source" x-bitrate="2189kbps" x-resolution="1920x1080" group-title="地方频道",乌海【内蒙古】
+http://39.108.121.82:7004/proxy/nmtv-wuhai.m3u8
+#EXTINF:-1 tvg-id="乌海" tvg-name="乌海" tvg-logo="http://114.66.28.184:28804/logo-cache/12aea292a9c82c72f42f.png?v=1798265323164&from=source" x-bitrate="2166kbps" x-resolution="1920x1080" group-title="地方频道",乌海【内蒙古】
+http://114.66.28.184:28804/proxy/nmtv-wuhai.m3u8
+#EXTINF:-1 tvg-id="乌海" tvg-name="乌海" tvg-logo="http://125.94.244.169:7004/logo-cache/12aea292a9c82c72f42f.png?v=1797966605248&from=source" x-bitrate="2187kbps" x-resolution="1920x1080" group-title="地方频道",乌海【内蒙古】
+http://115.29.242.38:9008/proxy/nmtv-wuhai.m3u8
+#EXTINF:-1 tvg-id="乌海" tvg-name="乌海" tvg-logo="http://116.230.255.241:4010/logo-cache/12aea292a9c82c72f42f.png?v=1798473024382&from=source" x-bitrate="2180kbps" x-resolution="1920x1080" group-title="地方频道",乌海【内蒙古】
+http://116.230.255.241:4010/proxy/nmtv-wuhai.m3u8
+#EXTINF:-1 tvg-id="乌海" tvg-name="乌海" tvg-logo="http://140.238.203.92:1900/logo-cache/12aea292a9c82c72f42f.png?v=1798249017859&from=source" x-bitrate="2161kbps" x-resolution="1920x1080" group-title="地方频道",乌海【内蒙古】
+http://140.238.203.92:1900/proxy/nmtv-wuhai.m3u8
+#EXTINF:-1 tvg-id="乌海" tvg-name="乌海" tvg-logo="http://45.114.109.148:1905/logo-cache/12aea292a9c82c72f42f.png?v=1798487551372&from=source" x-bitrate="2187kbps" x-resolution="1920x1080" group-title="地方频道",乌海【内蒙古】
+http://45.114.109.148:1905/proxy/nmtv-wuhai.m3u8
 #EXTINF:-1 tvg-id="乌兰察布" tvg-name="乌兰察布" tvg-logo="http://45.114.109.148:1905/logo-cache/20087eede44e2b52c1a1.png?v=1798487551372&from=source" x-bitrate="2243kbps" x-resolution="1920x1080" group-title="地方频道",乌兰察布【内蒙古】
 http://45.114.109.148:1905/proxy/nmtv-ulanqab.m3u8
-#EXTINF:-1 tvg-id="乌兰察布" tvg-name="乌兰察布" tvg-logo="http://201.5.97.247:1905/logo-cache/20087eede44e2b52c1a1.png?v=1798487551372&from=source" x-bitrate="2243kbps" x-resolution="1920x1080" group-title="地方频道",乌兰察布【内蒙古】
-http://201.5.97.247:1905/proxy/nmtv-ulanqab.m3u8
-#EXTINF:-1 tvg-id="乌兰察布" tvg-name="乌兰察布" tvg-logo="http://119.3.157.228:1905/logo-cache/20087eede44e2b52c1a1.png?v=1798387814087&from=source" x-bitrate="2334kbps" x-resolution="1920x1080" group-title="地方频道",乌兰察布【内蒙古】
-http://119.3.157.228:1905/proxy/nmtv-ulanqab.m3u8
-#EXTINF:-1 tvg-id="乌兰察布" tvg-name="乌兰察布" tvg-logo="http://1.14.201.195:1905/logo-cache/20087eede44e2b52c1a1.png?v=1798438142246&from=source" x-bitrate="2196kbps" x-resolution="1920x1080" group-title="地方频道",乌兰察布【内蒙古】
-http://1.14.201.195:1905/proxy/nmtv-ulanqab.m3u8
+#EXTINF:-1 tvg-id="乌兰察布" tvg-name="乌兰察布" tvg-logo="http://a.shushan.win:1905/logo-cache/20087eede44e2b52c1a1.png?v=1797549218615&from=source" x-bitrate="2217kbps" x-resolution="1920x1080" group-title="地方频道",乌兰察布【内蒙古】
+http://a.shushan.win:1905/proxy/nmtv-ulanqab.m3u8
 #EXTINF:-1 tvg-id="乌兰察布" tvg-name="乌兰察布" tvg-logo="http://114.66.28.184:28804/logo-cache/20087eede44e2b52c1a1.png?v=1798265323164&from=source" x-bitrate="2196kbps" x-resolution="1920x1080" group-title="地方频道",乌兰察布【内蒙古】
 http://114.66.28.184:28804/proxy/nmtv-ulanqab.m3u8
-#EXTINF:-1 tvg-id="乌兰察布" tvg-name="乌兰察布" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E4%B9%8C%E5%85%B0%E5%AF%9F%E5%B8%83.png" x-bitrate="2354kbps" x-resolution="1920x1080" group-title="地方频道",乌兰察布【内蒙古】
-http://180.130.116.166:8110/proxy/nmtv-ulanqab.m3u8
-#EXTINF:-1 tvg-id="乌兰察布" tvg-name="乌兰察布" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E4%B9%8C%E5%85%B0%E5%AF%9F%E5%B8%83.png" x-bitrate="2101kbps" x-resolution="1920x1080" group-title="地方频道",乌兰察布【内蒙古】
-http://115.29.242.38:9008/proxy/nmtv-ulanqab.m3u8
+#EXTINF:-1 tvg-id="乌兰察布" tvg-name="乌兰察布" tvg-logo="http://106.54.17.86:1905/logo-cache/20087eede44e2b52c1a1.png?v=1798027694910&from=source" x-bitrate="2164kbps" x-resolution="1920x1080" group-title="地方频道",乌兰察布【内蒙古】
+http://106.54.17.86:1905/proxy/nmtv-ulanqab.m3u8
+#EXTINF:-1 tvg-id="乌兰察布" tvg-name="乌兰察布" tvg-logo="http://201.5.97.247:1905/logo-cache/20087eede44e2b52c1a1.png?v=1798487551372&from=source" x-bitrate="2243kbps" x-resolution="1920x1080" group-title="地方频道",乌兰察布【内蒙古】
+http://201.5.97.247:1905/proxy/nmtv-ulanqab.m3u8
 #EXTINF:-1 tvg-id="乌兰察布" tvg-name="乌兰察布" tvg-logo="http://45.114.109.132:1905/logo-cache/20087eede44e2b52c1a1.png?v=1798487551372&from=source" x-bitrate="2199kbps" x-resolution="1920x1080" group-title="地方频道",乌兰察布【内蒙古】
 http://45.114.109.132:1905/proxy/nmtv-ulanqab.m3u8
+#EXTINF:-1 tvg-id="乌兰察布" tvg-name="乌兰察布" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E4%B9%8C%E5%85%B0%E5%AF%9F%E5%B8%83.png" x-bitrate="2164kbps" x-resolution="1920x1080" group-title="地方频道",乌兰察布【内蒙古】
+http://115.29.242.38:9008/proxy/nmtv-ulanqab.m3u8
+#EXTINF:-1 tvg-id="乌兰察布" tvg-name="乌兰察布" tvg-logo="http://39.108.121.82:7004/logo-cache/20087eede44e2b52c1a1.png?v=1798560600935&from=source" x-bitrate="2165kbps" x-resolution="1920x1080" group-title="地方频道",乌兰察布【内蒙古】
+http://39.108.121.82:7004/proxy/nmtv-ulanqab.m3u8
 #EXTINF:-1 tvg-id="乌兰察布" tvg-name="乌兰察布" tvg-logo="http://116.230.255.241:4010/logo-cache/20087eede44e2b52c1a1.png?v=1798473024382&from=source" x-bitrate="2243kbps" x-resolution="1920x1080" group-title="地方频道",乌兰察布【内蒙古】
 http://116.230.255.241:4010/proxy/nmtv-ulanqab.m3u8
-#EXTINF:-1 tvg-id="乌兰察布" tvg-name="乌兰察布" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/20087eede44e2b52c1a1.png?v=1798387814315&from=source" x-bitrate="2149kbps" x-resolution="1920x1080" group-title="地方频道",乌兰察布【内蒙古】
-http://ytwwtp.vicp.net:1905/proxy/nmtv-ulanqab.m3u8
+#EXTINF:-1 tvg-id="乌兰察布" tvg-name="乌兰察布" tvg-logo="http://140.238.203.92:1900/logo-cache/20087eede44e2b52c1a1.png?v=1798335417314&from=source" x-bitrate="2164kbps" x-resolution="1920x1080" group-title="地方频道",乌兰察布【内蒙古】
+http://140.238.203.92:1900/proxy/nmtv-ulanqab.m3u8
+#EXTINF:-1 tvg-id="乌兰察布" tvg-name="乌兰察布" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E4%B9%8C%E5%85%B0%E5%AF%9F%E5%B8%83.png" x-bitrate="2354kbps" x-resolution="1920x1080" group-title="地方频道",乌兰察布【内蒙古】
+http://180.130.116.166:8110/proxy/nmtv-ulanqab.m3u8
+#EXTINF:-1 tvg-id="乌兰察布" tvg-name="乌兰察布" tvg-logo="http://119.3.157.228:1905/logo-cache/20087eede44e2b52c1a1.png?v=1798387814087&from=source" x-bitrate="2334kbps" x-resolution="1920x1080" group-title="地方频道",乌兰察布【内蒙古】
+http://119.3.157.228:1905/proxy/nmtv-ulanqab.m3u8
 #EXTINF:-1 tvg-id="乌兰察布" tvg-name="乌兰察布" tvg-logo="https://tv.ygo233.top/logo-cache/20087eede44e2b52c1a1.png?v=1798500572253&from=source" x-bitrate="2354kbps" x-resolution="1920x1080" group-title="地方频道",乌兰察布【内蒙古】
 https://tv.ygo233.top/proxy/nmtv-ulanqab.m3u8
 #EXTINF:-1 tvg-id="乌兰察布" tvg-name="乌兰察布" tvg-logo="http://120.33.232.246:5000/logo-cache/20087eede44e2b52c1a1.png?v=1798241561864&from=source" x-bitrate="2196kbps" x-resolution="1920x1080" group-title="地方频道",乌兰察布【内蒙古】
 http://120.33.232.246:5000/proxy/nmtv-ulanqab.m3u8
-#EXTINF:-1 tvg-id="乌兰察布" tvg-name="乌兰察布" tvg-logo="http://43.155.30.104:31524/logo-cache/20087eede44e2b52c1a1.png?v=1797987878523&from=source" x-bitrate="2148kbps" x-resolution="1920x1080" group-title="地方频道",乌兰察布【内蒙古】
+#EXTINF:-1 tvg-id="乌兰察布" tvg-name="乌兰察布" tvg-logo="http://43.155.30.104:31524/logo-cache/20087eede44e2b52c1a1.png?v=1797987878523&from=source" x-bitrate="2164kbps" x-resolution="1920x1080" group-title="地方频道",乌兰察布【内蒙古】
 http://43.155.30.104:31524/proxy/nmtv-ulanqab.m3u8
-#EXTINF:-1 tvg-id="兴安盟" tvg-name="兴安盟" tvg-logo="http://106.54.17.86:1905/logo-cache/2a2e6b4739829f6cf1a7.png?v=1798027694910&from=source" x-bitrate="2256kbps" x-resolution="1920x1080" group-title="地方频道",兴安盟【内蒙古】
-http://106.54.17.86:1905/proxy/nmtv-hinggan.m3u8
+#EXTINF:-1 tvg-id="乌兰察布" tvg-name="乌兰察布" tvg-logo="http://1.14.201.195:1905/logo-cache/20087eede44e2b52c1a1.png?v=1798438142246&from=source" x-bitrate="2196kbps" x-resolution="1920x1080" group-title="地方频道",乌兰察布【内蒙古】
+http://1.14.201.195:1905/proxy/nmtv-ulanqab.m3u8
 #EXTINF:-1 tvg-id="兴安盟" tvg-name="兴安盟" tvg-logo="http://125.94.244.169:7004/logo-cache/2a2e6b4739829f6cf1a7.png?v=1797966605248&from=source" x-bitrate="2278kbps" x-resolution="1920x1080" group-title="地方频道",兴安盟【内蒙古】
 http://115.29.242.38:9008/proxy/nmtv-hinggan.m3u8
 #EXTINF:-1 tvg-id="兴安盟" tvg-name="兴安盟" tvg-logo="http://1.14.201.195:1905/logo-cache/2a2e6b4739829f6cf1a7.png?v=1798438142246&from=source" x-bitrate="2224kbps" x-resolution="1920x1080" group-title="地方频道",兴安盟【内蒙古】
 http://1.14.201.195:1905/proxy/nmtv-hinggan.m3u8
-#EXTINF:-1 tvg-id="兴安盟" tvg-name="兴安盟" tvg-logo="http://201.5.97.247:1905/logo-cache/2a2e6b4739829f6cf1a7.png?v=1798487551372&from=source" x-bitrate="2215kbps" x-resolution="1920x1080" group-title="地方频道",兴安盟【内蒙古】
-http://201.5.97.247:1905/proxy/nmtv-hinggan.m3u8
 #EXTINF:-1 tvg-id="兴安盟" tvg-name="兴安盟" tvg-logo="http://45.114.109.132:1905/logo-cache/2a2e6b4739829f6cf1a7.png?v=1798487551372&from=source" x-bitrate="2271kbps" x-resolution="1920x1080" group-title="地方频道",兴安盟【内蒙古】
 http://45.114.109.132:1905/proxy/nmtv-hinggan.m3u8
-#EXTINF:-1 tvg-id="兴安盟" tvg-name="兴安盟" tvg-logo="http://201.5.97.247:1905/logo-cache/2a2e6b4739829f6cf1a7.png?v=1798487551372&from=source" x-bitrate="2164kbps" x-resolution="1920x1080" group-title="地方频道",兴安盟【内蒙古】
-http://180.130.116.166:8110/proxy/nmtv-hinggan.m3u8
-#EXTINF:-1 tvg-id="兴安盟" tvg-name="兴安盟" tvg-logo="http://39.108.121.82:7004/logo-cache/2a2e6b4739829f6cf1a7.png?v=1798560600935&from=source" x-bitrate="2338kbps" x-resolution="1920x1080" group-title="地方频道",兴安盟【内蒙古】
-http://39.108.121.82:7004/proxy/nmtv-hinggan.m3u8
+#EXTINF:-1 tvg-id="兴安盟" tvg-name="兴安盟" tvg-logo="http://201.5.97.247:1905/logo-cache/2a2e6b4739829f6cf1a7.png?v=1798487551372&from=source" x-bitrate="2215kbps" x-resolution="1920x1080" group-title="地方频道",兴安盟【内蒙古】
+http://201.5.97.247:1905/proxy/nmtv-hinggan.m3u8
 #EXTINF:-1 tvg-id="兴安盟" tvg-name="兴安盟" tvg-logo="http://43.155.30.104:31524/logo-cache/2a2e6b4739829f6cf1a7.png?v=1797987878523&from=source" x-bitrate="2278kbps" x-resolution="1920x1080" group-title="地方频道",兴安盟【内蒙古】
 http://43.155.30.104:31524/proxy/nmtv-hinggan.m3u8
+#EXTINF:-1 tvg-id="兴安盟" tvg-name="兴安盟" tvg-logo="http://39.108.121.82:7004/logo-cache/2a2e6b4739829f6cf1a7.png?v=1798560600935&from=source" x-bitrate="2338kbps" x-resolution="1920x1080" group-title="地方频道",兴安盟【内蒙古】
+http://39.108.121.82:7004/proxy/nmtv-hinggan.m3u8
+#EXTINF:-1 tvg-id="兴安盟" tvg-name="兴安盟" tvg-logo="http://45.114.109.148:1905/logo-cache/2a2e6b4739829f6cf1a7.png?v=1798487551372&from=source" x-bitrate="2162kbps" x-resolution="1920x1080" group-title="地方频道",兴安盟【内蒙古】
+http://45.114.109.148:1905/proxy/nmtv-hinggan.m3u8
+#EXTINF:-1 tvg-id="兴安盟" tvg-name="兴安盟" tvg-logo="http://116.230.255.241:4010/logo-cache/2a2e6b4739829f6cf1a7.png?v=1798473024382&from=source" x-bitrate="2162kbps" x-resolution="1920x1080" group-title="地方频道",兴安盟【内蒙古】
+http://116.230.255.241:4010/proxy/nmtv-hinggan.m3u8
 #EXTINF:-1 tvg-id="兴安盟" tvg-name="兴安盟" tvg-logo="http://a.shushan.win:1905/logo-cache/2a2e6b4739829f6cf1a7.png?v=1797549218615&from=source" x-bitrate="2223kbps" x-resolution="1920x1080" group-title="地方频道",兴安盟【内蒙古】
 http://a.shushan.win:1905/proxy/nmtv-hinggan.m3u8
-#EXTINF:-1 tvg-id="兴安盟" tvg-name="兴安盟" tvg-logo="http://45.114.109.148:1905/logo-cache/2a2e6b4739829f6cf1a7.png?v=1798487551372&from=source" x-bitrate="2135kbps" x-resolution="1920x1080" group-title="地方频道",兴安盟【内蒙古】
-http://45.114.109.148:1905/proxy/nmtv-hinggan.m3u8
-#EXTINF:-1 tvg-id="兴安盟" tvg-name="兴安盟" tvg-logo="http://116.230.255.241:4010/logo-cache/2a2e6b4739829f6cf1a7.png?v=1798473024382&from=source" x-bitrate="2152kbps" x-resolution="1920x1080" group-title="地方频道",兴安盟【内蒙古】
-http://116.230.255.241:4010/proxy/nmtv-hinggan.m3u8
-#EXTINF:-1 tvg-id="兴安盟" tvg-name="兴安盟" tvg-logo="http://140.238.203.92:1900/logo-cache/2a2e6b4739829f6cf1a7.png?v=1797961036728&from=source" x-bitrate="2223kbps" x-resolution="1920x1080" group-title="地方频道",兴安盟【内蒙古】
-http://140.238.203.92:1900/proxy/nmtv-hinggan.m3u8
-#EXTINF:-1 tvg-id="兴安盟" tvg-name="兴安盟" tvg-logo="http://114.66.28.184:28804/logo-cache/2a2e6b4739829f6cf1a7.png?v=1798265323164&from=source" x-bitrate="2256kbps" x-resolution="1920x1080" group-title="地方频道",兴安盟【内蒙古】
-http://114.66.28.184:28804/proxy/nmtv-hinggan.m3u8
 #EXTINF:-1 tvg-id="兴安盟" tvg-name="兴安盟" tvg-logo="https://tv.ygo233.top/logo-cache/2a2e6b4739829f6cf1a7.png?v=1798500572253&from=source" x-bitrate="2223kbps" x-resolution="1920x1080" group-title="地方频道",兴安盟【内蒙古】
 https://tv.ygo233.top/proxy/nmtv-hinggan.m3u8
-#EXTINF:-1 tvg-id="兴安盟" tvg-name="兴安盟" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/2a2e6b4739829f6cf1a7.png?v=1798387814315&from=source" x-bitrate="2664kbps" x-resolution="1920x1080" group-title="地方频道",兴安盟【内蒙古】
-http://ytwwtp.vicp.net:1905/proxy/nmtv-hinggan.m3u8
+#EXTINF:-1 tvg-id="兴安盟" tvg-name="兴安盟" tvg-logo="http://114.66.28.184:28804/logo-cache/2a2e6b4739829f6cf1a7.png?v=1798265323164&from=source" x-bitrate="2256kbps" x-resolution="1920x1080" group-title="地方频道",兴安盟【内蒙古】
+http://114.66.28.184:28804/proxy/nmtv-hinggan.m3u8
+#EXTINF:-1 tvg-id="兴安盟" tvg-name="兴安盟" tvg-logo="http://201.5.97.247:1905/logo-cache/2a2e6b4739829f6cf1a7.png?v=1798487551372&from=source" x-bitrate="2164kbps" x-resolution="1920x1080" group-title="地方频道",兴安盟【内蒙古】
+http://180.130.116.166:8110/proxy/nmtv-hinggan.m3u8
+#EXTINF:-1 tvg-id="兴安盟" tvg-name="兴安盟" tvg-logo="http://140.238.203.92:1900/logo-cache/2a2e6b4739829f6cf1a7.png?v=1797961036728&from=source" x-bitrate="2223kbps" x-resolution="1920x1080" group-title="地方频道",兴安盟【内蒙古】
+http://140.238.203.92:1900/proxy/nmtv-hinggan.m3u8
 #EXTINF:-1 tvg-id="锡林郭勒" tvg-name="锡林郭勒" tvg-logo="http://45.114.109.132:1905/logo-cache/b9b7319df98ddeec55a8.png?v=1798487551372&from=source" x-bitrate="2182kbps" x-resolution="1920x1080" group-title="地方频道",锡林郭勒【内蒙古】
 http://45.114.109.132:1905/proxy/nmtv-xilingol.m3u8
-#EXTINF:-1 tvg-id="锡林郭勒" tvg-name="锡林郭勒" tvg-logo="http://1.14.201.195:1905/logo-cache/b9b7319df98ddeec55a8.png?v=1798438142246&from=source" x-bitrate="2176kbps" x-resolution="1920x1080" group-title="地方频道",锡林郭勒【内蒙古】
-http://1.14.201.195:1905/proxy/nmtv-xilingol.m3u8
-#EXTINF:-1 tvg-id="锡林郭勒" tvg-name="锡林郭勒" tvg-logo="http://140.238.203.92:1900/logo-cache/b9b7319df98ddeec55a8.png?v=1798191418310&from=source" x-bitrate="2154kbps" x-resolution="1920x1080" group-title="地方频道",锡林郭勒【内蒙古】
-http://140.238.203.92:1900/proxy/nmtv-xilingol.m3u8
+#EXTINF:-1 tvg-id="锡林郭勒" tvg-name="锡林郭勒" tvg-logo="http://39.108.121.82:7004/logo-cache/b9b7319df98ddeec55a8.png?v=1798560600935&from=source" x-bitrate="2167kbps" x-resolution="1920x1080" group-title="地方频道",锡林郭勒【内蒙古】
+http://39.108.121.82:7004/proxy/nmtv-xilingol.m3u8
 #EXTINF:-1 tvg-id="锡林郭勒" tvg-name="锡林郭勒" tvg-logo="http://201.5.97.247:1905/logo-cache/b9b7319df98ddeec55a8.png?v=1798487551372&from=source" x-bitrate="2191kbps" x-resolution="1920x1080" group-title="地方频道",锡林郭勒【内蒙古】
-http://201.5.97.247:1905/proxy/nmtv-xilingol.m3u8
-#EXTINF:-1 tvg-id="锡林郭勒" tvg-name="锡林郭勒" tvg-logo="http://125.94.244.169:7004/logo-cache/b9b7319df98ddeec55a8.png?v=1797966605248&from=source" x-bitrate="2174kbps" x-resolution="1920x1080" group-title="地方频道",锡林郭勒【内蒙古】
-http://115.29.242.38:9008/proxy/nmtv-xilingol.m3u8
+http://180.130.116.166:8110/proxy/nmtv-xilingol.m3u8
 #EXTINF:-1 tvg-id="锡林郭勒" tvg-name="锡林郭勒" tvg-logo="http://106.54.17.86:1905/logo-cache/b9b7319df98ddeec55a8.png?v=1798027694910&from=source" x-bitrate="2167kbps" x-resolution="1920x1080" group-title="地方频道",锡林郭勒【内蒙古】
 http://106.54.17.86:1905/proxy/nmtv-xilingol.m3u8
 #EXTINF:-1 tvg-id="锡林郭勒" tvg-name="锡林郭勒" tvg-logo="http://116.230.255.241:4010/logo-cache/b9b7319df98ddeec55a8.png?v=1798473024382&from=source" x-bitrate="2195kbps" x-resolution="1920x1080" group-title="地方频道",锡林郭勒【内蒙古】
 http://116.230.255.241:4010/proxy/nmtv-xilingol.m3u8
-#EXTINF:-1 tvg-id="锡林郭勒" tvg-name="锡林郭勒" tvg-logo="http://114.66.28.184:28804/logo-cache/b9b7319df98ddeec55a8.png?v=1798265323164&from=source" x-bitrate="2175kbps" x-resolution="1920x1080" group-title="地方频道",锡林郭勒【内蒙古】
-http://114.66.28.184:28804/proxy/nmtv-xilingol.m3u8
-#EXTINF:-1 tvg-id="锡林郭勒" tvg-name="锡林郭勒" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/b9b7319df98ddeec55a8.png?v=1798387814315&from=source" x-bitrate="2139kbps" x-resolution="1920x1080" group-title="地方频道",锡林郭勒【内蒙古】
-http://ytwwtp.vicp.net:1905/proxy/nmtv-xilingol.m3u8
+#EXTINF:-1 tvg-id="锡林郭勒" tvg-name="锡林郭勒" tvg-logo="http://125.94.244.169:7004/logo-cache/b9b7319df98ddeec55a8.png?v=1797966605248&from=source" x-bitrate="2174kbps" x-resolution="1920x1080" group-title="地方频道",锡林郭勒【内蒙古】
+http://115.29.242.38:9008/proxy/nmtv-xilingol.m3u8
+#EXTINF:-1 tvg-id="锡林郭勒" tvg-name="锡林郭勒" tvg-logo="http://45.114.109.148:1905/logo-cache/b9b7319df98ddeec55a8.png?v=1798487551372&from=source" x-bitrate="2165kbps" x-resolution="1920x1080" group-title="地方频道",锡林郭勒【内蒙古】
+http://45.114.109.148:1905/proxy/nmtv-xilingol.m3u8
+#EXTINF:-1 tvg-id="锡林郭勒" tvg-name="锡林郭勒" tvg-logo="http://a.shushan.win:1905/logo-cache/b9b7319df98ddeec55a8.png?v=1797549218615&from=source" x-bitrate="2167kbps" x-resolution="1920x1080" group-title="地方频道",锡林郭勒【内蒙古】
+http://a.shushan.win:1905/proxy/nmtv-xilingol.m3u8
+#EXTINF:-1 tvg-id="锡林郭勒" tvg-name="锡林郭勒" tvg-logo="http://140.238.203.92:1900/logo-cache/b9b7319df98ddeec55a8.png?v=1798191418310&from=source" x-bitrate="2166kbps" x-resolution="1920x1080" group-title="地方频道",锡林郭勒【内蒙古】
+http://140.238.203.92:1900/proxy/nmtv-xilingol.m3u8
+#EXTINF:-1 tvg-id="锡林郭勒" tvg-name="锡林郭勒" tvg-logo="http://201.5.97.247:1905/logo-cache/b9b7319df98ddeec55a8.png?v=1798487551372&from=source" x-bitrate="2191kbps" x-resolution="1920x1080" group-title="地方频道",锡林郭勒【内蒙古】
+http://201.5.97.247:1905/proxy/nmtv-xilingol.m3u8
+#EXTINF:-1 tvg-id="锡林郭勒" tvg-name="锡林郭勒" tvg-logo="http://1.14.201.195:1905/logo-cache/b9b7319df98ddeec55a8.png?v=1798438142246&from=source" x-bitrate="2176kbps" x-resolution="1920x1080" group-title="地方频道",锡林郭勒【内蒙古】
+http://1.14.201.195:1905/proxy/nmtv-xilingol.m3u8
+#EXTINF:-1 tvg-id="锡林郭勒" tvg-name="锡林郭勒" tvg-logo="http://120.33.232.246:5000/logo-cache/b9b7319df98ddeec55a8.png?v=1798241561864&from=source" x-bitrate="2167kbps" x-resolution="1920x1080" group-title="地方频道",锡林郭勒【内蒙古】
+http://120.33.232.246:5000/proxy/nmtv-xilingol.m3u8
 #EXTINF:-1 tvg-id="锡林郭勒" tvg-name="锡林郭勒" tvg-logo="http://43.155.30.104:31524/logo-cache/b9b7319df98ddeec55a8.png?v=1797987878523&from=source" x-bitrate="2202kbps" x-resolution="1920x1080" group-title="地方频道",锡林郭勒【内蒙古】
 http://43.155.30.104:31524/proxy/nmtv-xilingol.m3u8
-#EXTINF:-1 tvg-id="锡林郭勒" tvg-name="锡林郭勒" tvg-logo="http://120.33.232.246:5000/logo-cache/b9b7319df98ddeec55a8.png?v=1798241561864&from=source" x-bitrate="2144kbps" x-resolution="1920x1080" group-title="地方频道",锡林郭勒【内蒙古】
-http://120.33.232.246:5000/proxy/nmtv-xilingol.m3u8
-#EXTINF:-1 tvg-id="锡林郭勒" tvg-name="锡林郭勒" tvg-logo="http://201.5.97.247:1905/logo-cache/b9b7319df98ddeec55a8.png?v=1798487551372&from=source" x-bitrate="2191kbps" x-resolution="1920x1080" group-title="地方频道",锡林郭勒【内蒙古】
-http://180.130.116.166:8110/proxy/nmtv-xilingol.m3u8
+#EXTINF:-1 tvg-id="锡林郭勒" tvg-name="锡林郭勒" tvg-logo="http://114.66.28.184:28804/logo-cache/b9b7319df98ddeec55a8.png?v=1798265323164&from=source" x-bitrate="2175kbps" x-resolution="1920x1080" group-title="地方频道",锡林郭勒【内蒙古】
+http://114.66.28.184:28804/proxy/nmtv-xilingol.m3u8
+#EXTINF:-1 tvg-id="锡林郭勒" tvg-name="锡林郭勒" tvg-logo="https://tv.ygo233.top/logo-cache/b9b7319df98ddeec55a8.png?v=1798500572253&from=source" x-bitrate="2165kbps" x-resolution="1920x1080" group-title="地方频道",锡林郭勒【内蒙古】
+https://tv.ygo233.top/proxy/nmtv-xilingol.m3u8
 #EXTINF:-1 tvg-name="包头" x-bitrate="2208kbps" x-resolution="1920x1080" group-title="其他频道",包头
 http://45.192.97.170:8880/play/401627.m3u8
+#EXTINF:-1 tvg-name="包头" x-bitrate="8200kbps" x-resolution="1920x1080" group-title="其他频道",包头
+http://8.138.7.223/so/tool/live/20261205081408_00007.m3u8
 #EXTINF:-1 tvg-name="赤峰" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B5%A4%E5%B3%B0.png" x-bitrate="2208kbps" x-resolution="1920x1080" group-title="其他频道",赤峰
 http://45.192.97.170:8880/play/401629.m3u8
-#EXTINF:-1 tvg-name="鄂尔多斯" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%84%82%E5%B0%94%E5%A4%9A%E6%96%AF.png" x-bitrate="2233kbps" x-resolution="1920x1080" group-title="其他频道",鄂尔多斯
-http://45.192.97.170:8880/play/401635.m3u8
+#EXTINF:-1 tvg-name="赤峰" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E8%B5%A4%E5%B3%B0.png" x-bitrate="8200kbps" x-resolution="1920x1080" group-title="其他频道",赤峰
+http://8.138.7.223/so/tool/live/20261205081408_00009.m3u8
+#EXTINF:-1 tvg-name="鄂尔多斯" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%84%82%E5%B0%94%E5%A4%9A%E6%96%AF.png" x-bitrate="8200kbps" x-resolution="1920x1080" group-title="其他频道",鄂尔多斯
+http://8.138.7.223/so/tool/live/20261205081408_00015.m3u8
 #EXTINF:-1 tvg-name="呼和浩特" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%91%BC%E5%92%8C%E6%B5%A9%E7%89%B9.png" x-bitrate="2189kbps" x-resolution="1920x1080" group-title="其他频道",呼和浩特
 http://45.192.97.170:8880/play/401626.m3u8
+#EXTINF:-1 tvg-name="呼和浩特" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%91%BC%E5%92%8C%E6%B5%A9%E7%89%B9.png" x-bitrate="8200kbps" x-resolution="1920x1080" group-title="其他频道",呼和浩特
+http://8.138.7.223/so/tool/live/20261205081408_00006.m3u8
 #EXTINF:-1 tvg-name="呼和浩特新闻综合广播 FM92.9" group-title="新闻财经",呼和浩特新闻综合广播 FM92.9
 http://ls.qingting.fm/live/2218711.m3u8
 #EXTINF:-1 tvg-name="内蒙古汉语新闻综合广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/内蒙古汉语新闻综合广播.png" x-bitrate="140kbps" x-resolution="1920x1080" group-title="新闻财经",内蒙古汉语新闻综合广播
 https://radio.0472.org/?id=576
-#EXTINF:-1 tvg-name="华丽翡翠台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/华丽翡翠台.png" x-bitrate="233kbps" x-resolution="1920x1080" group-title="新闻财经",内蒙古蒙语新闻综合广播
-http://45.192.97.170:8880/play/1453.m3u8
 #EXTINF:-1 tvg-name="内蒙古新闻广播" x-bitrate="220kbps" x-resolution="1920x1080" group-title="新闻财经",内蒙古新闻广播
 http://45.192.97.170:8880/play/1255.m3u8
+#EXTINF:-1 tvg-name="内蒙古音乐之声" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/内蒙古音乐之声.png" x-bitrate="140kbps" x-resolution="1920x1080" group-title="音乐综艺",内蒙古音乐之声
+https://radio.0472.org/?id=572
 #EXTINF:-1 tvg-name="内蒙古音乐之声" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/内蒙古音乐之声.png" x-bitrate="227kbps" group-title="音乐综艺",内蒙古音乐之声
 http://45.192.97.170:8880/play/1490.m3u8
-#EXTINF:-1 tvg-name="内蒙古音乐之声" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/内蒙古音乐之声.png" x-bitrate="140kbps" group-title="音乐综艺",内蒙古音乐之声
-https://radio.0472.org/?id=572
 #EXTINF:-1 tvg-name="内蒙古草原之声广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/内蒙古草原之声广播.png" x-bitrate="127kbps" group-title="地方频道",内蒙古草原之声广播
 https://radio.0472.org/?id=1405
 #EXTINF:-1 tvg-name="内蒙古-呼伦贝尔综合广播" x-bitrate="231kbps" group-title="地方频道",内蒙古-呼伦贝尔综合广播
@@ -714,11 +730,7 @@ https://radio.0472.org/?id=571
 https://radio.0472.org/?id=574
 #EXTINF:-1 tvg-name="内蒙古蒙古语广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/内蒙古蒙古语广播.png" x-bitrate="140kbps" group-title="地方频道",内蒙古蒙古语广播
 https://radio.0472.org/?id=575
-#EXTINF:-1 tvg-name="内蒙古蒙语对外广播草原之声" x-bitrate="218kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古蒙语对外广播草原之声
-http://45.192.97.170:8880/play/1258.m3u8
 #EXTINF:-1 tvg-name="内蒙古农村牧区广播绿野之声" x-bitrate="226kbps" x-resolution="1920x1080" group-title="地方频道",内蒙古农村牧区广播绿野之声
 http://45.192.97.170:8880/play/1254.m3u8
 #EXTINF:-1 tvg-name="中国交通广播（内蒙古）" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/中国交通广播（内蒙古）.png" x-bitrate="132kbps" group-title="地方频道",中国交通广播（内蒙古）
 https://radio.0472.org/?id=757
-#EXTINF:-1 tvg-name="赤峰综合广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/赤峰综合广播.png" x-bitrate="132kbps" group-title="其他频道",赤峰综合广播
-https://radio.0472.org/?id=1308
