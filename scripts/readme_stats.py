@@ -7,12 +7,14 @@ import json
 import smart
 import dashboard
 import readme_panels
+import quality_packs
 
 LANGS = ("README.md", "README.en.md", "README.ja.md", "README.ko.md")
 CDN = "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main"
 FAST = "https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@main"
 RAW = "https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main"
 LABELS = {
+    **quality_packs.LABELS,
     "hongkong": "香港优选|Hong Kong|香港|홍콩",
     "hongkong_hq": "香港高清|Hong Kong HD|香港 HD|홍콩 HD",
     "hongkong_stable": "香港稳定版|Hong Kong stable|香港・安定版|홍콩 안정판",
@@ -168,7 +170,7 @@ def render(root: Path, status: dict, index: int) -> str:
             elif ipv6 and not total and key in cats:
                 tested=status.get("performance",{}).get("families",{}).get("6",{}).get("tested")
                 label+=" · "+(t("本轮无入选|No picks|該当なし|선정 없음") if tested else t("未检测|Untested|未検査|미검사"))
-            if (not total and not (ipv6 and key in cats)) or not all((root / (stem + ext)).is_file() for ext in (".m3u", ".txt")):
+            if (not total and not ((ipv6 or key in quality_packs.LABELS) and key in cats)) or not all((root / (stem + ext)).is_file() for ext in (".m3u", ".txt")):
                 missing.append(label)
             else:
                 result.append(f"| {label} | {total:,} | {links(stem, hosts['smart'])} | {direct(stem)} | {direct(stem,1)} |")
@@ -307,6 +309,16 @@ def render(root: Path, status: dict, index: int) -> str:
             trend=" → ".join("—" if row["v"+v] is None else str(row["v"+v])+"%" for row in summary["trend"])
             lines.append(f"**IPv{v}** · {ratio} · "+t("近七轮|Last seven|直近 7 回|최근 7회")+" · "+trend)
         lines.append(table(('cn_ipv6_best', 'cn_ipv6_hq', 'cn_ipv6_cctv', 'cn_ipv6_satellite', 'cn_ipv6_local', 'overseas_ipv6', 'dualstack_best')))
+    quality_stats=status.get("performance",{}).get("contributions",{}).get("quality")
+    if quality_stats:
+        q=quality_stats
+        lines.extend(["### "+t("频道质量与多线路容灾|Quality and redundancy|品質と冗長化|품질과 다중 경로"),
+            t("节目单匹配（修复前 → 修复后 / 主表）|Guide matches (before → after / main)|番組表（補正前 → 補正後 / 全体）|편성표 (보정 전 → 보정 후 / 전체)")+
+            f" · {q['before']:,} → {q['matched']:,} / {q['lines']:,}",
+            t("深度解码通过 / 抽样|Decoded / sampled|デコード成功 / 検査|디코딩 성공 / 표본")+
+            f" · {q['deep'].get('decoded',0)} / {q['deep'].get('attempts',0)}",
+            t("一台三源最多保留三个不同主机。实测画质仅采用解码样本，0 条表示本轮没有符合条件的线路。|Up to three distinct hosts per channel. Verified resolutions require decoding. Zero means no qualifying routes.|各局最大 3 ホスト。画質はデコードした標本に限定し、0 は該当なし。|채널당 최대 3개 호스트입니다. 실측 화질은 디코딩된 표본만 사용하며 0은 해당 없음입니다."),
+            table(tuple(quality_packs.LABELS))])
     provinces = cats.get("provinces", {})
     groups = []
     total = 0

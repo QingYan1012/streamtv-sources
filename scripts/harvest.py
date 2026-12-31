@@ -17,6 +17,9 @@ import v4_engine as engine
 import source_insights as insights
 import ip_families
 import upstream_budget
+import channel_catalog as catalog
+import quality_packs
+import quality_probe
 import channel_guard
 
 MAX_TEXT = 12 * 1024 * 1024
@@ -143,6 +146,12 @@ class Harvest:
         self.audit = {}
         self.audited = {}
         self.epoch = int(os.getenv("STREAMTV_SLOT") or time.time()) // 21600
+        self.policy=catalog.settings(root)
+        self.unicast=catalog.watch(configured(root,"unicast-watch"),self.epoch,self.policy["unicast_per_pair"])
+        self.watch.extend(self.unicast)
+        self.catalog=({}, {})
+        self.media,self.deep={},{}
+        self.mirror="single"
         self.review_path=root/"playlists"/".new-channel-checks.json"
         review=insights.read(self.review_path,{})
         self.reviews=review.get("channels",{}) if review.get("epoch")==self.epoch-1 else {}
@@ -242,6 +251,11 @@ class Harvest:
             -self.old.get(KEY(u),{}).get("new_channels",0),
             -self.old.get(KEY(u),{}).get("score",.5)))
         known = set(ordered)
+        primary,backup=catalog.COLLECT,catalog.COLLECT+"8"
+        paired=primary in known and backup in known and self.epoch%28!=0
+        if paired:
+            ordered.remove(backup)
+            self.mirror="primary"
         todo = iter(ordered)
         limit = 32 if os.getenv("GITHUB_ACTIONS") else 16
         window = []
@@ -250,6 +264,7 @@ class Harvest:
         with ThreadPoolExecutor(49) as pool:
             global discovery_end
             discovery_end = time.monotonic()+105
+            metadata=pool.submit(catalog.download,api,self.cache) if os.getenv("STREAMTV_STAGE") else None
             search = pool.submit(discover,api,args,pages,hits,extra_epg)
             active = {}
             while True:
@@ -278,6 +293,12 @@ class Harvest:
                 for job in done:
                     url = active.pop(job)
                     text, kind, elapsed = job.result()
+                    if paired and url==primary:
+                        if text and text.count("#EXTINF:")>=10:
+                            self.skipped.add(backup)
+                        else:
+                            active[pool.submit(self.fetch,api,backup)]=backup
+                            self.mirror="backup"
                     self.metrics[url] = kind,elapsed
                     if kind in ("rotated","quarantined"):
                         self.skipped.add(url)
@@ -294,6 +315,12 @@ class Harvest:
                             self.audited[body]=channel_guard.audit(api,text)
                         self.audit[url]=self.audited[body]
                         yield url,text
+        if metadata:
+            try:
+                self.catalog=metadata.result()
+            except Exception as exc:
+                print("Optional catalog unavailable",type(exc).__name__)
+            self.summary["catalog_loaded"]=bool(self.catalog[0])
         self.times["downloads"] = round(time.monotonic()-self.start,2)
 
     def qualify(self,url,passed,total):
@@ -316,7 +343,7 @@ class Harvest:
         path = self.root/"live.m3u"
         previous = api.parse_playlist(path.read_text(encoding="utf8")) if path.exists() else []
         urls = {e.url for e in previous}
-        names = {api.normalize_name(e.name) for e in previous}
+        names = self.previous_names = {api.normalize_name(e.name) for e in previous}
         hosts = {(api.normalize_name(e.name),urllib.parse.urlsplit(e.url).hostname) for e in previous}
         def counts(items):
             return dict(published=len(items), new_routes=sum(e.url not in urls for e in items),
@@ -511,6 +538,7 @@ def run_probe(api, batch, root, args, epg, entries, deadline):
             print("EPG prefetch unavailable",type(exc).__name__)
             feeds = None
         batch.family_results = families.result()
+    quality_probe.sample(api,batch,passed,deadline)
     return passed, stats, feeds
 
 def choose(api,batch,valid,manual,auto,hits,previous,cap,status,passed):

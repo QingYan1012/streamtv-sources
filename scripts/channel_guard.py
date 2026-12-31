@@ -62,12 +62,24 @@ def suspect(entry,budget,why):
     return True
 
 
+def fault(status,data):
+    if status in (401,403):
+        return "access_denied"
+    if status==451:
+        return "region_or_legal"
+    if status>=400:
+        return "http"
+    return "restricted_media" if data else "empty"
+
+
 def inspect_response(entry,budget,url,data,api):
     # Never learn a shared segment host or an encryption key.
     if url and (api._is_ad_str(url,True) or blocked(url)):
         return suspect(entry,budget,"redirect")
     if url and (known(url)=="adult" or api.is_adult_url(url)) and not api.is_adult_entry(entry):
         return suspect(entry,budget,"restricted")
+    if b"#EXT-X-KEY" in data and re.search(rb'KEYFORMAT="(?:com\.apple\.streamingkeydelivery|urn:uuid:|com\.microsoft\.playready)',data):
+        return suspect(entry,budget,"drm")
     if not data.lstrip(b"\xef\xbb\xbf \t\r\n").startswith(b"#EXTM3U") or b"#EXTINF:" not in data or b"#EXT-X-BYTERANGE" in data:
         return False
     segments=re.findall(rb"(?m)^#EXTINF:([0-9.]+)[^\n]*\n(?:#[^\n]*\n)*([^#\r\n][^\r\n]*)",data)

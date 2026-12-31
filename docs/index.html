@@ -118,6 +118,8 @@
       <button id="reloadBtn">🔄 刷新列表</button>
     </div>
 
+    <div id="qFilters" style="display:flex;flex-wrap:wrap;gap:8px;margin:10px 0"></div>
+    <small>详细筛选需要新版 M3U 标签。域名不推断协议，空白表示未核实。</small>
     <div class="sub-box">
       <div id="routeLag" role="status"></div>
       <div id="routeStatus" style="color:var(--muted);font-size:13px;margin-bottom:6px" aria-live="polite">正在核对订阅版本…</div>
@@ -163,6 +165,7 @@
       <div style="overflow-x:auto"><table><thead><tr><th>镜像</th><th>可推荐</th><th>内容匹配</th><th>变更匹配</th><th>最大落后轮数</th><th>请求错误</th><th>30 天平均恢复</th><th>首选</th><th>耗时中位数</th><th>最大缓存年龄</th><th>最长连续失败</th><th>待二次确认</th><th>最近恢复</th><th>近七轮同步率</th><th>30 天恢复中位数</th></tr></thead><tbody id="mirrorRows"></tbody></table></div>
       <small>连续两次通过后恢复推荐。SHA 仅供当轮下载，长期使用请复制固定入口。</small>
     </section>
+    <section class="card" id="qualityPanel" hidden></section>
     <div id="familySummary" style="line-height:1.8;margin:0 0 14px;white-space:pre-line"></div>
     <div id="regionSummary" style="line-height:1.8;margin:0 0 14px;white-space:pre-line"></div>
     <div class="cards" id="coreCards" style="margin-bottom:22px;"></div>
@@ -226,7 +229,57 @@ const CORE_PACKS = [
   ["live","🌍 全球全量总表","全语种测活总表（已隔离 18+）"]
 ];
 
-const familyPacks = {"cn_ipv6_best": "中文 IPv6 优选", "cn_ipv6_hq": "IPv6 高清", "cn_ipv6_cctv": "IPv6 央视", "cn_ipv6_satellite": "IPv6 卫视", "cn_ipv6_local": "IPv6 地方台", "overseas_ipv6": "海外 IPv6（非中文）", "dualstack_best": "双栈优选"};
+const qualityTitles = {"best_one":"一台一源","best_three":"一台三源","ultra_stable":"极致稳定","low_latency":"低延迟","verified_hd":"实测高清","verified_4k":"实测 4K","tv_compatible":"电视兼容","low_bandwidth":"低带宽","epg_verified":"节目单匹配","multi_host":"多主机容灾","official":"官方域名直连","new_verified":"新增优选"};
+const areas="新疆:xinjiang 黑龙江:heilongjiang 吉林:jilin 辽宁:liaoning 内蒙古:neimenggu 甘肃:gansu 青海:qinghai 宁夏:ningxia 陕西:shaanxi 山西:shanxi 河北:hebei 北京:beijing 天津:tianjin 山东:shandong 西藏:xizang 四川:sichuan 重庆:chongqing 河南:henan 湖北:hubei 安徽:anhui 江苏:jiangsu 上海:shanghai 云南:yunnan 贵州:guizhou 湖南:hunan 江西:jiangxi 浙江:zhejiang 广西:guangxi 广东:guangdong 福建:fujian 海南:hainan 深圳:shenzhen".split(" ");
+const providersCN={telecom:"电信",unicom:"联通",mobile:"移动",broadent:"广电",education:"教育网"};
+function qualityPanel(data) {
+  if (!data) return;
+  const node=document.getElementById("qualityPanel");
+  const pct=(n,d)=>d?(100*n/d).toFixed(2)+"%":"—";
+  const top=(title,rows)=>"<details><summary>"+title+"</summary><ol>"+rows.map(s=>"<li>"+esc(s)+"</li>").join("")+"</ol></details>";
+  const series=[7,30].map(days=>{
+    const rows=data.trend.filter(r=>r.epoch>data.trend.at(-1).epoch-days*4);
+    const bars=rows.map(r=>'<i title="'+pct(r.matched,r.lines)+'" style="flex:1;max-width:14px;background:var(--sky,#65c6fa);height:'+Math.max(2,100*r.matched/Math.max(1,r.lines))+'%"></i>').join("");
+    return '<div>'+days+' 天 · '+rows.length+' 轮 · 节目单匹配率<div style="display:flex;align-items:end;height:68px;gap:2px;border-bottom:1px solid #5882a6">'+bars+'</div></div>';
+  }).join("");
+  const atlas=areas.map(s=>{const [n,k]=s.split(":"),count=data.regions[k]||0;
+    return '<button data-area="'+k+'" style="background:rgba(46,157,214,'+(.08+Math.min(.7,Math.log2(count+1)/15))+');color:inherit">'+n+" "+count+"</button>";}).join("");
+  const breakdown=obj=>Object.entries(obj||{}).map(([k,v])=>esc(k)+" "+Number(v)).join(" · ")||"暂无";
+  node.hidden=false;
+  node.innerHTML='<h3>频道质量与线路覆盖</h3><p>节目单匹配 '+data.matched+' / '+data.lines+' （'+pct(data.matched,data.lines)+'） · 解码抽样 '+(data.deep.decoded||0)+' / '+(data.deep.attempts||0)+' · 暂缓推荐 '+(data.withheld||0)+'</p>'+
+    '<p>抽样解码成功率 '+pct(data.deep.decoded,data.deep.attempts)+' · 频道目录 '+data.catalog_channels+' 条 · 单播观察 '+data.watch+' 个文件</p>'+
+    '<p>评分分布 · '+breakdown(data.grades)+'</p><p>抽样标记 · '+breakdown(data.deep.flags)+'</p>'+
+    '<div style="display:grid;grid-template-columns:1fr 1fr;gap:20px">'+series+'</div>'+
+    '<h4>省市覆盖热力图 · 点击筛选当前列表</h4><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(98px,1fr));gap:4px">'+atlas+'</div>'+
+    '<p>按上游标签和频道名推断，非出口定位。'+Object.entries(providersCN).map(([k,n])=>n+" "+(data.providers[k]||0)).join(" · ")+'</p>'+
+    "<p>近 30 天缺席 "+data.missing+" 台 · 本轮回归 "+data.returned+" 台 · 平均缺席 "+(data.return_hours??"—")+" 小时（按发布轮次估算）</p>"+
+    top("频道排行 · 得分与主机数",data.leaders.map(([s,n,t])=>t+" · "+s+" 分 · "+n+" 个主机"))+
+    top("来源排行 · 贡献线路可重叠",data.sources.map(([k,n])=>k+" · "+n))+
+    top("最近 30 天收录记录 · 自动上限、晋升与隔离",data.trend.slice().reverse().map(r=>new Date((r.slot)*1000).toLocaleString("zh-CN",{timeZone:"Asia/Shanghai"})+" · "+r.capacity+" / "+r.admitted+" / "+r.isolated));
+  node.querySelectorAll("[data-area]").forEach(b=>b.onclick=()=>{
+    document.getElementById("qArea").value=b.dataset.area;refreshQuality();
+    document.getElementById("qArea").scrollIntoView({block:"center"});
+  });
+}
+function refreshQuality(){renderLimit=200;renderTable();}
+function qualityFilter(c,f){
+  const family=/^https?:\/\/\[/i.test(c.url)?"6":/^https?:\/\/\d+\.\d+\.\d+\.\d+[:/]/i.test(c.url)?"4":"domain";
+  return (!f.qNet||f.qNet===family)&&(!f.qArea||f.qArea===c.area)&&(!f.qCountry||f.qCountry===c.country)&&
+    (!f.qISP||f.qISP===c.isp)&&(!f.qCodec||f.qCodec===c.codec)&&(!f.qSource||f.qSource===c.source)&&
+    (!f.qHeight||+c.verified>=+f.qHeight)&&(!f.qStreak||+c.streak>=+f.qStreak)&&
+    (!f.qEpg||c.epg===f.qEpg)&&(!f.qMulti||+c.hosts>=2)&&(!f.qLatency||(+c.latency>0&&+c.latency<=1000));
+}
+function exportSelection(fmt){
+  if(!filteredChannels.length)return;
+  const clean=s=>String(s||"").replace(/[\r\n"]/g," ");
+  const body=filteredChannels.map(c=>fmt==="txt"?clean(c.name).replace(/,/g," ")+","+c.url:
+    (c.header||'#EXTINF:-1 group-title="'+clean(c.group)+'",'+clean(c.name))+"\n"+c.url).join("\n");
+  const a=document.createElement("a");
+  a.href=URL.createObjectURL(new Blob([(fmt==="m3u"?"#EXTM3U\n":"")+body+"\n"],{type:"text/plain;charset=utf-8"}));
+  a.download="streamtv-filtered."+fmt;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+}
+
+const familyPacks = {...qualityTitles,"cn_ipv6_best": "中文 IPv6 优选", "cn_ipv6_hq": "IPv6 高清", "cn_ipv6_cctv": "IPv6 央视", "cn_ipv6_satellite": "IPv6 卫视", "cn_ipv6_local": "IPv6 地方台", "overseas_ipv6": "海外 IPv6（非中文）", "dualstack_best": "双栈优选"};
 let allChannels = [], filteredChannels = [], activeGroup = "", renderLimit = 200, statusObj = {}, hlsInst = null;
 
 const fixedBase = "https://qingyan1012.github.io/streamtv-sources/smart/";
@@ -298,7 +351,10 @@ function parseM3uOrTxt(raw) {
         const hdr = idx >= 0 ? s.slice(0, idx) : s;
         const name = (idx >= 0 ? s.slice(idx + 1) : "未命名").trim();
         const attr = k => { const m = hdr.match(new RegExp(k + '=["\']([^"\']*)["\']', 'i')); return m ? m[1] : ""; };
-        meta = { name, group: attr("group-title") || inferGroup(name), logo: attr("tvg-logo") || inferLogo(name), res: attr("x-resolution"), br: attr("x-bitrate") };
+        const values=attr("x-q").split("|");
+        const keys="score grade streak epg hosts source latency area isp codec verified country fault standard".split(" ");
+        const detail=Object.fromEntries(keys.map((k,i)=>[k,values[0]==="1" ? values[i+1]||"" : attr("x-"+k)]));
+        meta = {header:s, ...detail, name, group: attr("group-title") || inferGroup(name), logo: attr("tvg-logo") || inferLogo(name), res: attr("x-resolution"), br: attr("x-bitrate") };
       } else if (!s.startsWith("#") && /^https?:\/\//i.test(s)) {
         out.push({ ...(meta || { name: s, group: "其他频道", logo: "", res: "", br: "" }), url: s });
         meta = null;
@@ -366,7 +422,8 @@ async function openTestPlayer(name, url) {
 
 function renderTable() {
   const q = document.getElementById("searchInput").value.trim().toLowerCase();
-  filteredChannels = allChannels.filter(c => (!activeGroup || c.group === activeGroup) && (!q || c.name.toLowerCase().includes(q) || c.group.toLowerCase().includes(q) || (c.res || "").toLowerCase().includes(q)));
+  const options=Object.fromEntries(Array.from(document.querySelectorAll("#qFilters select"),s=>[s.id,s.value]));
+  filteredChannels = allChannels.filter(c => qualityFilter(c,options) && (!activeGroup || c.group === activeGroup) && (!q || c.name.toLowerCase().includes(q) || c.group.toLowerCase().includes(q) || (c.res || "").toLowerCase().includes(q)));
   const tbody = document.getElementById("chTbody");
   if (!filteredChannels.length) {
     tbody.innerHTML = `<tr><td colspan="5" style="text-align:center;padding:28px;color:var(--muted);">未找到匹配频道（共加载 ${allChannels.length} 条）</td></tr>`;
@@ -375,12 +432,12 @@ function renderTable() {
   }
   const slice = filteredChannels.slice(0, renderLimit);
   tbody.innerHTML = slice.map((c, i) => {
-    const isV6 = c.url.includes("://[") || /ipv6/i.test(c.url);
+    const isV6 = c.url.includes("://[");
     return `<tr>
       <td style="color:var(--muted);">${i + 1}</td>
-      <td><div class="ch-cell">${c.logo ? `<img class="ch-logo" loading="lazy" src="${esc(c.logo)}" onerror="this.style.display='none'"/>` : ""}<span>${esc(c.name)}</span></div></td>
+      <td><div class="ch-cell">${c.logo ? `<img class="ch-logo" loading="lazy" src="${esc(c.logo)}" onerror="this.style.display='none'"/>` : ""}<span>${esc(c.name)}${c.grade ? " · "+esc(c.grade)+" "+esc(c.score) : ""}${c.fault ? " · "+esc(c.fault) : ""}</span></div></td>
       <td><span class="badge">${esc(c.group)}</span></td>
-      <td class="hide-sm">${c.res ? `<span class="badge hq">${esc(c.res)}</span> ` : ""}${c.br ? `<span class="badge ok">${esc(c.br)}</span> ` : ""}<span class="badge">${isV6 ? "IPv6" : "IPv4"}</span></td>
+      <td class="hide-sm">${c.res ? `<span class="badge hq">${esc(c.res)}</span> ` : ""}${c.br ? `<span class="badge ok">${esc(c.br)}</span> ` : ""}<span class="badge">${isV6 ? "IPv6" : /^https?:\/\/\d+\./.test(c.url) ? "IPv4" : "域名"}</span></td>
       <td style="text-align:right;white-space:nowrap;">
         <button onclick="openTestPlayer('${esc(c.name)}','${esc(c.url)}')" style="padding:5px 9px;font-size:12px;">▶ 试播</button>
         <button onclick="copyText('${esc(c.url)}','已复制 ${esc(c.name)} 流地址')" style="padding:5px 9px;font-size:12px;">📋 复制</button>
@@ -455,6 +512,10 @@ async function loadCurrentList() {
     showRoute(rel,result.m);
     renderMatrixCards();
     allChannels = parseM3uOrTxt(result.text);
+    const countries=document.getElementById("qCountry");
+    countries.length=1;
+    for (const code of [...new Set(allChannels.map(c=>c.country).filter(Boolean))].sort()) countries.add(new Option(code,code));
+    document.querySelectorAll("#qFilters select").forEach(s=>s.value="");
     activeGroup = ""; renderLimit = 200;
     renderPills(); renderTable();
   } catch (e) {
@@ -499,6 +560,7 @@ function renderMatrixCards() {
       " · 全语种通过频道 "+(six.verified_channels??"未检测")+"\\n候选线路运营商（上游标签） · "+
       Object.entries(labels).map(([k,n])=>n+" "+(six.provider_hints[k]||0)).join(" · ");
   }
+  qualityPanel(statusObj.performance?.contributions?.quality);
   const audit=statusObj.performance?.contributions?.filtering;
   if (audit) panel.textContent+="\n逐源过滤 · 异常 "+audit.blocked+" · 成人标记 "+audit.adult+
     " · 新增指纹 "+audit.new+" · 暂时隔离 "+audit.quarantine;
@@ -535,7 +597,8 @@ function renderMatrixCards() {
     ["playlists/domestic_hq","国内高清","国内节点通过的高清或高码率线路"],
     ["playlists/overseas_hq","海外高清","海外节点通过的高清或高码率线路"]
   ].filter(([stem]) => cats[stem.slice(10)]?.streams > 0);
-  document.getElementById("coreCards").innerHTML = [...Object.entries(familyPacks).filter(([k])=>cats[k]?.streams || (k.includes("ipv6") && cats[k])).map(([k,t])=>["playlists/"+k,t,
+  document.getElementById("coreCards").innerHTML = [...Object.entries(familyPacks).filter(([k])=>cats[k]?.streams || ((k.includes("ipv6") || qualityTitles[k]) && cats[k])).map(([k,t])=>["playlists/"+k,t,
+    qualityTitles[k] ? (cats[k].streams ? "按本轮主表和检测证据筛选" : "本轮无符合条件的线路") :
     cats[k].state==="stale" ? "沿用已验证订阅 · 上次验证 "+new Date(cats[k].verified_at).toLocaleString("zh-CN",{timeZone:"Asia/Shanghai"})+" 北京时间，24 小时有效" :
     cats[k].state==="expired" ? "上次验证已满 24 小时，暂停推荐" :
     cats[k].streams ? "本轮专项媒体检测通过" : (statusObj.performance?.families?.["6"]?.tested ? "同步发布 · 本轮无入选线路" : "同步发布 · IPv6 未检测，订阅为空")]), ...regional, ...CORE_PACKS].map(([stem, title, desc]) => {
@@ -672,6 +735,20 @@ document.getElementById("provSelect").onchange = () => loadCurrentList();
 document.getElementById("fmtSelect").onchange = () => loadCurrentList();
 document.getElementById("mirrorSelect").onchange = () => { renderMatrixCards(); loadCurrentList(); };
 document.getElementById("reloadBtn").onclick = () => loadCurrentList();
+const qOptions={qNet:["网络",{"4":"IPv4 地址","6":"IPv6 地址",domain:"域名"}],qArea:["省市",Object.fromEntries(areas.map(s=>s.split(":").reverse()))],
+ qCountry:["国家及地区",{}],qISP:["运营商",providersCN],qHeight:["实测画质",{720:"720P+",1080:"1080P+",2160:"4K+"}],
+ qCodec:["编码",{h264:"H.264",hevc:"HEVC",av1:"AV1"}],qSource:["来源",{official:"官方域名",unicast:"单播来源",community:"社区"}],
+ qStreak:["连续成功",{3:"≥ 3 次",7:"≥ 7 次"}],qEpg:["节目单",{1:"已匹配",0:"未匹配"}],qMulti:["主机数",{1:"多主机"}],qLatency:["延迟",{1:"≤ 1 秒"}]};
+const filters=document.getElementById("qFilters");
+for(const [id,[title,choices]] of Object.entries(qOptions)){
+ const el=document.createElement("select"); el.id=id; el.setAttribute("aria-label",title);el.add(new Option(title,""));
+ for(const [v,label] of Object.entries(choices))el.add(new Option(label,v));
+ el.onchange=refreshQuality;filters.appendChild(el);
+}
+for(const [title,fn] of [["重置筛选",()=>{filters.querySelectorAll("select").forEach(s=>s.value="");document.getElementById("searchInput").value="";activeGroup="";renderPills();refreshQuality();}],
+ ["导出 M3U",()=>exportSelection("m3u")],["导出 TXT",()=>exportSelection("txt")]]){
+ const el=document.createElement("button");el.textContent=title;el.onclick=fn;filters.appendChild(el);
+}
 document.getElementById("searchInput").oninput = () => { renderLimit = 200; renderTable(); };
 document.getElementById("moreBtn").onclick = () => { renderLimit += 200; renderTable(); };
 document.getElementById("copyFixed").onclick = () => copyText(fixedBase+currentPath);

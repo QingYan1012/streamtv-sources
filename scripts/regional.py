@@ -256,7 +256,7 @@ def candidates(request):
     return out
 
 
-def inspect_frames(raw, check_audio=False):
+def inspect_frames(raw, check_audio=False, fingerprint=None):
     """Read only pipe input and bound the number and size of output frames."""
     proc = subprocess.run([
         "ffmpeg","-nostdin","-v","info","-protocol_whitelist","pipe","-threads","1",
@@ -265,6 +265,8 @@ def inspect_frames(raw, check_audio=False):
         input=raw,timeout=6,stdout=subprocess.PIPE,stderr=subprocess.PIPE,
         env={k:v for k,v in os.environ.items() if "TOKEN" not in k})
     ok,flags = frame_flags(proc.stdout,proc.stderr)
+    if fingerprint is not None and ok and "black" not in flags:
+        fingerprint["visual"]=hashlib.sha256(proc.stdout[-576:]).hexdigest()
     if check_audio and ok and b"Audio:" in proc.stderr:
         import array
         try:
@@ -318,7 +320,7 @@ def sample_groups(rows,hits,extra):
     return regular,focus
 
 
-async def decode_sample(rows,hits,until=None,*,extra=False):
+async def decode_sample(rows,hits,until=None,*,extra=False,evidence=None):
     import sync
     if not shutil.which("ffmpeg"):
         return {"attempts":0,"decoded":0,"unavailable":True}
@@ -332,6 +334,8 @@ async def decode_sample(rows,hits,until=None,*,extra=False):
             if remaining<7:
                 return None
             pair = False
+            part = None
+            duration = 0
             try:
                 url = rows[i][1]
                 async with asyncio.timeout(min(10,remaining)):
@@ -342,7 +346,14 @@ async def decode_sample(rows,hits,until=None,*,extra=False):
                         if not raw.lstrip(b"\xef\xbb\xbf \r\n\t").startswith(b"#EXTM3U"):
                             if pair and not sync._inspect_media_chunk(raw,"")[0]:
                                 return False,["segment_error"],pair
-                            ok,flags = await asyncio.to_thread(inspect_frames,raw,check_audio)
+                            visual={} if evidence is not None else None
+                            ok,flags = await asyncio.to_thread(inspect_frames,raw,check_audio,visual)
+                            if evidence is not None:
+                                import quality_probe
+                                evidence[i]=await asyncio.to_thread(quality_probe.evidence,raw,part,ok,flags,inspect_frames)
+                                evidence[i].update(visual)
+                                if not evidence[i].get("kbps") and pair and duration>=.4 and len(raw)<524288:
+                                    evidence[i]["kbps"]=round(len(raw)*8/1000/duration)
                             return ok,flags,pair
                         playlist = raw.decode("utf-8-sig","ignore")
                         url = sync._select_best_hls_target(playlist,final)[0]
@@ -352,8 +363,11 @@ async def decode_sample(rows,hits,until=None,*,extra=False):
                             if len(segments)>=2 and segments[-1]!=segments[-2]:
                                 pair = True
                                 url = urllib.parse.urljoin(final,segments[-2])
+                                lengths=re.findall(r"(?m)^#EXTINF:([0-9]+(?:\.[0-9]+)?)",playlist)
+                                if len(lengths)==len(segments):
+                                    duration=float(lengths[-2])
                                 nxt = urllib.parse.urljoin(final,segments[-1])
-                                code,_,part,_ = await pool.fetch(nxt,max_bytes=32768,timeout=3)
+                                code,_,part,_ = await pool.fetch(nxt,max_bytes=524288 if evidence is not None else 32768,timeout=3)
                                 if code not in (200,206) or not sync._inspect_media_chunk(part,"")[0]:
                                     return False,["segment_error"],pair
             except (TimeoutError,subprocess.TimeoutExpired):
@@ -364,6 +378,10 @@ async def decode_sample(rows,hits,until=None,*,extra=False):
 
     async def run(group, check_audio=False):
         results = await asyncio.gather(*(one(h[0],check_audio) for h in group))
+        if evidence is not None:
+            for hit,item in zip(group,results):
+                if item is not None and not item[0]:
+                    evidence.setdefault(hit[0],dict(decoded=False,flags=item[1]))
         tested = [item for item in results if item is not None]
         return dict(attempts=len(tested),decoded=sum(int(x[0]) for x in tested),
                     pairs=sum(x[2] for x in tested),skipped=len(group)-len(tested),
@@ -537,7 +555,7 @@ def combine(root, previous, rows, foreign, domestic=None, *, stages=None, hongko
                         "pass_pct": engine.percent(len(hits), len(data["checked"])),
                         "rolling": history_stats,
                         "failures": {k:v for k,v in data.get("failures", {}).items()
-                                     if k in ("dns","timeout","network","media","http","empty","host_skip","other")
+                                     if k in ("dns","timeout","network","media","http","empty","host_skip","other","region_or_legal","access_denied","restricted_media")
                                      and type(v) is int and 0 <= v <= LIMIT},
                         "sample": data.get("sample", {})}
     votes = collections.Counter(rows[i][1] for hits, _ in valid.values() for i in hits)
