@@ -16,6 +16,7 @@ import zlib
 import v4_engine as engine
 import source_insights as insights
 import ip_families
+import upstream_budget
 import channel_guard
 
 MAX_TEXT = 12 * 1024 * 1024
@@ -358,7 +359,7 @@ class Harvest:
             ok.update(urls)
             if len(urls)==1:
                 unique.update(urls)
-        copies = insights.similar(entries)
+        copies = self.copies = insights.similar(entries)
         self.summary["near_duplicates"] = len(copies)
         rows = {}
         self.unmeasured = {u for u in self.ingested if not checked[u]}
@@ -512,13 +513,26 @@ def run_probe(api, batch, root, args, epg, entries, deadline):
         batch.family_results = families.result()
     return passed, stats, feeds
 
+def choose(api,batch,valid,manual,auto,hits,previous,cap,status,passed):
+    batch.previous_status = status
+    batch.rank_source = upstream_budget.quality(batch,passed,api.normalize_name,KEY)
+    return retain(api._retain_with_grace,batch,valid,manual,auto,hits,previous,cap)
+
+
 def retain(select, batch, valid, manual, auto, hits, previous, cap):
     # Skipped downloads and deferred probes are not new failure evidence.
     neutral = batch.skipped | batch.unmeasured
     counts = dict(hits)
     for url in neutral & auto:
         counts.setdefault(url,1)
-    kept, streaks = select(valid,manual,auto,counts,previous,cap)
+    kept, streaks = select(valid,manual,auto,counts,previous,len(valid))
+    if hasattr(batch,"rank_source"):
+        batch.capacity = upstream_budget.plan(cap,batch.previous_status,batch.times,len(kept))
+        cap = batch.capacity["auto_limit"]
+        # Stable sort keeps the existing yield and incumbent tie-breakers.
+        kept.sort(key=batch.rank_source,reverse=True)
+    kept = kept[:max(0,min(cap,upstream_budget.MAXIMUM))]
+    streaks = {u:streaks[u] for u in kept if u in streaks}
     for url in neutral.intersection(kept):
         if url in previous and not hits.get(url):
             streaks[url] = previous[url]

@@ -13,6 +13,8 @@
 <!-- STATS_START -->
 <picture><source media="(max-width: 600px)" srcset="docs/dashboard/compact-ja.svg"><img src="docs/dashboard/overview-ja.svg" alt="配信数・チャンネル・高ビットレート・取得元"></picture>
 
+今回の貢献元 332 · 登録済み 330
+
 **更新**　2026-12-31 09:37 (UTC+8)　·　**25,657** チャンネル　·　**47,163** 配信
 
 <a name="subscribe"></a>
@@ -414,7 +416,7 @@ https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@caaf25ccf02cea1b1078b
 
 重複除外後 248,753 · 検査済み 88,731 · 未検査 160,022
 
-稼働中の取得元 332/330 · 収集 833,344 · 検査後の重複除外 51,973 · 高ビットレート 27,458 · 番組数 110,000
+登録済み取得元 330 · 収集 833,344 · 検査後の重複除外 51,973 · 高ビットレート 27,458 · 番組数 110,000
 
 [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/live.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/live.txt) · [EPG](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/epg.xml.gz) · [status.json](status.json)
 

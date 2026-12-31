@@ -88,7 +88,7 @@
     <div class="stat-card"><div class="k">测活发布流 / 独立频道</div><div class="v" id="stStreams">-</div></div>
     <div class="stat-card"><div class="k">4K & 高码率优选</div><div class="v" id="stHq">-</div></div>
     <div class="stat-card"><div class="k">聚合 EPG 节目预告</div><div class="v" id="stEpg">-</div></div>
-    <div class="stat-card"><div class="k">活跃上游仓库/源</div><div class="v" id="stUp">-</div></div>
+    <div class="stat-card"><div class="k">上游来源</div><div class="v" id="stUp">-</div><small id="sourceCapacity"></small></div>
   </div>
 
   <div class="tabs">
@@ -649,7 +649,11 @@ async function initPortal() {
     document.getElementById("stStreams").textContent = `${(statusObj.published_streams || 0).toLocaleString()} / ${(statusObj.unique_channels || 0).toLocaleString()}`;
     document.getElementById("stHq").textContent = `${(statusObj.high_bitrate_streams || 0).toLocaleString()} 条`;
     document.getElementById("stEpg").textContent = `${((statusObj.epg && statusObj.epg.programmes) || 0).toLocaleString()} 条`;
-    document.getElementById("stUp").textContent = `${statusObj.active_upstreams || 0} / ${statusObj.total_upstreams || 0}`;
+    const cap=statusObj.upstream_capacity;
+    document.getElementById("stUp").textContent=(cap?"活跃 ":"贡献 ")+(statusObj.active_upstreams||0);
+    document.getElementById("sourceCapacity").textContent="已收录 "+(statusObj.total_upstreams||0)+
+      (cap ? " / "+cap.total_limit+" · 利用率 "+cap.utilization_pct+"% · 新增 "+cap.added+
+        " · 有贡献但未留存 "+cap.outside : " · 旧版按全部贡献来源统计");
   } catch (_) {}
   renderMatrixCards();
   loadCurrentList();

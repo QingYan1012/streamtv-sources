@@ -44,9 +44,9 @@ on:
         default: '256'
         type: string
       max_auto_upstreams:
-        description: 'Max yield-ranked auto-discovered upstreams retained'
+        description: '500 enables adaptive retention up to 800. Other values set a fixed limit (0–800).'
         required: false
-        default: '300'
+        default: '500'
         type: string
 
 concurrency:
@@ -108,7 +108,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           INPUT_DISCOVER: ${{ github.event_name != 'workflow_dispatch' || inputs.discover }}
           INPUT_WORKERS: ${{ inputs.workers || '256' }}
-          INPUT_MAX: ${{ inputs.max_auto_upstreams || '300' }}
+          INPUT_MAX: ${{ inputs.max_auto_upstreams || '500' }}
           HK_NODE_ENABLED: ${{ vars.HK_NODE_ENABLED || 'false' }}
           REGION_REPO: ${{ vars.REGION_REPO }}
         run: python scripts/release_slot.py lookup "${{ steps.gate.outputs.slot }}" "${{ steps.gate.outputs.base }}"
@@ -141,7 +141,7 @@ jobs:
           STREAMTV_SLOT: ${{ steps.gate.outputs.slot }}
           STREAMTV_JOB: ${{ github.run_id }}-${{ github.run_attempt }}
           INPUT_WORKERS: ${{ inputs.workers || '256' }}
-          INPUT_MAX: ${{ inputs.max_auto_upstreams || '300' }}
+          INPUT_MAX: ${{ inputs.max_auto_upstreams || '500' }}
         run: |
           DISC_FLAG="--discover"
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.discover }}" = "false" ]; then

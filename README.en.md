@@ -13,6 +13,8 @@
 <!-- STATS_START -->
 <picture><source media="(max-width: 600px)" srcset="docs/dashboard/compact-en.svg"><img src="docs/dashboard/overview-en.svg" alt="Streams, channels, high bitrate and active sources"></picture>
 
+Contributing sources 332 · Retained 330
+
 **Updated**　2026-12-31 09:37 (UTC+8)　·　**25,657** channels　·　**47,163** streams
 
 <a name="subscribe"></a>
@@ -414,7 +416,7 @@ Last seven releases · GitHub Raw 100.0% / jsDelivr 99.89% / Fastly 54.11% / Gco
 
 URL-unique: `248,753` · Scanned: `88,731` · Unqueued: `160,022`
 
-Active sources 332/330 · Collected 833,344 · Unique passing streams 51,973 · High bitrate 27,458 · Programmes 110,000
+Retained sources 330 · Collected 833,344 · Unique passing streams 51,973 · High bitrate 27,458 · Programmes 110,000
 
 [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/live.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/live.txt) · [EPG](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/epg.xml.gz) · [status.json](status.json)
 

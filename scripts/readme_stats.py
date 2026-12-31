@@ -216,7 +216,12 @@ def render(root: Path, status: dict, index: int) -> str:
             shortcuts.append(f"[{device}]({url(path+'.m3u')})")
     compact = (f'<picture><source media="(max-width: 600px)" srcset="docs/dashboard/compact-{lang}.svg">'
                f'<img src="docs/dashboard/overview-{lang}.svg" alt="{overview}"></picture>')
-    lines = [compact,
+    cap=status.get("upstream_capacity")
+    active_label=t("已收录且活跃|Active retained|稼働中の登録元|활성 등록 소스") if cap else t("本轮贡献上游|Contributing sources|今回の貢献元|이번 기여 소스")
+    source_line=f"{active_label} {count('active_upstreams')} · "+t("已收录|Retained|登録済み|등록")+" "+count("total_upstreams")
+    if cap:
+        source_line+=f" / {cap['total_limit']} · "+t("容量利用率|Capacity used|使用率|사용률")+f" {cap['utilization_pct']:g}% · "+t("本轮新增|Added|新規|신규")+f" +{cap['added']}"
+    lines = [compact, source_line,
              f"**{summary}**　{stamp(status.get('updated_at'))} (UTC+8)　·　**{count('unique_channels')}** {channels}　·　**{count('published_streams')}** {streams}",
              '<a name="subscribe"></a>', section(1), "**" + title + " · M3U**　" + "　/　".join(shortcuts), intro,
              t("按使用地选内地、香港或海外。双区通用取内地与海外交集，香港与海外通用单独统计。带宽充足时再选对应的高清包。|On mobile, choose your current region. For travel, use the shared feed verified on both networks in one run. HD requires more bandwidth.|スマホでは接続地域に合わせて選びます。旅行中は両地域で同時期に確認したリスト、回線に余裕があれば HD を選びます。|휴대폰에서는 현재 네트워크에 맞는 지역을 선택하세요. 여행 중에는 양쪽 검사를 통과한 공통 목록을, 대역폭이 넉넉할 때는 HD를 권장합니다."),
@@ -269,10 +274,13 @@ def render(root: Path, status: dict, index: int) -> str:
              f"重複除外後 {count('url_unique')} · 検査済み {count('total_scanned')} · 未検査 {count('unqueued_unique')}",
              f"고유 URL {count('url_unique')} · 검사 {count('total_scanned')} · 미검사 {count('unqueued_unique')}")[index]
     details = t("采集统计与备用线路|Collection details and mirrors|収集統計とミラー|수집 통계 및 미러")
-    metrics = [("活跃上游|Active sources|稼働中の取得元|활성 소스", f"{count('active_upstreams')}/{count('total_upstreams')}"),
+    metrics = [("已收录上游|Retained sources|登録済み取得元|등록 소스", count("total_upstreams")),
                ("采集|Collected|収集|수집", count("raw_collected")), ("测活后去重|Unique passing streams|検査後の重複除外|통과 후 중복 제거", count("healthy_streams")),
                ("高码率|High bitrate|高ビットレート|고비트레이트", count("high_bitrate_streams")),
                ("节目数|Programmes|番組数|프로그램", f"{epg.get('programmes', 0):,}")]
+    if cap:
+        metrics.extend([("自动收录 / 上限|Automatic / limit|自動登録 / 上限|자동 등록 / 한도",f"{cap['auto']}/{cap['auto_limit']}"),
+                        ("有贡献但未留存|Contributed but not retained|貢献後に未登録|기여 후 미등록",str(cap["outside"]))])
     lines.extend([f"<details>\n<summary>{details}</summary>", stats, " · ".join(f"{t(k)} {v}" for k,v in metrics),
                   direct("live",1) + f" · [EPG]({url('epg.xml.gz',1)}) · [status.json](status.json)", "</details>",
                   top, '<a name="catalog"></a>', section(3),

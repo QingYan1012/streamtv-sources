@@ -57,6 +57,8 @@ def overview(status, lang, previous=None, compact=False):
         ("活跃上游|Active sources|稼働中の取得元|활성 소스", "active_upstreams", GOLD, "M13 13L3 3M13 13L23 3M13 13V24M0 0h6v6H0zM20 0h6v6h-6zM10 21h6v6h-6z"),
     ]
     for j, (name, key, accent, icon) in enumerate(stats):
+        if key=="active_upstreams" and not status.get("upstream_capacity"):
+            name="贡献上游|Contributors|貢献元|기여 소스"
         x = 283*(j%2 if compact else j)
         y = 166*(j//2) if compact else 0
         body.append(f'<g transform="translate(0 {y})">')
@@ -65,8 +67,14 @@ def overview(status, lang, previous=None, compact=False):
                      text(x+20, 95, f"{status.get(key, 0):,}", 44, WHITE, 700),
                      f'<path d="{icon}" transform="translate({x+221} 21)" fill="none" stroke="{accent}" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>'])
         if key == "active_upstreams":
-            body.append(text(x+110, 94, f"/ {status.get('total_upstreams', 0)}", 25, GRAY))
-        if previous and key in previous:
+            total=status.get("total_upstreams",0)
+            if cap:=status.get("upstream_capacity"):
+                body.append(text(x+115, 94, f"/ {total}", 25, GRAY))
+                body.append(text(x+68,133,f"{cap['utilization_pct']:g}%   +{cap['added']}",19,GOLD,600))
+            else:
+                label=("已收录","Retained","登録済み","등록")[lang]
+                body.append(text(x+68,133,f"{label} {total}",19,GOLD,600))
+        elif previous and key in previous:
             delta = status.get(key, 0) - previous[key]
             sign = "▲ +" if delta > 0 else "▼ −" if delta < 0 else "＝ "
             body.append(text(x+68, 133, sign + f"{abs(delta):,}", 20, MINT if delta > 0 else GOLD if delta < 0 else GRAY, 600))

@@ -13,6 +13,8 @@
 <!-- STATS_START -->
 <picture><source media="(max-width: 600px)" srcset="docs/dashboard/compact-zh.svg"><img src="docs/dashboard/overview-zh.svg" alt="线路、频道、高码率线路与活跃上游"></picture>
 
+本轮贡献上游 332 · 已收录 330
+
 **更新于**　2026-12-31 09:37 (UTC+8)　·　**25,657** 个频道　·　**47,163** 条线路
 
 <a name="subscribe"></a>
@@ -414,7 +416,7 @@ https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@caaf25ccf02cea1b1078b
 
 URL去重：`248,753` 条 · 去重已测：`88,731` 条 · 未入测队列：`160,022` 条
 
-活跃上游 332/330 · 采集 833,344 · 测活后去重 51,973 · 高码率 27,458 · 节目数 110,000
+已收录上游 330 · 采集 833,344 · 测活后去重 51,973 · 高码率 27,458 · 节目数 110,000
 
 [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/live.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/live.txt) · [EPG](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/epg.xml.gz) · [status.json](status.json)
 

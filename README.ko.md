@@ -13,6 +13,8 @@
 <!-- STATS_START -->
 <picture><source media="(max-width: 600px)" srcset="docs/dashboard/compact-ko.svg"><img src="docs/dashboard/overview-ko.svg" alt="스트림·채널·고비트레이트·활성 소스"></picture>
 
+이번 기여 소스 332 · 등록 330
+
 **업데이트**　2026-12-31 09:37 (UTC+8)　·　**25,657** 개 채널　·　**47,163** 개 스트림
 
 <a name="subscribe"></a>
@@ -414,7 +416,7 @@ https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@caaf25ccf02cea1b1078b
 
 고유 URL 248,753 · 검사 88,731 · 미검사 160,022
 
-활성 소스 332/330 · 수집 833,344 · 통과 후 중복 제거 51,973 · 고비트레이트 27,458 · 프로그램 110,000
+등록 소스 330 · 수집 833,344 · 통과 후 중복 제거 51,973 · 고비트레이트 27,458 · 프로그램 110,000
 
 [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/live.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/live.txt) · [EPG](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/epg.xml.gz) · [status.json](status.json)
 
