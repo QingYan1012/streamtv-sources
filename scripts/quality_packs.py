@@ -101,7 +101,7 @@ def package(api,root,batch,entries,args,epg):
         for e,guide,standard in items:
             host=urlsplit(e.url).hostname
             origin=insights.source_set(e)
-            sources.update({source_watch.repository(u) for u in origin})
+            sources.update({source_watch.repository(u) for u in origin} - {insights.OWN})
             area,isp=location(e,origin)
             if area:
                 regions[area]+=1

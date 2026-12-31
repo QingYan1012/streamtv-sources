@@ -168,6 +168,9 @@ class Harvest:
         self.waiting = [u for u in dict.fromkeys(self.watch+carry) if u not in self.known]
         self.reserve_path = root/"playlists"/".source-reserve.json"
         self.reserve = insights.read(self.reserve_path,{})
+        self.revisit = {u:r["kind"] for u,r in self.reserve.items() if r["due"]<=self.epoch}
+        self.revisit.update({u:r.get("reason","due") for u,r in self.watchdog.rows.items()
+                             if r.get("due",self.epoch+1)<=self.epoch})
         due = [u for u,r in sorted(self.reserve.items(),key=lambda p:p[1]["due"])
                if r["due"]<=self.epoch and insights.recoverable(u) and u not in self.known]
         self.waiting = list(dict.fromkeys(self.waiting+due[:12]))
@@ -258,6 +261,8 @@ class Harvest:
         pool = set(self.pool)
         self.unicast = self.watchdog.plan(self.unicast+self.pool, inventory,
                                          len(self.unicast), self.carry, set(self.known))
+        self.revisit.update({u:"changed" for u in self.unicast
+                             if self.watchdog.rows[u].get("reason")=="changed"})
         self.watch = [u for u in self.watch if u not in pool] + self.unicast
         self.waiting = [u for u in self.waiting if u not in pool and self.watchdog.available(u)]
         self.waiting.extend(self.unicast)
@@ -363,6 +368,10 @@ class Harvest:
         row = dict(epoch=self.epoch,streak=streak,passed=passed,sampled=total,samples=samples)
         if streak==1 and url.startswith("https://raw.githubusercontent.com/") and "?" not in url:
             row["url"] = url
+            if url in self.revisit:
+                row["revisit"] = self.revisit[url]
+        if streak>=2 and prev.get("revisit"):
+            self.revisit[url] = prev["revisit"]
         self.watchdog.record(url, passed, total)
         self.results[key] = row
         if streak>=2 and (len(samples)<3 or sum(p for p,n in samples)*2>=sum(n for p,n in samples) or url not in self.watch):

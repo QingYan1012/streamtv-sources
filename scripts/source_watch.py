@@ -148,10 +148,19 @@ def report(batch, selected, counts):
     exclusive = defaultdict(int)
     files = defaultdict(set)
     ownership = defaultdict(set)
+    revisit = {u:reason for u,reason in getattr(batch,"revisit",{}).items()
+               if u in batch.metrics and batch.metrics[u][0] not in ("rotated","quarantined")}
+    recovered = defaultdict(set)
+    own = set()
     for entry in selected:
         owners = ownership[entry.url]
         for u in insights.source_set(entry):
             name = repository(u)
+            if u in revisit:
+                recovered[u].add(entry.url)
+            if name == insights.OWN:
+                own.add(entry.url)
+                continue
             owners.add(name)
             files[name].add(u)
             routes[name][entry.url] = entry
@@ -174,5 +183,12 @@ def report(batch, selected, counts):
         if u in watch.candidates:
             unique[name].update(watch.candidates[u])
     keep = set(observed).union(*best.values())
-    return dict(rank=best, stats={k: stats[k] for k in sorted(keep & stats.keys())},
+    recovery = dict(checked=len(revisit), published=len(recovered),
+                    routes=len(set().union(*recovered.values())),
+                    rate=round(100*len(recovered)/len(revisit),2) if revisit else None,
+                    files=[dict(source=repository(u),file=key(u)[:8],reason=revisit[u],
+                                published=len(recovered.get(u,())),passed=raw.get(u,{}).get("passed",
+                                    getattr(batch,"results",{}).get(key(u),{}).get("passed")))
+                           for u in sorted(revisit)])
+    return dict(rank=best, retained_routes=len(own), recovery=recovery, stats={k: stats[k] for k in sorted(keep & stats.keys())},
                 observed=observed, candidates={k: len(v) for k, v in unique.items()})

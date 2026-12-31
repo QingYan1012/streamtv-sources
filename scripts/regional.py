@@ -21,6 +21,7 @@ import v4_engine as engine
 import channel_guard
 import joint_probe
 import relay_transport
+import probe_tuning
 
 REQUEST = "candidates.json.gz"
 RESPONSE = "domestic.json.gz"
@@ -114,7 +115,7 @@ def order(root, entries, history, quality, normalize, bucket, batch=None):
             counters["quarantine_skipped"] += 1
             continue
         if low and not protected and key in trusted:
-            cycle = max(period, 16 if n >= 16 else 8 if n >= 12 else 4)
+            cycle = max(period, 28 if n>=16 and not passed else 16 if n>=12 else 8 if n>=8 else 4)
             if phase % cycle:
                 counters["redundant_skipped"] += 1
                 continue
@@ -234,10 +235,11 @@ def snapshot(entries, probe_fn, timeout, workers, deadline, adult, domestic_memo
     policy = {}
     arranged = joint_probe.request_order(eligible, domestic_memory, route_id,
                                          sync.classify_cn_bucket, sync.normalize_name,
-                                         joint_probe.weak_domestic(Path.cwd(),now), now//21600, policy)
+                                         joint_probe.weak_domestic(Path.cwd(),now), now//21600, policy,
+                                         probe_tuning.uncovered(Path.cwd(),now))
     rows = [[e.name, e.url, e.group, e.tvg_id, e.tvg_logo] for e in arranged]
     save(root / "local.gz", rows)
-    save(root / REQUEST, {"domestic_policy": policy, "hongkong_enabled": os.getenv("HK_NODE_ENABLED") == "true", "id": os.environ["STREAMTV_JOB"], "time": int(time.time()),
+    save(root / REQUEST, {"return_by": int(os.getenv("STREAMTV_RETURN_BY") or 0), "domestic_policy": policy, "hongkong_enabled": os.getenv("HK_NODE_ENABLED") == "true", "id": os.environ["STREAMTV_JOB"], "time": int(time.time()),
                           "slot": int(os.getenv("STREAMTV_SLOT") or 0), "items": [r[:3] for r in rows]})
     passed, stats = engine.run_probes(entries, probe_fn, timeout, workers, deadline)
     counts = collections.Counter(src for e in entries for src in (e.source_urls or [e.source_url]) if src)
@@ -432,7 +434,7 @@ def node_once(repo, workers, last, folder, region="domestic"):
         return asset
     job = request["id"]
     age = time.time()-request["time"]
-    if not re.fullmatch(r"[0-9]+-[0-9]+", job) or not 0 <= age <= 2100:
+    if not re.fullmatch(r"[0-9]+-[0-9]+", job) or not 0 <= age <= 2700:
         relay_transport.log("expired_request",region=region)
         return asset
     stamp = hashlib.sha256(path.read_bytes()).hexdigest()
@@ -453,17 +455,26 @@ def node_once(repo, workers, last, folder, region="domestic"):
     if age > 1800:
         return asset
     items = candidates(request,region)
-    seconds = min(1440, request["time"] + 1660 - time.time())
-    if request.get("slot"):
-        seconds = min(seconds, request["slot"] - time.time() - 240)
+    seconds = probe_tuning.scan_seconds(request,time.time())
+    if region != "domestic":
+        seconds = min(1440,seconds)
     if seconds < 30:
         return asset
-    limit = min(workers,48 if region=="domestic" else 32)
-    relay_transport.log("probing",region=region,job=job,candidates=len(items),workers=limit)
-    ok, stats = engine.run_probes(items, sync.probe_streams_async, 4, limit, time.monotonic()+seconds)
+    limit = min(workers,64 if region=="domestic" else 32)
+    relay_transport.log("probing",region=region,job=job,candidates=len(items),ceiling=limit,seconds=seconds)
+    ok, stats = engine.run_probes(items, sync.probe_streams_async, 4, limit, time.monotonic()+seconds,
+                                  mainland=region=="domestic" and limit>48)
     result = measure(request["items"], items, ok, sync.is_adult_entry)
-    selected = {e.url for e in shortlist(ok)}
-    sample_hits = [h for h in result["hits"] if request["items"][h[0]][1] in selected]
+    def classify(row):
+        entry = sync.ChannelEntry(*row[:3])
+        bucket = sync.classify_cn_bucket(entry)
+        return bucket if bucket in ("local","satellite","cctv") else "other"
+    sample_hits = probe_tuning.stratified(request["items"],result["hits"],classify)
+    result["tuning"] = dict(stats.get("probe_tuning",{}), seconds=seconds,
+                            feedback=stats.get("probe_feedback",{}),
+                            strata=dict(collections.Counter(classify(request["items"][h[0]]) for h in sample_hits)))
+    relay_transport.log("coverage", job=job, initial=result["tuning"].get("initial",0),
+                        checked=len(items),passed=len(ok),seconds=seconds)
     result.update(region=region, id=job, digest=stamp, failures=stats.get("probe_failures", {}),
                   sample=asyncio.run(decode_sample(request["items"], sample_hits)))
     save(response, result)
@@ -484,7 +495,7 @@ def node(args):
         if ctypes.get_last_error() == 183:
             print("Domestic node already running", flush=True)
             return
-    relay_transport.log("started",region=args.region,workers=min(48 if args.region=="domestic" else 32,args.workers))
+    relay_transport.log("started",region=args.region,ceiling=min(64 if args.region=="domestic" else 32,args.workers))
     last = None
     with tempfile.TemporaryDirectory() as tmp:
         while True:
@@ -656,6 +667,7 @@ def receive(repo, folder, rows, until, region="domestic"):
                 sample = data["sample"]
                 if 0 <= int(sample["decoded"]) <= int(sample["attempts"]) <= 100:
                     data["sample"] = {k:int(sample[k]) for k in ("decoded","attempts")}
+                    data["tuning"] = probe_tuning.public_tuning(data.get("tuning"))
                     return data
         except Exception as exc:
             print("Waiting for", region, type(exc).__name__, flush=True)
@@ -710,10 +722,10 @@ def prepare():
     late = target and target - time.time() < 30*60
     if late:
         os.environ["STREAMTV_SLOT"] = str(int(time.time()) + 32*60)
-    until = deadline(39*60, 110)
+    until = deadline(41*60, 110)
     with tempfile.TemporaryDirectory() as tmp:
         folder = Path(tmp)
-        env = dict(os.environ, STREAMTV_STAGE=tmp)
+        env = dict(os.environ, STREAMTV_STAGE=tmp, STREAMTV_RETURN_BY=str(int(time.time()+until-time.monotonic())))
         env.pop("REGION_TOKEN", None)
         command = [sys.executable, "-u", "scripts/sync.py", *sys.argv[2:]]
         sent = False

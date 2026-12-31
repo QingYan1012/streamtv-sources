@@ -4,6 +4,8 @@ from __future__ import annotations
 import asyncio, multiprocessing, os, time, urllib.parse
 import collections, concurrent.futures, datetime as dt, functools, html, json, pathlib, re, urllib.request, zlib
 
+import probe_tuning
+
 TS_PKT, TS_SYNC = 188, 0x47
 
 PROVINCE_SPECS: tuple[tuple[str, str, re.Pattern[str]], ...] = tuple(
@@ -998,7 +1000,15 @@ async def scan_lanes(entries, pool, probe_one, timeout, concurrency, budget, log
             issued += 1
             if budget is not None:
                 budget.dispatched.append(item.url)
-            entry, ok = await probe_one(item, pool, timeout, budget)
+            memory = getattr(budget,"hosts",None)
+            actual = timeout
+            if memory:
+                host = urllib.parse.urlsplit(item.url).hostname
+                actual = memory.timeout(host, timeout, getattr(item,"_probe_tier",1))
+                start = time.monotonic()
+            entry, ok = await probe_one(item, pool, actual, budget)
+            if memory:
+                memory.observe(host,getattr(entry,"latency_ms",None),ok,time.monotonic()-start)
             if ok:
                 healthy.append(entry)
             done += 1
@@ -1068,9 +1078,11 @@ def adapt_probe(workers, speed, base, current, n, hits, failures, remaining):
 
 def _run_partition(task):
     import copy
-    entries, probe, timeout, workers, deadline, retry_cap = task
+    entries, probe, timeout, workers, deadline, retry_cap, mainland = task
     cutoff = deadline - 2 * timeout
     budget = ProbeBudget(cutoff, retry_cap)
+    budget.hosts = probe_tuning.Hosts()
+    widths = []
     retry = ProbeBudget(cutoff - 6)
     feedback = collections.Counter()
 
@@ -1078,12 +1090,13 @@ def _run_partition(task):
         passed = []
         recovered = 0
         pending = []
-        speed, current = workers, timeout
+        speed, current = min(workers, 3*workers//4) if mainland and workers>=16 else workers, timeout
         size = probe_window(len(entries),workers)
         for pos in range(0, len(entries), size):
             if time.monotonic() >= cutoff:
                 break
             chunk = entries[pos:pos+size]
+            widths.append(speed)
             before = budget.started
             previous = budget.failures.copy()
             budget.timeouts.clear()
@@ -1101,6 +1114,8 @@ def _run_partition(task):
             anomalous = n >= 128 and len(found) < n * .005 and (transport > 0 or not delta)
             speed, current, reason = adapt_probe(workers, speed, timeout, current, n, len(found),
                                                  delta, cutoff-time.monotonic())
+            if mainland:
+                speed = probe_tuning.next_width(workers,widths[-1] if reason=="clear" else speed,reason,delta,n,len(found))
             feedback[reason] += 1
             left = max(0, retry_cap - retry.started - len(pending))
             if left and retry.deadline > time.monotonic() and (anomalous or budget.timeouts):
@@ -1129,7 +1144,7 @@ def _run_partition(task):
         return passed, recovered
 
     passed, recovered = asyncio.run(scan())
-    return passed, budget.dispatched, retry.started, recovered, budget.failures, budget.blocked_routes | retry.blocked_routes, budget.review_routes | retry.review_routes, feedback
+    return passed, budget.dispatched, retry.started, recovered, budget.failures, budget.blocked_routes | retry.blocked_routes, budget.review_routes | retry.review_routes, feedback, widths, budget.hosts.adjustments
 
 
 def probe_window(count, workers):
@@ -1161,7 +1176,7 @@ def spread_hosts(entries, size):
             entries[pos:pos+size] = [e for _,_,e in sorted(ranked)]
 
 
-def run_probes(entries, probe, timeout, workers, deadline):
+def run_probes(entries, probe, timeout, workers, deadline, *, mainland=False):
     """Keep the original host affinity and count each distinct URL only once."""
     queued = len(entries)
     count = min(4, os.cpu_count() or 1, max(1, workers // 16)) if queued >= 1024 else 1
@@ -1178,9 +1193,9 @@ def run_probes(entries, probe, timeout, workers, deadline):
     for host, e in zip(hosts,entries):
         parts[owner[host]].append(e)
     active = max(1, sum(bool(part) for part in parts))
-    tasks = [(part, probe, timeout, max(16, workers // active), deadline, max(1, min(2400, max(600, queued // 50)) // active))
+    tasks = [(part, probe, timeout, max(16, workers // active), deadline, max(1, min(2400, max(600, queued // 50)) // active), mainland)
              for part in parts if part]
-    for part, _, _, speed, _, _ in tasks:
+    for part, _, _, speed, _, _, _ in tasks:
         spread_hosts(part,probe_window(len(part),speed))
     if len(tasks) > 1:
         with concurrent.futures.ProcessPoolExecutor(
@@ -1194,7 +1209,10 @@ def run_probes(entries, probe, timeout, workers, deadline):
     failures = collections.Counter()
     import channel_guard
     feedback = collections.Counter()
-    for ok, dispatched, retries, saved, errors, blocked, review, signals in results:
+    widths, adjustments = [], collections.Counter()
+    for ok, dispatched, retries, saved, errors, blocked, review, signals, samples, counts in results:
+        widths.append(samples)
+        adjustments.update(counts)
         feedback.update(signals)
         channel_guard.merge_evidence(blocked)
         channel_guard.merge_review(review)
@@ -1212,6 +1230,9 @@ def run_probes(entries, probe, timeout, workers, deadline):
         return dict(collections.Counter(("priority","normal","low")[getattr(e,"_probe_tier",1)]
                                         for e in items))
     stats["probe_feedback"] = dict(feedback)
+    stats["probe_tuning"] = dict(host_adjustments=dict(adjustments),
+        workers_by_partition=widths if mainland else [],
+        initial=sum(w[0] for w in widths if w), ceiling=sum(t[3] for t in tasks))
     stats["probe_tiers"] = dict(checked=tiers(entries), passed=tiers(passed))
     print("[probe]", stats, flush=True)
     return passed, stats

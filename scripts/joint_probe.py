@@ -16,9 +16,9 @@ def recent_domestic(root, now):
             if checked & passed & window and passed & (checked & -checked)}
 
 
-def request_order(entries, known, identify, bucket, normalize, weak=(), epoch=0, stats=None):
+def request_order(entries, known, identify, bucket, normalize, weak=(), epoch=0, stats=None, uncovered=()):
     # Resolve the best address before reserving a channel's first position.
-    queues = [deque() for _ in range(4)]
+    queues = [deque() for _ in range(5)]
     best = {}
     items = []
     for e in entries:
@@ -28,7 +28,8 @@ def request_order(entries, known, identify, bucket, normalize, weak=(), epoch=0,
         lane = 0 if uid in known else 1 if focus else 2
         if uid in weak:
             lane = 3
-        if channel not in best or lane < best[channel][0]:
+        if (channel not in best or lane < best[channel][0] or
+                lane == best[channel][0] and uid in uncovered and identify(best[channel][1].url) not in uncovered):
             best[channel] = lane, e
         items.append((e,channel,lane,uid))
     deferred = []
@@ -41,12 +42,14 @@ def request_order(entries, known, identify, bucket, normalize, weak=(), epoch=0,
             lane = 3
         elif lane == 3:
             lane = 2
+        if uid in uncovered and lane!=0 and uid not in weak:
+            lane = 4
         queues[lane].append(e)
     if stats is not None:
         stats.update(distinct_channels=len(best), weak_deferred=len(deferred),
-                     scheduled=len(items)-len(deferred), known_first=len(queues[0]))
+                     scheduled=len(items)-len(deferred), known_first=len(queues[0]), overseas_unchecked=len(queues[4]))
     while any(queues):
-        for i in (0,1,1,2,2,3):
+        for i in (0,1,4,2,4,1,4,2,3):
             if queues[i]:
                 yield queues[i].popleft()
     # Keep the complete shared index for overseas measurements and old nodes.
@@ -84,7 +87,7 @@ def receipt(status, stages, domestic, valid, foreign):
                  downloads=(stages or {}).get("downloads"), accepted="domestic" in valid,
                  returned=domestic is not None, state=cn["state"])
     if domestic:
-        audit.update(checked=len(domestic["checked"]), passed=len(domestic["hits"]),
+        audit.update(tuning=domestic.get("tuning",{}),checked=len(domestic["checked"]), passed=len(domestic["hits"]),
                      measured_at=cn.get("checked_at") if audit["accepted"] else None)
     if cn.get("checked_at"):
         when = (stages or {}).get("slot") or time.time()

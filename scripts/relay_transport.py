@@ -33,13 +33,34 @@ def classify(exc):
     return "cli_error"
 
 
+# Keep path scores in memory only. Decay old observations after network changes.
+PATHS = {}
+ERRORS = {}
+
+
+def remember(stage, direct, ok):
+    now = time.monotonic()
+    key = stage, direct
+    score, ts = PATHS.get(key,(.5,0))
+    PATHS[key] = (.7*(score if now-ts<900 else .5)+.3*int(ok),now)
+
+
+def prefer_direct(stage):
+    now = time.monotonic()
+    def score(direct):
+        value, ts = PATHS.get((stage,direct),(.5,0))
+        return value if now-ts<900 else .5
+    return score(True) > score(False)+.1
+
+
 def run(stage, args, end, *, uploaded=None):
     env = dict(os.environ, GH_TOKEN=os.environ["REGION_TOKEN"],
                GH_PROMPT_DISABLED="1", GH_HOST="github.com", GH_NO_UPDATE_NOTIFIER="1")
     env.pop("REGION_TOKEN", None)
-    direct = False
     can_switch = not env.get("GITHUB_ACTIONS") and any(
         k.lower() in ("https_proxy","all_proxy") and v for k,v in env.items())
+    direct = can_switch and prefer_direct(stage)
+    started = time.monotonic()
     for attempt, delay in enumerate((0,2,6,14),1):
         if delay:
             pause = delay + random.uniform(0,1)
@@ -58,17 +79,25 @@ def run(stage, args, end, *, uploaded=None):
         try:
             result = subprocess.check_output(["gh", *args], env=child, stderr=subprocess.PIPE,
                                              timeout=min(35 if stage in ("upload","download") else 12,remaining))
+            remember(stage,direct,True)
+            ERRORS[stage] = 0
+            if stage == "upload":
+                log("upload_timing",route=route,seconds=round(time.monotonic()-started,2),attempt=attempt)
             if attempt > 1:
                 log("recovered", stage=stage, attempt=attempt, route=route)
             return result
         except (subprocess.CalledProcessError,subprocess.TimeoutExpired) as exc:
             reason = classify(exc)
             log("failure", stage=stage, attempt=attempt, route=route, reason=reason)
+            ERRORS[stage] = ERRORS.get(stage,0)+1
+            if ERRORS[stage] in (3,6) or ERRORS[stage]%12==0:
+                log("alert",stage=stage,consecutive=ERRORS[stage],reason=reason)
             if reason in ("tls","rate_limit") or reason.startswith("http_4") and reason != "http_408":
                 raise
             if attempt == 4:
                 raise
             if can_switch and reason in ("network","dns","proxy","timeout","http_502","http_503","http_504"):
+                remember(stage,direct,False)
                 direct = not direct
 
 

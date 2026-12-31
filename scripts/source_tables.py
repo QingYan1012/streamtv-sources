@@ -41,6 +41,11 @@ def render(gain, t, fields):
              "|---|"+"---:|"*len(labels)]
     for name, row in [(t("全表去重|Overall|全体|전체"), gain)] + [(k, stats[k]) for k in ranks["published"]]:
         lines.append("| "+name+" | "+" | ".join(str(row.get(k, "—")) for k in labels)+" |")
+    if "recovery" in report:
+        rec = report["recovery"]
+        lines.extend(["",t("历史回流线路（不参与外部排名）|Carried routes outside external rankings|外部順位から除外した再収録|외부 순위 제외 재수록")+" · "+str(report["retained_routes"]),
+                      "",t("复查来源 / 恢复入选 / 去重贡献线路|Rechecked / republished / distinct routes|再検査 / 復帰 / 配信数|재검 / 복귀 / 경로")+
+                      f' · {rec["checked"]} / {rec["published"]} / {rec["routes"]}'])
     if "source_report" not in gain:
         lines.insert(0, t("旧快照仅列可单独核算的重点来源|Legacy snapshot · individually attributable tracked sources only|旧版・集計可能な重点配信元のみ|이전 자료 · 개별 집계 가능한 주요 소스만")+"\n")
     for field in ("exclusive", "new_channels"):

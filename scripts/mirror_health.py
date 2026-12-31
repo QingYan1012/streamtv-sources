@@ -86,6 +86,9 @@ def rank(report, history):
     preferred = ["gcore","raw","cdn","fastly"]
     # A repeatedly stale branch loses priority even for its remaining valid files.
     penalty = {k:min(30,5*report["health"].get(k,{}).get("persistent",0)) for k in preferred}
+    if report.get("dynamic_sha"):
+        for key in ("gcore","fastly","cdn"):
+            penalty[key] += min(30,max(0,round(90-ratios[key])))
     report["branch_penalty"]=penalty
     report["ranking"] = sorted(preferred,key=lambda k:penalty[k]-ratios[k])+sorted(("pinned","fastly_sha"),key=lambda k:-ratios[k])
     report["recent_pct"] = ratios
@@ -154,6 +157,11 @@ def refresh_backlog(old, paths, now):
         if old.get("purge_attempts",{}).get(p,0) >= 2:
             continue
         rows = old.get("measurements",{}).get(p,{})
+        # With two verified immutable mirrors, re-purge only core feeds once.
+        both = all(rows.get(k,{}).get("state")=="ok" and rows[k].get("matches",0)>=2
+                   for k in ("pinned","fastly_sha"))
+        if both and (p not in old.get("core_files",[]) or elapsed<29*60):
+            continue
         if any(r.get("state")=="mismatch" and r.get("errors",0)>=2 and r.get("lag",0)>=1
                for r in (rows.get(k,{}) for k in ("gcore","fastly","cdn"))):
             result.append(p)

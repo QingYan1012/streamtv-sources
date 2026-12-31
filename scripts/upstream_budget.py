@@ -65,10 +65,23 @@ def quality(batch, passed, normalize, source_id):
     for entry in getattr(batch, "family_results", {}).get(6, ([], []))[1]:
         ipv6.update(entry.source_urls or ([entry.source_url] if entry.source_url else []))
     unique = Counter(u for u in owners.values() if u)
+    prior = getattr(batch,"hosts",{})
+    new_unique = Counter(u for name,u in owners.items() if u and prior and name not in prior)
+    domestic = Counter()
+    memory = getattr(batch,"domestic_memory",())
+    if memory:
+        import regional
+        for e in passed:
+            if not e.is_adult and regional.route_id(e.url) in memory:
+                domestic.update(e.source_urls or ([e.source_url] if e.source_url else []))
     def weight(n):
         return min(1, math.log1p(n) / math.log(21))
     def rank(url):
         health = batch.scores.get(source_id(url), 0)
-        value = .60*health + .20*weight(unique[url]) + .10*weight(hd[url]) + .10*weight(ipv6[url])
+        old = getattr(batch,"old",{}).get(source_id(url),{})
+        stable = min(1,old.get("stable",0))
+        value = (.49*health + .15*weight(unique[url]) + .07*weight(hd[url]) +
+                 .08*weight(ipv6[url]) + .08*weight(new_unique[url]) +
+                 .07*stable + .06*weight(domestic[url]))
         return value * (.65 if url in batch.copies else 1)
     return rank

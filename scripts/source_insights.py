@@ -117,9 +117,20 @@ def public_id(url):
     return label+"@"+hashlib.sha256(url.encode()).hexdigest()[:8]
 
 
+OWN = "QingYan1012/streamtv-sources"
+
+
 def repository(url):
+    parts = urlsplit(url)
+    host = parts.hostname or ""
+    if host.endswith(".github.io"):
+        owner = host[:-10]
+        repo = parts.path.strip("/").split("/")[0]
+        if re.fullmatch(r"[\w-]+",owner) and re.fullmatch(r"[\w.-]+",repo):
+            return OWN if (owner+"/"+repo).lower()==OWN.lower() else owner+"/"+repo
     label = public_id(url)
-    return label.split("@")[0] if "/" in label else label
+    name = label.split("@")[0] if "/" in label else label
+    return OWN if name.lower()==OWN.lower() else name
 
 
 def leaderboard(batch,api,selected,old_names,history):
@@ -129,7 +140,7 @@ def leaderboard(batch,api,selected,old_names,history):
     merged, fresh = defaultdict(set), defaultdict(set)
     for e in selected:
         name = api.normalize_name(e.name)
-        for repo in {repository(src) for src in source_set(e)}:
+        for repo in {repository(src) for src in source_set(e)} - {OWN}:
             merged[repo].add(name)
             if name not in old_names:
                 fresh[repo].add(name)
@@ -150,6 +161,10 @@ def leaderboard(batch,api,selected,old_names,history):
                 slot = defaultdict(Counter)
                 for name,(new,good,total) in r["counts"].items():
                     repo = name.split("@")[0] if "/" in name else name
+                    if repo == OWN:
+                        continue
+                    if repo.endswith(".github.io") and "@" in name:
+                        repo = repo.removesuffix(".github.io") + "/Pages-legacy"
                     slot[repo] |= Counter(new=new,stable=good,total=total)
                 for repo, row in slot.items():
                     if row["total"]:
