@@ -27,7 +27,8 @@ def classify(exc):
                         ("dns", ("no such host", "lookup ", "getaddrinfo")),
                         ("timeout", ("timeout", "deadline exceeded")),
                         ("tls", ("certificate", "x509")),
-                        ("network", ("eof","reset by peer","refused","connectex","unreachable","handshake"))):
+                        ("network", ("eof","reset by peer","refused","connectex","unreachable","handshake",
+                                     "wsarecv","forcibly closed","connection was reset","stream error","dial tcp"))):
         if any(w in msg for w in words):
             return kind
     return "cli_error"
@@ -77,8 +78,11 @@ def run(stage, args, end, *, uploaded=None):
                  ("https_proxy","http_proxy","all_proxy")}
         route = "direct" if direct else "default"
         try:
+            limit = 35 if stage in ("upload","download") else 12
+            if stage=="download" and can_switch and attempt==1:
+                limit = 22  # leave time for both an alternate path and a return attempt
             result = subprocess.check_output(["gh", *args], env=child, stderr=subprocess.PIPE,
-                                             timeout=min(35 if stage in ("upload","download") else 12,remaining))
+                                             timeout=min(limit,remaining))
             remember(stage,direct,True)
             ERRORS[stage] = 0
             if stage == "upload":
@@ -96,7 +100,9 @@ def run(stage, args, end, *, uploaded=None):
                 raise
             if attempt == 4:
                 raise
-            if can_switch and reason in ("network","dns","proxy","timeout","http_502","http_503","http_504"):
+            # A fallback path must not trap all subsequent attempts after an opaque CLI exit.
+            if can_switch and (reason in ("network","dns","proxy","timeout","http_502","http_503","http_504")
+                               or (direct and reason=="cli_error")):
                 remember(stage,direct,False)
                 direct = not direct
 

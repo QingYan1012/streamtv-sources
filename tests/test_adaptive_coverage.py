@@ -82,6 +82,15 @@ class AdaptiveTests(unittest.TestCase):
         self.assertEqual(report["retained_routes"],1)
         self.assertEqual(report["recovery"]["routes"],1)
 
+    def test_return_from_failed_fallback(self):
+        import subprocess
+        with patch.dict(relay_transport.PATHS,{},clear=True), patch.dict(relay_transport.ERRORS,{},clear=True), \
+                patch.dict(relay_transport.os.environ,{"HTTPS_PROXY":"test","REGION_TOKEN":"dummy"},clear=True), \
+                patch("time.sleep"), patch("subprocess.check_output",side_effect=[
+                    subprocess.TimeoutExpired("gh",22),subprocess.CalledProcessError(1,"gh"),b"ok"]) as call:
+            self.assertEqual(relay_transport.run("download",[],time.monotonic()+65),b"ok")
+            self.assertEqual(["HTTPS_PROXY" in c.kwargs["env"] for c in call.call_args_list],[True,False,True])
+
     def test_path_expiry(self):
         with patch.dict(relay_transport.PATHS,{},clear=True):
             relay_transport.remember("download",True,True)
