@@ -56,21 +56,65 @@ def order(root, entries, history, quality, normalize, bucket, batch=None):
     if scores.exists():
         SOURCE_RATES.update(json.loads(scores.read_bytes()))
     # Spread repeat failures over slots. New hosts still get exploration capacity.
-    epoch = int(os.getenv("STREAMTV_SLOT") or time.time()) // 21600
     core, regular, fresh = [], [], []
     follow_up=getattr(batch,"review_routes",set())
     review=[]
-    for e in engine.probe_order(entries, history, quality, normalize, bucket):
+    # Use recent exact URL observations, not a cached verdict or a host-wide ban.
+    # Ignore stale history on long outages. Slots may have irregular timestamps.
+    now = int(os.getenv("STREAMTV_SLOT") or time.time())
+    epoch = now // 21600
+    window = sum(1 << i for i,t in enumerate(rates.get("times", [])[:128])
+                 if 0 <= now-t <= 7*86400)
+    routes = rates.get("routes", {})
+    counters = collections.Counter()
+    if batch is not None:
+        batch.summary["probe_policy"] = counters
+    trusted = set()
+    ordered = list(engine.probe_order(entries, history, quality, normalize, bucket))
+    for e in ordered:
         uid = route_id(e.url)
-        if follow_up and engine.url_stability_id(e.url) in follow_up:
+        checked, passed = routes.get(uid, (0,0))
+        checked &= window
+        passed &= checked
+        if checked.bit_count() >= 3 and passed & 1 and passed.bit_count()*5 >= checked.bit_count()*4:
+            trusted.add((normalize(e.name), bool(e.is_adult)))
+    for e in ordered:
+        uid = route_id(e.url)
+        record = routes.get(uid)
+        checked, passed = record or (0, 0)
+        checked &= window
+        passed &= checked
+        channel = normalize(e.name)
+        key = (channel, bool(e.is_adult))
+        focus = bucket(e) in ("cctv", "local", "satellite") or e.group in ("卫视频道","4K/超高清")
+        protected = focus or channel in getattr(batch, "gaps", ())
+        review_due = engine.url_stability_id(e.url) in follow_up
+        n = checked.bit_count()
+        if n:
+            counters["history_hits"] += 1
+        reliable = n >= 3 and passed & 1 and passed.bit_count()*5 >= n*4
+        low = n >= 6 and passed.bit_count()*5 <= n and not (passed & (checked & -checked))
+        e._probe_tier = 0 if review_due or reliable or protected else 2 if low else 1
+        if review_due:
             review.append(e)
             continue
-        record = rates.get("routes", {}).get(uid)
-        if record and quarantined(*record) and (int(uid,16)+epoch)%cooldown(*record):
+        # Preserve the existing quarantine. Extend only for weak redundant lines.
+        period = cooldown(*record) if window and record and quarantined(*record) else 1
+        phase = int(uid,16)+epoch
+        if phase % period:
+            counters["quarantine_skipped"] += 1
             continue
+        if low and not protected and key in trusted:
+            cycle = max(period, 16 if n >= 16 else 8 if n >= 12 else 4)
+            if phase % cycle:
+                counters["redundant_skipped"] += 1
+                continue
+            counters["redundant_rechecks"] += 1
+        if reliable:
+            counters["proven_priority"] += 1
         if not record and engine.url_stability_id(e.url) not in history and (int(uid,16)+epoch)%4==0:
             fresh.append(e)
-        elif bucket(e) in ("cctv", "local", "satellite") or e.group in ("卫视频道","4K/超高清"):
+        elif focus:
             core.append(e)
         else:
             regular.append(e)

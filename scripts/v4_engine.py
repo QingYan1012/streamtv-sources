@@ -966,11 +966,55 @@ def percent(count, total):
     return round(100 * count / total, 2) if total else 0.0
 
 
+class ProbeLanes:
+    """One shared pool with guaranteed worker shares and work stealing."""
+    def __init__(self, entries):
+        self.queues = [collections.deque() for _ in range(3)]
+        for entry in entries:
+            self.queues[getattr(entry, "_probe_tier", 1)].append(entry)
+
+    def take(self, worker):
+        # 4:3:1 for protected/proven, ordinary and low-yield routes.
+        # Idle workers borrow from other lanes, so no tier stalls the tail.
+        lane = (0, 1, 0, 1, 0, 1, 0, 2)[worker % 8]
+        for i in (lane, 0, 1, 2):
+            if self.queues[i]:
+                return self.queues[i].popleft()
+        raise IndexError("empty probe lanes")
+
+
+async def scan_lanes(entries, pool, probe_one, timeout, concurrency, budget, log_progress):
+    lanes = ProbeLanes(entries)
+    healthy = []
+    total = len(entries)
+    issued = done = 0
+
+    async def worker(index):
+        nonlocal issued, done
+        while issued < total:
+            if budget is not None and not budget.start():
+                return
+            item = lanes.take(index)
+            issued += 1
+            if budget is not None:
+                budget.dispatched.append(item.url)
+            entry, ok = await probe_one(item, pool, timeout, budget)
+            if ok:
+                healthy.append(entry)
+            done += 1
+            if log_progress and (done % 2500 == 0 or done == total):
+                print(f"[probe] {done}/{total} checked, healthy={len(healthy)}", flush=True)
+
+    await asyncio.gather(*(worker(i) for i in range(min(total, max(1, concurrency)))))
+    return healthy
+
+
 class ProbeBudget:
     def __init__(self, deadline, retry_limit=0):
         self.deadline = deadline
         self.started = 0
         self.retry_limit = retry_limit
+        self.dispatched = []
         self.blocked_routes = set()
         self.review_routes = {}
         self.timeouts = []
@@ -1028,6 +1072,9 @@ def _run_partition(task):
             n = budget.started - before
             if not n:
                 break
+            # External probe functions can still follow the original prefix contract.
+            if len(budget.dispatched) == before:
+                budget.dispatched.extend(e.url for e in chunk[:n])
             anomalous = n >= 128 and len(found) < n * .005
             timeout_rate = (budget.failures["timeout"]-previous_timeouts)/n
             if anomalous or timeout_rate > .35:
@@ -1040,7 +1087,8 @@ def _run_partition(task):
                     await asyncio.sleep(1)
                 seen = {e.url for e in found}
                 slow = set(budget.timeouts)
-                candidates = [e for e in chunk[:n] if e.url not in seen and
+                attempted = set(budget.dispatched[before:])
+                candidates = [e for e in chunk if e.url in attempted and e.url not in seen and
                               (e.url in slow or anomalous)]
                 limit = min(left, max(4, n // (20 if anomalous else 60)))
                 if candidates:
@@ -1060,7 +1108,7 @@ def _run_partition(task):
         return passed, recovered
 
     passed, recovered = asyncio.run(scan())
-    return passed, budget.started, retry.started, recovered, budget.failures, budget.blocked_routes | retry.blocked_routes, budget.review_routes | retry.review_routes
+    return passed, budget.dispatched, retry.started, recovered, budget.failures, budget.blocked_routes | retry.blocked_routes, budget.review_routes | retry.review_routes
 
 
 def probe_window(count, workers):
@@ -1124,12 +1172,12 @@ def run_probes(entries, probe, timeout, workers, deadline):
     attempts = recovered = 0
     failures = collections.Counter()
     import channel_guard
-    for task, (ok, started, retries, saved, errors, blocked, review) in zip(tasks, results):
+    for ok, dispatched, retries, saved, errors, blocked, review in results:
         channel_guard.merge_evidence(blocked)
         channel_guard.merge_review(review)
         passed.extend(ok)
         failures.update(errors)
-        checked.update(e.url for e in task[0][:started])
+        checked.update(dispatched)
         attempts += retries
         recovered += saved
     entries[:] = [e for e in entries if e.url in checked]
@@ -1137,6 +1185,10 @@ def run_probes(entries, probe, timeout, workers, deadline):
              "probe_pass_pct": percent(len(passed), len(entries)),
              "probe_deferred": queued - len(entries), "probe_retries": attempts,
              "probe_recovered": recovered, "probe_failures": dict(failures)}
+    def tiers(items):
+        return dict(collections.Counter(("priority","normal","low")[getattr(e,"_probe_tier",1)]
+                                        for e in items))
+    stats["probe_tiers"] = dict(checked=tiers(entries), passed=tiers(passed))
     print("[probe]", stats, flush=True)
     return passed, stats
 
