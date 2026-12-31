@@ -8,6 +8,7 @@ import smart
 import dashboard
 import readme_panels
 import quality_packs
+import source_tables
 
 LANGS = ("README.md", "README.en.md", "README.ja.md", "README.ko.md")
 CDN = "https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main"
@@ -401,13 +402,7 @@ def quality(status, t, root=None):
                       ("new_channels","新增频道|New channels|新規局|새 채널"),
                       ("new_hosts","新增频道与主机组合|New channel-host pairs|新規局とホストの組|새 채널·호스트 조합"),
                       ("stable","稳定线路|Stable routes|安定配信|안정 경로")]
-            labels = [t(label) for key,label in fields]
-            lines = ["| "+t("来源|Source|配信元|출처")+" | "+" | ".join(labels)+" |","|---|"+"---:|"*len(fields)]
-            for name,stats in [(t("全表去重|Overall|全体|전체"),gain)]+list(gain.get("sources",{}).items()):
-                if name.startswith("https://raw.githubusercontent.com/"):
-                    name = "/".join(name.split("/")[3:5])
-                lines.append("| "+name+" | "+" | ".join(str(stats.get(k,"—")) for k,_ in fields)+" |")
-            result.append("\n".join(lines))
+            result.append(source_tables.render(gain, t, fields))
             result.append(t("新增指标与上轮主表比较。多个来源可贡献同一线路，分项不可相加。|New items are relative to the previous release. Sources may overlap.|前回比。配信元別の数値は重複します。|이전 배포 대비이며 출처별 수치는 중복될 수 있습니다."))
             if "pools" in gain:
                 pools = gain["pools"]
@@ -417,6 +412,8 @@ def quality(status, t, root=None):
             for days in ("7d","30d"):
                 if gain.get(days):
                     header = t("来源贡献排行|Source contributions|配信元ランキング|출처 순위")
+                    if "source_report" in gain:
+                        header += t("（旧轮次按同仓文件最大值保守估算）| (legacy slots use per-repo maxima)|（旧回は最大値）| (기존 회차는 최댓값)")
                     cols = [t(x) for x in ("来源|Source|配信元|출처","累计新增频道|Channel additions|新規局累計|신규 채널 누계","稳定线路累计|Stable route appearances|安定配信累計|안정 경로 누계")]
                     table = ["| "+" | ".join(cols)+" |","|---|---:|---:|"]
                     table += [f"| {row['source']} | {row['new']} | {row['stable']} |" for row in gain[days]]

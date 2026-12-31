@@ -117,28 +117,44 @@ def public_id(url):
     return label+"@"+hashlib.sha256(url.encode()).hexdigest()[:8]
 
 
+def repository(url):
+    label = public_id(url)
+    return label.split("@")[0] if "/" in label else label
+
+
 def leaderboard(batch,api,selected,old_names,history):
     path = batch.path.with_name(".contributions.json")
     records = [r for r in read(path,[]) if batch.epoch-120<r["slot"]<batch.epoch]
     channels,added,stable = defaultdict(set),defaultdict(set),Counter()
+    merged, fresh = defaultdict(set), defaultdict(set)
     for e in selected:
         name = api.normalize_name(e.name)
+        for repo in {repository(src) for src in source_set(e)}:
+            merged[repo].add(name)
+            if name not in old_names:
+                fresh[repo].add(name)
+            if engine.is_stable(history.get(engine.url_stability_id(e.url),(0,))[0]):
+                stable[repo] += 1
         for src in source_set(e):
             channels[src].add(name)
             if name not in old_names:
                 added[src].add(name)
-            if engine.is_stable(history.get(engine.url_stability_id(e.url),(0,))[0]):
-                stable[src]+=1
-    counts = {public_id(u):[len(added[u]),stable[u],len(ch)] for u,ch in channels.items()}
+    counts = {u:[len(fresh[u]),stable[u],len(ch)] for u,ch in merged.items()}
     records.append(dict(slot=batch.epoch,counts=counts))
     save(path,records)
     for days in (7,30):
         sums = defaultdict(Counter)
         for r in records:
             if r["slot"]>batch.epoch-4*days:
+                # Historical per-file counts lack route identities. Take a lower bound per slot.
+                slot = defaultdict(Counter)
                 for name,(new,good,total) in r["counts"].items():
-                    sums[name].update(new=new,stable=good,total=total)
-        top = sorted(sums,key=lambda n:(-sums[n]["new"],-sums[n]["stable"],-sums[n]["total"],n))[:10]
+                    repo = name.split("@")[0] if "/" in name else name
+                    slot[repo] |= Counter(new=new,stable=good,total=total)
+                for repo, row in slot.items():
+                    if row["total"]:
+                        sums[repo].update(new=row["new"],stable=row["stable"],total=row["total"])
+        top = sorted(sums,key=lambda n:(-sums[n]["new"],-sums[n]["stable"],-sums[n]["total"],n))[:20]
         batch.summary[str(days)+"d"] = [dict(source=n,**sums[n]) for n in top]
     # Apply the bonus to the next collection and retention order.
     rows = read(batch.path,{})

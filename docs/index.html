@@ -233,6 +233,27 @@ const qualityTitles = {"best_one":"一台一源","best_three":"一台三源","ul
 const areas="新疆:xinjiang 黑龙江:heilongjiang 吉林:jilin 辽宁:liaoning 内蒙古:neimenggu 甘肃:gansu 青海:qinghai 宁夏:ningxia 陕西:shaanxi 山西:shanxi 河北:hebei 北京:beijing 天津:tianjin 山东:shandong 西藏:xizang 四川:sichuan 重庆:chongqing 河南:henan 湖北:hubei 安徽:anhui 江苏:jiangsu 上海:shanghai 云南:yunnan 贵州:guizhou 湖南:hunan 江西:jiangxi 浙江:zhejiang 广西:guangxi 广东:guangdong 福建:fujian 海南:hainan 深圳:shenzhen".split(" ");
 const providersCN={telecom:"电信",unicom:"联通",mobile:"移动",broadent:"广电",education:"教育网"};
 function qualityPanel(data) {
+  function sourcePanel() {
+    const report=statusObj.performance?.contributions?.source_report;
+    if(!report) {
+      const rows=data.sources.filter(([,n])=>n>0);
+      const names=rows.map(([k])=>k.split("@")[0]);
+      return top("旧版来源排行 · 仅列可单独核算的来源",rows.flatMap(([,n],i)=>
+        names.indexOf(names[i])===names.lastIndexOf(names[i])?[names[i]+" · "+n]:[]));
+    }
+    const titles={published:"入选线路",exclusive:"独立贡献",new_channels:"新增频道"};
+    const reasons={duplicate:"内容重复",missing:"文件缺失",empty:"空模板",rtsp:"仅 RTSP",failed:"获取失败",
+      zero:"本节点零通过",sample:"抽检有通过",published:"已入选",pending:"未抽检",
+      small:"候选不足 10",changed:"变更待复查",format:"无 HTTP 地址",unknown:"原因未记录"};
+    return Object.entries(titles).map(([field,title])=>top(title+" · Top 20",
+      report.rank[field].map(k=>k+" · "+report.stats[k][field]))).join("")+
+      "<details><summary>重点来源与观察池</summary>"+Object.entries(report.observed).map(([k,rows])=>
+        top(esc(k)+" · "+rows.length+" 个文件 · 入选 "+(report.stats[k]?.published||0),
+          rows.map(r=>r.file+" · "+reasons[r.reason]+" · HTTP(S) "+(r.http??"—")+
+            (r.sampled?" · 通过 "+r.passed+"/"+r.sampled:"")+
+            (r.due?" · 最早复查 "+r.due+" UTC+8":"")))).join("")+"</details>";
+  }
+
   if (!data) return;
   const node=document.getElementById("qualityPanel");
   const pct=(n,d)=>d?(100*n/d).toFixed(2)+"%":"—";
@@ -254,7 +275,7 @@ function qualityPanel(data) {
     '<p>按上游标签和频道名推断，非出口定位。'+Object.entries(providersCN).map(([k,n])=>n+" "+(data.providers[k]||0)).join(" · ")+'</p>'+
     "<p>近 30 天缺席 "+data.missing+" 台 · 本轮回归 "+data.returned+" 台 · 平均缺席 "+(data.return_hours??"—")+" 小时（按发布轮次估算）</p>"+
     top("频道排行 · 得分与主机数",data.leaders.map(([s,n,t])=>t+" · "+s+" 分 · "+n+" 个主机"))+
-    top("来源排行 · 贡献线路可重叠",data.sources.map(([k,n])=>k+" · "+n))+
+    sourcePanel()+
     top("最近 30 天收录记录 · 自动上限、晋升与隔离",data.trend.slice().reverse().map(r=>new Date((r.slot)*1000).toLocaleString("zh-CN",{timeZone:"Asia/Shanghai"})+" · "+r.capacity+" / "+r.admitted+" / "+r.isolated));
   node.querySelectorAll("[data-area]").forEach(b=>b.onclick=()=>{
     document.getElementById("qArea").value=b.dataset.area;refreshQuality();

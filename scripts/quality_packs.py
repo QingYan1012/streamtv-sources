@@ -7,6 +7,7 @@ from urllib.parse import urlsplit
 
 import channel_catalog as catalog
 import source_insights as insights
+import source_watch
 import v4_engine as engine
 
 LABELS={
@@ -100,7 +101,7 @@ def package(api,root,batch,entries,args,epg):
         for e,guide,standard in items:
             host=urlsplit(e.url).hostname
             origin=insights.source_set(e)
-            sources.update(origin)
+            sources.update({source_watch.repository(u) for u in origin})
             area,isp=location(e,origin)
             if area:
                 regions[area]+=1
@@ -194,6 +195,6 @@ def package(api,root,batch,entries,args,epg):
     insights.save(path,trend)
     batch.summary["quality"]=dict(stats,deep=batch.deep,grades=dict(grades),regions=dict(regions),
         providers=dict(providers),leaders=sorted(top,reverse=True)[:15],
-        sources=[[insights.public_id(u),n] for u,n in sources.most_common(15)],
+        sources=sources.most_common(20),
         trend=trend,watch=len(batch.unicast),mirror=batch.mirror,capacity=batch.capacity)
     return epg

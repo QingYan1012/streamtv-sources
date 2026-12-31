@@ -20,6 +20,7 @@ import upstream_budget
 import channel_catalog as catalog
 import quality_packs
 import quality_probe
+import source_watch
 import channel_guard
 
 MAX_TEXT = 12 * 1024 * 1024
@@ -148,6 +149,9 @@ class Harvest:
         self.epoch = int(os.getenv("STREAMTV_SLOT") or time.time()) // 21600
         self.policy=catalog.settings(root)
         self.unicast=catalog.watch(configured(root,"unicast-watch"),self.epoch,self.policy["unicast_per_pair"])
+        paths = configured(root, "unicast-watch")
+        self.pool = catalog.watch(paths, 0, len(paths))
+        self.watchdog = source_watch.Watch(root, self.epoch, self.watch+self.pool)
         self.watch.extend(self.unicast)
         self.catalog=({}, {})
         self.media,self.deep={},{}
@@ -160,6 +164,7 @@ class Harvest:
         self.known = list(dict.fromkeys(manual + auto))
         carry = [v["url"] for v in self.trials.values() if v.get("url")
                  and v["epoch"]==self.epoch-1 and v.get("streak")==1]
+        self.carry = set(carry)
         self.waiting = [u for u in dict.fromkeys(self.watch+carry) if u not in self.known]
         self.reserve_path = root/"playlists"/".source-reserve.json"
         self.reserve = insights.read(self.reserve_path,{})
@@ -205,9 +210,13 @@ class Harvest:
         try:
             text = api.fetch_text(url, timeout=9 if url in self.manual else 7,
                                   cache_info=(meta,cached,state))
-        except Exception:
+        except Exception as exc:
+            if getattr(exc, "code", None) == 404 and url in self.watchdog.rows and url not in self.known:
+                return "", "missing", time.monotonic()-start
             return "", "failed", time.monotonic()-start
         if not text:
+            if text == "" and url in self.watchdog.rows and url not in self.known:
+                return "", "empty", time.monotonic()-start
             return "", "failed", time.monotonic()-start
         if cache and text and not state:
             # A redirect or new no-store policy invalidates the prior representation.
@@ -245,12 +254,28 @@ class Harvest:
         queries = [ipv6,"IPTV IPv6 "+region+" m3u",*queries[:2],dual,*queries[2:]]
         FOCUS = (*queries,*BASE_FOCUS)
         self.summary.update(search_queries=queries,gaps=len(self.gaps))
+        inventory = source_watch.tree(api) if self.pool and os.getenv("STREAMTV_STAGE") else None
+        pool = set(self.pool)
+        self.unicast = self.watchdog.plan(self.unicast+self.pool, inventory,
+                                         len(self.unicast), self.carry, set(self.known))
+        self.watch = [u for u in self.watch if u not in pool] + self.unicast
+        self.waiting = [u for u in self.waiting if u not in pool and self.watchdog.available(u)]
+        self.waiting.extend(self.unicast)
+        # Fill unused slots only from eligible, previously productive reserve feeds.
+        gap = min(len(pool), self.policy["unicast_per_pair"]) - len(self.unicast)
+        if gap > 0:
+            extra = [u for u,r in self.reserve.items() if r.get("kind") == "reserve"
+                     and r["due"] <= self.epoch and insights.recoverable(u)
+                     and u not in self.waiting and u not in self.known and u not in self.watchdog.rows]
+            self.waiting.extend(sorted(extra, key=lambda u: (
+                not any(word in u.lower() for word in ("china", "iptv-cn", "/cn/", "cctv")),
+                self.reserve[u]["due"], u))[:gap])
         ordered = sorted(self.known+self.waiting, key=lambda u:(
             0 if u in self.priority else 1 if u in self.manual else 2 if u in self.watch else 3,
             -self.family_history.get("sources",{}).get(KEY(u),.5) if self.v6_online else 0,
             -self.old.get(KEY(u),{}).get("new_channels",0),
             -self.old.get(KEY(u),{}).get("score",.5)))
-        known = set(ordered)
+        known = set(ordered) | set(self.watchdog.rows)
         primary,backup=catalog.COLLECT,catalog.COLLECT+"8"
         paired=primary in known and backup in known and self.epoch%28!=0
         if paired:
@@ -299,6 +324,11 @@ class Harvest:
                         else:
                             active[pool.submit(self.fetch,api,backup)]=backup
                             self.mirror="backup"
+                    if kind in ("missing", "empty"):
+                        self.watchdog.hold(url, kind, 28)
+                        kind = "failed" if kind == "missing" else "empty"
+                    elif kind == "failed" and url in self.watchdog.rows and url not in self.known:
+                        self.watchdog.hold(url, "failed", 1)
                     self.metrics[url] = kind,elapsed
                     if kind in ("rotated","quarantined"):
                         self.skipped.add(url)
@@ -307,7 +337,7 @@ class Harvest:
                     if len(window)>=24 and os.getenv("GITHUB_ACTIONS"):
                         limit = max(24,limit-8) if sum(window)>6 else min(48,limit+4)
                         window.clear()
-                    if text:
+                    if text and (url in self.known or self.watchdog.inspect(url, text)):
                         if url in self.known:
                             self.known_bodies.add(self.body_hashes.get(url) or digest(text.encode()))
                         body=self.body_hashes.get(url) or digest(text.encode())
@@ -333,6 +363,7 @@ class Harvest:
         row = dict(epoch=self.epoch,streak=streak,passed=passed,sampled=total,samples=samples)
         if streak==1 and url.startswith("https://raw.githubusercontent.com/") and "?" not in url:
             row["url"] = url
+        self.watchdog.record(url, passed, total)
         self.results[key] = row
         if streak>=2 and (len(samples)<3 or sum(p for p,n in samples)*2>=sum(n for p,n in samples) or url not in self.watch):
             return True
@@ -364,6 +395,7 @@ class Harvest:
             kind,elapsed = self.metrics.get(url,("not_fetched",0))
             item.update(fetch_seconds=round(elapsed,2),fetch_state=kind,
                         exclusive=sum(len(set(insights.source_set(e)))==1 for e in by_source[url]))
+        self.summary["source_report"] = source_watch.report(self, selected, counts)
         insights.review_channels(self,api,selected,names)
         insights.leaderboard(self,api,selected,names,history)
 
@@ -424,6 +456,7 @@ class Harvest:
         for url in self.waiting:
             if url not in self.deferred_v6 and digest(url.encode()) not in self.results:
                 self.qualify(url,0,0)
+        self.watchdog.save()
         self.trials_file.write_text(json.dumps(self.results,separators=(",",":")),encoding="utf8")
         self.summary["filtering"]=channel_guard.summary(self.audit)
         self.summary.update(observed=len(self.results),promoted=len(self.promoted))
@@ -573,13 +606,21 @@ def candidate(api, batch, url, text, seen):
     key = digest(text.encode())
     if key in seen:
         batch.duplicates += 1
+        if seen[key] is None and hasattr(batch, "watchdog") and url in batch.watchdog.rows:
+            batch.watchdog.hold(url, "small", 4)
         if seen[key] is not None:
             seen[key][0].append(url)
+            if hasattr(batch, "watchdog"):
+                batch.watchdog.parsed(url, seen[key][1])
         return
     if key in batch.known_bodies:
+        if hasattr(batch, "watchdog") and url in batch.watchdog.rows:
+            batch.watchdog.hold(url, "duplicate", 4)
         batch.duplicates += 1
         return
     parsed = list({e.url:e for e in api.parse_playlist(text) if is_public_entry(api,e)}.values())
+    if hasattr(batch, "watchdog"):
+        batch.watchdog.parsed(url, parsed)
     seen[key] = ([url],parsed) if len(parsed)>=10 else None
 
 

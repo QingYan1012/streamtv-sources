@@ -195,22 +195,61 @@ Feed checks (blocked / adult flags / new fingerprints / temporary holds) · 7793
 
 New channels (first / second / three consecutive releases / interrupted) · 1575 / 1216 / 1484 / 491
 
-| Source | Published | Exclusive | Fetch seconds | New routes | New channels | New channel-host pairs | Stable routes |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| Overall | 45978 | — | — | 5054 | 1575 | 4500 | 25617 |
-| cs3306/IPTV-Sources | 2976 | 253 | 0.45 | 518 | 229 | 508 | 1808 |
-| ouomj/my-iptv | 300 | 54 | 0.26 | 40 | 14 | 39 | 15 |
-| 10000ge10000/iptv-api | 15 | 0 | 0.24 | 0 | 0 | 0 | 14 |
-| hujingguang/ChinaIPTV | 0 | 0 | 0.17 | 0 | 0 | 0 | 0 |
-| alantang1977/IPTV_SuperA | 0 | 0 | 0.38 | 0 | 0 | 0 | 0 |
-| xisohi/CHINA-IPTV | 0 | 0 | 0.21 | 0 | 0 | 0 | 0 |
-| xisohi/CHINA-IPTV | 0 | 0 | 0.24 | 0 | 0 | 0 | 0 |
-| xisohi/CHINA-IPTV | 0 | 0 | 0.26 | 0 | 0 | 0 | 0 |
-| xisohi/CHINA-IPTV | 0 | 0 | 2.07 | 0 | 0 | 0 | 0 |
-| xisohi/CHINA-IPTV | 0 | 0 | 0.24 | 0 | 0 | 0 | 0 |
-| xisohi/CHINA-IPTV | 0 | 0 | 0.34 | 0 | 0 | 0 | 0 |
-| xisohi/CHINA-IPTV | 0 | 0 | 0.24 | 0 | 0 | 0 | 0 |
-| xisohi/CHINA-IPTV | 0 | 0 | 1.51 | 0 | 0 | 0 | 0 |
+Legacy snapshot · individually attributable tracked sources only
+
+| Source | Published | Exclusive | New routes | New channels | New channel-host pairs | Stable routes |
+|---|---:|---:|---:|---:|---:|---:|
+| Overall | 45978 | — | 5054 | 1575 | 4500 | 25617 |
+| cs3306/IPTV-Sources | 2976 | 253 | 518 | 229 | 508 | 1808 |
+| ouomj/my-iptv | 300 | 54 | 40 | 14 | 39 | 15 |
+| 10000ge10000/iptv-api | 15 | 0 | 0 | 0 | 0 | 14 |
+
+<details><summary>Tracked files and watchlist</summary>
+
+**cs3306/IPTV-Sources** · 1 files · HTTP(S) — · Passed — · Published 2976
+
+| File | HTTP(S) / HTTPS / RTSP | Pass/sample | Published | Fetch seconds | State | Eligible UTC+8 |
+|---|---:|---:|---:|---:|---|---|
+| f2eea878 | — / — / — | — | 2976 | 0.45 | Published | — |
+
+**ouomj/my-iptv** · 1 files · HTTP(S) — · Passed — · Published 300
+
+| File | HTTP(S) / HTTPS / RTSP | Pass/sample | Published | Fetch seconds | State | Eligible UTC+8 |
+|---|---:|---:|---:|---:|---|---|
+| 97ce0cca | — / — / — | — | 300 | 0.26 | Published | — |
+
+**10000ge10000/iptv-api** · 1 files · HTTP(S) — · Passed — · Published 15
+
+| File | HTTP(S) / HTTPS / RTSP | Pass/sample | Published | Fetch seconds | State | Eligible UTC+8 |
+|---|---:|---:|---:|---:|---|---|
+| f057a921 | — / — / — | — | 15 | 0.24 | Published | — |
+
+**hujingguang/ChinaIPTV** · 1 files · HTTP(S) — · Passed 4/12 · Published 0
+
+| File | HTTP(S) / HTTPS / RTSP | Pass/sample | Published | Fetch seconds | State | Eligible UTC+8 |
+|---|---:|---:|---:|---:|---|---|
+| a928cc1c | — / — / — | 4/12 | 0 | 0.17 | Sample passes | — |
+
+**alantang1977/IPTV_SuperA** · 1 files · HTTP(S) — · Passed 1/12 · Published 0
+
+| File | HTTP(S) / HTTPS / RTSP | Pass/sample | Published | Fetch seconds | State | Eligible UTC+8 |
+|---|---:|---:|---:|---:|---|---|
+| cefa23d0 | — / — / — | 1/12 | 0 | 0.38 | Sample passes | — |
+
+**xisohi/CHINA-IPTV** · 8 files · HTTP(S) — · Passed 0/24 · Published 0
+
+| File | HTTP(S) / HTTPS / RTSP | Pass/sample | Published | Fetch seconds | State | Eligible UTC+8 |
+|---|---:|---:|---:|---:|---|---|
+| hainan/unicom.txt | — / — / — | — | 0 | 0.21 | Unrecorded | — |
+| hainan/mobile.txt | — / — / — | 0/12 | 0 | 0.24 | No local passes | — |
+| hainan/telecom.txt | — / — / — | — | 0 | 0.26 | Unrecorded | — |
+| hainan/broadent.txt | — / — / — | — | 0 | 2.07 | Fetch failed | — |
+| hebei/unicom.txt | — / — / — | — | 0 | 0.24 | Unrecorded | — |
+| hebei/mobile.txt | — / — / — | 0/12 | 0 | 0.34 | No local passes | — |
+| hebei/telecom.txt | — / — / — | — | 0 | 0.24 | Unrecorded | — |
+| hebei/broadent.txt | — / — / — | — | 0 | 1.51 | Fetch failed | — |
+
+</details>
 
 New items are relative to the previous release. Sources may overlap.
 
