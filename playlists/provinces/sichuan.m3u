@@ -1,750 +1,740 @@
 #EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/sichuan.m3u"
-#EXTINF:-1 tvg-id="KangbaTV.cn@SD" tvg-name="Kangba TV" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png" x-bitrate="8090kbps" x-resolution="1920x1080" group-title="卫视频道",康巴卫视
+#EXTINF:-1 x-q="1|52|D|1|1|2|community|519|sichuan" tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86%E5%A4%AE%E8%A7%86%E9%A2%91.png" x-bitrate="3512kbps" x-resolution="1920x1080" group-title="央视频道",四川卫视【央视频】
+http://119.3.157.228:1905/relay/ysp-scws.m3u8
+#EXTINF:-1 x-q="1|48|D|0|1|2|community|1000|sichuan" tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86%E5%A4%AE%E8%A7%86%E9%A2%91.png" x-bitrate="3476kbps" x-resolution="1920x1080" group-title="央视频道",四川卫视【央视频】
+http://114.66.28.184:28804/relay/ysp-scws.m3u8
+#EXTINF:-1 x-q="1|63|C|8|0|1|community|582|sichuan||||CN||KangbaTV.cn" tvg-id="KangbaTV.cn@SD" tvg-name="Kangba TV" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png" x-bitrate="8090kbps" x-resolution="1920x1080" group-title="卫视频道",康巴卫视
 http://110.185.237.164:8888/hls/30/index.m3u8
-#EXTINF:-1 tvg-name="康巴卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",康巴卫视
+#EXTINF:-1 x-q="1|73|B|8|1|14|community|696|sichuan" tvg-id="康巴卫视" tvg-name="康巴卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",康巴卫视
 http://171.213.234.153:8188/udp/239.94.0.78:5140
-#EXTINF:-1 tvg-name="康巴卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",康巴卫视
+#EXTINF:-1 x-q="1|70|B|8|1|14|community|1598|sichuan" tvg-id="康巴卫视" tvg-name="康巴卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",康巴卫视
 http://171.213.181.190:4022/udp/239.94.0.78:5140
-#EXTINF:-1 tvg-name="康巴卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",康巴卫视
+#EXTINF:-1 x-q="1|73|B|8|1|14|community|647|sichuan" tvg-id="康巴卫视" tvg-name="康巴卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",康巴卫视
 http://ddns.55682750.xyz:18888/udp/239.94.0.78:5140
-#EXTINF:-1 tvg-name="康巴卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",康巴卫视
+#EXTINF:-1 x-q="1|73|B|7|1|14|community|684|sichuan" tvg-id="康巴卫视" tvg-name="康巴卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",康巴卫视
 http://c.qrjcwy.eu.org:8099/udp/232.0.0.237:9370
-#EXTINF:-1 tvg-name="康巴卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",康巴卫视
+#EXTINF:-1 x-q="1|65|C|5|1|14|community|1187|sichuan" tvg-id="康巴卫视" tvg-name="康巴卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",康巴卫视
 http://171.213.239.151:8188/udp/239.94.0.78:5140
-#EXTINF:-1 tvg-name="康巴卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",康巴卫视
+#EXTINF:-1 x-q="1|61|C|4|1|14|community|1849|sichuan" tvg-id="康巴卫视" tvg-name="康巴卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",康巴卫视
 http://171.213.233.137:8188/udp/239.94.0.78:5140
-#EXTINF:-1 tvg-name="康巴卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png" x-bitrate="4000kbps" x-resolution="1280x720" group-title="卫视频道",康巴卫视
+#EXTINF:-1 x-q="1|62|C|3|1|14|community|177|sichuan" tvg-id="康巴卫视" tvg-name="康巴卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png" x-bitrate="4000kbps" x-resolution="1280x720" group-title="卫视频道",康巴卫视
 https://epg.pw/stream/4a7f901d517897aa0bf1ff684b61423b1e107da6ea3b0bccc233526fba9cdf99.m3u8
-#EXTINF:-1 tvg-name="康巴卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",康巴卫视
-http://171.213.229.39:8188/udp/239.94.0.78:5140
-#EXTINF:-1 tvg-name="康巴卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",康巴卫视
-http://xmzj.f3322.net:8188/udp/239.94.0.78:5140
-#EXTINF:-1 tvg-name="康巴卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",康巴卫视
-http://171.213.220.79:8188/udp/239.94.0.78:5140
-#EXTINF:-1 tvg-name="康巴卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",康巴卫视
+#EXTINF:-1 x-q="1|48|D|0|1|14|community|657|sichuan" tvg-id="康巴卫视" tvg-name="康巴卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",康巴卫视
+http://171.213.144.15:4022/udp/239.94.0.78:5140
+#EXTINF:-1 x-q="1|48|D|0|1|14|community|727|sichuan" tvg-id="康巴卫视" tvg-name="康巴卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",康巴卫视
 http://112.192.72.39:8484/rtp/239.0.0.175:5140
-#EXTINF:-1 tvg-name="康巴卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",康巴卫视
+#EXTINF:-1 x-q="1|48|D|0|1|14|community|895|sichuan" tvg-id="康巴卫视" tvg-name="康巴卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",康巴卫视
+http://171.213.220.79:8188/udp/239.94.0.78:5140
+#EXTINF:-1 x-q="1|48|D|0|1|14|community|691|sichuan" tvg-id="康巴卫视" tvg-name="康巴卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",康巴卫视
+http://fb4wd00001.f3322.net:1111/rtp/232.0.0.109:1234
+#EXTINF:-1 x-q="1|45|D|0|1|14|community|1900|sichuan" tvg-id="康巴卫视" tvg-name="康巴卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",康巴卫视
+http://xmzj.f3322.net:8188/udp/239.94.0.78:5140
+#EXTINF:-1 x-q="1|45|D|0|1|14|community|1757|sichuan" tvg-id="康巴卫视" tvg-name="康巴卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",康巴卫视
 http://pp.ydcb.top:40000/udp/239.94.0.78:5140
-#EXTINF:-1 tvg-id="四川卫视4K" tvg-name="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="1920x1080" group-title="卫视频道",四川卫视
+#EXTINF:-1 x-q="1|42|D|0|1|14|community|5598|sichuan" tvg-id="康巴卫视" tvg-name="康巴卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",康巴卫视
+http://171.213.229.39:8188/udp/239.94.0.78:5140
+#EXTINF:-1 x-q="1|70|B|8|0|20|community|244|sichuan" tvg-id="四川卫视4K" tvg-name="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="1920x1080" group-title="卫视频道",四川卫视
 http://204.12.221.218:8181/3m1080p/scwshd.m3u8
-#EXTINF:-1 tvg-id="113" tvg-name="四川卫视4k" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="1920x1080" group-title="卫视频道",四川卫视
+#EXTINF:-1 x-q="1|70|B|8|0|20|community|248|sichuan" tvg-id="113" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="1920x1080" group-title="卫视频道",四川卫视
 http://198.204.228.26/live/scws4k.m3u8
-#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="1920x1080" group-title="卫视频道",四川卫视
-http://38.75.136.137:98/gslb/dsdqpub/scwshd.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="1280x720" group-title="卫视频道",四川卫视
+#EXTINF:-1 x-q="1|75|B|8|1|20|community|170|sichuan" tvg-id="四川卫视" tvg-name="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="1920x1080" group-title="卫视频道",四川卫视
 http://173.208.212.130:8181/1080p/scwshd.m3u8
-#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="卫视频道",四川卫视
+#EXTINF:-1 x-q="1|73|B|8|1|20|community|633|sichuan" tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="1280x720" group-title="卫视频道",四川卫视
+http://38.75.136.137:98/gslb/dsdqpub/scwshd.m3u8?auth=testpub
+#EXTINF:-1 x-q="1|73|B|8|1|20|community|540|sichuan" tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="卫视频道",四川卫视
 http://221.7.49.226:50085/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="1920x1080" group-title="卫视频道",四川卫视
-http://45.192.97.170:8880/play/1860.m3u8
-#EXTINF:-1 tvg-id="539826" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="1920x1080" group-title="卫视频道",四川卫视
-http://60.16.0.36:5757/hls/28/index.m3u8
-#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="1920x1080" group-title="卫视频道",四川卫视
+#EXTINF:-1 x-q="1|75|B|8|1|20|community|245|sichuan" tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="1920x1080" group-title="卫视频道",四川卫视
 http://192.151.150.154/live/scwshd.m3u8
-#EXTINF:-1 tvg-id="111" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="1920x1080" group-title="卫视频道",四川卫视
+#EXTINF:-1 x-q="1|73|B|8|1|20|community|844|sichuan" tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="1280x720" group-title="卫视频道",四川卫视
+http://45.192.97.170:8880/play/1860.m3u8
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|607|sichuan" tvg-id="539826" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="1920x1080" group-title="卫视频道",四川卫视
+http://60.16.0.36:5757/hls/28/index.m3u8
+#EXTINF:-1 x-q="1|70|B|8|0|20|community|287|sichuan" tvg-id="111" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="18000kbps" x-resolution="1920x1080" group-title="卫视频道",四川卫视
 http://sagrad.org:8181/3m1080p/scwshd.m3u8
-#EXTINF:-1 tvg-id="124" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="8723kbps" x-resolution="1920x1080" group-title="卫视频道",四川卫视
-http://218.104.239.114:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="8984kbps" x-resolution="1920x1080" group-title="卫视频道",四川卫视
+#EXTINF:-1 x-q="1|75|B|8|1|20|community|399|sichuan" tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="8984kbps" x-resolution="1920x1080" group-title="卫视频道",四川卫视
 http://120.238.84.45:9901/tsfile/live/1058_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="8104kbps" x-resolution="1920x1080" group-title="卫视频道",四川卫视
+#EXTINF:-1 x-q="1|70|B|8|0|20|community|485|sichuan" tvg-id="124" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="8723kbps" x-resolution="1920x1080" group-title="卫视频道",四川卫视
+http://218.104.239.114:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 x-q="1|75|B|8|1|20|community|338|sichuan" tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="8104kbps" x-resolution="1920x1080" group-title="卫视频道",四川卫视
 http://183.129.255.66:8480/hls/36/index.m3u8
-#EXTINF:-1 tvg-id="173" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",四川卫视
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|561|sichuan" tvg-id="173" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",四川卫视
 http://39.77.162.51:4002/rtp/239.253.254.180:8000
-#EXTINF:-1 tvg-id="85" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",四川卫视
-http://27.223.9.202:4001/rtp/239.253.254.180:8000
-#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",四川卫视
+#EXTINF:-1 x-q="1|73|B|8|1|20|community|662|sichuan" tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",四川卫视
+http://61.145.188.90:50055/udp/239.77.1.215:5146
+#EXTINF:-1 x-q="1|73|B|8|1|20|community|637|sichuan" tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",四川卫视
 http://60.30.67.44:8834/rtp/225.1.1.123:5002
-#EXTINF:-1 tvg-id="10" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",四川卫视
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|583|sichuan" tvg-id="10" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",四川卫视
 http://220.169.100.41:10087/udp/239.76.253.91:9000
-#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",四川卫视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=scwshd
-#EXTINF:-1 tvg-id="162" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",四川卫视
-http://39.77.158.102:4002/rtp/239.253.254.180:8000
-#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="4958kbps" x-resolution="1920x1080" group-title="卫视频道",四川卫视
-http://120.237.39.10:9901/tsfile/live/1060_1.m3u8?key=txiptv&playlive=1&down=1
-#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",四川卫视
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|969|sichuan" tvg-id="85" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",四川卫视
+http://27.223.9.202:4001/rtp/239.253.254.180:8000
+#EXTINF:-1 x-q="1|73|B|8|1|20|community|581|sichuan" tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",四川卫视
 http://home.amucn.net:8800/rtp/239.49.8.110:8000
-#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86hd.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",四川卫视HD
-http://222.92.158.110:9889/rtp/239.49.8.110:8000
-#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="1920x1080" group-title="4K/超高清",四川卫视4K
+#EXTINF:-1 x-q="1|75|B|8|1|20|community|358|sichuan" tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",四川卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=scwshd
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|905|sichuan" tvg-id="162" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",四川卫视
+http://39.77.158.102:4002/rtp/239.253.254.180:8000
+#EXTINF:-1 x-q="1|75|B|8|1|20|community|258|sichuan" tvg-id="四川卫视" tvg-name="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="1920x1080" group-title="4K/超高清",四川卫视4K
 http://192.187.124.34:81/live/scws4k.m3u8
-#EXTINF:-1 tvg-name="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",四川卫视4K
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|529|sichuan" tvg-name="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",四川卫视4K
 http://180.154.73.187:58888/rtp/233.18.204.225:5140
-#EXTINF:-1 tvg-id="四川卫视 4K" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",四川卫视4K
-http://124.165.232.26:8084/rtp/226.0.1.250:2126
-#EXTINF:-1 tvg-name="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",四川卫视4K
-http://171.213.220.79:8188/udp/239.94.0.115:5140
-#EXTINF:-1 tvg-name="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",四川卫视4K
-http://113.65.163.139:4333/rtp/239.77.0.60:5146
-#EXTINF:-1 tvg-id="四川卫视 4K" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",四川卫视4K
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|575|sichuan" tvg-id="四川卫视 4K" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",四川卫视4K
 http://61.145.188.90:50055/udp/239.77.0.60:5146
-#EXTINF:-1 tvg-name="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",四川卫视4K
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|687|sichuan" tvg-name="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",四川卫视4K
 http://171.213.181.190:4022/udp/239.94.0.115:5140
-#EXTINF:-1 tvg-name="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",四川卫视4K
-http://171.213.229.39:8188/udp/239.94.0.115:5140
-#EXTINF:-1 tvg-name="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",四川卫视4K
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|914|sichuan" tvg-id="四川卫视 4K" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",四川卫视4K
+http://124.165.232.26:8084/rtp/226.0.1.250:2126
+#EXTINF:-1 x-q="1|65|C|8|0|20|community|1082|sichuan" tvg-name="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",四川卫视4K
+http://171.213.220.79:8188/udp/239.94.0.115:5140
+#EXTINF:-1 x-q="1|65|C|8|0|20|community|1751|sichuan" tvg-name="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",四川卫视4K
+http://113.65.163.139:4333/rtp/239.77.0.60:5146
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|617|sichuan" tvg-name="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",四川卫视4K
 http://ddns.55682750.xyz:18888/udp/239.94.0.115:5140
-#EXTINF:-1 tvg-name="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",四川卫视4K
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|687|sichuan" tvg-name="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",四川卫视4K
 http://pp.ydcb.top:40000/udp/239.94.0.115:5140
-#EXTINF:-1 tvg-name="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",四川卫视4K
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|794|sichuan" tvg-name="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",四川卫视4K
 http://yulang132.cn:58888/udp/239.94.0.115:5140
-#EXTINF:-1 tvg-id="四川卫视 4K" tvg-name="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",四川卫视4K
+#EXTINF:-1 x-q="1|62|C|8|0|20|community|5039|sichuan" tvg-name="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",四川卫视4K
+http://171.213.229.39:8188/udp/239.94.0.115:5140
+#EXTINF:-1 x-q="1|68|C|7|0|20|community|602|sichuan" tvg-id="四川卫视 4K" tvg-name="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",四川卫视4K
 http://121.10.7.16:4000/udp/239.77.0.60:5146
-#EXTINF:-1 tvg-id="四川卫视 4K" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",四川卫视4K
-http://222.92.158.109:9889/rtp/239.49.1.66:8000
-#EXTINF:-1 tvg-name="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",四川卫视4K
-http://171.213.239.151:8188/udp/239.94.0.115:5140
-#EXTINF:-1 tvg-name="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",四川卫视4K
-http://171.213.144.15:4022/udp/239.94.0.115:5140
-#EXTINF:-1 tvg-name="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",四川卫视4K
+#EXTINF:-1 x-q="1|46|D|1|0|20|community|606|sichuan" tvg-name="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",四川卫视4K
+http://14.145.143.166:14022/rtp/239.77.0.60:5146
+#EXTINF:-1 x-q="1|47|D|1|0|20|community|550|sichuan" tvg-name="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",四川卫视4K
+http://cloud.sunrisecom.wang:8888/rtp/233.18.204.225:5140
+#EXTINF:-1 x-q="1|47|D|1|0|20|community|579|sichuan" tvg-name="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",四川卫视4K
+http://njbobo.mycloudnas.com:4022/udp/239.49.1.65:8000
+#EXTINF:-1 x-q="1|47|D|1|0|20|community|623|sichuan" tvg-name="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",四川卫视4K
+http://xmzj.f3322.net:8188/udp/239.94.0.60:5140
+#EXTINF:-1 x-q="1|43|D|0|0|20|community|684|sichuan" tvg-name="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",四川卫视4K
 http://171.213.234.153:8188/udp/239.94.0.115:5140
-#EXTINF:-1 tvg-name="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",四川卫视4K
-http://171.213.233.137:8188/udp/239.94.0.115:5140
-#EXTINF:-1 tvg-id="四川卫视4K超高清" tvg-name="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",四川卫视4K
+#EXTINF:-1 x-q="1|43|D|0|0|20|community|687|sichuan" tvg-name="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",四川卫视4K
+http://180.165.22.192:4022/rtp/233.18.204.225:5140
+#EXTINF:-1 x-q="1|43|D|0|0|20|community|691|sichuan" tvg-name="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",四川卫视4K
+http://171.213.239.151:8188/udp/239.94.0.115:5140
+#EXTINF:-1 x-q="1|43|D|0|0|20|community|716|sichuan" tvg-id="四川卫视4K超高清" tvg-name="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",四川卫视4K
 http://14.155.185.231:8888/rtp/239.77.0.60:5146
-#EXTINF:-1 tvg-id="四川卫视 4K" tvg-name="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",四川卫视4K
-http://222.92.158.110:9889/rtp/239.49.1.66:8000
-#EXTINF:-1 tvg-name="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",四川卫视4K
-http://222.92.94.26:9889/rtp/239.49.1.66:8000
-#EXTINF:-1 tvg-name="四川峨眉电影" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%B3%A8%E7%9C%89%E7%94%B5%E5%BD%B1.png" group-title="影视剧场",四川峨眉电影
+#EXTINF:-1 x-q="1|38|D|0|0|1|community|681|sichuan" tvg-name="四川峨眉电影" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%B3%A8%E7%9C%89%E7%94%B5%E5%BD%B1.png" group-title="影视剧场",四川峨眉电影
 http://112.192.72.39:8484/rtp/239.0.0.9:5140
-#EXTINF:-1 tvg-name="四川文旅体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E6%96%87%E5%8C%96%E6%97%85%E6%B8%B8.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="体育赛事",四川文旅体育
+#EXTINF:-1 x-q="1|68|C|8|0|6|community|846|sichuan" tvg-name="四川文旅体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E6%96%87%E5%8C%96%E6%97%85%E6%B8%B8.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="体育赛事",四川文旅体育
 http://171.213.229.39:8188/udp/239.94.0.71:5140
-#EXTINF:-1 tvg-name="四川文旅体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E6%96%87%E5%8C%96%E6%97%85%E6%B8%B8.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="体育赛事",四川文旅体育
+#EXTINF:-1 x-q="1|67|C|8|1|6|community|2033|sichuan" tvg-id="四川文化旅游" tvg-name="四川文化旅游" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E6%96%87%E5%8C%96%E6%97%85%E6%B8%B8.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="体育赛事",四川文旅体育
 http://171.213.220.79:8188/udp/239.94.0.71:5140
-#EXTINF:-1 tvg-name="四川文旅体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E6%96%87%E5%8C%96%E6%97%85%E6%B8%B8.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="体育赛事",四川文旅体育
+#EXTINF:-1 x-q="1|67|C|8|1|6|community|5165|sichuan" tvg-id="四川文化旅游" tvg-name="四川文化旅游" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E6%96%87%E5%8C%96%E6%97%85%E6%B8%B8.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="体育赛事",四川文旅体育
 http://171.213.181.190:4022/udp/239.94.0.71:5140
-#EXTINF:-1 tvg-name="四川文旅体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E6%96%87%E5%8C%96%E6%97%85%E6%B8%B8.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="体育赛事",四川文旅体育
+#EXTINF:-1 x-q="1|68|C|5|1|6|community|707|sichuan" tvg-id="四川文化旅游" tvg-name="四川文化旅游" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E6%96%87%E5%8C%96%E6%97%85%E6%B8%B8.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="体育赛事",四川文旅体育
 http://171.213.234.153:8188/udp/239.94.0.71:5140
-#EXTINF:-1 tvg-name="四川文旅体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E6%96%87%E5%8C%96%E6%97%85%E6%B8%B8.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="体育赛事",四川文旅体育
+#EXTINF:-1 x-q="1|56|D|4|0|6|community|1163|sichuan" tvg-name="四川文旅体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E6%96%87%E5%8C%96%E6%97%85%E6%B8%B8.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="体育赛事",四川文旅体育
 http://171.213.233.137:8188/udp/239.94.0.71:5140
-#EXTINF:-1 tvg-name="四川文旅体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E6%96%87%E5%8C%96%E6%97%85%E6%B8%B8.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="体育赛事",四川文旅体育
+#EXTINF:-1 x-q="1|59|D|4|0|6|community|670|sichuan" tvg-name="四川文旅体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E6%96%87%E5%8C%96%E6%97%85%E6%B8%B8.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="体育赛事",四川文旅体育
 http://171.213.239.151:8188/udp/239.94.0.71:5140
-#EXTINF:-1 tvg-id="CDTV6" tvg-name="CDTV6" tvg-logo="http://114.66.28.184:28804/logo-cache/45983406ba055850bbaa.png?v=1798265323164&from=source" x-bitrate="2637kbps" x-resolution="1280x720" group-title="少儿动画",成都少儿【四川】
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|3120|sichuan" tvg-id="CDTV6" tvg-name="CDTV6" tvg-logo="http://114.66.28.184:28804/logo-cache/45983406ba055850bbaa.png?v=1798265323164&from=source" x-bitrate="2637kbps" x-resolution="1280x720" group-title="少儿动画",成都少儿【四川】
 http://114.66.28.184:28804/chengdu-cdtv6
-#EXTINF:-1 tvg-id="阿坝新闻综合" tvg-name="阿坝新闻综合" tvg-logo="http://45.114.109.148:1905/logo-cache/c79ea723040623c6c43d.jpg?v=1798487551372&from=source" x-bitrate="1497kbps" x-resolution="1280x720" group-title="新闻财经",阿坝新闻综合【四川】
-http://45.114.109.148:1905/relay/sichuan-cities-abtv1.m3u8
-#EXTINF:-1 tvg-name="成都简阳新闻综合" group-title="新闻财经",成都简阳新闻综合
+#EXTINF:-1 x-q="1|63|C|8|0|1|community|996|sichuan" tvg-name="成都简阳新闻综合" group-title="新闻财经",成都简阳新闻综合
 http://jypull.jianyangrongmei.cn/live/fb9eea7d019310009e23a40200000000.flv?wsSecret=63f700d781b82eaf42b4fa7e83212737&wsTime=2019657600
-#EXTINF:-1 tvg-id="CDTV1" tvg-name="CDTV1" tvg-logo="http://114.66.28.184:28804/logo-cache/5075a718119f0e1812a4.png?v=1798265323164&from=source" x-bitrate="2976kbps" x-resolution="1920x1080" group-title="新闻财经",成都新闻综合【四川】
-http://114.66.28.184:28804/chengdu-cdtv1
-#EXTINF:-1 tvg-id="CDTV1" tvg-name="CDTV1" tvg-logo="http://a.shushan.win:1905/logo-cache/5075a718119f0e1812a4.png?v=1797549218615&from=source" x-bitrate="3067kbps" x-resolution="1920x1080" group-title="新闻财经",成都新闻综合【四川】
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|2103|sichuan" tvg-name="成都简阳新闻综合" x-bitrate="1667kbps" x-resolution="1280x720" group-title="新闻财经",成都简阳新闻综合
+http://jypull.jianyangrongmei.cn/live/fb9eea7d019310009e23a40200000000/playlist.m3u8?wsSecret=27502e2ade19ed4f0c73f2d43a9547b3&wsTime=2019657600
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|2152|sichuan" tvg-id="CDTV1" tvg-name="CDTV1" tvg-logo="http://a.shushan.win:1905/logo-cache/5075a718119f0e1812a4.png?v=1797549218615&from=source" x-bitrate="3067kbps" x-resolution="1920x1080" group-title="新闻财经",成都新闻综合【四川】
 http://a.shushan.win:1905/chengdu-cdtv1
-#EXTINF:-1 tvg-name="德阳文旅科教" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",德阳文旅科教
+#EXTINF:-1 x-q="1|68|C|8|0|6|community|732|sichuan" tvg-name="德阳文旅科教" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",德阳文旅科教
 http://vpn.ydcb.top:40000/udp/239.94.0.165:5140
-#EXTINF:-1 tvg-name="德阳文旅科教" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",德阳文旅科教
-http://ddns.55682750.xyz:18888/udp/239.94.0.165:5140
-#EXTINF:-1 tvg-name="德阳文旅科教" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",德阳文旅科教
-http://171.213.234.153:8188/udp/239.94.0.165:5140
-#EXTINF:-1 tvg-name="德阳文旅科教" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",德阳文旅科教
-http://pp.ydcb.top:40000/udp/239.94.0.165:5140
-#EXTINF:-1 tvg-name="德阳文旅科教" group-title="新闻财经",德阳文旅科教
-http://171.213.220.79:8188/udp/239.94.0.165:5140
-#EXTINF:-1 tvg-name="德阳文旅科教" group-title="新闻财经",德阳文旅科教
-http://171.213.144.15:4022/udp/239.94.0.165:5140
-#EXTINF:-1 tvg-name="德阳文旅科教" group-title="新闻财经",德阳文旅科教
-http://171.213.181.190:4022/udp/239.94.0.165:5140
-#EXTINF:-1 tvg-name="德阳文旅科教" group-title="新闻财经",德阳文旅科教
+#EXTINF:-1 x-q="1|47|D|1|0|6|community|627|sichuan" tvg-name="德阳文旅科教" group-title="新闻财经",德阳文旅科教
 http://xmzj.f3322.net:8188/udp/239.94.0.165:5140
-#EXTINF:-1 tvg-name="德阳新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/德阳新闻综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",德阳新闻综合
+#EXTINF:-1 x-q="1|43|D|0|0|6|community|728|sichuan" tvg-name="德阳文旅科教" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",德阳文旅科教
+http://pp.ydcb.top:40000/udp/239.94.0.165:5140
+#EXTINF:-1 x-q="1|43|D|0|0|6|community|661|sichuan" tvg-name="德阳文旅科教" group-title="新闻财经",德阳文旅科教
+http://171.213.144.15:4022/udp/239.94.0.165:5140
+#EXTINF:-1 x-q="1|43|D|0|0|6|community|675|sichuan" tvg-name="德阳文旅科教" group-title="新闻财经",德阳文旅科教
+http://171.213.181.190:4022/udp/239.94.0.165:5140
+#EXTINF:-1 x-q="1|43|D|0|0|6|community|851|sichuan" tvg-name="德阳文旅科教" group-title="新闻财经",德阳文旅科教
+http://171.213.220.79:8188/udp/239.94.0.165:5140
+#EXTINF:-1 x-q="1|68|C|8|0|8|community|812|sichuan" tvg-name="德阳新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/德阳新闻综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",德阳新闻综合
 http://ddns.55682750.xyz:18888/udp/239.94.0.176:5140
-#EXTINF:-1 tvg-name="德阳新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/德阳新闻综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",德阳新闻综合
+#EXTINF:-1 x-q="1|43|D|0|0|8|community|765|sichuan" tvg-name="德阳新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/德阳新闻综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",德阳新闻综合
 http://171.213.181.190:4022/udp/239.94.0.176:5140
-#EXTINF:-1 tvg-name="德阳新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/德阳新闻综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",德阳新闻综合
-http://pp.ydcb.top:40000/udp/239.94.0.176:5140
-#EXTINF:-1 tvg-name="德阳新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/德阳新闻综合.png" group-title="新闻财经",德阳新闻综合
-http://171.213.144.15:4022/udp/239.94.0.176:5140
-#EXTINF:-1 tvg-name="德阳新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/德阳新闻综合.png" group-title="新闻财经",德阳新闻综合
+#EXTINF:-1 x-q="1|40|D|0|0|8|community|1133|sichuan" tvg-name="德阳新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/德阳新闻综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",德阳新闻综合
 http://171.213.234.153:8188/udp/239.94.0.176:5140
-#EXTINF:-1 tvg-name="德阳新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/德阳新闻综合.png" group-title="新闻财经",德阳新闻综合
-http://171.213.220.79:8188/udp/239.94.0.176:5140
-#EXTINF:-1 tvg-name="德阳新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/德阳新闻综合.png" group-title="新闻财经",德阳新闻综合
+#EXTINF:-1 x-q="1|43|D|0|0|8|community|786|sichuan" tvg-name="德阳新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/德阳新闻综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",德阳新闻综合
+http://pp.ydcb.top:40000/udp/239.94.0.176:5140
+#EXTINF:-1 x-q="1|43|D|0|0|8|community|660|sichuan" tvg-name="德阳新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/德阳新闻综合.png" group-title="新闻财经",德阳新闻综合
+http://171.213.144.15:4022/udp/239.94.0.176:5140
+#EXTINF:-1 x-q="1|43|D|0|0|8|community|858|sichuan" tvg-name="德阳新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/德阳新闻综合.png" group-title="新闻财经",德阳新闻综合
 http://xmzj.f3322.net:8188/udp/239.94.0.176:5140
-#EXTINF:-1 tvg-id="德阳新闻综合" tvg-name="德阳新闻综合" tvg-logo="http://a.shushan.win:1905/logo-cache/b5d42a241353613193a4.png?v=1797549218615&from=source" x-bitrate="1105kbps" x-resolution="1280x720" group-title="新闻财经",德阳新闻综合【四川】
+#EXTINF:-1 x-q="1|40|D|0|0|8|community|1742|sichuan" tvg-name="德阳新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/德阳新闻综合.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",德阳新闻综合
+http://171.213.220.79:8188/udp/239.94.0.176:5140
+#EXTINF:-1 x-q="1|37|D|0|0|8|community|2802|sichuan" tvg-name="德阳新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/德阳新闻综合.png" x-bitrate="8200kbps" x-resolution="1280x720" group-title="新闻财经",德阳新闻综合
+http://8.138.7.223/so/tool/live/20261205081956_00010.m3u8
+#EXTINF:-1 x-q="1|62|C|7|0|10|community|4926|sichuan" tvg-id="德阳新闻综合" tvg-name="德阳新闻综合" tvg-logo="http://a.shushan.win:1905/logo-cache/b5d42a241353613193a4.png?v=1797549218615&from=source" x-bitrate="1105kbps" x-resolution="1280x720" group-title="新闻财经",德阳新闻综合【四川】
 http://a.shushan.win:1905/relay/sichuan-cities-dytv1.m3u8
-#EXTINF:-1 tvg-id="德阳新闻综合" tvg-name="德阳新闻综合" tvg-logo="http://45.114.109.132:1905/logo-cache/b5d42a241353613193a4.png?v=1798560601309&from=source" x-bitrate="1070kbps" x-resolution="1280x720" group-title="新闻财经",德阳新闻综合【四川】
+#EXTINF:-1 x-q="1|49|D|3|0|10|community|5008|sichuan" tvg-id="德阳新闻综合" tvg-name="德阳新闻综合" tvg-logo="http://45.114.109.132:1905/logo-cache/b5d42a241353613193a4.png?v=1798560601309&from=source" x-bitrate="1070kbps" x-resolution="1280x720" group-title="新闻财经",德阳新闻综合【四川】
 http://45.114.109.132:1905/relay/sichuan-cities-dytv1.m3u8
-#EXTINF:-1 tvg-id="德阳新闻综合" tvg-name="德阳新闻综合" tvg-logo="https://tv.ygo233.top/logo-cache/b5d42a241353613193a4.png?v=1798442971972&from=source" x-bitrate="1009kbps" x-resolution="1280x720" group-title="新闻财经",德阳新闻综合【四川】
+#EXTINF:-1 x-q="1|48|D|2|0|10|community|1484|sichuan" tvg-id="德阳新闻综合" tvg-name="德阳新闻综合" tvg-logo="https://tv.ygo233.top/logo-cache/b5d42a241353613193a4.png?v=1798442971972&from=source" x-bitrate="1067kbps" x-resolution="1280x720" group-title="新闻财经",德阳新闻综合【四川】
 https://tv.ygo233.top/relay/sichuan-cities-dytv1.m3u8
-#EXTINF:-1 tvg-id="德阳新闻综合" tvg-name="德阳新闻综合" tvg-logo="http://45.114.109.148:1905/logo-cache/b5d42a241353613193a4.png?v=1798560601309&from=source" x-bitrate="1107kbps" x-resolution="1280x720" group-title="新闻财经",德阳新闻综合【四川】
-http://45.114.109.148:1905/relay/sichuan-cities-dytv1.m3u8
-#EXTINF:-1 tvg-id="德阳新闻综合" tvg-name="德阳新闻综合" tvg-logo="http://43.155.30.104:31524/logo-cache/b5d42a241353613193a4.png?v=1798650278867&from=source" x-bitrate="1096kbps" x-resolution="1280x720" group-title="新闻财经",德阳新闻综合【四川】
-http://43.155.30.104:31524/relay/sichuan-cities-dytv1.m3u8
-#EXTINF:-1 tvg-id="德阳新闻综合" tvg-name="德阳新闻综合" tvg-logo="http://106.54.17.86:1905/logo-cache/b5d42a241353613193a4.png?v=1798632497408&from=source" x-bitrate="1044kbps" x-resolution="1280x720" group-title="新闻财经",德阳新闻综合【四川】
-http://106.54.17.86:1905/relay/sichuan-cities-dytv1.m3u8
-#EXTINF:-1 tvg-id="德阳新闻综合" tvg-name="德阳新闻综合" tvg-logo="http://1.14.201.195:1905/logo-cache/b5d42a241353613193a4.png?v=1798582149981&from=source" x-bitrate="1100kbps" x-resolution="1280x720" group-title="新闻财经",德阳新闻综合【四川】
+#EXTINF:-1 x-q="1|47|D|1|0|10|community|573|sichuan" tvg-id="德阳新闻综合" tvg-name="德阳新闻综合" tvg-logo="http://1.14.201.195:1905/logo-cache/b5d42a241353613193a4.png?v=1798582149981&from=source" x-bitrate="1100kbps" x-resolution="1280x720" group-title="新闻财经",德阳新闻综合【四川】
 http://1.14.201.195:1905/relay/sichuan-cities-dytv1.m3u8
-#EXTINF:-1 tvg-id="德阳新闻综合" tvg-name="德阳新闻综合" tvg-logo="http://114.66.28.184:28804/logo-cache/b5d42a241353613193a4.png?v=1798265323164&from=source" x-bitrate="1062kbps" x-resolution="1280x720" group-title="新闻财经",德阳新闻综合【四川】
-http://114.66.28.184:28804/relay/sichuan-cities-dytv1.m3u8
-#EXTINF:-1 tvg-id="德阳新闻综合" tvg-name="德阳新闻综合" tvg-logo="http://39.108.121.82:7004/logo-cache/b5d42a241353613193a4.png?v=1798560600935&from=source" x-bitrate="1009kbps" x-resolution="1280x720" group-title="新闻财经",德阳新闻综合【四川】
+#EXTINF:-1 x-q="1|40|D|0|0|10|community|1378|sichuan" tvg-id="德阳新闻综合" tvg-name="德阳新闻综合" tvg-logo="http://39.108.121.82:7004/logo-cache/b5d42a241353613193a4.png?v=1798560600935&from=source" x-bitrate="1089kbps" x-resolution="1280x720" group-title="新闻财经",德阳新闻综合【四川】
 http://39.108.121.82:7004/relay/sichuan-cities-dytv1.m3u8
-#EXTINF:-1 tvg-id="德阳新闻综合" tvg-name="德阳新闻综合" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/b5d42a241353613193a4.png?v=1798387814315&from=source" x-bitrate="1000kbps" x-resolution="1280x720" group-title="新闻财经",德阳新闻综合【四川】
-http://ytwwtp.vicp.net:1905/relay/sichuan-cities-dytv1.m3u8
-#EXTINF:-1 tvg-id="德阳新闻综合" tvg-name="德阳新闻综合" tvg-logo="http://201.5.97.247:1905/logo-cache/b5d42a241353613193a4.png?v=1798560601309&from=source" x-bitrate="1086kbps" x-resolution="1280x720" group-title="新闻财经",德阳新闻综合【四川】
-http://201.5.97.247:1905/relay/sichuan-cities-dytv1.m3u8
-#EXTINF:-1 tvg-id="德阳新闻综合" tvg-name="德阳新闻综合" tvg-logo="http://116.230.255.241:4010/logo-cache/b5d42a241353613193a4.png?v=1798501823209&from=source" x-bitrate="1057kbps" x-resolution="1280x720" group-title="新闻财经",德阳新闻综合【四川】
+#EXTINF:-1 x-q="1|40|D|0|0|10|community|1582|sichuan" tvg-id="德阳新闻综合" tvg-name="德阳新闻综合" tvg-logo="http://116.230.255.241:4010/logo-cache/b5d42a241353613193a4.png?v=1798501823209&from=source" x-bitrate="1066kbps" x-resolution="1280x720" group-title="新闻财经",德阳新闻综合【四川】
 http://116.230.255.241:4010/relay/sichuan-cities-dytv1.m3u8
-#EXTINF:-1 tvg-id="德阳新闻综合" tvg-name="德阳新闻综合" tvg-logo="http://120.33.232.246:5000/logo-cache/b5d42a241353613193a4.png?v=1798241561864&from=source" x-bitrate="1071kbps" x-resolution="1280x720" group-title="新闻财经",德阳新闻综合【四川】
+#EXTINF:-1 x-q="1|37|D|0|0|10|community|2002|sichuan" tvg-id="德阳新闻综合" tvg-name="德阳新闻综合" tvg-logo="http://201.5.97.247:1905/logo-cache/b5d42a241353613193a4.png?v=1798560601309&from=source" x-bitrate="1086kbps" x-resolution="1280x720" group-title="新闻财经",德阳新闻综合【四川】
+http://201.5.97.247:1905/relay/sichuan-cities-dytv1.m3u8
+#EXTINF:-1 x-q="1|40|D|0|0|10|community|1651|sichuan" tvg-id="德阳新闻综合" tvg-name="德阳新闻综合" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/b5d42a241353613193a4.png?v=1798387814315&from=source" x-bitrate="1089kbps" x-resolution="1280x720" group-title="新闻财经",德阳新闻综合【四川】
+http://ytwwtp.vicp.net:1905/relay/sichuan-cities-dytv1.m3u8
+#EXTINF:-1 x-q="1|37|D|0|0|10|community|4340|sichuan" tvg-id="德阳新闻综合" tvg-name="德阳新闻综合" tvg-logo="http://106.54.17.86:1905/logo-cache/b5d42a241353613193a4.png?v=1798632497408&from=source" x-bitrate="1052kbps" x-resolution="1280x720" group-title="新闻财经",德阳新闻综合【四川】
+http://106.54.17.86:1905/relay/sichuan-cities-dytv1.m3u8
+#EXTINF:-1 x-q="1|37|D|0|0|10|community|5459|sichuan" tvg-id="德阳新闻综合" tvg-name="德阳新闻综合" tvg-logo="http://120.33.232.246:5000/logo-cache/b5d42a241353613193a4.png?v=1798241561864&from=source" x-bitrate="1071kbps" x-resolution="1280x720" group-title="新闻财经",德阳新闻综合【四川】
 http://120.33.232.246:5000/relay/sichuan-cities-dytv1.m3u8
-#EXTINF:-1 tvg-id="达州新闻综合" tvg-name="达州新闻综合" tvg-logo="http://1.14.201.195:1905/logo-cache/2bae4979867fdc962925.png?v=1798582149981&from=source" x-bitrate="6586kbps" x-resolution="1920x1080" group-title="新闻财经",达州新闻综合【四川】
+#EXTINF:-1 x-q="1|68|C|8|0|13|community|704|sichuan" tvg-id="达州新闻综合" tvg-name="达州新闻综合" tvg-logo="http://1.14.201.195:1905/logo-cache/2bae4979867fdc962925.png?v=1798582149981&from=source" x-bitrate="6586kbps" x-resolution="1920x1080" group-title="新闻财经",达州新闻综合【四川】
 http://1.14.201.195:1905/proxy/sichuan-cities-dztv1.m3u8
-#EXTINF:-1 tvg-id="达州新闻综合" tvg-name="达州新闻综合" tvg-logo="http://114.66.28.184:28804/logo-cache/2bae4979867fdc962925.png?v=1798265323164&from=source" x-bitrate="6616kbps" x-resolution="1920x1080" group-title="新闻财经",达州新闻综合【四川】
-http://114.66.28.184:28804/proxy/sichuan-cities-dztv1.m3u8
-#EXTINF:-1 tvg-id="达州新闻综合" tvg-name="达州新闻综合" tvg-logo="http://106.54.17.86:1905/logo-cache/2bae4979867fdc962925.png?v=1798632497408&from=source" x-bitrate="6646kbps" x-resolution="1920x1080" group-title="新闻财经",达州新闻综合【四川】
-http://106.54.17.86:1905/proxy/sichuan-cities-dztv1.m3u8
-#EXTINF:-1 tvg-id="达州新闻综合" tvg-name="达州新闻综合" tvg-logo="http://39.108.121.82:7004/logo-cache/2bae4979867fdc962925.png?v=1798560600935&from=source" x-bitrate="6616kbps" x-resolution="1920x1080" group-title="新闻财经",达州新闻综合【四川】
+#EXTINF:-1 x-q="1|68|C|8|0|13|community|843|sichuan" tvg-id="达州新闻综合" tvg-name="达州新闻综合" tvg-logo="http://39.108.121.82:7004/logo-cache/2bae4979867fdc962925.png?v=1798560600935&from=source" x-bitrate="6616kbps" x-resolution="1920x1080" group-title="新闻财经",达州新闻综合【四川】
 http://39.108.121.82:7004/proxy/sichuan-cities-dztv1.m3u8
-#EXTINF:-1 tvg-id="达州新闻综合" tvg-name="达州新闻综合" tvg-logo="http://45.114.109.148:1905/logo-cache/2bae4979867fdc962925.png?v=1798487551372&from=source" x-bitrate="6558kbps" x-resolution="1920x1080" group-title="新闻财经",达州新闻综合【四川】
+#EXTINF:-1 x-q="1|68|C|8|0|13|community|879|sichuan" tvg-id="达州新闻综合" tvg-name="达州新闻综合" tvg-logo="http://106.54.17.86:1905/logo-cache/2bae4979867fdc962925.png?v=1798632497408&from=source" x-bitrate="6646kbps" x-resolution="1920x1080" group-title="新闻财经",达州新闻综合【四川】
+http://106.54.17.86:1905/proxy/sichuan-cities-dztv1.m3u8
+#EXTINF:-1 x-q="1|62|C|8|0|13|community|2057|sichuan" tvg-id="达州新闻综合" tvg-name="达州新闻综合" tvg-logo="http://114.66.28.184:28804/logo-cache/2bae4979867fdc962925.png?v=1798265323164&from=source" x-bitrate="6616kbps" x-resolution="1920x1080" group-title="新闻财经",达州新闻综合【四川】
+http://114.66.28.184:28804/proxy/sichuan-cities-dztv1.m3u8
+#EXTINF:-1 x-q="1|48|D|2|0|13|community|1452|sichuan" tvg-id="达州新闻综合" tvg-name="达州新闻综合" tvg-logo="http://45.114.109.148:1905/logo-cache/2bae4979867fdc962925.png?v=1798487551372&from=source" x-bitrate="6558kbps" x-resolution="1920x1080" group-title="新闻财经",达州新闻综合【四川】
 http://45.114.109.148:1905/proxy/sichuan-cities-dztv1.m3u8
-#EXTINF:-1 tvg-id="达州新闻综合" tvg-name="达州新闻综合" tvg-logo="http://201.5.97.247:1905/logo-cache/2bae4979867fdc962925.png?v=1798487551372&from=source" x-bitrate="6555kbps" x-resolution="1920x1080" group-title="新闻财经",达州新闻综合【四川】
+#EXTINF:-1 x-q="1|40|D|0|0|13|community|1077|sichuan" tvg-id="达州新闻综合" tvg-name="达州新闻综合" tvg-logo="http://201.5.97.247:1905/logo-cache/2bae4979867fdc962925.png?v=1798487551372&from=source" x-bitrate="6555kbps" x-resolution="1920x1080" group-title="新闻财经",达州新闻综合【四川】
 http://201.5.97.247:1905/proxy/sichuan-cities-dztv1.m3u8
-#EXTINF:-1 tvg-id="达州新闻综合" tvg-name="达州新闻综合" tvg-logo="http://116.230.255.241:4010/logo-cache/2bae4979867fdc962925.png?v=1798473024382&from=source" x-bitrate="6657kbps" x-resolution="1920x1080" group-title="新闻财经",达州新闻综合【四川】
-http://116.230.255.241:4010/proxy/sichuan-cities-dztv1.m3u8
-#EXTINF:-1 tvg-id="达州新闻综合" tvg-name="达州新闻综合" tvg-logo="http://45.114.109.132:1905/logo-cache/2bae4979867fdc962925.png?v=1798487551372&from=source" x-bitrate="6294kbps" x-resolution="1920x1080" group-title="新闻财经",达州新闻综合【四川】
+#EXTINF:-1 x-q="1|40|D|0|0|13|community|1347|sichuan" tvg-id="达州新闻综合" tvg-name="达州新闻综合" tvg-logo="http://119.3.157.228:1905/logo-cache/2bae4979867fdc962925.png?v=1798387814087&from=source" x-bitrate="6664kbps" x-resolution="1920x1080" group-title="新闻财经",达州新闻综合【四川】
+http://119.3.157.228:1905/proxy/sichuan-cities-dztv1.m3u8
+#EXTINF:-1 x-q="1|43|D|0|0|13|community|709|sichuan" tvg-id="达州新闻综合" tvg-name="达州新闻综合" tvg-logo="http://45.114.109.132:1905/logo-cache/2bae4979867fdc962925.png?v=1798487551372&from=source" x-bitrate="6485kbps" x-resolution="1920x1080" group-title="新闻财经",达州新闻综合【四川】
 http://45.114.109.132:1905/proxy/sichuan-cities-dztv1.m3u8
-#EXTINF:-1 tvg-id="达州新闻综合" tvg-name="达州新闻综合" tvg-logo="https://tv.ygo233.top/logo-cache/2bae4979867fdc962925.png?v=1798442971972&from=source" x-bitrate="6591kbps" x-resolution="1920x1080" group-title="新闻财经",达州新闻综合【四川】
-https://tv.ygo233.top/proxy/sichuan-cities-dztv1.m3u8
-#EXTINF:-1 tvg-id="达州新闻综合" tvg-name="达州新闻综合" tvg-logo="http://a.shushan.win:1905/logo-cache/2bae4979867fdc962925.png?v=1797549218615&from=source" x-bitrate="6586kbps" x-resolution="1920x1080" group-title="新闻财经",达州新闻综合【四川】
+#EXTINF:-1 x-q="1|40|D|0|0|13|community|1069|sichuan" tvg-id="达州新闻综合" tvg-name="达州新闻综合" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/2bae4979867fdc962925.png?v=1798387814315&from=source" x-bitrate="6439kbps" x-resolution="1920x1080" group-title="新闻财经",达州新闻综合【四川】
+http://ytwwtp.vicp.net:1905/proxy/sichuan-cities-dztv1.m3u8
+#EXTINF:-1 x-q="1|40|D|0|0|13|community|1490|sichuan" tvg-id="达州新闻综合" tvg-name="达州新闻综合" tvg-logo="http://116.230.255.241:4010/logo-cache/2bae4979867fdc962925.png?v=1798473024382&from=source" x-bitrate="6657kbps" x-resolution="1920x1080" group-title="新闻财经",达州新闻综合【四川】
+http://116.230.255.241:4010/proxy/sichuan-cities-dztv1.m3u8
+#EXTINF:-1 x-q="1|37|D|0|0|13|community|2303|sichuan" tvg-id="达州新闻综合" tvg-name="达州新闻综合" tvg-logo="http://a.shushan.win:1905/logo-cache/2bae4979867fdc962925.png?v=1797549218615&from=source" x-bitrate="6586kbps" x-resolution="1920x1080" group-title="新闻财经",达州新闻综合【四川】
 http://a.shushan.win:1905/proxy/sichuan-cities-dztv1.m3u8
-#EXTINF:-1 tvg-id="达州新闻综合" tvg-name="达州新闻综合" tvg-logo="http://120.33.232.246:5000/logo-cache/2bae4979867fdc962925.png?v=1798241561864&from=source" x-bitrate="6559kbps" x-resolution="1920x1080" group-title="新闻财经",达州新闻综合【四川】
+#EXTINF:-1 x-q="1|37|D|0|0|13|community|2703|sichuan" tvg-id="达州新闻综合" tvg-name="达州新闻综合" tvg-logo="http://120.33.232.246:5000/logo-cache/2bae4979867fdc962925.png?v=1798241561864&from=source" x-bitrate="6559kbps" x-resolution="1920x1080" group-title="新闻财经",达州新闻综合【四川】
 http://120.33.232.246:5000/proxy/sichuan-cities-dztv1.m3u8
-#EXTINF:-1 tvg-id="达州新闻综合" tvg-name="达州新闻综合" tvg-logo="http://43.155.30.104:31524/logo-cache/2bae4979867fdc962925.png?v=1798650278867&from=source" x-bitrate="6486kbps" x-resolution="1920x1080" group-title="新闻财经",达州新闻综合【四川】
+#EXTINF:-1 x-q="1|37|D|0|0|13|community|3255|sichuan" tvg-id="达州新闻综合" tvg-name="达州新闻综合" tvg-logo="http://43.155.30.104:31524/logo-cache/2bae4979867fdc962925.png?v=1798650278867&from=source" x-bitrate="6486kbps" x-resolution="1920x1080" group-title="新闻财经",达州新闻综合【四川】
 http://43.155.30.104:31524/proxy/sichuan-cities-dztv1.m3u8
-#EXTINF:-1 tvg-id="凉山新闻综合" tvg-name="凉山新闻综合" tvg-logo="http://45.114.109.148:1905/logo-cache/e1513b017ad0f38989f9.jpg?v=1798487551372&from=source" x-bitrate="1657kbps" x-resolution="720x404" group-title="新闻财经",凉山新闻综合【四川】
-http://45.114.109.148:1905/proxy/sichuan-cities-lstv1.m3u8
-#EXTINF:-1 tvg-id="凉山新闻综合" tvg-name="凉山新闻综合" tvg-logo="http://1.14.201.195:1905/logo-cache/e1513b017ad0f38989f9.jpg?v=1798582149981&from=source" x-bitrate="1593kbps" x-resolution="720x404" group-title="新闻财经",凉山新闻综合【四川】
-http://1.14.201.195:1905/proxy/sichuan-cities-lstv1.m3u8
-#EXTINF:-1 tvg-id="凉山新闻综合" tvg-name="凉山新闻综合" tvg-logo="http://39.108.121.82:7004/logo-cache/e1513b017ad0f38989f9.jpg?v=1798560600935&from=source" x-bitrate="1656kbps" x-resolution="720x404" group-title="新闻财经",凉山新闻综合【四川】
-http://39.108.121.82:7004/proxy/sichuan-cities-lstv1.m3u8
-#EXTINF:-1 tvg-id="凉山新闻综合" tvg-name="凉山新闻综合" tvg-logo="http://201.5.97.247:1905/logo-cache/e1513b017ad0f38989f9.jpg?v=1798487551372&from=source" x-bitrate="1709kbps" x-resolution="720x404" group-title="新闻财经",凉山新闻综合【四川】
+#EXTINF:-1 x-q="1|68|C|8|0|13|community|604|sichuan" tvg-id="凉山新闻综合" tvg-name="凉山新闻综合" tvg-logo="http://201.5.97.247:1905/logo-cache/e1513b017ad0f38989f9.jpg?v=1798487551372&from=source" x-bitrate="1709kbps" x-resolution="720x404" group-title="新闻财经",凉山新闻综合【四川】
 http://201.5.97.247:1905/proxy/sichuan-cities-lstv1.m3u8
-#EXTINF:-1 tvg-id="凉山新闻综合" tvg-name="凉山新闻综合" tvg-logo="http://106.54.17.86:1905/logo-cache/e1513b017ad0f38989f9.jpg?v=1798632497408&from=source" x-bitrate="1661kbps" x-resolution="720x404" group-title="新闻财经",凉山新闻综合【四川】
-http://106.54.17.86:1905/proxy/sichuan-cities-lstv1.m3u8
-#EXTINF:-1 tvg-id="凉山新闻综合" tvg-name="凉山新闻综合" tvg-logo="http://a.shushan.win:1905/logo-cache/e1513b017ad0f38989f9.jpg?v=1797549218615&from=source" x-bitrate="1700kbps" x-resolution="720x404" group-title="新闻财经",凉山新闻综合【四川】
-http://a.shushan.win:1905/proxy/sichuan-cities-lstv1.m3u8
-#EXTINF:-1 tvg-id="凉山新闻综合" tvg-name="凉山新闻综合" tvg-logo="http://116.230.255.241:4010/logo-cache/e1513b017ad0f38989f9.jpg?v=1798473024382&from=source" x-bitrate="1621kbps" x-resolution="720x404" group-title="新闻财经",凉山新闻综合【四川】
+#EXTINF:-1 x-q="1|68|C|8|0|13|community|769|sichuan" tvg-id="凉山新闻综合" tvg-name="凉山新闻综合" tvg-logo="http://39.108.121.82:7004/logo-cache/e1513b017ad0f38989f9.jpg?v=1798560600935&from=source" x-bitrate="1656kbps" x-resolution="720x404" group-title="新闻财经",凉山新闻综合【四川】
+http://39.108.121.82:7004/proxy/sichuan-cities-lstv1.m3u8
+#EXTINF:-1 x-q="1|68|C|8|0|13|community|995|sichuan" tvg-id="凉山新闻综合" tvg-name="凉山新闻综合" tvg-logo="http://1.14.201.195:1905/logo-cache/e1513b017ad0f38989f9.jpg?v=1798582149981&from=source" x-bitrate="1593kbps" x-resolution="720x404" group-title="新闻财经",凉山新闻综合【四川】
+http://1.14.201.195:1905/proxy/sichuan-cities-lstv1.m3u8
+#EXTINF:-1 x-q="1|65|C|8|0|13|community|1454|sichuan" tvg-id="凉山新闻综合" tvg-name="凉山新闻综合" tvg-logo="http://45.114.109.148:1905/logo-cache/e1513b017ad0f38989f9.jpg?v=1798487551372&from=source" x-bitrate="1657kbps" x-resolution="720x404" group-title="新闻财经",凉山新闻综合【四川】
+http://45.114.109.148:1905/proxy/sichuan-cities-lstv1.m3u8
+#EXTINF:-1 x-q="1|43|D|0|0|13|community|803|sichuan" tvg-id="凉山新闻综合" tvg-name="凉山新闻综合" tvg-logo="http://116.230.255.241:4010/logo-cache/e1513b017ad0f38989f9.jpg?v=1798473024382&from=source" x-bitrate="1621kbps" x-resolution="720x404" group-title="新闻财经",凉山新闻综合【四川】
 http://116.230.255.241:4010/proxy/sichuan-cities-lstv1.m3u8
-#EXTINF:-1 tvg-id="凉山新闻综合" tvg-name="凉山新闻综合" tvg-logo="http://45.114.109.132:1905/logo-cache/e1513b017ad0f38989f9.jpg?v=1798487551372&from=source" x-bitrate="1630kbps" x-resolution="720x404" group-title="新闻财经",凉山新闻综合【四川】
+#EXTINF:-1 x-q="1|43|D|0|0|13|community|891|sichuan" tvg-id="凉山新闻综合" tvg-name="凉山新闻综合" tvg-logo="http://45.114.109.132:1905/logo-cache/e1513b017ad0f38989f9.jpg?v=1798487551372&from=source" x-bitrate="1630kbps" x-resolution="720x404" group-title="新闻财经",凉山新闻综合【四川】
 http://45.114.109.132:1905/proxy/sichuan-cities-lstv1.m3u8
-#EXTINF:-1 tvg-id="凉山新闻综合" tvg-name="凉山新闻综合" tvg-logo="http://43.155.30.104:31524/logo-cache/e1513b017ad0f38989f9.jpg?v=1798592678933&from=source" x-bitrate="1494kbps" x-resolution="720x404" group-title="新闻财经",凉山新闻综合【四川】
-http://43.155.30.104:31524/proxy/sichuan-cities-lstv1.m3u8
-#EXTINF:-1 tvg-id="凉山新闻综合" tvg-name="凉山新闻综合" tvg-logo="https://tv.ygo233.top/logo-cache/e1513b017ad0f38989f9.jpg?v=1798442971972&from=source" x-bitrate="1593kbps" x-resolution="720x404" group-title="新闻财经",凉山新闻综合【四川】
-https://tv.ygo233.top/proxy/sichuan-cities-lstv1.m3u8
-#EXTINF:-1 tvg-id="凉山新闻综合" tvg-name="凉山新闻综合" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/e1513b017ad0f38989f9.jpg?v=1798387814315&from=source" x-bitrate="1492kbps" x-resolution="720x404" group-title="新闻财经",凉山新闻综合【四川】
-http://ytwwtp.vicp.net:1905/proxy/sichuan-cities-lstv1.m3u8
-#EXTINF:-1 tvg-id="凉山新闻综合" tvg-name="凉山新闻综合" tvg-logo="http://114.66.28.184:28804/logo-cache/e1513b017ad0f38989f9.jpg?v=1798265323164&from=source" x-bitrate="1574kbps" x-resolution="720x404" group-title="新闻财经",凉山新闻综合【四川】
+#EXTINF:-1 x-q="1|43|D|0|0|13|community|907|sichuan" tvg-id="凉山新闻综合" tvg-name="凉山新闻综合" tvg-logo="http://114.66.28.184:28804/logo-cache/e1513b017ad0f38989f9.jpg?v=1798265323164&from=source" x-bitrate="1574kbps" x-resolution="720x404" group-title="新闻财经",凉山新闻综合【四川】
 http://114.66.28.184:28804/proxy/sichuan-cities-lstv1.m3u8
-#EXTINF:-1 tvg-id="凉山新闻综合" tvg-name="凉山新闻综合" tvg-logo="http://120.33.232.246:5000/logo-cache/e1513b017ad0f38989f9.jpg?v=1798241561864&from=source" x-bitrate="1702kbps" x-resolution="720x404" group-title="新闻财经",凉山新闻综合【四川】
+#EXTINF:-1 x-q="1|43|D|0|0|13|community|890|sichuan" tvg-id="凉山新闻综合" tvg-name="凉山新闻综合" tvg-logo="http://119.3.157.228:1905/logo-cache/e1513b017ad0f38989f9.jpg?v=1798387814087&from=source" x-bitrate="1497kbps" x-resolution="720x404" group-title="新闻财经",凉山新闻综合【四川】
+http://119.3.157.228:1905/proxy/sichuan-cities-lstv1.m3u8
+#EXTINF:-1 x-q="1|40|D|0|0|13|community|1001|sichuan" tvg-id="凉山新闻综合" tvg-name="凉山新闻综合" tvg-logo="http://a.shushan.win:1905/logo-cache/e1513b017ad0f38989f9.jpg?v=1797549218615&from=source" x-bitrate="1700kbps" x-resolution="720x404" group-title="新闻财经",凉山新闻综合【四川】
+http://a.shushan.win:1905/proxy/sichuan-cities-lstv1.m3u8
+#EXTINF:-1 x-q="1|40|D|0|0|13|community|1044|sichuan" tvg-id="凉山新闻综合" tvg-name="凉山新闻综合" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/e1513b017ad0f38989f9.jpg?v=1798387814315&from=source" x-bitrate="1616kbps" x-resolution="720x404" group-title="新闻财经",凉山新闻综合【四川】
+http://ytwwtp.vicp.net:1905/proxy/sichuan-cities-lstv1.m3u8
+#EXTINF:-1 x-q="1|40|D|0|0|13|community|1811|sichuan" tvg-id="凉山新闻综合" tvg-name="凉山新闻综合" tvg-logo="https://tv.ygo233.top/logo-cache/e1513b017ad0f38989f9.jpg?v=1798442971972&from=source" x-bitrate="1593kbps" x-resolution="720x404" group-title="新闻财经",凉山新闻综合【四川】
+https://tv.ygo233.top/proxy/sichuan-cities-lstv1.m3u8
+#EXTINF:-1 x-q="1|37|D|0|0|13|community|3128|sichuan" tvg-id="凉山新闻综合" tvg-name="凉山新闻综合" tvg-logo="http://43.155.30.104:31524/logo-cache/e1513b017ad0f38989f9.jpg?v=1798592678933&from=source" x-bitrate="1494kbps" x-resolution="720x404" group-title="新闻财经",凉山新闻综合【四川】
+http://43.155.30.104:31524/proxy/sichuan-cities-lstv1.m3u8
+#EXTINF:-1 x-q="1|37|D|0|0|13|community|4991|sichuan" tvg-id="凉山新闻综合" tvg-name="凉山新闻综合" tvg-logo="http://120.33.232.246:5000/logo-cache/e1513b017ad0f38989f9.jpg?v=1798241561864&from=source" x-bitrate="1702kbps" x-resolution="720x404" group-title="新闻财经",凉山新闻综合【四川】
 http://120.33.232.246:5000/proxy/sichuan-cities-lstv1.m3u8
-#EXTINF:-1 tvg-name="绵阳新闻综合" x-bitrate="8200kbps" x-resolution="1920x1080" group-title="新闻财经",绵阳新闻综合
-http://8.138.7.223/so/tool/live/20261205082137_00025.m3u8
-#EXTINF:-1 tvg-id="绵阳新闻综合" tvg-name="绵阳新闻综合" tvg-logo="http://45.114.109.132:1905/logo-cache/ded8ba7c00388f76b2db.png?v=1798487551372&from=source" x-bitrate="1233kbps" x-resolution="1920x1080" group-title="新闻财经",绵阳新闻综合【四川】
-http://45.114.109.132:1905/relay/sichuan-cities-mytv1.m3u8
-#EXTINF:-1 tvg-id="绵阳新闻综合" tvg-name="绵阳新闻综合" tvg-logo="http://39.108.121.82:7004/logo-cache/ded8ba7c00388f76b2db.png?v=1798560600935&from=source" x-bitrate="1037kbps" x-resolution="1920x1080" group-title="新闻财经",绵阳新闻综合【四川】
-http://39.108.121.82:7004/relay/sichuan-cities-mytv1.m3u8
-#EXTINF:-1 tvg-id="绵阳新闻综合" tvg-name="绵阳新闻综合" tvg-logo="http://116.230.255.241:4010/logo-cache/ded8ba7c00388f76b2db.png?v=1798473024382&from=source" x-bitrate="1380kbps" x-resolution="1920x1080" group-title="新闻财经",绵阳新闻综合【四川】
-http://116.230.255.241:4010/relay/sichuan-cities-mytv1.m3u8
-#EXTINF:-1 tvg-id="绵阳新闻综合" tvg-name="绵阳新闻综合" tvg-logo="http://43.155.30.104:31524/logo-cache/ded8ba7c00388f76b2db.png?v=1798419883849&from=source" x-bitrate="1058kbps" x-resolution="1920x1080" group-title="新闻财经",绵阳新闻综合【四川】
-http://43.155.30.104:31524/relay/sichuan-cities-mytv1.m3u8
-#EXTINF:-1 tvg-id="绵阳新闻综合" tvg-name="绵阳新闻综合" tvg-logo="http://201.5.97.247:1905/logo-cache/ded8ba7c00388f76b2db.png?v=1798487551372&from=source" x-bitrate="1304kbps" x-resolution="1920x1080" group-title="新闻财经",绵阳新闻综合【四川】
+#EXTINF:-1 x-q="1|47|D|1|0|9|community|526|sichuan" tvg-id="绵阳新闻综合" tvg-name="绵阳新闻综合" tvg-logo="http://201.5.97.247:1905/logo-cache/ded8ba7c00388f76b2db.png?v=1798487551372&from=source" x-bitrate="1304kbps" x-resolution="1920x1080" group-title="新闻财经",绵阳新闻综合【四川】
 http://201.5.97.247:1905/relay/sichuan-cities-mytv1.m3u8
-#EXTINF:-1 tvg-id="绵阳新闻综合" tvg-name="绵阳新闻综合" tvg-logo="http://114.66.28.184:28804/logo-cache/ded8ba7c00388f76b2db.png?v=1798265323164&from=source" x-bitrate="1215kbps" x-resolution="1920x1080" group-title="新闻财经",绵阳新闻综合【四川】
+#EXTINF:-1 x-q="1|40|D|0|0|9|community|1236|sichuan" tvg-id="绵阳新闻综合" tvg-name="绵阳新闻综合" tvg-logo="http://45.114.109.148:1905/logo-cache/ded8ba7c00388f76b2db.png?v=1798487551372&from=source" x-bitrate="844kbps" x-resolution="1920x1080" group-title="新闻财经",绵阳新闻综合【四川】
+http://45.114.109.148:1905/relay/sichuan-cities-mytv1.m3u8
+#EXTINF:-1 x-q="1|40|D|0|0|9|community|1238|sichuan" tvg-id="绵阳新闻综合" tvg-name="绵阳新闻综合" tvg-logo="http://1.14.201.195:1905/logo-cache/ded8ba7c00388f76b2db.png?v=1798582149981&from=source" x-bitrate="638kbps" x-resolution="1920x1080" group-title="新闻财经",绵阳新闻综合【四川】
+http://1.14.201.195:1905/relay/sichuan-cities-mytv1.m3u8
+#EXTINF:-1 x-q="1|37|D|0|0|9|community|2214|sichuan" tvg-id="绵阳新闻综合" tvg-name="绵阳新闻综合" tvg-logo="http://116.230.255.241:4010/logo-cache/ded8ba7c00388f76b2db.png?v=1798473024382&from=source" x-bitrate="1380kbps" x-resolution="1920x1080" group-title="新闻财经",绵阳新闻综合【四川】
+http://116.230.255.241:4010/relay/sichuan-cities-mytv1.m3u8
+#EXTINF:-1 x-q="1|40|D|0|0|9|community|1504|sichuan" tvg-id="绵阳新闻综合" tvg-name="绵阳新闻综合" tvg-logo="http://a.shushan.win:1905/logo-cache/ded8ba7c00388f76b2db.png?v=1797549218615&from=source" x-bitrate="1801kbps" x-resolution="1920x1080" group-title="新闻财经",绵阳新闻综合【四川】
+http://a.shushan.win:1905/relay/sichuan-cities-mytv1.m3u8
+#EXTINF:-1 x-q="1|37|D|0|0|9|community|2774|sichuan" tvg-id="绵阳新闻综合" tvg-name="绵阳新闻综合" tvg-logo="http://106.54.17.86:1905/logo-cache/ded8ba7c00388f76b2db.png?v=1798632497408&from=source" x-bitrate="1567kbps" x-resolution="1920x1080" group-title="新闻财经",绵阳新闻综合【四川】
+http://106.54.17.86:1905/relay/sichuan-cities-mytv1.m3u8
+#EXTINF:-1 x-q="1|37|D|0|0|9|community|2610|sichuan" tvg-id="绵阳新闻综合" tvg-name="绵阳新闻综合" tvg-logo="http://43.155.30.104:31524/logo-cache/ded8ba7c00388f76b2db.png?v=1798419883849&from=source" x-bitrate="1058kbps" x-resolution="1920x1080" group-title="新闻财经",绵阳新闻综合【四川】
+http://43.155.30.104:31524/relay/sichuan-cities-mytv1.m3u8
+#EXTINF:-1 x-q="1|37|D|0|0|9|community|3400|sichuan" tvg-id="绵阳新闻综合" tvg-name="绵阳新闻综合" tvg-logo="http://114.66.28.184:28804/logo-cache/ded8ba7c00388f76b2db.png?v=1798265323164&from=source" x-bitrate="1215kbps" x-resolution="1920x1080" group-title="新闻财经",绵阳新闻综合【四川】
 http://114.66.28.184:28804/relay/sichuan-cities-mytv1.m3u8
-#EXTINF:-1 tvg-id="绵阳新闻综合" tvg-name="绵阳新闻综合" tvg-logo="https://tv.ygo233.top/logo-cache/ded8ba7c00388f76b2db.png?v=1798442971972&from=source" x-bitrate="1531kbps" x-resolution="1920x1080" group-title="新闻财经",绵阳新闻综合【四川】
-https://tv.ygo233.top/relay/sichuan-cities-mytv1.m3u8
-#EXTINF:-1 tvg-id="攀枝花新闻综合" tvg-name="攀枝花新闻综合" tvg-logo="http://1.14.201.195:1905/logo-cache/1893e08b130d463752e2.png?v=1798582149981&from=source" x-bitrate="4376kbps" x-resolution="1920x1080" group-title="新闻财经",攀枝花新闻综合【四川】
-http://1.14.201.195:1905/relay/sichuan-cities-pzhtv1.m3u8
-#EXTINF:-1 tvg-id="攀枝花新闻综合" tvg-name="攀枝花新闻综合" tvg-logo="http://106.54.17.86:1905/logo-cache/1893e08b130d463752e2.png?v=1798632497408&from=source" x-bitrate="4429kbps" x-resolution="1920x1080" group-title="新闻财经",攀枝花新闻综合【四川】
+#EXTINF:-1 x-q="1|37|D|0|0|9|community|5611|sichuan" tvg-id="绵阳新闻综合" tvg-name="绵阳新闻综合" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/ded8ba7c00388f76b2db.png?v=1798387814315&from=source" x-bitrate="638kbps" x-resolution="1920x1080" group-title="新闻财经",绵阳新闻综合【四川】
+http://ytwwtp.vicp.net:1905/relay/sichuan-cities-mytv1.m3u8
+#EXTINF:-1 x-q="1|45|D|0|1|4|community|1649|sichuan" tvg-id="攀枝花新闻综合" tvg-name="攀枝花新闻综合" tvg-logo="http://106.54.17.86:1905/logo-cache/1893e08b130d463752e2.png?v=1798632497408&from=source" x-bitrate="4429kbps" x-resolution="1920x1080" group-title="新闻财经",攀枝花新闻综合【四川】
 http://106.54.17.86:1905/relay/sichuan-cities-pzhtv1.m3u8
-#EXTINF:-1 tvg-id="攀枝花新闻综合" tvg-name="攀枝花新闻综合" tvg-logo="http://120.33.232.246:5000/logo-cache/1893e08b130d463752e2.png?v=1798241561864&from=source" x-bitrate="4376kbps" x-resolution="1920x1080" group-title="新闻财经",攀枝花新闻综合【四川】
-http://120.33.232.246:5000/relay/sichuan-cities-pzhtv1.m3u8
-#EXTINF:-1 tvg-id="攀枝花新闻综合" tvg-name="攀枝花新闻综合" tvg-logo="https://tv.ygo233.top/logo-cache/1893e08b130d463752e2.png?v=1798442971972&from=source" x-bitrate="4376kbps" x-resolution="1920x1080" group-title="新闻财经",攀枝花新闻综合【四川】
+#EXTINF:-1 x-q="1|42|D|0|1|4|community|2201|sichuan" tvg-id="攀枝花新闻综合" tvg-name="攀枝花新闻综合" tvg-logo="https://tv.ygo233.top/logo-cache/1893e08b130d463752e2.png?v=1798442971972&from=source" x-bitrate="4461kbps" x-resolution="1920x1080" group-title="新闻财经",攀枝花新闻综合【四川】
 https://tv.ygo233.top/relay/sichuan-cities-pzhtv1.m3u8
-#EXTINF:-1 tvg-name="四川科教" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E7%A7%91%E6%95%99.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",四川科教
+#EXTINF:-1 x-q="1|42|D|0|1|4|community|2309|sichuan" tvg-id="攀枝花新闻综合" tvg-name="攀枝花新闻综合" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/1893e08b130d463752e2.png?v=1798387814315&from=source" x-bitrate="4383kbps" x-resolution="1920x1080" group-title="新闻财经",攀枝花新闻综合【四川】
+http://ytwwtp.vicp.net:1905/relay/sichuan-cities-pzhtv1.m3u8
+#EXTINF:-1 x-q="1|42|D|0|1|4|community|2415|sichuan" tvg-id="攀枝花新闻综合" tvg-name="攀枝花新闻综合" tvg-logo="http://39.108.121.82:7004/logo-cache/1893e08b130d463752e2.png?v=1798560600935&from=source" x-bitrate="4383kbps" x-resolution="1920x1080" group-title="新闻财经",攀枝花新闻综合【四川】
+http://39.108.121.82:7004/relay/sichuan-cities-pzhtv1.m3u8
+#EXTINF:-1 x-q="1|73|B|8|1|8|community|859|sichuan" tvg-id="四川科教" tvg-name="四川科教" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E7%A7%91%E6%95%99.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",四川科教
 http://171.213.229.39:8188/udp/239.94.0.76:5140
-#EXTINF:-1 tvg-name="四川科教" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E7%A7%91%E6%95%99.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",四川科教
-http://171.213.220.79:8188/udp/239.94.0.76:5140
-#EXTINF:-1 tvg-name="四川科教" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E7%A7%91%E6%95%99.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",四川科教
+#EXTINF:-1 x-q="1|68|C|5|1|8|community|666|sichuan" tvg-id="四川科教" tvg-name="四川科教" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E7%A7%91%E6%95%99.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",四川科教
 http://171.213.234.153:8188/udp/239.94.0.76:5140
-#EXTINF:-1 tvg-name="四川科教" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E7%A7%91%E6%95%99.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",四川科教
+#EXTINF:-1 x-q="1|68|C|5|1|8|community|874|sichuan" tvg-id="四川科教" tvg-name="四川科教" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E7%A7%91%E6%95%99.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",四川科教
 http://171.213.239.151:8188/udp/239.94.0.76:5140
-#EXTINF:-1 tvg-name="四川科教" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E7%A7%91%E6%95%99.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",四川科教
+#EXTINF:-1 x-q="1|45|D|0|1|8|community|1086|sichuan" tvg-id="四川科教" tvg-name="四川科教" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E7%A7%91%E6%95%99.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",四川科教
 http://171.213.233.137:8188/udp/239.94.0.76:5140
-#EXTINF:-1 tvg-id="四川科教" tvg-name="四川科教" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E7%A7%91%E6%95%99.png" x-bitrate="3229kbps" x-resolution="1280x720" group-title="新闻财经",四川科教
-http://182.150.115.21:8030/pcgacg/pcgacg_0.m3u8
-#EXTINF:-1 tvg-name="四川科教" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E7%A7%91%E6%95%99.png" group-title="新闻财经",四川科教
+#EXTINF:-1 x-q="1|45|D|0|1|8|community|1106|sichuan" tvg-id="四川科教" tvg-name="四川科教频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E7%A7%91%E6%95%99.png" x-bitrate="3112kbps" x-resolution="1280x720" group-title="新闻财经",四川科教
+http://45.192.97.170:8880/play/6387.m3u8
+#EXTINF:-1 x-q="1|48|D|0|1|8|community|689|sichuan" tvg-id="四川科教" tvg-name="四川科教" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E7%A7%91%E6%95%99.png" group-title="新闻财经",四川科教
+http://171.213.181.190:4022/udp/239.94.0.76:5140
+#EXTINF:-1 x-q="1|42|D|0|1|8|community|2835|sichuan" tvg-id="四川科教" tvg-name="四川科教" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E7%A7%91%E6%95%99.png" x-bitrate="8200kbps" x-resolution="1920x1080" group-title="新闻财经",四川科教
+http://8.138.7.223/【公众号：榴芒电视】/四川科教.m3u8
+#EXTINF:-1 x-q="1|42|D|0|1|8|community|2417|sichuan" tvg-id="四川科教" tvg-name="四川科教" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E7%A7%91%E6%95%99.png" group-title="新闻财经",四川科教
 http://171.213.144.15:4022/udp/239.94.0.76:5140
-#EXTINF:-1 tvg-name="四川科教频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%9B%9B%E5%B7%9D%E7%A7%91%E6%95%99.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",四川科教频道
+#EXTINF:-1 x-q="1|54|D|4|0|1|community|663|sichuan" tvg-name="四川科教频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%9B%9B%E5%B7%9D%E7%A7%91%E6%95%99.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",四川科教频道
 http://xmzj.f3322.net:8188/udp/239.94.0.76:5140
-#EXTINF:-1 tvg-name="四川科教频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%9B%9B%E5%B7%9D%E7%A7%91%E6%95%99.png" x-bitrate="8200kbps" x-resolution="1920x1080" group-title="新闻财经",四川科教频道
-http://8.138.7.223/%E3%80%90%E5%85%AC%E4%BC%97%E5%8F%B7%EF%BC%9A%E6%A6%B4%E8%8A%92%E7%94%B5%E8%A7%86%E3%80%91/%E5%9B%9B%E5%B7%9D%E7%A7%91%E6%95%99.m3u8
-#EXTINF:-1 tvg-name="四川新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E6%96%B0%E9%97%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",四川新闻
-http://171.213.220.79:8188/udp/239.94.0.72:5140
-#EXTINF:-1 tvg-name="四川新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E6%96%B0%E9%97%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",四川新闻
-http://171.213.181.190:4022/udp/239.94.0.72:5140
-#EXTINF:-1 tvg-name="四川新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E6%96%B0%E9%97%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",四川新闻
+#EXTINF:-1 x-q="1|73|B|8|1|7|community|646|sichuan" tvg-id="四川新闻" tvg-name="四川新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E6%96%B0%E9%97%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",四川新闻
 http://171.213.229.39:8188/udp/239.94.0.72:5140
-#EXTINF:-1 tvg-name="四川新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E6%96%B0%E9%97%BB.png" group-title="新闻财经",四川新闻
+#EXTINF:-1 x-q="1|70|B|8|1|7|community|1368|sichuan" tvg-id="四川新闻" tvg-name="四川新闻频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E6%96%B0%E9%97%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",四川新闻
+http://171.213.181.190:4022/udp/239.94.0.72:5140
+#EXTINF:-1 x-q="1|70|B|8|1|7|community|1516|sichuan" tvg-id="四川新闻" tvg-name="四川新闻频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E6%96%B0%E9%97%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",四川新闻
+http://171.213.220.79:8188/udp/239.94.0.72:5140
+#EXTINF:-1 x-q="1|68|C|5|1|7|community|669|sichuan" tvg-id="四川新闻" tvg-name="四川新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E6%96%B0%E9%97%BB.png" group-title="新闻财经",四川新闻
 http://171.213.239.151:8188/udp/239.94.0.72:5140
-#EXTINF:-1 tvg-name="四川新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E6%96%B0%E9%97%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",四川新闻
+#EXTINF:-1 x-q="1|61|C|4|1|7|community|1990|sichuan" tvg-id="四川新闻" tvg-name="四川新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E6%96%B0%E9%97%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",四川新闻
 http://171.213.233.137:8188/udp/239.94.0.72:5140
-#EXTINF:-1 tvg-name="四川新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E6%96%B0%E9%97%BB.png" group-title="新闻财经",四川新闻
+#EXTINF:-1 x-q="1|48|D|0|1|7|community|654|sichuan" tvg-id="四川新闻" tvg-name="四川新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E6%96%B0%E9%97%BB.png" x-resolution="1920x1080" group-title="新闻财经",四川新闻
 http://171.213.234.153:8188/udp/239.94.0.72:5140
-#EXTINF:-1 tvg-name="四川新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E6%96%B0%E9%97%BB.png" group-title="新闻财经",四川新闻
+#EXTINF:-1 x-q="1|48|D|0|1|7|community|652|sichuan" tvg-id="四川新闻" tvg-name="四川新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E6%96%B0%E9%97%BB.png" group-title="新闻财经",四川新闻
 http://171.213.144.15:4022/udp/239.94.0.72:5140
-#EXTINF:-1 tvg-name="四川新闻频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",四川新闻频道
+#EXTINF:-1 x-q="1|63|C|5|0|2|community|673|sichuan" tvg-name="四川新闻频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",四川新闻频道
 http://ddns.55682750.xyz:18888/udp/239.94.0.72:5140
-#EXTINF:-1 tvg-name="四川新闻频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",四川新闻频道
+#EXTINF:-1 x-q="1|43|D|0|0|2|community|674|sichuan" tvg-name="四川新闻频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",四川新闻频道
 http://xmzj.f3322.net:8188/udp/239.94.0.72:5140
-#EXTINF:-1 tvg-id="雅安新闻综合" tvg-name="雅安新闻综合" tvg-logo="http://1.14.201.195:1905/logo-cache/17a642e851e29633aaf3.png?v=1798582149981&from=source" x-bitrate="2293kbps" x-resolution="1920x1080" group-title="新闻财经",雅安新闻综合【四川】
-http://1.14.201.195:1905/relay/sichuan-cities-yatv1.m3u8
-#EXTINF:-1 tvg-id="雅安新闻综合" tvg-name="雅安新闻综合" tvg-logo="http://106.54.17.86:1905/logo-cache/17a642e851e29633aaf3.png?v=1798632497408&from=source" x-bitrate="2293kbps" x-resolution="1920x1080" group-title="新闻财经",雅安新闻综合【四川】
+#EXTINF:-1 x-q="1|65|C|8|0|10|community|1245|sichuan" tvg-id="雅安新闻综合" tvg-name="雅安新闻综合" tvg-logo="http://106.54.17.86:1905/logo-cache/17a642e851e29633aaf3.png?v=1798632497408&from=source" x-bitrate="2293kbps" x-resolution="1920x1080" group-title="新闻财经",雅安新闻综合【四川】
 http://106.54.17.86:1905/relay/sichuan-cities-yatv1.m3u8
-#EXTINF:-1 tvg-id="雅安新闻综合" tvg-name="雅安新闻综合" tvg-logo="http://43.155.30.104:31524/logo-cache/17a642e851e29633aaf3.png?v=1798592678933&from=source" x-bitrate="2293kbps" x-resolution="1920x1080" group-title="新闻财经",雅安新闻综合【四川】
-http://43.155.30.104:31524/relay/sichuan-cities-yatv1.m3u8
-#EXTINF:-1 tvg-id="雅安新闻综合" tvg-name="雅安新闻综合" tvg-logo="http://45.114.109.148:1905/logo-cache/17a642e851e29633aaf3.png?v=1798487551372&from=source" x-bitrate="2293kbps" x-resolution="1920x1080" group-title="新闻财经",雅安新闻综合【四川】
-http://45.114.109.148:1905/relay/sichuan-cities-yatv1.m3u8
-#EXTINF:-1 tvg-id="雅安新闻综合" tvg-name="雅安新闻综合" tvg-logo="http://39.108.121.82:7004/logo-cache/17a642e851e29633aaf3.png?v=1798560600935&from=source" x-bitrate="2293kbps" x-resolution="1920x1080" group-title="新闻财经",雅安新闻综合【四川】
-http://39.108.121.82:7004/relay/sichuan-cities-yatv1.m3u8
-#EXTINF:-1 tvg-id="雅安新闻综合" tvg-name="雅安新闻综合" tvg-logo="http://116.230.255.241:4010/logo-cache/17a642e851e29633aaf3.png?v=1798473024382&from=source" x-bitrate="2293kbps" x-resolution="1920x1080" group-title="新闻财经",雅安新闻综合【四川】
-http://116.230.255.241:4010/relay/sichuan-cities-yatv1.m3u8
-#EXTINF:-1 tvg-id="雅安新闻综合" tvg-name="雅安新闻综合" tvg-logo="https://tv.ygo233.top/logo-cache/17a642e851e29633aaf3.png?v=1798442971972&from=source" x-bitrate="2293kbps" x-resolution="1920x1080" group-title="新闻财经",雅安新闻综合【四川】
-https://tv.ygo233.top/relay/sichuan-cities-yatv1.m3u8
-#EXTINF:-1 tvg-id="雅安新闻综合" tvg-name="雅安新闻综合" tvg-logo="http://a.shushan.win:1905/logo-cache/17a642e851e29633aaf3.png?v=1797549218615&from=source" x-bitrate="2293kbps" x-resolution="1920x1080" group-title="新闻财经",雅安新闻综合【四川】
+#EXTINF:-1 x-q="1|65|C|8|0|10|community|1793|sichuan" tvg-id="雅安新闻综合" tvg-name="雅安新闻综合" tvg-logo="http://1.14.201.195:1905/logo-cache/17a642e851e29633aaf3.png?v=1798582149981&from=source" x-bitrate="2293kbps" x-resolution="1920x1080" group-title="新闻财经",雅安新闻综合【四川】
+http://1.14.201.195:1905/relay/sichuan-cities-yatv1.m3u8
+#EXTINF:-1 x-q="1|43|D|0|0|10|community|993|sichuan" tvg-id="雅安新闻综合" tvg-name="雅安新闻综合" tvg-logo="http://a.shushan.win:1905/logo-cache/17a642e851e29633aaf3.png?v=1797549218615&from=source" x-bitrate="2293kbps" x-resolution="1920x1080" group-title="新闻财经",雅安新闻综合【四川】
 http://a.shushan.win:1905/relay/sichuan-cities-yatv1.m3u8
-#EXTINF:-1 tvg-id="雅安新闻综合" tvg-name="雅安新闻综合" tvg-logo="http://45.114.109.132:1905/logo-cache/17a642e851e29633aaf3.png?v=1798487551372&from=source" x-bitrate="2293kbps" x-resolution="1920x1080" group-title="新闻财经",雅安新闻综合【四川】
+#EXTINF:-1 x-q="1|40|D|0|0|10|community|1208|sichuan" tvg-id="雅安新闻综合" tvg-name="雅安新闻综合" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/17a642e851e29633aaf3.png?v=1798387814315&from=source" x-bitrate="2293kbps" x-resolution="1920x1080" group-title="新闻财经",雅安新闻综合【四川】
+http://ytwwtp.vicp.net:1905/relay/sichuan-cities-yatv1.m3u8
+#EXTINF:-1 x-q="1|40|D|0|0|10|community|1468|sichuan" tvg-id="雅安新闻综合" tvg-name="雅安新闻综合" tvg-logo="http://45.114.109.132:1905/logo-cache/17a642e851e29633aaf3.png?v=1798487551372&from=source" x-bitrate="2293kbps" x-resolution="1920x1080" group-title="新闻财经",雅安新闻综合【四川】
 http://45.114.109.132:1905/relay/sichuan-cities-yatv1.m3u8
-#EXTINF:-1 tvg-id="雅安新闻综合" tvg-name="雅安新闻综合" tvg-logo="http://120.33.232.246:5000/logo-cache/17a642e851e29633aaf3.png?v=1798241561864&from=source" x-bitrate="2293kbps" x-resolution="1920x1080" group-title="新闻财经",雅安新闻综合【四川】
-http://120.33.232.246:5000/relay/sichuan-cities-yatv1.m3u8
-#EXTINF:-1 tvg-id="雅安新闻综合" tvg-name="雅安新闻综合" tvg-logo="http://201.5.97.247:1905/logo-cache/17a642e851e29633aaf3.png?v=1798487551372&from=source" x-bitrate="2293kbps" x-resolution="1920x1080" group-title="新闻财经",雅安新闻综合【四川】
+#EXTINF:-1 x-q="1|40|D|0|0|10|community|1534|sichuan" tvg-id="雅安新闻综合" tvg-name="雅安新闻综合" tvg-logo="http://39.108.121.82:7004/logo-cache/17a642e851e29633aaf3.png?v=1798560600935&from=source" x-bitrate="2293kbps" x-resolution="1920x1080" group-title="新闻财经",雅安新闻综合【四川】
+http://39.108.121.82:7004/relay/sichuan-cities-yatv1.m3u8
+#EXTINF:-1 x-q="1|37|D|0|0|10|community|3713|sichuan" tvg-id="雅安新闻综合" tvg-name="雅安新闻综合" tvg-logo="http://116.230.255.241:4010/logo-cache/17a642e851e29633aaf3.png?v=1798473024382&from=source" x-bitrate="2293kbps" x-resolution="1920x1080" group-title="新闻财经",雅安新闻综合【四川】
+http://116.230.255.241:4010/relay/sichuan-cities-yatv1.m3u8
+#EXTINF:-1 x-q="1|37|D|0|0|10|community|4144|sichuan" tvg-id="雅安新闻综合" tvg-name="雅安新闻综合" tvg-logo="http://129.154.223.193:2096/logo-cache/17a642e851e29633aaf3.png?v=1794565353463&from=source" x-bitrate="2293kbps" x-resolution="1920x1080" group-title="新闻财经",雅安新闻综合【四川】
+http://129.154.223.193:2096/relay/sichuan-cities-yatv1.m3u8
+#EXTINF:-1 x-q="1|37|D|0|0|10|community|4725|sichuan" tvg-id="雅安新闻综合" tvg-name="雅安新闻综合" tvg-logo="http://201.5.97.247:1905/logo-cache/17a642e851e29633aaf3.png?v=1798487551372&from=source" x-bitrate="2293kbps" x-resolution="1920x1080" group-title="新闻财经",雅安新闻综合【四川】
 http://201.5.97.247:1905/relay/sichuan-cities-yatv1.m3u8
-#EXTINF:-1 tvg-id="雅安新闻综合" tvg-name="雅安新闻综合" tvg-logo="http://114.66.28.184:28804/logo-cache/17a642e851e29633aaf3.png?v=1798265323164&from=source" x-bitrate="2293kbps" x-resolution="1920x1080" group-title="新闻财经",雅安新闻综合【四川】
-http://114.66.28.184:28804/relay/sichuan-cities-yatv1.m3u8
-#EXTINF:-1 tvg-name="宜宾新闻综合" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",宜宾新闻综合
+#EXTINF:-1 x-q="1|37|D|0|0|10|community|3476|sichuan" tvg-id="雅安新闻综合" tvg-name="雅安新闻综合" tvg-logo="https://tv.ygo233.top/logo-cache/17a642e851e29633aaf3.png?v=1798442971972&from=source" x-bitrate="2293kbps" x-resolution="1920x1080" group-title="新闻财经",雅安新闻综合【四川】
+https://tv.ygo233.top/relay/sichuan-cities-yatv1.m3u8
+#EXTINF:-1 x-q="1|73|B|8|1|7|community|699|sichuan" tvg-id="宜宾新闻综合" tvg-name="宜宾新闻综合" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",宜宾新闻综合
 http://pp.ydcb.top:40000/udp/239.94.0.161:5140
-#EXTINF:-1 tvg-name="宜宾新闻综合" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",宜宾新闻综合
+#EXTINF:-1 x-q="1|70|B|8|1|7|community|1981|sichuan" tvg-id="宜宾新闻综合" tvg-name="宜宾新闻综合" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",宜宾新闻综合
 http://ddns.55682750.xyz:18888/udp/239.94.0.161:5140
-#EXTINF:-1 tvg-name="宜宾新闻综合" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",宜宾新闻综合
+#EXTINF:-1 x-q="1|48|D|0|1|7|community|683|sichuan" tvg-id="宜宾新闻综合" tvg-name="宜宾新闻综合" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",宜宾新闻综合
 http://xmzj.f3322.net:8188/udp/239.94.0.161:5140
-#EXTINF:-1 tvg-name="宜宾新闻综合" group-title="新闻财经",宜宾新闻综合
-http://171.213.181.190:4022/udp/239.94.0.161:5140
-#EXTINF:-1 tvg-name="宜宾新闻综合" group-title="新闻财经",宜宾新闻综合
-http://171.213.234.153:8188/udp/239.94.0.161:5140
-#EXTINF:-1 tvg-name="宜宾新闻综合" group-title="新闻财经",宜宾新闻综合
+#EXTINF:-1 x-q="1|60|C|0|1|7|community|715|sichuan|||||corrupt" tvg-id="宜宾新闻综合" tvg-name="宜宾新闻综合" group-title="新闻财经",宜宾新闻综合
 http://171.213.144.15:4022/udp/239.94.0.161:5140
-#EXTINF:-1 tvg-name="宜宾新闻综合" group-title="新闻财经",宜宾新闻综合
+#EXTINF:-1 x-q="1|48|D|0|1|7|community|735|sichuan" tvg-id="宜宾新闻综合" tvg-name="宜宾新闻综合" group-title="新闻财经",宜宾新闻综合
+http://171.213.234.153:8188/udp/239.94.0.161:5140
+#EXTINF:-1 x-q="1|48|D|0|1|7|community|804|sichuan" tvg-id="宜宾新闻综合" tvg-name="宜宾新闻综合" group-title="新闻财经",宜宾新闻综合
 http://171.213.220.79:8188/udp/239.94.0.161:5140
-#EXTINF:-1 tvg-id="资阳新闻综合" tvg-name="资阳新闻综合" tvg-logo="http://39.108.121.82:7004/logo-cache/1395cb3f083d9fbaa94a.png?v=1798560600935&from=source" x-bitrate="5659kbps" x-resolution="1920x1080" group-title="新闻财经",资阳新闻综合【四川】
-http://39.108.121.82:7004/proxy/sichuan-cities-zytv1.m3u8
-#EXTINF:-1 tvg-id="资阳新闻综合" tvg-name="资阳新闻综合" tvg-logo="http://1.14.201.195:1905/logo-cache/1395cb3f083d9fbaa94a.png?v=1798582149981&from=source" x-bitrate="3467kbps" x-resolution="1920x1080" group-title="新闻财经",资阳新闻综合【四川】
-http://1.14.201.195:1905/proxy/sichuan-cities-zytv1.m3u8
-#EXTINF:-1 tvg-id="资阳新闻综合" tvg-name="资阳新闻综合" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/1395cb3f083d9fbaa94a.png?v=1798387814315&from=source" x-bitrate="7517kbps" x-resolution="1920x1080" group-title="新闻财经",资阳新闻综合【四川】
-http://ytwwtp.vicp.net:1905/proxy/sichuan-cities-zytv1.m3u8
-#EXTINF:-1 tvg-id="资阳新闻综合" tvg-name="资阳新闻综合" tvg-logo="https://tv.ygo233.top/logo-cache/1395cb3f083d9fbaa94a.png?v=1798442971972&from=source" x-bitrate="5565kbps" x-resolution="1920x1080" group-title="新闻财经",资阳新闻综合【四川】
-https://tv.ygo233.top/proxy/sichuan-cities-zytv1.m3u8
-#EXTINF:-1 tvg-id="资阳新闻综合" tvg-name="资阳新闻综合" tvg-logo="http://116.230.255.241:4010/logo-cache/1395cb3f083d9fbaa94a.png?v=1798473024382&from=source" x-bitrate="4167kbps" x-resolution="1920x1080" group-title="新闻财经",资阳新闻综合【四川】
+#EXTINF:-1 x-q="1|48|D|0|1|7|community|826|sichuan" tvg-id="宜宾新闻综合" tvg-name="宜宾新闻综合" group-title="新闻财经",宜宾新闻综合
+http://171.213.181.190:4022/udp/239.94.0.161:5140
+#EXTINF:-1 x-q="1|40|D|0|0|9|community|1156|sichuan" tvg-id="资阳新闻综合" tvg-name="资阳新闻综合" tvg-logo="http://116.230.255.241:4010/logo-cache/1395cb3f083d9fbaa94a.png?v=1798473024382&from=source" x-bitrate="4167kbps" x-resolution="1920x1080" group-title="新闻财经",资阳新闻综合【四川】
 http://116.230.255.241:4010/proxy/sichuan-cities-zytv1.m3u8
-#EXTINF:-1 tvg-id="资阳新闻综合" tvg-name="资阳新闻综合" tvg-logo="http://43.155.30.104:31524/logo-cache/1395cb3f083d9fbaa94a.png?v=1798592678933&from=source" x-bitrate="2786kbps" x-resolution="1920x1080" group-title="新闻财经",资阳新闻综合【四川】
-http://43.155.30.104:31524/proxy/sichuan-cities-zytv1.m3u8
-#EXTINF:-1 tvg-id="资阳新闻综合" tvg-name="资阳新闻综合" tvg-logo="http://106.54.17.86:1905/logo-cache/1395cb3f083d9fbaa94a.png?v=1798632497408&from=source" x-bitrate="2684kbps" x-resolution="1920x1080" group-title="新闻财经",资阳新闻综合【四川】
+#EXTINF:-1 x-q="1|43|D|0|0|9|community|857|sichuan" tvg-id="资阳新闻综合" tvg-name="资阳新闻综合" tvg-logo="http://106.54.17.86:1905/logo-cache/1395cb3f083d9fbaa94a.png?v=1798632497408&from=source" x-bitrate="2684kbps" x-resolution="1920x1080" group-title="新闻财经",资阳新闻综合【四川】
 http://106.54.17.86:1905/proxy/sichuan-cities-zytv1.m3u8
-#EXTINF:-1 tvg-id="资阳新闻综合" tvg-name="资阳新闻综合" tvg-logo="http://114.66.28.184:28804/logo-cache/1395cb3f083d9fbaa94a.png?v=1798265323164&from=source" x-bitrate="1953kbps" x-resolution="1920x1080" group-title="新闻财经",资阳新闻综合【四川】
-http://114.66.28.184:28804/proxy/sichuan-cities-zytv1.m3u8
-#EXTINF:-1 tvg-id="资阳新闻综合" tvg-name="资阳新闻综合" tvg-logo="http://120.33.232.246:5000/logo-cache/1395cb3f083d9fbaa94a.png?v=1798241561864&from=source" x-bitrate="2138kbps" x-resolution="1920x1080" group-title="新闻财经",资阳新闻综合【四川】
-http://120.33.232.246:5000/proxy/sichuan-cities-zytv1.m3u8
-#EXTINF:-1 tvg-id="资阳新闻综合" tvg-name="资阳新闻综合" tvg-logo="http://a.shushan.win:1905/logo-cache/1395cb3f083d9fbaa94a.png?v=1797549218615&from=source" x-bitrate="2684kbps" x-resolution="1920x1080" group-title="新闻财经",资阳新闻综合【四川】
+#EXTINF:-1 x-q="1|40|D|0|0|9|community|1061|sichuan" tvg-id="资阳新闻综合" tvg-name="资阳新闻综合" tvg-logo="http://a.shushan.win:1905/logo-cache/1395cb3f083d9fbaa94a.png?v=1797549218615&from=source" x-bitrate="2684kbps" x-resolution="1920x1080" group-title="新闻财经",资阳新闻综合【四川】
 http://a.shushan.win:1905/proxy/sichuan-cities-zytv1.m3u8
-#EXTINF:-1 tvg-name="泸州科教生活" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",泸州科教生活
+#EXTINF:-1 x-q="1|40|D|0|0|9|community|1496|sichuan" tvg-id="资阳新闻综合" tvg-name="资阳新闻综合" tvg-logo="https://tv.ygo233.top/logo-cache/1395cb3f083d9fbaa94a.png?v=1798442971972&from=source" x-bitrate="5565kbps" x-resolution="1920x1080" group-title="新闻财经",资阳新闻综合【四川】
+https://tv.ygo233.top/proxy/sichuan-cities-zytv1.m3u8
+#EXTINF:-1 x-q="1|37|D|0|0|9|community|2124|sichuan" tvg-id="资阳新闻综合" tvg-name="资阳新闻综合" tvg-logo="http://1.14.201.195:1905/logo-cache/1395cb3f083d9fbaa94a.png?v=1798582149981&from=source" x-bitrate="3467kbps" x-resolution="1920x1080" group-title="新闻财经",资阳新闻综合【四川】
+http://1.14.201.195:1905/proxy/sichuan-cities-zytv1.m3u8
+#EXTINF:-1 x-q="1|40|D|0|0|9|community|1809|sichuan" tvg-id="资阳新闻综合" tvg-name="资阳新闻综合" tvg-logo="http://114.66.28.184:28804/logo-cache/1395cb3f083d9fbaa94a.png?v=1798265323164&from=source" x-bitrate="1953kbps" x-resolution="1920x1080" group-title="新闻财经",资阳新闻综合【四川】
+http://114.66.28.184:28804/proxy/sichuan-cities-zytv1.m3u8
+#EXTINF:-1 x-q="1|37|D|0|0|9|community|2572|sichuan" tvg-id="资阳新闻综合" tvg-name="资阳新闻综合" tvg-logo="http://39.108.121.82:7004/logo-cache/1395cb3f083d9fbaa94a.png?v=1798560600935&from=source" x-bitrate="5659kbps" x-resolution="1920x1080" group-title="新闻财经",资阳新闻综合【四川】
+http://39.108.121.82:7004/proxy/sichuan-cities-zytv1.m3u8
+#EXTINF:-1 x-q="1|37|D|0|0|9|community|2922|sichuan" tvg-id="资阳新闻综合" tvg-name="资阳新闻综合" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/1395cb3f083d9fbaa94a.png?v=1798387814315&from=source" x-bitrate="7517kbps" x-resolution="1920x1080" group-title="新闻财经",资阳新闻综合【四川】
+http://ytwwtp.vicp.net:1905/proxy/sichuan-cities-zytv1.m3u8
+#EXTINF:-1 x-q="1|37|D|0|0|9|community|4609|sichuan" tvg-id="资阳新闻综合" tvg-name="资阳新闻综合" tvg-logo="http://120.33.232.246:5000/logo-cache/1395cb3f083d9fbaa94a.png?v=1798241561864&from=source" x-bitrate="2138kbps" x-resolution="1920x1080" group-title="新闻财经",资阳新闻综合【四川】
+http://120.33.232.246:5000/proxy/sichuan-cities-zytv1.m3u8
+#EXTINF:-1 x-q="1|65|C|8|0|6|community|1786|sichuan" tvg-name="泸州科教生活" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",泸州科教生活
 http://ddns.55682750.xyz:18888/udp/239.94.0.182:5140
-#EXTINF:-1 tvg-name="泸州科教生活" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",泸州科教生活
-http://171.213.220.79:8188/udp/239.94.0.182:5140
-#EXTINF:-1 tvg-name="泸州科教生活" group-title="新闻财经",泸州科教生活
-http://171.213.181.190:4022/udp/239.94.0.182:5140
-#EXTINF:-1 tvg-name="泸州科教生活" group-title="新闻财经",泸州科教生活
+#EXTINF:-1 x-q="1|43|D|0|0|6|community|725|sichuan" tvg-name="泸州科教生活" group-title="新闻财经",泸州科教生活
+http://171.213.144.15:4022/udp/239.94.0.182:5140
+#EXTINF:-1 x-q="1|43|D|0|0|6|community|739|sichuan" tvg-name="泸州科教生活" group-title="新闻财经",泸州科教生活
 http://pp.ydcb.top:40000/udp/239.94.0.182:5140
-#EXTINF:-1 tvg-name="泸州科教生活" group-title="新闻财经",泸州科教生活
+#EXTINF:-1 x-q="1|43|D|0|0|6|community|813|sichuan" tvg-name="泸州科教生活" group-title="新闻财经",泸州科教生活
 http://xmzj.f3322.net:8188/udp/239.94.0.182:5140
-#EXTINF:-1 tvg-name="泸州新闻综合" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",泸州新闻综合
+#EXTINF:-1 x-q="1|40|D|0|0|6|community|1879|sichuan" tvg-name="泸州科教生活" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",泸州科教生活
+http://171.213.220.79:8188/udp/239.94.0.182:5140
+#EXTINF:-1 x-q="1|40|D|0|0|6|community|1487|sichuan" tvg-name="泸州科教生活" group-title="新闻财经",泸州科教生活
+http://171.213.181.190:4022/udp/239.94.0.182:5140
+#EXTINF:-1 x-q="1|73|B|8|1|6|community|695|sichuan" tvg-id="泸州新闻综合" tvg-name="泸州新闻综合" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",泸州新闻综合
 http://ddns.55682750.xyz:18888/udp/239.94.0.163:5140
-#EXTINF:-1 tvg-name="泸州新闻综合" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",泸州新闻综合
+#EXTINF:-1 x-q="1|73|B|8|1|6|community|807|sichuan" tvg-id="泸州新闻综合" tvg-name="泸州新闻综合" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",泸州新闻综合
 http://pp.ydcb.top:40000/udp/239.94.0.163:5140
-#EXTINF:-1 tvg-name="泸州新闻综合" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",泸州新闻综合
-http://171.213.181.190:4022/udp/239.94.0.163:5140
-#EXTINF:-1 tvg-name="泸州新闻综合" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",泸州新闻综合
+#EXTINF:-1 x-q="1|45|D|0|1|6|community|1032|sichuan" tvg-id="泸州新闻综合" tvg-name="泸州新闻综合" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",泸州新闻综合
 http://171.213.220.79:8188/udp/239.94.0.163:5140
-#EXTINF:-1 tvg-name="泸州新闻综合" group-title="新闻财经",泸州新闻综合
-http://171.213.144.15:4022/udp/239.94.0.163:5140
-#EXTINF:-1 tvg-name="泸州新闻综合" group-title="新闻财经",泸州新闻综合
+#EXTINF:-1 x-q="1|48|D|0|1|6|community|697|sichuan" tvg-id="泸州新闻综合" tvg-name="泸州新闻综合" group-title="新闻财经",泸州新闻综合
 http://xmzj.f3322.net:8188/udp/239.94.0.163:5140
-#EXTINF:-1 tvg-id="CDTV3" tvg-name="CDTV3" tvg-logo="http://120.33.232.246:5000/logo-cache/482de32c4a5cecfa7199.png?v=1798215015486&from=source" x-bitrate="1633kbps" x-resolution="1280x720" group-title="音乐综艺",成都都市生活【四川】
-http://120.33.232.246:5000/chengdu-cdtv3
-#EXTINF:-1 tvg-id="CDTV3" tvg-name="CDTV3" tvg-logo="http://114.66.28.184:28804/logo-cache/482de32c4a5cecfa7199.png?v=1798265323164&from=source" x-bitrate="1730kbps" x-resolution="1280x720" group-title="音乐综艺",成都都市生活【四川】
+#EXTINF:-1 x-q="1|45|D|0|1|6|community|1409|sichuan" tvg-id="泸州新闻综合" tvg-name="泸州新闻综合" group-title="新闻财经",泸州新闻综合
+http://171.213.144.15:4022/udp/239.94.0.163:5140
+#EXTINF:-1 x-q="1|42|D|0|1|6|community|5099|sichuan" tvg-id="泸州新闻综合" tvg-name="泸州新闻综合" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",泸州新闻综合
+http://171.213.181.190:4022/udp/239.94.0.163:5140
+#EXTINF:-1 x-q="1|35|D|0|0|1|community|1701|sichuan" tvg-id="CDTV3" tvg-name="CDTV3" tvg-logo="http://114.66.28.184:28804/logo-cache/482de32c4a5cecfa7199.png?v=1798265323164&from=source" x-bitrate="1767kbps" x-resolution="1280x720" group-title="音乐综艺",成都都市生活【四川】
 http://114.66.28.184:28804/chengdu-cdtv3
-#EXTINF:-1 tvg-id="达州文化生活" tvg-name="达州文化生活" tvg-logo="http://201.5.97.247:1905/logo-cache/483c6f12715086c36c7c.png?v=1798487551372&from=source" x-bitrate="6698kbps" x-resolution="1920x1080" group-title="音乐综艺",达州文化生活【四川】
-http://201.5.97.247:1905/proxy/sichuan-cities-dztv2.m3u8
-#EXTINF:-1 tvg-id="达州文化生活" tvg-name="达州文化生活" tvg-logo="http://45.114.109.148:1905/logo-cache/483c6f12715086c36c7c.png?v=1798487551372&from=source" x-bitrate="6549kbps" x-resolution="1920x1080" group-title="音乐综艺",达州文化生活【四川】
-http://45.114.109.148:1905/proxy/sichuan-cities-dztv2.m3u8
-#EXTINF:-1 tvg-id="达州文化生活" tvg-name="达州文化生活" tvg-logo="http://1.14.201.195:1905/logo-cache/483c6f12715086c36c7c.png?v=1798582149981&from=source" x-bitrate="6740kbps" x-resolution="1920x1080" group-title="音乐综艺",达州文化生活【四川】
+#EXTINF:-1 x-q="1|68|C|8|0|13|community|700|sichuan" tvg-id="达州文化生活" tvg-name="达州文化生活" tvg-logo="http://1.14.201.195:1905/logo-cache/483c6f12715086c36c7c.png?v=1798582149981&from=source" x-bitrate="6740kbps" x-resolution="1920x1080" group-title="音乐综艺",达州文化生活【四川】
 http://1.14.201.195:1905/proxy/sichuan-cities-dztv2.m3u8
-#EXTINF:-1 tvg-id="达州文化生活" tvg-name="达州文化生活" tvg-logo="http://119.3.157.228:1905/logo-cache/483c6f12715086c36c7c.png?v=1798387814087&from=source" x-bitrate="6593kbps" x-resolution="1920x1080" group-title="音乐综艺",达州文化生活【四川】
+#EXTINF:-1 x-q="1|65|C|8|0|13|community|1154|sichuan" tvg-id="达州文化生活" tvg-name="达州文化生活" tvg-logo="http://201.5.97.247:1905/logo-cache/483c6f12715086c36c7c.png?v=1798487551372&from=source" x-bitrate="6698kbps" x-resolution="1920x1080" group-title="音乐综艺",达州文化生活【四川】
+http://201.5.97.247:1905/proxy/sichuan-cities-dztv2.m3u8
+#EXTINF:-1 x-q="1|65|C|8|0|13|community|1886|sichuan" tvg-id="达州文化生活" tvg-name="达州文化生活" tvg-logo="http://119.3.157.228:1905/logo-cache/483c6f12715086c36c7c.png?v=1798387814087&from=source" x-bitrate="6593kbps" x-resolution="1920x1080" group-title="音乐综艺",达州文化生活【四川】
 http://119.3.157.228:1905/proxy/sichuan-cities-dztv2.m3u8
-#EXTINF:-1 tvg-id="达州文化生活" tvg-name="达州文化生活" tvg-logo="http://114.66.28.184:28804/logo-cache/483c6f12715086c36c7c.png?v=1798265323164&from=source" x-bitrate="6645kbps" x-resolution="1920x1080" group-title="音乐综艺",达州文化生活【四川】
-http://114.66.28.184:28804/proxy/sichuan-cities-dztv2.m3u8
-#EXTINF:-1 tvg-id="达州文化生活" tvg-name="达州文化生活" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/483c6f12715086c36c7c.png?v=1798387814315&from=source" x-bitrate="6645kbps" x-resolution="1920x1080" group-title="音乐综艺",达州文化生活【四川】
+#EXTINF:-1 x-q="1|68|C|8|0|13|community|808|sichuan" tvg-id="达州文化生活" tvg-name="达州文化生活" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/483c6f12715086c36c7c.png?v=1798387814315&from=source" x-bitrate="6645kbps" x-resolution="1920x1080" group-title="音乐综艺",达州文化生活【四川】
 http://ytwwtp.vicp.net:1905/proxy/sichuan-cities-dztv2.m3u8
-#EXTINF:-1 tvg-id="达州文化生活" tvg-name="达州文化生活" tvg-logo="http://45.114.109.132:1905/logo-cache/483c6f12715086c36c7c.png?v=1798487551372&from=source" x-bitrate="4799kbps" x-resolution="1920x1080" group-title="音乐综艺",达州文化生活【四川】
+#EXTINF:-1 x-q="1|62|C|8|0|13|community|2355|sichuan" tvg-id="达州文化生活" tvg-name="达州文化生活" tvg-logo="http://114.66.28.184:28804/logo-cache/483c6f12715086c36c7c.png?v=1798265323164&from=source" x-bitrate="6645kbps" x-resolution="1920x1080" group-title="音乐综艺",达州文化生活【四川】
+http://114.66.28.184:28804/proxy/sichuan-cities-dztv2.m3u8
+#EXTINF:-1 x-q="1|51|D|2|0|13|community|893|sichuan" tvg-id="达州文化生活" tvg-name="达州文化生活" tvg-logo="http://45.114.109.132:1905/logo-cache/483c6f12715086c36c7c.png?v=1798487551372&from=source" x-bitrate="6472kbps" x-resolution="1920x1080" group-title="音乐综艺",达州文化生活【四川】
 http://45.114.109.132:1905/proxy/sichuan-cities-dztv2.m3u8
-#EXTINF:-1 tvg-id="达州文化生活" tvg-name="达州文化生活" tvg-logo="http://106.54.17.86:1905/logo-cache/483c6f12715086c36c7c.png?v=1798632497408&from=source" x-bitrate="6745kbps" x-resolution="1920x1080" group-title="音乐综艺",达州文化生活【四川】
-http://106.54.17.86:1905/proxy/sichuan-cities-dztv2.m3u8
-#EXTINF:-1 tvg-id="达州文化生活" tvg-name="达州文化生活" tvg-logo="http://39.108.121.82:7004/logo-cache/483c6f12715086c36c7c.png?v=1798560600935&from=source" x-bitrate="6657kbps" x-resolution="1920x1080" group-title="音乐综艺",达州文化生活【四川】
+#EXTINF:-1 x-q="1|43|D|0|0|13|community|827|sichuan" tvg-id="达州文化生活" tvg-name="达州文化生活" tvg-logo="http://39.108.121.82:7004/logo-cache/483c6f12715086c36c7c.png?v=1798560600935&from=source" x-bitrate="6657kbps" x-resolution="1920x1080" group-title="音乐综艺",达州文化生活【四川】
 http://39.108.121.82:7004/proxy/sichuan-cities-dztv2.m3u8
-#EXTINF:-1 tvg-id="达州文化生活" tvg-name="达州文化生活" tvg-logo="http://a.shushan.win:1905/logo-cache/483c6f12715086c36c7c.png?v=1797549218615&from=source" x-bitrate="6483kbps" x-resolution="1920x1080" group-title="音乐综艺",达州文化生活【四川】
+#EXTINF:-1 x-q="1|40|D|0|0|13|community|1003|sichuan" tvg-id="达州文化生活" tvg-name="达州文化生活" tvg-logo="http://106.54.17.86:1905/logo-cache/483c6f12715086c36c7c.png?v=1798632497408&from=source" x-bitrate="6745kbps" x-resolution="1920x1080" group-title="音乐综艺",达州文化生活【四川】
+http://106.54.17.86:1905/proxy/sichuan-cities-dztv2.m3u8
+#EXTINF:-1 x-q="1|40|D|0|0|13|community|1289|sichuan" tvg-id="达州文化生活" tvg-name="达州文化生活" tvg-logo="http://a.shushan.win:1905/logo-cache/483c6f12715086c36c7c.png?v=1797549218615&from=source" x-bitrate="6483kbps" x-resolution="1920x1080" group-title="音乐综艺",达州文化生活【四川】
 http://a.shushan.win:1905/proxy/sichuan-cities-dztv2.m3u8
-#EXTINF:-1 tvg-id="达州文化生活" tvg-name="达州文化生活" tvg-logo="http://120.33.232.246:5000/logo-cache/483c6f12715086c36c7c.png?v=1798241561864&from=source" x-bitrate="6635kbps" x-resolution="1920x1080" group-title="音乐综艺",达州文化生活【四川】
-http://120.33.232.246:5000/proxy/sichuan-cities-dztv2.m3u8
-#EXTINF:-1 tvg-id="达州文化生活" tvg-name="达州文化生活" tvg-logo="http://116.230.255.241:4010/logo-cache/483c6f12715086c36c7c.png?v=1798473024382&from=source" x-bitrate="6575kbps" x-resolution="1920x1080" group-title="音乐综艺",达州文化生活【四川】
+#EXTINF:-1 x-q="1|37|D|0|0|13|community|2007|sichuan" tvg-id="达州文化生活" tvg-name="达州文化生活" tvg-logo="http://116.230.255.241:4010/logo-cache/483c6f12715086c36c7c.png?v=1798473024382&from=source" x-bitrate="6575kbps" x-resolution="1920x1080" group-title="音乐综艺",达州文化生活【四川】
 http://116.230.255.241:4010/proxy/sichuan-cities-dztv2.m3u8
-#EXTINF:-1 tvg-id="达州文化生活" tvg-name="达州文化生活" tvg-logo="http://43.155.30.104:31524/logo-cache/483c6f12715086c36c7c.png?v=1798650278867&from=source" x-bitrate="6485kbps" x-resolution="1920x1080" group-title="音乐综艺",达州文化生活【四川】
+#EXTINF:-1 x-q="1|37|D|0|0|13|community|4243|sichuan" tvg-id="达州文化生活" tvg-name="达州文化生活" tvg-logo="http://120.33.232.246:5000/logo-cache/483c6f12715086c36c7c.png?v=1798241561864&from=source" x-bitrate="6635kbps" x-resolution="1920x1080" group-title="音乐综艺",达州文化生活【四川】
+http://120.33.232.246:5000/proxy/sichuan-cities-dztv2.m3u8
+#EXTINF:-1 x-q="1|37|D|0|0|13|community|2745|sichuan" tvg-id="达州文化生活" tvg-name="达州文化生活" tvg-logo="http://43.155.30.104:31524/logo-cache/483c6f12715086c36c7c.png?v=1798650278867&from=source" x-bitrate="6485kbps" x-resolution="1920x1080" group-title="音乐综艺",达州文化生活【四川】
 http://43.155.30.104:31524/proxy/sichuan-cities-dztv2.m3u8
-#EXTINF:-1 tvg-id="达州文化生活" tvg-name="达州文化生活" tvg-logo="https://tv.ygo233.top/logo-cache/483c6f12715086c36c7c.png?v=1798442971972&from=source" x-bitrate="6448kbps" x-resolution="1920x1080" group-title="音乐综艺",达州文化生活【四川】
+#EXTINF:-1 x-q="1|37|D|0|0|13|community|4422|sichuan" tvg-id="达州文化生活" tvg-name="达州文化生活" tvg-logo="https://tv.ygo233.top/logo-cache/483c6f12715086c36c7c.png?v=1798442971972&from=source" x-bitrate="6448kbps" x-resolution="1920x1080" group-title="音乐综艺",达州文化生活【四川】
 https://tv.ygo233.top/proxy/sichuan-cities-dztv2.m3u8
-#EXTINF:-1 tvg-name="四川文化旅游" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E6%96%87%E5%8C%96%E6%97%85%E6%B8%B8.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",四川文化旅游
+#EXTINF:-1 x-q="1|70|B|8|1|4|community|1263|sichuan" tvg-id="四川文化旅游" tvg-name="四川文化旅游" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E6%96%87%E5%8C%96%E6%97%85%E6%B8%B8.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",四川文化旅游
 http://ddns.55682750.xyz:18888/udp/239.94.0.71:5140
-#EXTINF:-1 tvg-name="四川文化旅游" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E6%96%87%E5%8C%96%E6%97%85%E6%B8%B8.png" group-title="音乐综艺",四川文化旅游
+#EXTINF:-1 x-q="1|73|B|8|1|4|community|705|sichuan" tvg-id="四川文化旅游" tvg-name="四川文化旅游" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E6%96%87%E5%8C%96%E6%97%85%E6%B8%B8.png" group-title="音乐综艺",四川文化旅游
 http://pp.ydcb.top:40000/udp/239.94.0.71:5140
-#EXTINF:-1 tvg-name="四川文化旅游" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E6%96%87%E5%8C%96%E6%97%85%E6%B8%B8.png" group-title="音乐综艺",四川文化旅游
+#EXTINF:-1 x-q="1|64|C|4|1|4|community|651|sichuan" tvg-id="四川文化旅游" tvg-name="四川文化旅游" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E6%96%87%E5%8C%96%E6%97%85%E6%B8%B8.png" group-title="音乐综艺",四川文化旅游
 http://xmzj.f3322.net:8188/udp/239.94.0.71:5140
-#EXTINF:-1 tvg-name="四川文化旅游" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E6%96%87%E5%8C%96%E6%97%85%E6%B8%B8.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",四川文化旅游
+#EXTINF:-1 x-q="1|48|D|0|1|4|community|669|sichuan" tvg-id="四川文化旅游" tvg-name="四川文化旅游" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E6%96%87%E5%8C%96%E6%97%85%E6%B8%B8.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",四川文化旅游
 http://171.213.144.15:4022/udp/239.94.0.71:5140
-#EXTINF:-1 tvg-id="阿坝藏语综合" tvg-name="阿坝藏语综合" tvg-logo="http://45.114.109.132:1905/logo-cache/9f88c3e5348d11a3689d.jpg?v=1798487551372&from=source" x-bitrate="1343kbps" x-resolution="1280x720" group-title="地方频道",阿坝藏语综合【四川】
-http://45.114.109.132:1905/relay/sichuan-cities-abtv2.m3u8
-#EXTINF:-1 tvg-name="AsiaFM成都96.5" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/AsiaFM成都96.5.png" x-bitrate="127kbps" group-title="地方频道",AsiaFM成都96.5
-https://radio.0472.org/?id=1851
-#EXTINF:-1 tvg-name="成都-1综合" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",成都-1综合
-http://vpn.ydcb.top:40000/udp/239.94.0.154:5140
-#EXTINF:-1 tvg-name="成都-1综合" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",成都-1综合
-http://pp.ydcb.top:40000/udp/239.94.0.154:5140
-#EXTINF:-1 tvg-name="成都-1综合" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",成都-1综合
+#EXTINF:-1 x-q="1|37|D|0|0|2|community|2659|sichuan" tvg-id="阿坝藏语综合" tvg-name="阿坝藏语综合" tvg-logo="http://1.14.201.195:1905/logo-cache/9f88c3e5348d11a3689d.jpg?v=1798582149981&from=source" x-bitrate="1459kbps" x-resolution="1280x720" group-title="地方频道",阿坝藏语综合【四川】
+http://1.14.201.195:1905/relay/sichuan-cities-abtv2.m3u8
+#EXTINF:-1 x-q="1|37|D|0|0|2|community|3927|sichuan" tvg-id="阿坝藏语综合" tvg-name="阿坝藏语综合" tvg-logo="http://43.155.30.104:31524/logo-cache/9f88c3e5348d11a3689d.jpg?v=1798592678933&from=source" x-bitrate="1459kbps" x-resolution="1280x720" group-title="地方频道",阿坝藏语综合【四川】
+http://43.155.30.104:31524/relay/sichuan-cities-abtv2.m3u8
+#EXTINF:-1 x-q="1|65|C|8|0|5|community|1978|sichuan" tvg-name="成都-1综合" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",成都-1综合
 http://ddns.55682750.xyz:18888/udp/239.94.0.154:5140
-#EXTINF:-1 tvg-name="成都-1综合" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",成都-1综合
+#EXTINF:-1 x-q="1|62|C|8|0|5|community|4178|sichuan" tvg-name="成都-1综合" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",成都-1综合
+http://vpn.ydcb.top:40000/udp/239.94.0.154:5140
+#EXTINF:-1 x-q="1|62|C|8|0|5|community|4273|sichuan" tvg-name="成都-1综合" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",成都-1综合
+http://pp.ydcb.top:40000/udp/239.94.0.154:5140
+#EXTINF:-1 x-q="1|43|D|0|0|5|community|643|sichuan" tvg-name="成都-1综合" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",成都-1综合
 http://xmzj.f3322.net:8188/udp/239.94.0.154:5140
-#EXTINF:-1 tvg-id="（成都）12580团播-纪胜赛季day4" tvg-name="（成都）12580团播-纪胜赛季day4" tvg-logo="http://116.230.255.241:4010/logo-cache/8ea5c472bb822f7c2599.jpg?v=1798271422703&from=source" x-resolution="1280x720" group-title="地方频道",（成都）12580团播-纪胜赛季day4【斗鱼】
-http://116.230.255.241:4010/relay/douyu-244548.m3u8
-#EXTINF:-1 tvg-id="成都·成年园B" tvg-name="成都·成年园B" tvg-logo="https://iptv-hub-q7m2.web.zaka.live/logos/8675d4ce3f10.webp" x-bitrate="1800kbps" x-resolution="1280x720" group-title="地方频道",成都·成年园B
-https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao02_2/index.m3u8
-#EXTINF:-1 tvg-name="成都潮台88.7" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/成都潮台88.7.png" x-bitrate="132kbps" group-title="地方频道",成都潮台88.7
+#EXTINF:-1 x-q="1|43|D|0|0|5|community|672|sichuan" tvg-name="成都-1综合" group-title="地方频道",成都-1综合
+http://171.213.144.15:4022/udp/239.94.0.154:5140
+#EXTINF:-1 x-q="1|35|D|0|0|1|community|1926|sichuan" tvg-id="成都·成年园A" tvg-name="成都·成年园A" tvg-logo="http://192.168.3.60:1905/logo-cache/c822f2e2d046d539c4d7.png?v=1798172678232&from=source" x-bitrate="1800kbps" x-resolution="1280x720" group-title="地方频道",成都·成年园A
+https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao01_2/index.m3u8
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|3987|sichuan" tvg-name="成都潮台88.7" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/成都潮台88.7.png" x-bitrate="132kbps" group-title="地方频道",成都潮台88.7
 https://radio.0472.org/?id=2400
-#EXTINF:-1 tvg-id="CDTV5" tvg-name="CDTV5" tvg-logo="http://114.66.28.184:28804/logo-cache/e02581719118e2d41f8a.png?v=1798265323164&from=source" x-bitrate="2918kbps" x-resolution="1920x1080" group-title="地方频道",成都公共【四川】
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|4669|sichuan" tvg-id="CDTV5" tvg-name="CDTV5" tvg-logo="http://114.66.28.184:28804/logo-cache/e02581719118e2d41f8a.png?v=1798265323164&from=source" x-bitrate="2918kbps" x-resolution="1920x1080" group-title="地方频道",成都公共【四川】
 http://114.66.28.184:28804/chengdu-cdtv5
-#EXTINF:-1 tvg-id="sccdgx1" tvg-name="成都高新电视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%88%90%E9%83%BD%E9%AB%98%E6%96%B0%E7%94%B5%E8%A7%86.png" x-bitrate="3965kbps" x-resolution="1280x720" group-title="地方频道",成都高新电视
+#EXTINF:-1 x-q="1|35|D|0|0|1|community|1861|sichuan" tvg-id="sccdgx1" tvg-name="成都高新" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%88%90%E9%83%BD%E9%AB%98%E6%96%B0%E7%94%B5%E8%A7%86.png" x-bitrate="3965kbps" x-resolution="1280x720" group-title="地方频道",成都高新电视
 https://livepgc.chinamcache.com/pgc/d849e3b837e34409b46124c267a8a1cf.m3u8?auth_key=1719565624-0-0-c80453df5f2edc88776ce766e497b52b
-#EXTINF:-1 tvg-name="成都基地 24小时" x-bitrate="1800kbps" x-resolution="1280x720" group-title="地方频道",成都基地 24小时
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|2864|sichuan" tvg-name="成都基地 24小时" x-bitrate="1862kbps" x-resolution="1280x720" group-title="地方频道",成都基地 24小时
 http://120.33.232.246:5000/proxy/ipanda-chengdu.m3u8
-#EXTINF:-1 tvg-id="成都·母子园B" tvg-name="成都·母子园B" tvg-logo="https://iptv-hub-q7m2.web.zaka.live/logos/8675d4ce3f10.webp" x-bitrate="1800kbps" x-resolution="1280x720" group-title="地方频道",成都·母子园B
-https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao08_2/index.m3u8
-#EXTINF:-1 tvg-id="成都蓉城先锋" tvg-name="成都蓉城先锋" tvg-logo="http://114.66.28.184:28804/logo-cache/81810159d1900bd98d67.jpg?v=1798265323164&from=source" x-bitrate="1739kbps" x-resolution="1280x720" group-title="地方频道",成都蓉城先锋【四川】
+#EXTINF:-1 x-q="1|35|D|0|0|1|community|1009|sichuan" tvg-id="成都·母子园A" tvg-name="成都·母子园A" tvg-logo="http://192.168.3.60:1905/logo-cache/c822f2e2d046d539c4d7.png?v=1798172678232&from=source" x-bitrate="1800kbps" x-resolution="1280x720" group-title="地方频道",成都·母子园A
+https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao07_2/index.m3u8
+#EXTINF:-1 x-q="1|37|D|0|0|2|community|3071|sichuan" tvg-id="成都蓉城先锋" tvg-name="成都蓉城先锋" tvg-logo="http://114.66.28.184:28804/logo-cache/81810159d1900bd98d67.jpg?v=1798265323164&from=source" x-bitrate="1895kbps" x-resolution="1280x720" group-title="地方频道",成都蓉城先锋【四川】
 http://114.66.28.184:28804/chengdu-cdrcxf
-#EXTINF:-1 tvg-id="成都蓉城先锋" tvg-name="成都蓉城先锋" tvg-logo="http://120.33.232.246:5000/logo-cache/81810159d1900bd98d67.jpg?v=1798215015486&from=source" x-bitrate="1766kbps" x-resolution="1280x720" group-title="地方频道",成都蓉城先锋【四川】
-http://120.33.232.246:5000/chengdu-cdrcxf
-#EXTINF:-1 tvg-id="成都·一号别墅A" tvg-name="成都·一号别墅A" tvg-logo="https://iptv-hub-q7m2.web.zaka.live/logos/8675d4ce3f10.webp" x-bitrate="1845kbps" x-resolution="1280x720" group-title="地方频道",成都·一号别墅A
+#EXTINF:-1 x-q="1|37|D|0|0|2|community|3086|sichuan" tvg-id="成都蓉城先锋" tvg-name="成都蓉城先锋" tvg-logo="http://129.154.223.193:2096/logo-pack/%E6%88%90%E9%83%BD%E8%93%89%E5%9F%8E%E5%85%88%E9%94%8B.png?v=e749a749b9" x-bitrate="1766kbps" x-resolution="1280x720" group-title="地方频道",成都蓉城先锋【四川】
+http://129.154.223.193:2096/chengdu-cdrcxf
+#EXTINF:-1 x-q="1|35|D|0|0|1|community|1169|sichuan" tvg-id="成都·一号别墅A" tvg-name="成都·一号别墅A" tvg-logo="https://iptv-hub-q7m2.web.zaka.live/logos/8675d4ce3f10.webp" x-bitrate="1845kbps" x-resolution="1280x720" group-title="地方频道",成都·一号别墅A
 https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao09_2/index.m3u8
-#EXTINF:-1 tvg-id="熊猫成都一号别墅b" tvg-name="成都·一号别墅B" tvg-logo="http://192.168.3.60:1905/logo-cache/c822f2e2d046d539c4d7.png?v=1798172678232&from=source" x-bitrate="1800kbps" x-resolution="1280x720" group-title="地方频道",成都·一号别墅B
+#EXTINF:-1 x-q="1|35|D|0|0|1|community|1426|sichuan" tvg-id="熊猫成都一号别墅b" tvg-name="成都·一号别墅B" tvg-logo="http://192.168.3.60:1905/logo-cache/c822f2e2d046d539c4d7.png?v=1798172678232&from=source" x-bitrate="1800kbps" x-resolution="1280x720" group-title="地方频道",成都·一号别墅B
 https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao10_2/index.m3u8
-#EXTINF:-1 tvg-id="CDTV4" tvg-name="CDTV4" tvg-logo="http://114.66.28.184:28804/logo-cache/c0133ffcc89594830217.png?v=1798265323164&from=source" x-bitrate="1410kbps" x-resolution="1280x720" group-title="地方频道",成都影视文艺【四川】
+#EXTINF:-1 x-q="1|40|D|0|0|2|community|1664|sichuan" tvg-id="CDTV4" tvg-name="CDTV4" tvg-logo="http://114.66.28.184:28804/logo-cache/c0133ffcc89594830217.png?v=1798265323164&from=source" x-bitrate="1485kbps" x-resolution="1280x720" group-title="地方频道",成都影视文艺【四川】
 http://114.66.28.184:28804/chengdu-cdtv4
-#EXTINF:-1 tvg-name="大爱四川" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",大爱四川
+#EXTINF:-1 x-q="1|37|D|0|0|2|community|4539|sichuan" tvg-id="CDTV4" tvg-name="CDTV4" tvg-logo="http://129.154.223.193:2096/logo-pack/%E6%88%90%E9%83%BD%E5%BD%B1%E8%A7%86%E6%96%87%E8%89%BA.png?v=9600c25a1e" x-bitrate="1497kbps" x-resolution="1280x720" group-title="地方频道",成都影视文艺【四川】
+http://129.154.223.193:2096/chengdu-cdtv4
+#EXTINF:-1 x-q="1|68|C|8|0|8|community|653|sichuan" tvg-name="大爱四川" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",大爱四川
 http://vpn.ydcb.top:40000/udp/239.94.1.12:5140
-#EXTINF:-1 tvg-name="大爱四川" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",大爱四川
+#EXTINF:-1 x-q="1|68|C|8|0|8|community|768|sichuan" tvg-name="大爱四川" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",大爱四川
 http://pp.ydcb.top:40000/udp/239.94.1.12:5140
-#EXTINF:-1 tvg-name="大爱四川" group-title="地方频道",大爱四川
-http://171.213.144.15:4022/udp/239.94.1.12:5140
-#EXTINF:-1 tvg-name="大爱四川" group-title="地方频道",大爱四川
-http://171.213.234.153:8188/udp/239.94.1.12:5140
-#EXTINF:-1 tvg-name="大爱四川" group-title="地方频道",大爱四川
+#EXTINF:-1 x-q="1|43|D|0|0|8|community|861|sichuan" tvg-name="大爱四川" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",大爱四川
 http://171.213.220.79:8188/udp/239.94.1.12:5140
-#EXTINF:-1 tvg-name="大爱四川" group-title="地方频道",大爱四川
-http://xmzj.f3322.net:8188/udp/239.94.1.12:5140
-#EXTINF:-1 tvg-name="大爱四川" group-title="地方频道",大爱四川
+#EXTINF:-1 x-q="1|43|D|0|0|8|community|805|sichuan" tvg-name="大爱四川" group-title="地方频道",大爱四川
 http://171.213.181.190:4022/udp/239.94.1.12:5140
-#EXTINF:-1 tvg-name="大爱四川" group-title="地方频道",大爱四川
+#EXTINF:-1 x-q="1|43|D|0|0|8|community|642|sichuan" tvg-name="大爱四川" group-title="地方频道",大爱四川
 http://ddns.55682750.xyz:18888/udp/239.94.1.12:5140
-#EXTINF:-1 tvg-id="达州通川" tvg-name="达州通川" tvg-logo="http://45.114.109.148:1905/logo-cache/d8f9c13ca1d88db7385d.png?v=1798487551372&from=source" x-bitrate="6643kbps" x-resolution="1920x1080" group-title="地方频道",达州通川【四川】
+#EXTINF:-1 x-q="1|43|D|0|0|8|community|735|sichuan" tvg-name="大爱四川" group-title="地方频道",大爱四川
+http://xmzj.f3322.net:8188/udp/239.94.1.12:5140
+#EXTINF:-1 x-q="1|40|D|0|0|8|community|1755|sichuan" tvg-name="大爱四川" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",大爱四川
+http://171.213.144.15:4022/udp/239.94.1.12:5140
+#EXTINF:-1 x-q="1|40|D|0|0|8|community|1441|sichuan" tvg-name="大爱四川" group-title="地方频道",大爱四川
+http://171.213.234.153:8188/udp/239.94.1.12:5140
+#EXTINF:-1 x-q="1|68|C|8|0|12|community|878|sichuan" tvg-id="达州通川" tvg-name="达州通川" tvg-logo="http://45.114.109.148:1905/logo-cache/d8f9c13ca1d88db7385d.png?v=1798487551372&from=source" x-bitrate="6643kbps" x-resolution="1920x1080" group-title="地方频道",达州通川【四川】
 http://45.114.109.148:1905/proxy/sichuan-cities-tctv.m3u8
-#EXTINF:-1 tvg-id="达州通川" tvg-name="达州通川" tvg-logo="http://45.114.109.132:1905/logo-cache/d8f9c13ca1d88db7385d.png?v=1798487551372&from=source" x-bitrate="6664kbps" x-resolution="1920x1080" group-title="地方频道",达州通川【四川】
+#EXTINF:-1 x-q="1|65|C|8|0|12|community|1164|sichuan" tvg-id="达州通川" tvg-name="达州通川" tvg-logo="http://45.114.109.132:1905/logo-cache/d8f9c13ca1d88db7385d.png?v=1798487551372&from=source" x-bitrate="6664kbps" x-resolution="1920x1080" group-title="地方频道",达州通川【四川】
 http://45.114.109.132:1905/proxy/sichuan-cities-tctv.m3u8
-#EXTINF:-1 tvg-id="达州通川" tvg-name="达州通川" tvg-logo="http://1.14.201.195:1905/logo-cache/d8f9c13ca1d88db7385d.png?v=1798582149981&from=source" x-bitrate="6651kbps" x-resolution="1920x1080" group-title="地方频道",达州通川【四川】
+#EXTINF:-1 x-q="1|63|C|5|0|12|community|727|sichuan" tvg-id="达州通川" tvg-name="达州通川" tvg-logo="http://1.14.201.195:1905/logo-cache/d8f9c13ca1d88db7385d.png?v=1798582149981&from=source" x-bitrate="6651kbps" x-resolution="1920x1080" group-title="地方频道",达州通川【四川】
 http://1.14.201.195:1905/proxy/sichuan-cities-tctv.m3u8
-#EXTINF:-1 tvg-id="达州通川" tvg-name="达州通川" tvg-logo="http://39.108.121.82:7004/logo-cache/d8f9c13ca1d88db7385d.png?v=1798560600935&from=source" x-bitrate="6664kbps" x-resolution="1920x1080" group-title="地方频道",达州通川【四川】
+#EXTINF:-1 x-q="1|59|D|4|0|12|community|649|sichuan" tvg-id="达州通川" tvg-name="达州通川" tvg-logo="http://39.108.121.82:7004/logo-cache/d8f9c13ca1d88db7385d.png?v=1798560600935&from=source" x-bitrate="6664kbps" x-resolution="1920x1080" group-title="地方频道",达州通川【四川】
 http://39.108.121.82:7004/proxy/sichuan-cities-tctv.m3u8
-#EXTINF:-1 tvg-id="达州通川" tvg-name="达州通川" tvg-logo="http://201.5.97.247:1905/logo-cache/d8f9c13ca1d88db7385d.png?v=1798487551372&from=source" x-bitrate="6664kbps" x-resolution="1920x1080" group-title="地方频道",达州通川【四川】
-http://201.5.97.247:1905/proxy/sichuan-cities-tctv.m3u8
-#EXTINF:-1 tvg-id="达州通川" tvg-name="达州通川" tvg-logo="http://106.54.17.86:1905/logo-cache/d8f9c13ca1d88db7385d.png?v=1798632497408&from=source" x-bitrate="6643kbps" x-resolution="1920x1080" group-title="地方频道",达州通川【四川】
-http://106.54.17.86:1905/proxy/sichuan-cities-tctv.m3u8
-#EXTINF:-1 tvg-id="达州通川" tvg-name="达州通川" tvg-logo="http://114.66.28.184:28804/logo-cache/d8f9c13ca1d88db7385d.png?v=1798265323164&from=source" x-bitrate="6390kbps" x-resolution="1920x1080" group-title="地方频道",达州通川【四川】
+#EXTINF:-1 x-q="1|43|D|0|0|12|community|740|sichuan" tvg-id="达州通川" tvg-name="达州通川" tvg-logo="http://114.66.28.184:28804/logo-cache/d8f9c13ca1d88db7385d.png?v=1798265323164&from=source" x-bitrate="6518kbps" x-resolution="1920x1080" group-title="地方频道",达州通川【四川】
 http://114.66.28.184:28804/proxy/sichuan-cities-tctv.m3u8
-#EXTINF:-1 tvg-id="达州通川" tvg-name="达州通川" tvg-logo="http://a.shushan.win:1905/logo-cache/d8f9c13ca1d88db7385d.png?v=1797549218615&from=source" x-bitrate="6664kbps" x-resolution="1920x1080" group-title="地方频道",达州通川【四川】
-http://a.shushan.win:1905/proxy/sichuan-cities-tctv.m3u8
-#EXTINF:-1 tvg-id="达州通川" tvg-name="达州通川" tvg-logo="https://tv.ygo233.top/logo-cache/d8f9c13ca1d88db7385d.png?v=1798442971972&from=source" x-bitrate="6664kbps" x-resolution="1920x1080" group-title="地方频道",达州通川【四川】
+#EXTINF:-1 x-q="1|43|D|0|0|12|community|829|sichuan" tvg-id="达州通川" tvg-name="达州通川" tvg-logo="http://106.54.17.86:1905/logo-cache/d8f9c13ca1d88db7385d.png?v=1798632497408&from=source" x-bitrate="6643kbps" x-resolution="1920x1080" group-title="地方频道",达州通川【四川】
+http://106.54.17.86:1905/proxy/sichuan-cities-tctv.m3u8
+#EXTINF:-1 x-q="1|40|D|0|0|12|community|1277|sichuan" tvg-id="达州通川" tvg-name="达州通川" tvg-logo="http://201.5.97.247:1905/logo-cache/d8f9c13ca1d88db7385d.png?v=1798487551372&from=source" x-bitrate="6664kbps" x-resolution="1920x1080" group-title="地方频道",达州通川【四川】
+http://201.5.97.247:1905/proxy/sichuan-cities-tctv.m3u8
+#EXTINF:-1 x-q="1|40|D|0|0|12|community|1091|sichuan" tvg-id="达州通川" tvg-name="达州通川" tvg-logo="https://tv.ygo233.top/logo-cache/d8f9c13ca1d88db7385d.png?v=1798442971972&from=source" x-bitrate="6664kbps" x-resolution="1920x1080" group-title="地方频道",达州通川【四川】
 https://tv.ygo233.top/proxy/sichuan-cities-tctv.m3u8
-#EXTINF:-1 tvg-id="达州通川" tvg-name="达州通川" tvg-logo="http://119.3.157.228:1905/logo-cache/d8f9c13ca1d88db7385d.png?v=1798387814087&from=source" x-bitrate="6664kbps" x-resolution="1920x1080" group-title="地方频道",达州通川【四川】
-http://119.3.157.228:1905/proxy/sichuan-cities-tctv.m3u8
-#EXTINF:-1 tvg-id="达州通川" tvg-name="达州通川" tvg-logo="http://43.155.30.104:31524/logo-cache/d8f9c13ca1d88db7385d.png?v=1798650278867&from=source" x-bitrate="6518kbps" x-resolution="1920x1080" group-title="地方频道",达州通川【四川】
-http://43.155.30.104:31524/proxy/sichuan-cities-tctv.m3u8
-#EXTINF:-1 tvg-id="达州通川" tvg-name="达州通川" tvg-logo="http://116.230.255.241:4010/logo-cache/d8f9c13ca1d88db7385d.png?v=1798473024382&from=source" x-bitrate="6579kbps" x-resolution="1920x1080" group-title="地方频道",达州通川【四川】
+#EXTINF:-1 x-q="1|40|D|0|0|12|community|1461|sichuan" tvg-id="达州通川" tvg-name="达州通川" tvg-logo="http://116.230.255.241:4010/logo-cache/d8f9c13ca1d88db7385d.png?v=1798473024382&from=source" x-bitrate="6579kbps" x-resolution="1920x1080" group-title="地方频道",达州通川【四川】
 http://116.230.255.241:4010/proxy/sichuan-cities-tctv.m3u8
-#EXTINF:-1 tvg-id="达州通川" tvg-name="达州通川" tvg-logo="http://120.33.232.246:5000/logo-cache/d8f9c13ca1d88db7385d.png?v=1798241561864&from=source" x-bitrate="6664kbps" x-resolution="1920x1080" group-title="地方频道",达州通川【四川】
-http://120.33.232.246:5000/proxy/sichuan-cities-tctv.m3u8
-#EXTINF:-1 tvg-id="达州通川" tvg-name="达州通川" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/d8f9c13ca1d88db7385d.png?v=1798387814315&from=source" x-bitrate="6664kbps" x-resolution="1920x1080" group-title="地方频道",达州通川【四川】
+#EXTINF:-1 x-q="1|40|D|0|0|12|community|1796|sichuan" tvg-id="达州通川" tvg-name="达州通川" tvg-logo="http://a.shushan.win:1905/logo-cache/d8f9c13ca1d88db7385d.png?v=1797549218615&from=source" x-bitrate="6664kbps" x-resolution="1920x1080" group-title="地方频道",达州通川【四川】
+http://a.shushan.win:1905/proxy/sichuan-cities-tctv.m3u8
+#EXTINF:-1 x-q="1|37|D|0|0|12|community|4419|sichuan" tvg-id="达州通川" tvg-name="达州通川" tvg-logo="http://119.3.157.228:1905/logo-cache/d8f9c13ca1d88db7385d.png?v=1798387814087&from=source" x-bitrate="6664kbps" x-resolution="1920x1080" group-title="地方频道",达州通川【四川】
+http://119.3.157.228:1905/proxy/sichuan-cities-tctv.m3u8
+#EXTINF:-1 x-q="1|37|D|0|0|12|community|2729|sichuan" tvg-id="达州通川" tvg-name="达州通川" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/d8f9c13ca1d88db7385d.png?v=1798387814315&from=source" x-bitrate="6664kbps" x-resolution="1920x1080" group-title="地方频道",达州通川【四川】
 http://ytwwtp.vicp.net:1905/proxy/sichuan-cities-tctv.m3u8
-#EXTINF:-1 tvg-id="甘孜综合" tvg-name="甘孜综合" tvg-logo="http://39.108.121.82:7004/logo-cache/c6d887346e1d3e1d2f93.png?v=1798560600935&from=source" x-bitrate="2304kbps" x-resolution="1280x720" group-title="地方频道",甘孜综合【四川】
+#EXTINF:-1 x-q="1|53|D|4|0|8|community|3199|sichuan" tvg-id="甘孜综合" tvg-name="甘孜综合" tvg-logo="http://39.108.121.82:7004/logo-cache/c6d887346e1d3e1d2f93.png?v=1798560600935&from=source" x-bitrate="2304kbps" x-resolution="1280x720" group-title="地方频道",甘孜综合【四川】
 http://39.108.121.82:7004/relay/sichuan-cities-gztv1.m3u8
-#EXTINF:-1 tvg-id="甘孜综合" tvg-name="甘孜综合" tvg-logo="http://45.114.109.148:1905/logo-cache/c6d887346e1d3e1d2f93.png?v=1798487551372&from=source" x-bitrate="2265kbps" x-resolution="1280x720" group-title="地方频道",甘孜综合【四川】
-http://45.114.109.148:1905/relay/sichuan-cities-gztv1.m3u8
-#EXTINF:-1 tvg-id="甘孜综合" tvg-name="甘孜综合" tvg-logo="http://43.155.30.104:31524/logo-cache/c6d887346e1d3e1d2f93.png?v=1798592678933&from=source" x-bitrate="2223kbps" x-resolution="1280x720" group-title="地方频道",甘孜综合【四川】
-http://43.155.30.104:31524/relay/sichuan-cities-gztv1.m3u8
-#EXTINF:-1 tvg-id="甘孜综合" tvg-name="甘孜综合" tvg-logo="http://1.14.201.195:1905/logo-cache/c6d887346e1d3e1d2f93.png?v=1798582149981&from=source" x-bitrate="2233kbps" x-resolution="1280x720" group-title="地方频道",甘孜综合【四川】
+#EXTINF:-1 x-q="1|43|D|0|0|8|community|979|sichuan" tvg-id="甘孜综合" tvg-name="甘孜综合" tvg-logo="http://1.14.201.195:1905/logo-cache/c6d887346e1d3e1d2f93.png?v=1798582149981&from=source" x-bitrate="2289kbps" x-resolution="1280x720" group-title="地方频道",甘孜综合【四川】
 http://1.14.201.195:1905/relay/sichuan-cities-gztv1.m3u8
-#EXTINF:-1 tvg-id="甘孜综合" tvg-name="甘孜综合" tvg-logo="http://119.3.157.228:1905/logo-cache/c6d887346e1d3e1d2f93.png?v=1798387814087&from=source" x-bitrate="2225kbps" x-resolution="1280x720" group-title="地方频道",甘孜综合【四川】
+#EXTINF:-1 x-q="1|40|D|0|0|8|community|1429|sichuan" tvg-id="甘孜综合" tvg-name="甘孜综合" tvg-logo="http://201.5.97.247:1905/logo-cache/c6d887346e1d3e1d2f93.png?v=1798487551372&from=source" x-bitrate="2187kbps" x-resolution="1280x720" group-title="地方频道",甘孜综合【四川】
+http://201.5.97.247:1905/relay/sichuan-cities-gztv1.m3u8
+#EXTINF:-1 x-q="1|40|D|0|0|8|community|1431|sichuan" tvg-id="甘孜综合" tvg-name="甘孜综合" tvg-logo="http://114.66.28.184:28804/logo-cache/c6d887346e1d3e1d2f93.png?v=1798265323164&from=source" x-bitrate="2247kbps" x-resolution="1280x720" group-title="地方频道",甘孜综合【四川】
+http://114.66.28.184:28804/relay/sichuan-cities-gztv1.m3u8
+#EXTINF:-1 x-q="1|40|D|0|0|8|community|1561|sichuan" tvg-id="甘孜综合" tvg-name="甘孜综合" tvg-logo="http://119.3.157.228:1905/logo-cache/c6d887346e1d3e1d2f93.png?v=1798387814087&from=source" x-bitrate="2225kbps" x-resolution="1280x720" group-title="地方频道",甘孜综合【四川】
 http://119.3.157.228:1905/relay/sichuan-cities-gztv1.m3u8
-#EXTINF:-1 tvg-id="甘孜综合" tvg-name="甘孜综合" tvg-logo="http://45.114.109.132:1905/logo-cache/c6d887346e1d3e1d2f93.png?v=1798487551372&from=source" x-bitrate="2247kbps" x-resolution="1280x720" group-title="地方频道",甘孜综合【四川】
-http://45.114.109.132:1905/relay/sichuan-cities-gztv1.m3u8
-#EXTINF:-1 tvg-name="I成都" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",I成都
+#EXTINF:-1 x-q="1|40|D|0|0|8|community|1747|sichuan" tvg-id="甘孜综合" tvg-name="甘孜综合" tvg-logo="http://116.230.255.241:4010/logo-cache/c6d887346e1d3e1d2f93.png?v=1798473024382&from=source" x-bitrate="2233kbps" x-resolution="1280x720" group-title="地方频道",甘孜综合【四川】
+http://116.230.255.241:4010/relay/sichuan-cities-gztv1.m3u8
+#EXTINF:-1 x-q="1|37|D|0|0|8|community|2067|sichuan" tvg-id="甘孜综合" tvg-name="甘孜综合" tvg-logo="http://45.114.109.148:1905/logo-cache/c6d887346e1d3e1d2f93.png?v=1798487551372&from=source" x-bitrate="2265kbps" x-resolution="1280x720" group-title="地方频道",甘孜综合【四川】
+http://45.114.109.148:1905/relay/sichuan-cities-gztv1.m3u8
+#EXTINF:-1 x-q="1|37|D|0|0|8|community|2010|sichuan" tvg-id="甘孜综合" tvg-name="甘孜综合" tvg-logo="https://tv.ygo233.top/logo-cache/c6d887346e1d3e1d2f93.png?v=1798442971972&from=source" x-bitrate="2246kbps" x-resolution="1280x720" group-title="地方频道",甘孜综合【四川】
+https://tv.ygo233.top/relay/sichuan-cities-gztv1.m3u8
+#EXTINF:-1 x-q="1|65|C|8|0|11|community|1477|sichuan" tvg-name="I成都" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",I成都
 http://171.213.220.79:8188/udp/239.94.2.1:5140
-#EXTINF:-1 tvg-name="I成都" group-title="地方频道",I成都
+#EXTINF:-1 x-q="1|68|C|8|0|11|community|769|sichuan" tvg-name="I成都" group-title="地方频道",I成都
 http://vpn.ydcb.top:40000/udp/239.94.2.1:5140
-#EXTINF:-1 tvg-name="I成都" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",I成都
+#EXTINF:-1 x-q="1|43|D|0|0|11|community|781|sichuan" tvg-name="I成都" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",I成都
 http://171.213.181.190:4022/udp/239.94.2.1:5140
-#EXTINF:-1 tvg-name="I成都" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",I成都
-http://ddns.55682750.xyz:18888/udp/239.94.2.1:5140
-#EXTINF:-1 tvg-name="I成都" group-title="地方频道",I成都
-http://171.213.229.39:8188/udp/239.94.2.1:5140
-#EXTINF:-1 tvg-name="I成都" group-title="地方频道",I成都
-http://171.213.239.151:8188/udp/239.94.2.1:5140
-#EXTINF:-1 tvg-name="I成都" group-title="地方频道",I成都
-http://171.213.234.153:8188/udp/239.94.2.1:5140
-#EXTINF:-1 tvg-name="I成都" group-title="地方频道",I成都
-http://171.213.233.137:8188/udp/239.94.2.1:5140
-#EXTINF:-1 tvg-name="I成都" x-resolution="1920x1080" group-title="地方频道",I成都
-http://xmzj.f3322.net:8188/udp/239.94.2.1:5140
-#EXTINF:-1 tvg-name="I成都" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",I成都
+#EXTINF:-1 x-q="1|43|D|0|0|11|community|794|sichuan" tvg-name="I成都" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",I成都
 http://pp.ydcb.top:40000/udp/239.94.2.1:5140
-#EXTINF:-1 tvg-id="锦江电视" tvg-name="锦江电视" tvg-logo="http://129.154.223.193:2096/logo-pack/%E9%94%A6%E6%B1%9F%E7%94%B5%E8%A7%86.png?v=978b63221d" x-bitrate="798kbps" x-resolution="1280x720" group-title="地方频道",锦江电视【四川】
-http://129.154.223.193:2096/chengdu-jj
-#EXTINF:-1 tvg-id="凉山彝语综合" tvg-name="凉山彝语综合" tvg-logo="http://1.14.201.195:1905/logo-cache/e1513b017ad0f38989f9.jpg?v=1798582149981&from=source" x-bitrate="1553kbps" x-resolution="720x404" group-title="地方频道",凉山彝语综合【四川】
+#EXTINF:-1 x-q="1|40|D|0|0|11|community|1221|sichuan" tvg-name="I成都" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",I成都
+http://ddns.55682750.xyz:18888/udp/239.94.2.1:5140
+#EXTINF:-1 x-q="1|43|D|0|0|11|community|846|sichuan" tvg-name="I成都" x-resolution="1920x1080" group-title="地方频道",I成都
+http://xmzj.f3322.net:8188/udp/239.94.2.1:5140
+#EXTINF:-1 x-q="1|43|D|0|0|11|community|676|sichuan" tvg-name="I成都" group-title="地方频道",I成都
+http://171.213.144.15:4022/udp/239.94.2.1:5140
+#EXTINF:-1 x-q="1|43|D|0|0|11|community|786|sichuan" tvg-name="I成都" group-title="地方频道",I成都
+http://171.213.234.153:8188/udp/239.94.2.1:5140
+#EXTINF:-1 x-q="1|43|D|0|0|11|community|931|sichuan" tvg-name="I成都" group-title="地方频道",I成都
+http://171.213.233.137:8188/udp/239.94.2.1:5140
+#EXTINF:-1 x-q="1|43|D|0|0|11|community|967|sichuan" tvg-name="I成都" group-title="地方频道",I成都
+http://171.213.229.39:8188/udp/239.94.2.1:5140
+#EXTINF:-1 x-q="1|40|D|0|0|11|community|1034|sichuan" tvg-name="I成都" group-title="地方频道",I成都
+http://171.213.239.151:8188/udp/239.94.2.1:5140
+#EXTINF:-1 x-q="1|68|C|8|0|13|community|544|sichuan" tvg-id="凉山彝语综合" tvg-name="凉山彝语综合" tvg-logo="http://1.14.201.195:1905/logo-cache/e1513b017ad0f38989f9.jpg?v=1798582149981&from=source" x-bitrate="1553kbps" x-resolution="720x404" group-title="地方频道",凉山彝语综合【四川】
 http://1.14.201.195:1905/proxy/sichuan-cities-lstv2.m3u8
-#EXTINF:-1 tvg-id="凉山彝语综合" tvg-name="凉山彝语综合" tvg-logo="http://39.108.121.82:7004/logo-cache/e1513b017ad0f38989f9.jpg?v=1798560600935&from=source" x-bitrate="1565kbps" x-resolution="720x404" group-title="地方频道",凉山彝语综合【四川】
+#EXTINF:-1 x-q="1|62|C|8|0|13|community|5120|sichuan" tvg-id="凉山彝语综合" tvg-name="凉山彝语综合" tvg-logo="http://39.108.121.82:7004/logo-cache/e1513b017ad0f38989f9.jpg?v=1798560600935&from=source" x-bitrate="1565kbps" x-resolution="720x404" group-title="地方频道",凉山彝语综合【四川】
 http://39.108.121.82:7004/proxy/sichuan-cities-lstv2.m3u8
-#EXTINF:-1 tvg-id="凉山彝语综合" tvg-name="凉山彝语综合" tvg-logo="http://45.114.109.148:1905/logo-cache/e1513b017ad0f38989f9.jpg?v=1798487551372&from=source" x-bitrate="1530kbps" x-resolution="720x404" group-title="地方频道",凉山彝语综合【四川】
+#EXTINF:-1 x-q="1|63|C|5|0|13|community|690|sichuan" tvg-id="凉山彝语综合" tvg-name="凉山彝语综合" tvg-logo="http://45.114.109.148:1905/logo-cache/e1513b017ad0f38989f9.jpg?v=1798487551372&from=source" x-bitrate="1530kbps" x-resolution="720x404" group-title="地方频道",凉山彝语综合【四川】
 http://45.114.109.148:1905/proxy/sichuan-cities-lstv2.m3u8
-#EXTINF:-1 tvg-id="凉山彝语综合" tvg-name="凉山彝语综合" tvg-logo="http://201.5.97.247:1905/logo-cache/e1513b017ad0f38989f9.jpg?v=1798487551372&from=source" x-bitrate="1451kbps" x-resolution="720x404" group-title="地方频道",凉山彝语综合【四川】
+#EXTINF:-1 x-q="1|51|D|2|0|13|community|599|sichuan" tvg-id="凉山彝语综合" tvg-name="凉山彝语综合" tvg-logo="http://201.5.97.247:1905/logo-cache/e1513b017ad0f38989f9.jpg?v=1798487551372&from=source" x-bitrate="1541kbps" x-resolution="720x404" group-title="地方频道",凉山彝语综合【四川】
 http://201.5.97.247:1905/proxy/sichuan-cities-lstv2.m3u8
-#EXTINF:-1 tvg-id="凉山彝语综合" tvg-name="凉山彝语综合" tvg-logo="http://119.3.157.228:1905/logo-cache/e1513b017ad0f38989f9.jpg?v=1798387814087&from=source" x-bitrate="1560kbps" x-resolution="720x404" group-title="地方频道",凉山彝语综合【四川】
-http://119.3.157.228:1905/proxy/sichuan-cities-lstv2.m3u8
-#EXTINF:-1 tvg-id="凉山彝语综合" tvg-name="凉山彝语综合" tvg-logo="http://106.54.17.86:1905/logo-cache/e1513b017ad0f38989f9.jpg?v=1798632497408&from=source" x-bitrate="1568kbps" x-resolution="720x404" group-title="地方频道",凉山彝语综合【四川】
+#EXTINF:-1 x-q="1|43|D|0|0|13|community|759|sichuan" tvg-id="凉山彝语综合" tvg-name="凉山彝语综合" tvg-logo="http://106.54.17.86:1905/logo-cache/e1513b017ad0f38989f9.jpg?v=1798632497408&from=source" x-bitrate="1568kbps" x-resolution="720x404" group-title="地方频道",凉山彝语综合【四川】
 http://106.54.17.86:1905/proxy/sichuan-cities-lstv2.m3u8
-#EXTINF:-1 tvg-id="凉山彝语综合" tvg-name="凉山彝语综合" tvg-logo="http://45.114.109.132:1905/logo-cache/e1513b017ad0f38989f9.jpg?v=1798487551372&from=source" x-bitrate="1544kbps" x-resolution="720x404" group-title="地方频道",凉山彝语综合【四川】
+#EXTINF:-1 x-q="1|43|D|0|0|13|community|837|sichuan" tvg-id="凉山彝语综合" tvg-name="凉山彝语综合" tvg-logo="http://119.3.157.228:1905/logo-cache/e1513b017ad0f38989f9.jpg?v=1798387814087&from=source" x-bitrate="1560kbps" x-resolution="720x404" group-title="地方频道",凉山彝语综合【四川】
+http://119.3.157.228:1905/proxy/sichuan-cities-lstv2.m3u8
+#EXTINF:-1 x-q="1|43|D|0|0|13|community|885|sichuan" tvg-id="凉山彝语综合" tvg-name="凉山彝语综合" tvg-logo="http://45.114.109.132:1905/logo-cache/e1513b017ad0f38989f9.jpg?v=1798487551372&from=source" x-bitrate="1544kbps" x-resolution="720x404" group-title="地方频道",凉山彝语综合【四川】
 http://45.114.109.132:1905/proxy/sichuan-cities-lstv2.m3u8
-#EXTINF:-1 tvg-id="凉山彝语综合" tvg-name="凉山彝语综合" tvg-logo="http://114.66.28.184:28804/logo-cache/e1513b017ad0f38989f9.jpg?v=1798265323164&from=source" x-bitrate="1552kbps" x-resolution="720x404" group-title="地方频道",凉山彝语综合【四川】
-http://114.66.28.184:28804/proxy/sichuan-cities-lstv2.m3u8
-#EXTINF:-1 tvg-id="凉山彝语综合" tvg-name="凉山彝语综合" tvg-logo="http://a.shushan.win:1905/logo-cache/e1513b017ad0f38989f9.jpg?v=1797549218615&from=source" x-bitrate="1530kbps" x-resolution="720x404" group-title="地方频道",凉山彝语综合【四川】
-http://a.shushan.win:1905/proxy/sichuan-cities-lstv2.m3u8
-#EXTINF:-1 tvg-id="凉山彝语综合" tvg-name="凉山彝语综合" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/e1513b017ad0f38989f9.jpg?v=1798387814315&from=source" x-bitrate="1461kbps" x-resolution="720x404" group-title="地方频道",凉山彝语综合【四川】
-http://ytwwtp.vicp.net:1905/proxy/sichuan-cities-lstv2.m3u8
-#EXTINF:-1 tvg-id="凉山彝语综合" tvg-name="凉山彝语综合" tvg-logo="https://tv.ygo233.top/logo-cache/e1513b017ad0f38989f9.jpg?v=1798442971972&from=source" x-bitrate="1513kbps" x-resolution="720x404" group-title="地方频道",凉山彝语综合【四川】
-https://tv.ygo233.top/proxy/sichuan-cities-lstv2.m3u8
-#EXTINF:-1 tvg-id="凉山彝语综合" tvg-name="凉山彝语综合" tvg-logo="http://116.230.255.241:4010/logo-cache/e1513b017ad0f38989f9.jpg?v=1798473024382&from=source" x-bitrate="1636kbps" x-resolution="720x404" group-title="地方频道",凉山彝语综合【四川】
+#EXTINF:-1 x-q="1|43|D|0|0|13|community|952|sichuan" tvg-id="凉山彝语综合" tvg-name="凉山彝语综合" tvg-logo="http://116.230.255.241:4010/logo-cache/e1513b017ad0f38989f9.jpg?v=1798473024382&from=source" x-bitrate="1636kbps" x-resolution="720x404" group-title="地方频道",凉山彝语综合【四川】
 http://116.230.255.241:4010/proxy/sichuan-cities-lstv2.m3u8
-#EXTINF:-1 tvg-id="绵竹电视台" tvg-name="绵竹电视台" x-bitrate="1586kbps" x-resolution="1920x1080" group-title="地方频道",绵竹电视台【四川】
+#EXTINF:-1 x-q="1|40|D|0|0|13|community|1130|sichuan" tvg-id="凉山彝语综合" tvg-name="凉山彝语综合" tvg-logo="http://114.66.28.184:28804/logo-cache/e1513b017ad0f38989f9.jpg?v=1798265323164&from=source" x-bitrate="1552kbps" x-resolution="720x404" group-title="地方频道",凉山彝语综合【四川】
+http://114.66.28.184:28804/proxy/sichuan-cities-lstv2.m3u8
+#EXTINF:-1 x-q="1|40|D|0|0|13|community|1275|sichuan" tvg-id="凉山彝语综合" tvg-name="凉山彝语综合" tvg-logo="http://43.155.30.104:31524/logo-cache/e1513b017ad0f38989f9.jpg?v=1798592678933&from=source" x-bitrate="1489kbps" x-resolution="720x404" group-title="地方频道",凉山彝语综合【四川】
+http://43.155.30.104:31524/proxy/sichuan-cities-lstv2.m3u8
+#EXTINF:-1 x-q="1|43|D|0|0|13|community|787|sichuan" tvg-id="凉山彝语综合" tvg-name="凉山彝语综合" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/e1513b017ad0f38989f9.jpg?v=1798387814315&from=source" x-bitrate="1541kbps" x-resolution="720x404" group-title="地方频道",凉山彝语综合【四川】
+http://ytwwtp.vicp.net:1905/proxy/sichuan-cities-lstv2.m3u8
+#EXTINF:-1 x-q="1|40|D|0|0|13|community|1434|sichuan" tvg-id="凉山彝语综合" tvg-name="凉山彝语综合" tvg-logo="https://tv.ygo233.top/logo-cache/e1513b017ad0f38989f9.jpg?v=1798442971972&from=source" x-bitrate="1548kbps" x-resolution="720x404" group-title="地方频道",凉山彝语综合【四川】
+https://tv.ygo233.top/proxy/sichuan-cities-lstv2.m3u8
+#EXTINF:-1 x-q="1|40|D|0|0|13|community|1770|sichuan" tvg-id="凉山彝语综合" tvg-name="凉山彝语综合" tvg-logo="http://a.shushan.win:1905/logo-cache/e1513b017ad0f38989f9.jpg?v=1797549218615&from=source" x-bitrate="1530kbps" x-resolution="720x404" group-title="地方频道",凉山彝语综合【四川】
+http://a.shushan.win:1905/proxy/sichuan-cities-lstv2.m3u8
+#EXTINF:-1 x-q="1|40|D|0|0|2|community|1727|sichuan" tvg-id="绵竹电视台" tvg-name="绵竹电视台" x-bitrate="1586kbps" x-resolution="1920x1080" group-title="地方频道",绵竹电视台【四川】
 http://116.230.255.241:4010/relay/gdy-3686-3277.m3u8
-#EXTINF:-1 tvg-id="绵竹电视台" tvg-name="绵竹电视台" x-bitrate="1998kbps" x-resolution="1920x1080" group-title="地方频道",绵竹电视台【四川】
+#EXTINF:-1 x-q="1|37|D|0|0|2|community|2007|sichuan" tvg-id="绵竹电视台" tvg-name="绵竹电视台" x-bitrate="1998kbps" x-resolution="1920x1080" group-title="地方频道",绵竹电视台【四川】
 https://tv.ygo233.top/relay/gdy-3686-3277.m3u8
-#EXTINF:-1 tvg-id="南充综合" tvg-name="南充综合" tvg-logo="http://1.14.201.195:1905/logo-cache/8241d3181194a42f263c.jpg?v=1798582149981&from=source" x-bitrate="1804kbps" x-resolution="1280x720" group-title="地方频道",南充综合【四川】
-http://1.14.201.195:1905/relay/sichuan-cities-nctv1.m3u8
-#EXTINF:-1 tvg-id="南充综合" tvg-name="南充综合" tvg-logo="http://39.108.121.82:7004/logo-cache/8241d3181194a42f263c.jpg?v=1798560600935&from=source" x-bitrate="1929kbps" x-resolution="1280x720" group-title="地方频道",南充综合【四川】
+#EXTINF:-1 x-q="1|48|D|0|1|5|community|815|sichuan" tvg-id="南充综合" tvg-name="南充综合" tvg-logo="http://39.108.121.82:7004/logo-cache/8241d3181194a42f263c.jpg?v=1798560600935&from=source" x-bitrate="1929kbps" x-resolution="1280x720" group-title="地方频道",南充综合【四川】
 http://39.108.121.82:7004/relay/sichuan-cities-nctv1.m3u8
-#EXTINF:-1 tvg-id="南充综合" tvg-name="南充综合" tvg-logo="http://116.230.255.241:4010/logo-cache/8241d3181194a42f263c.jpg?v=1798473024382&from=source" x-bitrate="1574kbps" x-resolution="1280x720" group-title="地方频道",南充综合【四川】
+#EXTINF:-1 x-q="1|45|D|0|1|5|community|1718|sichuan" tvg-id="南充综合" tvg-name="南充综合" tvg-logo="http://1.14.201.195:1905/logo-cache/8241d3181194a42f263c.jpg?v=1798582149981&from=source" x-bitrate="1804kbps" x-resolution="1280x720" group-title="地方频道",南充综合【四川】
+http://1.14.201.195:1905/relay/sichuan-cities-nctv1.m3u8
+#EXTINF:-1 x-q="1|42|D|0|1|5|community|3232|sichuan" tvg-id="南充综合" tvg-name="南充综合" tvg-logo="http://116.230.255.241:4010/logo-cache/8241d3181194a42f263c.jpg?v=1798473024382&from=source" x-bitrate="1574kbps" x-resolution="1280x720" group-title="地方频道",南充综合【四川】
 http://116.230.255.241:4010/relay/sichuan-cities-nctv1.m3u8
-#EXTINF:-1 tvg-id="南充综合" tvg-name="南充综合" tvg-logo="http://114.66.28.184:28804/logo-cache/8241d3181194a42f263c.jpg?v=1798265323164&from=source" x-bitrate="1430kbps" x-resolution="1280x720" group-title="地方频道",南充综合【四川】
-http://114.66.28.184:28804/relay/sichuan-cities-nctv1.m3u8
-#EXTINF:-1 tvg-id="南充综合" tvg-name="南充综合" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/8241d3181194a42f263c.jpg?v=1798387814315&from=source" x-bitrate="2003kbps" x-resolution="1280x720" group-title="地方频道",南充综合【四川】
+#EXTINF:-1 x-q="1|42|D|0|1|5|community|4962|sichuan" tvg-id="南充综合" tvg-name="南充综合" tvg-logo="http://201.5.97.247:1905/logo-cache/8241d3181194a42f263c.jpg?v=1798487551372&from=source" x-bitrate="1544kbps" x-resolution="1280x720" group-title="地方频道",南充综合【四川】
+http://201.5.97.247:1905/relay/sichuan-cities-nctv1.m3u8
+#EXTINF:-1 x-q="1|42|D|0|1|5|community|3321|sichuan" tvg-id="南充综合" tvg-name="南充综合" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/8241d3181194a42f263c.jpg?v=1798387814315&from=source" x-bitrate="2003kbps" x-resolution="1280x720" group-title="地方频道",南充综合【四川】
 http://ytwwtp.vicp.net:1905/relay/sichuan-cities-nctv1.m3u8
-#EXTINF:-1 tvg-name="四川阿坝金川" x-bitrate="8200kbps" x-resolution="1920x1080" group-title="地方频道",四川阿坝金川
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|3492|sichuan" tvg-name="四川阿坝金川" x-bitrate="8200kbps" x-resolution="1920x1080" group-title="地方频道",四川阿坝金川
 http://8.138.7.223/so/tool/live/20261107125831_00012.m3u8
-#EXTINF:-1 tvg-name="四川成都金堂县" x-bitrate="8200kbps" x-resolution="1280x720" group-title="地方频道",四川成都金堂县
+#EXTINF:-1 x-q="1|35|D|0|0|1|community|1489|sichuan" tvg-name="四川成都金堂县" x-bitrate="8200kbps" x-resolution="1280x720" group-title="地方频道",四川成都金堂县
 http://8.138.7.223/so/tool/live/20261104220500_00029.m3u8
-#EXTINF:-1 tvg-name="四川妇儿" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川妇儿
-http://171.213.181.190:4022/udp/239.94.0.75:5140
-#EXTINF:-1 tvg-name="四川妇儿" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川妇儿
+#EXTINF:-1 x-q="1|68|C|8|0|10|community|650|sichuan" tvg-name="四川妇儿" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川妇儿
 http://171.213.233.137:8188/udp/239.94.0.75:5140
-#EXTINF:-1 tvg-name="四川妇儿" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川妇儿
-http://pp.ydcb.top:40000/udp/239.94.0.75:5140
-#EXTINF:-1 tvg-name="四川妇儿" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川妇儿
-http://ddns.55682750.xyz:18888/udp/239.94.0.75:5140
-#EXTINF:-1 tvg-name="四川妇儿" group-title="地方频道",四川妇儿
+#EXTINF:-1 x-q="1|68|C|8|0|10|community|676|sichuan" tvg-name="四川妇儿" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川妇儿
 http://171.213.234.153:8188/udp/239.94.0.75:5140
-#EXTINF:-1 tvg-name="四川妇儿" group-title="地方频道",四川妇儿
+#EXTINF:-1 x-q="1|65|C|8|0|10|community|1555|sichuan" tvg-name="四川妇儿" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川妇儿
+http://171.213.181.190:4022/udp/239.94.0.75:5140
+#EXTINF:-1 x-q="1|68|C|8|0|10|community|704|sichuan" tvg-name="四川妇儿" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川妇儿
+http://pp.ydcb.top:40000/udp/239.94.0.75:5140
+#EXTINF:-1 x-q="1|68|C|8|0|10|community|641|sichuan" tvg-name="四川妇儿" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川妇儿
+http://ddns.55682750.xyz:18888/udp/239.94.0.75:5140
+#EXTINF:-1 x-q="1|56|D|4|0|10|community|1295|sichuan" tvg-name="四川妇儿" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川妇儿
 http://xmzj.f3322.net:8188/udp/239.94.0.75:5140
-#EXTINF:-1 tvg-name="四川妇儿" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川妇儿
-http://171.213.239.151:8188/udp/239.94.0.75:5140
-#EXTINF:-1 tvg-name="四川妇儿" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川妇儿
-http://171.213.229.39:8188/udp/239.94.0.75:5140
-#EXTINF:-1 tvg-name="四川妇儿" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川妇儿
-http://171.213.220.79:8188/udp/239.94.0.75:5140
-#EXTINF:-1 tvg-name="四川妇儿" group-title="地方频道",四川妇儿
+#EXTINF:-1 x-q="1|47|D|1|0|10|community|631|sichuan" tvg-name="四川妇儿" group-title="地方频道",四川妇儿
 http://171.213.144.15:4022/udp/239.94.0.75:5140
-#EXTINF:-1 tvg-name="四川妇女儿童" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%A6%87%E5%A5%B3%E5%84%BF%E7%AB%A5.png" group-title="地方频道",四川妇女儿童
-http://112.192.72.39:8484/rtp/239.0.0.7:5140
-#EXTINF:-1 tvg-name="四川广安公共" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/美人热舞洗脑DJ舞曲HD.png" x-bitrate="3484kbps" x-resolution="1920x1080" group-title="地方频道",四川广安公共
+#EXTINF:-1 x-q="1|43|D|0|0|10|community|665|sichuan" tvg-name="四川妇儿" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川妇儿
+http://171.213.239.151:8188/udp/239.94.0.75:5140
+#EXTINF:-1 x-q="1|43|D|0|0|10|community|857|sichuan" tvg-name="四川妇儿" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川妇儿
+http://171.213.229.39:8188/udp/239.94.0.75:5140
+#EXTINF:-1 x-q="1|37|D|0|0|10|community|2369|sichuan" tvg-name="四川妇儿" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川妇儿
+http://171.213.220.79:8188/udp/239.94.0.75:5140
+#EXTINF:-1 x-q="1|57|D|8|0|1|community|4488|sichuan" tvg-name="四川广安公共" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/美人热舞洗脑DJ舞曲HD.png" x-bitrate="3510kbps" x-resolution="1920x1080" group-title="地方频道",四川广安公共
 http://45.192.97.170:8880/play/6388.m3u8
-#EXTINF:-1 tvg-name="四川广元青川" x-bitrate="8200kbps" x-resolution="1920x1080" group-title="地方频道",四川广元青川
+#EXTINF:-1 x-q="1|35|D|0|0|1|community|1625|sichuan" tvg-name="四川广元青川" x-bitrate="8200kbps" x-resolution="1920x1080" group-title="地方频道",四川广元青川
 http://8.138.7.223/so/tool/live/20261107125831_00013.m3u8
-#EXTINF:-1 tvg-name="四川金川乡村" x-bitrate="3924kbps" x-resolution="1024x576" group-title="地方频道",四川金川乡村
+#EXTINF:-1 x-q="1|60|C|8|0|1|community|1116|sichuan" tvg-name="四川金川乡村" x-bitrate="3924kbps" x-resolution="1024x576" group-title="地方频道",四川金川乡村
 http://45.192.97.170:8880/play/6391.m3u8
-#EXTINF:-1 tvg-name="四川经济" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E7%BB%8F%E6%B5%8E.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川经济
+#EXTINF:-1 x-q="1|73|B|8|1|5|community|733|sichuan" tvg-id="四川经济" tvg-name="四川经济" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E7%BB%8F%E6%B5%8E.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川经济
 http://171.213.234.153:8188/udp/239.94.0.70:5140
-#EXTINF:-1 tvg-name="四川经济" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E7%BB%8F%E6%B5%8E.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川经济
-http://171.213.229.39:8188/udp/239.94.0.70:5140
-#EXTINF:-1 tvg-name="四川经济" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E7%BB%8F%E6%B5%8E.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川经济
+#EXTINF:-1 x-q="1|73|B|8|1|5|community|690|sichuan" tvg-id="四川经济" tvg-name="四川经济频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E7%BB%8F%E6%B5%8E.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川经济
 http://171.213.220.79:8188/udp/239.94.0.70:5140
-#EXTINF:-1 tvg-name="四川经济" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E7%BB%8F%E6%B5%8E.png" x-resolution="1920x1080" group-title="地方频道",四川经济
+#EXTINF:-1 x-q="1|68|C|5|1|5|community|677|sichuan" tvg-id="四川经济" tvg-name="四川经济" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E7%BB%8F%E6%B5%8E.png" x-resolution="1920x1080" group-title="地方频道",四川经济
 http://171.213.239.151:8188/udp/239.94.0.70:5140
-#EXTINF:-1 tvg-name="四川经济" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E7%BB%8F%E6%B5%8E.png" group-title="地方频道",四川经济
+#EXTINF:-1 x-q="1|58|D|4|1|5|community|2317|sichuan" tvg-id="四川经济" tvg-name="四川经济" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E7%BB%8F%E6%B5%8E.png" group-title="地方频道",四川经济
 http://171.213.233.137:8188/udp/239.94.0.70:5140
-#EXTINF:-1 tvg-name="四川经济" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E7%BB%8F%E6%B5%8E.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川经济
+#EXTINF:-1 x-q="1|42|D|0|1|5|community|3287|sichuan" tvg-id="四川经济" tvg-name="四川经济频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E7%BB%8F%E6%B5%8E.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川经济
 http://171.213.181.190:4022/udp/239.94.0.70:5140
-#EXTINF:-1 tvg-name="四川经济频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E7%BB%8F%E6%B5%8E.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川经济频道
+#EXTINF:-1 x-q="1|68|C|8|0|3|community|742|sichuan" tvg-name="四川经济频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E7%BB%8F%E6%B5%8E.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川经济频道
 http://ddns.55682750.xyz:18888/udp/239.94.0.70:5140
-#EXTINF:-1 tvg-name="四川经济频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E7%BB%8F%E6%B5%8E.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川经济频道
+#EXTINF:-1 x-q="1|65|C|8|0|3|community|1742|sichuan" tvg-name="四川经济频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E7%BB%8F%E6%B5%8E.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川经济频道
 http://pp.ydcb.top:40000/udp/239.94.0.70:5140
-#EXTINF:-1 tvg-name="四川经济频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E7%BB%8F%E6%B5%8E.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川经济频道
-http://171.213.144.15:4022/udp/239.94.0.70:5140
-#EXTINF:-1 tvg-name="四川经济频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E7%BB%8F%E6%B5%8E.png" group-title="地方频道",四川经济频道
+#EXTINF:-1 x-q="1|40|D|0|0|3|community|1706|sichuan" tvg-name="四川经济频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E7%BB%8F%E6%B5%8E.png" group-title="地方频道",四川经济频道
 http://xmzj.f3322.net:8188/udp/239.94.0.70:5140
-#EXTINF:-1 tvg-name="四川金堂电视台" x-bitrate="3064kbps" x-resolution="1280x720" group-title="地方频道",四川金堂电视台
+#EXTINF:-1 x-q="1|35|D|0|0|1|community|1043|sichuan" tvg-name="四川金堂电视台" x-bitrate="3121kbps" x-resolution="1280x720" group-title="地方频道",四川金堂电视台
 http://45.192.97.170:8880/play/6390.m3u8
-#EXTINF:-1 tvg-name="四川每经AI电视[1920*1080]" x-bitrate="3539kbps" x-resolution="1920x1080" group-title="地方频道",四川每经AI电视[1920*1080]
+#EXTINF:-1 x-q="1|35|D|0|0|1|community|1260|sichuan" tvg-name="四川每经AI电视[1920*1080]" x-bitrate="4075kbps" x-resolution="1920x1080" group-title="地方频道",四川每经AI电视[1920*1080]
 http://swiftplay.hxkjmedia.com/tv/yytestW.m3u8
-#EXTINF:-1 tvg-name="四川每经AI电视[1920*1080]" x-resolution="1920x1080" group-title="地方频道",四川每经AI电视[1920*1080]
-https://swiftplay.hxkjmedia.com/tv/spbW.m3u8
-#EXTINF:-1 tvg-name="四川南充阆中" x-bitrate="8200kbps" x-resolution="1280x720" group-title="地方频道",四川南充阆中
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|4694|sichuan" tvg-name="四川南充阆中" x-bitrate="8200kbps" x-resolution="1280x720" group-title="地方频道",四川南充阆中
 http://8.138.7.223/so/tool/live/20261104220500_00027.m3u8
-#EXTINF:-1 tvg-name="四川乡村" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E4%B9%A1%E6%9D%91.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川乡村
-http://171.213.220.79:8188/udp/239.94.0.77:5140
-#EXTINF:-1 tvg-name="四川乡村" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E4%B9%A1%E6%9D%91.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川乡村
+#EXTINF:-1 x-q="1|73|B|8|1|7|community|661|sichuan" tvg-id="四川乡村" tvg-name="四川乡村" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E4%B9%A1%E6%9D%91.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川乡村
 http://171.213.234.153:8188/udp/239.94.0.77:5140
-#EXTINF:-1 tvg-name="四川乡村" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E4%B9%A1%E6%9D%91.png" x-resolution="1920x1080" group-title="地方频道",四川乡村
+#EXTINF:-1 x-q="1|73|B|8|1|7|community|835|sichuan" tvg-id="四川乡村" tvg-name="四川乡村频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E4%B9%A1%E6%9D%91.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川乡村
+http://171.213.220.79:8188/udp/239.94.0.77:5140
+#EXTINF:-1 x-q="1|73|B|8|1|7|community|663|sichuan" tvg-id="四川乡村" tvg-name="四川乡村" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E4%B9%A1%E6%9D%91.png" x-resolution="1920x1080" group-title="地方频道",四川乡村
 http://171.213.233.137:8188/udp/239.94.0.77:5140
-#EXTINF:-1 tvg-name="四川乡村" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E4%B9%A1%E6%9D%91.png" group-title="地方频道",四川乡村
+#EXTINF:-1 x-q="1|70|B|8|1|7|community|1210|sichuan" tvg-id="四川乡村" tvg-name="四川乡村" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E4%B9%A1%E6%9D%91.png" group-title="地方频道",四川乡村
 http://171.213.229.39:8188/udp/239.94.0.77:5140
-#EXTINF:-1 tvg-name="四川乡村" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E4%B9%A1%E6%9D%91.png" group-title="地方频道",四川乡村
-http://171.213.181.190:4022/udp/239.94.0.77:5140
-#EXTINF:-1 tvg-id="四川乡村" tvg-name="四川乡村" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E4%B9%A1%E6%9D%91.png" x-bitrate="9566kbps" x-resolution="1920x1080" group-title="地方频道",四川乡村
+#EXTINF:-1 x-q="1|70|B|8|1|7|community|1729|sichuan" tvg-id="四川乡村" tvg-name="四川乡村频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E4%B9%A1%E6%9D%91.png" x-bitrate="9566kbps" x-resolution="1920x1080" group-title="地方频道",四川乡村
 http://45.192.97.170:8880/play/1636.m3u8
-#EXTINF:-1 tvg-name="四川乡村" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E4%B9%A1%E6%9D%91.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川乡村
+#EXTINF:-1 x-q="1|48|D|0|1|7|community|891|sichuan" tvg-id="四川乡村" tvg-name="四川乡村" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E4%B9%A1%E6%9D%91.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川乡村
 http://171.213.239.151:8188/udp/239.94.0.77:5140
-#EXTINF:-1 tvg-name="四川乡村" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E4%B9%A1%E6%9D%91.png" group-title="地方频道",四川乡村
+#EXTINF:-1 x-q="1|45|D|0|1|7|community|1746|sichuan" tvg-id="四川乡村" tvg-name="四川乡村" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E4%B9%A1%E6%9D%91.png" group-title="地方频道",四川乡村
 http://171.213.144.15:4022/udp/239.94.0.77:5140
-#EXTINF:-1 tvg-name="四川乡村频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川乡村频道
+#EXTINF:-1 x-q="1|56|D|4|0|2|community|1301|sichuan" tvg-name="四川乡村频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川乡村频道
 http://xmzj.f3322.net:8188/udp/239.94.0.77:5140
-#EXTINF:-1 tvg-name="四川乡村频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川乡村频道
+#EXTINF:-1 x-q="1|43|D|0|0|2|community|670|sichuan" tvg-name="四川乡村频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川乡村频道
 http://ddns.55682750.xyz:18888/udp/239.94.0.77:5140
-#EXTINF:-1 tvg-name="四川宜宾南溪" x-bitrate="8200kbps" x-resolution="1280x720" group-title="地方频道",四川宜宾南溪
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|3944|sichuan" tvg-name="四川宜宾南溪" x-bitrate="8200kbps" x-resolution="1280x720" group-title="地方频道",四川宜宾南溪
 http://8.138.7.223/so/tool/live/20261104220500_00028.m3u8
-#EXTINF:-1 tvg-name="四川影视文艺" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%BD%B1%E8%A7%86%E6%96%87%E8%89%BA.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川影视文艺
+#EXTINF:-1 x-q="1|73|B|8|1|10|community|865|sichuan" tvg-id="四川影视文艺" tvg-name="四川影视文艺" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%BD%B1%E8%A7%86%E6%96%87%E8%89%BA.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川影视文艺
 http://171.213.220.79:8188/udp/239.94.0.73:5140
-#EXTINF:-1 tvg-name="四川影视文艺" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%BD%B1%E8%A7%86%E6%96%87%E8%89%BA.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川影视文艺
+#EXTINF:-1 x-q="1|70|B|8|1|10|community|1176|sichuan" tvg-id="四川影视文艺" tvg-name="四川影视文艺" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%BD%B1%E8%A7%86%E6%96%87%E8%89%BA.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川影视文艺
 http://171.213.181.190:4022/udp/239.94.0.73:5140
-#EXTINF:-1 tvg-name="四川影视文艺" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%BD%B1%E8%A7%86%E6%96%87%E8%89%BA.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川影视文艺
+#EXTINF:-1 x-q="1|73|B|8|1|10|community|738|sichuan" tvg-id="四川影视文艺" tvg-name="四川影视文艺" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%BD%B1%E8%A7%86%E6%96%87%E8%89%BA.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川影视文艺
 http://pp.ydcb.top:40000/udp/239.94.0.73:5140
-#EXTINF:-1 tvg-name="四川影视文艺" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%BD%B1%E8%A7%86%E6%96%87%E8%89%BA.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川影视文艺
-http://ddns.55682750.xyz:18888/udp/239.94.0.73:5140
-#EXTINF:-1 tvg-name="四川影视文艺" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%BD%B1%E8%A7%86%E6%96%87%E8%89%BA.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川影视文艺
+#EXTINF:-1 x-q="1|73|B|8|1|10|community|663|sichuan" tvg-id="四川影视文艺" tvg-name="四川影视文艺" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%BD%B1%E8%A7%86%E6%96%87%E8%89%BA.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川影视文艺
 http://171.213.229.39:8188/udp/239.94.0.73:5140
-#EXTINF:-1 tvg-name="四川影视文艺" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%BD%B1%E8%A7%86%E6%96%87%E8%89%BA.png" group-title="地方频道",四川影视文艺
+#EXTINF:-1 x-q="1|67|C|8|1|10|community|3202|sichuan" tvg-id="四川影视文艺" tvg-name="四川影视文艺" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%BD%B1%E8%A7%86%E6%96%87%E8%89%BA.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川影视文艺
+http://ddns.55682750.xyz:18888/udp/239.94.0.73:5140
+#EXTINF:-1 x-q="1|73|B|8|1|10|community|795|sichuan" tvg-id="四川影视文艺" tvg-name="四川影视文艺" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%BD%B1%E8%A7%86%E6%96%87%E8%89%BA.png" group-title="地方频道",四川影视文艺
 http://xmzj.f3322.net:8188/udp/239.94.0.73:5140
-#EXTINF:-1 tvg-name="四川影视文艺" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%BD%B1%E8%A7%86%E6%96%87%E8%89%BA.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川影视文艺
+#EXTINF:-1 x-q="1|68|C|5|1|10|community|688|sichuan" tvg-id="四川影视文艺" tvg-name="四川影视文艺" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%BD%B1%E8%A7%86%E6%96%87%E8%89%BA.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川影视文艺
 http://171.213.239.151:8188/udp/239.94.0.73:5140
-#EXTINF:-1 tvg-name="四川影视文艺" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%BD%B1%E8%A7%86%E6%96%87%E8%89%BA.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川影视文艺
+#EXTINF:-1 x-q="1|64|C|4|1|10|community|648|sichuan" tvg-id="四川影视文艺" tvg-name="四川影视文艺" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%BD%B1%E8%A7%86%E6%96%87%E8%89%BA.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川影视文艺
 http://171.213.234.153:8188/udp/239.94.0.73:5140
-#EXTINF:-1 tvg-name="四川影视文艺" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%BD%B1%E8%A7%86%E6%96%87%E8%89%BA.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川影视文艺
+#EXTINF:-1 x-q="1|64|C|4|1|10|community|647|sichuan" tvg-id="四川影视文艺" tvg-name="四川影视文艺" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%BD%B1%E8%A7%86%E6%96%87%E8%89%BA.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川影视文艺
 http://171.213.233.137:8188/udp/239.94.0.73:5140
-#EXTINF:-1 tvg-id="射洪综合" tvg-name="射洪综合" tvg-logo="https://tv.ygo233.top/logo-cache/9138234ee6c3f710f4f8.png?v=1798081394179&from=source" x-bitrate="1505kbps" x-resolution="1280x720" group-title="地方频道",射洪综合【四川】
+#EXTINF:-1 x-q="1|52|D|1|1|10|community|630|sichuan" tvg-id="四川影视文艺" tvg-name="四川影视文艺" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E5%BD%B1%E8%A7%86%E6%96%87%E8%89%BA.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",四川影视文艺
+http://171.213.144.15:4022/udp/239.94.0.73:5140
+#EXTINF:-1 x-q="1|35|D|0|0|1|community|1911|sichuan" tvg-id="射洪综合" tvg-name="射洪综合" tvg-logo="https://tv.ygo233.top/logo-cache/9138234ee6c3f710f4f8.png?v=1798081394179&from=source" x-bitrate="1505kbps" x-resolution="1280x720" group-title="地方频道",射洪综合【四川】
 https://tv.ygo233.top/relay/gdy-391-1743.m3u8
-#EXTINF:-1 tvg-id="熊猫成都基地" tvg-name="熊猫·成都基地" x-bitrate="2886kbps" x-resolution="1280x720" group-title="地方频道",熊猫·成都基地
+#EXTINF:-1 x-q="1|35|D|0|0|1|community|1760|sichuan" tvg-id="熊猫成都基地" tvg-name="熊猫·成都基地" x-bitrate="2886kbps" x-resolution="1280x720" group-title="地方频道",熊猫·成都基地
 https://gcwbndali.v.myalicdn.com/gcwbnd/ipanda_2/index.m3u8
-#EXTINF:-1 tvg-name="德阳广汉综合" group-title="其他频道",德阳广汉综合
+#EXTINF:-1 x-q="1|38|D|0|0|1|community|651|sichuan" tvg-name="德阳广汉综合" group-title="其他频道",德阳广汉综合
 http://dcpull.ghrmt.cn/live/5c2bdb1a018f100098165ffc00000000.flv?wsSecret=228e0fa3f32e7815a7c647a18109fdb4&wsTime=2019657600
-#EXTINF:-1 tvg-name="康巴藏语综合" group-title="其他频道",康巴藏语综合
+#EXTINF:-1 x-q="1|63|C|8|0|1|community|634|sichuan" tvg-name="康巴藏语综合" group-title="其他频道",康巴藏语综合
 http://175.164.191.239:8188/rtp/232.0.0.109:1234
-#EXTINF:-1 tvg-name="绵阳梓潼综合" group-title="其他频道",绵阳梓潼综合
+#EXTINF:-1 x-q="1|60|C|8|0|1|community|1348|sichuan" tvg-name="绵阳梓潼综合" group-title="其他频道",绵阳梓潼综合
 http://ztpull.ztrmfb.cn/live/b98e28f7019310006d65e1b500000000.flv?wsSecret=f98c5ffc471a700140d815bfafd641d9&wsTime=2019657600
-#EXTINF:-1 tvg-name="南充综合" x-bitrate="8200kbps" x-resolution="1280x720" group-title="其他频道",南充综合
+#EXTINF:-1 x-q="1|37|D|0|1|1|community|3554|sichuan" tvg-id="南充综合" tvg-name="南充综合" x-bitrate="8200kbps" x-resolution="1280x720" group-title="其他频道",南充综合
 http://8.138.7.223/so/tool/live/20261205081956_00012.m3u8
-#EXTINF:-1 tvg-name="宜宾公共频道" group-title="其他频道",宜宾公共频道
+#EXTINF:-1 x-q="1|68|C|8|0|6|community|701|sichuan" tvg-name="宜宾公共频道" group-title="其他频道",宜宾公共频道
 http://ddns.55682750.xyz:18888/udp/239.94.0.172:5140
-#EXTINF:-1 tvg-name="宜宾公共频道" group-title="其他频道",宜宾公共频道
-http://171.213.144.15:4022/udp/239.94.0.172:5140
-#EXTINF:-1 tvg-name="宜宾公共频道" group-title="其他频道",宜宾公共频道
+#EXTINF:-1 x-q="1|43|D|0|0|6|community|709|sichuan" tvg-name="宜宾公共频道" group-title="其他频道",宜宾公共频道
 http://171.213.181.190:4022/udp/239.94.0.172:5140
-#EXTINF:-1 tvg-name="宜宾公共频道" group-title="其他频道",宜宾公共频道
-http://171.213.220.79:8188/udp/239.94.0.172:5140
-#EXTINF:-1 tvg-name="宜宾公共频道" group-title="其他频道",宜宾公共频道
+#EXTINF:-1 x-q="1|43|D|0|0|6|community|721|sichuan" tvg-name="宜宾公共频道" group-title="其他频道",宜宾公共频道
+http://171.213.144.15:4022/udp/239.94.0.172:5140
+#EXTINF:-1 x-q="1|43|D|0|0|6|community|806|sichuan" tvg-name="宜宾公共频道" group-title="其他频道",宜宾公共频道
 http://171.213.234.153:8188/udp/239.94.0.172:5140
-#EXTINF:-1 tvg-name="宜宾公共频道" group-title="其他频道",宜宾公共频道
+#EXTINF:-1 x-q="1|37|D|0|0|6|community|2130|sichuan" tvg-name="宜宾公共频道" group-title="其他频道",宜宾公共频道
 http://xmzj.f3322.net:8188/udp/239.94.0.172:5140
-#EXTINF:-1 tvg-id="四川卫视伴音" tvg-name="四川卫视伴音" x-bitrate="157kbps" x-resolution="1920x1080" group-title="卫视频道",四川卫视伴音
+#EXTINF:-1 x-q="1|37|D|0|0|6|community|4609|sichuan" tvg-name="宜宾公共频道" group-title="其他频道",宜宾公共频道
+http://171.213.220.79:8188/udp/239.94.0.172:5140
+#EXTINF:-1 x-q="1|63|C|8|0|1|community|861|sichuan" tvg-id="四川卫视伴音" tvg-name="四川卫视伴音" x-bitrate="157kbps" x-resolution="1920x1080" group-title="卫视频道",四川卫视伴音
 https://piccpndali.v.myalicdn.com/audio/sichuan_2.m3u8
-#EXTINF:-1 tvg-name="南充交通音乐广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/南充交通音乐广播.png" x-bitrate="132kbps" group-title="音乐综艺",南充交通音乐广播
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|5615|sichuan" tvg-name="南充交通音乐广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/南充交通音乐广播.png" x-bitrate="132kbps" group-title="音乐综艺",南充交通音乐广播
 https://radio.0472.org/?id=742
-#EXTINF:-1 tvg-name="四川-乐山音乐交通广播" group-title="音乐综艺",四川-乐山音乐交通广播
+#EXTINF:-1 x-q="1|63|C|7|0|1|community|750|sichuan" tvg-name="四川-乐山音乐交通广播" group-title="音乐综艺",四川-乐山音乐交通广播
 http://live.xmcdn.com/live/2703/64.m3u8
-#EXTINF:-1 tvg-name="四川-眉山交通音乐广播" group-title="音乐综艺",四川-眉山交通音乐广播
+#EXTINF:-1 x-q="1|65|C|8|0|1|community|495|sichuan" tvg-name="四川-眉山交通音乐广播" group-title="音乐综艺",四川-眉山交通音乐广播
 http://live.xmcdn.com/live/2358/64.m3u8
-#EXTINF:-1 tvg-name="四川岷江音乐广播" group-title="音乐综艺",四川岷江音乐广播
+#EXTINF:-1 x-q="1|35|D|0|0|1|community|1214|sichuan" tvg-name="四川岷江音乐广播" group-title="音乐综艺",四川岷江音乐广播
 http://ls.qingting.fm/live/1110.m3u8
-#EXTINF:-1 tvg-name="成都故事广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/成都故事广播.png" x-bitrate="132kbps" group-title="地方频道",成都故事广播
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|4666|sichuan" tvg-name="成都故事广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/成都故事广播.png" x-bitrate="132kbps" group-title="地方频道",成都故事广播
 https://radio.0472.org/?id=1699
-#EXTINF:-1 tvg-name="成都交通文艺广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/成都交通文艺广播.png" x-bitrate="132kbps" group-title="地方频道",成都交通文艺广播
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|3960|sichuan" tvg-name="成都交通文艺广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/成都交通文艺广播.png" x-bitrate="132kbps" group-title="地方频道",成都交通文艺广播
 https://radio.0472.org/?id=1360
-#EXTINF:-1 tvg-name="四川-ChengtuEconomicsRadio" group-title="地方频道",四川-ChengtuEconomicsRadio
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|3242|sichuan" tvg-name="四川-ChengtuEconomicsRadio" group-title="地方频道",四川-ChengtuEconomicsRadio
 http://ls.qingting.fm/live/1121.m3u8
-#EXTINF:-1 tvg-name="四川-ChengtuGoldenRadio" group-title="地方频道",四川-ChengtuGoldenRadio
+#EXTINF:-1 x-q="1|60|C|8|0|1|community|1217|sichuan" tvg-name="四川-ChengtuGoldenRadio" group-title="地方频道",四川-ChengtuGoldenRadio
 http://ls.qingting.fm/live/4892.m3u8
-#EXTINF:-1 tvg-name="四川-ChengtuNewsRadio" group-title="地方频道",四川-ChengtuNewsRadio
+#EXTINF:-1 x-q="1|35|D|0|0|1|community|1148|sichuan" tvg-name="四川-ChengtuNewsRadio" group-title="地方频道",四川-ChengtuNewsRadio
 http://ls.qingting.fm/live/4897.m3u8
-#EXTINF:-1 tvg-name="四川-ChengtuTrafficRadio" group-title="地方频道",四川-ChengtuTrafficRadio
-http://ls.qingting.fm/live/4891.m3u8
-#EXTINF:-1 tvg-name="四川交通广播" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/中视新闻.png" x-bitrate="237kbps" x-resolution="1920x1080" group-title="地方频道",四川交通广播
-http://45.192.97.170:8880/play/1421.m3u8
-#EXTINF:-1 tvg-name="四川交通广播" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/中视新闻.png" x-bitrate="236kbps" group-title="地方频道",四川交通广播
+#EXTINF:-1 x-q="1|37|D|0|0|2|community|2023|sichuan" tvg-name="四川交通广播" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/中视新闻.png" x-bitrate="236kbps" group-title="地方频道",四川交通广播
 https://satellitepull.cnr.cn/live/wxscjtgb/playlist.m3u8
-#EXTINF:-1 tvg-name="四川交通广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/四川交通广播.png" x-bitrate="140kbps" group-title="地方频道",四川交通广播
+#EXTINF:-1 x-q="1|37|D|0|0|2|community|3182|sichuan" tvg-name="四川交通广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/四川交通广播.png" x-bitrate="140kbps" group-title="地方频道",四川交通广播
 https://radio.0472.org/?id=449
-#EXTINF:-1 tvg-name="四川-MianyangNewsRadio" group-title="地方频道",四川-MianyangNewsRadio
+#EXTINF:-1 x-q="1|57|D|8|0|1|community|3217|sichuan" tvg-name="四川-MianyangNewsRadio" group-title="地方频道",四川-MianyangNewsRadio
 http://ls.qingting.fm/live/4024.m3u8
-#EXTINF:-1 tvg-name="四川-MianyangTrafficRadio" group-title="地方频道",四川-MianyangTrafficRadio
+#EXTINF:-1 x-q="1|60|C|8|0|1|community|1990|sichuan" tvg-name="四川-MianyangTrafficRadio" group-title="地方频道",四川-MianyangTrafficRadio
 http://ls.qingting.fm/live/4026.m3u8
-#EXTINF:-1 tvg-name="四川民族广播 AM954" group-title="地方频道",四川民族广播 AM954
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|2749|sichuan" tvg-name="四川民族广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/四川民族广播.png" x-bitrate="140kbps" group-title="地方频道",四川民族广播
+https://radio.0472.org/?id=451
+#EXTINF:-1 x-q="1|57|D|8|0|1|community|2357|sichuan" tvg-name="四川民族广播 AM954" group-title="地方频道",四川民族广播 AM954
 http://ls.qingting.fm/live/1115.m3u8
-#EXTINF:-1 tvg-name="四川-四川民族广播" x-bitrate="234kbps" x-resolution="1920x1080" group-title="地方频道",四川-四川民族广播
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|5697|sichuan" tvg-name="四川民族频率" x-bitrate="232kbps" group-title="地方频道",四川民族频率
+https://satellitepull.cnr.cn/live/wxscmzgb/playlist.m3u8
+#EXTINF:-1 x-q="1|57|D|8|0|1|community|3013|sichuan" tvg-name="四川-四川民族广播" x-bitrate="234kbps" x-resolution="1920x1080" group-title="地方频道",四川-四川民族广播
 http://satellitepull.cnr.cn/live/wxscmzgb/playlist.m3u8
-#EXTINF:-1 tvg-name="四川-四川综合广播" x-bitrate="236kbps" group-title="地方频道",四川-四川综合广播
+#EXTINF:-1 x-q="1|57|D|8|0|1|community|3014|sichuan" tvg-name="四川-四川综合广播" x-bitrate="236kbps" group-title="地方频道",四川-四川综合广播
 http://satellitepull.cnr.cn/live/wxsczhgb/playlist.m3u8
-#EXTINF:-1 tvg-name="四川-SzechuanMetroVoiceRadio" group-title="地方频道",四川-SzechuanMetroVoiceRadio
+#EXTINF:-1 x-q="1|63|C|8|0|1|community|711|sichuan" tvg-name="四川-SzechuanMetroVoiceRadio" group-title="地方频道",四川-SzechuanMetroVoiceRadio
 http://live.xmcdn.com/live/755/64.m3u8
-#EXTINF:-1 tvg-name="四川综合广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/四川综合广播.png" x-bitrate="220kbps" group-title="地方频道",四川综合广播
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|3894|sichuan" tvg-name="四川文艺广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/四川文艺广播.png" x-bitrate="140kbps" x-resolution="1920x1080" group-title="地方频道",四川文艺广播
+https://radio.0472.org/?id=446
+#EXTINF:-1 x-q="1|37|D|0|0|2|community|3028|sichuan" tvg-name="四川综合广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/四川综合广播.png" x-bitrate="227kbps" group-title="地方频道",四川综合广播
 https://satellitepull.cnr.cn/live/wxsczhgb/playlist.m3u8
-#EXTINF:-1 tvg-name="四川综合广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/四川综合广播.png" x-bitrate="140kbps" group-title="地方频道",四川综合广播
+#EXTINF:-1 x-q="1|37|D|0|0|2|community|3361|sichuan" tvg-name="四川综合广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/四川综合广播.png" x-bitrate="140kbps" group-title="地方频道",四川综合广播
 https://radio.0472.org/?id=452
-#EXTINF:-1 tvg-name="西藏藏语康巴方言" x-bitrate="223kbps" group-title="地方频道",西藏藏语康巴方言
+#EXTINF:-1 x-q="1|47|D|3|0|1|community|1024|sichuan" tvg-name="西藏藏语康巴方言" x-bitrate="223kbps" group-title="地方频道",西藏藏语康巴方言
 https://satellitepull.cnr.cn/live/wxxzzykbfy/playlist.m3u8
-#EXTINF:-1 tvg-name="西藏康巴语广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/西藏康巴语广播.png" x-bitrate="128kbps" group-title="地方频道",西藏康巴语广播
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|3118|sichuan" tvg-name="西藏康巴语广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/西藏康巴语广播.png" x-bitrate="128kbps" group-title="地方频道",西藏康巴语广播
 https://radio.0472.org/?id=2241
-#EXTINF:-1 tvg-name="西藏-西藏康巴话广播" x-bitrate="223kbps" group-title="地方频道",西藏-西藏康巴话广播
+#EXTINF:-1 x-q="1|44|D|3|0|1|community|3020|sichuan" tvg-name="西藏-西藏康巴话广播" x-bitrate="223kbps" group-title="地方频道",西藏-西藏康巴话广播
 http://satellitepull.cnr.cn/live/wxxzzykbfy/playlist.m3u8
-#EXTINF:-1 tvg-name="中国交通广播（四川）" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/中国交通广播（四川）.png" x-bitrate="132kbps" group-title="地方频道",中国交通广播（四川）
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|3069|sichuan" tvg-name="中国交通广播（四川）" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/中国交通广播（四川）.png" x-bitrate="132kbps" group-title="地方频道",中国交通广播（四川）
 https://radio.0472.org/?id=749
-#EXTINF:-1 tvg-name="南充综合广播" group-title="其他频道",南充综合广播
+#EXTINF:-1 x-q="1|50|D|3|0|1|community|943|sichuan" tvg-name="南充综合广播" group-title="其他频道",南充综合广播
 http://live.xmcdn.com/live/1242/64.m3u8

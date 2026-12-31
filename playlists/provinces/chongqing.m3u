@@ -1,202 +1,222 @@
 #EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/chongqing.m3u"
-#EXTINF:-1 tvg-name="[BD]重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/bd%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="4000kbps" x-resolution="1280x720" group-title="卫视频道",[BD]重庆卫视
+#EXTINF:-1 x-q="1|52|D|3|0|1|community|198|chongqing" tvg-name="[BD]重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/bd%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="4000kbps" x-resolution="1280x720" group-title="卫视频道",[BD]重庆卫视
 https://epg.pw/stream/ab652effca726310b82c8a321edfa861029f896ef612cbed788dd4c907c075aa.m3u8
-#EXTINF:-1 tvg-id="125" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="11161kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|517|chongqing" tvg-id="125" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="11161kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
 http://111.61.236.247:9081/hls/41/index.m3u8
-#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="8309kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
-http://222.223.41.27:8888/hls/43/index.m3u8
-#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="8073kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
+#EXTINF:-1 x-q="1|75|B|8|1|20|community|392|chongqing" tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="8073kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
 http://183.129.255.66:8480/hls/37/index.m3u8
-#EXTINF:-1 tvg-id="43" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
-http://180.154.73.187:58888/rtp/233.18.204.100:5140
-#EXTINF:-1 tvg-id="167" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
-http://123.112.181.227:4022/rtp/239.3.1.122:8160
-#EXTINF:-1 tvg-id="90" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
+#EXTINF:-1 x-q="1|73|B|8|1|20|community|561|chongqing" tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="8315kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
+http://222.223.41.27:8888/hls/43/index.m3u8
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|666|chongqing" tvg-id="90" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
 http://27.223.9.202:4001/rtp/239.253.254.38:8000
-#EXTINF:-1 tvg-id="179" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|679|chongqing" tvg-id="179" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
 http://39.77.162.51:4002/rtp/239.253.254.38:8000
-#EXTINF:-1 tvg-id="9" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
-http://220.169.100.41:10087/udp/239.76.253.92:9000
-#EXTINF:-1 tvg-id="87" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|764|chongqing" tvg-id="167" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
+http://123.112.181.227:4022/rtp/239.3.1.122:8160
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|570|chongqing" tvg-id="87" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
 http://39.77.156.13:4002/rtp/239.253.254.38:8000
-#EXTINF:-1 tvg-id="62" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|746|chongqing" tvg-id="9" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
+http://220.169.100.41:10087/udp/239.76.253.92:9000
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|579|chongqing" tvg-id="62" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
 http://121.29.90.151:7077/rtp/239.253.92.10:6053
-#EXTINF:-1 tvg-id="178" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
+#EXTINF:-1 x-q="1|65|C|8|0|20|community|1018|chongqing" tvg-id="43" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
+http://180.154.73.187:58888/rtp/233.18.204.100:5140
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|874|chongqing" tvg-id="178" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
 http://39.77.161.195:4002/rtp/239.253.254.38:8000
-#EXTINF:-1 tvg-id="60" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|799|chongqing" tvg-id="60" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
 http://111.226.232.87:10010/rtp/239.254.200.203:6323
-#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="6223kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
+#EXTINF:-1 x-q="1|73|B|8|1|20|community|581|chongqing" tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="6223kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
 http://120.237.39.10:9901/tsfile/live/1066_1.m3u8?key=txiptv&playlive=1&down=1
-#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="5454kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
+#EXTINF:-1 x-q="1|75|B|8|1|20|community|368|chongqing" tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="5454kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
 http://120.198.84.146:9901/tsfile/live/1058_1.m3u8
-#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
+#EXTINF:-1 x-q="1|75|B|8|1|20|community|190|chongqing" tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
 http://173.208.212.130:8181/1080p/cqwshd.m3u8
-#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
+#EXTINF:-1 x-q="1|70|B|8|1|20|community|1099|chongqing" tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1280x720" group-title="卫视频道",重庆卫视
 http://107.150.60.122/live/cqwshd.m3u8
-#EXTINF:-1 tvg-id="166" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
-http://39.77.158.102:4002/rtp/239.253.254.38:8000
-#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
+#EXTINF:-1 x-q="1|75|B|8|1|20|community|346|chongqing" tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cqwshd
-#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
+#EXTINF:-1 x-q="1|73|B|8|1|20|community|680|chongqing" tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
 http://111.199.0.194:8686/rtp/239.3.1.122:8160
-#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="4230kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
+#EXTINF:-1 x-q="1|65|C|8|0|20|community|1594|chongqing" tvg-id="166" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
+http://39.77.158.102:4002/rtp/239.253.254.38:8000
+#EXTINF:-1 x-q="1|75|B|8|1|20|community|250|chongqing" tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="4230kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视
 http://204.12.221.218:8181/3m1080p/cqws.m3u8
-#EXTINF:-1 tvg-id="539790" tvg-name="💚重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%F0%9F%92%9A%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="8093kbps" x-resolution="1920x1080" group-title="卫视频道",💚重庆卫视
+#EXTINF:-1 x-q="1|63|C|8|0|1|community|874|chongqing" tvg-id="539790" tvg-name="💚重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%F0%9F%92%9A%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" x-bitrate="8093kbps" x-resolution="1920x1080" group-title="卫视频道",💚重庆卫视
 http://zh.sqitv.com:888/hls/62/index.m3u8
-#EXTINF:-1 tvg-name="重庆卫视HD" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86hd.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视HD
+#EXTINF:-1 x-q="1|59|D|4|0|2|community|567|chongqing" tvg-name="重庆卫视HD" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86hd.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视HD
 http://222.92.94.26:9889/rtp/239.49.8.57:9830
-#EXTINF:-1 tvg-name="重庆卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",重庆卫视4K
-http://180.165.58.191:4022/rtp/233.18.204.236:5140
-#EXTINF:-1 tvg-name="重庆卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",重庆卫视4K
+#EXTINF:-1 x-q="1|48|D|0|1|2|community|738|chongqing" tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86hd.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",重庆卫视HD
+http://222.92.158.109:9889/rtp/239.49.8.57:9830
+#EXTINF:-1 x-q="1|68|C|8|0|4|community|548|chongqing" tvg-name="重庆卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",重庆卫视4K
 http://180.154.73.187:58888/rtp/233.18.204.236:5140
-#EXTINF:-1 tvg-name="重庆卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",重庆卫视4K
+#EXTINF:-1 x-q="1|55|D|3|0|4|community|581|chongqing" tvg-name="重庆卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",重庆卫视4K
 http://180.165.22.192:4022/rtp/233.18.204.236:5140
-#EXTINF:-1 tvg-name="重庆卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",重庆卫视4K
+#EXTINF:-1 x-q="1|40|D|0|0|4|community|1534|chongqing" tvg-name="重庆卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",重庆卫视4K
 http://180.165.56.206:4022/rtp/233.18.204.236:5140
-#EXTINF:-1 tvg-name="重庆卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",重庆卫视4K
-http://218.1.211.78:4022/rtp/233.18.204.236:5140
-#EXTINF:-1 tvg-name="重庆卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",重庆卫视4K
+#EXTINF:-1 x-q="1|40|D|0|0|4|community|1889|chongqing" tvg-name="重庆卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%864k.png" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",重庆卫视4K
 https://xiaotian1314521-iptv.ms.show/p/eyJ1IjogImh0dHBzOi8vbHdodGVzdC5jYmdjbG91ZC5jbi9saXZlL2NxdHZfNGtfdGVzdC5tM3U4IiwgInVhIjogIk1vemlsbGEvNS4wIChNYWNpbnRvc2g7IEludGVsIE1hYyBPUyBYIDEwXzE1XzcpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMjAuMCBTYWZhcmkvNTM3LjM2IiwgInIiOiAiaHR0cHM6Ly9hcGkuY2hpbmFhdWRpb3Zpc3VhbC5jbi8ifQ
-#EXTINF:-1 tvg-name="重庆少儿频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/重庆少儿.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",重庆少儿频道
+#EXTINF:-1 x-q="1|35|D|0|0|1|community|1767|chongqing" tvg-name="重庆谍战剧场" group-title="影视剧场",重庆谍战剧场
+http://home.scanflove.com:7788/rtp/235.254.198.117:1744
+#EXTINF:-1 x-q="1|37|D|0|0|1|community|847|chongqing" tvg-name="重庆热播剧场" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="影视剧场",重庆热播剧场
+http://home.scanflove.com:7788/rtp/235.254.198.113:1728
+#EXTINF:-1 x-q="1|47|D|1|1|1|community|631|chongqing" tvg-id="重庆少儿" tvg-name="重庆少儿频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%B0%91%E5%84%BF.png" x-bitrate="564kbps" x-resolution="1280x720" group-title="少儿动画",重庆少儿
+http://38.75.136.137:98/gslb/dsdqpub/cqse.m3u8?auth=testpub
+#EXTINF:-1 x-q="1|68|C|8|0|4|community|630|chongqing" tvg-name="重庆少儿频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/重庆少儿.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",重庆少儿频道
 http://58.17.134.3:8002/udp/225.0.4.191:7980
-#EXTINF:-1 tvg-name="重庆少儿频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/重庆少儿.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",重庆少儿频道
+#EXTINF:-1 x-q="1|65|C|8|0|4|community|1918|chongqing" tvg-name="重庆少儿频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/重庆少儿.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",重庆少儿频道
 http://msen.site:8000/rtp/235.254.196.214:1128
-#EXTINF:-1 tvg-name="重庆少儿频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/重庆少儿.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",重庆少儿频道
+#EXTINF:-1 x-q="1|40|D|0|0|4|community|1275|chongqing" tvg-name="重庆少儿频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/重庆少儿.png" x-bitrate="737kbps" x-resolution="1280x720" group-title="少儿动画",重庆少儿频道
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cqse
+#EXTINF:-1 x-q="1|37|D|0|0|4|community|2699|chongqing" tvg-name="重庆少儿频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/重庆少儿.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="少儿动画",重庆少儿频道
 http://www.wpfhome.cn:5555/rtp/235.254.196.214:1128
-#EXTINF:-1 tvg-id="CQTV新闻" tvg-name="CQTV新闻" tvg-logo="http://123.115.207.84:5001/logo-cache/3628e27ccafd22199cd0.jpg?v=1798115527328&from=source" x-bitrate="1422kbps" x-resolution="1280x720" group-title="新闻财经",CQTV新闻【重庆】
-http://180.130.116.166:8110/proxy/chongqing-6.m3u8
-#EXTINF:-1 tvg-id="CQTV新闻" tvg-name="CQTV新闻" tvg-logo="http://106.54.17.86:1905/logo-cache/3628e27ccafd22199cd0.jpg?v=1798632497408&from=source" x-bitrate="1563kbps" x-resolution="1280x720" group-title="新闻财经",CQTV新闻【重庆】
+#EXTINF:-1 x-q="1|68|C|8|0|11|community|846|chongqing" tvg-id="CQTV新闻" tvg-name="CQTV新闻" tvg-logo="http://106.54.17.86:1905/logo-cache/3628e27ccafd22199cd0.jpg?v=1798632497408&from=source" x-bitrate="1563kbps" x-resolution="1280x720" group-title="新闻财经",CQTV新闻【重庆】
 http://106.54.17.86:1905/proxy/chongqing-6.m3u8
-#EXTINF:-1 tvg-id="CQTV新闻" tvg-name="CQTV新闻" tvg-logo="http://116.230.255.241:4010/logo-cache/3628e27ccafd22199cd0.jpg?v=1798473024382&from=source" x-bitrate="1753kbps" x-resolution="1280x720" group-title="新闻财经",CQTV新闻【重庆】
+#EXTINF:-1 x-q="1|55|D|3|0|11|community|988|chongqing" tvg-id="CQTV新闻" tvg-name="CQTV新闻" tvg-logo="http://116.230.255.241:4010/logo-cache/3628e27ccafd22199cd0.jpg?v=1798473024382&from=source" x-bitrate="1753kbps" x-resolution="1280x720" group-title="新闻财经",CQTV新闻【重庆】
 http://116.230.255.241:4010/proxy/chongqing-6.m3u8
-#EXTINF:-1 tvg-id="CQTV新闻" tvg-name="CQTV新闻" tvg-logo="http://1.14.201.195:1905/logo-cache/3628e27ccafd22199cd0.jpg?v=1798438142246&from=source" x-bitrate="1599kbps" x-resolution="1280x720" group-title="新闻财经",CQTV新闻【重庆】
-http://1.14.201.195:1905/proxy/chongqing-6.m3u8
-#EXTINF:-1 tvg-id="CQTV新闻" tvg-name="CQTV新闻" tvg-logo="http://39.108.121.82:7004/logo-cache/3628e27ccafd22199cd0.jpg?v=1798560600935&from=source" x-bitrate="1642kbps" x-resolution="1280x720" group-title="新闻财经",CQTV新闻【重庆】
-http://39.108.121.82:7004/proxy/chongqing-6.m3u8
-#EXTINF:-1 tvg-id="CQTV新闻" tvg-name="CQTV新闻" tvg-logo="http://114.66.28.184:28804/logo-cache/3628e27ccafd22199cd0.jpg?v=1798265323164&from=source" x-bitrate="1499kbps" x-resolution="1280x720" group-title="新闻财经",CQTV新闻【重庆】
-http://114.66.28.184:28804/proxy/chongqing-6.m3u8
-#EXTINF:-1 tvg-id="CQTV新闻" tvg-name="CQTV新闻" tvg-logo="http://43.155.30.104:31524/logo-cache/3628e27ccafd22199cd0.jpg?v=1798045478975&from=source" x-bitrate="1443kbps" x-resolution="1280x720" group-title="新闻财经",CQTV新闻【重庆】
+#EXTINF:-1 x-q="1|40|D|0|0|11|community|1313|chongqing" tvg-id="CQTV新闻" tvg-name="CQTV新闻" tvg-logo="http://43.155.30.104:31524/logo-cache/3628e27ccafd22199cd0.jpg?v=1798045478975&from=source" x-bitrate="1443kbps" x-resolution="1280x720" group-title="新闻财经",CQTV新闻【重庆】
 http://43.155.30.104:31524/proxy/chongqing-6.m3u8
-#EXTINF:-1 tvg-id="CQTV新闻" tvg-name="CQTV新闻" tvg-logo="https://tv.ygo233.top/logo-cache/3628e27ccafd22199cd0.jpg?v=1798500572253&from=source" x-bitrate="1599kbps" x-resolution="1280x720" group-title="新闻财经",CQTV新闻【重庆】
-https://tv.ygo233.top/proxy/chongqing-6.m3u8
-#EXTINF:-1 tvg-id="CQTV新闻" tvg-name="CQTV新闻" tvg-logo="http://a.shushan.win:1905/logo-cache/3628e27ccafd22199cd0.jpg?v=1797549218615&from=source" x-bitrate="1417kbps" x-resolution="1280x720" group-title="新闻财经",CQTV新闻【重庆】
-http://a.shushan.win:1905/proxy/chongqing-6.m3u8
-#EXTINF:-1 tvg-id="CQTV新闻" tvg-name="CQTV新闻" tvg-logo="http://123.115.207.84:5001/logo-cache/3628e27ccafd22199cd0.jpg?v=1798115527328&from=source" x-bitrate="1642kbps" x-resolution="1280x720" group-title="新闻财经",CQTV新闻【重庆】
+#EXTINF:-1 x-q="1|43|D|0|0|11|community|790|chongqing" tvg-id="CQTV新闻" tvg-name="CQTV新闻" tvg-logo="http://1.14.201.195:1905/logo-cache/3628e27ccafd22199cd0.jpg?v=1798438142246&from=source" x-bitrate="1599kbps" x-resolution="1280x720" group-title="新闻财经",CQTV新闻【重庆】
+http://1.14.201.195:1905/proxy/chongqing-6.m3u8
+#EXTINF:-1 x-q="1|43|D|0|0|11|community|943|chongqing" tvg-id="CQTV新闻" tvg-name="CQTV新闻" tvg-logo="http://39.108.121.82:7004/logo-cache/3628e27ccafd22199cd0.jpg?v=1798560600935&from=source" x-bitrate="1642kbps" x-resolution="1280x720" group-title="新闻财经",CQTV新闻【重庆】
+http://39.108.121.82:7004/proxy/chongqing-6.m3u8
+#EXTINF:-1 x-q="1|40|D|0|0|11|community|1022|chongqing" tvg-id="CQTV新闻" tvg-name="CQTV新闻" tvg-logo="http://114.66.28.184:28804/logo-cache/3628e27ccafd22199cd0.jpg?v=1798265323164&from=source" x-bitrate="1499kbps" x-resolution="1280x720" group-title="新闻财经",CQTV新闻【重庆】
+http://114.66.28.184:28804/proxy/chongqing-6.m3u8
+#EXTINF:-1 x-q="1|37|D|0|0|11|community|2219|chongqing" tvg-id="CQTV新闻" tvg-name="CQTV新闻" tvg-logo="http://123.115.207.84:5001/logo-cache/3628e27ccafd22199cd0.jpg?v=1798115527328&from=source" x-bitrate="1642kbps" x-resolution="1280x720" group-title="新闻财经",CQTV新闻【重庆】
 http://115.29.242.38:9008/proxy/chongqing-6.m3u8
-#EXTINF:-1 tvg-id="CQTV新闻" tvg-name="CQTV新闻" tvg-logo="http://120.33.232.246:5000/logo-cache/3628e27ccafd22199cd0.jpg?v=1798215015486&from=source" x-bitrate="1420kbps" x-resolution="1280x720" group-title="新闻财经",CQTV新闻【重庆】
-http://120.33.232.246:5000/proxy/chongqing-6.m3u8
-#EXTINF:-1 tvg-id="CQTV新闻" tvg-name="CQTV新闻" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/3628e27ccafd22199cd0.jpg?v=1798387814315&from=source" x-bitrate="1422kbps" x-resolution="1280x720" group-title="新闻财经",CQTV新闻【重庆】
+#EXTINF:-1 x-q="1|37|D|0|0|11|community|2388|chongqing" tvg-id="CQTV新闻" tvg-name="CQTV新闻" tvg-logo="https://tv.ygo233.top/logo-cache/3628e27ccafd22199cd0.jpg?v=1798500572253&from=source" x-bitrate="1599kbps" x-resolution="1280x720" group-title="新闻财经",CQTV新闻【重庆】
+https://tv.ygo233.top/proxy/chongqing-6.m3u8
+#EXTINF:-1 x-q="1|40|D|0|0|11|community|1556|chongqing" tvg-id="CQTV新闻" tvg-name="CQTV新闻" tvg-logo="http://a.shushan.win:1905/logo-cache/3628e27ccafd22199cd0.jpg?v=1797549218615&from=source" x-bitrate="1454kbps" x-resolution="1280x720" group-title="新闻财经",CQTV新闻【重庆】
+http://a.shushan.win:1905/proxy/chongqing-6.m3u8
+#EXTINF:-1 x-q="1|40|D|0|0|11|community|1604|chongqing" tvg-id="CQTV新闻" tvg-name="CQTV新闻" tvg-logo="http://ytwwtp.vicp.net:1905/logo-cache/3628e27ccafd22199cd0.jpg?v=1798387814315&from=source" x-bitrate="1422kbps" x-resolution="1280x720" group-title="新闻财经",CQTV新闻【重庆】
 http://ytwwtp.vicp.net:1905/proxy/chongqing-6.m3u8
-#EXTINF:-1 tvg-name="重庆新闻频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",重庆新闻频道
+#EXTINF:-1 x-q="1|37|D|0|0|11|community|3709|chongqing" tvg-id="CQTV新闻" tvg-name="CQTV新闻" tvg-logo="http://120.33.232.246:5000/logo-cache/3628e27ccafd22199cd0.jpg?v=1798215015486&from=source" x-bitrate="1420kbps" x-resolution="1280x720" group-title="新闻财经",CQTV新闻【重庆】
+http://120.33.232.246:5000/proxy/chongqing-6.m3u8
+#EXTINF:-1 x-q="1|45|D|0|1|2|community|1305|chongqing" tvg-id="重庆新闻" tvg-name="重庆新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E6%96%B0%E9%97%BB.png" group-title="新闻财经",重庆新闻
+http://home.scanflove.com:7788/rtp/235.254.196.199:7980
+#EXTINF:-1 x-q="1|45|D|0|1|2|community|1683|chongqing" tvg-id="重庆新闻" tvg-name="重庆新闻" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E6%96%B0%E9%97%BB.png" x-bitrate="437kbps" x-resolution="1280x720" group-title="新闻财经",重庆新闻
+http://38.75.136.137:98/gslb/dsdqpub/cqxw.m3u8?auth=testpub
+#EXTINF:-1 x-q="1|68|C|8|0|4|community|629|chongqing" tvg-name="重庆新闻频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",重庆新闻频道
 http://58.17.134.3:8002/udp/225.0.4.188:7980
-#EXTINF:-1 tvg-name="重庆新闻频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",重庆新闻频道
+#EXTINF:-1 x-q="1|68|C|8|0|4|community|630|chongqing" tvg-name="重庆新闻频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",重庆新闻频道
 http://www.wpfhome.cn:5555/rtp/235.254.196.199:7980
-#EXTINF:-1 tvg-name="重庆新闻频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",重庆新闻频道
+#EXTINF:-1 x-q="1|68|C|8|0|4|community|628|chongqing" tvg-name="重庆新闻频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",重庆新闻频道
 http://msen.site:8000/rtp/235.254.196.199:7980
-#EXTINF:-1 tvg-name="重庆文体娱乐" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E6%96%87%E4%BD%93%E5%A8%B1%E4%B9%90.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",重庆文体娱乐
+#EXTINF:-1 x-q="1|62|C|8|0|4|community|2929|chongqing" tvg-name="重庆新闻频道" group-title="新闻财经",重庆新闻频道
+http://8.138.7.223/cbg.php?id=3
+#EXTINF:-1 x-q="1|73|B|8|1|3|community|767|chongqing" tvg-id="重庆文体娱乐" tvg-name="重庆文体娱乐" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E6%96%87%E4%BD%93%E5%A8%B1%E4%B9%90.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",重庆文体娱乐
 http://58.17.134.3:8002/udp/225.0.4.194:7980
-#EXTINF:-1 tvg-name="重庆文体娱乐" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E6%96%87%E4%BD%93%E5%A8%B1%E4%B9%90.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",重庆文体娱乐
+#EXTINF:-1 x-q="1|73|B|8|1|3|community|617|chongqing|||||decode_error" tvg-id="重庆文体娱乐" tvg-name="重庆文体娱乐" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E6%96%87%E4%BD%93%E5%A8%B1%E4%B9%90.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",重庆文体娱乐
 http://www.wpfhome.cn:5555/rtp/235.254.198.187:7980
-#EXTINF:-1 tvg-name="重庆文体娱乐" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E6%96%87%E4%BD%93%E5%A8%B1%E4%B9%90.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="音乐综艺",重庆文体娱乐
+#EXTINF:-1 x-q="1|73|B|8|1|3|community|636|chongqing" tvg-id="重庆文体娱乐" tvg-name="重庆文体娱乐" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E6%96%87%E4%BD%93%E5%A8%B1%E4%B9%90.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="音乐综艺",重庆文体娱乐
 http://msen.site:8000/rtp/235.254.198.187:7980
-#EXTINF:-1 tvg-id="1" tvg-name="李宇春2016野蛮生长演唱会重庆站完整版" tvg-logo="./pic/logos李宇春《2016野蛮生长演唱会 重庆站 完整版》.png" x-bitrate="3200kbps" x-resolution="1280x720" group-title="地方频道",李宇春《2016野蛮生长演唱会 重庆站 完整版》
+#EXTINF:-1 x-q="1|65|C|8|0|1|community|202|chongqing" tvg-id="1" tvg-name="李宇春《2016野蛮生长演唱会 重庆站 完整版》" tvg-logo="./pic/logos李宇春《2016野蛮生长演唱会 重庆站 完整版》.png" x-bitrate="3200kbps" x-resolution="1280x720" group-title="地方频道",李宇春《2016野蛮生长演唱会 重庆站 完整版》
 https://vd2.bdstatic.com/mda-pa66z25sfybxrtnb/360p/h264/1673067794659521040/mda-pa66z25sfybxrtnb.mp4
-#EXTINF:-1 tvg-name="重庆红叶频道" x-bitrate="6500kbps" x-resolution="528x576" group-title="地方频道",重庆红叶频道
-http://www.wpfhome.cn:5555/rtp/235.254.196.215:1132
-#EXTINF:-1 tvg-name="重庆红叶频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",重庆红叶频道
+#EXTINF:-1 x-q="1|45|D|0|1|2|community|1729|chongqing" tvg-id="重庆红叶" tvg-name="重庆红叶频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/重庆红叶.png" x-bitrate="437kbps" x-resolution="1280x720" group-title="地方频道",重庆红叶
+http://38.75.136.137:98/gslb/dsdqpub/cqkj.m3u8?auth=testpub
+#EXTINF:-1 x-q="1|42|D|0|1|2|community|3196|chongqing" tvg-id="重庆红叶" tvg-name="重庆红叶" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/重庆红叶.png" group-title="地方频道",重庆红叶
+http://home.scanflove.com:7788/rtp/235.254.196.215:1132
+#EXTINF:-1 x-q="1|68|C|8|0|2|community|825|chongqing" tvg-name="重庆红叶频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",重庆红叶频道
 http://msen.site:8000/rtp/235.254.196.215:1132
-#EXTINF:-1 tvg-name="重庆红叶频道" group-title="地方频道",重庆红叶频道
-http://58.17.134.3:8002/udp/225.0.4.193:7980
-#EXTINF:-1 tvg-name="重庆红岩文化" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/重庆红岩文化.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",重庆红岩文化
+#EXTINF:-1 x-q="1|65|C|8|0|2|community|1310|chongqing" tvg-name="重庆红叶频道" x-bitrate="6500kbps" x-resolution="528x576" group-title="地方频道",重庆红叶频道
+http://www.wpfhome.cn:5555/rtp/235.254.196.215:1132
+#EXTINF:-1 x-q="1|70|B|8|1|4|community|1083|chongqing" tvg-id="重庆红岩文化" tvg-name="重庆红岩文化" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/重庆红岩文化.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",重庆红岩文化
 http://msen.site:8000/rtp/235.254.198.182:7980
-#EXTINF:-1 tvg-name="重庆红岩文化" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/重庆红岩文化.png" group-title="地方频道",重庆红岩文化
+#EXTINF:-1 x-q="1|73|B|8|1|4|community|893|chongqing" tvg-id="重庆红岩文化" tvg-name="重庆红岩文化" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/重庆红岩文化.png" group-title="地方频道",重庆红岩文化
 http://www.wpfhome.cn:5555/rtp/235.254.198.182:7980
-#EXTINF:-1 tvg-name="重庆汽摩" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E6%B1%BD%E6%91%A9.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="地方频道",重庆汽摩
-http://117.8.142.28:8834/rtp/225.1.1.205:5002
-#EXTINF:-1 tvg-name="重庆汽摩" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E6%B1%BD%E6%91%A9.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",重庆汽摩
+#EXTINF:-1 x-q="1|52|D|1|1|4|community|531|chongqing" tvg-id="重庆红岩文化" tvg-name="重庆红岩文化" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/重庆红岩文化.png" x-bitrate="549kbps" x-resolution="1280x720" group-title="地方频道",重庆红岩文化
+http://38.75.136.137:98/gslb/dsdqpub/cqss.m3u8?auth=testpub
+#EXTINF:-1 x-q="1|42|D|0|1|4|community|2322|chongqing" tvg-id="重庆红岩文化" tvg-name="重庆红岩文化" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/重庆红岩文化.png" x-bitrate="333kbps" x-resolution="1280x720" group-title="地方频道",重庆红岩文化
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cqss
+#EXTINF:-1 x-q="1|68|C|8|0|10|community|658|chongqing" tvg-name="重庆汽摩" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E6%B1%BD%E6%91%A9.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",重庆汽摩
 http://117.9.45.2:4022/rtp/225.1.1.205:5002
-#EXTINF:-1 tvg-id="重庆汽摩" tvg-name="重庆汽摩" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E6%B1%BD%E6%91%A9.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="地方频道",重庆汽摩
+#EXTINF:-1 x-q="1|68|C|8|0|10|community|738|chongqing" tvg-name="重庆汽摩" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E6%B1%BD%E6%91%A9.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="地方频道",重庆汽摩
+http://117.8.142.28:8834/rtp/225.1.1.205:5002
+#EXTINF:-1 x-q="1|68|C|8|0|10|community|676|chongqing" tvg-id="重庆汽摩" tvg-name="重庆汽摩" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E6%B1%BD%E6%91%A9.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="地方频道",重庆汽摩
 http://60.30.67.44:8834/rtp/225.1.1.205:5002
-#EXTINF:-1 tvg-name="重庆汽摩" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E6%B1%BD%E6%91%A9.png" group-title="地方频道",重庆汽摩
-http://117.8.142.103:8834/rtp/225.1.1.205:5002
-#EXTINF:-1 tvg-name="重庆汽摩" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E6%B1%BD%E6%91%A9.png" group-title="地方频道",重庆汽摩
+#EXTINF:-1 x-q="1|68|C|8|0|10|community|645|chongqing" tvg-name="重庆汽摩" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E6%B1%BD%E6%91%A9.png" group-title="地方频道",重庆汽摩
 http://117.9.44.54:8188/rtp/225.1.1.205:5002
-#EXTINF:-1 tvg-name="重庆汽摩" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E6%B1%BD%E6%91%A9.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="地方频道",重庆汽摩
-http://14.145.143.166:14022/rtp/239.77.0.209:5146
-#EXTINF:-1 tvg-id="重庆汽摩" tvg-name="重庆汽摩" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E6%B1%BD%E6%91%A9.png" x-bitrate="4009kbps" x-resolution="1920x1080" group-title="地方频道",重庆汽摩
-http://120.76.248.139/live/bfgd/4200000168.m3u8
-#EXTINF:-1 tvg-id="重庆汽摩" tvg-name="重庆汽摩" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E6%B1%BD%E6%91%A9.png" x-bitrate="737kbps" group-title="地方频道",重庆汽摩
+#EXTINF:-1 x-q="1|68|C|8|0|10|community|691|chongqing" tvg-name="重庆汽摩" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E6%B1%BD%E6%91%A9.png" group-title="地方频道",重庆汽摩
+http://117.8.142.103:8834/rtp/225.1.1.205:5002
+#EXTINF:-1 x-q="1|40|D|0|0|10|community|1080|chongqing" tvg-id="重庆汽摩" tvg-name="重庆汽摩" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E6%B1%BD%E6%91%A9.png" x-bitrate="737kbps" x-resolution="720x404" group-title="地方频道",重庆汽摩
 http://183.64.181.25:40023/rongchang01.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
-#EXTINF:-1 tvg-id="重庆汽摩" tvg-name="重庆汽摩" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E6%B1%BD%E6%91%A9.png" group-title="地方频道",重庆汽摩
+#EXTINF:-1 x-q="1|43|D|0|0|10|community|698|chongqing" tvg-id="重庆汽摩" tvg-name="重庆汽摩" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E6%B1%BD%E6%91%A9.png" group-title="地方频道",重庆汽摩
 http://60.30.67.45:8834/rtp/225.1.1.205:5002
-#EXTINF:-1 tvg-name="重庆汽摩" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E6%B1%BD%E6%91%A9.png" group-title="地方频道",重庆汽摩
-http://113.65.163.139:4333/rtp/239.77.1.205:5146
-#EXTINF:-1 tvg-name="重庆汽摩" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E6%B1%BD%E6%91%A9.png" group-title="地方频道",重庆汽摩
+#EXTINF:-1 x-q="1|42|D|0|0|10|community|733|chongqing" tvg-name="重庆汽摩" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E6%B1%BD%E6%91%A9.png" x-resolution="720x576" group-title="地方频道",重庆汽摩
+http://113.65.163.139:4333/rtp/239.77.0.209:5146
+#EXTINF:-1 x-q="1|40|D|0|0|10|community|1270|chongqing" tvg-name="重庆汽摩" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E6%B1%BD%E6%91%A9.png" group-title="地方频道",重庆汽摩
 http://14.145.143.166:14022/rtp/239.77.1.205:5146
-#EXTINF:-1 tvg-name="重庆汽摩频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/重庆汽摩.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",重庆汽摩频道
+#EXTINF:-1 x-q="1|40|D|0|0|10|community|1465|chongqing" tvg-id="重庆汽摩" tvg-name="江津新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E6%B1%BD%E6%91%A9.png" x-bitrate="4066kbps" x-resolution="1920x1080" group-title="地方频道",重庆汽摩
+http://222.179.155.21:1935/ch1.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
+#EXTINF:-1 x-q="1|40|D|0|0|10|community|1862|chongqing" tvg-name="重庆汽摩" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E6%B1%BD%E6%91%A9.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="地方频道",重庆汽摩
+http://14.145.143.166:14022/rtp/239.77.0.209:5146
+#EXTINF:-1 x-q="1|40|D|0|0|10|community|1748|chongqing" tvg-name="重庆汽摩" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E6%B1%BD%E6%91%A9.png" group-title="地方频道",重庆汽摩
+http://113.65.163.139:4333/rtp/239.77.1.205:5146
+#EXTINF:-1 x-q="1|68|C|8|0|3|community|774|chongqing" tvg-name="重庆汽摩频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/重庆汽摩.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",重庆汽摩频道
 http://58.17.134.3:8002/udp/225.0.4.195:7980
-#EXTINF:-1 tvg-name="重庆汽摩频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/重庆汽摩.png" group-title="地方频道",重庆汽摩频道
+#EXTINF:-1 x-q="1|43|D|0|0|3|community|766|chongqing" tvg-name="重庆汽摩频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/重庆汽摩.png" group-title="地方频道",重庆汽摩频道
 http://116.16.188.218:4022/udp/239.77.1.205:5146
-#EXTINF:-1 tvg-name="重庆汽摩频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/重庆汽摩.png" group-title="地方频道",重庆汽摩频道
+#EXTINF:-1 x-q="1|43|D|0|0|3|community|672|chongqing" tvg-name="重庆汽摩频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/重庆汽摩.png" group-title="地方频道",重庆汽摩频道
 http://ru.881488.xyz:4022/udp/239.77.0.209:5146
-#EXTINF:-1 tvg-name="重庆汽摩频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/重庆汽摩.png" group-title="地方频道",重庆汽摩频道
-http://116.16.188.218:4022/udp/239.77.0.209:5146
-#EXTINF:-1 tvg-name="重庆社会与法" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",重庆社会与法
+#EXTINF:-1 x-q="1|73|B|8|1|4|community|670|chongqing" tvg-id="重庆社会与法" tvg-name="重庆社会与法" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",重庆社会与法
 http://58.17.134.3:8002/udp/225.0.4.190:7980
-#EXTINF:-1 tvg-name="重庆社会与法" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",重庆社会与法
+#EXTINF:-1 x-q="1|73|B|8|1|4|community|669|chongqing" tvg-id="重庆社会与法" tvg-name="重庆社会与法" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",重庆社会与法
 http://www.wpfhome.cn:5555/rtp/235.254.198.181:7980
-#EXTINF:-1 tvg-name="重庆社会与法" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",重庆社会与法
+#EXTINF:-1 x-q="1|73|B|8|1|4|community|853|chongqing" tvg-id="重庆社会与法" tvg-name="重庆社会与法" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",重庆社会与法
 http://msen.site:8000/rtp/235.254.198.181:7980
-#EXTINF:-1 tvg-name="重庆时红岩文化" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",重庆时红岩文化
+#EXTINF:-1 x-q="1|41|D|0|1|4|community|2522|chongqing" tvg-id="重庆社会与法" tvg-name="重庆社会与法" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95.png" group-title="地方频道",重庆社会与法
+http://home.scanflove.com:7788/rtp/235.254.198.181:7980
+#EXTINF:-1 x-q="1|41|D|0|1|4|community|4519|chongqing" tvg-id="重庆社会与法" tvg-name="重庆社会与法" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95.png" group-title="地方频道",重庆社会与法
+http://home.scanflove.com:7788/rtp/235.254.196.210:1112
+#EXTINF:-1 x-q="1|63|C|8|0|1|community|766|chongqing" tvg-name="重庆时红岩文化" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",重庆时红岩文化
 http://58.17.134.3:8002/udp/225.0.4.196:7980
-#EXTINF:-1 tvg-name="重庆新农村" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E6%96%B0%E5%86%9C%E6%9D%91.png" group-title="地方频道",重庆新农村
-http://home.scanflove.com:7788/rtp/235.254.198.186:7980
-#EXTINF:-1 tvg-name="重庆新农村频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",重庆新农村频道
+#EXTINF:-1 x-q="1|47|D|1|1|1|community|546|chongqing" tvg-id="重庆新农村" tvg-name="重庆新农村频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E6%96%B0%E5%86%9C%E6%9D%91.png" x-bitrate="536kbps" x-resolution="1280x720" group-title="地方频道",重庆新农村
+http://38.75.136.137:98/gslb/dsdqpub/cqgg.m3u8?auth=testpub
+#EXTINF:-1 x-q="1|68|C|8|0|3|community|686|chongqing" tvg-name="重庆新农村频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",重庆新农村频道
 http://58.17.134.3:8002/udp/225.0.4.189:7980
-#EXTINF:-1 tvg-name="重庆新农村频道" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",重庆新农村频道
+#EXTINF:-1 x-q="1|68|C|8|0|3|community|1000|chongqing" tvg-name="重庆新农村频道" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",重庆新农村频道
 http://msen.site:8000/rtp/235.254.198.186:7980
-#EXTINF:-1 tvg-name="重庆新农村频道" group-title="地方频道",重庆新农村频道
+#EXTINF:-1 x-q="1|43|D|0|0|3|community|879|chongqing" tvg-name="重庆新农村频道" group-title="地方频道",重庆新农村频道
 http://www.wpfhome.cn:5555/rtp/235.254.198.186:7980
-#EXTINF:-1 tvg-name="重庆移动频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",重庆移动频道
+#EXTINF:-1 x-q="1|68|C|8|0|3|community|648|chongqing|mobile" tvg-name="重庆移动频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",重庆移动频道
 http://58.17.134.3:8002/rtp/225.0.4.68:7980
-#EXTINF:-1 tvg-name="重庆移动频道" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",重庆移动频道
+#EXTINF:-1 x-q="1|43|D|0|0|3|community|710|chongqing|mobile" tvg-name="重庆移动频道" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",重庆移动频道
 http://msen.site:8000/rtp/235.254.196.217:1140
-#EXTINF:-1 tvg-name="重庆移动频道" group-title="地方频道",重庆移动频道
+#EXTINF:-1 x-q="1|43|D|0|0|3|community|727|chongqing|mobile" tvg-name="重庆移动频道" group-title="地方频道",重庆移动频道
 http://www.wpfhome.cn:5555/rtp/235.254.196.217:1140
-#EXTINF:-1 tvg-name="重庆影视剧频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",重庆影视剧频道
+#EXTINF:-1 x-q="1|68|C|8|0|2|community|626|chongqing" tvg-name="重庆影视剧频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",重庆影视剧频道
 http://msen.site:8000/rtp/235.254.198.180:7980
-#EXTINF:-1 tvg-name="重庆影视剧频道" group-title="地方频道",重庆影视剧频道
+#EXTINF:-1 x-q="1|62|C|8|0|2|community|4077|chongqing" tvg-name="重庆影视剧频道" group-title="地方频道",重庆影视剧频道
 http://58.17.134.3:8002/udp/225.0.4.192:7980
-#EXTINF:-1 tvg-name="重庆音乐广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/重庆音乐广播.png" x-bitrate="229kbps" group-title="音乐综艺",重庆音乐广播
+#EXTINF:-1 x-q="1|37|D|0|0|2|community|2524|chongqing" tvg-name="重庆音乐广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/重庆音乐广播.png" x-bitrate="229kbps" group-title="音乐综艺",重庆音乐广播
 https://satellitepull.cnr.cn/live/wxcqyygb/playlist.m3u8
-#EXTINF:-1 tvg-name="重庆音乐广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/重庆音乐广播.png" x-bitrate="140kbps" group-title="音乐综艺",重庆音乐广播
+#EXTINF:-1 x-q="1|37|D|0|0|2|community|3133|chongqing" tvg-name="重庆音乐广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/重庆音乐广播.png" x-bitrate="140kbps" group-title="音乐综艺",重庆音乐广播
 https://radio.0472.org/?id=372
-#EXTINF:-1 tvg-name="重庆音乐广播FM88.10*0][0*0]" group-title="音乐综艺",重庆音乐广播FM88.10*0][0*0]
+#EXTINF:-1 x-q="1|57|D|8|0|1|community|4671|chongqing" tvg-name="重庆音乐广播FM88.10*0][0*0]" group-title="音乐综艺",重庆音乐广播FM88.10*0][0*0]
 http://ls.qingting.fm/live/647.m3u8
-#EXTINF:-1 tvg-name="重庆-重庆音乐广播" x-bitrate="233kbps" x-resolution="1920x1080" group-title="音乐综艺",重庆-重庆音乐广播
-http://satellitepull.cnr.cn/live/wxcqyygb/playlist.m3u8
-#EXTINF:-1 tvg-name="中国交通广播（重庆）" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/中国交通广播（重庆）.png" x-bitrate="132kbps" group-title="地方频道",中国交通广播（重庆）
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|3090|chongqing" tvg-name="中国交通广播（重庆）" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/中国交通广播（重庆）.png" x-bitrate="132kbps" group-title="地方频道",中国交通广播（重庆）
 https://radio.0472.org/?id=2552
-#EXTINF:-1 tvg-name="重庆都市广播" x-bitrate="230kbps" x-resolution="1920x1080" group-title="地方频道",重庆都市广播
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|3513|chongqing" tvg-name="重庆都市广播" x-bitrate="230kbps" x-resolution="1920x1080" group-title="地方频道",重庆都市广播
 https://satellitepull.cnr.cn/live/wxcqdsgb/playlist.m3u8
-#EXTINF:-1 tvg-name="重庆都市广播 FM93.8" group-title="地方频道",重庆都市广播 FM93.8
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|3030|chongqing" tvg-name="重庆都市广播 FM93.8" group-title="地方频道",重庆都市广播 FM93.8
 http://live.xmcdn.com/live/132/64.m3u8
-#EXTINF:-1 tvg-name="重庆都市广播·私家车938" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/HOY TV.png" x-bitrate="231kbps" x-resolution="1920x1080" group-title="地方频道",重庆都市广播·私家车938
+#EXTINF:-1 x-q="1|65|C|8|0|1|community|315|chongqing" tvg-name="重庆都市广播·私家车938" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/HOY TV.png" x-bitrate="231kbps" x-resolution="1920x1080" group-title="地方频道",重庆都市广播·私家车938
 http://45.192.97.170:8880/play/1407.m3u8
-#EXTINF:-1 tvg-name="重庆经济广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/重庆经济广播.png" x-bitrate="230kbps" x-resolution="1920x1080" group-title="地方频道",重庆经济广播
+#EXTINF:-1 x-q="1|37|D|0|0|2|community|3028|chongqing" tvg-name="重庆经济广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/重庆经济广播.png" x-bitrate="230kbps" x-resolution="1920x1080" group-title="地方频道",重庆经济广播
 http://satellitepull.cnr.cn/live/wxcqjjgb/playlist.m3u8
-#EXTINF:-1 tvg-name="重庆经济广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/重庆经济广播.png" x-bitrate="229kbps" group-title="地方频道",重庆经济广播
+#EXTINF:-1 x-q="1|37|D|0|0|2|community|3020|chongqing" tvg-name="重庆经济广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/重庆经济广播.png" x-bitrate="229kbps" group-title="地方频道",重庆经济广播
 https://satellitepull.cnr.cn/live/wxcqjjgb/playlist.m3u8
-#EXTINF:-1 tvg-name="重庆经济广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/重庆经济广播.png" x-bitrate="132kbps" group-title="地方频道",重庆经济广播
+#EXTINF:-1 x-q="1|37|D|0|0|2|community|5043|chongqing" tvg-name="重庆经济广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/重庆经济广播.png" x-bitrate="132kbps" group-title="地方频道",重庆经济广播
 https://radio.0472.org/?id=1437
-#EXTINF:-1 tvg-name="重庆交通广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/重庆交通广播.png" x-bitrate="128kbps" group-title="地方频道",重庆交通广播
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|3322|chongqing" tvg-name="重庆交通广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/重庆交通广播.png" x-bitrate="128kbps" group-title="地方频道",重庆交通广播
 https://radio.0472.org/?id=1697
-#EXTINF:-1 tvg-name="重庆私家车广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/重庆私家车广播.png" x-bitrate="140kbps" group-title="地方频道",重庆私家车广播
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|4836|chongqing" tvg-name="重庆私家车广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/重庆私家车广播.png" x-bitrate="140kbps" group-title="地方频道",重庆私家车广播
 https://radio.0472.org/?id=376
-#EXTINF:-1 tvg-name="重庆文艺广播" x-bitrate="232kbps" x-resolution="1920x1080" group-title="地方频道",重庆文艺广播
+#EXTINF:-1 x-q="1|56|D|6|0|1|community|3545|chongqing" tvg-name="重庆文艺广播" x-bitrate="232kbps" x-resolution="1920x1080" group-title="地方频道",重庆文艺广播
 https://satellitepull.cnr.cn/live/wxcqwygb/playlist.m3u8
-#EXTINF:-1 tvg-name="重庆-重庆文艺广播" x-bitrate="228kbps" group-title="地方频道",重庆-重庆文艺广播
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|3530|chongqing" tvg-name="重庆-重庆文艺广播" x-bitrate="230kbps" group-title="地方频道",重庆-重庆文艺广播
 http://satellitepull.cnr.cn/live/wxcqwygb/playlist.m3u8
-#EXTINF:-1 tvg-name="重庆-重庆综合广播" x-bitrate="233kbps" x-resolution="1920x1080" group-title="地方频道",重庆-重庆综合广播
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|3040|chongqing" tvg-name="重庆-重庆综合广播" x-bitrate="233kbps" x-resolution="1920x1080" group-title="地方频道",重庆-重庆综合广播
 http://satellitepull.cnr.cn/live/wxcqxwgb/playlist.m3u8
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|3164|chongqing" tvg-name="重庆之声" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/重庆之声.png" x-bitrate="140kbps" group-title="地方频道",重庆之声
+https://radio.0472.org/?id=1330
