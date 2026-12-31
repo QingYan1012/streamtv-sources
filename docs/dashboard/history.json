@@ -1,13 +1,5 @@
 [
   {
-    "time": "2026-12-02T07:33:48.885375+08:00",
-    "healthy": 48135,
-    "scanned": 94434,
-    "published_streams": 26257,
-    "unique_channels": 19646,
-    "commit": "c2d3821198c3c403e2767d5ff4a061967a986449"
-  },
-  {
     "time": "2026-12-03T06:27:19.151919+08:00",
     "healthy": 50824,
     "scanned": 95636,
@@ -7330,6 +7322,2027 @@
           {
             "slot": 83274,
             "v4": 80.16,
+            "v6": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "time": "2027-01-01T04:37:29.684507+08:00",
+    "healthy": 52217,
+    "scanned": 90106,
+    "delay": 3629,
+    "domestic_ready": true,
+    "published_streams": 47421,
+    "unique_channels": 25312,
+    "high_bitrate_streams": 25913,
+    "active_upstreams": 353,
+    "changes": {
+      "added": 7995,
+      "removed": 4422
+    },
+    "performance": {
+      "seconds": {
+        "discovery": 51.99,
+        "downloads": 125.7,
+        "collection": 201.26,
+        "dedup_queue": 27.22,
+        "queue": 27.22,
+        "probe": 773.94,
+        "probe_wall": 884.32,
+        "total": 1146.72,
+        "packaging": 33.92,
+        "active": 1146.72,
+        "ready": 1703.25,
+        "regional": 556.53
+      },
+      "contributions": {
+        "search_queries": [
+          "IPTV IPv6 \u9ad8\u6e05",
+          "IPTV IPv6 China Unicom \u8054\u901a m3u",
+          "IPTV \u7efc\u5408\u536b\u89c6 \u76f4\u64ad\u6e90",
+          "IPTV \u5185\u8499\u53e4\u8499\u8bed\u536b\u89c6 \u76f4\u64ad\u6e90",
+          "dual stack international iptv"
+        ],
+        "gaps": 21169,
+        "catalog_loaded": true,
+        "probe_policy": {
+          "history_hits": 157884,
+          "proven_priority": 35899,
+          "quarantine_skipped": 51764,
+          "domestic_rechecks": 199,
+          "redundant_rechecks": 323,
+          "redundant_skipped": 83
+        },
+        "near_duplicates": 33,
+        "filtering": {
+          "sources": 502,
+          "new": 276,
+          "quarantine": 1477,
+          "total": 854892,
+          "blocked": 8150,
+          "adult": 33744
+        },
+        "observed": 78,
+        "promoted": 8,
+        "pools": {
+          "reserve": 23,
+          "recovery": 32
+        },
+        "published": 47421,
+        "new_routes": 7995,
+        "new_channels": 2149,
+        "new_hosts": 7390,
+        "stable": 25347,
+        "sources": {
+          "https://raw.githubusercontent.com/cs3306/IPTV-Sources/main/data/output/iptv_collection.m3u": {
+            "published": 3644,
+            "new_routes": 903,
+            "new_channels": 339,
+            "new_hosts": 966,
+            "stable": 2052,
+            "fetch_seconds": 0.77,
+            "fetch_state": "downloaded",
+            "exclusive": 627
+          },
+          "https://raw.githubusercontent.com/ouomj/my-iptv/main/final_streams.txt": {
+            "published": 277,
+            "new_routes": 65,
+            "new_channels": 18,
+            "new_hosts": 63,
+            "stable": 15,
+            "fetch_seconds": 0.07,
+            "fetch_state": "unchanged",
+            "exclusive": 60
+          },
+          "https://raw.githubusercontent.com/10000ge10000/iptv-api/master/output/user_result.m3u": {
+            "published": 17,
+            "new_routes": 1,
+            "new_channels": 0,
+            "new_hosts": 1,
+            "stable": 17,
+            "fetch_seconds": 0.09,
+            "fetch_state": "unchanged",
+            "exclusive": 0
+          },
+          "https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV_AutoUpdate.m3u8": {
+            "published": 0,
+            "new_routes": 0,
+            "new_channels": 0,
+            "new_hosts": 0,
+            "stable": 0,
+            "streak": 0,
+            "passed": 3,
+            "sampled": 12,
+            "fetch_seconds": 0.25,
+            "fetch_state": "downloaded",
+            "exclusive": 0
+          },
+          "https://raw.githubusercontent.com/alantang1977/IPTV_SuperA/main/output/result.m3u": {
+            "published": 0,
+            "new_routes": 0,
+            "new_channels": 0,
+            "new_hosts": 0,
+            "stable": 0,
+            "streak": 0,
+            "passed": 1,
+            "sampled": 12,
+            "fetch_seconds": 0.54,
+            "fetch_state": "downloaded",
+            "exclusive": 0
+          },
+          "https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Unicast/anhui/unicom.txt": {
+            "published": 8,
+            "new_routes": 1,
+            "new_channels": 0,
+            "new_hosts": 0,
+            "stable": 8,
+            "streak": 2,
+            "passed": 8,
+            "sampled": 12,
+            "fetch_seconds": 0.23,
+            "fetch_state": "downloaded",
+            "exclusive": 0
+          },
+          "https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Unicast/heilongjiang/mobile.txt": {
+            "published": 0,
+            "new_routes": 0,
+            "new_channels": 0,
+            "new_hosts": 0,
+            "stable": 0,
+            "streak": 0,
+            "passed": 0,
+            "sampled": 12,
+            "fetch_seconds": 0.14,
+            "fetch_state": "downloaded",
+            "exclusive": 0
+          },
+          "https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Unicast/henan/mobile.txt": {
+            "published": 0,
+            "new_routes": 0,
+            "new_channels": 0,
+            "new_hosts": 0,
+            "stable": 0,
+            "streak": 0,
+            "passed": 0,
+            "sampled": 12,
+            "fetch_seconds": 0.14,
+            "fetch_state": "downloaded",
+            "exclusive": 0
+          },
+          "https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Unicast/henan/telecom.txt": {
+            "published": 0,
+            "new_routes": 0,
+            "new_channels": 0,
+            "new_hosts": 0,
+            "stable": 0,
+            "streak": 0,
+            "passed": 0,
+            "sampled": 12,
+            "fetch_seconds": 0.14,
+            "fetch_state": "downloaded",
+            "exclusive": 0
+          },
+          "https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Unicast/anhui/telecom.txt": {
+            "published": 0,
+            "new_routes": 0,
+            "new_channels": 0,
+            "new_hosts": 0,
+            "stable": 0,
+            "streak": 0,
+            "passed": 0,
+            "sampled": 12,
+            "fetch_seconds": 0.08,
+            "fetch_state": "downloaded",
+            "exclusive": 0
+          },
+          "https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Unicast/beijing/unicom.txt": {
+            "published": 0,
+            "new_routes": 0,
+            "new_channels": 0,
+            "new_hosts": 0,
+            "stable": 0,
+            "streak": 0,
+            "passed": 0,
+            "sampled": 0,
+            "fetch_seconds": 0.16,
+            "fetch_state": "downloaded",
+            "exclusive": 0
+          },
+          "https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Unicast/beijing/mobile.txt": {
+            "published": 0,
+            "new_routes": 0,
+            "new_channels": 0,
+            "new_hosts": 0,
+            "stable": 0,
+            "streak": 0,
+            "passed": 0,
+            "sampled": 12,
+            "fetch_seconds": 0.15,
+            "fetch_state": "downloaded",
+            "exclusive": 0
+          },
+          "https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Unicast/beijing/telecom.txt": {
+            "published": 0,
+            "new_routes": 0,
+            "new_channels": 0,
+            "new_hosts": 0,
+            "stable": 0,
+            "streak": 0,
+            "passed": 0,
+            "sampled": 0,
+            "fetch_seconds": 0.15,
+            "fetch_state": "downloaded",
+            "exclusive": 0
+          }
+        },
+        "source_report": {
+          "rank": {
+            "published": [
+              "CCSH/IPTV",
+              "luochen1975/2026myvt2",
+              "Tarke4618/iptv",
+              "allvinhsw/iptv-live",
+              "gjx0753/live",
+              "alvendarthy/tv-live",
+              "pq0000/iptv-auto",
+              "cheney-hub/tvbox-feed",
+              "duckkota/iptv",
+              "Zaman-Topu/Ip-tv-Collection",
+              "dong20210702/tv-live-aggregator",
+              "aamm308/iptv-playlist",
+              "qingtingjjjjjjj/iptv-API",
+              "cs3306/IPTV-Sources",
+              "LiuQ780/m3utv",
+              "iptv-org/iptv",
+              "dearbulut/iptv",
+              "HQX8888/IPTV-cs",
+              "JE668/iptv-api",
+              "zqhtym/output"
+            ],
+            "exclusive": [
+              "luochen1975/2026myvt2",
+              "Tarke4618/iptv",
+              "aamm308/iptv-playlist",
+              "CCSH/IPTV",
+              "hebijunge/tvbox-config",
+              "freetv.us.ci@0c2686a9",
+              "HQX8888/IPTV-cs",
+              "allvinhsw/iptv-live",
+              "cs3306/IPTV-Sources",
+              "zhongyuan689/20260627iptv",
+              "wangjiayun110-art/iptv-web",
+              "guangzhongliou/iptv-list",
+              "gjx0753/live",
+              "gclgg/iptv-api",
+              "vinkerq/iptv-api",
+              "tzk426/iptv-api3",
+              "4kings6114/IPTV",
+              "qaz1371041/iptv-api-1",
+              "JE668/m3u-checker-max",
+              "LIUJEI/ZBTV"
+            ],
+            "new_channels": [
+              "HQX8888/IPTV-cs",
+              "CCSH/IPTV",
+              "Tarke4618/iptv",
+              "wangjiayun110-art/iptv-web",
+              "guangzhongliou/iptv-list",
+              "cs3306/IPTV-Sources",
+              "luochen1975/2026myvt2",
+              "allvinhsw/iptv-live",
+              "aamm308/iptv-playlist",
+              "dong20210702/tv-live-aggregator",
+              "pq0000/iptv-auto",
+              "cheney-hub/tvbox-feed",
+              "zhongyuan689/20260627iptv",
+              "Zaman-Topu/Ip-tv-Collection",
+              "duckkota/iptv",
+              "alvendarthy/tv-live",
+              "jygldj/dxdszb",
+              "gjx0753/live",
+              "LiuQ780/m3utv",
+              "JE668/iptv-api"
+            ]
+          },
+          "retained_routes": 30369,
+          "recovery": {
+            "checked": 19,
+            "published": 4,
+            "routes": 159,
+            "rate": 21.05,
+            "files": [
+              {
+                "source": "ANOKO1122/iptv-zb-zy",
+                "file": "b866d414",
+                "reason": "recovery",
+                "published": 0,
+                "passed": 0
+              },
+              {
+                "source": "Annub1s/Georgian-iptv",
+                "file": "722e94ba",
+                "reason": "reserve",
+                "published": 0,
+                "passed": 10
+              },
+              {
+                "source": "akiralereal/iptv",
+                "file": "4012c73f",
+                "reason": "reserve",
+                "published": 0,
+                "passed": 9
+              },
+              {
+                "source": "foxfox123/tv-keep",
+                "file": "27e06afa",
+                "reason": "reserve",
+                "published": 0,
+                "passed": 2
+              },
+              {
+                "source": "iptv-org/iptv",
+                "file": "ca798d04",
+                "reason": "reserve",
+                "published": 0,
+                "passed": 12
+              },
+              {
+                "source": "iptv-org/iptv",
+                "file": "13cf9ad5",
+                "reason": "reserve",
+                "published": 0,
+                "passed": 11
+              },
+              {
+                "source": "luanmuc/tv-live",
+                "file": "d530259c",
+                "reason": "recovery",
+                "published": 0,
+                "passed": 0
+              },
+              {
+                "source": "niuber/iptv-api",
+                "file": "25af2df5",
+                "reason": "recovery",
+                "published": 120,
+                "passed": 11
+              },
+              {
+                "source": "notzairdev/onda-tv",
+                "file": "166e8074",
+                "reason": "recovery",
+                "published": 0,
+                "passed": 0
+              },
+              {
+                "source": "p11348/TVBox-Sources",
+                "file": "cb7395b1",
+                "reason": "recovery",
+                "published": 5,
+                "passed": 7
+              },
+              {
+                "source": "pppaaasss/-",
+                "file": "5d075528",
+                "reason": "recovery",
+                "published": 0,
+                "passed": 0
+              },
+              {
+                "source": "sktk55526-del/PrismCine",
+                "file": "7749a74a",
+                "reason": "reserve",
+                "published": 18,
+                "passed": 12
+              },
+              {
+                "source": "songyouxi/IPTV-SOURCE",
+                "file": "6cfeecaf",
+                "reason": "recovery",
+                "published": 0,
+                "passed": 5
+              },
+              {
+                "source": "walke2019/MYIPTV",
+                "file": "982c4777",
+                "reason": "recovery",
+                "published": 0,
+                "passed": 0
+              },
+              {
+                "source": "wangjiayun110-art/iptv-web",
+                "file": "42f5f0f4",
+                "reason": "recovery",
+                "published": 0,
+                "passed": 0
+              },
+              {
+                "source": "xinbutianya/tvbox",
+                "file": "713ca9be",
+                "reason": "reserve",
+                "published": 17,
+                "passed": 12
+              },
+              {
+                "source": "xisohi/CHINA-IPTV",
+                "file": "1e053dfd",
+                "reason": "zero",
+                "published": 0,
+                "passed": 0
+              },
+              {
+                "source": "xisohi/CHINA-IPTV",
+                "file": "b81280c9",
+                "reason": "zero",
+                "published": 0,
+                "passed": 0
+              },
+              {
+                "source": "xisohi/CHINA-IPTV",
+                "file": "08cd55a8",
+                "reason": "zero",
+                "published": 0,
+                "passed": 0
+              }
+            ]
+          },
+          "stats": {
+            "10000ge10000/iptv-api": {
+              "published": 17,
+              "new_routes": 1,
+              "new_channels": 0,
+              "new_hosts": 1,
+              "stable": 17,
+              "exclusive": 7,
+              "files": 1
+            },
+            "4kings6114/IPTV": {
+              "published": 928,
+              "new_routes": 51,
+              "new_channels": 11,
+              "new_hosts": 24,
+              "stable": 802,
+              "exclusive": 257,
+              "files": 1
+            },
+            "CCSH/IPTV": {
+              "published": 11386,
+              "new_routes": 916,
+              "new_channels": 524,
+              "new_hosts": 873,
+              "stable": 7509,
+              "exclusive": 1450,
+              "files": 5
+            },
+            "HQX8888/IPTV-cs": {
+              "published": 2502,
+              "new_routes": 911,
+              "new_channels": 675,
+              "new_hosts": 909,
+              "stable": 1224,
+              "exclusive": 763,
+              "files": 1
+            },
+            "JE668/iptv-api": {
+              "published": 2000,
+              "new_routes": 134,
+              "new_channels": 72,
+              "new_hosts": 102,
+              "stable": 1413,
+              "exclusive": 9,
+              "files": 2
+            },
+            "JE668/m3u-checker-max": {
+              "published": 1010,
+              "new_routes": 118,
+              "new_channels": 50,
+              "new_hosts": 87,
+              "stable": 526,
+              "exclusive": 238,
+              "files": 1
+            },
+            "LIUJEI/ZBTV": {
+              "published": 892,
+              "new_routes": 23,
+              "new_channels": 3,
+              "new_hosts": 21,
+              "stable": 770,
+              "exclusive": 213,
+              "files": 2
+            },
+            "LiuQ780/m3utv": {
+              "published": 3532,
+              "new_routes": 190,
+              "new_channels": 82,
+              "new_hosts": 160,
+              "stable": 2477,
+              "exclusive": 7,
+              "files": 1
+            },
+            "Tarke4618/iptv": {
+              "published": 8420,
+              "new_routes": 878,
+              "new_channels": 417,
+              "new_hosts": 776,
+              "stable": 5934,
+              "exclusive": 4085,
+              "files": 6
+            },
+            "Zaman-Topu/Ip-tv-Collection": {
+              "published": 4211,
+              "new_routes": 235,
+              "new_channels": 110,
+              "new_hosts": 227,
+              "stable": 3075,
+              "exclusive": 17,
+              "files": 1
+            },
+            "aamm308/iptv-playlist": {
+              "published": 4158,
+              "new_routes": 782,
+              "new_channels": 177,
+              "new_hosts": 736,
+              "stable": 1371,
+              "exclusive": 3690,
+              "files": 2
+            },
+            "allvinhsw/iptv-live": {
+              "published": 7266,
+              "new_routes": 558,
+              "new_channels": 207,
+              "new_hosts": 461,
+              "stable": 5101,
+              "exclusive": 646,
+              "files": 7
+            },
+            "alvendarthy/tv-live": {
+              "published": 5162,
+              "new_routes": 356,
+              "new_channels": 100,
+              "new_hosts": 266,
+              "stable": 3718,
+              "exclusive": 177,
+              "files": 5
+            },
+            "cheney-hub/tvbox-feed": {
+              "published": 4780,
+              "new_routes": 327,
+              "new_channels": 124,
+              "new_hosts": 325,
+              "stable": 3436,
+              "exclusive": 38,
+              "files": 1
+            },
+            "cs3306/IPTV-Sources": {
+              "published": 3644,
+              "new_routes": 903,
+              "new_channels": 339,
+              "new_hosts": 966,
+              "stable": 2052,
+              "exclusive": 635,
+              "files": 1
+            },
+            "dearbulut/iptv": {
+              "published": 2925,
+              "new_routes": 101,
+              "new_channels": 64,
+              "new_hosts": 103,
+              "stable": 2099,
+              "exclusive": 0,
+              "files": 2
+            },
+            "dong20210702/tv-live-aggregator": {
+              "published": 4203,
+              "new_routes": 361,
+              "new_channels": 174,
+              "new_hosts": 292,
+              "stable": 2648,
+              "exclusive": 100,
+              "files": 3
+            },
+            "duckkota/iptv": {
+              "published": 4249,
+              "new_routes": 295,
+              "new_channels": 102,
+              "new_hosts": 305,
+              "stable": 2949,
+              "exclusive": 5,
+              "files": 3
+            },
+            "freetv.us.ci@0c2686a9": {
+              "published": 788,
+              "new_routes": 7,
+              "new_channels": 0,
+              "new_hosts": 7,
+              "stable": 0,
+              "exclusive": 788,
+              "files": 1
+            },
+            "gclgg/iptv-api": {
+              "published": 525,
+              "new_routes": 36,
+              "new_channels": 28,
+              "new_hosts": 37,
+              "stable": 299,
+              "exclusive": 301,
+              "files": 1
+            },
+            "gjx0753/live": {
+              "published": 5963,
+              "new_routes": 578,
+              "new_channels": 97,
+              "new_hosts": 485,
+              "stable": 3810,
+              "exclusive": 343,
+              "files": 3
+            },
+            "guangzhongliou/iptv-list": {
+              "published": 1809,
+              "new_routes": 538,
+              "new_channels": 346,
+              "new_hosts": 502,
+              "stable": 411,
+              "exclusive": 361,
+              "files": 1
+            },
+            "hebijunge/tvbox-config": {
+              "published": 1411,
+              "new_routes": 13,
+              "new_channels": 13,
+              "new_hosts": 13,
+              "stable": 1330,
+              "exclusive": 1260,
+              "files": 1
+            },
+            "iptv-org/iptv": {
+              "published": 3184,
+              "new_routes": 111,
+              "new_channels": 62,
+              "new_hosts": 109,
+              "stable": 2286,
+              "exclusive": 0,
+              "files": 20
+            },
+            "jygldj/dxdszb": {
+              "published": 1393,
+              "new_routes": 124,
+              "new_channels": 100,
+              "new_hosts": 118,
+              "stable": 763,
+              "exclusive": 0,
+              "files": 3
+            },
+            "luochen1975/2026myvt2": {
+              "published": 9317,
+              "new_routes": 1760,
+              "new_channels": 264,
+              "new_hosts": 1560,
+              "stable": 4644,
+              "exclusive": 4720,
+              "files": 1
+            },
+            "ouomj/my-iptv": {
+              "published": 277,
+              "new_routes": 65,
+              "new_channels": 18,
+              "new_hosts": 63,
+              "stable": 15,
+              "exclusive": 139,
+              "files": 1
+            },
+            "pq0000/iptv-auto": {
+              "published": 5142,
+              "new_routes": 344,
+              "new_channels": 132,
+              "new_hosts": 289,
+              "stable": 3656,
+              "exclusive": 2,
+              "files": 1
+            },
+            "qaz1371041/iptv-api-1": {
+              "published": 1911,
+              "new_routes": 214,
+              "new_channels": 20,
+              "new_hosts": 195,
+              "stable": 1481,
+              "exclusive": 247,
+              "files": 1
+            },
+            "qingtingjjjjjjj/iptv-API": {
+              "published": 3931,
+              "new_routes": 440,
+              "new_channels": 4,
+              "new_hosts": 392,
+              "stable": 2283,
+              "exclusive": 115,
+              "files": 1
+            },
+            "tzk426/iptv-api3": {
+              "published": 896,
+              "new_routes": 125,
+              "new_channels": 21,
+              "new_hosts": 125,
+              "stable": 648,
+              "exclusive": 273,
+              "files": 1
+            },
+            "vinkerq/iptv-api": {
+              "published": 399,
+              "new_routes": 175,
+              "new_channels": 9,
+              "new_hosts": 148,
+              "stable": 181,
+              "exclusive": 295,
+              "files": 1
+            },
+            "wangjiayun110-art/iptv-web": {
+              "published": 754,
+              "new_routes": 561,
+              "new_channels": 411,
+              "new_hosts": 548,
+              "stable": 114,
+              "exclusive": 522,
+              "files": 1
+            },
+            "xisohi/CHINA-IPTV": {
+              "published": 8,
+              "new_routes": 1,
+              "new_channels": 0,
+              "new_hosts": 0,
+              "stable": 8,
+              "exclusive": 0,
+              "files": 1
+            },
+            "zhongyuan689/20260627iptv": {
+              "published": 1465,
+              "new_routes": 244,
+              "new_channels": 123,
+              "new_hosts": 302,
+              "stable": 214,
+              "exclusive": 575,
+              "files": 1
+            },
+            "zqhtym/output": {
+              "published": 1997,
+              "new_routes": 135,
+              "new_channels": 13,
+              "new_hosts": 111,
+              "stable": 1791,
+              "exclusive": 109,
+              "files": 1
+            }
+          },
+          "observed": {
+            "10000ge10000/iptv-api": [
+              {
+                "file": "f057a921",
+                "reason": "published",
+                "http": null,
+                "https": null,
+                "rtsp": null,
+                "passed": 0,
+                "sampled": 0,
+                "seconds": 0.09,
+                "published": 17,
+                "due": null
+              }
+            ],
+            "alantang1977/IPTV_SuperA": [
+              {
+                "file": "cefa23d0",
+                "reason": "sample",
+                "http": 791,
+                "https": 59,
+                "rtsp": 9,
+                "passed": 1,
+                "sampled": 12,
+                "seconds": 0.54,
+                "published": 0,
+                "due": null
+              }
+            ],
+            "cs3306/IPTV-Sources": [
+              {
+                "file": "f2eea878",
+                "reason": "published",
+                "http": null,
+                "https": null,
+                "rtsp": null,
+                "passed": 0,
+                "sampled": 0,
+                "seconds": 0.77,
+                "published": 3644,
+                "due": null
+              }
+            ],
+            "hujingguang/ChinaIPTV": [
+              {
+                "file": "a928cc1c",
+                "reason": "sample",
+                "http": 59,
+                "https": 32,
+                "rtsp": 0,
+                "passed": 3,
+                "sampled": 12,
+                "seconds": 0.25,
+                "published": 0,
+                "due": null
+              }
+            ],
+            "ouomj/my-iptv": [
+              {
+                "file": "97ce0cca",
+                "reason": "published",
+                "http": null,
+                "https": null,
+                "rtsp": null,
+                "passed": 0,
+                "sampled": 0,
+                "seconds": 0.07,
+                "published": 277,
+                "due": null
+              }
+            ],
+            "xisohi/CHINA-IPTV": [
+              {
+                "file": "anhui/broadent.txt",
+                "reason": "missing",
+                "http": null,
+                "https": null,
+                "rtsp": null,
+                "passed": 0,
+                "sampled": 0,
+                "seconds": null,
+                "published": 0,
+                "due": "01-07 21:37"
+              },
+              {
+                "file": "anhui/mobile.txt",
+                "reason": "zero",
+                "http": 239,
+                "https": 0,
+                "rtsp": 0,
+                "passed": 0,
+                "sampled": 0,
+                "seconds": null,
+                "published": 0,
+                "due": "01-01 03:37"
+              },
+              {
+                "file": "anhui/telecom.txt",
+                "reason": "zero",
+                "http": 108,
+                "https": 6,
+                "rtsp": 0,
+                "passed": 0,
+                "sampled": 12,
+                "seconds": 0.08,
+                "published": 0,
+                "due": "01-01 09:37"
+              },
+              {
+                "file": "anhui/unicom.txt",
+                "reason": "published",
+                "http": 17,
+                "https": 13,
+                "rtsp": 0,
+                "passed": 8,
+                "sampled": 12,
+                "seconds": 0.23,
+                "published": 8,
+                "due": null
+              },
+              {
+                "file": "beijing/broadent.txt",
+                "reason": "missing",
+                "http": null,
+                "https": null,
+                "rtsp": null,
+                "passed": 0,
+                "sampled": 0,
+                "seconds": null,
+                "published": 0,
+                "due": "01-07 21:37"
+              },
+              {
+                "file": "beijing/mobile.txt",
+                "reason": "zero",
+                "http": 180,
+                "https": 0,
+                "rtsp": 0,
+                "passed": 0,
+                "sampled": 12,
+                "seconds": 0.15,
+                "published": 0,
+                "due": "01-01 09:37"
+              },
+              {
+                "file": "beijing/telecom.txt",
+                "reason": "empty",
+                "http": 0,
+                "https": null,
+                "rtsp": 0,
+                "passed": 0,
+                "sampled": 0,
+                "seconds": 0.15,
+                "published": 0,
+                "due": "01-08 03:37"
+              },
+              {
+                "file": "beijing/unicom.txt",
+                "reason": "rtsp",
+                "http": 0,
+                "https": null,
+                "rtsp": 178,
+                "passed": 0,
+                "sampled": 0,
+                "seconds": 0.16,
+                "published": 0,
+                "due": "01-08 03:37"
+              },
+              {
+                "file": "chongqing/broadent.txt",
+                "reason": "missing",
+                "http": null,
+                "https": null,
+                "rtsp": null,
+                "passed": 0,
+                "sampled": 0,
+                "seconds": null,
+                "published": 0,
+                "due": "01-07 21:37"
+              },
+              {
+                "file": "fujian/broadent.txt",
+                "reason": "missing",
+                "http": null,
+                "https": null,
+                "rtsp": null,
+                "passed": 0,
+                "sampled": 0,
+                "seconds": null,
+                "published": 0,
+                "due": "01-07 21:37"
+              },
+              {
+                "file": "gansu/broadent.txt",
+                "reason": "missing",
+                "http": null,
+                "https": null,
+                "rtsp": null,
+                "passed": 0,
+                "sampled": 0,
+                "seconds": null,
+                "published": 0,
+                "due": "01-07 21:37"
+              },
+              {
+                "file": "guangdong/broadent.txt",
+                "reason": "missing",
+                "http": null,
+                "https": null,
+                "rtsp": null,
+                "passed": 0,
+                "sampled": 0,
+                "seconds": null,
+                "published": 0,
+                "due": "01-07 21:37"
+              },
+              {
+                "file": "guangxi/broadent.txt",
+                "reason": "missing",
+                "http": null,
+                "https": null,
+                "rtsp": null,
+                "passed": 0,
+                "sampled": 0,
+                "seconds": null,
+                "published": 0,
+                "due": "01-07 21:37"
+              },
+              {
+                "file": "guizhou/broadent.txt",
+                "reason": "missing",
+                "http": null,
+                "https": null,
+                "rtsp": null,
+                "passed": 0,
+                "sampled": 0,
+                "seconds": null,
+                "published": 0,
+                "due": "01-07 21:37"
+              },
+              {
+                "file": "hainan/broadent.txt",
+                "reason": "missing",
+                "http": null,
+                "https": null,
+                "rtsp": null,
+                "passed": 0,
+                "sampled": 0,
+                "seconds": null,
+                "published": 0,
+                "due": "01-07 21:37"
+              },
+              {
+                "file": "hebei/broadent.txt",
+                "reason": "missing",
+                "http": null,
+                "https": null,
+                "rtsp": null,
+                "passed": 0,
+                "sampled": 0,
+                "seconds": null,
+                "published": 0,
+                "due": "01-07 21:37"
+              },
+              {
+                "file": "heilongjiang/broadent.txt",
+                "reason": "missing",
+                "http": null,
+                "https": null,
+                "rtsp": null,
+                "passed": 0,
+                "sampled": 0,
+                "seconds": null,
+                "published": 0,
+                "due": "01-07 21:37"
+              },
+              {
+                "file": "heilongjiang/mobile.txt",
+                "reason": "zero",
+                "http": 92,
+                "https": 0,
+                "rtsp": 0,
+                "passed": 0,
+                "sampled": 12,
+                "seconds": 0.14,
+                "published": 0,
+                "due": "01-01 09:37"
+              },
+              {
+                "file": "heilongjiang/telecom.txt",
+                "reason": "empty",
+                "http": 0,
+                "https": null,
+                "rtsp": 0,
+                "passed": 0,
+                "sampled": 0,
+                "seconds": null,
+                "published": 0,
+                "due": "01-07 21:37"
+              },
+              {
+                "file": "heilongjiang/unicom.txt",
+                "reason": "empty",
+                "http": 0,
+                "https": null,
+                "rtsp": 0,
+                "passed": 0,
+                "sampled": 0,
+                "seconds": null,
+                "published": 0,
+                "due": "01-07 21:37"
+              },
+              {
+                "file": "henan/broadent.txt",
+                "reason": "missing",
+                "http": null,
+                "https": null,
+                "rtsp": null,
+                "passed": 0,
+                "sampled": 0,
+                "seconds": null,
+                "published": 0,
+                "due": "01-07 21:37"
+              },
+              {
+                "file": "henan/mobile.txt",
+                "reason": "zero",
+                "http": 144,
+                "https": 0,
+                "rtsp": 0,
+                "passed": 0,
+                "sampled": 12,
+                "seconds": 0.14,
+                "published": 0,
+                "due": "01-01 09:37"
+              },
+              {
+                "file": "henan/telecom.txt",
+                "reason": "zero",
+                "http": 253,
+                "https": 0,
+                "rtsp": 0,
+                "passed": 0,
+                "sampled": 12,
+                "seconds": 0.14,
+                "published": 0,
+                "due": "01-01 09:37"
+              },
+              {
+                "file": "henan/unicom.txt",
+                "reason": "empty",
+                "http": 0,
+                "https": null,
+                "rtsp": 0,
+                "passed": 0,
+                "sampled": 0,
+                "seconds": null,
+                "published": 0,
+                "due": "01-07 21:37"
+              },
+              {
+                "file": "hubei/broadent.txt",
+                "reason": "missing",
+                "http": null,
+                "https": null,
+                "rtsp": null,
+                "passed": 0,
+                "sampled": 0,
+                "seconds": null,
+                "published": 0,
+                "due": "01-07 21:37"
+              },
+              {
+                "file": "hunan/broadent.txt",
+                "reason": "missing",
+                "http": null,
+                "https": null,
+                "rtsp": null,
+                "passed": 0,
+                "sampled": 0,
+                "seconds": null,
+                "published": 0,
+                "due": "01-07 21:37"
+              },
+              {
+                "file": "jiangxi/broadent.txt",
+                "reason": "missing",
+                "http": null,
+                "https": null,
+                "rtsp": null,
+                "passed": 0,
+                "sampled": 0,
+                "seconds": null,
+                "published": 0,
+                "due": "01-07 21:37"
+              },
+              {
+                "file": "jilin/broadent.txt",
+                "reason": "missing",
+                "http": null,
+                "https": null,
+                "rtsp": null,
+                "passed": 0,
+                "sampled": 0,
+                "seconds": null,
+                "published": 0,
+                "due": "01-07 21:37"
+              },
+              {
+                "file": "liaoning/broadent.txt",
+                "reason": "missing",
+                "http": null,
+                "https": null,
+                "rtsp": null,
+                "passed": 0,
+                "sampled": 0,
+                "seconds": null,
+                "published": 0,
+                "due": "01-07 21:37"
+              },
+              {
+                "file": "neimenggu/broadent.txt",
+                "reason": "missing",
+                "http": null,
+                "https": null,
+                "rtsp": null,
+                "passed": 0,
+                "sampled": 0,
+                "seconds": null,
+                "published": 0,
+                "due": "01-07 21:37"
+              },
+              {
+                "file": "ningxia/broadent.txt",
+                "reason": "missing",
+                "http": null,
+                "https": null,
+                "rtsp": null,
+                "passed": 0,
+                "sampled": 0,
+                "seconds": null,
+                "published": 0,
+                "due": "01-07 21:37"
+              },
+              {
+                "file": "qinghai/broadent.txt",
+                "reason": "missing",
+                "http": null,
+                "https": null,
+                "rtsp": null,
+                "passed": 0,
+                "sampled": 0,
+                "seconds": null,
+                "published": 0,
+                "due": "01-07 21:37"
+              },
+              {
+                "file": "shaanxi/broadent.txt",
+                "reason": "missing",
+                "http": null,
+                "https": null,
+                "rtsp": null,
+                "passed": 0,
+                "sampled": 0,
+                "seconds": null,
+                "published": 0,
+                "due": "01-07 21:37"
+              },
+              {
+                "file": "shandong/broadent.txt",
+                "reason": "missing",
+                "http": null,
+                "https": null,
+                "rtsp": null,
+                "passed": 0,
+                "sampled": 0,
+                "seconds": null,
+                "published": 0,
+                "due": "01-07 21:37"
+              },
+              {
+                "file": "shanghai/broadent.txt",
+                "reason": "missing",
+                "http": null,
+                "https": null,
+                "rtsp": null,
+                "passed": 0,
+                "sampled": 0,
+                "seconds": null,
+                "published": 0,
+                "due": "01-07 21:37"
+              },
+              {
+                "file": "shanxi/broadent.txt",
+                "reason": "missing",
+                "http": null,
+                "https": null,
+                "rtsp": null,
+                "passed": 0,
+                "sampled": 0,
+                "seconds": null,
+                "published": 0,
+                "due": "01-07 21:37"
+              },
+              {
+                "file": "shenzhen/broadent.txt",
+                "reason": "missing",
+                "http": null,
+                "https": null,
+                "rtsp": null,
+                "passed": 0,
+                "sampled": 0,
+                "seconds": null,
+                "published": 0,
+                "due": "01-07 21:37"
+              },
+              {
+                "file": "tianjin/broadent.txt",
+                "reason": "missing",
+                "http": null,
+                "https": null,
+                "rtsp": null,
+                "passed": 0,
+                "sampled": 0,
+                "seconds": null,
+                "published": 0,
+                "due": "01-07 21:37"
+              },
+              {
+                "file": "xinjiang/broadent.txt",
+                "reason": "missing",
+                "http": null,
+                "https": null,
+                "rtsp": null,
+                "passed": 0,
+                "sampled": 0,
+                "seconds": null,
+                "published": 0,
+                "due": "01-07 21:37"
+              },
+              {
+                "file": "xizang/broadent.txt",
+                "reason": "missing",
+                "http": null,
+                "https": null,
+                "rtsp": null,
+                "passed": 0,
+                "sampled": 0,
+                "seconds": null,
+                "published": 0,
+                "due": "01-07 21:37"
+              },
+              {
+                "file": "yunnan/broadent.txt",
+                "reason": "missing",
+                "http": null,
+                "https": null,
+                "rtsp": null,
+                "passed": 0,
+                "sampled": 0,
+                "seconds": null,
+                "published": 0,
+                "due": "01-07 21:37"
+              },
+              {
+                "file": "zhejiang/broadent.txt",
+                "reason": "missing",
+                "http": null,
+                "https": null,
+                "rtsp": null,
+                "passed": 0,
+                "sampled": 0,
+                "seconds": null,
+                "published": 0,
+                "due": "01-07 21:37"
+              }
+            ]
+          },
+          "candidates": {
+            "alantang1977/IPTV_SuperA": 791,
+            "hujingguang/ChinaIPTV": 59,
+            "xisohi/CHINA-IPTV": 794
+          }
+        },
+        "channel_review": {
+          "started": 2149,
+          "second": 1941,
+          "confirmed": 1168,
+          "interrupted": 608
+        },
+        "7d": [
+          {
+            "source": "Tarke4618/iptv",
+            "new": 9569,
+            "stable": 79182,
+            "total": 105757
+          },
+          {
+            "source": "CCSH/IPTV",
+            "new": 8737,
+            "stable": 108484,
+            "total": 131039
+          },
+          {
+            "source": "luochen1975/2026myvt2",
+            "new": 3703,
+            "stable": 75001,
+            "total": 69292
+          },
+          {
+            "source": "allvinhsw/iptv-live",
+            "new": 3472,
+            "stable": 59222,
+            "total": 67269
+          },
+          {
+            "source": "dong20210702/tv-live-aggregator",
+            "new": 3078,
+            "stable": 43292,
+            "total": 52728
+          },
+          {
+            "source": "jygldj/dxdszb",
+            "new": 2952,
+            "stable": 6068,
+            "total": 16509
+          },
+          {
+            "source": "pq0000/iptv-auto",
+            "new": 2557,
+            "stable": 58010,
+            "total": 58801
+          },
+          {
+            "source": "alvendarthy/tv-live",
+            "new": 2550,
+            "stable": 58365,
+            "total": 59955
+          },
+          {
+            "source": "zhongyuan689/20260627iptv",
+            "new": 2500,
+            "stable": 4983,
+            "total": 21877
+          },
+          {
+            "source": "cheney-hub/tvbox-feed",
+            "new": 2457,
+            "stable": 57388,
+            "total": 57663
+          },
+          {
+            "source": "aamm308/iptv-playlist",
+            "new": 2441,
+            "stable": 15246,
+            "total": 22025
+          },
+          {
+            "source": "HQX8888/IPTV-cs",
+            "new": 2397,
+            "stable": 9649,
+            "total": 14493
+          },
+          {
+            "source": "duckkota.github.io@1140f4a7",
+            "new": 2341,
+            "stable": 46134,
+            "total": 46369
+          },
+          {
+            "source": "Zaman-Topu/Ip-tv-Collection",
+            "new": 2094,
+            "stable": 49147,
+            "total": 53707
+          },
+          {
+            "source": "cs3306/IPTV-Sources",
+            "new": 2092,
+            "stable": 29717,
+            "total": 40356
+          },
+          {
+            "source": "LiuQ780/m3utv",
+            "new": 2067,
+            "stable": 37772,
+            "total": 47297
+          },
+          {
+            "source": "iptv-org/iptv",
+            "new": 1998,
+            "stable": 35658,
+            "total": 44561
+          },
+          {
+            "source": "duckkota.github.io@07730ba2",
+            "new": 1987,
+            "stable": 32179,
+            "total": 39965
+          },
+          {
+            "source": "duckkota.github.io@087c1578",
+            "new": 1954,
+            "stable": 32019,
+            "total": 39704
+          },
+          {
+            "source": "iptv-org.github.io@64b7976c",
+            "new": 1934,
+            "stable": 33329,
+            "total": 41398
+          }
+        ],
+        "30d": [
+          {
+            "source": "Tarke4618/iptv",
+            "new": 9569,
+            "stable": 79182,
+            "total": 105757
+          },
+          {
+            "source": "CCSH/IPTV",
+            "new": 8737,
+            "stable": 108484,
+            "total": 131039
+          },
+          {
+            "source": "luochen1975/2026myvt2",
+            "new": 3703,
+            "stable": 75001,
+            "total": 69292
+          },
+          {
+            "source": "allvinhsw/iptv-live",
+            "new": 3472,
+            "stable": 59222,
+            "total": 67269
+          },
+          {
+            "source": "dong20210702/tv-live-aggregator",
+            "new": 3078,
+            "stable": 43292,
+            "total": 52728
+          },
+          {
+            "source": "jygldj/dxdszb",
+            "new": 2952,
+            "stable": 6068,
+            "total": 16509
+          },
+          {
+            "source": "pq0000/iptv-auto",
+            "new": 2557,
+            "stable": 58010,
+            "total": 58801
+          },
+          {
+            "source": "alvendarthy/tv-live",
+            "new": 2550,
+            "stable": 58365,
+            "total": 59955
+          },
+          {
+            "source": "zhongyuan689/20260627iptv",
+            "new": 2500,
+            "stable": 4983,
+            "total": 21877
+          },
+          {
+            "source": "cheney-hub/tvbox-feed",
+            "new": 2457,
+            "stable": 57388,
+            "total": 57663
+          },
+          {
+            "source": "aamm308/iptv-playlist",
+            "new": 2441,
+            "stable": 15246,
+            "total": 22025
+          },
+          {
+            "source": "HQX8888/IPTV-cs",
+            "new": 2397,
+            "stable": 9649,
+            "total": 14493
+          },
+          {
+            "source": "duckkota.github.io@1140f4a7",
+            "new": 2341,
+            "stable": 46134,
+            "total": 46369
+          },
+          {
+            "source": "Zaman-Topu/Ip-tv-Collection",
+            "new": 2094,
+            "stable": 49147,
+            "total": 53707
+          },
+          {
+            "source": "cs3306/IPTV-Sources",
+            "new": 2092,
+            "stable": 29717,
+            "total": 40356
+          },
+          {
+            "source": "LiuQ780/m3utv",
+            "new": 2067,
+            "stable": 37772,
+            "total": 47297
+          },
+          {
+            "source": "iptv-org/iptv",
+            "new": 1998,
+            "stable": 35658,
+            "total": 44561
+          },
+          {
+            "source": "duckkota.github.io@07730ba2",
+            "new": 1987,
+            "stable": 32179,
+            "total": 39965
+          },
+          {
+            "source": "duckkota.github.io@087c1578",
+            "new": 1954,
+            "stable": 32019,
+            "total": 39704
+          },
+          {
+            "source": "iptv-org.github.io@64b7976c",
+            "new": 1934,
+            "stable": 33329,
+            "total": 41398
+          }
+        ],
+        "quality": {
+          "matched": 6558,
+          "before": 5392,
+          "catalog_channels": 30739,
+          "withheld": 21,
+          "repaired_logos": 69,
+          "lines": 47421,
+          "channels": 25966,
+          "multi": 14564,
+          "best": 25219,
+          "missing": 3953,
+          "returned": 1464,
+          "return_hours": 6.6,
+          "deep": {
+            "attempts": 48,
+            "decoded": 32,
+            "pairs": 25,
+            "skipped": 0,
+            "flags": {
+              "timeout": 10,
+              "static": 4,
+              "corrupt": 10,
+              "decode_error": 6
+            },
+            "suspect": 2,
+            "duplicates": 0,
+            "sample_pct": 66.67,
+            "codecs": {
+              "hevc": 1,
+              "h264": 35,
+              "": 1,
+              "mpeg2video": 1,
+              "unknown": 10
+            }
+          },
+          "grades": {
+            "C": 18947,
+            "B": 4768,
+            "D": 23697,
+            "S+": 1,
+            "A": 7,
+            "S": 1
+          },
+          "regions": {
+            "fujian": 475,
+            "anhui": 202,
+            "xinjiang": 136,
+            "guangdong": 1146,
+            "shanghai": 415,
+            "shanxi": 378,
+            "guizhou": 185,
+            "hebei": 426,
+            "heilongjiang": 144,
+            "henan": 533,
+            "hainan": 87,
+            "hunan": 719,
+            "jilin": 375,
+            "jiangsu": 571,
+            "jiangxi": 198,
+            "liaoning": 142,
+            "zhejiang": 926,
+            "neimenggu": 385,
+            "qinghai": 67,
+            "shandong": 668,
+            "shaanxi": 254,
+            "tianjin": 239,
+            "xizang": 36,
+            "guangxi": 253,
+            "chongqing": 98,
+            "beijing": 468,
+            "gansu": 120,
+            "hubei": 263,
+            "sichuan": 377,
+            "ningxia": 34,
+            "yunnan": 91
+          },
+          "providers": {
+            "mobile": 142,
+            "unicom": 8
+          },
+          "leaders": [
+            [
+              97,
+              20,
+              "\u8fbd\u5b81\u536b\u89c6"
+            ],
+            [
+              93,
+              14,
+              "\u6df1\u5733\u5c11\u513f"
+            ],
+            [
+              85,
+              3,
+              "\u6d1b\u9633-3\u6587\u65c5\u9891\u9053"
+            ],
+            [
+              83,
+              1,
+              "\ud83d\udd35\u4f20\u5a92110"
+            ],
+            [
+              82,
+              13,
+              "\u5929\u6d25\u6559\u80b2\u3010\u5929\u6d25\u3011"
+            ],
+            [
+              82,
+              11,
+              "\u8d35\u5dde\u79fb\u52a8\u7535\u89c6\u3010\u8d35\u5dde\u3011"
+            ],
+            [
+              79,
+              1,
+              "14243. \u8bdd\u4e8b\u4eba \u7b2c7\u96c6"
+            ],
+            [
+              77,
+              6,
+              "\u58eb\u5175\u7a81\u51fb"
+            ],
+            [
+              75,
+              20,
+              "\u9ed1\u9f99\u6c5f\u536b\u89c6"
+            ],
+            [
+              75,
+              20,
+              "\u9752\u6d77\u536b\u89c6"
+            ],
+            [
+              75,
+              20,
+              "\u9655\u897f\u536b\u89c6"
+            ],
+            [
+              75,
+              20,
+              "\u91d1\u9e70\u7eaa\u5b9e"
+            ],
+            [
+              75,
+              20,
+              "\u91cd\u6e29\u7ecf\u5178"
+            ],
+            [
+              75,
+              20,
+              "\u91cd\u5e86\u536b\u89c6"
+            ],
+            [
+              75,
+              20,
+              "\u90fd\u5e02\u5267\u573a"
+            ]
+          ],
+          "sources": [
+            [
+              "CCSH/IPTV",
+              11386
+            ],
+            [
+              "luochen1975/2026myvt2",
+              9317
+            ],
+            [
+              "Tarke4618/iptv",
+              8420
+            ],
+            [
+              "allvinhsw/iptv-live",
+              7266
+            ],
+            [
+              "gjx0753/live",
+              5963
+            ],
+            [
+              "alvendarthy/tv-live",
+              5162
+            ],
+            [
+              "pq0000/iptv-auto",
+              5142
+            ],
+            [
+              "cheney-hub/tvbox-feed",
+              4780
+            ],
+            [
+              "duckkota/iptv",
+              4249
+            ],
+            [
+              "Zaman-Topu/Ip-tv-Collection",
+              4211
+            ],
+            [
+              "dong20210702/tv-live-aggregator",
+              4203
+            ],
+            [
+              "aamm308/iptv-playlist",
+              4158
+            ],
+            [
+              "qingtingjjjjjjj/iptv-API",
+              3931
+            ],
+            [
+              "cs3306/IPTV-Sources",
+              3644
+            ],
+            [
+              "LiuQ780/m3utv",
+              3532
+            ],
+            [
+              "iptv-org/iptv",
+              3184
+            ],
+            [
+              "dearbulut/iptv",
+              2925
+            ],
+            [
+              "HQX8888/IPTV-cs",
+              2502
+            ],
+            [
+              "JE668/iptv-api",
+              2000
+            ],
+            [
+              "zqhtym/output",
+              1997
+            ]
+          ],
+          "trend": [
+            {
+              "epoch": 83273,
+              "slot": 1798702620,
+              "matched": 6804,
+              "lines": 45978,
+              "recommended": 24641,
+              "decoded": 34,
+              "isolated": 1,
+              "capacity": 500,
+              "admitted": 13,
+              "returned": 0,
+              "missing": 2292
+            },
+            {
+              "epoch": 83274,
+              "slot": 1798724220,
+              "matched": 6424,
+              "lines": 43848,
+              "recommended": 24434,
+              "decoded": 32,
+              "isolated": 1,
+              "capacity": 500,
+              "admitted": 17,
+              "returned": 1063,
+              "missing": 3816
+            },
+            {
+              "epoch": 83275,
+              "slot": 1798749639,
+              "matched": 6558,
+              "lines": 47421,
+              "recommended": 25219,
+              "decoded": 32,
+              "isolated": 2,
+              "capacity": 500,
+              "admitted": 8,
+              "returned": 1464,
+              "missing": 3953
+            }
+          ],
+          "watch": 8,
+          "mirror": "primary",
+          "capacity": {
+            "auto_limit": 500,
+            "base": 500,
+            "maximum": 800,
+            "reason": "hold",
+            "remaining_seconds": 804,
+            "probe_seconds": 884.32,
+            "eligible": 336
+          }
+        },
+        "new_routes_per_minute": 418.32
+      },
+      "duplicate_candidates": 32,
+      "tiers": {
+        "S": 141,
+        "A": 180,
+        "B": 36,
+        "D": 9,
+        "C": 1
+      },
+      "fetch": {
+        "downloaded": 276,
+        "unchanged": 222,
+        "failed": 21,
+        "rotated": 6
+      },
+      "families": {
+        "4": {
+          "state": "checked",
+          "queued": 256,
+          "tested": 247,
+          "passed": 192,
+          "pct": 77.73
+        },
+        "6": {
+          "state": "unsupported",
+          "queued": 0,
+          "tested": 0,
+          "passed": 0,
+          "pct": null,
+          "connectivity": [
+            "no_route",
+            "no_route"
+          ],
+          "stable": null,
+          "sources": 0,
+          "network": {
+            "stack": true,
+            "interfaces": 1,
+            "global_addresses": 0,
+            "default_route": false
+          },
+          "sample": {
+            "ports": {
+              "80": 3,
+              "6610": 3,
+              "6410": 3,
+              "6060": 3
+            },
+            "outcomes": {
+              "no_route": 12
+            }
+          },
+          "checks": {},
+          "alert": true,
+          "discovery_sample": {
+            "ports": {
+              "6610": 6,
+              "80": 1,
+              "6410": 1
+            },
+            "outcomes": {
+              "no_route": 8
+            }
+          },
+          "node": "actions",
+          "ranking": [],
+          "candidates": 1521,
+          "candidate_channels": 472,
+          "verified_channels": null,
+          "candidate_sources": 48,
+          "provider_hints": {
+            "unknown": 1517,
+            "mobile": 4
+          },
+          "verified_provider_hints": null,
+          "coverage": {
+            "types": {},
+            "satellite_regions": {}
+          },
+          "queued_mix": {
+            "types": {},
+            "satellite_regions": {}
+          },
+          "scanned_mix": {
+            "types": {},
+            "satellite_regions": {}
+          }
+        },
+        "trend": [
+          {
+            "slot": 83269,
+            "v4": 90.36,
+            "v6": null
+          },
+          {
+            "slot": 83270,
+            "v4": 88.71,
+            "v6": null
+          },
+          {
+            "slot": 83271,
+            "v4": 82.47,
+            "v6": null
+          },
+          {
+            "slot": 83272,
+            "v4": 80.24,
+            "v6": null
+          },
+          {
+            "slot": 83273,
+            "v4": 80.31,
+            "v6": null
+          },
+          {
+            "slot": 83274,
+            "v4": 80.16,
+            "v6": null
+          },
+          {
+            "slot": 83275,
+            "v4": 77.73,
             "v6": null
           }
         ]

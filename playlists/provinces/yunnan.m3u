@@ -1,264 +1,184 @@
 #EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/yunnan.m3u"
-#EXTINF:-1 x-q="1|73|B|8|1|20|community|708|yunnan" tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="9047kbps" x-resolution="1920x1080" group-title="卫视频道",云南卫视
+#EXTINF:-1 x-q="1|73|B|8|1|20|community|514|yunnan" tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="9047kbps" x-resolution="1920x1080" group-title="卫视频道",云南卫视
 http://120.198.95.220:9901/tsfile/live/1056_1.m3u8?key=txiptv&playlive=1&down=1
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|556|yunnan" tvg-id="145" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",云南卫视
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|762|yunnan" tvg-id="145" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",云南卫视
 http://39.77.162.51:4002/rtp/239.253.254.196:8000
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|668|yunnan" tvg-id="32" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",云南卫视
-http://180.154.73.187:58888/rtp/233.18.204.106:5140
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|635|yunnan" tvg-id="68" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",云南卫视
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|814|yunnan" tvg-id="68" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",云南卫视
 http://39.77.156.13:4002/rtp/239.253.254.196:8000
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|810|yunnan" tvg-id="7" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",云南卫视
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|800|yunnan" tvg-id="7" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",云南卫视
 http://220.169.100.41:10087/udp/239.76.254.60:9000
-#EXTINF:-1 x-q="1|73|B|8|1|20|community|940|yunnan" tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="卫视频道",云南卫视
-http://123.117.173.7:8118/rtp/239.3.1.26:8108
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|739|yunnan" tvg-id="56" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",云南卫视
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|890|yunnan" tvg-id="56" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",云南卫视
 http://111.122.65.130:4000/rtp/238.255.2.63:5999
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|549|yunnan" tvg-id="67" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",云南卫视
-http://39.77.158.102:4002/rtp/239.253.254.196:8000
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|716|yunnan" tvg-id="108" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",云南卫视
+#EXTINF:-1 x-q="1|70|B|8|1|20|community|1005|yunnan" tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="卫视频道",云南卫视
+http://123.117.173.7:8118/rtp/239.3.1.26:8108
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|760|yunnan" tvg-id="108" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",云南卫视
 http://39.77.161.195:4002/rtp/239.253.254.196:8000
-#EXTINF:-1 x-q="1|70|B|8|1|20|community|1395|yunnan" tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",云南卫视
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|770|yunnan" tvg-id="67" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",云南卫视
+http://39.77.158.102:4002/rtp/239.253.254.196:8000
+#EXTINF:-1 x-q="1|73|B|8|1|20|community|871|yunnan" tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",云南卫视
 http://60.30.67.44:8834/rtp/225.1.1.61:5002
-#EXTINF:-1 x-q="1|75|B|8|1|20|community|136|yunnan" tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",云南卫视
+#EXTINF:-1 x-q="1|75|B|8|1|20|community|215|yunnan" tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",云南卫视
 http://38.75.136.137:98/gslb/dsdqbv/ynwshd.m3u8?auth=test20251009
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|601|yunnan" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="720x576" group-title="卫视频道",云南卫视
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|722|yunnan" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="720x576" group-title="卫视频道",云南卫视
 http://120.211.62.180:8000/hls/39/index.m3u8
-#EXTINF:-1 x-q="1|75|B|8|1|20|community|92|yunnan" tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4176kbps" x-resolution="1920x1080" group-title="卫视频道",云南卫视
+#EXTINF:-1 x-q="1|75|B|8|1|20|community|207|yunnan" tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",云南卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ynwshd
+#EXTINF:-1 x-q="1|75|B|8|1|20|community|147|yunnan" tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4176kbps" x-resolution="1920x1080" group-title="卫视频道",云南卫视
 http://173.208.212.130:8181/720p/ynwshd.m3u8
-#EXTINF:-1 x-q="1|75|B|8|1|20|community|112|yunnan" tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4257kbps" x-resolution="1920x1080" group-title="卫视频道",云南卫视
+#EXTINF:-1 x-q="1|75|B|8|1|20|community|138|yunnan" tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4257kbps" x-resolution="1920x1080" group-title="卫视频道",云南卫视
 http://198.204.228.26/live/ynwshd.m3u8
-#EXTINF:-1 x-q="1|70|B|8|1|20|community|1088|yunnan" tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4222kbps" x-resolution="1280x720" group-title="卫视频道",云南卫视
+#EXTINF:-1 x-q="1|75|B|8|1|20|community|128|yunnan" tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4222kbps" x-resolution="1920x1080" group-title="卫视频道",云南卫视
 http://107.150.60.122/live/ynwshd.m3u8
-#EXTINF:-1 x-q="1|73|B|8|1|20|community|620|yunnan" tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="2739kbps" x-resolution="1280x720" group-title="卫视频道",云南卫视
+#EXTINF:-1 x-q="1|75|B|8|1|20|community|158|yunnan" tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4248kbps" x-resolution="1920x1080" group-title="卫视频道",云南卫视
+http://192.151.150.154/live/ynwshd.m3u8
+#EXTINF:-1 x-q="1|75|B|8|1|20|community|161|yunnan" tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4248kbps" x-resolution="1920x1080" group-title="卫视频道",云南卫视
+http://204.12.221.218:8181/3m1080p/ynws.m3u8
+#EXTINF:-1 x-q="1|75|B|8|1|20|community|499|yunnan" tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="2739kbps" x-resolution="1280x720" group-title="卫视频道",云南卫视
 http://120.238.84.45:9901/tsfile/live/1069_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|766|yunnan" tvg-id="107" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",云南卫视
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|811|yunnan" tvg-id="107" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",云南卫视
 http://home.amucn.net:8800/rtp/239.49.0.177:8000
-#EXTINF:-1 x-q="1|70|B|8|0|20|community|96|yunnan" tvg-id="119" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4136kbps" x-resolution="1920x1080" group-title="卫视频道",云南卫视
+#EXTINF:-1 x-q="1|70|B|8|0|20|community|96|yunnan" tvg-id="119" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4153kbps" x-resolution="1920x1080" group-title="卫视频道",云南卫视
 http://sagrad.org:8181/3m1080p/ynws.m3u8
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|746|yunnan" tvg-id="4" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",云南卫视
-http://220.169.109.72:802/udp/239.76.254.60:9000
-#EXTINF:-1 x-q="1|73|B|8|1|20|community|728|yunnan" tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",云南卫视
-http://61.145.188.90:50055/udp/239.253.43.37:5146
-#EXTINF:-1 x-q="1|45|D|0|1|6|community|1059|yunnan" tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86%E4%BA%91%E5%8D%97.png" x-bitrate="699kbps" x-resolution="1280x720" group-title="卫视频道",云南卫视【云南】
-http://119.3.157.228:1905/proxy/yunnan-satellite.m3u8
-#EXTINF:-1 x-q="1|48|D|0|1|6|community|971|yunnan" tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86%E4%BA%91%E5%8D%97.png" x-bitrate="643kbps" x-resolution="1280x720" group-title="卫视频道",云南卫视【云南】
-http://180.130.116.166:8110/proxy/yunnan-satellite.m3u8
-#EXTINF:-1 x-q="1|45|D|0|1|6|community|1163|yunnan" tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86%E4%BA%91%E5%8D%97.png" x-bitrate="700kbps" x-resolution="1280x720" group-title="卫视频道",云南卫视【云南】
+#EXTINF:-1 x-q="1|45|D|0|1|7|community|1179|yunnan" tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86%E4%BA%91%E5%8D%97.png" x-bitrate="712kbps" x-resolution="1280x720" group-title="卫视频道",云南卫视【云南】
 http://106.54.17.86:1905/proxy/yunnan-satellite.m3u8
-#EXTINF:-1 x-q="1|45|D|0|1|6|community|1208|yunnan" tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86%E4%BA%91%E5%8D%97.png" x-bitrate="758kbps" x-resolution="1280x720" group-title="卫视频道",云南卫视【云南】
+#EXTINF:-1 x-q="1|45|D|0|1|7|community|1696|yunnan" tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86%E4%BA%91%E5%8D%97.png" x-bitrate="712kbps" x-resolution="1280x720" group-title="卫视频道",云南卫视【云南】
+http://180.130.116.166:8110/proxy/yunnan-satellite.m3u8
+#EXTINF:-1 x-q="1|45|D|0|1|7|community|1708|yunnan" tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86%E4%BA%91%E5%8D%97.png" x-bitrate="712kbps" x-resolution="1280x720" group-title="卫视频道",云南卫视【云南】
+http://119.3.157.228:1905/proxy/yunnan-satellite.m3u8
+#EXTINF:-1 x-q="1|45|D|0|1|7|community|1778|yunnan" tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86%E4%BA%91%E5%8D%97.png" x-bitrate="758kbps" x-resolution="1280x720" group-title="卫视频道",云南卫视【云南】
 http://114.66.28.184:28804/proxy/yunnan-satellite.m3u8
-#EXTINF:-1 x-q="1|45|D|0|1|6|community|1538|yunnan" tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86%E4%BA%91%E5%8D%97.png" x-bitrate="856kbps" x-resolution="1280x720" group-title="卫视频道",云南卫视【云南】
+#EXTINF:-1 x-q="1|45|D|0|1|7|community|1950|yunnan" tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86%E4%BA%91%E5%8D%97.png" x-bitrate="856kbps" x-resolution="1280x720" group-title="卫视频道",云南卫视【云南】
 http://116.230.255.241:4010/proxy/yunnan-satellite.m3u8
-#EXTINF:-1 x-q="1|45|D|0|1|6|community|1796|yunnan" tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86%E4%BA%91%E5%8D%97.png" x-bitrate="603kbps" x-resolution="1280x720" group-title="卫视频道",云南卫视【云南】
+#EXTINF:-1 x-q="1|42|D|0|1|7|community|2143|yunnan" tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86%E4%BA%91%E5%8D%97.png" x-bitrate="712kbps" x-resolution="1280x720" group-title="卫视频道",云南卫视【云南】
+http://115.29.242.38:9008/proxy/yunnan-satellite.m3u8
+#EXTINF:-1 x-q="1|42|D|0|1|7|community|2818|yunnan" tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86%E4%BA%91%E5%8D%97.png" x-bitrate="712kbps" x-resolution="1280x720" group-title="卫视频道",云南卫视【云南】
 http://43.155.30.104:31524/proxy/yunnan-satellite.m3u8
-#EXTINF:-1 x-q="1|43|D|0|0|2|community|825|yunnan" tvg-name="云南4K频道" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",云南4K频道
-http://106.57.0.82:55555/rtp/239.200.200.178:8884
-#EXTINF:-1 x-q="1|43|D|0|0|2|community|958|yunnan" tvg-name="云南4K频道" x-bitrate="18000kbps" x-resolution="3840x2160" group-title="4K/超高清",云南4K频道
-http://106.59.3.189:55555/rtp/239.200.200.178:8884
-#EXTINF:-1 x-q="1|62|C|6|0|1|community|620|yunnan" tvg-id="yndltv1" tvg-name="大理州新闻综合" tvg-logo="http://tb.91kds.cn/tb/yndltv.jpg" x-bitrate="2395kbps" x-resolution="1920x1080" group-title="新闻财经",大理州新闻综合
+#EXTINF:-1 x-q="1|63|C|7|0|1|community|643|yunnan" tvg-id="yndltv1" tvg-name="大理州新闻综合" tvg-logo="http://tb.91kds.cn/tb/yndltv.jpg" x-bitrate="2395kbps" x-resolution="1920x1080" group-title="新闻财经",大理州新闻综合
 https://hwapi.yntv.net/ew265l/n944fg.m3u8
-#EXTINF:-1 x-q="1|35|D|0|0|1|community|1891|yunnan" tvg-name="昆明经济生活" group-title="音乐综艺",昆明经济生活
-http://106.57.0.82:55555/udp/239.200.200.16:8504
-#EXTINF:-1 x-q="1|38|D|0|0|1|community|898|yunnan" tvg-name="昆明影视综艺" group-title="音乐综艺",昆明影视综艺
-http://106.59.3.189:55555/udp/239.200.200.114:8516
-#EXTINF:-1 x-q="1|32|D|0|0|1|community|4015|yunnan" tvg-name="西双版纳旅游" tvg-logo="https://huyaimg.msstatic.com/avatar/1022/e4/04582b06a90aa5a3adf7f99c4938d1_180_135.jpg?1712908856" group-title="音乐综艺",西双版纳旅游
+#EXTINF:-1 x-q="1|35|D|0|0|1|community|1512|yunnan" tvg-id="ynxsbn1" tvg-name="西双版纳新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/西双版纳综合.png" x-bitrate="1028kbps" x-resolution="1920x1080" group-title="新闻财经",西双版纳新闻综合
+https://hwapi.yntv.net/ew265l/47480o_uhd.m3u8
+#EXTINF:-1 x-q="1|37|D|0|0|2|community|2050|yunnan" tvg-name="西双版纳旅游" tvg-logo="https://huyaimg.msstatic.com/avatar/1022/e4/04582b06a90aa5a3adf7f99c4938d1_180_135.jpg?1712908856" group-title="音乐综艺",西双版纳旅游
 https://lunbo.ottiptv.cc/huya/29465880
-#EXTINF:-1 x-q="1|68|C|8|0|3|community|610|yunnan" tvg-id="鬼吹灯之云南虫谷" tvg-name="鬼吹灯之云南虫谷" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/云南虫谷.png" group-title="地方频道",鬼吹灯之云南虫谷
+#EXTINF:-1 x-q="1|40|D|0|0|2|community|1776|yunnan" tvg-name="西双版纳旅游" tvg-logo="https://huyaimg.msstatic.com/avatar/1022/e4/04582b06a90aa5a3adf7f99c4938d1_180_135.jpg?1712908856" group-title="音乐综艺",西双版纳旅游
+https://www.goodiptv.club/huya/29465880
+#EXTINF:-1 x-q="1|40|D|0|1|1|community|1103|yunnan" tvg-id="云南娱乐" tvg-name="云南娱乐" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%A8%B1%E4%B9%90.png" x-bitrate="1492kbps" x-resolution="1280x720" group-title="音乐综艺",云南娱乐
+https://hwapi.yntv.net/62hdvf/q9vs1b.m3u8
+#EXTINF:-1 x-q="1|65|C|8|0|2|community|1663|yunnan" tvg-id="鬼吹灯之云南虫谷" tvg-name="鬼吹灯之云南虫谷" tvg-logo="https://live.fanmingming.cn/tv/鬼吹灯之云南虫谷.png" group-title="地方频道",鬼吹灯之云南虫谷
 https://live.metshop.top/huya/11352898
-#EXTINF:-1 x-q="1|55|D|3|0|3|community|803|yunnan" tvg-name="鬼吹灯之云南虫谷" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/云南虫谷.png" group-title="地方频道",鬼吹灯之云南虫谷
+#EXTINF:-1 x-q="1|53|D|4|0|2|community|3824|yunnan" tvg-name="鬼吹灯之云南虫谷" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/云南虫谷.png" group-title="地方频道",鬼吹灯之云南虫谷
 https://live.ottiptv.cc/huya/11352898
-#EXTINF:-1 x-q="1|37|D|0|0|3|community|2992|yunnan" tvg-name="鬼吹灯之云南虫谷" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/云南虫谷.png" x-bitrate="1957kbps" x-resolution="1920x804" group-title="地方频道",鬼吹灯之云南虫谷
-https://lb.lym.loc.cc/__stream?u=https%3A%2F%2Flive.metshop.top%2Fhuya%2F11352898
-#EXTINF:-1 x-q="1|50|D|2|1|5|community|2371|yunnan" tvg-id="澜湄国际" tvg-name="澜湄国际" tvg-logo="http://106.54.17.86:1905/logo-pack/%E6%BE%9C%E6%B9%84%E5%9B%BD%E9%99%85.png?v=c9ca786679" x-bitrate="706kbps" x-resolution="1440x810" group-title="地方频道",澜湄国际【云南】
+#EXTINF:-1 x-q="1|57|D|3|1|6|community|1401|yunnan" tvg-id="澜湄国际" tvg-name="澜湄国际" tvg-logo="http://106.54.17.86:1905/logo-pack/%E6%BE%9C%E6%B9%84%E5%9B%BD%E9%99%85.png?v=c9ca786679" x-bitrate="741kbps" x-resolution="1440x810" group-title="地方频道",澜湄国际【云南】
 http://106.54.17.86:1905/proxy/yunnan-lancang.m3u8
-#EXTINF:-1 x-q="1|45|D|0|1|5|community|1582|yunnan" tvg-id="澜湄国际" tvg-name="澜湄国际" tvg-logo="http://114.66.28.184:28804/logo-pack/%E6%BE%9C%E6%B9%84%E5%9B%BD%E9%99%85.png?v=c9ca786679" x-bitrate="812kbps" x-resolution="1440x810" group-title="地方频道",澜湄国际【云南】
-http://114.66.28.184:28804/proxy/yunnan-lancang.m3u8
-#EXTINF:-1 x-q="1|42|D|0|1|5|community|2063|yunnan" tvg-id="澜湄国际" tvg-name="澜湄国际" tvg-logo="http://43.155.30.104:31524/logo-pack/%E6%BE%9C%E6%B9%84%E5%9B%BD%E9%99%85.png?v=c9ca786679" x-bitrate="789kbps" x-resolution="1440x810" group-title="地方频道",澜湄国际【云南】
-http://43.155.30.104:31524/proxy/yunnan-lancang.m3u8
-#EXTINF:-1 x-q="1|42|D|0|1|5|community|2133|yunnan" tvg-id="澜湄国际" tvg-name="澜湄国际" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E6%BE%9C%E6%B9%84%E5%9B%BD%E9%99%85.png" x-bitrate="678kbps" x-resolution="1440x810" group-title="地方频道",澜湄国际【云南】
+#EXTINF:-1 x-q="1|45|D|0|1|6|community|1593|yunnan" tvg-id="澜湄国际" tvg-name="澜湄国际" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E6%BE%9C%E6%B9%84%E5%9B%BD%E9%99%85.png" x-bitrate="741kbps" x-resolution="1440x810" group-title="地方频道",澜湄国际【云南】
 http://180.130.116.166:8110/proxy/yunnan-lancang.m3u8
-#EXTINF:-1 x-q="1|42|D|0|1|5|community|2927|yunnan" tvg-id="澜湄国际" tvg-name="澜湄国际" tvg-logo="http://116.230.255.241:4010/logo-pack/%E6%BE%9C%E6%B9%84%E5%9B%BD%E9%99%85.png?v=c9ca786679" x-bitrate="812kbps" x-resolution="1440x810" group-title="地方频道",澜湄国际【云南】
+#EXTINF:-1 x-q="1|45|D|0|1|6|community|1727|yunnan" tvg-id="澜湄国际" tvg-name="澜湄国际" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E6%BE%9C%E6%B9%84%E5%9B%BD%E9%99%85.png" x-bitrate="741kbps" x-resolution="1440x810" group-title="地方频道",澜湄国际【云南】
+http://115.29.242.38:9008/proxy/yunnan-lancang.m3u8
+#EXTINF:-1 x-q="1|45|D|0|1|6|community|1916|yunnan" tvg-id="澜湄国际" tvg-name="澜湄国际" tvg-logo="http://116.230.255.241:4010/logo-pack/%E6%BE%9C%E6%B9%84%E5%9B%BD%E9%99%85.png?v=c9ca786679" x-bitrate="812kbps" x-resolution="1440x810" group-title="地方频道",澜湄国际【云南】
 http://116.230.255.241:4010/proxy/yunnan-lancang.m3u8
-#EXTINF:-1 x-q="1|35|D|0|0|1|community|1538|yunnan" tvg-id="熊猫云南白马雪山自然保护区" tvg-name="熊猫·云南白马雪山自然保护区" x-bitrate="1800kbps" x-resolution="1280x720" group-title="地方频道",熊猫·云南白马雪山自然保护区
+#EXTINF:-1 x-q="1|42|D|0|1|6|community|2050|yunnan" tvg-id="澜湄国际" tvg-name="澜湄国际" tvg-logo="http://43.155.30.104:31524/logo-pack/%E6%BE%9C%E6%B9%84%E5%9B%BD%E9%99%85.png?v=c9ca786679" x-bitrate="789kbps" x-resolution="1440x810" group-title="地方频道",澜湄国际【云南】
+http://43.155.30.104:31524/proxy/yunnan-lancang.m3u8
+#EXTINF:-1 x-q="1|42|D|0|1|6|community|2207|yunnan" tvg-id="澜湄国际" tvg-name="澜湄国际" tvg-logo="http://114.66.28.184:28804/logo-pack/%E6%BE%9C%E6%B9%84%E5%9B%BD%E9%99%85.png?v=c9ca786679" x-bitrate="812kbps" x-resolution="1440x810" group-title="地方频道",澜湄国际【云南】
+http://114.66.28.184:28804/proxy/yunnan-lancang.m3u8
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|5596|yunnan" tvg-id="熊猫云南白马雪山自然保护区" tvg-name="熊猫·云南白马雪山自然保护区" x-bitrate="1800kbps" x-resolution="1280x720" group-title="地方频道",熊猫·云南白马雪山自然保护区
 https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao24_2/index.m3u8
-#EXTINF:-1 x-q="1|32|D|0|0|1|community|4335|yunnan" tvg-name="云南白马雪山自然保护区" x-bitrate="1800kbps" x-resolution="1280x720" group-title="地方频道",云南白马雪山自然保护区
-http://120.33.232.246:5000/proxy/ipanda-yunnan-baima-snow-mountain.m3u8
-#EXTINF:-1 x-q="1|35|D|0|0|1|community|1550|yunnan" tvg-name="《云南虫谷》奔跑吧，胡八一!" group-title="地方频道",《云南虫谷》奔跑吧，胡八一!
+#EXTINF:-1 x-q="1|35|D|0|0|1|community|1466|yunnan" tvg-name="《云南虫谷》奔跑吧，胡八一!" group-title="地方频道",《云南虫谷》奔跑吧，胡八一!
 https://yg.ygbox.de5.net/huya.php?id=11352898
-#EXTINF:-1 x-q="1|45|D|2|1|1|community|5456|yunnan" tvg-id="云南都市" tvg-name="云南都市" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E9%83%BD%E5%B8%82.png" x-bitrate="1589kbps" x-resolution="1280x720" group-title="地方频道",云南都市
+#EXTINF:-1 x-q="1|35|D|0|0|1|community|1647|yunnan" tvg-name="云南虫谷频道" group-title="地方频道",云南虫谷频道
+http://cfss.cc/cdn/huya/11352898.flv
+#EXTINF:-1 x-q="1|55|D|3|1|1|community|618|yunnan" tvg-id="云南都市" tvg-name="云南都市" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E9%83%BD%E5%B8%82.png" x-bitrate="1589kbps" x-resolution="1280x720" group-title="地方频道",云南都市
 https://hwapi.yntv.net/62hdvf/rjwt14.m3u8
-#EXTINF:-1 x-q="1|35|D|0|0|1|community|1931|yunnan" tvg-name="云南都市频道" group-title="地方频道",云南都市频道
-http://106.59.3.189:55555/rtp/239.200.200.12:8844
-#EXTINF:-1 x-q="1|45|D|0|1|10|community|1272|yunnan" tvg-id="云南都市" tvg-name="云南都市" tvg-logo="http://39.108.121.82:7004/logo-cache/b0e32e80280113344283.png?v=1798560600935&from=source" x-bitrate="1589kbps" x-resolution="1280x720" group-title="地方频道",云南都市【云南】
+#EXTINF:-1 x-q="1|45|D|0|1|10|community|1082|yunnan" tvg-id="云南都市" tvg-name="云南都市" tvg-logo="http://39.108.121.82:7004/logo-cache/b0e32e80280113344283.png?v=1798560600935&from=source" x-bitrate="1589kbps" x-resolution="1280x720" group-title="地方频道",云南都市【云南】
 http://39.108.121.82:7004/proxy/yunnan-urban.m3u8
-#EXTINF:-1 x-q="1|45|D|0|1|10|community|1324|yunnan" tvg-id="云南都市" tvg-name="云南都市" tvg-logo="http://1.14.201.195:1905/logo-cache/b0e32e80280113344283.png?v=1798438142246&from=source" x-bitrate="1686kbps" x-resolution="1280x720" group-title="地方频道",云南都市【云南】
+#EXTINF:-1 x-q="1|45|D|0|1|10|community|1305|yunnan" tvg-id="云南都市" tvg-name="云南都市" tvg-logo="http://1.14.201.195:1905/logo-cache/b0e32e80280113344283.png?v=1798438142246&from=source" x-bitrate="1686kbps" x-resolution="1280x720" group-title="地方频道",云南都市【云南】
 http://1.14.201.195:1905/proxy/yunnan-urban.m3u8
-#EXTINF:-1 x-q="1|48|D|0|1|10|community|987|yunnan" tvg-id="云南都市" tvg-name="云南都市" tvg-logo="http://a.shushan.win:1905/logo-cache/b0e32e80280113344283.png?v=1797549218615&from=source" x-bitrate="1643kbps" x-resolution="1280x720" group-title="地方频道",云南都市【云南】
-http://a.shushan.win:1905/proxy/yunnan-urban.m3u8
-#EXTINF:-1 x-q="1|45|D|0|1|10|community|1525|yunnan" tvg-id="云南都市" tvg-name="云南都市" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E4%BA%91%E5%8D%97%E9%83%BD%E5%B8%82.png" x-bitrate="710kbps" x-resolution="1280x720" group-title="地方频道",云南都市【云南】
-http://115.29.242.38:9008/proxy/yunnan-urban.m3u8
-#EXTINF:-1 x-q="1|45|D|0|1|10|community|1917|yunnan" tvg-id="云南都市" tvg-name="云南都市" tvg-logo="http://106.54.17.86:1905/logo-cache/b0e32e80280113344283.png?v=1798632497408&from=source" x-bitrate="743kbps" x-resolution="1280x720" group-title="地方频道",云南都市【云南】
-http://106.54.17.86:1905/proxy/yunnan-urban.m3u8
-#EXTINF:-1 x-q="1|45|D|0|1|10|community|1777|yunnan" tvg-id="云南都市" tvg-name="云南都市" tvg-logo="http://114.66.28.184:28804/logo-cache/b0e32e80280113344283.png?v=1798265323164&from=source" x-bitrate="1741kbps" x-resolution="1280x720" group-title="地方频道",云南都市【云南】
+#EXTINF:-1 x-q="1|45|D|0|1|10|community|1398|yunnan" tvg-id="云南都市" tvg-name="云南都市" tvg-logo="http://114.66.28.184:28804/logo-cache/b0e32e80280113344283.png?v=1798265323164&from=source" x-bitrate="1741kbps" x-resolution="1280x720" group-title="地方频道",云南都市【云南】
 http://114.66.28.184:28804/proxy/yunnan-urban.m3u8
-#EXTINF:-1 x-q="1|45|D|0|1|10|community|1745|yunnan" tvg-id="云南都市" tvg-name="云南都市" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E4%BA%91%E5%8D%97%E9%83%BD%E5%B8%82.png" x-bitrate="707kbps" x-resolution="1280x720" group-title="地方频道",云南都市【云南】
-http://180.130.116.166:8110/proxy/yunnan-urban.m3u8
-#EXTINF:-1 x-q="1|45|D|0|1|10|community|1536|yunnan" tvg-id="云南都市" tvg-name="云南都市" tvg-logo="https://tv.ygo233.top/logo-cache/b0e32e80280113344283.png?v=1798500572253&from=source" x-bitrate="1647kbps" x-resolution="1280x720" group-title="地方频道",云南都市【云南】
+#EXTINF:-1 x-q="1|45|D|0|1|10|community|1315|yunnan" tvg-id="云南都市" tvg-name="云南都市" tvg-logo="http://106.54.17.86:1905/logo-cache/b0e32e80280113344283.png?v=1798632497408&from=source" x-bitrate="743kbps" x-resolution="1280x720" group-title="地方频道",云南都市【云南】
+http://106.54.17.86:1905/proxy/yunnan-urban.m3u8
+#EXTINF:-1 x-q="1|48|D|0|1|10|community|981|yunnan" tvg-id="云南都市" tvg-name="云南都市" tvg-logo="https://tv.ygo233.top/logo-cache/b0e32e80280113344283.png?v=1798500572253&from=source" x-bitrate="1647kbps" x-resolution="1280x720" group-title="地方频道",云南都市【云南】
 https://tv.ygo233.top/proxy/yunnan-urban.m3u8
-#EXTINF:-1 x-q="1|42|D|0|1|10|community|4484|yunnan" tvg-id="云南都市" tvg-name="云南都市" tvg-logo="http://116.230.255.241:4010/logo-cache/b0e32e80280113344283.png?v=1798473024382&from=source" x-bitrate="720kbps" x-resolution="1280x720" group-title="地方频道",云南都市【云南】
+#EXTINF:-1 x-q="1|45|D|0|1|10|community|1023|yunnan" tvg-id="云南都市" tvg-name="云南都市" tvg-logo="http://a.shushan.win:1905/logo-cache/b0e32e80280113344283.png?v=1797549218615&from=source" x-bitrate="1664kbps" x-resolution="1280x720" group-title="地方频道",云南都市【云南】
+http://a.shushan.win:1905/proxy/yunnan-urban.m3u8
+#EXTINF:-1 x-q="1|45|D|0|1|10|community|1436|yunnan" tvg-id="云南都市" tvg-name="云南都市" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E4%BA%91%E5%8D%97%E9%83%BD%E5%B8%82.png" x-bitrate="707kbps" x-resolution="1280x720" group-title="地方频道",云南都市【云南】
+http://180.130.116.166:8110/proxy/yunnan-urban.m3u8
+#EXTINF:-1 x-q="1|45|D|0|1|10|community|1515|yunnan" tvg-id="云南都市" tvg-name="云南都市" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E4%BA%91%E5%8D%97%E9%83%BD%E5%B8%82.png" x-bitrate="718kbps" x-resolution="1280x720" group-title="地方频道",云南都市【云南】
+http://115.29.242.38:9008/proxy/yunnan-urban.m3u8
+#EXTINF:-1 x-q="1|45|D|0|1|10|community|1779|yunnan" tvg-id="云南都市" tvg-name="云南都市" tvg-logo="http://116.230.255.241:4010/logo-cache/b0e32e80280113344283.png?v=1798473024382&from=source" x-bitrate="720kbps" x-resolution="1280x720" group-title="地方频道",云南都市【云南】
 http://116.230.255.241:4010/proxy/yunnan-urban.m3u8
-#EXTINF:-1 x-q="1|42|D|0|1|10|community|4819|yunnan" tvg-id="云南都市" tvg-name="云南都市" tvg-logo="http://43.155.30.104:31524/logo-cache/b0e32e80280113344283.png?v=1798650278867&from=source" x-bitrate="655kbps" x-resolution="1280x720" group-title="地方频道",云南都市【云南】
+#EXTINF:-1 x-q="1|42|D|0|1|10|community|2076|yunnan" tvg-id="云南都市" tvg-name="云南都市" tvg-logo="http://43.155.30.104:31524/logo-cache/b0e32e80280113344283.png?v=1798650278867&from=source" x-bitrate="688kbps" x-resolution="1280x720" group-title="地方频道",云南都市【云南】
 http://43.155.30.104:31524/proxy/yunnan-urban.m3u8
-#EXTINF:-1 x-q="1|67|C|6|1|1|community|546|yunnan" tvg-id="云南康旅" tvg-name="云南康旅频道" tvg-logo="http://tb.91kds.cn/tb/ynws.jpg" x-bitrate="1716kbps" x-resolution="1280x720" group-title="地方频道",云南康旅
+#EXTINF:-1 x-q="1|68|C|7|1|1|community|614|yunnan" tvg-id="云南康旅" tvg-name="云南康旅频道" tvg-logo="http://tb.91kds.cn/tb/ynws.jpg" x-bitrate="1716kbps" x-resolution="1280x720" group-title="地方频道",云南康旅
 https://hwapi.yntv.net/62hdvf/227q43.m3u8
-#EXTINF:-1 x-q="1|35|D|0|0|1|community|1033|yunnan" tvg-name="云南康旅频道" group-title="地方频道",云南康旅频道
-http://106.57.0.82:55555/rtp/239.200.200.31:8860
-#EXTINF:-1 x-q="1|73|B|8|1|10|community|842|yunnan" tvg-id="云南康旅" tvg-name="云南康旅" tvg-logo="http://39.108.121.82:7004/logo-cache/e7197b1951c90ec11713.png?v=1798560600935&from=source" x-bitrate="1721kbps" x-resolution="1280x720" group-title="地方频道",云南康旅【云南】
+#EXTINF:-1 x-q="1|73|B|8|1|12|community|798|yunnan" tvg-id="云南康旅" tvg-name="云南康旅" tvg-logo="http://39.108.121.82:7004/logo-cache/e7197b1951c90ec11713.png?v=1798560600935&from=source" x-bitrate="1721kbps" x-resolution="1280x720" group-title="地方频道",云南康旅【云南】
 http://39.108.121.82:7004/proxy/yunnan-travel.m3u8
-#EXTINF:-1 x-q="1|68|C|5|1|10|community|730|yunnan" tvg-id="云南康旅" tvg-name="云南康旅" tvg-logo="http://1.14.201.195:1905/logo-cache/e7197b1951c90ec11713.png?v=1798438142246&from=source" x-bitrate="1595kbps" x-resolution="1280x720" group-title="地方频道",云南康旅【云南】
+#EXTINF:-1 x-q="1|72|B|6|1|12|community|780|yunnan" tvg-id="云南康旅" tvg-name="云南康旅" tvg-logo="http://1.14.201.195:1905/logo-cache/e7197b1951c90ec11713.png?v=1798438142246&from=source" x-bitrate="1603kbps" x-resolution="1280x720" group-title="地方频道",云南康旅【云南】
 http://1.14.201.195:1905/proxy/yunnan-travel.m3u8
-#EXTINF:-1 x-q="1|48|D|0|1|10|community|976|yunnan" tvg-id="云南康旅" tvg-name="云南康旅" tvg-logo="http://114.66.28.184:28804/logo-cache/e7197b1951c90ec11713.png?v=1798265323164&from=source" x-bitrate="1664kbps" x-resolution="1280x720" group-title="地方频道",云南康旅【云南】
+#EXTINF:-1 x-q="1|45|D|0|1|12|community|1010|yunnan" tvg-id="云南康旅" tvg-name="云南康旅" tvg-logo="http://114.66.28.184:28804/logo-cache/e7197b1951c90ec11713.png?v=1798265323164&from=source" x-bitrate="1664kbps" x-resolution="1280x720" group-title="地方频道",云南康旅【云南】
 http://114.66.28.184:28804/proxy/yunnan-travel.m3u8
-#EXTINF:-1 x-q="1|48|D|0|1|10|community|872|yunnan" tvg-id="云南康旅" tvg-name="云南康旅" tvg-logo="http://119.3.157.228:1905/logo-cache/e7197b1951c90ec11713.png?v=1798387814087&from=source" x-bitrate="748kbps" x-resolution="1280x720" group-title="地方频道",云南康旅【云南】
-http://119.3.157.228:1905/proxy/yunnan-travel.m3u8
-#EXTINF:-1 x-q="1|45|D|0|1|10|community|1631|yunnan" tvg-id="云南康旅" tvg-name="云南康旅" tvg-logo="https://tv.ygo233.top/logo-cache/e7197b1951c90ec11713.png?v=1798500572253&from=source" x-bitrate="1664kbps" x-resolution="1280x720" group-title="地方频道",云南康旅【云南】
-https://tv.ygo233.top/proxy/yunnan-travel.m3u8
-#EXTINF:-1 x-q="1|45|D|0|1|10|community|1422|yunnan" tvg-id="云南康旅" tvg-name="云南康旅" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E4%BA%91%E5%8D%97%E5%BA%B7%E6%97%85.png" x-bitrate="763kbps" x-resolution="1280x720" group-title="地方频道",云南康旅【云南】
-http://115.29.242.38:9008/proxy/yunnan-travel.m3u8
-#EXTINF:-1 x-q="1|45|D|0|1|10|community|1972|yunnan" tvg-id="云南康旅" tvg-name="云南康旅" tvg-logo="http://a.shushan.win:1905/logo-cache/e7197b1951c90ec11713.png?v=1797549218615&from=source" x-bitrate="1676kbps" x-resolution="1280x720" group-title="地方频道",云南康旅【云南】
-http://a.shushan.win:1905/proxy/yunnan-travel.m3u8
-#EXTINF:-1 x-q="1|42|D|0|1|10|community|3625|yunnan" tvg-id="云南康旅" tvg-name="云南康旅" tvg-logo="http://120.33.232.246:5000/logo-cache/e7197b1951c90ec11713.png?v=1798241561864&from=source" x-bitrate="1533kbps" x-resolution="1280x720" group-title="地方频道",云南康旅【云南】
-http://120.33.232.246:5000/proxy/yunnan-travel.m3u8
-#EXTINF:-1 x-q="1|42|D|0|1|10|community|2576|yunnan" tvg-id="云南康旅" tvg-name="云南康旅" tvg-logo="http://116.230.255.241:4010/logo-cache/e7197b1951c90ec11713.png?v=1798473024382&from=source" x-bitrate="800kbps" x-resolution="1280x720" group-title="地方频道",云南康旅【云南】
+#EXTINF:-1 x-q="1|45|D|0|1|12|community|1239|yunnan" tvg-id="云南康旅" tvg-name="云南康旅" tvg-logo="http://116.230.255.241:4010/logo-cache/e7197b1951c90ec11713.png?v=1798473024382&from=source" x-bitrate="800kbps" x-resolution="1280x720" group-title="地方频道",云南康旅【云南】
 http://116.230.255.241:4010/proxy/yunnan-travel.m3u8
-#EXTINF:-1 x-q="1|42|D|0|1|10|community|4370|yunnan" tvg-id="云南康旅" tvg-name="云南康旅" tvg-logo="http://43.155.30.104:31524/logo-cache/e7197b1951c90ec11713.png?v=1798650278867&from=source" x-bitrate="736kbps" x-resolution="1280x720" group-title="地方频道",云南康旅【云南】
+#EXTINF:-1 x-q="1|45|D|0|1|12|community|1297|yunnan" tvg-id="云南康旅" tvg-name="云南康旅" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E4%BA%91%E5%8D%97%E5%BA%B7%E6%97%85.png" x-bitrate="697kbps" x-resolution="1280x720" group-title="地方频道",云南康旅【云南】
+http://180.130.116.166:8110/proxy/yunnan-travel.m3u8
+#EXTINF:-1 x-q="1|45|D|0|1|12|community|1310|yunnan" tvg-id="云南康旅" tvg-name="云南康旅" tvg-logo="http://43.155.30.104:31524/logo-cache/e7197b1951c90ec11713.png?v=1798650278867&from=source" x-bitrate="803kbps" x-resolution="1280x720" group-title="地方频道",云南康旅【云南】
 http://43.155.30.104:31524/proxy/yunnan-travel.m3u8
-#EXTINF:-1 x-q="1|43|D|0|0|2|community|880|yunnan" tvg-name="云南丽江综合" x-resolution="1920x1080" group-title="地方频道",云南丽江综合
-http://106.59.3.189:55555/udp/239.200.201.42:8445
-#EXTINF:-1 x-q="1|40|D|0|0|2|community|1328|yunnan" tvg-name="云南丽江综合" group-title="地方频道",云南丽江综合
-http://106.57.0.82:55555/udp/239.200.201.42:8445
-#EXTINF:-1 x-q="1|43|D|0|0|2|community|874|yunnan" tvg-name="云南怒江" group-title="地方频道",云南怒江
-http://106.57.0.82:55555/udp/239.200.201.1:8540
-#EXTINF:-1 x-q="1|43|D|0|0|2|community|906|yunnan" tvg-name="云南怒江" group-title="地方频道",云南怒江
-http://106.59.3.189:55555/udp/239.200.201.1:8540
-#EXTINF:-1 x-q="1|35|D|0|0|1|community|1529|yunnan" tvg-name="云南曲靖1" group-title="地方频道",云南曲靖1
-http://106.59.3.189:55555/udp/239.200.201.52:8060
-#EXTINF:-1 x-q="1|35|D|0|0|1|community|1023|yunnan" tvg-name="云南曲靖3" group-title="地方频道",云南曲靖3
-http://106.57.0.82:55555/udp/239.200.201.50:8068
-#EXTINF:-1 x-q="1|43|D|0|0|2|community|807|yunnan" tvg-name="云南清廉曲靖" group-title="地方频道",云南清廉曲靖
-http://106.59.3.189:55555/udp/239.200.201.51:8064
-#EXTINF:-1 x-q="1|40|D|0|0|2|community|1562|yunnan" tvg-name="云南清廉曲靖" group-title="地方频道",云南清廉曲靖
-http://106.57.0.82:55555/udp/239.200.201.51:8064
-#EXTINF:-1 x-q="1|67|C|6|1|1|community|644|yunnan" tvg-id="云南影视" tvg-name="云南影视频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%BD%B1%E8%A7%86.png" x-bitrate="211kbps" x-resolution="1280x720" group-title="地方频道",云南影视
+#EXTINF:-1 x-q="1|45|D|0|1|12|community|1352|yunnan" tvg-id="云南康旅" tvg-name="云南康旅" tvg-logo="https://tv.ygo233.top/logo-cache/e7197b1951c90ec11713.png?v=1798500572253&from=source" x-bitrate="1664kbps" x-resolution="1280x720" group-title="地方频道",云南康旅【云南】
+https://tv.ygo233.top/proxy/yunnan-travel.m3u8
+#EXTINF:-1 x-q="1|45|D|0|1|12|community|1548|yunnan" tvg-id="云南康旅" tvg-name="云南康旅" tvg-logo="http://119.3.157.228:1905/logo-cache/e7197b1951c90ec11713.png?v=1798387814087&from=source" x-bitrate="748kbps" x-resolution="1280x720" group-title="地方频道",云南康旅【云南】
+http://119.3.157.228:1905/proxy/yunnan-travel.m3u8
+#EXTINF:-1 x-q="1|63|C|0|1|12|community|1562|yunnan||h264|720" tvg-id="云南康旅" tvg-name="云南康旅" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E4%BA%91%E5%8D%97%E5%BA%B7%E6%97%85.png" x-bitrate="803kbps" x-resolution="1280x720" group-title="地方频道",云南康旅【云南】
+http://115.29.242.38:9008/proxy/yunnan-travel.m3u8
+#EXTINF:-1 x-q="1|45|D|0|1|12|community|1778|yunnan" tvg-id="云南康旅" tvg-name="云南康旅" tvg-logo="http://106.54.17.86:1905/logo-cache/e7197b1951c90ec11713.png?v=1798632497408&from=source" x-bitrate="700kbps" x-resolution="1280x720" group-title="地方频道",云南康旅【云南】
+http://106.54.17.86:1905/proxy/yunnan-travel.m3u8
+#EXTINF:-1 x-q="1|45|D|0|1|12|community|1659|yunnan" tvg-id="云南康旅" tvg-name="云南康旅" tvg-logo="http://a.shushan.win:1905/logo-cache/e7197b1951c90ec11713.png?v=1797549218615&from=source" x-bitrate="1676kbps" x-resolution="1280x720" group-title="地方频道",云南康旅【云南】
+http://a.shushan.win:1905/proxy/yunnan-travel.m3u8
+#EXTINF:-1 x-q="1|42|D|0|1|12|community|3590|yunnan" tvg-id="云南康旅" tvg-name="云南康旅" tvg-logo="http://120.33.232.246:5000/logo-cache/e7197b1951c90ec11713.png?v=1798241561864&from=source" x-bitrate="1537kbps" x-resolution="1280x720" group-title="地方频道",云南康旅【云南】
+http://120.33.232.246:5000/proxy/yunnan-travel.m3u8
+#EXTINF:-1 x-q="1|68|C|7|1|1|community|555|yunnan" tvg-id="云南影视" tvg-name="云南影视频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%91%E5%8D%97%E5%BD%B1%E8%A7%86.png" x-bitrate="211kbps" x-resolution="1280x720" group-title="地方频道",云南影视
 https://hwapi.yntv.net/62hdvf/utrat7.m3u8
-#EXTINF:-1 x-q="1|43|D|2|0|1|community|1036|yunnan" tvg-name="云南影视频道" group-title="地方频道",云南影视频道
-http://106.57.0.82:55555/rtp/239.200.200.15:8856
-#EXTINF:-1 x-q="1|43|D|0|0|2|community|849|yunnan" tvg-name="大理宾川" group-title="其他频道",大理宾川
-http://106.57.0.82:55555/udp/239.200.201.107:8350
-#EXTINF:-1 x-q="1|40|D|0|0|2|community|1589|yunnan" tvg-name="大理宾川" group-title="其他频道",大理宾川
-http://106.59.3.189:55555/udp/239.200.201.107:8350
-#EXTINF:-1 x-q="1|38|D|0|0|1|community|840|yunnan" tvg-name="大理鹤庆" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",大理鹤庆
-http://106.57.0.82:55555/udp/239.200.200.161:8382
-#EXTINF:-1 x-q="1|38|D|0|0|1|community|964|yunnan" tvg-name="大理祥云" group-title="其他频道",大理祥云
-http://106.59.3.189:55555/udp/239.200.201.169:8496
-#EXTINF:-1 x-q="1|43|D|0|0|2|community|934|yunnan" tvg-name="大理云龙" group-title="其他频道",大理云龙
-http://106.59.3.189:55555/udp/239.200.200.162:8336
-#EXTINF:-1 x-q="1|37|D|0|0|2|community|2752|yunnan" tvg-name="大理云龙" group-title="其他频道",大理云龙
-http://106.57.0.82:55555/udp/239.200.200.162:8336
-#EXTINF:-1 x-q="1|38|D|0|0|1|community|855|yunnan" tvg-name="大理玉龙县" group-title="其他频道",大理玉龙县
-http://106.59.3.189:55555/udp/239.200.201.78:8244
-#EXTINF:-1 x-q="1|43|D|0|0|2|community|884|yunnan" tvg-name="大理永平" group-title="其他频道",大理永平
-http://106.57.0.82:55555/udp/239.200.201.108:8358
-#EXTINF:-1 x-q="1|40|D|0|0|2|community|1351|yunnan" tvg-name="大理永平" group-title="其他频道",大理永平
-http://106.59.3.189:55555/udp/239.200.201.108:8358
-#EXTINF:-1 x-q="1|38|D|0|0|1|community|865|yunnan" tvg-name="大理漾濞县" group-title="其他频道",大理漾濞县
-http://106.59.3.189:55555/udp/239.200.200.190:8516
-#EXTINF:-1 x-q="1|47|D|1|0|2|community|754|yunnan" tvg-name="昆明春城民生" group-title="其他频道",昆明春城民生
-http://106.57.0.82:55555/udp/239.200.200.115:8520
-#EXTINF:-1 x-q="1|43|D|0|0|2|community|858|yunnan" tvg-name="昆明春城民生" group-title="其他频道",昆明春城民生
-http://106.59.3.189:55555/udp/239.200.200.115:8520
-#EXTINF:-1 x-q="1|35|D|0|0|1|community|1007|yunnan" tvg-name="昆明晋宁区" group-title="其他频道",昆明晋宁区
-http://106.57.0.82:55555/udp/239.200.200.192:8624
-#EXTINF:-1 x-q="1|38|D|0|0|1|community|985|yunnan" tvg-name="昆明教育" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",昆明教育
-http://106.59.3.189:55555/udp/239.200.201.144:8844
-#EXTINF:-1 x-q="1|38|D|0|0|1|community|794|yunnan" tvg-name="昆明科学教育" group-title="其他频道",昆明科学教育
-http://106.59.3.189:55555/udp/239.200.200.112:8508
-#EXTINF:-1 x-q="1|32|D|0|0|1|community|2041|yunnan" tvg-name="曲靖二套" x-bitrate="1319kbps" x-resolution="1280x720" group-title="其他频道",曲靖二套
-https://livepull.zsqj0874.cn/qjrmt/2fe0d242-c275-4ba9-b925-3aa210c62bfd.m3u8?txSecret=84f619f503d762ae5a8ae09908df3cab2faf8923ca4f1e54989e960f95a674ae&txTime=8F3FC3AA
-#EXTINF:-1 x-q="1|38|D|0|0|1|community|976|yunnan" tvg-name="曲靖师宗" group-title="其他频道",曲靖师宗
-http://106.59.3.189:55555/udp/239.200.201.110:8140
-#EXTINF:-1 x-q="1|32|D|0|0|1|community|2236|yunnan" tvg-name="曲靖一套" x-bitrate="1277kbps" x-resolution="1280x720" group-title="其他频道",曲靖一套
-https://livepull.zsqj0874.cn/qjrmt/522565c1-d29b-4bf7-a069-35153c00f50a.m3u8?txSecret=8b422eb9eef8e2d960499004c5a98b5b380404077f02513860167b1ddb9d827a&txTime=8F3FC3AA
-#EXTINF:-1 x-q="1|43|D|0|0|2|community|940|yunnan" tvg-name="曲靖沾益" group-title="其他频道",曲靖沾益
-http://106.59.3.189:55555/udp/239.200.201.188:8108
-#EXTINF:-1 x-q="1|40|D|0|0|2|community|1008|yunnan" tvg-name="曲靖沾益" group-title="其他频道",曲靖沾益
-http://106.57.0.82:55555/udp/239.200.201.188:8108
-#EXTINF:-1 x-q="1|40|D|0|0|2|community|1037|yunnan" tvg-name="西双版纳勐腊" group-title="其他频道",西双版纳勐腊
-http://106.59.3.189:55555/udp/239.200.201.54:8040
-#EXTINF:-1 x-q="1|40|D|0|0|2|community|1064|yunnan" tvg-name="西双版纳勐腊" group-title="其他频道",西双版纳勐腊
-http://106.57.0.82:55555/udp/239.200.201.54:8040
-#EXTINF:-1 x-q="1|38|D|0|0|1|community|937|yunnan" tvg-name="玉溪峨山" group-title="其他频道",玉溪峨山
-http://106.59.3.189:55555/udp/239.200.201.194:8564
-#EXTINF:-1 x-q="1|32|D|0|0|1|community|3691|yunnan" tvg-name="玉溪通海" group-title="其他频道",玉溪通海
-http://106.59.3.189:55555/udp/239.200.201.192:8552
-#EXTINF:-1 x-q="1|32|D|0|0|1|community|2360|yunnan" tvg-name="玉溪新平" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",玉溪新平
-http://106.59.3.189:55555/udp/239.200.201.198:8568
-#EXTINF:-1 x-q="1|43|D|0|0|2|community|891|yunnan" tvg-name="玉溪元江" group-title="其他频道",玉溪元江
-http://106.59.3.189:55555/udp/239.200.201.150:8540
-#EXTINF:-1 x-q="1|37|D|0|0|2|community|2404|yunnan" tvg-name="玉溪元江" group-title="其他频道",玉溪元江
-http://106.57.0.82:55555/udp/239.200.201.150:8540
-#EXTINF:-1 x-q="1|35|D|0|0|1|community|1559|yunnan" tvg-id="ynyxtv1" tvg-name="玉溪综合" tvg-logo="http://tb.91kds.cn/tb/ynyxtv.jpg" x-bitrate="18000kbps" x-resolution="1280x720" group-title="其他频道",玉溪综合
-https://hwapi.yntv.net/r5fc3f/4kzlat_hd.m3u8
-#EXTINF:-1 x-q="1|52|D|3|0|3|community|1246|yunnan" tvg-name="云南新闻广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/云南新闻广播.png" x-bitrate="221kbps" group-title="新闻财经",云南新闻广播
+#EXTINF:-1 x-q="1|53|D|4|0|2|community|4486|yunnan" tvg-name="云南新闻广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/云南新闻广播.png" x-bitrate="221kbps" group-title="新闻财经",云南新闻广播
 http://45.192.97.170:8880/play/1272.m3u8
-#EXTINF:-1 x-q="1|37|D|0|0|3|community|3068|yunnan" tvg-name="云南新闻广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/云南新闻广播.png" x-bitrate="220kbps" group-title="新闻财经",云南新闻广播
-https://satellitepull.cnr.cn/live/wxynxwgb/playlist.m3u8
-#EXTINF:-1 x-q="1|37|D|0|0|3|community|3288|yunnan" tvg-name="云南新闻广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/云南新闻广播.png" x-bitrate="140kbps" group-title="新闻财经",云南新闻广播
+#EXTINF:-1 x-q="1|37|D|0|0|2|community|5503|yunnan" tvg-name="云南新闻广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/云南新闻广播.png" x-bitrate="140kbps" group-title="新闻财经",云南新闻广播
 https://radio.0472.org/?id=591
-#EXTINF:-1 x-q="1|32|D|0|0|1|community|5282|yunnan" tvg-name="玉溪新闻综合广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/玉溪新闻综合广播.png" x-bitrate="132kbps" group-title="新闻财经",玉溪新闻综合广播
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|3131|yunnan" tvg-name="玉溪新闻综合广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/玉溪新闻综合广播.png" x-bitrate="132kbps" group-title="新闻财经",玉溪新闻综合广播
 https://radio.0472.org/?id=1129
-#EXTINF:-1 x-q="1|60|C|8|0|1|community|1676|yunnan" tvg-name="玉溪新闻综合广播[1280*720]" x-bitrate="134kbps" x-resolution="1280x720" group-title="新闻财经",玉溪新闻综合广播[1280*720]
+#EXTINF:-1 x-q="1|60|C|8|0|1|community|1519|yunnan" tvg-name="玉溪新闻综合广播[1280*720]" x-bitrate="134kbps" x-resolution="1280x720" group-title="新闻财经",玉溪新闻综合广播[1280*720]
 https://hwapi.yntv.net/r5fc3f/wr84m9.m3u8
-#EXTINF:-1 x-q="1|32|D|0|0|1|community|3448|yunnan" tvg-name="昆明城市生活广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/昆明城市生活广播.png" x-bitrate="128kbps" group-title="音乐综艺",昆明城市生活广播
-https://radio.0472.org/?id=2343
-#EXTINF:-1 x-q="1|32|D|0|0|1|community|2864|yunnan" tvg-name="昆明汽车音乐广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/昆明汽车音乐广播.png" x-bitrate="132kbps" group-title="音乐综艺",昆明汽车音乐广播
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|4917|yunnan" tvg-name="昆明汽车音乐广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/昆明汽车音乐广播.png" x-bitrate="132kbps" group-title="音乐综艺",昆明汽车音乐广播
 https://radio.0472.org/?id=2312
-#EXTINF:-1 x-q="1|40|D|0|0|3|community|1256|yunnan" tvg-name="云南音乐广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/云南音乐广播.png" x-bitrate="220kbps" group-title="音乐综艺",云南音乐广播
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|4206|yunnan" tvg-name="云南音乐广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/云南音乐广播.png" x-bitrate="220kbps" x-resolution="1920x1080" group-title="音乐综艺",云南音乐广播
 http://45.192.97.170:8880/play/1305.m3u8
-#EXTINF:-1 x-q="1|37|D|0|0|3|community|3344|yunnan" tvg-name="云南音乐广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/云南音乐广播.png" x-bitrate="140kbps" group-title="音乐综艺",云南音乐广播
-https://radio.0472.org/?id=592
-#EXTINF:-1 x-q="1|37|D|0|0|3|community|5288|yunnan" tvg-name="云南音乐广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/云南音乐广播.png" x-bitrate="222kbps" group-title="音乐综艺",云南音乐广播
-https://satellitepull.cnr.cn/live/wxynyygb/playlist.m3u8
-#EXTINF:-1 x-q="1|60|C|8|0|1|community|1389|yunnan" tvg-name="云南音乐广播FM97[0*0]" group-title="音乐综艺",云南音乐广播FM97[0*0]
+#EXTINF:-1 x-q="1|63|C|8|0|1|community|771|yunnan" tvg-name="云南音乐广播FM97[0*0]" group-title="音乐综艺",云南音乐广播FM97[0*0]
 http://ls.qingting.fm/live/1929.m3u8
-#EXTINF:-1 x-q="1|38|D|0|0|1|community|929|yunnan" tvg-name="云南-云南音乐广播" group-title="音乐综艺",云南-云南音乐广播
+#EXTINF:-1 x-q="1|38|D|0|0|1|community|951|yunnan" tvg-name="云南-云南音乐广播" group-title="音乐综艺",云南-云南音乐广播
 http://live.xmcdn.com/live/904/64.m3u8
-#EXTINF:-1 x-q="1|62|C|8|0|3|community|3227|yunnan" tvg-name="云南国际广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/云南国际广播.png" x-bitrate="229kbps" x-resolution="1920x1080" group-title="地方频道",云南国际广播
+#EXTINF:-1 x-q="1|62|C|8|0|3|community|3199|yunnan" tvg-name="云南国际广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/云南国际广播.png" x-bitrate="229kbps" x-resolution="1920x1080" group-title="地方频道",云南国际广播
 http://45.192.97.170:8880/play/1477.m3u8
-#EXTINF:-1 x-q="1|37|D|0|0|3|community|3533|yunnan" tvg-name="云南国际广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/云南国际广播.png" x-bitrate="140kbps" x-resolution="1920x1080" group-title="地方频道",云南国际广播
-https://radio.0472.org/?id=597
-#EXTINF:-1 x-q="1|37|D|0|0|3|community|3605|yunnan" tvg-name="云南国际广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/云南国际广播.png" x-bitrate="235kbps" x-resolution="1920x1080" group-title="地方频道",云南国际广播
+#EXTINF:-1 x-q="1|37|D|0|0|3|community|2993|yunnan" tvg-name="云南国际广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/云南国际广播.png" x-bitrate="235kbps" x-resolution="1920x1080" group-title="地方频道",云南国际广播
 https://satellitepull.cnr.cn/live/wxynsegb/playlist.m3u8
-#EXTINF:-1 x-q="1|65|C|7|0|2|community|1543|yunnan" tvg-name="云南经济广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/云南经济广播.png" x-bitrate="223kbps" x-resolution="1920x1080" group-title="地方频道",云南经济广播
+#EXTINF:-1 x-q="1|37|D|0|0|3|community|4575|yunnan" tvg-name="云南国际广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/云南国际广播.png" x-bitrate="140kbps" x-resolution="1920x1080" group-title="地方频道",云南国际广播
+https://radio.0472.org/?id=597
+#EXTINF:-1 x-q="1|70|B|8|0|2|community|8|yunnan" tvg-name="云南经济广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/云南经济广播.png" x-bitrate="223kbps" x-resolution="1920x1080" group-title="地方频道",云南经济广播
 https://satellitepull.cnr.cn/live/wxynjjgb/playlist.m3u8
-#EXTINF:-1 x-q="1|37|D|0|0|2|community|3555|yunnan" tvg-name="云南经济广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/云南经济广播.png" x-bitrate="132kbps" group-title="地方频道",云南经济广播
+#EXTINF:-1 x-q="1|37|D|0|0|2|community|2699|yunnan" tvg-name="云南经济广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/云南经济广播.png" x-bitrate="132kbps" group-title="地方频道",云南经济广播
 https://radio.0472.org/?id=593
-#EXTINF:-1 x-q="1|57|D|8|0|1|community|4237|yunnan" tvg-name="云南经济广播·私家车电台" x-bitrate="223kbps" x-resolution="1920x1080" group-title="地方频道",云南经济广播·私家车电台
-http://45.192.97.170:8880/play/1473.m3u8
-#EXTINF:-1 x-q="1|32|D|0|0|1|community|4750|yunnan" tvg-name="云南交通广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/云南交通广播.png" x-bitrate="127kbps" group-title="地方频道",云南交通广播
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|2500|yunnan" tvg-name="云南交通广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/云南交通广播.png" x-bitrate="127kbps" group-title="地方频道",云南交通广播
 https://radio.0472.org/?id=594
-#EXTINF:-1 x-q="1|48|D|4|0|1|community|3040|yunnan" tvg-name="云南交通之声" x-bitrate="223kbps" x-resolution="1920x1080" group-title="地方频道",云南交通之声
+#EXTINF:-1 x-q="1|57|D|5|0|2|community|3488|yunnan" tvg-name="云南交通之声" x-bitrate="223kbps" x-resolution="1920x1080" group-title="地方频道",云南交通之声
 https://satellitepull.cnr.cn/live/wxynjtgb/playlist.m3u8
-#EXTINF:-1 x-q="1|38|D|0|0|1|community|963|yunnan" tvg-name="云南-昆明综合广播" group-title="地方频道",云南-昆明综合广播
+#EXTINF:-1 x-q="1|37|D|0|0|2|community|4816|yunnan" tvg-name="云南交通之声" x-bitrate="216kbps" group-title="地方频道",云南交通之声
+http://45.192.97.170:8880/play/1474.m3u8
+#EXTINF:-1 x-q="1|35|D|0|0|1|community|1199|yunnan" tvg-name="云南-昆明城市管理广播" group-title="地方频道",云南-昆明城市管理广播
+https://live.xmcdn.com/live/906/64.m3u8
+#EXTINF:-1 x-q="1|38|D|0|0|1|community|929|yunnan" tvg-name="云南-昆明综合广播" group-title="地方频道",云南-昆明综合广播
 https://live.xmcdn.com/live/910/64.m3u8
-#EXTINF:-1 x-q="1|60|C|8|0|1|community|1722|yunnan" tvg-name="云南-KunmingAutoRadio" group-title="地方频道",云南-KunmingAutoRadio
+#EXTINF:-1 x-q="1|60|C|8|0|1|community|1273|yunnan" tvg-name="云南-KunmingAutoRadio" group-title="地方频道",云南-KunmingAutoRadio
 http://ls.qingting.fm/live/1936.m3u8
-#EXTINF:-1 x-q="1|35|D|0|0|1|community|1333|yunnan" tvg-name="云南-KunmingMetroInfoRadio" group-title="地方频道",云南-KunmingMetroInfoRadio
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|4098|yunnan" tvg-name="云南-KunmingMetroInfoRadio" group-title="地方频道",云南-KunmingMetroInfoRadio
 http://ls.qingting.fm/live/1937.m3u8
-#EXTINF:-1 x-q="1|70|B|8|0|2|community|266|yunnan" tvg-name="云南民族广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/云南民族广播.png" x-bitrate="224kbps" x-resolution="1920x1080" group-title="地方频道",云南民族广播
-http://45.192.97.170:8880/play/1476.m3u8
-#EXTINF:-1 x-q="1|37|D|0|0|2|community|4078|yunnan" tvg-name="云南民族广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/云南民族广播.png" x-bitrate="223kbps" x-resolution="1920x1080" group-title="地方频道",云南民族广播
+#EXTINF:-1 x-q="1|37|D|0|0|2|community|2318|yunnan" tvg-name="云南民族广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/云南民族广播.png" x-bitrate="140kbps" group-title="地方频道",云南民族广播
+https://radio.0472.org/?id=596
+#EXTINF:-1 x-q="1|37|D|0|0|2|community|3988|yunnan" tvg-name="云南民族广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/云南民族广播.png" x-bitrate="223kbps" x-resolution="1920x1080" group-title="地方频道",云南民族广播
 https://satellitepull.cnr.cn/live/wxynmzgb/playlist.m3u8
-#EXTINF:-1 x-q="1|35|D|0|0|1|community|1280|yunnan" tvg-name="昆明阳光广播" group-title="其他频道",昆明阳光广播
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|3904|yunnan" tvg-name="昆明阳光广播" group-title="其他频道",昆明阳光广播
 http://ls.qingting.fm/live/1934.m3u8

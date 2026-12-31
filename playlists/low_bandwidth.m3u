@@ -1,14 +1,14 @@
 #EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/low_bandwidth.m3u"
-#EXTINF:-1 x-q="1|87|A|8|1|15|community|612|hunan||h264|360" tvg-id="湖南娱乐" tvg-name="湖南娱乐" tvg-logo="http://106.54.17.86:1905/logo-cache/490ad5e5b1f937bfac22.jpg?v=1798632497408&from=source" x-bitrate="723kbps" x-resolution="640x360" group-title="音乐综艺",湖南娱乐【湖南】
-http://106.54.17.86:1905/proxy/mgtv-344.m3u8
-#EXTINF:-1 x-q="1|88|A|8|0|4|community|79|fujian||h264|720" tvg-name="福建教育频道" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E6%95%99%E8%82%B2.png" x-bitrate="1450kbps" x-resolution="1280x720" group-title="地方频道",福建教育频道
-http://198.204.228.26/live/fjjy.m3u8
-#EXTINF:-1 x-q="1|64|C|2|0|1|community|519|||h264|720" tvg-name="给我看私处我就原谅你-七泽美亚" x-bitrate="1281kbps" x-resolution="1280x720" group-title="其他频道",給我看私處我就原諒你-七澤美亞
-https://t33.cdn2020.com/video/m3u8/2024/03/31/9ea95262/index.m3u8
-#EXTINF:-1 x-q="1|74|B|8|0|1|community|84|||h264|480" tvg-name="铁观音安溪情～黄清平" x-resolution="852x480" group-title="其他频道",铁观音安溪情～黄清平
-http://alimov2.a.yximgs.com/upic/2021/01/27/18/BMjAyMTAxMjcxODA5MzNfMTQzMzExODU4XzQzMDkxOTkxODA5XzJfMw==_b_B7bf828a626bf7d63ddf39313f31dd8eb.mp4
-#EXTINF:-1 x-q="1|78|B|8|0|1|community|49|||h264|720" tvg-name="我只想告诉你" x-bitrate="3200kbps" x-resolution="1280x720" group-title="其他频道",我只想告诉你
-http://alimov2.a.kwimgs.com/upic/2022/05/23/07/BMjAyMjA1MjMwNzI2MjJfOTU2MzA3MDg4Xzc1MDY2OTU2Mzc5XzJfMw==_b_B9439f85aa36acd594f45a3119f49d84c.mp4
-#EXTINF:-1 x-q="1|78|B|8|0|1|community|124|||h264|720" tvg-id="一颗狼星无人区玫瑰" tvg-name="一颗狼星无人区玫瑰" tvg-logo="https://live.zbds.top/logo/一颗狼星无人区玫瑰.png" x-resolution="1280x720" group-title="其他频道",一颗狼星无人区玫瑰
-https://vd2.bdstatic.com/mda-pd3axkm3kku2t24z/sc/cae_h264/1680598025754390239/mda-pd3axkm3kku2t24z.mp4
+#EXTINF:-1 x-q="1|58|D|0|0|11|community|1878|sichuan||h264|720" tvg-id="德阳新闻综合" tvg-name="德阳新闻综合" tvg-logo="http://114.66.28.184:28804/logo-cache/b5d42a241353613193a4.png?v=1798265323164&from=source" x-bitrate="357kbps" x-resolution="1280x720" group-title="新闻财经",德阳新闻综合【四川】
+http://114.66.28.184:28804/relay/sichuan-cities-dytv1.m3u8
+#EXTINF:-1 x-q="1|82|A|8|0|11|community|608|guizhou|mobile|h264|360" tvg-id="贵州移动电视" tvg-name="贵州移动电视" tvg-logo="http://116.230.255.241:4010/logo-cache/8f5362c517436ce1f15d.jpg?v=1798473024382&from=source" x-bitrate="523kbps" x-resolution="640x360" group-title="地方频道",贵州移动电视【贵州】
+http://116.230.255.241:4010/proxy/gzstv-mobile.m3u8
+#EXTINF:-1 x-q="1|82|A|4|1|13|community|918|tianjin||h264|720" tvg-id="天津教育" tvg-name="天津教育" tvg-logo="http://114.66.28.184:28804/logo-cache/85bde19fc110ec138a4a.png?v=1798265323164&from=source" x-bitrate="2675kbps" x-resolution="1280x720" group-title="地方频道",天津教育【天津】
+http://114.66.28.184:28804/proxy/tianjin-education.m3u8
+#EXTINF:-1 x-q="1|63|C|0|1|12|community|1562|yunnan||h264|720" tvg-id="云南康旅" tvg-name="云南康旅" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv@main/icon/%E4%BA%91%E5%8D%97%E5%BA%B7%E6%97%85.png" x-bitrate="803kbps" x-resolution="1280x720" group-title="地方频道",云南康旅【云南】
+http://115.29.242.38:9008/proxy/yunnan-travel.m3u8
+#EXTINF:-1 x-q="1|51|D|0|0|1|community|905|||h264|406" tvg-name="3000约外围女神被舔被插今晚爽歪歪娇喘阵阵" x-bitrate="1000kbps" x-resolution="720x406" group-title="其他频道",3000约外围女神被舔被插今晚爽歪歪娇喘阵阵
+https://vip2.slbfsl.com/20230328/HBD2nz1z/index.m3u8
+#EXTINF:-1 x-q="1|49|D|0|0|2|community|1295|||h264|544" tvg-id="反叛的鲁路修" tvg-name="反叛的鲁路修" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/反叛的鲁路修.png" x-resolution="960x544" group-title="其他频道",反叛的鲁路修
+https://huyazhibo.de5.net/?id=20969113
