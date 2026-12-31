@@ -16,25 +16,52 @@ def recent_domestic(root, now):
             if checked & passed & window and passed & (checked & -checked)}
 
 
-def request_order(entries, known, identify, bucket, normalize):
-    # The domestic node may exhaust its budget. Cover different stations first,
-    # reserving room for new Chinese feeds and general exploration.
-    queues = [deque(), deque(), deque()]
-    seen = set()
+def request_order(entries, known, identify, bucket, normalize, weak=(), epoch=0, stats=None):
+    # Resolve the best address before reserving a channel's first position.
+    queues = [deque() for _ in range(4)]
+    best = {}
+    items = []
     for e in entries:
         channel = normalize(e.name)
-        known_good = identify(e.url) in known
+        uid = identify(e.url)
         focus = bucket(e) in ("cctv","satellite","local") or "卫视" in e.name
-        lane = 0 if known_good else 1 if focus else 2
-        if channel in seen:
+        lane = 0 if uid in known else 1 if focus else 2
+        if uid in weak:
+            lane = 3
+        if channel not in best or lane < best[channel][0]:
+            best[channel] = lane, e
+        items.append((e,channel,lane,uid))
+    deferred = []
+    for e,channel,lane,uid in items:
+        first, leader = best[channel]
+        if e is not leader:
+            if lane == 3 and first == 0 and (int(uid,16)+epoch)%4:
+                deferred.append(e)
+                continue
+            lane = 3
+        elif lane == 3:
             lane = 2
-        elif lane != 2:
-            seen.add(channel)
         queues[lane].append(e)
+    if stats is not None:
+        stats.update(distinct_channels=len(best), weak_deferred=len(deferred),
+                     scheduled=len(items)-len(deferred), known_first=len(queues[0]))
     while any(queues):
-        for i in (0,1,1,2):
+        for i in (0,1,1,2,2,3):
             if queues[i]:
                 yield queues[i].popleft()
+    # Keep the complete shared index for overseas measurements and old nodes.
+    yield from deferred
+
+
+def weak_domestic(root, now):
+    path = root/"playlists"/".quality-domestic.json"
+    if not path.is_file():
+        return set()
+    history = json.loads(path.read_bytes())
+    window = sum(1 << i for i,t in enumerate(history.get("times", [])[:128])
+                 if 0 <= now-t <= 14*86400)
+    return {uid for uid,(checked,passed) in history.get("routes",{}).items()
+            if (checked & window).bit_count() >= 4 and not passed & checked & window}
 
 
 def regional_votes(rows, hits, stable, votes, identify):

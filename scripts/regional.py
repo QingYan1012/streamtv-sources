@@ -20,6 +20,7 @@ import time
 import v4_engine as engine
 import channel_guard
 import joint_probe
+import relay_transport
 
 REQUEST = "candidates.json.gz"
 RESPONSE = "domestic.json.gz"
@@ -218,45 +219,7 @@ def load(path):
 
 
 def relay(repo, path, upload=False, previous=None, *, downloads=False):
-    if not re.fullmatch(r"[A-Za-z0-9_-]+/[A-Za-z0-9_.-]+", repo) or not os.getenv("REGION_TOKEN"):
-        raise ValueError("Configure REGION_REPO and REGION_TOKEN")
-    env = dict(os.environ, GH_TOKEN=os.environ["REGION_TOKEN"], GH_PROMPT_DISABLED="1", GH_HOST="github.com")
-    end = time.monotonic() + 65
-
-    def gh(*args):
-        # Retry only the failed transfer or lookup, never the whole probe batch.
-        for pause in (0, 2, 5):
-            if pause:
-                time.sleep(pause)
-            remaining = end - time.monotonic()
-            if remaining <= 0:
-                raise TimeoutError("Relay budget exhausted")
-            try:
-                return subprocess.check_output(["gh", *args], env=env,
-                                               timeout=min(45, remaining), stderr=subprocess.DEVNULL)
-            except (subprocess.CalledProcessError, subprocess.TimeoutExpired):
-                if pause == 5:
-                    raise
-                print("Retrying GitHub relay operation", flush=True)
-
-    if gh("api", f"repos/{repo}", "--jq", ".private").strip() != b"true":
-        raise ValueError("Private relay required")
-    if downloads:
-        result = gh("api", f"repos/{repo}/releases/tags/streamtv-node", "--jq",
-                    f'.assets[] | select(.name=="{REQUEST}") | .download_count').strip()
-        return int(result)
-    if upload:
-        gh("release", "upload", "streamtv-node", str(path), "-R", repo, "--clobber")
-    else:
-        asset = gh("api", f"repos/{repo}/releases/tags/streamtv-node", "--jq",
-                   f'.assets[] | select(.name=="{path.name}" and .size<=100000000) | .id').strip()
-        if not asset.isdigit():
-            raise ValueError("Missing or oversized relay asset")
-        if asset == previous:
-            return previous
-        gh("release", "download", "streamtv-node", "-R", repo, "-p", path.name,
-           "--dir", str(path.parent), "--clobber")
-        return asset
+    return relay_transport.transfer(repo, path, upload, previous, downloads=downloads)
 
 
 def snapshot(entries, probe_fn, timeout, workers, deadline, adult, domestic_memory=()):
@@ -267,11 +230,14 @@ def snapshot(entries, probe_fn, timeout, workers, deadline, adult, domestic_memo
     root = Path(dest)
     import sync
     eligible = (e for e in entries if not adult(e))
+    now = int(os.getenv("STREAMTV_SLOT") or time.time())
+    policy = {}
     arranged = joint_probe.request_order(eligible, domestic_memory, route_id,
-                                         sync.classify_cn_bucket, sync.normalize_name)
+                                         sync.classify_cn_bucket, sync.normalize_name,
+                                         joint_probe.weak_domestic(Path.cwd(),now), now//21600, policy)
     rows = [[e.name, e.url, e.group, e.tvg_id, e.tvg_logo] for e in arranged]
     save(root / "local.gz", rows)
-    save(root / REQUEST, {"hongkong_enabled": os.getenv("HK_NODE_ENABLED") == "true", "id": os.environ["STREAMTV_JOB"], "time": int(time.time()),
+    save(root / REQUEST, {"domestic_policy": policy, "hongkong_enabled": os.getenv("HK_NODE_ENABLED") == "true", "id": os.environ["STREAMTV_JOB"], "time": int(time.time()),
                           "slot": int(os.getenv("STREAMTV_SLOT") or 0), "items": [r[:3] for r in rows]})
     passed, stats = engine.run_probes(entries, probe_fn, timeout, workers, deadline)
     counts = collections.Counter(src for e in entries for src in (e.source_urls or [e.source_url]) if src)
@@ -294,13 +260,16 @@ def measure(rows, checked, passed, adult):
             "hits": hits, "time": int(time.time())}
 
 
-def candidates(request):
+def candidates(request, region="domestic"):
     import sync
     rows = request["items"]
     if not isinstance(rows, list) or not 0 < len(rows) <= LIMIT:
         raise ValueError("candidate count")
     out = []
-    for name, url, group in rows:
+    count = request.get("domestic_policy",{}).get("scheduled",len(rows)) if region == "domestic" else len(rows)
+    if type(count) is not int or not 0 < count <= len(rows):
+        raise ValueError("Invalid probe count")
+    for name, url, group in rows[:count]:
         if not all(isinstance(x, str) and len(x) <= 8192 and not re.search(r"[\x00-\x1f]", x)
                    for x in (name, url, group)):
             continue
@@ -462,33 +431,45 @@ def node_once(repo, workers, last, folder, region="domestic"):
     if region == "hongkong" and request.get("hongkong_enabled") is not True:
         return asset
     job = request["id"]
-    if not re.fullmatch(r"[0-9]+-[0-9]+", job) or not 0 <= time.time()-request["time"] <= 1800:
+    age = time.time()-request["time"]
+    if not re.fullmatch(r"[0-9]+-[0-9]+", job) or not 0 <= age <= 2100:
+        relay_transport.log("expired_request",region=region)
         return asset
     stamp = hashlib.sha256(path.read_bytes()).hexdigest()
-    # A failed upload leaves the completed batch in this process's temporary folder.
-    response = folder / RESPONSES[region]
+    # Opt-in persistent state contains measurements and identifiers only, never source URLs.
+    state = Path(os.getenv("STREAMTV_NODE_STATE") or folder)
+    state.mkdir(parents=True,exist_ok=True)
+    response = state / RESPONSES[region]
+    marker = response.with_suffix(".sent")
     if response.exists():
         saved = load(response)
         if saved.get("id") == job and saved.get("digest") == stamp:
+            if marker.exists() and marker.read_text(encoding="ascii")==stamp:
+                return asset
             relay(repo, response, True)
-            print(region, job, "recovered upload", len(saved["hits"]), flush=True)
+            marker.write_text(stamp,encoding="ascii")
+            relay_transport.log("recovered_upload",region=region,job=job,hits=len(saved["hits"]))
             return asset
-    items = candidates(request)
+    if age > 1800:
+        return asset
+    items = candidates(request,region)
     seconds = min(1440, request["time"] + 1660 - time.time())
     if request.get("slot"):
         seconds = min(seconds, request["slot"] - time.time() - 240)
     if seconds < 30:
         return asset
-    print(region, "probing", job, len(items), flush=True)
-    ok, stats = engine.run_probes(items, sync.probe_streams_async, 4, min(workers,32), time.monotonic()+seconds)
+    limit = min(workers,48 if region=="domestic" else 32)
+    relay_transport.log("probing",region=region,job=job,candidates=len(items),workers=limit)
+    ok, stats = engine.run_probes(items, sync.probe_streams_async, 4, limit, time.monotonic()+seconds)
     result = measure(request["items"], items, ok, sync.is_adult_entry)
     selected = {e.url for e in shortlist(ok)}
     sample_hits = [h for h in result["hits"] if request["items"][h[0]][1] in selected]
     result.update(region=region, id=job, digest=stamp, failures=stats.get("probe_failures", {}),
                   sample=asyncio.run(decode_sample(request["items"], sample_hits)))
-    save(folder / RESPONSES[region], result)
-    relay(repo, folder / RESPONSES[region], True)
-    print(region, job, len(ok), "/", len(items), flush=True)
+    save(response, result)
+    relay(repo, response, True)
+    marker.write_text(stamp,encoding="ascii")
+    relay_transport.log("uploaded",region=region,job=job,passed=len(ok),checked=len(items))
     return asset
 
 
@@ -503,14 +484,17 @@ def node(args):
         if ctypes.get_last_error() == 183:
             print("Domestic node already running", flush=True)
             return
-    print(args.region, "node started", min(32,args.workers), flush=True)
+    relay_transport.log("started",region=args.region,workers=min(48 if args.region=="domestic" else 32,args.workers))
     last = None
     with tempfile.TemporaryDirectory() as tmp:
         while True:
             try:
-                last = node_once(os.getenv("REGION_REPO", ""), args.workers, last, Path(tmp), args.region)
+                current = node_once(os.getenv("REGION_REPO", ""), args.workers, last, Path(tmp), args.region)
+                if current != last:
+                    relay_transport.log("request_seen",region=args.region)
+                last = current
             except Exception as exc:
-                print("Relay or probe error", type(exc).__name__, flush=True)
+                relay_transport.log("cycle_error",kind=type(exc).__name__)
                 if args.once:
                     raise
             if args.once:
@@ -777,6 +761,7 @@ def prepare():
             domestic, downloads = receive_domestic(repo, folder, rows, until, full_window, downloads)
         request = load(folder / REQUEST)
         stages = {"collection": started, "probe": timestamp(request["time"]),
+                  "domestic_policy": request.get("domestic_policy",{}),
                   "job": request["id"], "slot": target, "sent": sent, "downloads": downloads}
         if domestic is None:
             stages["relay"] = "not_collected" if downloads == 0 else ("no_result" if sent else "send_failed")
