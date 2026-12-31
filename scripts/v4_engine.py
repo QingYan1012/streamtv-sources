@@ -1046,27 +1046,48 @@ def rejected(entry, budget, kind):
     return entry, False
 
 
+def adapt_probe(workers, speed, base, current, n, hits, failures, remaining):
+    """React to transport congestion, never treat an HTTP rejection as a timeout."""
+    if n < 64:
+        return speed, current, "small"
+    lost = (failures["network"] + failures["dns"]) / n
+    slow = failures["timeout"] / n
+    floor = max(1, workers // 2)
+    if lost >= .25:
+        return max(floor, int(speed*.75)), base, "network"
+    if slow > .35:
+        # Give slower responses a little headroom only well before the deadline.
+        limit = min(base*1.15, base+.5) if remaining > 120 else base
+        return max(floor, int(speed*.8)), limit, "timeout"
+    if hits < n*.005 and slow+lost > .10:
+        return max(floor, int(speed*.8)), base, "anomaly"
+    if slow+lost < .15 and hits >= n*.04:
+        return min(workers, speed+max(1, workers//8)), base, "clear"
+    return speed, base, "steady"
+
+
 def _run_partition(task):
     import copy
     entries, probe, timeout, workers, deadline, retry_cap = task
     cutoff = deadline - 2 * timeout
     budget = ProbeBudget(cutoff, retry_cap)
     retry = ProbeBudget(cutoff - 6)
+    feedback = collections.Counter()
 
     async def scan():
         passed = []
         recovered = 0
         pending = []
-        speed = workers
+        speed, current = workers, timeout
         size = probe_window(len(entries),workers)
         for pos in range(0, len(entries), size):
             if time.monotonic() >= cutoff:
                 break
             chunk = entries[pos:pos+size]
             before = budget.started
-            previous_timeouts = budget.failures["timeout"]
+            previous = budget.failures.copy()
             budget.timeouts.clear()
-            found = await probe([copy.copy(e) for e in chunk], timeout=timeout,
+            found = await probe([copy.copy(e) for e in chunk], timeout=current,
                                 concurrency=speed, budget=budget)
             passed.extend(found)
             n = budget.started - before
@@ -1075,12 +1096,12 @@ def _run_partition(task):
             # External probe functions can still follow the original prefix contract.
             if len(budget.dispatched) == before:
                 budget.dispatched.extend(e.url for e in chunk[:n])
-            anomalous = n >= 128 and len(found) < n * .005
-            timeout_rate = (budget.failures["timeout"]-previous_timeouts)/n
-            if anomalous or timeout_rate > .35:
-                speed = max(workers // 2, int(speed*.8), 1)
-            elif timeout_rate < .15 and len(found) >= n * .04:
-                speed = min(workers, speed + max(1, workers // 8))
+            delta = budget.failures - previous
+            transport = delta["dns"] + delta["network"] + delta["timeout"]
+            anomalous = n >= 128 and len(found) < n * .005 and (transport > 0 or not delta)
+            speed, current, reason = adapt_probe(workers, speed, timeout, current, n, len(found),
+                                                 delta, cutoff-time.monotonic())
+            feedback[reason] += 1
             left = max(0, retry_cap - retry.started - len(pending))
             if left and retry.deadline > time.monotonic() and (anomalous or budget.timeouts):
                 if anomalous:
@@ -1108,7 +1129,7 @@ def _run_partition(task):
         return passed, recovered
 
     passed, recovered = asyncio.run(scan())
-    return passed, budget.dispatched, retry.started, recovered, budget.failures, budget.blocked_routes | retry.blocked_routes, budget.review_routes | retry.review_routes
+    return passed, budget.dispatched, retry.started, recovered, budget.failures, budget.blocked_routes | retry.blocked_routes, budget.review_routes | retry.review_routes, feedback
 
 
 def probe_window(count, workers):
@@ -1172,7 +1193,9 @@ def run_probes(entries, probe, timeout, workers, deadline):
     attempts = recovered = 0
     failures = collections.Counter()
     import channel_guard
-    for ok, dispatched, retries, saved, errors, blocked, review in results:
+    feedback = collections.Counter()
+    for ok, dispatched, retries, saved, errors, blocked, review, signals in results:
+        feedback.update(signals)
         channel_guard.merge_evidence(blocked)
         channel_guard.merge_review(review)
         passed.extend(ok)
@@ -1188,6 +1211,7 @@ def run_probes(entries, probe, timeout, workers, deadline):
     def tiers(items):
         return dict(collections.Counter(("priority","normal","low")[getattr(e,"_probe_tier",1)]
                                         for e in items))
+    stats["probe_feedback"] = dict(feedback)
     stats["probe_tiers"] = dict(checked=tiers(entries), passed=tiers(passed))
     print("[probe]", stats, flush=True)
     return passed, stats

@@ -140,6 +140,48 @@ def summarize(report):
     report["preferred"]=dict(collections.Counter(smart.order(report,p)[0] for p in report["measurements"]))
 
 
+def refresh_backlog(old, paths, now):
+    # A purge acknowledgement does not guarantee the edge has fresh bytes.
+    if not old.get("dynamic_sha") or not old.get("release"):
+        return []
+    elapsed = now-dt.datetime.fromisoformat(old["release"]).timestamp()
+    if elapsed < 14*60:
+        return []
+    result = []
+    for p in paths:
+        if old.get("purge",{}).get(p) not in (None, "accepted"):
+            continue
+        if old.get("purge_attempts",{}).get(p,0) >= 2:
+            continue
+        rows = old.get("measurements",{}).get(p,{})
+        if any(r.get("state")=="mismatch" and r.get("errors",0)>=2 and r.get("lag",0)>=1
+               for r in (rows.get(k,{}) for k in ("gcore","fastly","cdn"))):
+            result.append(p)
+    return result[:12]
+
+
+def snapshot_preference(report, previous):
+    # Require two material latency wins for a switch between healthy snapshots.
+    decisions = {}
+    for path, rows in report["measurements"].items():
+        a,b = (rows.get(k,{}) for k in ("pinned","fastly_sha"))
+        if not all(r.get("state")=="ok" and r.get("matches",0)>=2 and
+                   isinstance(r.get("ms"),(int,float)) for r in (a,b)):
+            continue
+        fast, slow = sorted(("pinned","fastly_sha"),key=lambda k:rows[k]["ms"])
+        old = previous.get(path,{})
+        item = {}
+        if old.get("preferred") in ("pinned","fastly_sha"):
+            item["preferred"] = old["preferred"]
+        if rows[slow]["ms"]-rows[fast]["ms"] >= 200 and rows[slow]["ms"] >= 1.6*rows[fast]["ms"]:
+            item["winner"] = fast
+            if old.get("winner")==fast:
+                item["preferred"] = fast
+        if item:
+            decisions[path] = item
+    report["sha_preference"] = decisions
+
+
 def scan(contents, repo, branch, revision, release, old, *, retry=False,
          fetch=read_url, budget=490, purge=None, workers=16, confirm_after=None, snapshot_after=None, dynamic_sha=False):
     hosts=smart.bases(repo,branch,revision)
@@ -148,7 +190,9 @@ def scan(contents, repo, branch, revision, release, old, *, retry=False,
     hashes={p:digest(b) for p,b in contents.items()}
     previous=old.get("hashes",{})
     core = ("status.json","live.m3u","live.txt","epg.xml.gz","playlists/cn_lite.m3u",
-            "playlists/cn_ipv6_best.m3u","playlists/dualstack_best.m3u","playlists/overseas.m3u","playlists/domestic.m3u","playlists/hongkong.m3u")
+            "playlists/cn_ipv6_best.m3u","playlists/dualstack_best.m3u","playlists/overseas.m3u","playlists/domestic.m3u","playlists/hongkong.m3u",
+            "playlists/domestic.txt","playlists/domestic_hq.m3u","playlists/domestic_hq.txt",
+            "playlists/domestic_stable.m3u","playlists/domestic_stable.txt")
     paths = sorted(contents,key=lambda p:core.index(p) if p in core else len(core))
     changed=[p for p in paths if hashes[p]!=previous.get(p)]
     start=time.monotonic()
@@ -246,7 +290,9 @@ def scan(contents, repo, branch, revision, release, old, *, retry=False,
         if "recovery_seconds" in row:
             row["fresh_recovery"] = True
         return p,key,row
-    queue = [p for p in paths if purge and needs_refresh(p)]
+    backlog = refresh_backlog(old, paths, time.time()) if retry and dynamic_sha and purge else []
+    report["branch_refresh_candidates"] = backlog
+    queue = [p for p in paths if purge and (p in backlog or needs_refresh(p))]
     gated = collections.defaultdict(list)
     confirmations = []
 
@@ -334,6 +380,8 @@ def scan(contents, repo, branch, revision, release, old, *, retry=False,
             second.append(submit(job))
         for future in second:
             record(future)
+    if dynamic_sha:
+        snapshot_preference(report, old.get("sha_preference",{}) if retry else {})
     report["quick_checks"]=len(second)
     report["checked_at"]=timestamp()
     summarize(report)

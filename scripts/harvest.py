@@ -563,7 +563,8 @@ def run_probe(api, batch, root, args, epg, entries, deadline):
         future = (pool.submit(prefetch_epg,api,root,args.repo,epg)
                   if os.getenv("STREAMTV_STAGE") else None)
         passed, stats = api.regional.snapshot(entries,api.probe_streams_async,args.timeout,
-                                               args.workers,deadline,api.is_adult_entry)
+                                               args.workers,deadline,api.is_adult_entry,
+                                               getattr(batch, "domestic_memory", ()))
         batch.times["probe"] = round(time.monotonic()-start,2)
         try:
             feeds = future.result() if future else None

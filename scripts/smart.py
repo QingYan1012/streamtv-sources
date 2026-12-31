@@ -45,6 +45,10 @@ def order(data, name):
             available=[k for k in available if k not in ("pinned","fastly_sha") or choices[k].get("matches",0)>=2]
             stable=[k for k in available if k in ("pinned","fastly_sha") and choices[k].get("matches",0)>=2]
             if stable:
+                preferred = data.get("sha_preference",{}).get(name,{}).get("preferred")
+                if preferred in stable:
+                    stable.remove(preferred)
+                    stable.insert(0, preferred)
                 first=stable[0]
                 available=[first]+[k for k in ("raw",*stable[1:]) if k in available]+[
                     k for k in available if k not in stable and k!="raw"]

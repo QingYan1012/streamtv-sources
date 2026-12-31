@@ -19,6 +19,7 @@ import time
 
 import v4_engine as engine
 import channel_guard
+import joint_probe
 
 REQUEST = "candidates.json.gz"
 RESPONSE = "domestic.json.gz"
@@ -66,6 +67,9 @@ def order(root, entries, history, quality, normalize, bucket, batch=None):
     window = sum(1 << i for i,t in enumerate(rates.get("times", [])[:128])
                  if 0 <= now-t <= 7*86400)
     routes = rates.get("routes", {})
+    domestic = joint_probe.recent_domestic(root, now) if batch is not None else set()
+    if batch is not None:
+        batch.domestic_memory = domestic
     counters = collections.Counter()
     if batch is not None:
         batch.summary["probe_policy"] = counters
@@ -87,7 +91,8 @@ def order(root, entries, history, quality, normalize, bucket, batch=None):
         channel = normalize(e.name)
         key = (channel, bool(e.is_adult))
         focus = bucket(e) in ("cctv", "local", "satellite") or e.group in ("卫视频道","4K/超高清")
-        protected = focus or channel in getattr(batch, "gaps", ())
+        domestic_hit = uid in domestic and not e.is_adult
+        protected = focus or domestic_hit or channel in getattr(batch, "gaps", ())
         review_due = engine.url_stability_id(e.url) in follow_up
         n = checked.bit_count()
         if n:
@@ -101,6 +106,9 @@ def order(root, entries, history, quality, normalize, bucket, batch=None):
         # Preserve the existing quarantine. Extend only for weak redundant lines.
         period = cooldown(*record) if window and record and quarantined(*record) else 1
         phase = int(uid,16)+epoch
+        if phase % period and domestic_hit and counters["domestic_rechecks"] < 1200:
+            counters["domestic_rechecks"] += 1
+            period = 1
         if phase % period:
             counters["quarantine_skipped"] += 1
             continue
@@ -251,13 +259,17 @@ def relay(repo, path, upload=False, previous=None, *, downloads=False):
         return asset
 
 
-def snapshot(entries, probe_fn, timeout, workers, deadline, adult):
+def snapshot(entries, probe_fn, timeout, workers, deadline, adult, domestic_memory=()):
     """Hook at the last point before overseas testing, not after overseas filtering."""
     dest = os.getenv("STREAMTV_STAGE")
     if not dest:
         return engine.run_probes(entries, probe_fn, timeout, workers, deadline)
     root = Path(dest)
-    rows = [[e.name, e.url, e.group, e.tvg_id, e.tvg_logo] for e in entries if not adult(e)]
+    import sync
+    eligible = (e for e in entries if not adult(e))
+    arranged = joint_probe.request_order(eligible, domestic_memory, route_id,
+                                         sync.classify_cn_bucket, sync.normalize_name)
+    rows = [[e.name, e.url, e.group, e.tvg_id, e.tvg_logo] for e in arranged]
     save(root / "local.gz", rows)
     save(root / REQUEST, {"hongkong_enabled": os.getenv("HK_NODE_ENABLED") == "true", "id": os.environ["STREAMTV_JOB"], "time": int(time.time()),
                           "slot": int(os.getenv("STREAMTV_SLOT") or 0), "items": [r[:3] for r in rows]})
@@ -604,7 +616,8 @@ def combine(root, previous, rows, foreign, domestic=None, *, stages=None, hongko
                         "sample": data.get("sample", {})}
     votes = collections.Counter(rows[i][1] for hits, _ in valid.values() for i in hits)
     for name, (hits, history) in valid.items():
-        package(root, status, rows, hits, history, name, votes)
+        preference = joint_probe.regional_votes(rows, hits, good[name], votes, route_id)
+        package(root, status, rows, hits, history, name, preference)
         stable = {i:x for i,x in hits.items() if route_id(rows[i][1]) in good[name]}
         package(root, status, rows, stable, history, name+"_stable", votes)
         states[name]["cross_passed"] = sum(votes[rows[i][1]] > 1 for i in hits) if len(valid)>1 else None
@@ -632,6 +645,7 @@ def combine(root, previous, rows, foreign, domestic=None, *, stages=None, hongko
     import sync
     channel_guard.clean_retained(root,status,PACKS+STABLE+HK_PACKS,sync,engine)
     channel_guard.final_check(root,engine)
+    joint_probe.receipt(status, stages, domestic, valid, foreign)
     status["retest"] = foreign.get("retest", {})
     if states["domestic"]["state"] != "ready":
         status["domestic_alert"] = ("rejected" if domestic else
@@ -689,6 +703,19 @@ def return_window(until, downloaded, previous, late, now):
     return until
 
 
+def receive_domestic(repo, folder, rows, until, full_window, downloads):
+    result = receive(repo, folder, rows, until)
+    # A cached zero count can arrive before the node picks up the asset.
+    if result is None and until < full_window and full_window-time.monotonic() > 70:
+        try:
+            downloads = relay(repo, folder / REQUEST, downloads=True)
+        except Exception as exc:
+            print("Relay pickup retry failed", type(exc).__name__, flush=True)
+        if downloads:
+            result = receive(repo, folder, rows, full_window)
+    return result, downloads
+
+
 def prepare():
     root = Path.cwd()
     previous = json.loads((root/"status.json").read_text(encoding="utf8"))
@@ -733,6 +760,7 @@ def prepare():
             except Exception as exc:
                 print("Cannot check relay pickup", type(exc).__name__, flush=True)
             prior = previous.get("regions", {}).get("domestic", {}).get("state")
+            full_window = until
             until = return_window(until, downloads, prior, late, time.monotonic())
             print("Candidate downloads:", downloads, "remaining wait:", max(0, int(until-time.monotonic())), flush=True)
         domestic = hongkong = None
@@ -746,8 +774,10 @@ def prepare():
                 if not domestic and not hongkong and cn_until < until:
                     domestic = receive(repo, folder, rows, until)
         elif sent:
-            domestic = receive(repo, folder, rows, until)
-        stages = {"collection": started, "probe": timestamp(load(folder / REQUEST)["time"])}
+            domestic, downloads = receive_domestic(repo, folder, rows, until, full_window, downloads)
+        request = load(folder / REQUEST)
+        stages = {"collection": started, "probe": timestamp(request["time"]),
+                  "job": request["id"], "slot": target, "sent": sent, "downloads": downloads}
         if domestic is None:
             stages["relay"] = "not_collected" if downloads == 0 else ("no_result" if sent else "send_failed")
         combine(root, previous, rows, foreign, domestic, stages=stages, hongkong=hongkong)
