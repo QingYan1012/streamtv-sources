@@ -4396,5 +4396,381 @@
         ]
       }
     }
+  },
+  {
+    "time": "2026-12-31T09:37:00+08:00",
+    "healthy": 51973,
+    "scanned": 88731,
+    "delay": 0,
+    "domestic_ready": false,
+    "published_streams": 47163,
+    "unique_channels": 25657,
+    "high_bitrate_streams": 27458,
+    "active_upstreams": 332,
+    "changes": {
+      "added": 6062,
+      "removed": 4948
+    },
+    "performance": {
+      "seconds": {
+        "discovery": 52.56,
+        "downloads": 65.87,
+        "collection": 137.3,
+        "dedup_queue": 13.42,
+        "queue": 13.42,
+        "probe": 704.3,
+        "probe_wall": 783.02,
+        "total": 946.45,
+        "packaging": 12.72,
+        "active": 946.45,
+        "ready": 1065.61,
+        "regional": 119.16
+      },
+      "contributions": {
+        "search_queries": [
+          "IPTV IPv6 \u592e\u89c6 \u536b\u89c6",
+          "IPTV IPv6 China Mobile \u79fb\u52a8 m3u",
+          "IPTV \u4e1c\u68ee\u7f8e\u6d32\u536b\u89c6 \u76f4\u64ad\u6e90",
+          "IPTV \u5c7f\u98ce\u4f53\u80b2 \u76f4\u64ad\u6e90",
+          "IPv6 IPv4 \u53cc\u6808 m3u"
+        ],
+        "gaps": 21838,
+        "near_duplicates": 31,
+        "filtering": {
+          "sources": 479,
+          "new": 239,
+          "quarantine": 1375,
+          "total": 832293,
+          "blocked": 7750,
+          "adult": 33445
+        },
+        "observed": 69,
+        "promoted": 13,
+        "pools": {
+          "reserve": 40,
+          "recovery": 32
+        },
+        "published": 47163,
+        "new_routes": 6062,
+        "new_channels": 1477,
+        "new_hosts": 5863,
+        "stable": 25544,
+        "sources": {
+          "https://raw.githubusercontent.com/cs3306/IPTV-Sources/main/data/output/iptv_collection.m3u": {
+            "published": 2740,
+            "new_routes": 304,
+            "new_channels": 152,
+            "new_hosts": 295,
+            "stable": 1838,
+            "fetch_seconds": 0.71,
+            "fetch_state": "downloaded",
+            "exclusive": 87
+          },
+          "https://raw.githubusercontent.com/ouomj/my-iptv/main/final_streams.txt": {
+            "published": 336,
+            "new_routes": 80,
+            "new_channels": 30,
+            "new_hosts": 71,
+            "stable": 10,
+            "fetch_seconds": 0.1,
+            "fetch_state": "unchanged",
+            "exclusive": 51
+          },
+          "https://raw.githubusercontent.com/10000ge10000/iptv-api/master/output/user_result.m3u": {
+            "published": 19,
+            "new_routes": 3,
+            "new_channels": 1,
+            "new_hosts": 3,
+            "stable": 16,
+            "fetch_seconds": 0.1,
+            "fetch_state": "unchanged",
+            "exclusive": 2
+          },
+          "https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV_AutoUpdate.m3u8": {
+            "published": 0,
+            "new_routes": 0,
+            "new_channels": 0,
+            "new_hosts": 0,
+            "stable": 0,
+            "streak": 0,
+            "passed": 3,
+            "sampled": 12,
+            "fetch_seconds": 0.03,
+            "fetch_state": "downloaded",
+            "exclusive": 0
+          },
+          "https://raw.githubusercontent.com/alantang1977/IPTV_SuperA/main/output/result.m3u": {
+            "published": 0,
+            "new_routes": 0,
+            "new_channels": 0,
+            "new_hosts": 0,
+            "stable": 0,
+            "streak": 0,
+            "passed": 1,
+            "sampled": 12,
+            "fetch_seconds": 0.23,
+            "fetch_state": "downloaded",
+            "exclusive": 0
+          }
+        },
+        "channel_review": {
+          "started": 1476,
+          "second": 1715,
+          "confirmed": 1805,
+          "interrupted": 544
+        },
+        "7d": [
+          {
+            "source": "Tarke4618/iptv@72c3de63",
+            "new": 7999,
+            "stable": 61521,
+            "total": 83459
+          },
+          {
+            "source": "CCSH/IPTV@abd09eab",
+            "new": 6743,
+            "stable": 86654,
+            "total": 103743
+          },
+          {
+            "source": "luochen1975/2026myvt2@18833056",
+            "new": 2957,
+            "stable": 60608,
+            "total": 55583
+          },
+          {
+            "source": "jygldj/dxdszb@2c099366",
+            "new": 2629,
+            "stable": 3773,
+            "total": 12282
+          },
+          {
+            "source": "allvinhsw/iptv-live@ab4de58a",
+            "new": 2393,
+            "stable": 39985,
+            "total": 51516
+          },
+          {
+            "source": "aamm308/iptv-playlist@80f1381b",
+            "new": 2053,
+            "stable": 10924,
+            "total": 18035
+          },
+          {
+            "source": "dong20210702/tv-live-aggregator@f5c9a578",
+            "new": 1948,
+            "stable": 35505,
+            "total": 42198
+          },
+          {
+            "source": "alvendarthy/tv-live@040b55cf",
+            "new": 1758,
+            "stable": 47419,
+            "total": 47588
+          },
+          {
+            "source": "zhongyuan689/20260627iptv@fb8770fe",
+            "new": 1715,
+            "stable": 4320,
+            "total": 17983
+          },
+          {
+            "source": "duckkota.github.io@1140f4a7",
+            "new": 1678,
+            "stable": 40373,
+            "total": 39446
+          }
+        ],
+        "30d": [
+          {
+            "source": "Tarke4618/iptv@72c3de63",
+            "new": 7999,
+            "stable": 61521,
+            "total": 83459
+          },
+          {
+            "source": "CCSH/IPTV@abd09eab",
+            "new": 6743,
+            "stable": 86654,
+            "total": 103743
+          },
+          {
+            "source": "luochen1975/2026myvt2@18833056",
+            "new": 2957,
+            "stable": 60608,
+            "total": 55583
+          },
+          {
+            "source": "jygldj/dxdszb@2c099366",
+            "new": 2629,
+            "stable": 3773,
+            "total": 12282
+          },
+          {
+            "source": "allvinhsw/iptv-live@ab4de58a",
+            "new": 2393,
+            "stable": 39985,
+            "total": 51516
+          },
+          {
+            "source": "aamm308/iptv-playlist@80f1381b",
+            "new": 2053,
+            "stable": 10924,
+            "total": 18035
+          },
+          {
+            "source": "dong20210702/tv-live-aggregator@f5c9a578",
+            "new": 1948,
+            "stable": 35505,
+            "total": 42198
+          },
+          {
+            "source": "alvendarthy/tv-live@040b55cf",
+            "new": 1758,
+            "stable": 47419,
+            "total": 47588
+          },
+          {
+            "source": "zhongyuan689/20260627iptv@fb8770fe",
+            "new": 1715,
+            "stable": 4320,
+            "total": 17983
+          },
+          {
+            "source": "duckkota.github.io@1140f4a7",
+            "new": 1678,
+            "stable": 40373,
+            "total": 39446
+          }
+        ],
+        "new_routes_per_minute": 384.3
+      },
+      "duplicate_candidates": 46,
+      "tiers": {
+        "A": 184,
+        "S": 127,
+        "B": 23,
+        "D": 8,
+        "C": 1
+      },
+      "fetch": {
+        "downloaded": 259,
+        "unchanged": 219,
+        "failed": 16,
+        "rotated": 1
+      },
+      "families": {
+        "4": {
+          "state": "checked",
+          "queued": 256,
+          "tested": 253,
+          "passed": 203,
+          "pct": 80.24
+        },
+        "6": {
+          "state": "unsupported",
+          "queued": 0,
+          "tested": 0,
+          "passed": 0,
+          "pct": null,
+          "connectivity": [
+            "no_route",
+            "no_route"
+          ],
+          "stable": null,
+          "sources": 0,
+          "network": {
+            "stack": true,
+            "interfaces": 1,
+            "global_addresses": 0,
+            "default_route": false
+          },
+          "sample": {
+            "ports": {
+              "80": 3,
+              "6610": 3,
+              "6410": 3,
+              "6060": 3
+            },
+            "outcomes": {
+              "no_route": 12
+            }
+          },
+          "checks": {},
+          "alert": true,
+          "discovery_sample": {
+            "ports": {
+              "6610": 6,
+              "80": 3,
+              "6060": 1,
+              "6410": 1
+            },
+            "outcomes": {
+              "no_route": 11
+            }
+          },
+          "node": "actions",
+          "ranking": [],
+          "candidates": 1570,
+          "candidate_channels": 485,
+          "verified_channels": null,
+          "candidate_sources": 50,
+          "provider_hints": {
+            "unknown": 1566,
+            "mobile": 4
+          },
+          "verified_provider_hints": null,
+          "coverage": {
+            "types": {},
+            "satellite_regions": {}
+          },
+          "queued_mix": {
+            "types": {},
+            "satellite_regions": {}
+          },
+          "scanned_mix": {
+            "types": {},
+            "satellite_regions": {}
+          }
+        },
+        "trend": [
+          {
+            "slot": 83266,
+            "v4": 77.87,
+            "v6": null
+          },
+          {
+            "slot": 83267,
+            "v4": 80.56,
+            "v6": null
+          },
+          {
+            "slot": 83268,
+            "v4": 77.47,
+            "v6": null
+          },
+          {
+            "slot": 83269,
+            "v4": 90.36,
+            "v6": null
+          },
+          {
+            "slot": 83270,
+            "v4": 88.71,
+            "v6": null
+          },
+          {
+            "slot": 83271,
+            "v4": 82.47,
+            "v6": null
+          },
+          {
+            "slot": 83272,
+            "v4": 80.24,
+            "v6": null
+          }
+        ]
+      }
+    }
   }
 ]
