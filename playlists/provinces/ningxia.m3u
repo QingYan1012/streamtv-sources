@@ -1,70 +1,80 @@
 #EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/ningxia.m3u"
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|743|ningxia" tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="10326kbps" x-resolution="1920x1080" group-title="卫视频道",宁夏卫视
+#EXTINF:-1 x-q="1|40|D|0|1|1|community|1912|ningxia" tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86%E5%A4%AE%E8%A7%86.png" x-bitrate="3072kbps" x-resolution="1920x1080" group-title="央视频道",宁夏卫视【央视】
+http://115.29.242.38:9008/relay/ysp-nxws.m3u8
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|829|ningxia" tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="10387kbps" x-resolution="1920x1080" group-title="卫视频道",宁夏卫视
 http://106.46.169.202:9000/hls/35/index.m3u8
-#EXTINF:-1 x-q="1|73|B|8|1|20|community|765|ningxia" tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="8721kbps" x-resolution="1920x1080" group-title="卫视频道",宁夏卫视
+#EXTINF:-1 x-q="1|73|B|8|1|20|community|771|ningxia" tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="8721kbps" x-resolution="1920x1080" group-title="卫视频道",宁夏卫视
 http://118.193.115.2:9901/tsfile/live/0112_1.m3u8?key=txiptv
-#EXTINF:-1 x-q="1|75|B|8|1|20|community|494|ningxia" tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="8159kbps" x-resolution="1920x1080" group-title="卫视频道",宁夏卫视
+#EXTINF:-1 x-q="1|75|B|8|1|20|community|475|ningxia" tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="8159kbps" x-resolution="1920x1080" group-title="卫视频道",宁夏卫视
 http://183.129.255.66:8480/hls/48/index.m3u8
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|775|ningxia" tvg-id="99" tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",宁夏卫视
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|658|ningxia" tvg-id="99" tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",宁夏卫视
 http://112.109.206.250:9999/rtp/239.255.40.8:8208
-#EXTINF:-1 x-q="1|73|B|8|1|20|community|511|ningxia" tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="5009kbps" x-resolution="1920x1080" group-title="卫视频道",宁夏卫视
+#EXTINF:-1 x-q="1|73|B|8|1|20|community|517|ningxia" tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="6236kbps" x-resolution="1920x1080" group-title="卫视频道",宁夏卫视
+http://110.72.85.118:808/hls/50/index.m3u8
+#EXTINF:-1 x-q="1|73|B|8|1|20|community|771|ningxia" tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="5009kbps" x-resolution="1920x1080" group-title="卫视频道",宁夏卫视
 http://120.198.84.146:9901/tsfile/live/1056_1.m3u8
 #EXTINF:-1 x-q="1|75|B|8|1|20|community|224|ningxia" tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="4028kbps" x-resolution="1920x1080" group-title="卫视频道",宁夏卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nxws
-#EXTINF:-1 x-q="1|75|B|8|1|20|community|135|ningxia" tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="3666kbps" x-resolution="1920x1080" group-title="卫视频道",宁夏卫视
+#EXTINF:-1 x-q="1|75|B|8|1|20|community|101|ningxia" tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="3666kbps" x-resolution="1920x1080" group-title="卫视频道",宁夏卫视
 http://192.151.150.154/live/nxws.m3u8
-#EXTINF:-1 x-q="1|75|B|8|1|20|community|154|ningxia" tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="3666kbps" x-resolution="1920x1080" group-title="卫视频道",宁夏卫视
+#EXTINF:-1 x-q="1|75|B|8|1|20|community|137|ningxia" tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="3666kbps" x-resolution="1920x1080" group-title="卫视频道",宁夏卫视
 http://198.204.228.26/live/nxws.m3u8
-#EXTINF:-1 x-q="1|75|B|8|1|20|community|191|ningxia" tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="3589kbps" x-resolution="1920x1080" group-title="卫视频道",宁夏卫视
+#EXTINF:-1 x-q="1|75|B|8|1|20|community|203|ningxia" tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="3634kbps" x-resolution="1920x1080" group-title="卫视频道",宁夏卫视
 http://38.75.136.137:98/gslb/dsdqpub/nxws.m3u8?auth=testpub
-#EXTINF:-1 x-q="1|73|B|8|1|20|community|501|ningxia" tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="2739kbps" x-resolution="720x576" group-title="卫视频道",宁夏卫视
+#EXTINF:-1 x-q="1|73|B|8|1|20|community|863|ningxia" tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="2739kbps" x-resolution="720x576" group-title="卫视频道",宁夏卫视
 http://120.238.84.45:9901/tsfile/live/1076_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 x-q="1|73|B|8|1|20|community|948|ningxia" tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="2748kbps" x-resolution="720x576" group-title="卫视频道",宁夏卫视
+#EXTINF:-1 x-q="1|73|B|8|1|20|community|736|ningxia" tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="2748kbps" x-resolution="720x576" group-title="卫视频道",宁夏卫视
 http://183.11.239.36:808/hls/106/index.m3u8
-#EXTINF:-1 x-q="1|73|B|8|1|20|community|537|ningxia" tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="2739kbps" x-resolution="1280x720" group-title="卫视频道",宁夏卫视
-http://113.25.252.226:9901/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|796|ningxia" tvg-id="101" tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" x-resolution="1920x1080" group-title="卫视频道",宁夏卫视
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|741|ningxia" tvg-id="101" tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" x-resolution="1920x1080" group-title="卫视频道",宁夏卫视
 http://222.141.133.73:8888/rtp/225.1.4.43:1072
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|505|ningxia" tvg-id="539644" tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="4542kbps" x-resolution="1920x1080" group-title="卫视频道",宁夏卫视
+#EXTINF:-1 x-q="1|65|C|8|0|20|community|1268|ningxia" tvg-id="539644" tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="4542kbps" x-resolution="1920x1080" group-title="卫视频道",宁夏卫视
 http://by4.nty.tv189.cn/tm-ysnxws-4000k.m3u8
-#EXTINF:-1 x-q="1|73|B|8|1|20|community|750|ningxia" tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="2459kbps" x-resolution="1280x720" group-title="卫视频道",宁夏卫视
+#EXTINF:-1 x-q="1|73|B|8|1|20|community|785|ningxia" tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="2459kbps" x-resolution="1280x720" group-title="卫视频道",宁夏卫视
 http://120.198.86.186:9901/tsfile/live/1088_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|811|ningxia" tvg-id="38" tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",宁夏卫视
-http://111.122.65.130:4000/rtp/238.255.2.75:5999
-#EXTINF:-1 x-q="1|73|B|8|1|20|community|850|ningxia" tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="2737kbps" x-resolution="720x576" group-title="卫视频道",宁夏卫视
-http://111.61.236.247:9081/hls/51/index.m3u8
-#EXTINF:-1 x-q="1|67|C|8|1|20|community|2801|ningxia" tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="2185kbps" x-resolution="720x576" group-title="卫视频道",宁夏卫视
+#EXTINF:-1 x-q="1|73|B|8|1|20|community|712|ningxia" tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="2203kbps" x-resolution="720x576" group-title="卫视频道",宁夏卫视
 http://60.13.52.236:65500/newlive/live/hls/46/live.m3u8
-#EXTINF:-1 x-q="1|75|B|7|1|20|community|494|ningxia" tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" x-bitrate="6236kbps" x-resolution="1920x1080" group-title="卫视频道",宁夏卫视
-http://110.72.85.118:808/hls/50/index.m3u8
-#EXTINF:-1 x-q="1|68|C|7|0|20|community|841|ningxia" tvg-id="94" tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",宁夏卫视
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|805|ningxia" tvg-id="94" tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",宁夏卫视
 http://171.213.234.153:8188/udp/239.94.0.96:5140
-#EXTINF:-1 x-q="1|35|D|0|0|1|community|1425|ningxia" tvg-name="宁夏少儿" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/宁夏少儿.png" x-bitrate="2468kbps" x-resolution="1680x750" group-title="少儿动画",宁夏少儿
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|868|ningxia" tvg-id="38" tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",宁夏卫视
+http://111.122.65.130:4000/rtp/238.255.2.75:5999
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|812|ningxia" tvg-id="93" tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",宁夏卫视
+http://171.213.233.137:8188/udp/239.94.0.96:5140
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|659|ningxia" tvg-id="48" tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",宁夏卫视
+http://175.164.191.239:8188/rtp/232.0.0.34:1234
+#EXTINF:-1 x-q="1|35|D|0|0|1|community|1350|ningxia" tvg-name="宁夏少儿" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/宁夏少儿.png" x-bitrate="2468kbps" x-resolution="1680x750" group-title="少儿动画",宁夏少儿
 https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
-#EXTINF:-1 x-q="1|46|D|2|0|1|community|874|ningxia" tvg-name="银川生活频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",银川生活频道
+#EXTINF:-1 x-q="1|50|D|3|0|1|community|906|ningxia" tvg-name="银川生活频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="音乐综艺",银川生活频道
 http://111.113.89.122:2000/rtp/239.121.4.106:8610
-#EXTINF:-1 x-q="1|46|D|2|0|1|community|908|ningxia" tvg-name="宁夏经济频道" x-bitrate="6500kbps" x-resolution="3840x2160" group-title="地方频道",宁夏经济频道
+#EXTINF:-1 x-q="1|38|D|0|0|1|community|919|ningxia" tvg-name="宁夏公共频道" group-title="地方频道",宁夏公共频道
+http://111.113.89.122:2000/rtp/239.121.4.97:8556
+#EXTINF:-1 x-q="1|50|D|3|0|1|community|858|ningxia" tvg-name="宁夏经济频道" x-bitrate="6500kbps" x-resolution="3840x2160" group-title="地方频道",宁夏经济频道
 http://111.113.89.122:2000/rtp/239.121.4.91:8520
-#EXTINF:-1 x-q="1|38|D|0|0|1|community|864|ningxia" tvg-name="宁夏教育频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",宁夏教育频道
+#EXTINF:-1 x-q="1|38|D|0|0|1|community|846|ningxia" tvg-name="宁夏教育频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",宁夏教育频道
 http://111.113.89.122:2000/rtp/239.121.4.200:9184
-#EXTINF:-1 x-q="1|35|D|0|0|1|community|1192|ningxia" tvg-id="胶宁高架银川西路口" tvg-name="胶宁高架银川西路口" x-bitrate="754kbps" x-resolution="1280x720" group-title="其他频道",胶宁高架银川西路口
+#EXTINF:-1 x-q="1|38|D|0|0|1|community|809|ningxia" tvg-name="宁夏文旅频道" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",宁夏文旅频道
+http://111.113.89.122:2000/rtp/239.121.4.93:8532
+#EXTINF:-1 x-q="1|35|D|0|0|1|community|1198|ningxia" tvg-id="胶宁高架银川西路口" tvg-name="胶宁高架银川西路口" x-bitrate="748kbps" x-resolution="1280x720" group-title="其他频道",胶宁高架银川西路口
 https://video10.qtv.com.cn/sxt2/manifest.m3u8
-#EXTINF:-1 x-q="1|38|D|0|0|1|community|827|ningxia" tvg-name="银川文体频道" group-title="其他频道",银川文体频道
+#EXTINF:-1 x-q="1|38|D|0|0|1|community|823|ningxia" tvg-name="银川公共频道" group-title="其他频道",银川公共频道
+http://111.113.89.122:2000/rtp/239.121.4.21:8100
+#EXTINF:-1 x-q="1|38|D|0|0|1|community|846|ningxia" tvg-name="银川文体频道" group-title="其他频道",银川文体频道
 http://111.113.89.122:2000/rtp/239.121.4.22:8106
-#EXTINF:-1 x-q="1|57|D|8|0|1|community|3493|ningxia" tvg-name="宁夏新闻广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/宁夏新闻广播.png" x-bitrate="228kbps" x-resolution="1920x1080" group-title="新闻财经",宁夏新闻广播
+#EXTINF:-1 x-q="1|57|D|8|0|1|community|3504|ningxia" tvg-name="宁夏新闻广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/宁夏新闻广播.png" x-bitrate="228kbps" x-resolution="1920x1080" group-title="新闻财经",宁夏新闻广播
 http://satellitepull.cnr.cn/live/wxnxxwgb/playlist.m3u8
-#EXTINF:-1 x-q="1|44|D|1|0|1|community|12|ningxia" tvg-name="宁夏新闻广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/宁夏新闻广播.png" x-bitrate="224kbps" x-resolution="1920x1080" group-title="新闻财经",宁夏新闻广播
+#EXTINF:-1 x-q="1|40|D|2|0|1|community|3503|ningxia" tvg-name="宁夏新闻广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/宁夏新闻广播.png" x-bitrate="224kbps" x-resolution="1920x1080" group-title="新闻财经",宁夏新闻广播
 https://satellitepull.cnr.cn/live/wxnxxwgb/playlist.m3u8
-#EXTINF:-1 x-q="1|62|C|8|0|2|community|2997|ningxia" tvg-name="宁夏音乐广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/宁夏音乐广播.png" x-bitrate="226kbps" x-resolution="1920x1080" group-title="音乐综艺",宁夏音乐广播
+#EXTINF:-1 x-q="1|42|D|1|0|1|community|642|ningxia" tvg-name="宁夏音乐 FM104.7" group-title="音乐综艺",宁夏音乐 FM104.7
+http://live.xmcdn.com/live/1878/64.m3u8
+#EXTINF:-1 x-q="1|62|C|8|0|2|community|2998|ningxia" tvg-name="宁夏音乐广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/宁夏音乐广播.png" x-bitrate="226kbps" x-resolution="1920x1080" group-title="音乐综艺",宁夏音乐广播
 http://satellitepull.cnr.cn/live/wxnxyygb/playlist.m3u8
-#EXTINF:-1 x-q="1|49|D|1|0|2|community|8|ningxia" tvg-name="宁夏音乐广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/宁夏音乐广播.png" x-bitrate="220kbps" group-title="音乐综艺",宁夏音乐广播
+#EXTINF:-1 x-q="1|45|D|2|0|2|community|3501|ningxia" tvg-name="宁夏音乐广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/宁夏音乐广播.png" x-bitrate="221kbps" group-title="音乐综艺",宁夏音乐广播
 https://satellitepull.cnr.cn/live/wxnxyygb/playlist.m3u8
-#EXTINF:-1 x-q="1|37|D|0|0|2|community|4314|ningxia" tvg-name="宁夏音乐广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/宁夏音乐广播.png" x-bitrate="140kbps" group-title="音乐综艺",宁夏音乐广播
+#EXTINF:-1 x-q="1|37|D|0|0|2|community|4878|ningxia" tvg-name="宁夏音乐广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/宁夏音乐广播.png" x-bitrate="140kbps" group-title="音乐综艺",宁夏音乐广播
 https://radio.0472.org/?id=1701
-#EXTINF:-1 x-q="1|32|D|0|0|1|community|3431|ningxia" tvg-name="宁夏交通广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/宁夏交通广播.png" x-bitrate="128kbps" group-title="地方频道",宁夏交通广播
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|2937|ningxia" tvg-name="宁夏交通广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/宁夏交通广播.png" x-bitrate="128kbps" group-title="地方频道",宁夏交通广播
 https://radio.0472.org/?id=1152
-#EXTINF:-1 x-q="1|60|C|8|0|1|community|1283|ningxia" tvg-name="宁西亚-NingsiaTrafficRadio" group-title="地方频道",宁夏交通广播 FM98.4
+#EXTINF:-1 x-q="1|63|C|8|0|1|community|974|ningxia" tvg-name="宁西亚-NingsiaTrafficRadio" group-title="地方频道",宁夏交通广播 FM98.4
 http://ls.qingting.fm/live/1840.m3u8
-#EXTINF:-1 x-q="1|32|D|0|0|1|community|3326|ningxia" tvg-name="中国交通广播（宁夏）" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/中国交通广播（宁夏）.png" x-bitrate="132kbps" group-title="地方频道",中国交通广播（宁夏）
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|3360|ningxia" tvg-name="中国交通广播（宁夏）" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/中国交通广播（宁夏）.png" x-bitrate="132kbps" group-title="地方频道",中国交通广播（宁夏）
 https://radio.0472.org/?id=750
