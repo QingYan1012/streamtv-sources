@@ -1,178 +1,222 @@
 #EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/qinghai.m3u"
-#EXTINF:-1 x-q="1|45|D|0|1|2|community|1005|qinghai" tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86%E5%A4%AE%E8%A7%86%E9%A2%91.png" x-bitrate="4113kbps" x-resolution="1920x1080" group-title="央视频道",青海卫视【央视频】
-http://119.3.157.228:1905/relay/ysp-qhws.m3u8
-#EXTINF:-1 x-q="1|48|D|0|1|2|community|884|qinghai" tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86%E5%A4%AE%E8%A7%86%E9%A2%91.png" x-bitrate="3148kbps" x-resolution="1920x1080" group-title="央视频道",青海卫视【央视频】
-http://1.14.201.195:1905/relay/ysp-qhws.m3u8
-#EXTINF:-1 x-q="1|73|B|8|1|20|community|784|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",安多卫视
+#EXTINF:-1 x-q="1|40|D|0|1|1|community|1898|qinghai" tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86%E5%A4%AE%E8%A7%86.png" x-bitrate="2644kbps" x-resolution="1920x1080" group-title="央视频道",青海卫视【央视】
+http://115.29.242.38:9008/relay/ysp-qhws.m3u8
+#EXTINF:-1 x-q="1|73|B|8|1|20|community|746|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",安多卫视
 http://171.213.181.190:4022/udp/239.94.0.110:5140
-#EXTINF:-1 x-q="1|73|B|8|1|20|community|813|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="卫视频道",安多卫视
+#EXTINF:-1 x-q="1|73|B|8|1|20|community|759|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="卫视频道",安多卫视
 http://171.213.220.79:8188/udp/239.94.0.110:5140
-#EXTINF:-1 x-q="1|75|B|8|1|20|community|458|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" x-bitrate="5891kbps" x-resolution="1920x1080" group-title="卫视频道",安多卫视
-http://110.72.85.118:808/hls/4/index.m3u8
-#EXTINF:-1 x-q="1|73|B|8|1|20|community|806|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",安多卫视
-http://pp.ydcb.top:40000/udp/239.94.0.110:5140
-#EXTINF:-1 x-q="1|73|B|8|1|20|community|614|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" x-bitrate="4560kbps" x-resolution="1920x1080" group-title="卫视频道",安多卫视
-http://39.164.143.66:13994/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 x-q="1|73|B|8|1|20|community|762|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",安多卫视
+#EXTINF:-1 x-q="1|73|B|8|1|20|community|949|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",安多卫视
 http://171.213.229.39:8188/udp/239.94.0.110:5140
-#EXTINF:-1 x-q="1|56|D|2|1|20|community|728|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",安多卫视
+#EXTINF:-1 x-q="1|75|B|8|1|20|community|438|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" x-bitrate="5891kbps" x-resolution="1920x1080" group-title="卫视频道",安多卫视
+http://110.72.85.118:808/hls/4/index.m3u8
+#EXTINF:-1 x-q="1|73|B|8|1|20|community|753|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",安多卫视
+http://pp.ydcb.top:40000/udp/239.94.0.110:5140
+#EXTINF:-1 x-q="1|70|B|8|1|20|community|1642|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" x-bitrate="4560kbps" x-resolution="1920x1080" group-title="卫视频道",安多卫视
+http://39.164.143.66:13994/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 x-q="1|60|C|3|1|20|community|727|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",安多卫视
 http://171.213.215.28:8188/udp/239.94.0.110:5140
-#EXTINF:-1 x-q="1|56|D|2|1|20|community|776|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",安多卫视
+#EXTINF:-1 x-q="1|60|C|3|1|20|community|757|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",安多卫视
 http://c.qrjcwy.eu.org:8099/udp/232.0.0.236:9368
-#EXTINF:-1 x-q="1|52|D|1|1|20|community|749|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",安多卫视
-http://171.213.239.151:8188/udp/239.94.0.110:5140
-#EXTINF:-1 x-q="1|52|D|1|1|20|community|764|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",安多卫视
+#EXTINF:-1 x-q="1|56|D|2|1|20|community|720|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",安多卫视
 http://119.6.178.13:8188/rtp/239.0.0.109:5140
-#EXTINF:-1 x-q="1|52|D|1|1|20|community|799|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",安多卫视
+#EXTINF:-1 x-q="1|56|D|2|1|20|community|868|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="卫视频道",安多卫视
 http://171.213.234.153:8188/udp/239.94.0.110:5140
-#EXTINF:-1 x-q="1|52|D|1|1|20|community|787|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",安多卫视
+#EXTINF:-1 x-q="1|56|D|2|1|20|community|961|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",安多卫视
+http://171.213.239.151:8188/udp/239.94.0.110:5140
+#EXTINF:-1 x-q="1|56|D|2|1|20|community|737|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",安多卫视
 http://ddns.55682750.xyz:18888/udp/239.94.0.110:5140
-#EXTINF:-1 x-q="1|52|D|1|1|20|community|769|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" x-resolution="720x576" group-title="卫视频道",安多卫视
+#EXTINF:-1 x-q="1|50|D|2|1|20|community|2165|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" x-resolution="720x576" group-title="卫视频道",安多卫视
 http://171.213.233.137:8188/udp/239.94.0.110:5140
-#EXTINF:-1 x-q="1|52|D|1|1|20|community|744|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",安多卫视
-http://fb4wd00001.f3322.net:1111/rtp/232.0.0.105:1234
-#EXTINF:-1 x-q="1|48|D|0|1|20|community|830|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",安多卫视
-http://171.213.154.3:4022/udp/239.94.0.110:5140
-#EXTINF:-1 x-q="1|45|D|0|1|20|community|1143|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" x-resolution="720x576" group-title="卫视频道",安多卫视
-http://171.213.151.251:4022/udp/239.94.0.110:5140
-#EXTINF:-1 x-q="1|45|D|0|1|20|community|1883|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",安多卫视
+#EXTINF:-1 x-q="1|53|D|1|1|20|community|153|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" x-bitrate="4000kbps" x-resolution="1280x720" group-title="卫视频道",安多卫视
+https://epg.pw/stream/8e4f0385cec55d0651e098bc548a52dd8948995d4c052205c8667df425adb6c9.m3u8
+#EXTINF:-1 x-q="1|48|D|0|1|20|community|714|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",安多卫视
 http://171.213.213.145:8188/udp/239.94.0.110:5140
-#EXTINF:-1 x-q="1|42|D|0|1|20|community|2332|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",安多卫视
+#EXTINF:-1 x-q="1|48|D|0|1|20|community|765|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",安多卫视
 http://171.213.239.172:8188/udp/239.94.0.110:5140
-#EXTINF:-1 x-q="1|45|D|0|1|20|community|1502|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",安多卫视
-http://s.zssss.eu.org:888/udp/239.94.0.110:5140
-#EXTINF:-1 x-q="1|42|D|0|1|20|community|2568|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",安多卫视
+#EXTINF:-1 x-q="1|48|D|0|1|20|community|811|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",安多卫视
+http://171.213.154.3:4022/udp/239.94.0.110:5140
+#EXTINF:-1 x-q="1|48|D|0|1|20|community|894|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" x-bitrate="2129kbps" x-resolution="1920x1080" group-title="卫视频道",安多卫视
+http://39.108.121.82:7004/relay/qinghai-amdo.m3u8
+#EXTINF:-1 x-q="1|48|D|0|1|20|community|776|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",安多卫视
 http://171.213.144.15:4022/udp/239.94.0.110:5140
-#EXTINF:-1 x-q="1|32|D|0|0|1|community|2574|qinghai" tvg-name="青海安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" x-bitrate="1860kbps" x-resolution="720x576" group-title="卫视频道",青海安多卫视
-http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=fff9a07744b75d2df22bfb92851d89
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|727|qinghai" tvg-id="61" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视
-http://27.223.9.202:4001/rtp/239.253.254.195:8000
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|797|qinghai" tvg-id="115" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视
-http://171.213.181.190:4022/udp/239.94.0.95:5140
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|884|qinghai" tvg-id="97" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视
-http://39.77.161.195:4002/rtp/239.253.254.195:8000
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|769|qinghai" tvg-id="17" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视
-http://171.213.233.137:8188/udp/239.94.0.95:5140
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|882|qinghai" tvg-id="45" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视
-http://144.255.36.236:8288/udp/239.21.2.51:5002
-#EXTINF:-1 x-q="1|65|C|8|0|20|community|1427|qinghai" tvg-id="41" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视
-http://1.192.243.95:8188/rtp/239.16.20.101:11010
-#EXTINF:-1 x-q="1|65|C|8|0|20|community|1787|qinghai" tvg-id="15" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视
-http://171.213.234.153:8188/udp/239.94.0.95:5140
-#EXTINF:-1 x-q="1|75|B|8|1|20|community|184|qinghai" tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视
-http://107.150.60.122/live/qhws.m3u8
-#EXTINF:-1 x-q="1|75|B|8|1|20|community|254|qinghai" tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=qhws
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|666|qinghai" tvg-id="118" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视
+#EXTINF:-1 x-q="1|48|D|0|1|20|community|803|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",安多卫视
+http://220.167.170.224:4000/rtp/239.120.1.40:8214
+#EXTINF:-1 x-q="1|54|D|1|1|7|community|402|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86%E9%9D%92%E6%B5%B7.png" x-bitrate="2104kbps" x-resolution="1920x1080" group-title="卫视频道",安多卫视【青海】
+http://45.114.109.132:1905/relay/qinghai-amdo.m3u8
+#EXTINF:-1 x-q="1|54|D|1|1|7|community|433|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86%E9%9D%92%E6%B5%B7.png" x-bitrate="2124kbps" x-resolution="1920x1080" group-title="卫视频道",安多卫视【青海】
+http://201.5.97.247:1905/relay/qinghai-amdo.m3u8
+#EXTINF:-1 x-q="1|52|D|1|1|7|community|611|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86%E9%9D%92%E6%B5%B7.png" x-bitrate="2124kbps" x-resolution="1920x1080" group-title="卫视频道",安多卫视【青海】
+http://106.54.17.86:1905/relay/qinghai-amdo.m3u8
+#EXTINF:-1 x-q="1|45|D|0|1|7|community|1175|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86%E9%9D%92%E6%B5%B7.png" x-bitrate="2124kbps" x-resolution="1920x1080" group-title="卫视频道",安多卫视【青海】
+http://1.14.201.195:1905/relay/qinghai-amdo.m3u8
+#EXTINF:-1 x-q="1|45|D|0|1|7|community|1936|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86%E9%9D%92%E6%B5%B7.png" x-bitrate="2124kbps" x-resolution="1920x1080" group-title="卫视频道",安多卫视【青海】
+http://116.230.255.241:4010/relay/qinghai-amdo.m3u8
+#EXTINF:-1 x-q="1|42|D|0|1|7|community|4160|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86%E9%9D%92%E6%B5%B7.png" x-bitrate="2104kbps" x-resolution="1920x1080" group-title="卫视频道",安多卫视【青海】
+http://114.66.28.184:28804/relay/qinghai-amdo.m3u8
+#EXTINF:-1 x-q="1|42|D|0|1|7|community|4803|qinghai" tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86%E9%9D%92%E6%B5%B7.png" x-bitrate="2130kbps" x-resolution="1920x1080" group-title="卫视频道",安多卫视【青海】
+http://ytwwtp.vicp.net:1905/relay/qinghai-amdo.m3u8
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|675|qinghai" tvg-id="118" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视
 http://39.77.162.51:4002/rtp/239.253.254.195:8000
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|678|qinghai" tvg-id="130" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|758|qinghai" tvg-id="17" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视
+http://171.213.233.137:8188/udp/239.94.0.95:5140
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|774|qinghai" tvg-id="45" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视
+http://144.255.36.236:8288/udp/239.21.2.51:5002
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|954|qinghai" tvg-id="115" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视
+http://171.213.181.190:4022/udp/239.94.0.95:5140
+#EXTINF:-1 x-q="1|65|C|8|0|20|community|1053|qinghai" tvg-id="97" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视
+http://39.77.161.195:4002/rtp/239.253.254.195:8000
+#EXTINF:-1 x-q="1|65|C|8|0|20|community|1249|qinghai" tvg-id="61" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视
+http://27.223.9.202:4001/rtp/239.253.254.195:8000
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|750|qinghai" tvg-id="41" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视
+http://1.192.243.95:8188/rtp/239.16.20.101:11010
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|709|qinghai" tvg-id="15" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视
+http://171.213.234.153:8188/udp/239.94.0.95:5140
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|713|qinghai" tvg-id="62" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视
+http://175.164.191.239:8188/rtp/232.0.0.101:1234
+#EXTINF:-1 x-q="1|75|B|8|1|20|community|151|qinghai" tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视
+http://107.150.60.122/live/qhws.m3u8
+#EXTINF:-1 x-q="1|75|B|8|1|20|community|212|qinghai" tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=qhws
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|924|qinghai" tvg-id="130" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视
 http://39.77.160.254:4002/rtp/239.253.254.195:8000
-#EXTINF:-1 x-q="1|75|B|8|1|20|community|144|qinghai" tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="3910kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视
+#EXTINF:-1 x-q="1|75|B|8|1|20|community|121|qinghai" tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="3910kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视
 http://192.151.150.154/live/qhws.m3u8
-#EXTINF:-1 x-q="1|75|B|8|1|20|community|177|qinghai" tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="3523kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视
+#EXTINF:-1 x-q="1|75|B|8|1|20|community|163|qinghai" tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="3523kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视
 http://38.75.136.137:98/gslb/dsdqbv/qhws.m3u8?auth=test20251009
-#EXTINF:-1 x-q="1|75|B|8|1|20|community|350|qinghai" tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="3644kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视
+#EXTINF:-1 x-q="1|75|B|8|1|20|community|383|qinghai" tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="3644kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视
 http://45.192.97.170:8880/play/1879.m3u8
-#EXTINF:-1 x-q="1|75|B|8|1|20|community|164|qinghai" tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="3315kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视
+#EXTINF:-1 x-q="1|75|B|8|1|20|community|156|qinghai" tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="3315kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视
 http://198.204.228.26/live/qhws.m3u8
-#EXTINF:-1 x-q="1|73|B|8|1|20|community|736|qinghai" tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="2749kbps" x-resolution="720x576" group-title="卫视频道",青海卫视
-http://113.25.252.226:9901/tsfile/live/1043_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 x-q="1|70|B|8|1|20|community|1358|qinghai" tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="2773kbps" x-resolution="720x576" group-title="卫视频道",青海卫视
+#EXTINF:-1 x-q="1|75|B|8|1|20|community|497|qinghai" tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="2773kbps" x-resolution="720x576" group-title="卫视频道",青海卫视
 http://120.238.84.45:9901/tsfile/live/1073_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 x-q="1|70|B|8|0|20|community|468|qinghai" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="4418kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视
+#EXTINF:-1 x-q="1|73|B|8|1|20|community|904|qinghai" tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="2749kbps" x-resolution="720x576" group-title="卫视频道",青海卫视
+http://113.25.252.226:9901/tsfile/live/1043_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|655|qinghai" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" x-bitrate="4418kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视
 http://by4.nty.tv189.cn/live/tm-dxqhaiws-4000k.m3u8
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|760|qinghai" tvg-id="119" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",青海卫视
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|638|qinghai" tvg-id="119" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",青海卫视
 http://112.109.206.250:9999/rtp/239.255.40.15:8208
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|925|qinghai" tvg-id="6" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",青海卫视
-http://220.169.100.41:10087/udp/239.76.254.132:9000
-#EXTINF:-1 x-q="1|42|D|0|1|3|community|2232|qinghai" tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86%E9%9D%92%E6%B5%B7.png" x-bitrate="2130kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视【青海】
+#EXTINF:-1 x-q="1|54|D|1|1|7|community|381|qinghai" tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86%E9%9D%92%E6%B5%B7.png" x-bitrate="2127kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视【青海】
+http://201.5.97.247:1905/relay/qinghai-qhws.m3u8
+#EXTINF:-1 x-q="1|45|D|0|1|7|community|1035|qinghai" tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86%E9%9D%92%E6%B5%B7.png" x-bitrate="2224kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视【青海】
+http://45.114.109.132:1905/relay/qinghai-qhws.m3u8
+#EXTINF:-1 x-q="1|45|D|0|1|7|community|1043|qinghai" tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86%E9%9D%92%E6%B5%B7.png" x-bitrate="2127kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视【青海】
+http://106.54.17.86:1905/relay/qinghai-qhws.m3u8
+#EXTINF:-1 x-q="1|42|D|0|1|7|community|3014|qinghai" tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86%E9%9D%92%E6%B5%B7.png" x-bitrate="2127kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视【青海】
+http://116.230.255.241:4010/relay/qinghai-qhws.m3u8
+#EXTINF:-1 x-q="1|42|D|0|1|7|community|4201|qinghai" tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86%E9%9D%92%E6%B5%B7.png" x-bitrate="2130kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视【青海】
 http://43.155.30.104:31524/relay/qinghai-qhws.m3u8
-#EXTINF:-1 x-q="1|42|D|0|1|3|community|4577|qinghai" tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86%E9%9D%92%E6%B5%B7.png" x-bitrate="2130kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视【青海】
-http://1.14.201.195:1905/relay/qinghai-qhws.m3u8
-#EXTINF:-1 x-q="1|42|D|0|1|3|community|5468|qinghai" tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86%E9%9D%92%E6%B5%B7.png" x-bitrate="2130kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视【青海】
-http://ytwwtp.vicp.net:1905/relay/qinghai-qhws.m3u8
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|735|shanghai" tvg-name="上海东方财经" tvg-logo="https://live.fanmingming.cn/tv/上海东方财经.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
+#EXTINF:-1 x-q="1|42|D|0|1|7|community|4278|qinghai" tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86%E9%9D%92%E6%B5%B7.png" x-bitrate="2095kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视【青海】
+http://114.66.28.184:28804/relay/qinghai-qhws.m3u8
+#EXTINF:-1 x-q="1|42|D|0|1|7|community|4711|qinghai" tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86%E9%9D%92%E6%B5%B7.png" x-bitrate="2224kbps" x-resolution="1920x1080" group-title="卫视频道",青海卫视【青海】
+http://119.3.157.228:1905/relay/qinghai-qhws.m3u8
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|666|shanghai" tvg-name="上海东方财经" tvg-logo="https://live.fanmingming.cn/tv/上海东方财经.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
 http://117.9.44.54:8188/rtp/225.1.1.247:5002
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|755|shanghai" tvg-name="上海东方财经" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/东方财经.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
-http://117.9.45.2:4022/rtp/225.1.1.247:5002
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|767|shanghai" tvg-name="上海东方财经" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/东方财经.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
-http://39.77.156.13:4002/rtp/239.253.254.94:8000
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|677|shanghai" tvg-name="上海东方财经" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/东方财经.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|701|shanghai" tvg-name="上海东方财经" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/东方财经.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
 http://39.77.162.51:4002/rtp/239.253.254.94:8000
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|810|shanghai" tvg-name="上海东方财经" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/东方财经.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
-http://39.77.158.102:4002/rtp/239.253.254.94:8000
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|825|shanghai" tvg-id="上海东方财经" tvg-name="上海东方财经" tvg-logo="https://live.fanmingming.cn/tv/上海东方财经.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
-http://60.30.67.45:8834/rtp/225.1.1.247:5002
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|789|shanghai" tvg-name="上海东方财经" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/东方财经.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|726|shanghai" tvg-name="上海东方财经" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/东方财经.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
+http://39.77.156.13:4002/rtp/239.253.254.94:8000
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|702|shanghai" tvg-name="上海东方财经" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/东方财经.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
 http://118.79.113.114:6000/rtp/226.0.2.76:8520
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|816|shanghai" tvg-name="上海东方财经" tvg-logo="https://live.fanmingming.cn/tv/上海东方财经.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|765|shanghai" tvg-id="上海东方财经" tvg-name="上海东方财经" tvg-logo="https://live.fanmingming.cn/tv/上海东方财经.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
+http://60.30.67.45:8834/rtp/225.1.1.247:5002
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|790|shanghai" tvg-name="上海东方财经" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/东方财经.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
+http://39.77.158.102:4002/rtp/239.253.254.94:8000
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|734|shanghai" tvg-name="上海东方财经" tvg-logo="https://live.fanmingming.cn/tv/上海东方财经.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
 http://223.8.181.226:8066/udp/239.1.1.85:8085
-#EXTINF:-1 x-q="1|80|A|8|0|20|community|820|shanghai|||||corrupt" tvg-id="上海东方财经" tvg-name="上海东方财经" tvg-logo="https://live.fanmingming.cn/tv/上海东方财经.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
-http://124.165.232.26:8083/rtp/226.0.2.76:8520
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|884|shanghai" tvg-name="上海东方财经" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/东方财经.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
-http://220.169.100.41:10087/udp/239.76.254.69:9000
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|965|shanghai" tvg-name="上海东方财经" tvg-logo="https://live.fanmingming.cn/tv/上海东方财经.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|763|shanghai" tvg-name="上海东方财经" tvg-logo="https://live.fanmingming.cn/tv/上海东方财经.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
 http://220.169.109.72:802/udp/239.76.254.69:9000
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|778|shanghai" tvg-name="上海东方财经" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/东方财经.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|845|shanghai" tvg-id="上海东方财经" tvg-name="上海东方财经" tvg-logo="https://live.fanmingming.cn/tv/上海东方财经.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
+http://124.165.232.26:8083/rtp/226.0.2.76:8520
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|827|shanghai" tvg-name="上海东方财经" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/东方财经.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
+http://220.169.100.41:10087/udp/239.76.254.69:9000
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|690|shanghai" tvg-name="上海东方财经" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/东方财经.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
 http://111.226.232.87:10010/rtp/239.254.201.181:7214
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|754|shanghai" tvg-name="上海东方财经" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/东方财经.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
-http://rhfwily.synology.me:4022/rtp/233.50.200.177:5140
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|842|shanghai" tvg-name="上海东方财经" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/东方财经.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
+#EXTINF:-1 x-q="1|65|C|8|0|20|community|1309|shanghai" tvg-name="上海东方财经" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/东方财经.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
 http://27.223.9.202:4001/rtp/239.253.254.94:8000
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|787|shanghai" tvg-name="上海东方财经" tvg-logo="https://live.fanmingming.cn/tv/上海东方财经.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
-http://39.77.161.195:4002/rtp/239.253.254.94:8000
-#EXTINF:-1 x-q="1|70|B|8|0|20|community|241|shanghai" tvg-name="上海东方财经" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E6%96%B9%E8%B4%A2%E7%BB%8F.png" x-bitrate="3492kbps" x-resolution="1280x720" group-title="新闻财经",上海东方财经
-http://sagrad.org:8181/3m1080p/dfcj.m3u8
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|717|shanghai" tvg-name="上海东方财经" tvg-logo="https://live.fanmingming.cn/tv/上海东方财经.png" group-title="新闻财经",上海东方财经
-http://117.8.142.28:8834/rtp/225.1.1.247:5002
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|821|shanghai" tvg-name="上海东方财经" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/东方财经.png" group-title="新闻财经",上海东方财经
-http://118.79.7.3:6000/rtp/226.0.2.76:8520
-#EXTINF:-1 x-q="1|62|C|8|0|20|community|2574|shanghai" tvg-name="上海东方财经" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/东方财经.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|731|shanghai" tvg-name="上海东方财经" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/东方财经.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
 http://1.192.243.95:8188/rtp/239.16.20.64:10640
-#EXTINF:-1 x-q="1|62|C|8|0|20|community|3583|shanghai" tvg-name="上海东方财经" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/东方财经.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|705|shanghai" tvg-name="上海东方财经" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/东方财经.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
+http://rhfwily.synology.me:4022/rtp/233.50.200.177:5140
+#EXTINF:-1 x-q="1|70|B|8|0|20|community|149|shanghai" tvg-name="上海东方财经" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%9C%E6%96%B9%E8%B4%A2%E7%BB%8F.png" x-bitrate="3492kbps" x-resolution="1280x720" group-title="新闻财经",上海东方财经
+http://sagrad.org:8181/3m1080p/dfcj.m3u8
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|859|shanghai" tvg-name="上海东方财经" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/东方财经.png" group-title="新闻财经",上海东方财经
+http://118.79.7.3:6000/rtp/226.0.2.76:8520
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|686|shanghai" tvg-name="上海东方财经" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/东方财经.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
 http://112.225.12.74:22222/rtp/239.253.254.94:8000
-#EXTINF:-1 x-q="1|32|D|0|0|1|community|3429|qinghai" tvg-name="西宁新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/西宁新闻综合.png" group-title="新闻财经",西宁新闻综合
-http://220.167.170.224:4000/rtp/239.120.1.249:9444
-#EXTINF:-1 x-q="1|32|D|0|0|1|community|5320|qinghai" tvg-id="青海经济生活" tvg-name="青海经济生活" tvg-logo="http://201.5.97.247:1905/logo-pack/%E9%9D%92%E6%B5%B7%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png?v=b9476cdd92" x-bitrate="2150kbps" x-resolution="1920x1080" group-title="音乐综艺",青海经济生活【青海】
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|677|shanghai" tvg-name="上海东方财经" tvg-logo="https://live.fanmingming.cn/tv/上海东方财经.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
+http://39.77.160.254:4002/rtp/239.253.254.94:8000
+#EXTINF:-1 x-q="1|68|C|7|0|20|community|782|shanghai" tvg-name="上海东方财经" tvg-logo="https://live.fanmingming.cn/tv/上海东方财经.png" group-title="新闻财经",上海东方财经
+http://60.163.19.158:8188/rtp/233.50.200.177:5140
+#EXTINF:-1 x-q="1|65|C|7|0|20|community|1393|shanghai" tvg-name="上海东方财经" tvg-logo="https://live.fanmingming.cn/tv/上海东方财经.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",上海东方财经
+http://183.165.36.152:4022/rtp/238.1.78.73:6456
+#EXTINF:-1 x-q="1|43|D|0|0|4|community|957|qinghai" tvg-id="青海经济生活" tvg-name="青海经济生活" tvg-logo="http://114.66.28.184:28804/logo-pack/%E9%9D%92%E6%B5%B7%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png?v=b9476cdd92" x-bitrate="2135kbps" x-resolution="1920x1080" group-title="音乐综艺",青海经济生活【青海】
+http://114.66.28.184:28804/relay/qinghai-qhsh.m3u8
+#EXTINF:-1 x-q="1|40|D|0|0|4|community|1177|qinghai" tvg-id="青海经济生活" tvg-name="青海经济生活" tvg-logo="http://45.114.109.132:1905/logo-pack/%E9%9D%92%E6%B5%B7%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png?v=b9476cdd92" x-bitrate="2135kbps" x-resolution="1920x1080" group-title="音乐综艺",青海经济生活【青海】
+http://45.114.109.132:1905/relay/qinghai-qhsh.m3u8
+#EXTINF:-1 x-q="1|37|D|0|0|4|community|2370|qinghai" tvg-id="青海经济生活" tvg-name="青海经济生活" tvg-logo="http://119.3.157.228:1905/logo-pack/%E9%9D%92%E6%B5%B7%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png?v=b9476cdd92" x-bitrate="2114kbps" x-resolution="1920x1080" group-title="音乐综艺",青海经济生活【青海】
+http://119.3.157.228:1905/relay/qinghai-qhsh.m3u8
+#EXTINF:-1 x-q="1|37|D|0|0|4|community|5396|qinghai" tvg-id="青海经济生活" tvg-name="青海经济生活" tvg-logo="http://201.5.97.247:1905/logo-pack/%E9%9D%92%E6%B5%B7%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png?v=b9476cdd92" x-bitrate="2150kbps" x-resolution="1920x1080" group-title="音乐综艺",青海经济生活【青海】
 http://201.5.97.247:1905/relay/qinghai-qhsh.m3u8
-#EXTINF:-1 x-q="1|40|D|0|1|1|community|1604|qinghai" tvg-id="青海都市" tvg-name="青海都市" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/青海都市.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",青海都市
+#EXTINF:-1 x-q="1|48|D|0|1|2|community|727|qinghai" tvg-id="青海都市" tvg-name="青海都市" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/青海都市.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",青海都市
 http://220.167.170.224:4000/rtp/239.120.1.41:8220
-#EXTINF:-1 x-q="1|38|D|0|0|1|community|901|qinghai" tvg-name="青海油田" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",青海油田
+#EXTINF:-1 x-q="1|48|D|0|1|2|community|727|qinghai" tvg-id="青海都市" tvg-name="青海都市" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/青海都市.png" x-bitrate="2317kbps" x-resolution="1920x1080" group-title="地方频道",青海都市
+http://39.108.121.82:7004/relay/qinghai-qhds.m3u8
+#EXTINF:-1 x-q="1|54|D|1|1|6|community|424|qinghai" tvg-id="青海都市" tvg-name="青海都市" tvg-logo="http://201.5.97.247:1905/logo-pack/%E9%9D%92%E6%B5%B7%E9%83%BD%E5%B8%82.png?v=a1815121a2" x-bitrate="2358kbps" x-resolution="1920x1080" group-title="地方频道",青海都市【青海】
+http://201.5.97.247:1905/relay/qinghai-qhds.m3u8
+#EXTINF:-1 x-q="1|48|D|0|1|6|community|773|qinghai" tvg-id="青海都市" tvg-name="青海都市" tvg-logo="http://1.14.201.195:1905/logo-pack/%E9%9D%92%E6%B5%B7%E9%83%BD%E5%B8%82.png?v=a1815121a2" x-bitrate="2358kbps" x-resolution="1920x1080" group-title="地方频道",青海都市【青海】
+http://1.14.201.195:1905/relay/qinghai-qhds.m3u8
+#EXTINF:-1 x-q="1|48|D|0|1|6|community|817|qinghai" tvg-id="青海都市" tvg-name="青海都市" tvg-logo="http://45.114.109.132:1905/logo-pack/%E9%9D%92%E6%B5%B7%E9%83%BD%E5%B8%82.png?v=a1815121a2" x-bitrate="2350kbps" x-resolution="1920x1080" group-title="地方频道",青海都市【青海】
+http://45.114.109.132:1905/relay/qinghai-qhds.m3u8
+#EXTINF:-1 x-q="1|48|D|0|1|6|community|871|qinghai" tvg-id="青海都市" tvg-name="青海都市" tvg-logo="http://114.66.28.184:28804/logo-pack/%E9%9D%92%E6%B5%B7%E9%83%BD%E5%B8%82.png?v=a1815121a2" x-bitrate="2366kbps" x-resolution="1920x1080" group-title="地方频道",青海都市【青海】
+http://114.66.28.184:28804/relay/qinghai-qhds.m3u8
+#EXTINF:-1 x-q="1|42|D|0|1|6|community|3105|qinghai" tvg-id="青海都市" tvg-name="青海都市" tvg-logo="http://119.3.157.228:1905/logo-pack/%E9%9D%92%E6%B5%B7%E9%83%BD%E5%B8%82.png?v=a1815121a2" x-bitrate="2350kbps" x-resolution="1920x1080" group-title="地方频道",青海都市【青海】
+http://119.3.157.228:1905/relay/qinghai-qhds.m3u8
+#EXTINF:-1 x-q="1|42|D|0|1|6|community|5236|qinghai" tvg-id="青海都市" tvg-name="青海都市" tvg-logo="http://116.230.255.241:4010/logo-pack/%E9%9D%92%E6%B5%B7%E9%83%BD%E5%B8%82.png?v=a1815121a2" x-bitrate="2393kbps" x-resolution="1920x1080" group-title="地方频道",青海都市【青海】
+http://116.230.255.241:4010/relay/qinghai-qhds.m3u8
+#EXTINF:-1 x-q="1|43|D|0|1|1|community|806|qinghai" tvg-id="青海经视" tvg-name="青海经视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/青海经视.png" group-title="地方频道",青海经视
+http://220.167.170.224:4000/rtp/239.120.1.42:8226
+#EXTINF:-1 x-q="1|38|D|0|0|1|community|868|qinghai" tvg-name="青海油田" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",青海油田
 http://220.167.170.224:4000/rtp/239.120.1.144:8416
-#EXTINF:-1 x-q="1|65|C|8|0|8|community|1425|shanghai" tvg-name="上海东方影视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/上海东方影视.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",上海东方影视
-http://shenhua.asuscomm.com:8888/rtp/233.18.204.4:5140
-#EXTINF:-1 x-q="1|70|B|8|0|8|community|162|shanghai" tvg-name="上海东方影视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/上海东方影视.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",上海东方影视
-http://173.208.212.130:8181/1080p/shdsjhd.m3u8
-#EXTINF:-1 x-q="1|70|B|8|0|8|community|196|shanghai" tvg-name="上海东方影视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/上海东方影视.png" x-bitrate="4619kbps" x-resolution="1920x1080" group-title="地方频道",上海东方影视
-http://204.12.221.218:8181/3m1080p/shdsjhd.m3u8
-#EXTINF:-1 x-q="1|70|B|8|0|8|community|178|shanghai" tvg-name="上海东方影视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/上海东方影视.png" x-bitrate="4482kbps" x-resolution="1920x1080" group-title="地方频道",上海东方影视
-http://192.151.150.154/live/shdsjhd.m3u8
-#EXTINF:-1 x-q="1|70|B|8|0|8|community|111|shanghai" tvg-name="上海东方影视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/上海东方影视.png" x-bitrate="4380kbps" x-resolution="1920x1080" group-title="地方频道",上海东方影视
-http://198.204.228.26/live/shdsjhd.m3u8
-#EXTINF:-1 x-q="1|65|C|7|0|8|community|1091|shanghai" tvg-name="上海东方影视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/上海东方影视.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="地方频道",上海东方影视
+#EXTINF:-1 x-q="1|68|C|8|0|8|community|686|shanghai" tvg-name="上海东方影视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/上海东方影视.png" x-bitrate="6500kbps" x-resolution="720x576" group-title="地方频道",上海东方影视
 http://cloud.sunrisecom.wang:8888/rtp/233.18.204.4:5140
-#EXTINF:-1 x-q="1|47|D|1|0|8|community|783|shanghai" tvg-name="上海东方影视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/上海东方影视.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",上海东方影视
+#EXTINF:-1 x-q="1|68|C|8|0|8|community|694|shanghai" tvg-name="上海东方影视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/上海东方影视.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",上海东方影视
+http://shenhua.asuscomm.com:8888/rtp/233.18.204.4:5140
+#EXTINF:-1 x-q="1|70|B|8|0|8|community|92|shanghai" tvg-name="上海东方影视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/上海东方影视.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="地方频道",上海东方影视
+http://173.208.212.130:8181/1080p/shdsjhd.m3u8
+#EXTINF:-1 x-q="1|70|B|8|0|8|community|127|shanghai" tvg-name="上海东方影视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/上海东方影视.png" x-bitrate="4619kbps" x-resolution="1920x1080" group-title="地方频道",上海东方影视
+http://204.12.221.218:8181/3m1080p/shdsjhd.m3u8
+#EXTINF:-1 x-q="1|70|B|8|0|8|community|121|shanghai" tvg-name="上海东方影视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/上海东方影视.png" x-bitrate="4482kbps" x-resolution="1920x1080" group-title="地方频道",上海东方影视
+http://192.151.150.154/live/shdsjhd.m3u8
+#EXTINF:-1 x-q="1|70|B|8|0|8|community|127|shanghai" tvg-name="上海东方影视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/上海东方影视.png" x-bitrate="4380kbps" x-resolution="1920x1080" group-title="地方频道",上海东方影视
+http://198.204.228.26/live/shdsjhd.m3u8
+#EXTINF:-1 x-q="1|51|D|2|0|8|community|845|shanghai" tvg-name="上海东方影视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/上海东方影视.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="地方频道",上海东方影视
 http://rongrong.synology.me:14022/rtp/233.18.204.4:5140
-#EXTINF:-1 x-q="1|43|D|0|0|8|community|938|shanghai" tvg-name="上海东方影视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/上海东方影视.png" group-title="地方频道",上海东方影视
+#EXTINF:-1 x-q="1|43|D|0|0|8|community|872|shanghai" tvg-name="上海东方影视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/上海东方影视.png" group-title="地方频道",上海东方影视
 http://www.rogerxlj.top:9998/rtp/233.18.204.4:5140
-#EXTINF:-1 x-q="1|61|C|6|0|8|community|2112|shanghai" tvg-name="上海东方影视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/上海东方影视.png" group-title="地方频道",上海东方影视
-http://cloud.sunrisecom.wang:18888/rtp/233.18.204.4:5140
-#EXTINF:-1 x-q="1|63|C|8|0|1|community|732|qinghai" tvg-name="安多藏语综合" x-bitrate="6500kbps" x-resolution="720x576" group-title="其他频道",安多藏语综合
+#EXTINF:-1 x-q="1|63|C|8|0|1|community|726|qinghai" tvg-name="安多藏语综合" x-bitrate="6500kbps" x-resolution="720x576" group-title="其他频道",安多藏语综合
 http://175.164.191.239:8188/rtp/232.0.0.105:1234
-#EXTINF:-1 x-q="1|32|D|0|0|1|community|2533|qinghai" tvg-name="青海交通音乐" x-bitrate="230kbps" x-resolution="1920x1080" group-title="音乐综艺",青海交通音乐
+#EXTINF:-1 x-q="1|38|D|0|0|1|community|779|qinghai" tvg-name="海东综合频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/海东综合.png" group-title="其他频道",海东综合频道
+http://220.167.170.224:4000/rtp/239.120.1.102:8328
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|4122|qinghai" tvg-name="青海新闻综合广播" x-bitrate="227kbps" group-title="新闻财经",青海新闻综合广播
+http://45.192.97.170:8880/play/1481.m3u8
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|2669|qinghai" tvg-name="青海交通音乐" x-bitrate="230kbps" x-resolution="1920x1080" group-title="音乐综艺",青海交通音乐
 https://satellitepull.cnr.cn/live/wx32qhjtyygb/playlist.m3u8
-#EXTINF:-1 x-q="1|56|D|6|0|1|community|5191|qinghai" tvg-name="青海交通音乐广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/青海交通音乐广播.png" x-bitrate="232kbps" x-resolution="1920x1080" group-title="音乐综艺",青海交通音乐广播
+#EXTINF:-1 x-q="1|57|D|7|0|1|community|2888|qinghai" tvg-name="青海交通音乐广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/青海交通音乐广播.png" x-bitrate="232kbps" x-resolution="1920x1080" group-title="音乐综艺",青海交通音乐广播
 http://45.192.97.170:8880/play/1326.m3u8
-#EXTINF:-1 x-q="1|32|D|0|0|1|community|2350|qinghai" tvg-name="青海交通音乐广播 FM97.2" group-title="音乐综艺",青海交通音乐广播FM97.2[0*0]
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|2317|qinghai" tvg-name="青海交通音乐广播FM97.2[0*0]" group-title="音乐综艺",青海交通音乐广播FM97.2[0*0]
 http://ls.qingting.fm/live/5009.m3u8
-#EXTINF:-1 x-q="1|37|D|0|0|2|community|3526|qinghai" tvg-name="青海藏语广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/青海藏语广播.png" x-bitrate="234kbps" x-resolution="1920x1080" group-title="地方频道",青海藏语广播
-https://satellitepull.cnr.cn/live/wx32qhzygb/playlist.m3u8
-#EXTINF:-1 x-q="1|37|D|0|0|2|community|5082|qinghai" tvg-name="青海藏语广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/青海藏语广播.png" x-bitrate="140kbps" x-resolution="1920x1080" group-title="地方频道",青海藏语广播
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|3071|qinghai" tvg-name="青海藏语广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/青海藏语广播.png" x-bitrate="140kbps" x-resolution="1920x1080" group-title="地方频道",青海藏语广播
 https://radio.0472.org/?id=614
-#EXTINF:-1 x-q="1|62|C|7|0|2|community|4568|qinghai" tvg-name="青海经济广播" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/寰宇新闻.png" x-bitrate="229kbps" x-resolution="1920x1080" group-title="地方频道",青海经济广播
+#EXTINF:-1 x-q="1|62|C|8|0|3|community|3657|qinghai" tvg-name="青海经济广播" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/寰宇新闻.png" x-bitrate="229kbps" x-resolution="1920x1080" group-title="地方频道",青海经济广播
 https://satellitepull.cnr.cn/live/wx32qhjjgb/playlist.m3u8
-#EXTINF:-1 x-q="1|37|D|0|0|2|community|4673|qinghai" tvg-name="青海经济广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/青海经济广播.png" x-bitrate="140kbps" x-resolution="1920x1080" group-title="地方频道",青海经济广播
+#EXTINF:-1 x-q="1|37|D|0|0|3|community|2775|qinghai" tvg-name="青海经济广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/青海经济广播.png" x-bitrate="140kbps" x-resolution="1920x1080" group-title="地方频道",青海经济广播
 https://radio.0472.org/?id=617
-#EXTINF:-1 x-q="1|32|D|0|0|1|community|3539|qinghai" tvg-name="青海之声" x-bitrate="231kbps" group-title="地方频道",青海之声
-https://satellitepull.cnr.cn/live/wx32qhwxzhgb/playlist.m3u8
+#EXTINF:-1 x-q="1|37|D|0|0|3|community|3693|qinghai" tvg-name="青海经济广播" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/寰宇新闻.png" x-bitrate="229kbps" group-title="地方频道",青海经济广播
+http://45.192.97.170:8880/play/1283.m3u8
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|3668|qinghai" tvg-name="青海-青海藏语广播" x-bitrate="229kbps" group-title="地方频道",青海-青海藏语广播
+http://satellitepull.cnr.cn/live/wx32qhzygb/playlist.m3u8
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|3165|shanghai" tvg-name="上海东方广播" x-bitrate="225kbps" group-title="地方频道",上海东方广播
+https://satellitepull.cnr.cn/live/wx32dfgbdt/playlist.m3u8
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|3442|qinghai" tvg-name="西宁交通文艺广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/西宁交通文艺广播.png" x-bitrate="132kbps" group-title="其他频道",西宁交通文艺广播
+https://radio.0472.org/?id=1150
