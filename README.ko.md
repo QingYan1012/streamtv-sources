@@ -472,16 +472,16 @@ https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@7ef8b842693c72aff03d6
 
 안정판은 이번 검사 통과, 7일 3회 이상 및 80% 이상, 30일 70% 이상이 필요합니다. 도입일부터 집계합니다.
 
-**Gcore CDN** · 67/151 추천 가능 · 2027-01-02 17:17 UTC+8 · [JSON](docs/dashboard/delivery.json)
+**Gcore CDN** · 67/151 추천 가능 · 2027-01-02 18:02 UTC+8 · [JSON](docs/dashboard/delivery.json)
 
 | 미러 | 통과 | 우선 | 중앙값 | 최대 경과 | 최대 연속 실패 | 최근 복구 |
 |---|---|---|---|---|---|---|
-| Gcore | 67/151 | 0 | 63 ms | 704 min | 96 | 2027-01-02 17:07 |
-| GitHub Raw | 151/151 | 0 | 124 ms | — | 0 | — |
-| Fastly | 37/151 | 0 | 65 ms | 665 min | 20 | 2027-01-02 17:07 |
+| Gcore | 67/151 | 0 | 82 ms | 704 min | 98 | 2027-01-02 17:07 |
+| GitHub Raw | 151/151 | 0 | 198 ms | — | 0 | — |
+| Fastly | 37/151 | 0 | 327 ms | 710 min | 22 | 2027-01-02 17:07 |
 | jsDelivr | 151/151 | 0 | 494 ms | 1 min | 0 | 2027-01-02 17:07 |
-| Gcore SHA | 151/151 | 151 | 83 ms | 15 min | 0 | 2027-01-02 17:07 |
-| Fastly SHA | 151/151 | 0 | 80 ms | 15 min | 0 | 2027-01-02 17:07 |
+| Gcore SHA | 151/151 | 151 | 98 ms | 55 min | 0 | 2027-01-02 17:07 |
+| Fastly SHA | 151/151 | 0 | 327 ms | 60 min | 0 | 2027-01-02 17:07 |
 
 두 번 연속 통과 후 복구됩니다. SHA는 단일 버전이며 구독은 Pages를 사용하세요. · [30d JSON](docs/dashboard/mirror-history.json)
 
@@ -499,6 +499,8 @@ https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@7ef8b842693c72aff03d6
 - 0 / 2027-01-02 17:01 / — / 0
 - 5 / 2027-01-02 17:06 / — / 3
 - 15 / 2027-01-02 17:17 / — / 0
+- 30 / 2027-01-02 17:32 / — / 0
+- 60 / 2027-01-02 18:01 / — / 0
 
 최근 7회 동기화율 · GitHub Raw 100.0% / jsDelivr 99.43% / Fastly 49.29% / Gcore 44.94% / Gcore SHA 100.0% / Fastly SHA 100.0%
 
@@ -522,7 +524,7 @@ https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@7ef8b842693c72aff03d6
 
 <details><summary>지연 상위 10개(회)</summary>
 
-- Gcore · playlists/domestic.m3u · 3
+- Gcore · playlists/provinces/tianjin.m3u · 3
 - Gcore · playlists/cn_lite.m3u · 2
 - Gcore · playlists/cn_ipv4.m3u · 2
 - Gcore · playlists/cn_third.m3u · 2

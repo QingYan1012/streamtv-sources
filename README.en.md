@@ -472,16 +472,16 @@ Recorded releases in 30 days · Domestic delivery **13.5% (7/52)** · On time (<
 
 Stable feeds require a current pass, ≥3 tests in 7 days with ≥80% passes, and ≥70% in 30 days. Tracking starts at rollout.
 
-**Gcore CDN** · 67/151 eligible · 2027-01-02 17:17 UTC+8 · [JSON](docs/dashboard/delivery.json)
+**Gcore CDN** · 67/151 eligible · 2027-01-02 18:02 UTC+8 · [JSON](docs/dashboard/delivery.json)
 
 | Mirror | Passed | Preferred | Median | Max age | Max failure streak | Recovered |
 |---|---|---|---|---|---|---|
-| Gcore | 67/151 | 0 | 63 ms | 704 min | 96 | 2027-01-02 17:07 |
-| GitHub Raw | 151/151 | 0 | 124 ms | — | 0 | — |
-| Fastly | 37/151 | 0 | 65 ms | 665 min | 20 | 2027-01-02 17:07 |
+| Gcore | 67/151 | 0 | 82 ms | 704 min | 98 | 2027-01-02 17:07 |
+| GitHub Raw | 151/151 | 0 | 198 ms | — | 0 | — |
+| Fastly | 37/151 | 0 | 327 ms | 710 min | 22 | 2027-01-02 17:07 |
 | jsDelivr | 151/151 | 0 | 494 ms | 1 min | 0 | 2027-01-02 17:07 |
-| Gcore SHA | 151/151 | 151 | 83 ms | 15 min | 0 | 2027-01-02 17:07 |
-| Fastly SHA | 151/151 | 0 | 80 ms | 15 min | 0 | 2027-01-02 17:07 |
+| Gcore SHA | 151/151 | 151 | 98 ms | 55 min | 0 | 2027-01-02 17:07 |
+| Fastly SHA | 151/151 | 0 | 327 ms | 60 min | 0 | 2027-01-02 17:07 |
 
 Mirrors return after two successful checks. SHA links are snapshots. Subscribe via Pages. · [30d JSON](docs/dashboard/mirror-history.json)
 
@@ -499,6 +499,8 @@ Minute / start (UTC+8) / merged / switches
 - 0 / 2027-01-02 17:01 / — / 0
 - 5 / 2027-01-02 17:06 / — / 3
 - 15 / 2027-01-02 17:17 / — / 0
+- 30 / 2027-01-02 17:32 / — / 0
+- 60 / 2027-01-02 18:01 / — / 0
 
 Last seven releases · GitHub Raw 100.0% / jsDelivr 99.43% / Fastly 49.29% / Gcore 44.94% / Gcore SHA 100.0% / Fastly SHA 100.0%
 
@@ -522,7 +524,7 @@ Last seven releases · GitHub Raw 100.0% / jsDelivr 99.43% / Fastly 49.29% / Gco
 
 <details><summary>Top ten stale files (releases behind)</summary>
 
-- Gcore · playlists/domestic.m3u · 3
+- Gcore · playlists/provinces/tianjin.m3u · 3
 - Gcore · playlists/cn_lite.m3u · 2
 - Gcore · playlists/cn_ipv4.m3u · 2
 - Gcore · playlists/cn_third.m3u · 2

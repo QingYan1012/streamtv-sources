@@ -472,16 +472,16 @@ https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@7ef8b842693c72aff03d6
 
 稳定版仅收录本轮通过、近 7 天至少实测 3 次且通过率 ≥80%、近 30 天通过率 ≥70% 的线路。数据从功能上线开始累积。
 
-**Gcore CDN** · 67/151 可推荐 · 2027-01-02 17:17 UTC+8 · [JSON](docs/dashboard/delivery.json)
+**Gcore CDN** · 67/151 可推荐 · 2027-01-02 18:02 UTC+8 · [JSON](docs/dashboard/delivery.json)
 
 | 镜像 | 通过 | 首选 | 耗时中位数 | 最大缓存年龄 | 最长连续失败 | 最近恢复 |
 |---|---|---|---|---|---|---|
-| Gcore | 67/151 | 0 | 63 ms | 704 min | 96 | 2027-01-02 17:07 |
-| GitHub Raw | 151/151 | 0 | 124 ms | — | 0 | — |
-| Fastly | 37/151 | 0 | 65 ms | 665 min | 20 | 2027-01-02 17:07 |
+| Gcore | 67/151 | 0 | 82 ms | 704 min | 98 | 2027-01-02 17:07 |
+| GitHub Raw | 151/151 | 0 | 198 ms | — | 0 | — |
+| Fastly | 37/151 | 0 | 327 ms | 710 min | 22 | 2027-01-02 17:07 |
 | jsDelivr | 151/151 | 0 | 494 ms | 1 min | 0 | 2027-01-02 17:07 |
-| Gcore SHA | 151/151 | 151 | 83 ms | 15 min | 0 | 2027-01-02 17:07 |
-| Fastly SHA | 151/151 | 0 | 80 ms | 15 min | 0 | 2027-01-02 17:07 |
+| Gcore SHA | 151/151 | 151 | 98 ms | 55 min | 0 | 2027-01-02 17:07 |
+| Fastly SHA | 151/151 | 0 | 327 ms | 60 min | 0 | 2027-01-02 17:07 |
 
 连续两次校验通过后恢复推荐。SHA 为当轮快照，长期订阅请使用固定入口。 · [30d JSON](docs/dashboard/mirror-history.json)
 
@@ -499,6 +499,8 @@ https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@7ef8b842693c72aff03d6
 - 0 / 2027-01-02 17:01 / — / 0
 - 5 / 2027-01-02 17:06 / — / 3
 - 15 / 2027-01-02 17:17 / — / 0
+- 30 / 2027-01-02 17:32 / — / 0
+- 60 / 2027-01-02 18:01 / — / 0
 
 近七轮同步率 · GitHub Raw 100.0% / jsDelivr 99.43% / Fastly 49.29% / Gcore 44.94% / Gcore SHA 100.0% / Fastly SHA 100.0%
 
@@ -522,7 +524,7 @@ https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@7ef8b842693c72aff03d6
 
 <details><summary>缓存滞留前十（落后轮数）</summary>
 
-- Gcore · playlists/domestic.m3u · 3
+- Gcore · playlists/provinces/tianjin.m3u · 3
 - Gcore · playlists/cn_lite.m3u · 2
 - Gcore · playlists/cn_ipv4.m3u · 2
 - Gcore · playlists/cn_third.m3u · 2

@@ -472,16 +472,16 @@ https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@7ef8b842693c72aff03d6
 
 安定版は今回合格、7 日で 3 回以上かつ 80% 以上、30 日で 70% 以上。導入時から集計。
 
-**Gcore CDN** · 67/151 推奨可能 · 2027-01-02 17:17 UTC+8 · [JSON](docs/dashboard/delivery.json)
+**Gcore CDN** · 67/151 推奨可能 · 2027-01-02 18:02 UTC+8 · [JSON](docs/dashboard/delivery.json)
 
 | ミラー | 合格 | 優先 | 中央値 | 最大経過 | 最大連続失敗 | 最終復旧 |
 |---|---|---|---|---|---|---|
-| Gcore | 67/151 | 0 | 63 ms | 704 min | 96 | 2027-01-02 17:07 |
-| GitHub Raw | 151/151 | 0 | 124 ms | — | 0 | — |
-| Fastly | 37/151 | 0 | 65 ms | 665 min | 20 | 2027-01-02 17:07 |
+| Gcore | 67/151 | 0 | 82 ms | 704 min | 98 | 2027-01-02 17:07 |
+| GitHub Raw | 151/151 | 0 | 198 ms | — | 0 | — |
+| Fastly | 37/151 | 0 | 327 ms | 710 min | 22 | 2027-01-02 17:07 |
 | jsDelivr | 151/151 | 0 | 494 ms | 1 min | 0 | 2027-01-02 17:07 |
-| Gcore SHA | 151/151 | 151 | 83 ms | 15 min | 0 | 2027-01-02 17:07 |
-| Fastly SHA | 151/151 | 0 | 80 ms | 15 min | 0 | 2027-01-02 17:07 |
+| Gcore SHA | 151/151 | 151 | 98 ms | 55 min | 0 | 2027-01-02 17:07 |
+| Fastly SHA | 151/151 | 0 | 327 ms | 60 min | 0 | 2027-01-02 17:07 |
 
 2 回合格で復帰します。SHA は当回限りです。継続利用は Pages へ。 · [30d JSON](docs/dashboard/mirror-history.json)
 
@@ -499,6 +499,8 @@ https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@7ef8b842693c72aff03d6
 - 0 / 2027-01-02 17:01 / — / 0
 - 5 / 2027-01-02 17:06 / — / 3
 - 15 / 2027-01-02 17:17 / — / 0
+- 30 / 2027-01-02 17:32 / — / 0
+- 60 / 2027-01-02 18:01 / — / 0
 
 直近 7 回の同期率 · GitHub Raw 100.0% / jsDelivr 99.43% / Fastly 49.29% / Gcore 44.94% / Gcore SHA 100.0% / Fastly SHA 100.0%
 
@@ -522,7 +524,7 @@ https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@7ef8b842693c72aff03d6
 
 <details><summary>遅延上位 10 件（回）</summary>
 
-- Gcore · playlists/domestic.m3u · 3
+- Gcore · playlists/provinces/tianjin.m3u · 3
 - Gcore · playlists/cn_lite.m3u · 2
 - Gcore · playlists/cn_ipv4.m3u · 2
 - Gcore · playlists/cn_third.m3u · 2
