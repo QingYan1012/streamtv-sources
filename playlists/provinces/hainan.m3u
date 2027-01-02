@@ -1,160 +1,192 @@
 #EXTM3U x-tvg-url="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz" url-tvg="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz"
 #EXT-X-SUB-URL="https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/provinces/hainan.m3u"
-#EXTINF:-1 x-q="1|40|D|0|1|1|community|1859|hainan" tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86%E5%A4%AE%E8%A7%86.png" x-bitrate="3207kbps" x-resolution="1920x1080" group-title="央视频道",海南卫视【央视】
-http://115.29.242.38:9008/relay/ysp-hnws2.m3u8
-#EXTINF:-1 x-q="1|31|D|0|0|1|community|2745|hainan" tvg-name="[BD]海南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/bd%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4000kbps" x-resolution="1280x720" group-title="卫视频道",[BD]海南卫视
-https://epg.pw/stream/13db356c0b392d00d91868541b8e5b62ef81bc91f1ab1f35444739650b5b1420.m3u8
-#EXTINF:-1 x-q="1|43|D|1|0|1|community|153|hainan" tvg-name="[BD]旅游卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/bd%E6%97%85%E6%B8%B8%E5%8D%AB%E8%A7%86.png" x-bitrate="4000kbps" x-resolution="1280x720" group-title="卫视频道",[BD]旅游卫视
-https://epg.pw/stream/ec4acebcc3eb66ea9f23a8f9024848115d27c6d85681b6142fe5b7359851b2bb.m3u8
-#EXTINF:-1 x-q="1|75|B|8|1|20|community|402|hainan" tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="11082kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视
+#EXTINF:-1 x-q="1|47|D|1|0|2|community|627|hainan" tvg-name="海南三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",海南三沙卫视
+http://223.198.227.62:4000/rtp/239.253.64.112:5140
+#EXTINF:-1 x-q="1|43|D|0|0|2|community|672|hainan" tvg-name="海南三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",海南三沙卫视
+http://112.66.96.246:4022/rtp/239.253.64.112:5140
+#EXTINF:-1 x-q="1|70|B|8|1|20|community|1402|hainan" tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="11082kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视
 http://183.11.239.36:808/hls/124/index.m3u8
-#EXTINF:-1 x-q="1|70|B|8|0|20|community|448|hainan" tvg-id="37" tvg-name="海南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8500kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|630|hainan" tvg-id="37" tvg-name="海南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="8500kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视
 http://221.221.137.78:8000/tsfile/live/0114_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|641|hainan" tvg-id="76" tvg-name="海南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视
-http://39.77.158.102:4002/rtp/239.253.254.179:8000
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|732|hainan" tvg-id="142" tvg-name="海南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视
-http://39.77.160.254:4002/rtp/239.253.254.179:8000
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|698|hainan" tvg-id="15" tvg-name="海南卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视
-http://123.118.0.170:8012/rtp/239.3.1.45:8304
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|677|hainan" tvg-id="45" tvg-name="海南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视
-http://1.192.243.95:8188/rtp/239.16.20.97:10970
-#EXTINF:-1 x-q="1|73|B|8|1|20|community|839|hainan" tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视
-http://124.165.232.26:8085/rtp/226.0.2.212:9608
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|744|hainan" tvg-id="50" tvg-name="海南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视
-http://121.29.90.151:7077/rtp/239.253.93.155:6323
-#EXTINF:-1 x-q="1|73|B|8|1|20|community|774|hainan" tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视
-http://60.30.67.45:8834/rtp/225.1.2.82:5002
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|694|hainan" tvg-id="17" tvg-name="海南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视
-http://111.196.133.116:20000/rtp/239.3.1.45:8304
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|737|hainan" tvg-id="53" tvg-name="海南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视
-http://144.255.36.236:8288/udp/239.21.2.14:5002
-#EXTINF:-1 x-q="1|65|C|8|0|20|community|1294|hainan" tvg-name="海南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6943kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视
+#EXTINF:-1 x-q="1|70|B|8|0|20|community|398|hainan" tvg-name="海南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="7022kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视
 http://112.92.129.96:9898/hls/63/index.m3u8
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|642|hainan" tvg-id="128" tvg-name="海南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|662|hainan" tvg-id="15" tvg-name="海南卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视
+http://123.118.0.170:8012/rtp/239.3.1.45:8304
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|691|hainan" tvg-id="142" tvg-name="海南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视
+http://39.77.160.254:4002/rtp/239.253.254.179:8000
+#EXTINF:-1 x-q="1|73|B|8|1|20|community|665|hainan" tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视
+http://124.165.232.26:8085/rtp/226.0.2.212:9608
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|700|hainan" tvg-id="45" tvg-name="海南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视
+http://1.192.243.95:8188/rtp/239.16.20.97:10970
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|839|hainan" tvg-id="76" tvg-name="海南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视
+http://39.77.158.102:4002/rtp/239.253.254.179:8000
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|646|hainan" tvg-id="50" tvg-name="海南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视
+http://121.29.90.151:7077/rtp/239.253.93.155:6323
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|682|hainan" tvg-id="17" tvg-name="海南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视
+http://111.196.133.116:20000/rtp/239.3.1.45:8304
+#EXTINF:-1 x-q="1|73|B|8|1|20|community|725|hainan" tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视
+http://60.30.67.45:8834/rtp/225.1.2.82:5002
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|675|hainan" tvg-id="53" tvg-name="海南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视
+http://144.255.36.236:8288/udp/239.21.2.14:5002
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|640|hainan" tvg-id="128" tvg-name="海南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视
 http://39.77.162.51:4002/rtp/239.253.254.179:8000
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|652|hainan" tvg-id="77" tvg-name="海南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|636|hainan" tvg-id="77" tvg-name="海南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4500kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视
 http://39.77.156.13:4002/rtp/239.253.254.179:8000
 #EXTINF:-1 x-q="1|73|B|8|1|20|community|649|hainan" tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="3350kbps" x-resolution="720x576" group-title="卫视频道",海南卫视
 http://61.138.99.166:10080/hls/99/index.m3u8
-#EXTINF:-1 x-q="1|70|B|8|0|20|community|150|hainan" tvg-id="93" tvg-name="海南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4212kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视
+#EXTINF:-1 x-q="1|75|B|8|1|20|community|216|hainan" tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="3407kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视
+http://204.12.221.218:8181/3m1080p/lyws.m3u8
+#EXTINF:-1 x-q="1|70|B|8|0|20|community|258|hainan" tvg-id="93" tvg-name="海南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4212kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视
 http://sagrad.org:8181/3m1080p/lyws.m3u8
-#EXTINF:-1 x-q="1|75|B|8|1|20|community|471|hainan" tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4336kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视
+#EXTINF:-1 x-q="1|75|B|8|1|20|community|96|hainan" tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4336kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708822.m3u8
-#EXTINF:-1 x-q="1|70|B|8|0|20|community|440|hainan" tvg-name="海南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4483kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|585|hainan" tvg-name="海南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" x-bitrate="4483kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视
 http://by4.nty.tv189.cn/live/tm-yshnws-4000k.m3u8
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|701|hainan" tvg-id="125" tvg-name="海南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",海南卫视
-http://223.8.181.226:8066/rtp/239.1.1.55:8055
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|731|hainan" tvg-id="19" tvg-name="海南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",海南卫视
-http://171.213.234.153:8188/udp/239.94.0.100:5140
-#EXTINF:-1 x-q="1|68|C|8|0|5|community|658|hainan" tvg-id="178" tvg-name="海南卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" x-bitrate="9125kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视咪咕
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|666|hainan" tvg-id="75" tvg-name="海南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",海南卫视
+http://175.164.191.239:8188/rtp/232.0.0.26:1234
+#EXTINF:-1 x-q="1|68|C|8|0|7|community|618|hainan" tvg-id="178" tvg-name="海南卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" x-bitrate="9125kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视咪咕
 http://180.173.74.68:85/tsfile/live/0114_6.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 x-q="1|67|C|6|0|5|community|585|hainan" tvg-id="162" tvg-name="海南卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" x-bitrate="4002kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视咪咕
+#EXTINF:-1 x-q="1|68|C|7|0|7|community|607|hainan" tvg-id="162" tvg-name="海南卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" x-bitrate="4002kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视咪咕
 http://202.140.142.145:40207/zhibo/iptv.php?key=2c9fa41e7021295188977fbcc5cf622b&id=664
-#EXTINF:-1 x-q="1|51|D|2|0|5|community|724|hainan" tvg-id="32" tvg-name="海南卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" group-title="卫视频道",海南卫视咪咕
+#EXTINF:-1 x-q="1|55|D|3|0|7|community|727|hainan" tvg-id="32" tvg-name="海南卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" group-title="卫视频道",海南卫视咪咕
 http://180.165.22.192:4022/rtp/233.18.204.102:5140
-#EXTINF:-1 x-q="1|47|D|1|0|5|community|679|hainan" tvg-id="133" tvg-name="海南卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" group-title="卫视频道",海南卫视咪咕
+#EXTINF:-1 x-q="1|55|D|3|0|7|community|713|hainan" tvg-id="14" tvg-name="海南卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" group-title="卫视频道",海南卫视咪咕
+http://171.83.41.65:4022/rtp/239.69.1.151:10542
+#EXTINF:-1 x-q="1|51|D|2|0|7|community|649|hainan" tvg-id="133" tvg-name="海南卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" group-title="卫视频道",海南卫视咪咕
 http://123.118.52.88:8686/rtp/239.3.1.45:8304
-#EXTINF:-1 x-q="1|37|D|0|0|5|community|2778|hainan" tvg-id="119" tvg-name="海南卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" x-bitrate="8691kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视咪咕
+#EXTINF:-1 x-q="1|47|D|1|0|7|community|537|hainan" tvg-id="119" tvg-name="海南卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" x-bitrate="8691kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视咪咕
 http://39.165.150.207:19901/tsfile/live/0114_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 x-q="1|40|D|0|0|5|community|1015|hainan" tvg-id="140" tvg-name="海南卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" x-bitrate="4356kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视咪咕
+#EXTINF:-1 x-q="1|43|D|0|0|7|community|652|hainan" tvg-id="80" tvg-name="海南卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" group-title="卫视频道",海南卫视咪咕
+http://124.165.232.26:8083/rtp/226.0.2.212:9608
+#EXTINF:-1 x-q="1|40|D|0|0|7|community|1116|hainan" tvg-id="140" tvg-name="海南卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" x-bitrate="4372kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视咪咕
 http://202.140.142.145:40207/zhibo/iptv.php?key=2c9fa41e7021295188977fbcc5cf622b&id=26
-#EXTINF:-1 x-q="1|40|D|0|0|5|community|1750|hainan" tvg-id="158" tvg-name="海南卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" x-bitrate="3777kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视咪咕
+#EXTINF:-1 x-q="1|37|D|0|0|7|community|3023|hainan" tvg-id="158" tvg-name="海南卫视咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86%E5%92%AA%E5%92%95.png" x-bitrate="3854kbps" x-resolution="1920x1080" group-title="卫视频道",海南卫视咪咕
 http://202.140.142.145:40207/zhibo/iptv.php?key=2c9fa41e7021295188977fbcc5cf622b&id=299
-#EXTINF:-1 x-q="1|67|C|8|1|20|community|2049|hainan" tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" x-bitrate="9333kbps" x-resolution="1920x1080" group-title="卫视频道",三沙卫视
+#EXTINF:-1 x-q="1|70|B|8|0|20|community|385|hainan" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" x-bitrate="10289kbps" x-resolution="1920x1080" group-title="卫视频道",三沙卫视
+http://183.11.239.36:808/hls/76/index.m3u8
+#EXTINF:-1 x-q="1|73|B|8|1|20|community|589|hainan" tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" x-bitrate="9333kbps" x-resolution="1920x1080" group-title="卫视频道",三沙卫视
 http://221.226.51.220:50081/newlive/live/hls/38/live.m3u8
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|731|hainan" tvg-id="35" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",三沙卫视
-http://117.9.45.2:4022/rtp/225.1.2.181:5002
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|722|hainan" tvg-id="102" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",三沙卫视
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|650|hainan" tvg-id="102" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",三沙卫视
 http://112.109.206.250:9999/rtp/239.255.40.82:8208
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|693|hainan" tvg-id="44" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",三沙卫视
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|692|hainan" tvg-id="35" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",三沙卫视
+http://117.9.45.2:4022/rtp/225.1.2.181:5002
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|665|hainan" tvg-id="44" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",三沙卫视
 http://111.122.65.130:4000/rtp/238.255.2.203:5999
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|869|hainan" tvg-id="33" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",三沙卫视
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|651|hainan" tvg-id="33" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",三沙卫视
 http://117.9.44.54:8188/rtp/225.1.2.181:5002
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|888|hainan" tvg-id="7" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",三沙卫视
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|636|hainan" tvg-id="7" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",三沙卫视
 http://220.169.100.41:10087/udp/239.76.253.74:9000
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|855|hainan" tvg-id="4" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",三沙卫视
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|771|hainan" tvg-id="4" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",三沙卫视
 http://220.169.109.72:802/udp/239.76.246.74:1234
-#EXTINF:-1 x-q="1|65|C|8|0|20|community|1427|hainan" tvg-id="18" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",三沙卫视
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|701|hainan" tvg-id="18" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",三沙卫视
 http://171.213.234.153:8188/udp/239.94.0.105:5140
-#EXTINF:-1 x-q="1|73|B|8|1|20|community|765|hainan" tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",三沙卫视
+#EXTINF:-1 x-q="1|73|B|8|1|20|community|802|hainan" tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",三沙卫视
 http://60.30.67.44:8834/rtp/225.1.2.181:5002
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|764|hainan" tvg-id="101" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",三沙卫视
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|749|hainan" tvg-id="101" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",三沙卫视
 http://223.8.181.226:8066/rtp/239.1.1.70:8070
-#EXTINF:-1 x-q="1|75|B|8|1|20|community|125|hainan" tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" x-bitrate="4258kbps" x-resolution="1920x1080" group-title="卫视频道",三沙卫视
+#EXTINF:-1 x-q="1|73|B|8|1|20|community|768|hainan" tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",三沙卫视
+http://60.30.67.45:8834/rtp/225.1.2.181:5002
+#EXTINF:-1 x-q="1|68|C|8|0|20|community|752|hainan" tvg-id="20" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",三沙卫视
+http://171.213.233.137:8188/udp/239.94.0.105:5140
+#EXTINF:-1 x-q="1|73|B|8|1|20|community|641|hainan" tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="卫视频道",三沙卫视
+http://61.145.188.90:60033/udp/239.253.43.113:5146
+#EXTINF:-1 x-q="1|75|B|8|1|20|community|220|hainan" tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" x-bitrate="4258kbps" x-resolution="1920x1080" group-title="卫视频道",三沙卫视
 http://198.204.228.26/live/ssws.m3u8
-#EXTINF:-1 x-q="1|75|B|8|1|20|community|127|hainan" tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" x-bitrate="4231kbps" x-resolution="1920x1080" group-title="卫视频道",三沙卫视
+#EXTINF:-1 x-q="1|75|B|8|1|20|community|218|hainan" tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" x-bitrate="4293kbps" x-resolution="1920x1080" group-title="卫视频道",三沙卫视
 http://107.150.60.122/live/ssws.m3u8
-#EXTINF:-1 x-q="1|75|B|8|1|20|community|227|hainan" tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" x-bitrate="4254kbps" x-resolution="1920x1080" group-title="卫视频道",三沙卫视
+#EXTINF:-1 x-q="1|75|B|8|1|20|community|321|hainan" tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" x-bitrate="4254kbps" x-resolution="1920x1080" group-title="卫视频道",三沙卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ssws
-#EXTINF:-1 x-q="1|70|B|8|0|20|community|140|hainan" tvg-id="71" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" x-bitrate="4294kbps" x-resolution="1920x1080" group-title="卫视频道",三沙卫视
+#EXTINF:-1 x-q="1|70|B|8|0|20|community|498|hainan" tvg-id="71" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" x-bitrate="4294kbps" x-resolution="1280x720" group-title="卫视频道",三沙卫视
 http://38.75.136.137:98/gslb/dsdqbv/ssws.m3u8?auth=test20251009
-#EXTINF:-1 x-q="1|73|B|8|1|20|community|569|hainan" tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" x-bitrate="4255kbps" x-resolution="1920x1080" group-title="卫视频道",三沙卫视
+#EXTINF:-1 x-q="1|73|B|8|1|20|community|753|hainan" tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" x-bitrate="4255kbps" x-resolution="1280x720" group-title="卫视频道",三沙卫视
 http://45.192.97.170:8880/play/1853.m3u8
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|715|hainan" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" x-bitrate="2501kbps" x-resolution="1280x720" group-title="卫视频道",三沙卫视
-http://61.138.128.226:29901/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 x-q="1|73|B|8|1|20|community|695|hainan" tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" x-bitrate="4178kbps" x-resolution="1920x1080" group-title="卫视频道",三沙卫视
-http://go.kdsvip.top/ysp/ssws
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|711|hainan" tvg-id="92" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",三沙卫视
-http://123.112.212.121:4022/rtp/239.3.1.155:4120
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|956|hainan" tvg-id="17" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",三沙卫视
-http://114.254.33.111:18888/rtp/239.3.1.155:4120
-#EXTINF:-1 x-q="1|68|C|8|0|20|community|732|hainan" tvg-id="83" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",三沙卫视
-http://171.213.220.79:8188/udp/239.94.0.105:5140
-#EXTINF:-1 x-q="1|43|D|0|1|1|community|922|hainan" tvg-id="海南少儿" tvg-name="海南少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%B0%91%E5%84%BF.png" x-bitrate="2745kbps" x-resolution="1280x720" group-title="少儿动画",海南少儿
-http://gfr.x3322.net:9901/tsfile/live/1065_1.m3u8
-#EXTINF:-1 x-q="1|32|D|0|0|1|community|3017|hainan" tvg-name="海口新闻综合" x-bitrate="2740kbps" x-resolution="1920x1080" group-title="新闻财经",海口新闻综合
+#EXTINF:-1 x-q="1|70|B|8|0|20|community|253|hainan" tvg-id="56" tvg-name="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" x-bitrate="4176kbps" x-resolution="1920x1080" group-title="卫视频道",三沙卫视
+http://192.151.150.154/live/ssws.m3u8
+#EXTINF:-1 x-q="1|43|D|0|0|2|community|678|hainan" tvg-name="海南少儿频道" group-title="少儿动画",海南少儿频道
+http://223.198.227.62:4000/rtp/239.253.64.124:5140
+#EXTINF:-1 x-q="1|43|D|0|0|2|community|720|hainan" tvg-name="海南少儿频道" group-title="少儿动画",海南少儿频道
+http://112.66.96.246:4022/rtp/239.253.64.124:5140
+#EXTINF:-1 x-q="1|35|D|0|0|1|community|1465|hainan" tvg-name="海口新闻综合" x-bitrate="2740kbps" x-resolution="1920x1080" group-title="新闻财经",海口新闻综合
 https://live2.hkbtv.cn/live/tv2501.m3u8
-#EXTINF:-1 x-q="1|32|D|0|0|1|community|3389|hainan" tvg-name="海口新闻综合频道[1920*1080]" x-bitrate="2189kbps" x-resolution="1920x1080" group-title="新闻财经",海口新闻综合频道[1920*1080]
+#EXTINF:-1 x-q="1|35|D|0|0|1|community|1714|hainan" tvg-name="海口新闻综合频道[1920*1080]" x-bitrate="2189kbps" x-resolution="1920x1080" group-title="新闻财经",海口新闻综合频道[1920*1080]
 https://live2.hkbtv.cn/live/tv1001.m3u8
-#EXTINF:-1 x-q="1|35|D|0|0|1|community|1190|hainan" tvg-id="539739" tvg-name="海南新闻频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B5%B7%E5%8D%97%E6%96%B0%E9%97%BB.png" x-bitrate="9005kbps" x-resolution="1920x1080" group-title="新闻财经",海南新闻频道
+#EXTINF:-1 x-q="1|47|D|1|0|3|community|634|hainan" tvg-name="海南新闻频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B5%B7%E5%8D%97%E6%96%B0%E9%97%BB.png" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="新闻财经",海南新闻频道
+http://223.198.227.62:4000/rtp/239.253.64.121:5140
+#EXTINF:-1 x-q="1|43|D|0|0|3|community|674|hainan" tvg-name="海南新闻频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B5%B7%E5%8D%97%E6%96%B0%E9%97%BB.png" group-title="新闻财经",海南新闻频道
+http://112.66.96.246:4022/rtp/239.253.64.121:5140
+#EXTINF:-1 x-q="1|37|D|0|0|3|community|2166|hainan" tvg-id="539739" tvg-name="海南新闻频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B5%B7%E5%8D%97%E6%96%B0%E9%97%BB.png" x-bitrate="9005kbps" x-resolution="1920x1080" group-title="新闻财经",海南新闻频道
 http://gfr.x3322.net:9901/tsfile/live/1023_1.m3u8
-#EXTINF:-1 x-q="1|35|D|0|0|1|community|1903|hainan" tvg-name="海口生活娱乐" x-bitrate="1685kbps" x-resolution="1920x1080" group-title="音乐综艺",海口生活娱乐
+#EXTINF:-1 x-q="1|35|D|0|0|1|community|1623|hainan" tvg-name="海口生活娱乐" x-bitrate="1685kbps" x-resolution="1920x1080" group-title="音乐综艺",海口生活娱乐
 https://live2.hkbtv.cn/live/tv2503.m3u8
-#EXTINF:-1 x-q="1|35|D|0|0|1|community|1345|hainan" tvg-id="海南公共频道" tvg-name="海南公共频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B5%B7%E5%8D%97%E5%85%AC%E5%85%B1.png" x-bitrate="8997kbps" x-resolution="1920x1080" group-title="地方频道",海南公共频道
-http://gfr.x3322.net:9901/tsfile/live/1022_1.m3u8
-#EXTINF:-1 x-q="1|35|D|0|0|1|community|1365|hainan" tvg-id="290" tvg-name="海南文旅频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/海南文旅.png" x-bitrate="9010kbps" x-resolution="1920x1080" group-title="地方频道",海南文旅频道
-http://gfr.x3322.net:9901/tsfile/live/1024_1.m3u8
-#EXTINF:-1 x-q="1|40|D|0|1|1|community|1328|hainan" tvg-id="海南自贸" tvg-name="海南自贸" tvg-logo="http://ghp.keleyaa.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/海南自贸.png" x-bitrate="5398kbps" x-resolution="1920x1080" group-title="地方频道",海南自贸
-http://gfr.x3322.net:9901/tsfile/live/1021_1.m3u8
-#EXTINF:-1 x-q="1|32|D|0|0|1|community|2338|hainan" tvg-id="儋州电视台" tvg-name="儋州电视台" x-bitrate="4569kbps" x-resolution="1920x1080" group-title="地方频道",儋州电视台【海南】
+#EXTINF:-1 x-q="1|47|D|1|0|2|community|641|hainan" tvg-name="海南公共频道" group-title="地方频道",海南公共频道
+http://223.198.227.62:4000/rtp/239.253.64.14:5140
+#EXTINF:-1 x-q="1|43|D|0|0|2|community|669|hainan" tvg-name="海南公共频道" group-title="地方频道",海南公共频道
+http://112.66.96.246:4022/rtp/239.253.64.14:5140
+#EXTINF:-1 x-q="1|38|D|0|0|1|community|658|hainan" tvg-name="海南文旅频道" group-title="地方频道",海南文旅频道
+http://112.66.96.246:4022/rtp/239.253.64.122:5140
+#EXTINF:-1 x-q="1|43|D|0|0|2|community|649|hainan" tvg-name="海南自贸频道" group-title="地方频道",海南自贸频道
+http://223.198.227.62:4000/rtp/239.253.64.119:5140
+#EXTINF:-1 x-q="1|43|D|0|0|2|community|657|hainan" tvg-name="海南自贸频道" group-title="地方频道",海南自贸频道
+http://112.66.96.246:4022/rtp/239.253.64.119:5140
+#EXTINF:-1 x-q="1|37|D|0|0|2|community|2571|hainan" tvg-id="儋州电视台" tvg-name="儋州电视台" x-bitrate="4569kbps" x-resolution="1920x1080" group-title="地方频道",儋州电视台【海南】
 http://116.230.255.241:4010/relay/gdy-1330-1669.m3u8
-#EXTINF:-1 x-q="1|35|D|0|0|1|community|1984|hainan" tvg-name="海口城乡经济" x-bitrate="1684kbps" x-resolution="1920x1080" group-title="其他频道",海口城乡经济
+#EXTINF:-1 x-q="1|37|D|0|0|2|community|2580|hainan" tvg-id="儋州电视台" tvg-name="儋州电视台" x-bitrate="4360kbps" x-resolution="1920x1080" group-title="地方频道",儋州电视台【海南】
+https://tv.ygo233.top/relay/gdy-1330-1669.m3u8
+#EXTINF:-1 x-q="1|43|D|0|0|2|community|838|hainan" tvg-name="海口1台" group-title="其他频道",海口1台
+http://112.66.96.246:4022/rtp/239.253.64.80:5140
+#EXTINF:-1 x-q="1|40|D|0|0|2|community|1569|hainan" tvg-name="海口1台" group-title="其他频道",海口1台
+http://223.198.227.62:4000/rtp/239.253.64.80:5140
+#EXTINF:-1 x-q="1|43|D|0|0|2|community|767|hainan" tvg-name="海口2台" x-bitrate="6500kbps" x-resolution="1920x1080" group-title="其他频道",海口2台
+http://223.198.227.62:4000/rtp/239.253.64.82:5140
+#EXTINF:-1 x-q="1|43|D|0|0|2|community|720|hainan" tvg-name="海口2台" group-title="其他频道",海口2台
+http://112.66.96.246:4022/rtp/239.253.64.82:5140
+#EXTINF:-1 x-q="1|43|D|0|0|2|community|749|hainan" tvg-name="海口3台" group-title="其他频道",海口3台
+http://112.66.96.246:4022/rtp/239.253.64.83:5140
+#EXTINF:-1 x-q="1|43|D|0|0|2|community|756|hainan" tvg-name="海口3台" group-title="其他频道",海口3台
+http://223.198.227.62:4000/rtp/239.253.64.83:5140
+#EXTINF:-1 x-q="1|35|D|0|0|1|community|1469|hainan" tvg-name="海口城乡经济" x-bitrate="1666kbps" x-resolution="1920x1080" group-title="其他频道",海口城乡经济
 https://live2.hkbtv.cn/live/tv2502.m3u8
-#EXTINF:-1 x-q="1|35|D|0|0|1|community|1290|hainan" tvg-name="海口新闻综合广播" group-title="新闻财经",海口新闻综合广播
+#EXTINF:-1 x-q="1|47|D|1|0|2|community|626|hainan" tvg-name="三亚1台" group-title="其他频道",三亚1台
+http://223.198.227.62:4000/rtp/239.253.64.9:5140
+#EXTINF:-1 x-q="1|43|D|0|0|2|community|826|hainan" tvg-name="三亚1台" group-title="其他频道",三亚1台
+http://112.66.96.246:4022/rtp/239.253.64.9:5140
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|2660|hainan" tvg-name="海口新闻综合广播" group-title="新闻财经",海口新闻综合广播
 http://ls.qingting.fm/live/2938451.m3u8
-#EXTINF:-1 x-q="1|67|C|8|1|2|community|3663|hainan" tvg-id="海南新闻" tvg-name="海南新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%B7%E5%8D%97%E6%96%B0%E9%97%BB.png" x-bitrate="237kbps" x-resolution="1920x1080" group-title="新闻财经",海南新闻
-https://satellitepull.cnr.cn/live/wxhainxwgb/playlist.m3u8
-#EXTINF:-1 x-q="1|54|D|3|1|2|community|3290|hainan" tvg-id="海南新闻" tvg-name="海南新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%B7%E5%8D%97%E6%96%B0%E9%97%BB.png" x-bitrate="236kbps" x-resolution="1920x1080" group-title="新闻财经",海南新闻
-http://satellitepull.cnr.cn/live/wxhainxwgb/playlist.m3u8
-#EXTINF:-1 x-q="1|45|D|0|1|2|community|1327|hainan" tvg-id="海南新闻" tvg-name="海南新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%B7%E5%8D%97%E6%96%B0%E9%97%BB.png" group-title="新闻财经",海南新闻
+#EXTINF:-1 x-q="1|40|D|0|1|1|community|1285|hainan" tvg-id="海南新闻" tvg-name="海南新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%B7%E5%8D%97%E6%96%B0%E9%97%BB.png" group-title="新闻财经",海南新闻
 http://ls.qingting.fm/live/1861.m3u8
-#EXTINF:-1 x-q="1|32|D|0|0|1|community|3860|hainan" tvg-name="海南新闻广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/海南新闻广播.png" x-bitrate="140kbps" group-title="新闻财经",海南新闻广播
-https://radio.0472.org/?id=541
-#EXTINF:-1 x-q="1|32|D|0|0|1|community|3291|hainan" tvg-name="海口生活广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/海口生活广播.png" x-bitrate="127kbps" group-title="音乐综艺",海口生活广播
+#EXTINF:-1 x-q="1|44|D|1|0|1|community|281|hainan" tvg-name="海南新闻广播" x-bitrate="229kbps" group-title="新闻财经",海南新闻广播
+http://45.192.97.170:8880/play/1417.m3u8
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|3922|hainan" tvg-name="海口生活广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/海口生活广播.png" x-bitrate="127kbps" group-title="音乐综艺",海口生活广播
 https://radio.0472.org/?id=1915
-#EXTINF:-1 x-q="1|40|D|0|0|2|community|1188|hainan" tvg-name="海口音乐广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/海口音乐广播.png" group-title="音乐综艺",海口音乐广播
+#EXTINF:-1 x-q="1|43|D|0|0|2|community|930|hainan" tvg-name="海口音乐广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/海口音乐广播.png" group-title="音乐综艺",海口音乐广播
 http://ls.qingting.fm/live/23859.m3u8
-#EXTINF:-1 x-q="1|37|D|0|0|2|community|4560|hainan" tvg-name="海口音乐广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/海口音乐广播.png" x-bitrate="128kbps" group-title="音乐综艺",海口音乐广播
+#EXTINF:-1 x-q="1|37|D|0|0|2|community|3236|hainan" tvg-name="海口音乐广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/海口音乐广播.png" x-bitrate="128kbps" group-title="音乐综艺",海口音乐广播
 https://radio.0472.org/?id=1095
-#EXTINF:-1 x-q="1|35|D|0|0|1|community|1348|hainan" tvg-name="海南国际旅游之声 FM103.8" group-title="音乐综艺",海南国际旅游之声 FM103.8
+#EXTINF:-1 x-q="1|35|D|0|0|1|community|1402|hainan" tvg-name="海南国际旅游之声 FM103.8" group-title="音乐综艺",海南国际旅游之声 FM103.8
 http://ls.qingting.fm/live/1862.m3u8
-#EXTINF:-1 x-q="1|32|D|0|0|1|community|3284|hainan" tvg-name="海南旅游广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/海南旅游广播.png" x-bitrate="140kbps" x-resolution="1920x1080" group-title="音乐综艺",海南旅游广播
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|3337|hainan" tvg-name="海南-海南音乐广播" group-title="音乐综艺",海南-海南音乐广播
+http://lhttp.qingting.fm/live/4878/64k.mp3
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|4889|hainan" tvg-name="海南旅游广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/海南旅游广播.png" x-bitrate="140kbps" x-resolution="1920x1080" group-title="音乐综艺",海南旅游广播
 https://radio.0472.org/?id=1099
-#EXTINF:-1 x-q="1|50|D|3|0|1|community|889|hainan" tvg-name="海南SIMULRADIO音乐电台" group-title="音乐综艺",海南SIMULRADIO音乐电台
+#EXTINF:-1 x-q="1|54|D|4|0|1|community|772|hainan" tvg-name="海南SIMULRADIO音乐电台" group-title="音乐综艺",海南SIMULRADIO音乐电台
 http://live.xmcdn.com/live/1586/64.m3u8
-#EXTINF:-1 x-q="1|53|D|4|0|2|community|3792|hainan" tvg-name="海南音乐广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/海南音乐广播.png" x-bitrate="231kbps" x-resolution="1920x1080" group-title="音乐综艺",海南音乐广播
+#EXTINF:-1 x-q="1|52|D|5|0|1|community|2628|hainan" tvg-name="海南音乐广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/海南音乐广播.png" x-bitrate="231kbps" x-resolution="1920x1080" group-title="音乐综艺",海南音乐广播
 https://satellitepull.cnr.cn/live/wxhainyygb/playlist.m3u8
-#EXTINF:-1 x-q="1|37|D|0|0|2|community|3360|hainan" tvg-name="海南音乐广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/海南音乐广播.png" x-bitrate="228kbps" group-title="音乐综艺",海南音乐广播
-http://45.192.97.170:8880/play/1502.m3u8
-#EXTINF:-1 x-q="1|35|D|0|0|1|community|1216|hainan" tvg-name="海南音乐广播 FM94.5" group-title="音乐综艺",海南音乐广播 FM94.5
+#EXTINF:-1 x-q="1|44|D|1|0|1|community|134|hainan" tvg-name="海南音乐广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/海南音乐广播.png" x-bitrate="230kbps" x-resolution="1920x1080" group-title="音乐综艺",海南音乐广播
+http://satellitepull.cnr.cn/live/wxhainyygb/playlist.m3u8
+#EXTINF:-1 x-q="1|35|D|0|0|1|community|1200|hainan" tvg-name="海南音乐广播 FM94.5" group-title="音乐综艺",海南音乐广播 FM94.5
 http://ls.qingting.fm/live/4878.m3u8
-#EXTINF:-1 x-q="1|62|C|8|0|3|community|3348|hainan" tvg-name="海南交通广播" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/澳门莲花.png" x-bitrate="235kbps" x-resolution="1920x1080" group-title="地方频道",海南交通广播
-http://45.192.97.170:8880/play/1418.m3u8
-#EXTINF:-1 x-q="1|37|D|0|0|3|community|3053|hainan" tvg-name="海南交通广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/海南交通广播.png" x-bitrate="140kbps" x-resolution="1920x1080" group-title="地方频道",海南交通广播
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|3458|hainan" tvg-name="海南-HaikowNewsRadio" group-title="地方频道",海南-HaikowNewsRadio
+http://lhttp.qingting.fm/live/5022015/64k.mp3
+#EXTINF:-1 x-q="1|44|D|1|0|1|community|118|hainan" tvg-name="海南-海南交通广播(" x-bitrate="226kbps" group-title="地方频道",海南-海南交通广播(
+http://satellitepull.cnr.cn/live/wxhainjtgb/playlist.m3u8
+#EXTINF:-1 x-q="1|37|D|0|0|2|community|3216|hainan" tvg-name="海南交通广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/海南交通广播.png" x-bitrate="140kbps" x-resolution="1920x1080" group-title="地方频道",海南交通广播
 https://radio.0472.org/?id=542
-#EXTINF:-1 x-q="1|37|D|0|0|3|community|3163|hainan" tvg-name="海南交通广播" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/澳门莲花.png" x-bitrate="225kbps" group-title="地方频道",海南交通广播
+#EXTINF:-1 x-q="1|37|D|0|0|2|community|3620|hainan" tvg-name="海南交通广播" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/澳门莲花.png" x-bitrate="225kbps" group-title="地方频道",海南交通广播
 https://satellitepull.cnr.cn/live/wxhainjtgb/playlist.m3u8
-#EXTINF:-1 x-q="1|32|D|0|0|1|community|3843|hainan" tvg-name="海南民生广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/海南民生广播.png" x-bitrate="140kbps" x-resolution="1920x1080" group-title="地方频道",海南民生广播
+#EXTINF:-1 x-q="1|32|D|0|0|1|community|4976|hainan" tvg-name="海南民生广播" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/海南民生广播.png" x-bitrate="140kbps" x-resolution="1920x1080" group-title="地方频道",海南民生广播
 https://radio.0472.org/?id=1100
-#EXTINF:-1 x-q="1|60|C|8|0|1|community|1477|hainan" tvg-name="海南民生广播 FM101" group-title="地方频道",海南民生广播 FM101
+#EXTINF:-1 x-q="1|57|D|8|0|1|community|5508|hainan" tvg-name="海南民生广播 FM101" group-title="地方频道",海南民生广播 FM101
 http://ls.qingting.fm/live/1511803.m3u8
+#EXTINF:-1 x-q="1|38|D|0|0|1|community|957|hainan" tvg-name="三亚天涯之声 FM104.6" group-title="其他频道",三亚天涯之声 FM104.6
+http://ls.qingting.fm/live/68236.m3u8

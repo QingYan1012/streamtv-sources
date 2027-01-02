@@ -13,9 +13,9 @@
 <!-- STATS_START -->
 <picture><source media="(max-width: 600px)" srcset="docs/dashboard/compact-zh.svg"><img src="docs/dashboard/overview-zh.svg" alt="线路、频道、高码率线路与活跃上游"></picture>
 
-已收录且活跃 378 · 已收录 391 / 530 · 容量利用率 73.77% · 本轮新增 +9
+已收录且活跃 381 · 已收录 395 / 530 · 容量利用率 74.53% · 本轮新增 +4
 
-**更新于**　2027-01-02 03:37 (UTC+8)　·　**26,133** 个频道　·　**46,277** 条线路
+**更新于**　2027-01-02 09:37 (UTC+8)　·　**26,891** 个频道　·　**47,273** 条线路
 
 <a name="subscribe"></a>
 
@@ -33,15 +33,15 @@
 
 | 订阅 | 线路 | 固定入口 | 当前推荐 | 备用 |
 |---|---:|---|---|---|
-| 国内网络优选 🟡 | 12,043 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/domestic.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/domestic.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/domestic.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/domestic.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/domestic.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/domestic.txt) |
-| 海外网络优选 | 39,401 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas.txt) |
-| 双区通用 🟡 | 11,106 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/global.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/global.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/global.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/global.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/global.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/global.txt) |
+| 国内网络优选 🟡 | 12,040 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/domestic.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/domestic.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/domestic.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/domestic.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/domestic.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/domestic.txt) |
+| 海外网络优选 | 39,360 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas.txt) |
+| 双区通用 🟡 | 11,103 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/global.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/global.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/global.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/global.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/global.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/global.txt) |
 | 电视盒子精选 | 1,305 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_lite.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_lite.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_lite.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_lite.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_lite.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_lite.txt) |
-| 全部频道 | 46,277 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/live.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/live.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/live.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/live.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/live.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/live.txt) |
-| 国内高清 🟡 | 4,893 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/domestic_hq.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/domestic_hq.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/domestic_hq.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/domestic_hq.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/domestic_hq.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/domestic_hq.txt) |
-| 海外高清 | 20,340 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas_hq.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas_hq.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_hq.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_hq.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas_hq.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas_hq.txt) |
+| 全部频道 | 47,273 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/live.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/live.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/live.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/live.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/live.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/live.txt) |
+| 国内高清 🟡 | 4,890 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/domestic_hq.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/domestic_hq.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/domestic_hq.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/domestic_hq.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/domestic_hq.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/domestic_hq.txt) |
+| 海外高清 | 20,683 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas_hq.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas_hq.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_hq.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_hq.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas_hq.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas_hq.txt) |
 | 国内稳定版 🟡 | 3,026 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/domestic_stable.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/domestic_stable.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/domestic_stable.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/domestic_stable.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/domestic_stable.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/domestic_stable.txt) |
-| 海外稳定版 | 29,856 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas_stable.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas_stable.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_stable.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_stable.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas_stable.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas_stable.txt) |
+| 海外稳定版 | 30,328 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas_stable.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas_stable.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_stable.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_stable.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas_stable.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas_stable.txt) |
 | 双区稳定版 🟡 | 2,817 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/global_stable.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/global_stable.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/global_stable.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/global_stable.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/global_stable.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/global_stable.txt) |
 
 *待发布 · 香港优选 / 香港高清 / 香港稳定版 / 香港与海外通用*
@@ -147,13 +147,13 @@ https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/gl
 | 指标 | 国内 | 香港 | 海外 |
 |---|---:|---:|---:|
 | 状态 | 🟡 沿用上轮 | 未启用 | 🟢 本轮已更新 |
-| 检测时间 (UTC+8) | 2027-01-01 21:18 | — | 2027-01-02 02:08 |
-| 通过 / 实测 | 13,895 / 31,134 | — | 50,210 / 70,992 |
-| 探测通过率 | 44.63% | — | 70.73% |
+| 检测时间 (UTC+8) | 2027-01-01 21:18 | — | 2027-01-02 08:37 |
+| 通过 / 实测 | 13,895 / 31,134 | — | 51,021 / 72,023 |
+| 探测通过率 | 44.63% | — | 70.84% |
 | 检测覆盖 | 42.83% | — | 100.00% |
-| 解码抽测 | 30 / 100 | — | — |
-| 优选频道 | 7923 | — | 24189 |
-| 稳定线路 | 3026 | — | 29856 |
+| 解码抽测 | 30 / 100 | — | 79 / 100 |
+| 优选频道 | 7920 | — | 24749 |
+| 稳定线路 | 3026 | — | 30328 |
 | 另一区也通过 | 12728 | — | — |
 
 节点会检查线路能否返回媒体数据，再用 FFmpeg 抽测部分线路能否解出三帧。横线表示暂无数据，黄色表示沿用上轮结果。
@@ -162,7 +162,7 @@ https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/gl
 
 前两项按主表频道计算，分别统计有稳定线路和有不同主机备选的频道。全量覆盖率按实测地址占全部去重地址的比例计算。节点覆盖率只比较分给该节点的候选地址。
 
-### 近 7 天与 30 天 · 候选通过率（去重后） · 59.16%
+### 近 7 天与 30 天 · 候选通过率（去重后） · 59.68%
 
 ![近 7 天与 30 天 · 候选通过率（去重后）](docs/dashboard/trends-zh.svg)
 
@@ -174,13 +174,13 @@ https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/gl
 
 | 发布 (UTC+8) | 主表线路 | 新增 / 移除 | 候选通过率（去重后） |
 |---|---:|---:|---:|
+| 01-02 09:37 | 47,273 | +6,374 / −5,378 | 59.68% (+0.52 pp) |
 | 01-02 03:37 | 46,277 | +8,108 / −4,918 | 59.16% (+5.22 pp) |
 | 01-01 21:37 | 43,087 | +6,495 / −7,649 | 53.93% (-1.09 pp) |
 | 01-01 15:37 | 44,241 | +5,018 / −9,563 | 55.03% (-4.02 pp) |
 | 01-01 10:24 | 48,786 | +6,448 / −5,083 | 59.04% (+1.09 pp) |
 | 01-01 04:37 | 47,421 | +7,995 / −4,422 | 57.95% (+4.22 pp) |
 | 12-31 21:37 | 43,848 | +5,809 / −7,939 | 53.73% (-3.83 pp) |
-| 12-31 15:37 | 45,978 | +5,054 / −6,239 | 57.56% (-1.01 pp) |
 
 按主表播放地址比较，临时参数变化也会计入。pp 表示百分点。
 
@@ -188,7 +188,7 @@ https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/gl
 
 > ⚠️ 未观察到国内节点领取本轮候选，沿用可用历史订阅 · 上次检测 2027-01-01 21:18
 
-主表海外复测 **98.0% (98/100)** · 原地址保留 **88.59%** · 发布延迟 **0 s**
+主表海外复测 **98.0% (98/100)** · 原地址保留 **88.38%** · 发布延迟 **0 s**
 
 候选通过率包含独立分区，不能代表订阅播放成功率。下表只统计本轮有效节点的普通线路，时间窗口按实测次数加权。
 
@@ -196,97 +196,97 @@ https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/gl
 
 | UTC+8 | 采集 | 排队筛选 | 检测 | 打包及区域复核 | 合计 |
 |---|---:|---:|---:|---:|---:|
+| 2027-01-02 09:37 | 155.6 | 21.0 | 708.4 | 256.6 | 1141.6 |
 | 2027-01-02 03:37 | 206.5 | 28.2 | 652.4 | 251.4 | 1138.4 |
 | 2027-01-01 21:37 | 229.4 | 27.5 | 840.9 | 1266.4 | 2364.2 |
 | 2027-01-01 15:37 | 190.5 | 21.0 | 885.5 | 1255.3 | 2352.2 |
 | 2027-01-01 10:24 | 191.0 | 29.0 | 687.6 | 931.4 | 1839.1 |
 | 2027-01-01 04:37 | 201.3 | 27.2 | 773.9 | 700.8 | 1703.2 |
 | 2026-12-31 21:37 | 170.6 | 17.1 | 782.6 | 789.0 | 1759.3 |
-| 2026-12-31 15:37 | 195.9 | 16.9 | 801.8 | 254.9 | 1269.5 |
 
-上游分级 · S 127 / A 210 / B 45 / C 0 / D 9
+上游分级 · S 124 / A 220 / B 42 / C 0 / D 9
 
 #### 本轮主表贡献
 
-逐源过滤（异常 / 成人标记 / 新增指纹 / 暂时隔离） · 7710 / 33747 / 192 / 1410
+逐源过滤（异常 / 成人标记 / 新增指纹 / 暂时隔离） · 7780 / 33781 / 164 / 1462
 
-新增频道三轮跟踪（首轮 / 次轮 / 连续三轮入选 / 中断） · 4078 / 2370 / 1131 / 499
+新增频道三轮跟踪（首轮 / 次轮 / 连续三轮入选 / 中断） · 2190 / 3563 / 2144 / 741
 
 | 来源 | 入选线路 | 独立贡献 | 新增线路 | 新增频道 | 新增频道与主机组合 | 稳定线路 |
 |---|---:|---:|---:|---:|---:|---:|
-| 全表去重 | 46277 | — | 8108 | 4079 | 7721 | 23673 |
-| CCSH/IPTV | 11419 | 1211 | 1453 | 1016 | 1386 | 7081 |
-| Tarke4618/iptv | 9202 | 5056 | 819 | 665 | 817 | 6816 |
-| luochen1975/2026myvt2 | 8728 | 4304 | 1019 | 352 | 956 | 4606 |
-| allvinhsw/iptv-live | 5803 | 328 | 635 | 346 | 556 | 4246 |
-| gjx0753/live | 5737 | 298 | 629 | 94 | 563 | 3542 |
-| pq0000/iptv-auto | 4898 | 0 | 495 | 313 | 424 | 3694 |
-| alvendarthy/tv-live | 4827 | 142 | 461 | 251 | 388 | 3679 |
-| cheney-hub/tvbox-feed | 4259 | 37 | 408 | 278 | 415 | 3310 |
-| dong20210702/tv-live-aggregator | 4218 | 103 | 524 | 372 | 465 | 2730 |
-| qingtingjjjjjjj/iptv-API | 4164 | 187 | 491 | 5 | 476 | 2316 |
-| Zaman-Topu/Ip-tv-Collection | 3993 | 13 | 361 | 282 | 357 | 3107 |
-| duckkota/iptv | 3811 | 2 | 379 | 278 | 396 | 2930 |
-| aamm308/iptv-playlist | 3784 | 3336 | 750 | 154 | 735 | 1340 |
-| cs3306/IPTV-Sources | 3721 | 642 | 690 | 564 | 684 | 2194 |
-| LiuQ780/m3utv | 3380 | 1 | 307 | 228 | 282 | 2636 |
-| iptv-org/iptv | 3084 | 0 | 266 | 229 | 265 | 2433 |
-| dearbulut/iptv | 2808 | 0 | 248 | 230 | 248 | 2233 |
-| HQX8888/IPTV-cs | 2165 | 227 | 417 | 347 | 416 | 1154 |
-| JE668/iptv-api | 1914 | 64 | 177 | 123 | 151 | 1447 |
-| zqhtym/output | 1903 | 78 | 73 | 20 | 64 | 1742 |
+| 全表去重 | 47273 | — | 6374 | 2191 | 6085 | 24523 |
+| CCSH/IPTV | 11659 | 1293 | 1269 | 797 | 1195 | 7236 |
+| Tarke4618/iptv | 9379 | 5013 | 959 | 590 | 1081 | 7254 |
+| luochen1975/2026myvt2 | 9128 | 4348 | 1119 | 301 | 1039 | 4792 |
+| allvinhsw/iptv-live | 7743 | 986 | 1228 | 769 | 1075 | 5099 |
+| gjx0753/live | 6385 | 243 | 1209 | 274 | 1171 | 3650 |
+| pq0000/iptv-auto | 5116 | 3 | 588 | 388 | 545 | 3764 |
+| alvendarthy/tv-live | 5038 | 71 | 551 | 328 | 500 | 3756 |
+| qingtingjjjjjjj/iptv-API | 4622 | 238 | 977 | 44 | 964 | 2422 |
+| cheney-hub/tvbox-feed | 4416 | 34 | 479 | 328 | 482 | 3385 |
+| dong20210702/tv-live-aggregator | 4227 | 103 | 401 | 266 | 366 | 2749 |
+| Zaman-Topu/Ip-tv-Collection | 4186 | 15 | 440 | 337 | 436 | 3184 |
+| aamm308/iptv-playlist | 4089 | 3626 | 911 | 151 | 909 | 1329 |
+| duckkota/iptv | 3955 | 0 | 425 | 305 | 432 | 3000 |
+| LiuQ780/m3utv | 3516 | 1 | 351 | 286 | 336 | 2698 |
+| iptv-org/iptv | 3230 | 14 | 323 | 286 | 321 | 2501 |
+| dearbulut/iptv | 2924 | 0 | 287 | 255 | 292 | 2275 |
+| cs3306/IPTV-Sources | 2779 | 78 | 237 | 187 | 238 | 2060 |
+| HQX8888/IPTV-cs | 2159 | 241 | 246 | 131 | 242 | 1157 |
+| JE668/iptv-api | 1916 | 15 | 184 | 134 | 166 | 1460 |
+| qaz1371041/iptv-api-1 | 1891 | 290 | 244 | 26 | 216 | 1434 |
 
-历史回流线路（不参与外部排名） · 28705
+历史回流线路（不参与外部排名） · 29455
 
-复查来源 / 恢复入选 / 去重贡献线路 · 9 / 2 / 33
+复查来源 / 恢复入选 / 去重贡献线路 · 10 / 0 / 0
 
 <details><summary>独立贡献 · Top 20</summary>
 
-1. Tarke4618/iptv · 5056
-2. luochen1975/2026myvt2 · 4304
-3. aamm308/iptv-playlist · 3336
-4. hebijunge/tvbox-config · 1242
-5. CCSH/IPTV · 1211
-6. freetv.us.ci@0c2686a9 · 780
-7. cs3306/IPTV-Sources · 642
-8. niefeng712/iptv-lunbo-auto · 600
-9. zhongyuan689/20260627iptv · 579
-10. wangjiayun110-art/iptv-web · 542
-11. allvinhsw/iptv-live · 328
-12. vinkerq/iptv-api · 304
-13. gjx0753/live · 298
-14. gclgg/iptv-api · 288
-15. tzk426/iptv-api3 · 267
-16. JE668/m3u-checker-max · 265
-17. xiaolong-nihao/IPTV-api · 249
-18. qaz1371041/iptv-api-1 · 244
-19. HQX8888/IPTV-cs · 227
-20. nexonic-technologies/nexonic-iptv · 193
+1. Tarke4618/iptv · 5013
+2. luochen1975/2026myvt2 · 4348
+3. aamm308/iptv-playlist · 3626
+4. CCSH/IPTV · 1293
+5. hebijunge/tvbox-config · 1251
+6. allvinhsw/iptv-live · 986
+7. zhongyuan689/20260627iptv · 875
+8. freetv.us.ci@0c2686a9 · 815
+9. wangjiayun110-art/iptv-web · 515
+10. niefeng712/iptv-lunbo-auto · 398
+11. gclgg/iptv-api · 293
+12. qaz1371041/iptv-api-1 · 290
+13. tzk426/iptv-api3 · 283
+14. xiaolong-nihao/IPTV-api · 251
+15. gjx0753/live · 243
+16. HQX8888/IPTV-cs · 241
+17. qingtingjjjjjjj/iptv-API · 238
+18. JE668/m3u-checker-max · 225
+19. vinkerq/iptv-api · 218
+20. nexonic-technologies/nexonic-iptv · 206
 
 </details>
 
 <details><summary>新增频道 · Top 20</summary>
 
-1. hebijunge/tvbox-config · 1247
-2. CCSH/IPTV · 1016
-3. Tarke4618/iptv · 665
-4. cs3306/IPTV-Sources · 564
-5. wangjiayun110-art/iptv-web · 464
-6. dong20210702/tv-live-aggregator · 372
-7. luochen1975/2026myvt2 · 352
-8. HQX8888/IPTV-cs · 347
-9. allvinhsw/iptv-live · 346
-10. pq0000/iptv-auto · 313
-11. Zaman-Topu/Ip-tv-Collection · 282
-12. cheney-hub/tvbox-feed · 278
-13. duckkota/iptv · 278
-14. guangzhongliou/iptv-list · 252
-15. alvendarthy/tv-live · 251
-16. dearbulut/iptv · 230
-17. iptv-org/iptv · 229
-18. LiuQ780/m3utv · 228
-19. zhongyuan689/20260627iptv · 168
-20. aamm308/iptv-playlist · 154
+1. CCSH/IPTV · 797
+2. allvinhsw/iptv-live · 769
+3. Tarke4618/iptv · 590
+4. pq0000/iptv-auto · 388
+5. Zaman-Topu/Ip-tv-Collection · 337
+6. alvendarthy/tv-live · 328
+7. cheney-hub/tvbox-feed · 328
+8. duckkota/iptv · 305
+9. luochen1975/2026myvt2 · 301
+10. LiuQ780/m3utv · 286
+11. iptv-org/iptv · 286
+12. gjx0753/live · 274
+13. dong20210702/tv-live-aggregator · 266
+14. dearbulut/iptv · 255
+15. xiaolong-nihao/IPTV-api · 189
+16. cs3306/IPTV-Sources · 187
+17. aamm308/iptv-playlist · 151
+18. JE668/iptv-api · 134
+19. HQX8888/IPTV-cs · 131
+20. jygldj/dxdszb · 122
 
 </details>
 
@@ -296,33 +296,33 @@ https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/gl
 
 | 文件 | HTTP(S) / HTTPS / RTSP | 通过/抽检 | 入选线路 | 获取秒数 | 状态 | 最早复查 UTC+8 |
 |---|---:|---:|---:|---:|---|---|
-| f057a921 | — / — / — | — | 15 | 0.28 | 已入选 | — |
+| f057a921 | — / — / — | — | 15 | 0.25 | 已入选 | — |
 
 **alantang1977/IPTV_SuperA** · 1 文件 · HTTP(S) 791 · 通过 1/12 · 入选线路 0
 
 | 文件 | HTTP(S) / HTTPS / RTSP | 通过/抽检 | 入选线路 | 获取秒数 | 状态 | 最早复查 UTC+8 |
 |---|---:|---:|---:|---:|---|---|
-| cefa23d0 | 791 / 59 / 9 | 1/12 | 0 | 0.36 | 抽检有通过 | — |
+| cefa23d0 | 791 / 59 / 9 | 1/12 | 0 | 0.28 | 抽检有通过 | — |
 
-**cs3306/IPTV-Sources** · 1 文件 · HTTP(S) — · 通过 — · 入选线路 3721
-
-| 文件 | HTTP(S) / HTTPS / RTSP | 通过/抽检 | 入选线路 | 获取秒数 | 状态 | 最早复查 UTC+8 |
-|---|---:|---:|---:|---:|---|---|
-| f2eea878 | — / — / — | — | 3721 | 0.51 | 已入选 | — |
-
-**hujingguang/ChinaIPTV** · 1 文件 · HTTP(S) 56 · 通过 3/12 · 入选线路 0
+**cs3306/IPTV-Sources** · 1 文件 · HTTP(S) — · 通过 — · 入选线路 2779
 
 | 文件 | HTTP(S) / HTTPS / RTSP | 通过/抽检 | 入选线路 | 获取秒数 | 状态 | 最早复查 UTC+8 |
 |---|---:|---:|---:|---:|---|---|
-| a928cc1c | 56 / 28 / 0 | 3/12 | 0 | 0.29 | 抽检有通过 | — |
+| f2eea878 | — / — / — | — | 2779 | 0.59 | 已入选 | — |
 
-**ouomj/my-iptv** · 1 文件 · HTTP(S) — · 通过 — · 入选线路 277
+**hujingguang/ChinaIPTV** · 1 文件 · HTTP(S) 57 · 通过 4/12 · 入选线路 0
 
 | 文件 | HTTP(S) / HTTPS / RTSP | 通过/抽检 | 入选线路 | 获取秒数 | 状态 | 最早复查 UTC+8 |
 |---|---:|---:|---:|---:|---|---|
-| 97ce0cca | — / — / — | — | 277 | 0.3 | 已入选 | — |
+| a928cc1c | 57 / 30 / 0 | 4/12 | 0 | 0.07 | 抽检有通过 | — |
 
-**xisohi/CHINA-IPTV** · 57 文件 · HTTP(S) 2335 · 通过 0/48 · 入选线路 9
+**ouomj/my-iptv** · 1 文件 · HTTP(S) — · 通过 — · 入选线路 327
+
+| 文件 | HTTP(S) / HTTPS / RTSP | 通过/抽检 | 入选线路 | 获取秒数 | 状态 | 最早复查 UTC+8 |
+|---|---:|---:|---:|---:|---|---|
+| 97ce0cca | — / — / — | — | 327 | 0.19 | 已入选 | — |
+
+**xisohi/CHINA-IPTV** · 61 文件 · HTTP(S) 1325 · 通过 0/48 · 入选线路 9
 
 | 文件 | HTTP(S) / HTTPS / RTSP | 通过/抽检 | 入选线路 | 获取秒数 | 状态 | 最早复查 UTC+8 |
 |---|---:|---:|---:|---:|---|---|
@@ -334,8 +334,8 @@ https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/gl
 | beijing/telecom.txt | 0 / — / 0 | — | 0 | — | 空模板 | 01-08 03:37 |
 | beijing/unicom.txt | 0 / — / 178 | — | 0 | — | 仅 RTSP | 01-08 03:37 |
 | chongqing/broadent.txt | — / — / — | — | 0 | — | 文件缺失 | 01-07 21:37 |
-| chongqing/mobile.txt | 244 / 0 / 0 | — | 0 | — | 本节点零通过 | 01-02 03:37 |
-| chongqing/telecom.txt | 0 / 0 / 224 | — | 0 | 0.34 | 候选不足 10 | 01-03 03:37 |
+| chongqing/mobile.txt | 244 / 0 / 0 | 0/12 | 0 | 0.15 | 本节点零通过 | 01-03 09:37 |
+| chongqing/telecom.txt | 0 / 0 / 224 | — | 0 | — | 候选不足 10 | 01-03 03:37 |
 | chongqing/unicom.txt | 0 / 0 / 280 | — | 0 | — | 候选不足 10 | 01-02 15:37 |
 | fujian/broadent.txt | — / — / — | — | 0 | — | 文件缺失 | 01-07 21:37 |
 | gansu/broadent.txt | — / — / — | — | 0 | — | 文件缺失 | 01-07 21:37 |
@@ -345,31 +345,35 @@ https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/gl
 | hainan/broadent.txt | — / — / — | — | 0 | — | 文件缺失 | 01-07 21:37 |
 | hebei/broadent.txt | — / — / — | — | 0 | — | 文件缺失 | 01-07 21:37 |
 | heilongjiang/broadent.txt | — / — / — | — | 0 | — | 文件缺失 | 01-07 21:37 |
-| heilongjiang/mobile.txt | 92 / 0 / 0 | — | 0 | — | 本节点零通过 | 01-02 09:37 |
+| heilongjiang/mobile.txt | 92 / 0 / 0 | 0/12 | 0 | 0.37 | 本节点零通过 | 01-03 09:37 |
 | heilongjiang/telecom.txt | 0 / — / 0 | — | 0 | — | 空模板 | 01-07 21:37 |
 | heilongjiang/unicom.txt | 0 / — / 0 | — | 0 | — | 空模板 | 01-07 21:37 |
 | henan/broadent.txt | — / — / — | — | 0 | — | 文件缺失 | 01-07 21:37 |
 | henan/mobile.txt | 144 / 0 / 0 | — | 0 | — | 本节点零通过 | 01-02 15:37 |
 | henan/telecom.txt | 253 / 0 / 0 | — | 0 | — | 本节点零通过 | 01-02 15:37 |
-| henan/unicom.txt | 0 / 0 / 150 | — | 0 | 0.35 | 候选不足 10 | 01-03 03:37 |
+| henan/unicom.txt | 0 / 0 / 150 | — | 0 | — | 候选不足 10 | 01-03 03:37 |
 | hubei/broadent.txt | — / — / — | — | 0 | — | 文件缺失 | 01-07 21:37 |
 | hubei/mobile.txt | 173 / 0 / 121 | — | 0 | — | 本节点零通过 | 01-02 21:37 |
 | hubei/telecom.txt | 0 / — / 0 | — | 0 | — | 空模板 | 01-08 09:37 |
 | hubei/unicom.txt | 0 / — / 62 | — | 0 | — | 仅 RTSP | 01-08 09:37 |
 | hunan/broadent.txt | — / — / — | — | 0 | — | 文件缺失 | 01-07 21:37 |
-| hunan/mobile.txt | 894 / 0 / 0 | 0/12 | 0 | 0.41 | 本节点零通过 | 01-02 09:37 |
+| hunan/mobile.txt | 894 / 0 / 0 | 0/12 | 0 | 0.77 | 本节点零通过 | 01-03 09:37 |
 | hunan/telecom.txt | 0 / 0 / 61 | — | 0 | — | 候选不足 10 | 01-02 15:37 |
 | hunan/unicom.txt | 0 / — / 0 | — | 0 | — | 空模板 | 01-08 09:37 |
 | jiangsu/broadent.txt | 0 / 0 / 0 | — | 0 | — | 候选不足 10 | 01-02 21:37 |
-| jiangsu/mobile.txt | 698 / 1 / 0 | 0/12 | 0 | 0.44 | 本节点零通过 | 01-02 09:37 |
+| jiangsu/mobile.txt | 698 / 1 / 0 | — | 0 | — | 本节点零通过 | 01-02 09:37 |
 | jiangsu/telecom.txt | 0 / — / 0 | — | 0 | — | 空模板 | 01-08 21:37 |
-| jiangsu/unicom.txt | 95 / 0 / 151 | 0/12 | 0 | 0.3 | 本节点零通过 | 01-02 09:37 |
+| jiangsu/unicom.txt | 95 / 0 / 151 | 0/12 | 0 | 0.43 | 本节点零通过 | 01-03 09:37 |
 | jiangxi/broadent.txt | — / — / — | — | 0 | — | 文件缺失 | 01-07 21:37 |
-| jiangxi/mobile.txt | 648 / 0 / 0 | 0/12 | 0 | 0.36 | 本节点零通过 | 01-02 09:37 |
-| jiangxi/telecom.txt | 0 / 0 / 192 | — | 0 | 0.27 | 候选不足 10 | 01-03 03:37 |
-| jiangxi/unicom.txt | 0 / 0 / 202 | — | 0 | 0.38 | 候选不足 10 | 01-03 03:37 |
+| jiangxi/mobile.txt | 648 / 0 / 0 | — | 0 | — | 本节点零通过 | 01-02 09:37 |
+| jiangxi/telecom.txt | 0 / 0 / 192 | — | 0 | — | 候选不足 10 | 01-03 03:37 |
+| jiangxi/unicom.txt | 0 / 0 / 202 | — | 0 | — | 候选不足 10 | 01-03 03:37 |
 | jilin/broadent.txt | — / — / — | — | 0 | — | 文件缺失 | 01-07 21:37 |
+| jilin/mobile.txt | 0 / — / 0 | — | 0 | 0.17 | 空模板 | 01-09 09:37 |
+| jilin/telecom.txt | 0 / — / 0 | — | 0 | 0.5 | 空模板 | 01-09 09:37 |
+| jilin/unicom.txt | 0 / — / 0 | — | 0 | 0.43 | 空模板 | 01-09 09:37 |
 | liaoning/broadent.txt | — / — / — | — | 0 | — | 文件缺失 | 01-07 21:37 |
+| liaoning/unicom.txt | 0 / — / 150 | — | 0 | 0.25 | 仅 RTSP | 01-09 09:37 |
 | neimenggu/broadent.txt | — / — / — | — | 0 | — | 文件缺失 | 01-07 21:37 |
 | ningxia/broadent.txt | — / — / — | — | 0 | — | 文件缺失 | 01-07 21:37 |
 | qinghai/broadent.txt | — / — / — | — | 0 | — | 文件缺失 | 01-07 21:37 |
@@ -394,26 +398,26 @@ https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/gl
 
 | 来源 | 累计新增频道 | 稳定线路累计 |
 |---|---:|---:|
-| Tarke4618/iptv | 12028 | 105362 |
-| CCSH/IPTV | 11752 | 137893 |
-| allvinhsw/iptv-live | 4886 | 78230 |
-| luochen1975/2026myvt2 | 4849 | 94135 |
-| dong20210702/tv-live-aggregator | 4262 | 54246 |
-| jygldj/dxdszb | 3586 | 8973 |
-| zhongyuan689/20260627iptv | 3492 | 5840 |
-| HQX8888/IPTV-cs | 3285 | 14497 |
-| pq0000/iptv-auto | 3282 | 73027 |
-| alvendarthy/tv-live | 3219 | 73361 |
-| cheney-hub/tvbox-feed | 3151 | 71096 |
-| cs3306/IPTV-Sources | 2924 | 38420 |
-| aamm308/iptv-playlist | 2917 | 20665 |
-| Zaman-Topu/Ip-tv-Collection | 2805 | 61812 |
-| hebijunge/tvbox-config | 2741 | 14557 |
-| LiuQ780/m3utv | 2619 | 48312 |
-| iptv-org/iptv | 2522 | 45388 |
-| guangzhongliou/iptv-list | 2438 | 7280 |
+| Tarke4618/iptv | 12618 | 112616 |
+| CCSH/IPTV | 12549 | 145129 |
+| allvinhsw/iptv-live | 5655 | 83329 |
+| luochen1975/2026myvt2 | 5150 | 98927 |
+| dong20210702/tv-live-aggregator | 4528 | 56995 |
+| jygldj/dxdszb | 3708 | 9627 |
+| pq0000/iptv-auto | 3670 | 76791 |
+| zhongyuan689/20260627iptv | 3596 | 6102 |
+| alvendarthy/tv-live | 3547 | 77117 |
+| cheney-hub/tvbox-feed | 3479 | 74481 |
+| HQX8888/IPTV-cs | 3416 | 15654 |
+| Zaman-Topu/Ip-tv-Collection | 3142 | 64996 |
+| cs3306/IPTV-Sources | 3111 | 40480 |
+| aamm308/iptv-playlist | 3068 | 21994 |
+| LiuQ780/m3utv | 2905 | 51010 |
+| iptv-org/iptv | 2808 | 47889 |
+| hebijunge/tvbox-config | 2788 | 14677 |
+| guangzhongliou/iptv-list | 2534 | 7724 |
 | duckkota.github.io@1140f4a7 | 2341 | 46134 |
-| duckkota.github.io@07730ba2 | 1987 | 32179 |
+| gjx0753/live | 2057 | 80717 |
 
 </details>
 
@@ -421,36 +425,40 @@ https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/gl
 
 | 来源 | 累计新增频道 | 稳定线路累计 |
 |---|---:|---:|
-| Tarke4618/iptv | 12028 | 105362 |
-| CCSH/IPTV | 11752 | 137893 |
-| allvinhsw/iptv-live | 4886 | 78230 |
-| luochen1975/2026myvt2 | 4849 | 94135 |
-| dong20210702/tv-live-aggregator | 4262 | 54246 |
-| jygldj/dxdszb | 3586 | 8973 |
-| zhongyuan689/20260627iptv | 3492 | 5840 |
-| HQX8888/IPTV-cs | 3285 | 14497 |
-| pq0000/iptv-auto | 3282 | 73027 |
-| alvendarthy/tv-live | 3219 | 73361 |
-| cheney-hub/tvbox-feed | 3151 | 71096 |
-| cs3306/IPTV-Sources | 2924 | 38420 |
-| aamm308/iptv-playlist | 2917 | 20665 |
-| Zaman-Topu/Ip-tv-Collection | 2805 | 61812 |
-| hebijunge/tvbox-config | 2741 | 14557 |
-| LiuQ780/m3utv | 2619 | 48312 |
-| iptv-org/iptv | 2522 | 45388 |
-| guangzhongliou/iptv-list | 2438 | 7280 |
+| Tarke4618/iptv | 12618 | 112616 |
+| CCSH/IPTV | 12549 | 145129 |
+| allvinhsw/iptv-live | 5655 | 83329 |
+| luochen1975/2026myvt2 | 5150 | 98927 |
+| dong20210702/tv-live-aggregator | 4528 | 56995 |
+| jygldj/dxdszb | 3708 | 9627 |
+| pq0000/iptv-auto | 3670 | 76791 |
+| zhongyuan689/20260627iptv | 3596 | 6102 |
+| alvendarthy/tv-live | 3547 | 77117 |
+| cheney-hub/tvbox-feed | 3479 | 74481 |
+| HQX8888/IPTV-cs | 3416 | 15654 |
+| Zaman-Topu/Ip-tv-Collection | 3142 | 64996 |
+| cs3306/IPTV-Sources | 3111 | 40480 |
+| aamm308/iptv-playlist | 3068 | 21994 |
+| LiuQ780/m3utv | 2905 | 51010 |
+| iptv-org/iptv | 2808 | 47889 |
+| hebijunge/tvbox-config | 2788 | 14677 |
+| guangzhongliou/iptv-list | 2534 | 7724 |
 | duckkota.github.io@1140f4a7 | 2341 | 46134 |
-| duckkota.github.io@07730ba2 | 1987 | 32179 |
+| gjx0753/live | 2057 | 80717 |
 
 </details>
 
-近 30 天有记录的发布 · 国内有效回传 **12.0% (6/50)** · 准时发布（延迟 <60 秒） **74.0% (37/50)**
+重点频道加测 **37/60** · 连续分片抽检 **83**
+
+短样本疑似异常，供复查 · audio_error 1 / audio_unseen 3 / corrupt 39 / decode_error 22 / no_video 7 / quiet 2 / segment_error 1 / static 11 / timeout 13 / unavailable 1
+
+近 30 天有记录的发布 · 国内有效回传 **11.8% (6/51)** · 准时发布（延迟 <60 秒） **74.5% (38/51)**
 
 | 节点 | 7d | 30d | 隔离线路 |
 |---|---:|---:|---:|
 | 国内网络优选 | — | — | — |
 | 香港优选 | — | — | — |
-| 海外网络优选 | 65.3% (1,365,834/2,091,819) | 61.5% (2,117,955/3,446,031) | 130835 |
+| 海外网络优选 | 65.5% (1,375,475/2,098,377) | 61.7% (2,168,976/3,518,054) | 131653 |
 
 稳定版仅收录本轮通过、近 7 天至少实测 3 次且通过率 ≥80%、近 30 天通过率 ≥70% 的线路。数据从功能上线开始累积。
 
@@ -459,9 +467,9 @@ Gcore CDN 本轮待核验，建议使用 GitHub Raw。
 <details>
 <summary>采集统计与备用线路</summary>
 
-URL去重：`250,366` 条 · 去重已测：`86,992` 条 · 未入测队列：`163,374` 条
+URL去重：`253,497` 条 · 去重已测：`88,023` 条 · 未入测队列：`165,474` 条
 
-已收录上游 391 · 采集 816,755 · 测活后去重 51,461 · 高码率 24,878 · 节目数 110,000 · 自动收录 / 上限 361/500 · 有贡献但未留存 0
+已收录上游 395 · 采集 835,932 · 测活后去重 52,532 · 高码率 25,396 · 节目数 110,000 · 自动收录 / 上限 365/500 · 有贡献但未留存 0
 
 [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/live.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/live.txt) · [EPG](https://qingyan1012.github.io/streamtv-sources/smart/epg.xml.gz) · [status.json](status.json)
 
@@ -479,18 +487,18 @@ URL去重：`250,366` 条 · 去重已测：`86,992` 条 · 未入测队列：`1
 
 | 订阅 | 线路 | 固定入口 | 当前推荐 | 备用 |
 |---|---:|---|---|---|
-| 国内频道汇总 | 34,681 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn.txt) |
-| 央视与 CGTN | 2,723 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_cctv.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_cctv.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_cctv.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_cctv.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_cctv.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_cctv.txt) |
-| 卫视与地方台 | 5,843 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_local.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_local.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_local.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_local.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_local.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_local.txt) |
-| 其他中文频道 | 26,115 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_third.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_third.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_third.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_third.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_third.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_third.txt) |
-| 中文高清与高码率 | 14,589 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_hq.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_hq.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_hq.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_hq.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_hq.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_hq.txt) |
-| 中文 IPv4 | 34,681 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_ipv4.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_ipv4.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_ipv4.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_ipv4.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_ipv4.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_ipv4.txt) |
-| 中文 IPv6 全量候选 | 1,523 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_ipv6.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_ipv6.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_ipv6.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_ipv6.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_ipv6.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_ipv6.txt) |
-| 中文 | 34,683 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/zh.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/zh.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/zh.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/zh.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/zh.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/zh.txt) |
-| 英语 | 1,692 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/en.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/en.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/en.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/en.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/en.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/en.txt) |
-| 日语 | 269 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/ja.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/ja.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/ja.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/ja.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/ja.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/ja.txt) |
-| 韩语 | 267 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/ko.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/ko.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/ko.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/ko.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/ko.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/ko.txt) |
-| 其他语言 | 9,366 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/multi.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/multi.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/multi.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/multi.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/multi.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/multi.txt) |
+| 国内频道汇总 | 35,431 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn.txt) |
+| 央视与 CGTN | 2,892 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_cctv.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_cctv.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_cctv.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_cctv.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_cctv.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_cctv.txt) |
+| 卫视与地方台 | 6,219 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_local.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_local.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_local.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_local.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_local.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_local.txt) |
+| 其他中文频道 | 26,320 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_third.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_third.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_third.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_third.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_third.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_third.txt) |
+| 中文高清与高码率 | 14,989 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_hq.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_hq.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_hq.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_hq.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_hq.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_hq.txt) |
+| 中文 IPv4 | 35,431 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_ipv4.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_ipv4.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_ipv4.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_ipv4.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_ipv4.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_ipv4.txt) |
+| 中文 IPv6 全量候选 | 1,517 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_ipv6.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_ipv6.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_ipv6.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_ipv6.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_ipv6.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_ipv6.txt) |
+| 中文 | 35,433 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/zh.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/zh.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/zh.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/zh.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/zh.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/zh.txt) |
+| 英语 | 1,738 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/en.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/en.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/en.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/en.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/en.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/en.txt) |
+| 日语 | 248 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/ja.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/ja.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/ja.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/ja.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/ja.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/ja.txt) |
+| 韩语 | 280 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/ko.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/ko.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/ko.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/ko.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/ko.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/ko.txt) |
+| 其他语言 | 9,574 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/multi.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/multi.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/multi.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/multi.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/multi.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/multi.txt) |
 
 ### IPv6 专区与双栈优选
 
@@ -500,9 +508,9 @@ URL去重：`250,366` 条 · 去重已测：`86,992` 条 · 未入测队列：`1
 
 出口不可用时可沿用上次验证结果，满 24 小时停用。
 
-中文候选频道 / 来源 · 471 / 49 · 全语种实测通过频道 · —
+中文候选频道 / 来源 · 470 / 50 · 全语种实测通过频道 · —
 
-**IPv4** · 219/252 (86.9%) · 近七轮 · 80.31% → 80.16% → 77.73% → 89.33% → 84.58% → 81.53% → 86.9%
+**IPv4** · 199/250 (79.6%) · 近七轮 · 80.16% → 77.73% → 89.33% → 84.58% → 81.53% → 86.9% → 79.6%
 
 **IPv6** · 未检测 · 近七轮 · — → — → — → — → — → — → —
 
@@ -514,28 +522,28 @@ URL去重：`250,366` 条 · 去重已测：`86,992` 条 · 未入测队列：`1
 | IPv6 卫视 · 未检测 | 0 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_ipv6_satellite.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_ipv6_satellite.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_ipv6_satellite.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_ipv6_satellite.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_ipv6_satellite.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_ipv6_satellite.txt) |
 | IPv6 地方台 · 未检测 | 0 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_ipv6_local.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_ipv6_local.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_ipv6_local.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/cn_ipv6_local.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_ipv6_local.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/cn_ipv6_local.txt) |
 | 海外 IPv6（非中文） · 未检测 | 0 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas_ipv6.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas_ipv6.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_ipv6.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/overseas_ipv6.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas_ipv6.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/overseas_ipv6.txt) |
-| 双栈优选 | 216 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/dualstack_best.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/dualstack_best.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/dualstack_best.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/dualstack_best.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/dualstack_best.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/dualstack_best.txt) |
+| 双栈优选 | 194 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/dualstack_best.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/dualstack_best.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/dualstack_best.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/dualstack_best.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/dualstack_best.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/dualstack_best.txt) |
 
 ### 频道质量与多线路容灾
 
-节目单匹配（修复前 → 修复后 / 主表） · 5,085 → 6,153 / 46,277
+节目单匹配（修复前 → 修复后 / 主表） · 5,375 → 6,476 / 47,273
 
-深度解码通过 / 抽样 · 0 / 0
+深度解码通过 / 抽样 · 36 / 48
 
 一台三源最多保留三个不同主机。实测画质仅采用解码样本，0 条表示本轮没有符合条件的线路。
 
 | 订阅 | 线路 | 固定入口 | 当前推荐 | 备用 |
 |---|---:|---|---|---|
-| 一台一源 | 25,547 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/best_one.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/best_one.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/best_one.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/best_one.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/best_one.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/best_one.txt) |
-| 一台三源 | 33,588 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/best_three.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/best_three.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/best_three.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/best_three.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/best_three.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/best_three.txt) |
-| 极致稳定 | 20,996 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/ultra_stable.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/ultra_stable.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/ultra_stable.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/ultra_stable.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/ultra_stable.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/ultra_stable.txt) |
-| 低延迟 | 20,393 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/low_latency.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/low_latency.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/low_latency.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/low_latency.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/low_latency.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/low_latency.txt) |
-| 实测高清 | 0 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/verified_hd.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/verified_hd.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/verified_hd.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/verified_hd.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/verified_hd.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/verified_hd.txt) |
+| 一台一源 | 26,154 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/best_one.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/best_one.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/best_one.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/best_one.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/best_one.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/best_one.txt) |
+| 一台三源 | 33,706 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/best_three.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/best_three.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/best_three.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/best_three.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/best_three.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/best_three.txt) |
+| 极致稳定 | 21,250 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/ultra_stable.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/ultra_stable.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/ultra_stable.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/ultra_stable.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/ultra_stable.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/ultra_stable.txt) |
+| 低延迟 | 21,565 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/low_latency.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/low_latency.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/low_latency.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/low_latency.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/low_latency.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/low_latency.txt) |
+| 实测高清 | 2 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/verified_hd.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/verified_hd.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/verified_hd.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/verified_hd.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/verified_hd.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/verified_hd.txt) |
 | 实测 4K | 0 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/verified_4k.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/verified_4k.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/verified_4k.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/verified_4k.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/verified_4k.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/verified_4k.txt) |
-| 电视兼容 | 0 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/tv_compatible.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/tv_compatible.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/tv_compatible.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/tv_compatible.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/tv_compatible.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/tv_compatible.txt) |
-| 低带宽 | 0 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/low_bandwidth.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/low_bandwidth.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/low_bandwidth.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/low_bandwidth.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/low_bandwidth.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/low_bandwidth.txt) |
-| 节目单匹配 | 6,127 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/epg_verified.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/epg_verified.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/epg_verified.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/epg_verified.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/epg_verified.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/epg_verified.txt) |
-| 多主机容灾 | 13,288 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/multi_host.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/multi_host.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/multi_host.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/multi_host.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/multi_host.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/multi_host.txt) |
+| 电视兼容 | 10 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/tv_compatible.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/tv_compatible.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/tv_compatible.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/tv_compatible.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/tv_compatible.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/tv_compatible.txt) |
+| 低带宽 | 4 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/low_bandwidth.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/low_bandwidth.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/low_bandwidth.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/low_bandwidth.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/low_bandwidth.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/low_bandwidth.txt) |
+| 节目单匹配 | 6,442 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/epg_verified.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/epg_verified.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/epg_verified.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/epg_verified.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/epg_verified.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/epg_verified.txt) |
+| 多主机容灾 | 12,635 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/multi_host.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/multi_host.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/multi_host.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/multi_host.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/multi_host.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/multi_host.txt) |
 | 官方域名直连 | 0 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/official.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/official.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/official.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/official.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/official.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/official.txt) |
 | 新增优选 | 0 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/playlists/new_verified.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/playlists/new_verified.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/new_verified.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/new_verified.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/new_verified.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/new_verified.txt) |
 
@@ -563,7 +571,7 @@ URL去重：`250,366` 条 · 去重已测：`86,992` 条 · 未入测队列：`1
 
 | 订阅 | 线路 | 固定入口 | 当前推荐 | 备用 |
 |---|---:|---|---|---|
-| 成人频道（18+） | 1,249 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/adult.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/adult.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/adult.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/adult.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/adult.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/adult.txt) |
+| 成人频道（18+） | 1,111 | [M3U](https://qingyan1012.github.io/streamtv-sources/smart/adult.m3u) · [TXT](https://qingyan1012.github.io/streamtv-sources/smart/adult.txt) | [M3U · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/adult.m3u) · [TXT · GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/adult.txt) | [M3U · Pages](https://qingyan1012.github.io/streamtv-sources/smart/adult.m3u) · [TXT · Pages](https://qingyan1012.github.io/streamtv-sources/smart/adult.txt) |
 
 </details>
 
