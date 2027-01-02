@@ -472,16 +472,16 @@ Recorded releases in 30 days · Domestic delivery **13.5% (7/52)** · On time (<
 
 Stable feeds require a current pass, ≥3 tests in 7 days with ≥80% passes, and ≥70% in 30 days. Tracking starts at rollout.
 
-**Gcore CDN** · 67/151 eligible · 2027-01-02 18:02 UTC+8 · [JSON](docs/dashboard/delivery.json)
+**Gcore CDN** · 67/151 eligible · 2027-01-02 19:22 UTC+8 · [JSON](docs/dashboard/delivery.json)
 
 | Mirror | Passed | Preferred | Median | Max age | Max failure streak | Recovered |
 |---|---|---|---|---|---|---|
-| Gcore | 67/151 | 0 | 82 ms | 704 min | 98 | 2027-01-02 17:07 |
-| GitHub Raw | 151/151 | 0 | 198 ms | — | 0 | — |
-| Fastly | 37/151 | 0 | 327 ms | 710 min | 22 | 2027-01-02 17:07 |
+| Gcore | 67/151 | 0 | 78 ms | 704 min | 99 | 2027-01-02 17:07 |
+| GitHub Raw | 151/151 | 0 | 145 ms | — | 0 | — |
+| Fastly | 38/151 | 0 | 137 ms | 584 min | 23 | 2027-01-02 19:22 |
 | jsDelivr | 151/151 | 0 | 494 ms | 1 min | 0 | 2027-01-02 17:07 |
-| Gcore SHA | 151/151 | 151 | 98 ms | 55 min | 0 | 2027-01-02 17:07 |
-| Fastly SHA | 151/151 | 0 | 327 ms | 60 min | 0 | 2027-01-02 17:07 |
+| Gcore SHA | 151/151 | 151 | 75 ms | 139 min | 0 | 2027-01-02 17:07 |
+| Fastly SHA | 151/151 | 0 | 259 ms | 139 min | 0 | 2027-01-02 17:07 |
 
 Mirrors return after two successful checks. SHA links are snapshots. Subscribe via Pages. · [30d JSON](docs/dashboard/mirror-history.json)
 
@@ -489,7 +489,7 @@ Mirrors return after two successful checks. SHA links are snapshots. Subscribe v
 |---|---|---|---|---|---|---|---|
 | Gcore | 44.37% | 44.37% | 36.36% | 0 | 3 | — | 3329.8 s |
 | GitHub Raw | 100.0% | 100.0% | 100.0% | 0 | — | — | 3626.1 s |
-| Fastly | 24.5% | 24.5% | 13.64% | 0 | 2 | — | 2874.3 s |
+| Fastly | 25.17% | 25.17% | 14.39% | 0 | 2 | — | 2879.2 s |
 | jsDelivr | 100.0% | 100.0% | 100.0% | 0 | — | — | 501.1 s |
 | Gcore SHA | 100.0% | 100.0% | 100.0% | 0 | — | — | 396.7 s |
 | Fastly SHA | 100.0% | 100.0% | 100.0% | 0 | — | — | 341.7 s |
@@ -501,10 +501,11 @@ Minute / start (UTC+8) / merged / switches
 - 15 / 2027-01-02 17:17 / — / 0
 - 30 / 2027-01-02 17:32 / — / 0
 - 60 / 2027-01-02 18:01 / — / 0
+- — / 2027-01-02 19:21 / — / 0
 
-Last seven releases · GitHub Raw 100.0% / jsDelivr 99.43% / Fastly 49.29% / Gcore 44.94% / Gcore SHA 100.0% / Fastly SHA 100.0%
+Last seven releases · GitHub Raw 100.0% / jsDelivr 99.43% / Fastly 49.39% / Gcore 44.94% / Gcore SHA 100.0% / Fastly SHA 100.0%
 
-30d recovery ranking (median seconds, samples) · Fastly SHA 354s (71) / Gcore SHA 361s (61) / jsDelivr 373s (79) / GitHub Raw 383s (41) / Gcore 985s (1059) / Fastly 1817s (1155)
+30d recovery ranking (median seconds, samples) · Fastly SHA 354s (71) / Gcore SHA 361s (61) / jsDelivr 373s (79) / GitHub Raw 383s (41) / Gcore 985s (1059) / Fastly 1817s (1156)
 
 #### Last seven releases (seconds, discovery overlaps collection)
 
@@ -524,7 +525,7 @@ Last seven releases · GitHub Raw 100.0% / jsDelivr 99.43% / Fastly 49.29% / Gco
 
 <details><summary>Top ten stale files (releases behind)</summary>
 
-- Gcore · playlists/provinces/tianjin.m3u · 3
+- Gcore · playlists/domestic.m3u · 3
 - Gcore · playlists/cn_lite.m3u · 2
 - Gcore · playlists/cn_ipv4.m3u · 2
 - Gcore · playlists/cn_third.m3u · 2
@@ -551,7 +552,7 @@ Last seven releases · GitHub Raw 100.0% / jsDelivr 99.43% / Fastly 49.29% / Gco
 - playlists/domestic_hq.m3u · [Gcore SHA](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@7ef8b842693c72aff03d61ee952b2df1a52e322b/playlists/domestic_hq.m3u) / [GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/domestic_hq.m3u) / [Fastly SHA](https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@7ef8b842693c72aff03d61ee952b2df1a52e322b/playlists/domestic_hq.m3u) / [jsDelivr](https://cdn.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/domestic_hq.m3u) / [Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/domestic_hq.m3u)
 - playlists/domestic_hq.txt · [Gcore SHA](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@7ef8b842693c72aff03d61ee952b2df1a52e322b/playlists/domestic_hq.txt) / [GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/domestic_hq.txt) / [Fastly SHA](https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@7ef8b842693c72aff03d61ee952b2df1a52e322b/playlists/domestic_hq.txt) / [jsDelivr](https://cdn.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/domestic_hq.txt) / [Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/domestic_hq.txt)
 - playlists/domestic_stable.m3u · [Gcore SHA](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@7ef8b842693c72aff03d61ee952b2df1a52e322b/playlists/domestic_stable.m3u) / [GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/domestic_stable.m3u) / [Fastly SHA](https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@7ef8b842693c72aff03d61ee952b2df1a52e322b/playlists/domestic_stable.m3u) / [jsDelivr](https://cdn.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/domestic_stable.m3u) / [Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/domestic_stable.m3u)
-- playlists/domestic_stable.txt · [Gcore SHA](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@7ef8b842693c72aff03d61ee952b2df1a52e322b/playlists/domestic_stable.txt) / [GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/domestic_stable.txt) / [Fastly SHA](https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@7ef8b842693c72aff03d61ee952b2df1a52e322b/playlists/domestic_stable.txt) / [jsDelivr](https://cdn.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/domestic_stable.txt) / [Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/domestic_stable.txt)
+- playlists/domestic_stable.txt · [Gcore SHA](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@7ef8b842693c72aff03d61ee952b2df1a52e322b/playlists/domestic_stable.txt) / [GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/domestic_stable.txt) / [Fastly SHA](https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@7ef8b842693c72aff03d61ee952b2df1a52e322b/playlists/domestic_stable.txt) / [jsDelivr](https://cdn.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/domestic_stable.txt) / [Fastly](https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/domestic_stable.txt) / [Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/domestic_stable.txt)
 - epg_upstream.txt · [Gcore SHA](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@7ef8b842693c72aff03d61ee952b2df1a52e322b/epg_upstream.txt) / [GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/epg_upstream.txt) / [Fastly SHA](https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@7ef8b842693c72aff03d61ee952b2df1a52e322b/epg_upstream.txt) / [jsDelivr](https://cdn.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg_upstream.txt) / [Pages](https://qingyan1012.github.io/streamtv-sources/smart/epg_upstream.txt)
 - playlists/best_one.m3u · [Gcore SHA](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@7ef8b842693c72aff03d61ee952b2df1a52e322b/playlists/best_one.m3u) / [GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/best_one.m3u) / [Fastly SHA](https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@7ef8b842693c72aff03d61ee952b2df1a52e322b/playlists/best_one.m3u) / [jsDelivr](https://cdn.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/best_one.m3u) / [Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/best_one.m3u)
 - playlists/best_one.txt · [Gcore SHA](https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@7ef8b842693c72aff03d61ee952b2df1a52e322b/playlists/best_one.txt) / [GitHub Raw](https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/playlists/best_one.txt) / [Fastly SHA](https://fastly.jsdelivr.net/gh/QingYan1012/streamtv-sources@7ef8b842693c72aff03d61ee952b2df1a52e322b/playlists/best_one.txt) / [jsDelivr](https://cdn.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/playlists/best_one.txt) / [Pages](https://qingyan1012.github.io/streamtv-sources/smart/playlists/best_one.txt)
