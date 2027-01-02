@@ -350,6 +350,23 @@ def quality(status, t, root=None):
     regions = status.get("regions", {})
     local = regions.get("domestic", {})
     result = ["### "+t("订阅复测与稳定性|Playback and reliability|再検査と安定性|재검사 및 안정성")]
+    receipt = status.get("domestic_receipt",{})
+    if receipt:
+        tuning = receipt.get("tuning",{})
+        peak = tuning.get("peak","—")
+        mean = str(tuning["mean_x100"]/100) if "mean_x100" in tuning else "—"
+        age = receipt.get("age_at_slot_seconds")
+        coverage = receipt.get("coverage_pct")
+        result.append(t("国内检测覆盖率 / 峰值与平均并发 / 结果年龄 / 出口|Domestic coverage / peak and mean concurrency / age / exit|国内カバー率 / 最大・平均並列数 / 経過時間 / 出口|국내 검사율 / 최대·평균 동시성 / 경과 시간 / 출구")
+            +" · "+(f"{coverage:.2f}%" if coverage is not None else "—")+f" / {peak} · {mean} / "
+            +(f"{age//60} min" if age is not None else "—")+" / "+tuning.get("exit","—"))
+        result.append(t("领取 / 有效回传 / 采用|Pickup / return / adoption|受取 / 返信 / 採用|수신 / 회신 / 적용")
+            +" · "+" / ".join("—" if x is None else "✓" if x else "×" for x in
+                              (receipt.get("downloads"),receipt.get("returned"),receipt.get("accepted"))))
+        if receipt.get("failures"):
+            result.append(t("国内失败分布|Domestic failures|国内失敗内訳|국내 실패 원인")+" · "+
+                " / ".join(f"{k} {v}" for k,v in sorted(receipt["failures"].items()))+
+                f" / decode {receipt.get('decode_failed',0)}")
     if local.get("state") != "ready":
         alert = {"rejected":"国内回传未达质量门槛|Domestic result rejected|国内結果が基準未満|국내 결과 기준 미달",
                  "not_collected":"未观察到国内节点领取本轮候选，沿用可用历史订阅|No domestic pickup observed. Previous feeds retained where available.|国内受取未確認。前回分を維持|국내 수신 미확인. 이전 결과 유지",

@@ -257,7 +257,7 @@ async def _probe_one_async(entry: ChannelEntry, pool: AsyncHttpPool, timeout: fl
                     if hop == 2 or not (res_t := _select_best_hls_target(chunk.decode("utf-8-sig", errors="ignore"), final_u))[0]: return v4_engine.rejected(entry, budget, "media")
                     entry.bitrate_kbps, entry.height, entry.fps, entry.resolution, cur_url, seg_dur = max(entry.bitrate_kbps, res_t[2]), max(entry.height, res_t[3]), max(entry.fps, res_t[4]), (entry.resolution or res_t[5]), (res_t[0] or ""), res_t[1]
                 else:
-                    if not (ok_h := _inspect_media_chunk(chunk, hdrs.get("content-type", "")))[0] or channel_guard.media_ad(entry,budget,ok_h[5],_is_ad_str): return v4_engine.rejected(entry, budget, "media")
+                    if not (ok_h := _inspect_media_chunk(chunk, hdrs.get("content-type", "")))[0] or channel_guard.media_ad(entry,budget,ok_h[5],_is_ad_str): return v4_engine.rejected(entry, budget, "segment" if hop else "media")
                     if ok_h[2] > 0 and ok_h[3] > 0: entry.height, entry.fps, entry.resolution = max(entry.height, ok_h[3]), max(entry.fps, ok_h[4]), f"{ok_h[2]}x{ok_h[3]}"
                     if ok_h[5] and (sdt_fix := v4_engine.reconcile_sdt_channel(entry.name, ok_h[5])): entry.name, entry.group = (sn := clean_channel_name(sdt_fix)), infer_group(sn, entry.group)
                     if hop > 0 and seg_dur >= 0.4 and (tb := _parse_total_segment_bytes(hdrs)) >= 4096 and 120 <= (est := int((tb * 8) / (seg_dur * 1000.0))) <= 120_000: entry.bitrate_kbps = max(entry.bitrate_kbps, est)
@@ -476,6 +476,9 @@ def main() -> int:
         kept_auto, next_streaks = harvest.choose(sys.modules[__name__],batch,valid_auto,manual_set,auto_set,h_counts,prev_streaks,args.max_auto_upstreams,st_old,probed)
         save_upstream_sections(upstream_file, manual_urls, kept_auto), (save_index_sections(idx_file, manual_idx, kept_idx_auto := [p for p in dict.fromkeys([*auto_idx, *w_idx]) if p not in set(manual_idx) and (p in set(auto_idx) or any(h_counts.get(canonicalize_upstream_url(lu), 0) > 0 or h_counts.get(lu, 0) > 0 for lu in page_hits.get(p, ())))][:60]) if (idx_file.exists() or w_idx) else None)
     (final_norm, norm_ch), (final_adlt, adlt_ch) = _package_subset(normal_h, max_per_channel=args.max_per_channel, group_order=GROUP_ORDER), _package_subset(adult_h, max_per_channel=args.max_per_channel, group_order=GROUP_ORDER)
+    filtered = channel_guard.after_aliases(root,final_norm)
+    if filtered is not final_norm:
+        final_norm, norm_ch = filtered, len({_channel_profile(e.name)[0] for e in filtered})
     if not args.merge_only: batch.contributions(sys.modules[__name__],final_norm,_STABILITY_MAP)
     hdr_epg, epg_meta, next_epg_streaks = harvest.quality_packs.package(sys.modules[__name__],root,None if args.merge_only else batch,final_norm,args,sync_epg_bundle(root, repo=args.repo, branch=args.branch, discovered_epg=disc_epg, channels=final_norm, prev_streaks=prev_epg_streaks, merge_only=args.merge_only, include_official=not args.merge_only, prefetched=feeds))
     sub_u, adlt_u = f"https://gcore.jsdelivr.net/gh/{args.repo}@{args.branch}/live.m3u", f"https://gcore.jsdelivr.net/gh/{args.repo}@{args.branch}/adult.m3u"

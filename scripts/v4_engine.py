@@ -1006,7 +1006,14 @@ async def scan_lanes(entries, pool, probe_one, timeout, concurrency, budget, log
                 host = urllib.parse.urlsplit(item.url).hostname
                 actual = memory.timeout(host, timeout, getattr(item,"_probe_tier",1))
                 start = time.monotonic()
-            entry, ok = await probe_one(item, pool, actual, budget)
+            activity = getattr(budget,"activity",None)
+            if activity is not None:
+                activity.append((time.monotonic_ns(),1))
+            try:
+                entry, ok = await probe_one(item, pool, actual, budget)
+            finally:
+                if activity is not None:
+                    activity.append((time.monotonic_ns(),-1))
             if memory:
                 memory.observe(host,getattr(entry,"latency_ms",None),ok,time.monotonic()-start)
             if ok:
@@ -1084,6 +1091,7 @@ def _run_partition(task):
     budget.hosts = probe_tuning.Hosts()
     widths = []
     retry = ProbeBudget(cutoff - 6)
+    budget.activity = retry.activity = [] if mainland else None
     feedback = collections.Counter()
 
     async def scan():
@@ -1144,7 +1152,7 @@ def _run_partition(task):
         return passed, recovered
 
     passed, recovered = asyncio.run(scan())
-    return passed, budget.dispatched, retry.started, recovered, budget.failures, budget.blocked_routes | retry.blocked_routes, budget.review_routes | retry.review_routes, feedback, widths, budget.hosts.adjustments
+    return passed, budget.dispatched, retry.started, recovered, budget.failures, budget.blocked_routes | retry.blocked_routes, budget.review_routes | retry.review_routes, feedback, widths, budget.hosts.adjustments, budget.activity
 
 
 def probe_window(count, workers):
@@ -1210,7 +1218,10 @@ def run_probes(entries, probe, timeout, workers, deadline, *, mainland=False):
     import channel_guard
     feedback = collections.Counter()
     widths, adjustments = [], collections.Counter()
-    for ok, dispatched, retries, saved, errors, blocked, review, signals, samples, counts in results:
+    activity = []
+    for ok, dispatched, retries, saved, errors, blocked, review, signals, samples, counts, events in results:
+        if events:
+            activity.extend(events)
         widths.append(samples)
         adjustments.update(counts)
         feedback.update(signals)
@@ -1231,6 +1242,7 @@ def run_probes(entries, probe, timeout, workers, deadline, *, mainland=False):
                                         for e in items))
     stats["probe_feedback"] = dict(feedback)
     stats["probe_tuning"] = dict(host_adjustments=dict(adjustments),
+        **probe_tuning.activity_stats(activity),
         workers_by_partition=widths if mainland else [],
         initial=sum(w[0] for w in widths if w), ceiling=sum(t[3] for t in tasks))
     stats["probe_tiers"] = dict(checked=tiers(entries), passed=tiers(passed))

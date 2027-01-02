@@ -122,12 +122,35 @@ jobs:
           key: public-feeds-v1-${{ steps.gate.outputs.slot }}-${{ steps.gate.outputs.base }}
           restore-keys: public-feeds-v1-
 
+      - name: Cache fallback decoder wheel
+        if: steps.gate.outputs.slot != '' && steps.bundle.outputs.reuse == '' && github.ref == 'refs/heads/main'
+        uses: actions/cache@v4
+        continue-on-error: true
+        with:
+          path: ${{ runner.temp }}/decoder-wheel
+          key: decoder-linux-x64-imageio-ffmpeg-0.6.0
+
       - name: Ensure FFmpeg is available for overseas samples
         if: steps.gate.outputs.slot != '' && steps.bundle.outputs.reuse == ''
         run: |
-          if ! command -v ffmpeg >/dev/null; then
-            timeout 90s sudo bash -ec 'apt-get -qq update && apt-get -qq install -y --no-install-recommends ffmpeg' ||
-              echo "::warning::FFmpeg installation failed or timed out. Continuing with media checks."
+          if ! ffmpeg -version >/dev/null 2>&1; then
+            wheels="$RUNNER_TEMP/decoder-wheel"
+            mkdir -p "$wheels" "$RUNNER_TEMP/decoder"
+            if ! compgen -G "$wheels/imageio_ffmpeg-*.whl" >/dev/null; then
+              timeout 50s sudo bash -ec 'apt-get -qq update && apt-get -qq install -y --no-install-recommends ffmpeg' || true
+            fi
+            if ! ffmpeg -version >/dev/null 2>&1; then
+              if (compgen -G "$wheels/imageio_ffmpeg-*.whl" >/dev/null ||
+                  timeout 35s python -m pip download --only-binary=:all: --no-deps -d "$wheels" imageio-ffmpeg==0.6.0) &&
+                  python -m pip install --no-index --no-deps --find-links "$wheels" imageio-ffmpeg==0.6.0 &&
+                  exe=$(python -c 'import imageio_ffmpeg as f; print(f.get_ffmpeg_exe())') &&
+                  "$exe" -version >/dev/null; then
+                ln -sf "$exe" "$RUNNER_TEMP/decoder/ffmpeg"
+                echo "$RUNNER_TEMP/decoder" >> "$GITHUB_PATH"
+              else
+                echo "::warning::Decoder unavailable. Media checks only."
+              fi
+            fi
           fi
 
       - name: Global discover (GitHub/GitLab/Codeberg/Gist/Web/Index), 2-hop probe & package
@@ -156,6 +179,17 @@ jobs:
             --max-auto-upstreams "$INPUT_MAX" \
             --timeout 3.0 \
             ${DISC_FLAG}
+
+      - name: Summarize preparation and last published version
+        if: always() && steps.gate.outputs.slot != '' && steps.bundle.outputs.reuse == ''
+        env:
+          RESULT: ${{ job.status }}
+        run: |
+          git show HEAD:status.json | python -c 'import json,sys; print("Last release",json.load(sys.stdin)["updated_at"])' >> "$GITHUB_STEP_SUMMARY"
+          echo "Preparation $RESULT" >> "$GITHUB_STEP_SUMMARY"
+          if test -f "$RUNNER_TEMP/streamtv-stage"; then
+            cat "$RUNNER_TEMP/streamtv-stage" >> "$GITHUB_STEP_SUMMARY"
+          fi
 
       - name: Package all outputs including hidden stability data
         if: steps.gate.outputs.slot != '' && steps.bundle.outputs.reuse == ''

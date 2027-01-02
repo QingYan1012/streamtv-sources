@@ -59,7 +59,7 @@ def choose(api,batch,entries):
     hosts=Counter()
     names=set()
     while len(selected)<limit and any(groups):
-        for g in groups:
+        for g in (groups[0],groups[1],groups[0],groups[2]):
             if not g or len(selected)>=limit:
                 continue
             e=g.pop()

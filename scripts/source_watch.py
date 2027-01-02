@@ -143,6 +143,19 @@ class Watch:
                     due=time.strftime("%m-%d %H:%M", time.gmtime(due*21600+5820+28800)) if due else None)
 
 
+def follow_recovery(batch, selected):
+    path = batch.root/"playlists"/".recovery-follow.json"
+    previous = insights.read(path,{})
+    current = {key(u) for e in selected for u in insights.source_set(e)}
+    revived = {key(u) for u in getattr(batch,"revisit",{})} & current
+    rounds = {k:n+1 for k,n in previous.get("rounds",{}).items()
+              if k in current and previous.get("epoch")==batch.epoch-1 and 1<=n<3}
+    for k in revived:
+        rounds.setdefault(k,1)
+    insights.save(path,dict(epoch=batch.epoch,rounds=rounds))
+    batch.summary["recovery_rounds"] = [sum(n==i for n in rounds.values()) for i in (1,2,3)]
+
+
 def report(batch, selected, counts):
     routes = defaultdict(dict)
     exclusive = defaultdict(int)

@@ -42,6 +42,9 @@ class Hosts:
         if n >= 6 and success >= n*.85 and 0 < latency < 550:
             self.adjustments["fast"] += 1
             return min(base,max(2.0,base*.85))
+        if n>=12 and not success and slow>=n*.8:
+            self.adjustments["slow_backup"] += 1
+            return min(base,max(1.8,base*.75))
         if tier==2 and n>=6 and slow>=n*.6:
             self.adjustments["slow_backup"] += 1
             return min(base,max(1.8,base*.7))
@@ -70,6 +73,35 @@ def stratified(rows, hits, classify):
             for i in range(sizes[key])]
 
 
+def activity_stats(events):
+    if not events:
+        return {}
+    events.sort()
+    first = last = events[0][0]
+    current = peak = area = 0
+    for stamp, change in events:
+        area += current*(stamp-last)
+        last = stamp
+        current += change
+        peak = max(peak,current)
+    return dict(peak=peak, mean_x100=round(100*area/max(1,last-first)))
+
+
+def mainland_exit():
+    # Same direct transport as media requests. Discard the response and retain only the verdict.
+    import urllib.request
+    import re
+    try:
+        direct = urllib.request.build_opener(urllib.request.ProxyHandler({}))
+        with direct.open("https://www.cloudflare.com/cdn-cgi/trace",timeout=4) as response:
+            found = re.search(rb"(?m)^loc=([A-Z]{2})\s*$",response.read(4096))
+            if found:
+                return "cn" if found[1]==b"CN" else "outside"
+    except OSError:
+        pass
+    return "unknown"
+
+
 def public_tuning(data):
     # Publish numeric telemetry only. The private relay is not a source of public text.
     if not isinstance(data,dict):
@@ -83,6 +115,11 @@ def public_tuning(data):
         group = data.get(key)
         if isinstance(group,dict):
             result[key] = {k:group[k] for k in allowed if number(group.get(k))}
+    for k,cap in (("peak",64),("mean_x100",6400)):
+        if number(data.get(k)) and data[k]<=cap:
+            result[k]=data[k]
+    if data.get("exit") in ("cn","outside","unknown"):
+        result["exit"]=data["exit"]
     widths=data.get("workers_by_partition")
     if isinstance(widths,list):
         result["workers_by_partition"] = [[v for v in w[:256] if number(v) and v<=64]

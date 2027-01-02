@@ -78,7 +78,7 @@ def interval(row):
         return 1
     period = {"S":1, "A":1, "B":2, "C":4, "D":8}[grade(row["score"])]
     if row.get("low_yield",0)>=2:
-        period=max(period,4)
+        period=max(period,8 if row["low_yield"]>=4 else 4)
     return period
 
 
@@ -397,6 +397,10 @@ class Harvest:
                 if u in by_source:
                     by_source[u].append(e)
         self.summary.update(counts(selected))
+        previous_ids = {channel_guard.fingerprint(u) for u in urls}
+        added = [channel_guard.fingerprint(e.url) for e in selected if e.url not in urls]
+        self.summary.update(new_fingerprints=len(set(added)-previous_ids),
+                            signed_refreshes=sum(k in previous_ids for k in added))
         self.summary["sources"] = {u:dict(counts(items),**{k:v for k,v in self.results.get(
             digest(u.encode()),{}).items() if k in ("sampled","passed","streak")}) for u,items in by_source.items()}
 
@@ -405,6 +409,7 @@ class Harvest:
             item.update(fetch_seconds=round(elapsed,2),fetch_state=kind,
                         exclusive=sum(len(set(insights.source_set(e)))==1 for e in by_source[url]))
         self.summary["source_report"] = source_watch.report(self, selected, counts)
+        source_watch.follow_recovery(self, selected)
         insights.review_channels(self,api,selected,names)
         insights.leaderboard(self,api,selected,names,history)
 
@@ -439,6 +444,7 @@ class Harvest:
                 rows[key] = old
                 continue
             stable = .7*old.get("stable",.5)+.3*int(bool(ok[url]))
+            consecutive = (old.get("consecutive",0)+1 if old.get("success_epoch")==self.epoch-1 else 1) if ok[url] else 0
             changed = self.epoch if kind=="downloaded" else old.get("changed",self.epoch)
             fresh = min(1,max(0,1-(self.epoch-changed)/16))
             raw = score(ok[url],checked[url],unique[url],stable,fresh,seconds) if kind!="failed" and (checked[url] or url in self.ingested) else 0
@@ -446,10 +452,12 @@ class Harvest:
                 raw *= .8
             evidence=self.audit.get(url,{})
             penalty=min(.8,evidence.get("blocked",0)/(10+evidence.get("total",0)))
+            if checked[url]>=10 and unique[url] and consecutive>=2 and ok[url]*2>=checked[url]:
+                raw = min(1, raw+.015*min(4,consecutive))
             raw *= 1-penalty
             low = checked[url]>=20 and (url in copies or ok[url]*10<checked[url]) and not unique[url]
             streak = old.get("low_yield",0)+1 if low else 0
-            rows[key] = dict(low_yield=streak,filter_penalty=round(penalty,4),score=round(.6*old.get("score",raw)+.4*raw,4),
+            rows[key] = dict(low_yield=streak,consecutive=consecutive,success_epoch=self.epoch if consecutive else 0,filter_penalty=round(penalty,4),score=round(.6*old.get("score",raw)+.4*raw,4),
                              stable=round(stable,4),changed=changed,runs=old.get("runs",0)+1,
                              body=self.body_hashes.get(url,old.get("body")))
         if self.cache and self.cache.is_dir():

@@ -316,15 +316,123 @@ def prune(root,entries,stability,engine):
     save(root)
 
 
+def _violation(name, url, restricted):
+    return reason(name) or ("blocked" if blocked(url) else
+                            "adult" if not restricted and adult(name,url) else "")
+
+
+def after_aliases(root,entries):
+    # Inspect both rendered labels before measuring contributions or generating derivatives.
+    suspect_keys = set()
+    for entry in entries:
+        for name in (entry.name, entry.name.replace(",", " ")):
+            why = _violation(name,entry.url,False)
+            if why:
+                key = fingerprint(entry.url)
+                suspect_keys.add(key)
+                if why != "blocked":
+                    _memory[key] = why
+                break
+    if not suspect_keys:
+        return entries
+    keep = [e for e in entries if fingerprint(e.url) not in suspect_keys]
+    if not keep or len(keep)<.9*len(entries):
+        raise ValueError("Excessive post-alias quarantine")
+    save(root)
+    print("Alias quarantine", len(suspect_keys),sorted(k[:12] for k in suspect_keys)[:10],flush=True)
+    return keep
+
+
+def _packs(root):
+    return [root/"live.m3u",root/"adult.m3u",*(root/"playlists").rglob("*.m3u")]
+
+
+def repair(root,status,api,engine):
+    """Collect evidence across aliases before changing either playlist format."""
+    evidence = {}
+    for path in _packs(root):
+        restricted = path == root/"adult.m3u"
+        if not path.is_file():
+            continue
+        def inspect(name,url):
+            why = _violation(name,url,restricted)
+            if why:
+                key = fingerprint(url)
+                if key not in evidence or why not in ("adult","blocked"):
+                    evidence[key] = (why,path.relative_to(root).as_posix())
+        for name,url,_ in records(path.read_text(encoding="utf8"),engine):
+            inspect(name,url)
+        txt = path.with_suffix(".txt")
+        if txt.exists():
+            for line in txt.read_text(encoding="utf8").splitlines():
+                name,_,url = line.partition(",")
+                if url.startswith(("http://","https://")):
+                    inspect(name,url)
+    if not evidence:
+        return
+    for key,(why,source) in evidence.items():
+        if why != "blocked":
+            _memory[key] = why
+    status["filter_memory"] = save(root)
+    status["quarantine"] = dict(count=len(evidence), reasons=dict(Counter(x[0] for x in evidence.values())),
+        examples=[dict(pack=source,reason=why,id=k[:12]) for k,(why,source) in list(evidence.items())[:20]])
+    print("Final quarantine",json.dumps(status["quarantine"]),flush=True)
+    for path in _packs(root):
+        if not path.is_file():
+            continue
+        restricted = path == root/"adult.m3u"
+        def reject(url):
+            issue = evidence.get(fingerprint(url))
+            return issue and (not restricted or issue[0]!="adult")
+        text = path.read_text(encoding="utf8")
+        blocks = list(records(text,engine))
+        kept = [(n,u,c) for n,u,c in blocks if not reject(u)]
+        if len(kept)!=len(blocks):
+            if len(blocks)!=text.count("#EXTINF:"):
+                raise ValueError("Malformed pack during quarantine: "+path.name)
+            if path==root/"live.m3u" and (not kept or len(kept)<.9*len(blocks)):
+                raise ValueError("Excessive main playlist quarantine")
+            api.atomic_write_text(path,text.partition("#EXTINF:")[0]+"".join("#EXTINF:"+c for _,_,c in kept))
+            channels = len({api._channel_profile(n)[0] for n,_,_ in kept})
+            if path.parent==root:
+                info = status.setdefault("adult",{}) if restricted else status
+                info.update(published_streams=len(kept),unique_channels=channels)
+                if not restricted:
+                    summary=status.get("performance",{}).get("contributions",{})
+                    summary.update(published=len(kept))
+                    summary.get("quality",{}).update(lines=len(kept))
+            else:
+                cats=status.setdefault("categories",{})
+                if path.parent.name=="provinces":
+                    cats=cats.setdefault("provinces",{})
+                cats.setdefault(path.stem,{}).update(streams=len(kept),channels=channels)
+        txt = path.with_suffix(".txt")
+        if txt.exists():
+            lines = txt.read_text(encoding="utf8").splitlines()
+            clean_lines = [line for line in lines if not reject(line.partition(",")[2].strip())]
+            if len(clean_lines)!=len(lines):
+                api.atomic_write_text(txt,"\n".join(clean_lines)+"\n")
+
+
+def finish(root,status,api,engine):
+    try:
+        final_check(root,engine)
+    except ValueError as exc:
+        if not str(exc).startswith("Blocked route in "):
+            raise
+        repair(root,status,api,engine)
+        final_check(root,engine)
+
+
 def final_check(root,engine):
     """Do not release a pack containing a known blocked route after aliasing."""
-    files=[root/"live.m3u",root/"adult.m3u",*(root/"playlists").rglob("*.m3u")]
+    files=_packs(root)
     for path in files:
         if not path.is_file():
             continue
         restricted=path==root/"adult.m3u"
         for name,url,_ in records(path.read_text(encoding="utf8"),engine):
-            if reason(name) or blocked(url) or (not restricted and adult(name,url)):
+            if _violation(name,url,restricted):
                 raise ValueError(f"Blocked route in {path.name}: {fingerprint(url)[:12]}")
         txt=path.with_suffix(".txt")
         if txt.is_file():
@@ -332,7 +440,7 @@ def final_check(root,engine):
                 name,_,url=line.partition(",")
                 if not url.startswith(("http://","https://")):
                     continue
-                if reason(name) or blocked(url) or (not restricted and adult(name,url)):
+                if _violation(name,url,restricted):
                     raise ValueError(f"Blocked route in {txt.name}: {fingerprint(url)[:12]}")
 
 

@@ -42,14 +42,14 @@ def request_order(entries, known, identify, bucket, normalize, weak=(), epoch=0,
             lane = 3
         elif lane == 3:
             lane = 2
-        if uid in uncovered and lane!=0 and uid not in weak:
+        if e is leader and uid in uncovered and lane!=0 and uid not in weak:
             lane = 4
         queues[lane].append(e)
     if stats is not None:
         stats.update(distinct_channels=len(best), weak_deferred=len(deferred),
                      scheduled=len(items)-len(deferred), known_first=len(queues[0]), overseas_unchecked=len(queues[4]))
     while any(queues):
-        for i in (0,1,4,2,4,1,4,2,3):
+        for i in ((0,1,4,2,0,1,4,2) if any(queues[j] for j in (0,1,2,4)) else (3,)):
             if queues[i]:
                 yield queues[i].popleft()
     # Keep the complete shared index for overseas measurements and old nodes.
@@ -99,4 +99,7 @@ def receipt(status, stages, domestic, valid, foreign):
     audit["subscriptions"] = {k:status["categories"][k]["streams"]
                               for k in ("domestic","domestic_hq","domestic_stable")
                               if k in status["categories"] and "streams" in status["categories"][k]}
+    scheduled = (stages or {}).get("domestic_policy",{}).get("scheduled",0)
+    audit.update(scheduled=scheduled, coverage_pct=round(100*audit.get("checked",0)/scheduled,2) if scheduled else None,
+                 outcome="adopted" if audit["accepted"] else "rejected" if domestic else (stages or {}).get("relay","missing"))
     status["domestic_receipt"] = audit

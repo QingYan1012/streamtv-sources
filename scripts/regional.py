@@ -452,9 +452,14 @@ def node_once(repo, workers, last, folder, region="domestic"):
             marker.write_text(stamp,encoding="ascii")
             relay_transport.log("recovered_upload",region=region,job=job,hits=len(saved["hits"]))
             return asset
-    if age > 1800:
+    # A restarted node may still finish a shorter batch within a live return window.
+    if age > 1800 and not request.get("return_by"):
         return asset
     items = candidates(request,region)
+    if probe_tuning.scan_seconds(request,time.time()) < 30:
+        relay_transport.log("missed_window",region=region,job=job)
+        return asset
+    exit_status = probe_tuning.mainland_exit() if region=="domestic" else "unknown"
     seconds = probe_tuning.scan_seconds(request,time.time())
     if region != "domestic":
         seconds = min(1440,seconds)
@@ -470,9 +475,11 @@ def node_once(repo, workers, last, folder, region="domestic"):
         bucket = sync.classify_cn_bucket(entry)
         return bucket if bucket in ("local","satellite","cctv") else "other"
     sample_hits = probe_tuning.stratified(request["items"],result["hits"],classify)
-    result["tuning"] = dict(stats.get("probe_tuning",{}), seconds=seconds,
+    result["tuning"] = dict(stats.get("probe_tuning",{}), seconds=seconds, exit=exit_status,
                             feedback=stats.get("probe_feedback",{}),
                             strata=dict(collections.Counter(classify(request["items"][h[0]]) for h in sample_hits)))
+    relay_transport.log("concurrency",job=job,peak=result["tuning"].get("peak",0),
+                        mean=result["tuning"].get("mean_x100",0)/100,exit=exit_status)
     relay_transport.log("coverage", job=job, initial=result["tuning"].get("initial",0),
                         checked=len(items),passed=len(ok),seconds=seconds)
     result.update(region=region, id=job, digest=stamp, failures=stats.get("probe_failures", {}),
@@ -596,6 +603,9 @@ def combine(root, previous, rows, foreign, domestic=None, *, stages=None, hongko
                 states[name]["state"] = "disabled"
             continue
         hits = validate(data, rows)
+        if name=="domestic" and data.get("tuning",{}).get("exit")=="outside":
+            print("::warning::Domestic exit outside mainland. Retaining previous subscriptions.")
+            continue
         if not hits or len(hits) < old.get("passed", 0)*0.5:
             continue
         good[name], history_stats = track(root, name, rows, data, hits)
@@ -606,7 +616,7 @@ def combine(root, previous, rows, foreign, domestic=None, *, stages=None, hongko
                         "pass_pct": engine.percent(len(hits), len(data["checked"])),
                         "rolling": history_stats,
                         "failures": {k:v for k,v in data.get("failures", {}).items()
-                                     if k in ("dns","timeout","network","media","http","empty","host_skip","other","region_or_legal","access_denied","restricted_media")
+                                     if k in ("dns","timeout","network","media","http","empty","host_skip","segment","other","region_or_legal","access_denied","restricted_media")
                                      and type(v) is int and 0 <= v <= LIMIT},
                         "sample": data.get("sample", {})}
     votes = collections.Counter(rows[i][1] for hits, _ in valid.values() for i in hits)
@@ -639,10 +649,18 @@ def combine(root, previous, rows, foreign, domestic=None, *, stages=None, hongko
         states["global"] = {**old, "state": "stale" if old.get("checked_at") else "unavailable"}
     import sync
     channel_guard.clean_retained(root,status,PACKS+STABLE+HK_PACKS,sync,engine)
-    channel_guard.final_check(root,engine)
+    channel_guard.finish(root,status,sync,engine)
     joint_probe.receipt(status, stages, domestic, valid, foreign)
+    if domestic:
+        audit = status["domestic_receipt"]
+        audit["decode_failed"] = max(0,domestic.get("sample",{}).get("attempts",0)-domestic.get("sample",{}).get("decoded",0))
+        audit["failures"] = {k:v for k,v in domestic.get("failures",{}).items()
+                             if k in ("dns","network","timeout","http","segment","media","host_skip","empty","access_denied")
+                             and type(v) is int and 0<=v<=LIMIT}
+    print("Domestic receipt",json.dumps(status["domestic_receipt"]),flush=True)
     status["retest"] = foreign.get("retest", {})
     if states["domestic"]["state"] != "ready":
+        print("::warning::No fresh domestic package. Check relay pickup, return and quality threshold.")
         status["domestic_alert"] = ("rejected" if domestic else
                                     (stages or {}).get("relay", "no_result"))
     if stages:
@@ -712,6 +730,40 @@ def receive_domestic(repo, folder, rows, until, full_window, downloads):
     return result, downloads
 
 
+def progress(label):
+    print(label,flush=True)
+    if os.getenv("RUNNER_TEMP"):
+        with (Path(os.environ["RUNNER_TEMP"])/"streamtv-stage").open("a",encoding="utf8") as f:
+            print("- "+label,file=f)
+
+
+def assemble(root,folder,previous,rows,foreign,domestic,stages,hongkong):
+    # Local to this runner. Never cache relay candidates or unpublished streams on GitHub.
+    files = ("status.json","live.m3u","live.txt","adult.m3u","adult.txt","playlists")
+    for attempt in range(2):
+        target = folder/("assembly-"+str(attempt))
+        target.mkdir()
+        for key in files:
+            src = root/key
+            if src.is_dir():
+                shutil.copytree(src,target/key)
+            elif src.exists():
+                shutil.copy2(src,target/key)
+        try:
+            combine(target,previous,rows,foreign,domestic,stages=stages,hongkong=hongkong)
+            break
+        except OSError:
+            if attempt:
+                raise
+            progress("Packaging I/O error. Restoring the current collection and probe checkpoint.")
+    for key in files:
+        src = target/key
+        if src.is_dir():
+            shutil.copytree(src,root/key,dirs_exist_ok=True)
+        elif src.is_file():
+            shutil.copy2(src,root/key)
+
+
 def prepare():
     root = Path.cwd()
     previous = json.loads((root/"status.json").read_text(encoding="utf8"))
@@ -740,6 +792,7 @@ def prepare():
                     print("Domestic relay unavailable", type(exc).__name__, flush=True)
             if proc.wait():
                 raise SystemExit(proc.returncode)
+        progress("Collection and overseas probe complete")
         rows = load(folder / "local.gz")
         foreign = load(folder / "overseas.gz")
         published = set((root/"live.m3u").read_text(encoding="utf8").splitlines())
@@ -777,7 +830,13 @@ def prepare():
                   "job": request["id"], "slot": target, "sent": sent, "downloads": downloads}
         if domestic is None:
             stages["relay"] = "not_collected" if downloads == 0 else ("no_result" if sent else "send_failed")
-        combine(root, previous, rows, foreign, domestic, stages=stages, hongkong=hongkong)
+        progress(f"Relay sent={sent}, downloads={downloads}, validated={domestic is not None}")
+        try:
+            assemble(root,folder,previous,rows,foreign,domestic,stages,hongkong)
+        except Exception as exc:
+            progress("Packaging or final validation failed ("+type(exc).__name__+"). See prepare log.")
+            raise
+        progress("Final validation complete")
 
 
 if __name__ == "__main__":
