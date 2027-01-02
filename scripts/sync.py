@@ -152,33 +152,16 @@ def _parse_hls_raw(m3u8_text: str) -> tuple[str | None, float, int, int, int, st
 _select_best_hls_target, _parse_total_segment_bytes = (lambda m3u8_text, base_url: (res_u, *rt[1:]) if ((rt := _parse_hls_raw(m3u8_text))[0] and (res_u := _safe_urljoin(base_url, rt[0])).startswith(("http://", "https://"))) else (None, 0.0, 0, 0, 0, "")), (lambda hdrs: int(tail) if ((cr := hdrs.get("content-range", "")) and (tail := cr.rsplit("/", 1)[-1].strip()).isascii() and tail.isdigit()) else (int(cl) if ((cl := hdrs.get("content-length", "").strip()).isascii() and cl.isdigit()) else 0))
 _decompress_body = lambda raw, encoding, max_bytes: (enc := encoding.lower().strip(), next((d for wb in (((31,) if enc != "deflate" else (15, -15)) if (enc in ("gzip", "x-gzip", "deflate") or (not enc and raw[:2] == b"\x1f\x8b")) else ()) if (d := _try(lambda w=wb: zlib.decompressobj(w).decompress(raw, max_bytes), None, zlib.error)) is not None), raw[:max_bytes]))[1]
 _prep_http_url = functools.lru_cache(65536)(lambda url: None if (not (safe := _safe_iri_to_uri(url)) or is_invalid_or_private_stream(safe)) else (safe, ((sc := (sp := urllib.parse.urlsplit(safe)).scheme), (sp.hostname or "").lower(), (sp.port or (443 if sc == "https" else 80))), (nl := sp.netloc.lower()), ((base := f"GET {sp.path or '/'}{f'?{sp.query}' if sp.query else ''} HTTP/1.1\r\nHost: {nl}\r\nUser-Agent: {USER_AGENT}\r\nAccept: */*\r\nAccept-Encoding: gzip, deflate\r\nConnection: keep-alive\r\n") + "\r\n").encode("latin-1"), base.encode("latin-1")))
-class AsyncHttpPool:
+import network_health
+
+class AsyncHttpPool(network_health.Connections):
+    def public_ip(self,ip):
+        return is_public_ip(ip)
     def __init__(self, *, max_per_host: int = 32, max_idle_total: int = 384, verify_ssl: bool = False) -> None:
         self._idle, self._idle_n, self._closing, self._max_per_host, self._max_idle_total, self._sems, self._dns, self._dns_locks, self._stats, self._inflight, self._ssl = collections.OrderedDict(), 0, [], max_per_host, max_idle_total, {}, {}, {}, {}, {}, ssl.create_default_context()
+        self.health = network_health.Health()
         if not verify_ssl: self._ssl.check_hostname, self._ssl.verify_mode = False, ssl.CERT_NONE
     def _retire(self, w: asyncio.StreamWriter | None) -> None: (w.close(), self._closing.append(w)) if w is not None else None
-    def is_dead_host(self, netloc: str) -> bool: return bool((st := self._stats.get(netloc)) and st[0] == 0 and st[1] >= HOST_DEAD_FAILS)
-    async def _resolve(self, host: str, port: int) -> list[str]:
-        if _try(lambda: ipaddress.ip_address((clean := host.strip("[]")).split("%", 1)[0]), None, ValueError) is not None: return [clean] if is_public_ip(clean := host.strip("[]")) else (_ for _ in ()).throw(PermissionError(f"blocked IP: {clean}"))
-        if (clean := host.strip("[]")) not in self._dns:
-            async with self._dns_locks.setdefault(clean, asyncio.Lock()):
-                if clean not in self._dns:
-                    try: infos = await asyncio.wait_for(asyncio.get_running_loop().getaddrinfo(clean, port, type=socket.SOCK_STREAM), 2.0)
-                    except Exception: infos = []  # noqa: BLE001
-                    self._dns[clean] = ips = sorted(dict.fromkeys(sa[0] for *_, sa in infos if is_public_ip(sa[0])), key=lambda a: ":" in a)
-                    if infos and not ips: raise PermissionError(f"SSRF blocked DNS: {clean}")
-        return ips if (ips := self._dns.get(clean)) else (_ for _ in ()).throw(OSError(f"DNS failed: {clean}"))
-    async def _acquire(self, key: tuple[str, str, int], timeout: float) -> tuple[asyncio.StreamReader, asyncio.StreamWriter, bool]:
-        now = time.monotonic()
-        while q := self._idle.get(key):
-            (r, w, ts), self._idle_n = q.pop(), self._idle_n - 1
-            if now - ts < 15.0 and not w.is_closing() and not r.at_eof(): return r, w, True
-            self._retire(w)
-        ips, s_ctx, last_err = await self._resolve(key[1], key[2]), (self._ssl if key[0] == "https" else None), None
-        for ip in ips[:2]:
-            try: return *(await asyncio.wait_for(asyncio.open_connection(ip, key[2], ssl=s_ctx, server_hostname=(key[1].strip("[]") if s_ctx else None), limit=65536), timeout)), False
-            except Exception as exc: last_err = exc  # noqa: BLE001
-        raise last_err or OSError(f"connect failed: {key[1]}")
     def _release(self, key: tuple[str, str, int], r: asyncio.StreamReader, w: asyncio.StreamWriter) -> None:
         if len(q := self._idle.setdefault(key, [])) >= self._max_per_host or w.is_closing() or r.at_eof(): return self._retire(w)
         while self._idle_n >= self._max_idle_total and self._idle:
@@ -191,7 +174,7 @@ class AsyncHttpPool:
     async def _fetch_raw(self, cur: str, *, timeout: float, max_bytes: int, use_range: bool) -> tuple[int, dict[str, str], bytes, str]:
         rng = use_range
         for _ in range(5):
-            if (prep := _prep_http_url(cur)) is None or self.is_dead_host(prep[2]): raise (ValueError(f"blocked URL: {cur}") if prep is None else TimeoutError("dead host"))
+            if (prep := _prep_http_url(cur)) is None: raise ValueError("blocked URL")
             async with self._sems.setdefault(prep[2], asyncio.Semaphore(self._max_per_host)): status, hdrs, body = await self._req_once(prep[1], prep[2], (prep[4] + f"Range: bytes=0-{max_bytes - 1}\r\n\r\n".encode("latin-1")) if rng else prep[3], timeout=timeout, max_bytes=max_bytes)
             if status == 416 and rng: rng = False
             elif status == 429: await asyncio.sleep(0.15)
@@ -207,6 +190,9 @@ class AsyncHttpPool:
         return task.result() if (task.done() and not task.cancelled()) else await asyncio.shield(task)
     async def _req_once(self, key: tuple[str, str, int], netloc: str, req_b: bytes, *, timeout: float, max_bytes: int) -> tuple[int, dict[str, str], bytes]:
         if len(self._closing) >= 256: await asyncio.gather(*(w.wait_closed() for w in self._closing[:]), return_exceptions=True), self._closing.clear()
+        # Check after acquiring the host semaphore, including requests that waited in line.
+        stats = self._stats.setdefault(key,[0,0])
+        self.health.admit(key,stats,HOST_DEAD_FAILS)
         for attempt in range(2):
             w, pooled = None, False
             try:
@@ -214,8 +200,9 @@ class AsyncHttpPool:
                 async with asyncio.timeout(timeout):
                     w.write(req_b), await w.drain()
                     while 100 <= (status := (int(p[1]) if len(p := (lines := (await r.readuntil(b"\r\n\r\n"))[:-4].decode("latin-1", errors="replace").split("\r\n"))[0].split(None, 2)) >= 2 and p[1].isdigit() else 0)) < 200 and status != 101: pass
-                    hdrs, st = {ln[:c].strip().lower(): ln[c + 1:].strip() for ln in lines[1:] if (c := ln.find(":")) > 0}, (self._stats.get(netloc) or self._stats.setdefault(netloc, [0, 0]))
-                    st[0], keep = st[0] + 1, ("close" not in hdrs.get("connection", "").lower())
+                    hdrs = {ln[:c].strip().lower(): ln[c + 1:].strip() for ln in lines[1:] if (c := ln.find(":")) > 0}
+                    self.health.finish(key,stats,True)
+                    keep = "close" not in hdrs.get("connection","").lower()
                     if status in (204, 304) or not (200 <= status < 300):
                         cl_n = 0 if status in (204, 304) else (int(cs) if (cs := hdrs.get("content-length", "")).isdigit() else -1)
                         ((await r.readexactly(cl_n) if cl_n > 0 else None), self._release(key, r, w)) if (keep and 0 <= cl_n <= 4096) else self._retire(w)
@@ -223,11 +210,19 @@ class AsyncHttpPool:
                     body, reuse = await self._read_body(r, hdrs, max_bytes=max_bytes)
                 self._release(key, r, w) if (reuse and keep) else self._retire(w)
                 return status, hdrs, (_decompress_body(body, enc, max_bytes * 4) if (enc := hdrs.get("content-encoding", "")) else body)
-            except PermissionError: self._retire(w) or (_ for _ in ()).throw(PermissionError("SSRF blocked"))
+            except (PermissionError,socket.gaierror,network_health.Deferred):
+                self._retire(w)
+                if self.health.cooling.get(key)==float("inf"):
+                    self.health.cooling.pop(key,None)
+                raise
+            except asyncio.CancelledError:
+                self._retire(w)
+                self.health.finish(key,stats,False)
+                raise
             except Exception:
                 self._retire(w)
                 if pooled and attempt == 0: continue
-                (self._stats.get(netloc) or self._stats.setdefault(netloc, [0, 0]))[1] += 1
+                self.health.finish(key,stats,False)
                 raise
         raise TimeoutError("request failed")
     async def _read_body(self, r: asyncio.StreamReader, hdrs: dict[str, str], *, max_bytes: int) -> tuple[bytes, bool]:
@@ -273,6 +268,8 @@ async def probe_streams_async(entries: list[ChannelEntry], *, timeout: float = 3
     if not entries: return []
     asyncio.get_running_loop().set_exception_handler(lambda lp, ctx: None if isinstance(ctx.get("exception"), OSError) else lp.default_exception_handler(ctx))
     active_pool = pool or AsyncHttpPool(max_per_host=min(16, max(8, concurrency // 10)), verify_ssl=False)
+    if budget is not None and hasattr(budget,"metrics") and pool is None:
+        active_pool.health.metrics = budget.metrics
     try:
         return await v4_engine.scan_lanes(entries, active_pool, _probe_one_async, timeout, concurrency, budget, log_progress)
     finally:

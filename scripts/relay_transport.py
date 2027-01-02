@@ -1,5 +1,6 @@
 """GitHub release transport. Never print stderr, URLs, tokens or proxy values."""
 import datetime
+from collections import deque
 import hashlib
 import json
 import os
@@ -39,11 +40,34 @@ PATHS = {}
 ERRORS = {}
 
 
-def remember(stage, direct, ok):
+HISTORY = deque(maxlen=128)
+HOLD = {}
+RATE_UNTIL = 0
+
+
+def telemetry():
+    result = dict(recovered=sum(1 for _,ok,_,retry,_ in HISTORY if ok and retry),
+                  timeouts=sum(1 for *_,reason in HISTORY if reason=="timeout"))
+    for route in ("default","direct"):
+        rows = [r for r in HISTORY if r[0]==route]
+        good = [r[2] for r in rows if r[1]]
+        result[route+"_total"] = len(rows)
+        result[route+"_ok"] = len(good)
+        if good:
+            result[route+"_ms"] = round(sum(good)/len(good))
+    return result
+
+
+def remember(stage, direct, ok, elapsed=0):
     now = time.monotonic()
     key = stage, direct
     score, ts = PATHS.get(key,(.5,0))
-    PATHS[key] = (.7*(score if now-ts<900 else .5)+.3*int(ok),now)
+    value = max(.55,1-elapsed/30) if ok else 0
+    PATHS[key] = (.7*(score if now-ts<900 else .5)+.3*value,now)
+    if direct:
+        failures,_ = HOLD.get(stage,(0,0))
+        failures = 0 if ok else (failures if now-ts<900 else 0)+1
+        HOLD[stage] = (failures,now+300 if failures>=2 else 0)
 
 
 def prefer_direct(stage):
@@ -51,7 +75,12 @@ def prefer_direct(stage):
     def score(direct):
         value, ts = PATHS.get((stage,direct),(.5,0))
         return value if now-ts<900 else .5
-    return score(True) > score(False)+.1
+    _,until = HOLD.get(stage,(0,0))
+    # Use a single read-only control request as a recovery probe after cooling down.
+    if until and now>=until and stage in ("privacy","metadata"):
+        HOLD[stage]=(0,0)
+        return True
+    return until<=now and score(True) > score(False)+.1
 
 
 def run(stage, args, end, *, uploaded=None):
@@ -77,13 +106,18 @@ def run(stage, args, end, *, uploaded=None):
         child = {k:v for k,v in env.items() if not direct or k.lower() not in
                  ("https_proxy","http_proxy","all_proxy")}
         route = "direct" if direct else "default"
+        tick = time.monotonic()
         try:
-            limit = 35 if stage in ("upload","download") else 12
+            limit = 35 if stage in ("upload","download") else (7 if direct else 12)
             if stage=="download" and can_switch and attempt==1:
                 limit = 22  # leave time for both an alternate path and a return attempt
             result = subprocess.check_output(["gh", *args], env=child, stderr=subprocess.PIPE,
                                              timeout=min(limit,remaining))
-            remember(stage,direct,True)
+            elapsed = time.monotonic()-tick
+            HISTORY.append((route,True,round(1000*elapsed),attempt>1,""))
+            remember(stage,direct,True,elapsed)
+            if stage in ("privacy","metadata") and (elapsed>4 or attempt>1):
+                log("latency",stage=stage,route=route,ms=round(1000*elapsed))
             ERRORS[stage] = 0
             if stage == "upload":
                 log("upload_timing",route=route,seconds=round(time.monotonic()-started,2),attempt=attempt)
@@ -92,6 +126,7 @@ def run(stage, args, end, *, uploaded=None):
             return result
         except (subprocess.CalledProcessError,subprocess.TimeoutExpired) as exc:
             reason = classify(exc)
+            HISTORY.append((route,False,round(1000*(time.monotonic()-tick)),attempt>1,reason))
             log("failure", stage=stage, attempt=attempt, route=route, reason=reason)
             ERRORS[stage] = ERRORS.get(stage,0)+1
             if ERRORS[stage] in (3,6) or ERRORS[stage]%12==0:
@@ -104,10 +139,31 @@ def run(stage, args, end, *, uploaded=None):
             if can_switch and (reason in ("network","dns","proxy","timeout","http_502","http_503","http_504")
                                or (direct and reason=="cli_error")):
                 remember(stage,direct,False)
-                direct = not direct
+                # Retry a transient control-plane timeout on the known path first.
+                if direct:
+                    direct = False
+                elif not (stage in ("privacy","metadata") and attempt==1 and reason=="timeout"):
+                    direct = HOLD.get(stage,(0,0))[1]<=time.monotonic()
 
 
 def transfer(repo, path, upload=False, previous=None, *, downloads=False):
+    global RATE_UNTIL
+    if time.monotonic()<RATE_UNTIL:
+        raise TimeoutError("Relay rate limit cooldown")
+    try:
+        return _transfer(repo,path,upload,previous,downloads=downloads)
+    except subprocess.CalledProcessError as exc:
+        if classify(exc)=="rate_limit":
+            raw=(exc.stderr or b"").decode("utf8","replace")
+            delay=re.search(r"(?im)^retry-after:\s*(\d{1,8})\s*$",raw)
+            reset=re.search(r"(?im)^x-ratelimit-reset:\s*(\d{10})\s*$",raw)
+            wait=max(60,int(delay[1]) if delay else 0,int(reset[1])-time.time() if reset else 0)
+            RATE_UNTIL=time.monotonic()+wait
+            log("cooldown",seconds=round(wait))
+        raise
+
+
+def _transfer(repo, path, upload=False, previous=None, *, downloads=False):
     if not re.fullmatch(r"[A-Za-z0-9_-]+/[A-Za-z0-9_.-]+",repo) or not os.getenv("REGION_TOKEN"):
         raise ValueError("Configure REGION_REPO and REGION_TOKEN")
     end = time.monotonic()+65

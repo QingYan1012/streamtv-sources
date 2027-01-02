@@ -485,7 +485,7 @@ def node_once(repo, workers, last, folder, region="domestic"):
         bucket = sync.classify_cn_bucket(entry)
         return bucket if bucket in ("local","satellite","cctv") else "other"
     sample_hits = probe_tuning.stratified(request["items"],result["hits"],classify)
-    result["tuning"] = dict(stats.get("probe_tuning",{}), seconds=seconds, exit=exit_status,
+    result["tuning"] = dict(stats.get("probe_tuning",{}), seconds=seconds, exit=exit_status, version=7, relay=relay_transport.telemetry(),
                             feedback=stats.get("probe_feedback",{}),
                             strata=dict(collections.Counter(classify(request["items"][h[0]]) for h in sample_hits)))
     relay_transport.log("concurrency",job=job,peak=result["tuning"].get("peak",0),
@@ -626,7 +626,7 @@ def combine(root, previous, rows, foreign, domestic=None, *, stages=None, hongko
                         "pass_pct": engine.percent(len(hits), len(data["checked"])),
                         "rolling": history_stats,
                         "failures": {k:v for k,v in data.get("failures", {}).items()
-                                     if k in ("dns","timeout","network","media","http","empty","host_skip","segment","other","region_or_legal","access_denied","restricted_media")
+                                     if k in ("dns","dns_hold","tls","restricted","timeout","network","media","http","empty","host_skip","segment","other","region_or_legal","access_denied","restricted_media")
                                      and type(v) is int and 0 <= v <= LIMIT},
                         "sample": data.get("sample", {})}
     votes = collections.Counter(rows[i][1] for hits, _ in valid.values() for i in hits)
@@ -669,7 +669,7 @@ def combine(root, previous, rows, foreign, domestic=None, *, stages=None, hongko
         audit["channels_total"] = len({sync.normalize_name(r[0]) for r in rows[:audit.get("scheduled") or len(rows)]})
         audit["decode_failed"] = max(0,domestic.get("sample",{}).get("attempts",0)-domestic.get("sample",{}).get("decoded",0))
         audit["failures"] = {k:v for k,v in domestic.get("failures",{}).items()
-                             if k in ("dns","network","timeout","http","segment","media","host_skip","empty","access_denied")
+                             if k in ("dns","dns_hold","tls","restricted","network","timeout","http","segment","media","host_skip","empty","access_denied")
                              and type(v) is int and 0<=v<=LIMIT}
     print("Domestic receipt",json.dumps(status["domestic_receipt"]),flush=True)
     status["retest"] = foreign.get("retest", {})

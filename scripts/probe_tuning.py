@@ -21,7 +21,7 @@ def defer_host(losses,tier,url):
 def next_width(ceiling, speed, reason, signals, n, hits):
     if reason in ("network", "timeout", "anomaly"):
         return max(ceiling//2, min(speed, 3*ceiling//4))
-    if n >= 128 and hits >= n*.35 and sum(signals[k] for k in ("timeout","network","dns")) <= .18*n:
+    if n >= 128 and hits >= n*.35 and sum(signals.get(k,0) for k in ("timeout","network","dns","tls")) <= .18*n:
         return min(ceiling,speed+max(1,ceiling//16))
     return min(ceiling,speed)
 
@@ -127,6 +127,16 @@ def public_tuning(data):
             result[k]=data[k]
     if data.get("exit") in ("cn","outside","unknown"):
         result["exit"]=data["exit"]
+    if data.get("version")==7:
+        result["version"]=7
+    for field,keys in (("network",("dns_total","dns_ok","dns_cached","dns_recovered","dns_timeout",
+                                  "tcp_total","tcp_ok","tls_total","tls_ok","host_deferred","host_trial",
+                                  "host_recovered","extra_channels")),
+                       ("relay",("default_total","default_ok","direct_total","direct_ok","default_ms",
+                                 "direct_ms","recovered","timeouts"))):
+        values=data.get(field)
+        if isinstance(values,dict):
+            result[field]={k:values[k] for k in keys if type(values.get(k)) is int and 0<=values[k]<=2000000}
     rescue = data.get("rescue")
     if isinstance(rescue,dict):
         result["rescue"] = {k:rescue[k] for k in ("triggered","checked","recovered","additional","retries")

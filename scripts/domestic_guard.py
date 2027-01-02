@@ -119,7 +119,14 @@ def run(request,items,seconds,limit,api):
     if not rescue and not regular:
         return ok,stats
     # Share the final window among hosts. Even if no shrinkage, use it for uncovered routes.
-    queue = rescue+regular
+    # Cover missing channels before spending the rest of the window on duplicate addresses.
+    represented = {api.normalize_name(e.name) for e in ok}
+    first,duplicates = [],[]
+    for entry in regular:
+        key = api.normalize_name(entry.name)
+        (duplicates if key in represented else first).append(entry)
+        represented.add(key)
+    queue = rescue+first+duplicates
     for e in queue:
         e._probe_tier = 0 if e.url in historical["domestic_stable"] else 1
     engine.spread_hosts(queue,256)
@@ -140,6 +147,9 @@ def run(request,items,seconds,limit,api):
     items.extend(added)
     ok.extend(extra)
     tune = stats["probe_tuning"]
+    tune["network"] = dict(Counter(tune.get("network",{}))+budget.metrics)
+    tune["network"]["extra_channels"] = len({api.normalize_name(e.name) for e in extra}-
+        {api.normalize_name(e.name) for e in ok[:len(ok)-len(extra)]})
     duration = max(0,time.monotonic()-started)
     primary = max(0,started-(end-seconds))
     import probe_tuning

@@ -604,6 +604,27 @@ function renderMatrixCards() {
       (info.cross_passed == null ? "" : " · 跨区通过 "+info.cross_passed) +
       (info.checked ? " · 优选频道 "+(cats[key]?.channels??"—")+" · 稳定线路 "+(cats[key+"_stable"]?.streams??"—") : "") + " · 北京时间 " + date;
   }).join("\n");
+  const receipt = statusObj.domestic_receipt || {};
+  const tuning = receipt.tuning || {};
+  if (tuning.version === 7 && tuning.network) {
+    const net = tuning.network, relay = tuning.relay || {};
+    const ratio = (obj,k) => {
+      const total = obj[k+"_total"], ok = obj[k+"_ok"] || 0;
+      return total ? ok+"/"+total+" ("+(100*ok/total).toFixed(1)+"%)" : "—";
+    };
+    const summary = [
+      "内地 r7 · DNS "+ratio(net,"dns")+" · TCP "+ratio(net,"tcp")+" · TLS "+ratio(net,"tls"),
+      "DNS 缓存跳过 "+(net.dns_cached||0)+" · 主机恢复 "+(net.host_recovered||0)+"/"+(net.host_trial||0)+
+        " · 线路覆盖 "+(receipt.coverage_pct??"—")+"% · 频道覆盖 "+(receipt.channels_checked||0)+"/"+(receipt.channels_total||0),
+      "主机跳过 "+(net.host_deferred||0)+" · 主动降频 "+(tuning.host_adjustments?.deferred||0)+
+        " · DNS 重试恢复 "+(net.dns_recovered||0)+" · DNS 超时 "+(net.dns_timeout||0),
+      "峰值并发 "+(tuning.peak??"—")+" · 平均并发 "+(tuning.mean_x100==null?"—":tuning.mean_x100/100)+
+        " · 历史补测恢复 "+(tuning.rescue?.recovered||0)+" · 补测新增频道 "+(net.extra_channels||0),
+      "中继最近最多 128 次请求 · 默认 "+ratio(relay,"default")+" · 直连 "+ratio(relay,"direct")+
+        " · 重试恢复 "+(relay.recovered||0)+" · 超时 "+(relay.timeouts||0)
+    ];
+    document.getElementById("regionSummary").textContent += "\n"+summary.join("\n");
+  }
   const regional = [
     ["playlists/hongkong","香港优选","香港出口独立检测"],
     ["playlists/hongkong_hq","香港高清","香港通过的高清或高码率线路"],

@@ -5,6 +5,7 @@ import asyncio, multiprocessing, os, time, urllib.parse
 import collections, concurrent.futures, datetime as dt, functools, html, json, pathlib, re, urllib.request, zlib
 
 import probe_tuning
+import network_health
 
 TS_PKT, TS_SYNC = 188, 0x47
 
@@ -1036,6 +1037,7 @@ class ProbeBudget:
         self.dispatched = []
         self.losses = collections.Counter()
         self.network_detail = collections.Counter()
+        self.metrics = collections.Counter()
         self.unreached = set()
         self.blocked_routes = set()
         self.review_routes = {}
@@ -1053,13 +1055,16 @@ def failed_probe(entry, exc, budget):
     import socket
     if budget:
         kind = ("host_skip" if str(exc) == "dead host" else
+                "dns_hold" if isinstance(exc,network_health.Deferred) else
+                "tls" if isinstance(exc,network_health.HandshakeError) else
+                "restricted" if isinstance(exc,PermissionError) else
                 "timeout" if isinstance(exc, TimeoutError) else
                 "dns" if isinstance(exc, socket.gaierror) else
                 "network" if isinstance(exc, OSError) else "other")
         if getattr(budget,"mainland",False):
-            if kind=="host_skip":
+            if kind in ("host_skip","dns_hold","restricted"):
                 budget.unreached.add(entry.url)
-            elif kind in ("timeout","network","dns"):
+            elif kind in ("timeout","network","tls"):
                 host = urllib.parse.urlsplit(entry.url).hostname
                 budget.losses[host] += 1
                 if kind=="network":
@@ -1068,7 +1073,7 @@ def failed_probe(entry, exc, budget):
                                   getattr(exc,"winerror",None) or getattr(exc,"errno",None),"other")
                     budget.network_detail[detail] += 1
         budget.failures[kind] += 1
-        if kind in ("timeout", "network", "dns") and len(budget.timeouts) < budget.retry_limit:
+        if kind in ("timeout", "network", "dns","tls") and len(budget.timeouts) < budget.retry_limit:
             budget.timeouts.append(entry.url)
     return entry, False
 
@@ -1083,7 +1088,7 @@ def adapt_probe(workers, speed, base, current, n, hits, failures, remaining):
     """React to transport congestion, never treat an HTTP rejection as a timeout."""
     if n < 64:
         return speed, current, "small"
-    lost = (failures["network"] + failures["dns"]) / n
+    lost = (failures["network"] + failures["dns"] + failures.get("tls",0)) / n
     slow = failures["timeout"] / n
     floor = max(1, workers // 2)
     if lost >= .25:
@@ -1149,12 +1154,13 @@ def _run_partition(task):
             if len(budget.dispatched) == before:
                 budget.dispatched.extend(e.url for e in chunk[:n])
             delta = budget.failures - previous
-            transport = delta["dns"] + delta["network"] + delta["timeout"]
-            anomalous = n >= 128 and len(found) < n * .005 and (transport > 0 or not delta)
-            speed, current, reason = adapt_probe(workers, speed, timeout, current, n, len(found),
+            transport = delta["dns"] + delta["network"] + delta["timeout"] + delta["tls"]
+            attempted_count = max(0,n-delta["host_skip"]-delta["dns_hold"]-delta["restricted"])
+            anomalous = attempted_count >= 128 and len(found) < attempted_count * .005 and (transport > 0 or not delta)
+            speed, current, reason = adapt_probe(workers, speed, timeout, current, attempted_count, len(found),
                                                  delta, cutoff-time.monotonic())
             if mainland:
-                speed = probe_tuning.next_width(workers,widths[-1] if reason=="clear" else speed,reason,delta,n,len(found))
+                speed = probe_tuning.next_width(workers,widths[-1] if reason=="clear" else speed,reason,delta,attempted_count,len(found))
             feedback[reason] += 1
             left = max(0, retry_cap - retry.started - len(pending))
             if left and retry.deadline > time.monotonic() and (anomalous or budget.timeouts):
@@ -1162,7 +1168,7 @@ def _run_partition(task):
                     await asyncio.sleep(1)
                 seen = {e.url for e in found}
                 slow = set(budget.timeouts)
-                attempted = set(budget.dispatched[before:])
+                attempted = set(budget.dispatched[before:])-budget.unreached
                 candidates = [e for e in chunk if e.url in attempted and e.url not in seen and
                               (e.url in slow or anomalous)]
                 limit = min(left, max(4, n // (20 if anomalous else 60)))
@@ -1187,7 +1193,7 @@ def _run_partition(task):
     dispatched = [u for u in budget.dispatched if u not in budget.unreached or u in reached]
     for key,count in budget.network_detail.items():
         budget.hosts.adjustments["network_"+key] += count
-    return passed, dispatched, retry.started, recovered, budget.failures, budget.blocked_routes | retry.blocked_routes, budget.review_routes | retry.review_routes, feedback, widths, budget.hosts.adjustments, budget.activity
+    return passed, dispatched, retry.started, recovered, budget.failures, budget.blocked_routes | retry.blocked_routes, budget.review_routes | retry.review_routes, feedback, widths, budget.hosts.adjustments, budget.activity, budget.metrics+retry.metrics
 
 
 def probe_window(count, workers):
@@ -1254,7 +1260,9 @@ def run_probes(entries, probe, timeout, workers, deadline, *, mainland=False):
     feedback = collections.Counter()
     widths, adjustments = [], collections.Counter()
     activity = []
-    for ok, dispatched, retries, saved, errors, blocked, review, signals, samples, counts, events in results:
+    network = collections.Counter()
+    for ok, dispatched, retries, saved, errors, blocked, review, signals, samples, counts, events, metrics in results:
+        network.update(metrics)
         if events:
             activity.extend(events)
         widths.append(samples)
@@ -1276,7 +1284,7 @@ def run_probes(entries, probe, timeout, workers, deadline, *, mainland=False):
         return dict(collections.Counter(("priority","normal","low")[getattr(e,"_probe_tier",1)]
                                         for e in items))
     stats["probe_feedback"] = dict(feedback)
-    stats["probe_tuning"] = dict(host_adjustments=dict(adjustments),
+    stats["probe_tuning"] = dict(host_adjustments=dict(adjustments),network=dict(network),
         **probe_tuning.activity_stats(activity),
         workers_by_partition=widths if mainland else [],
         initial=sum(w[0] for w in widths if w), ceiling=sum(t[3] for t in tasks))

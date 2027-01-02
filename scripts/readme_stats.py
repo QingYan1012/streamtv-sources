@@ -353,6 +353,22 @@ def quality(status, t, root=None):
     receipt = status.get("domestic_receipt",{})
     if receipt:
         tuning = receipt.get("tuning",{})
+        net = tuning.get("network",{})
+        relay = tuning.get("relay",{})
+        def metric(group,key):
+            n = group.get(key+"_total",0)
+            ok = group.get(key+"_ok",0)
+            return f"{ok:,}/{n:,} ({ok/n:.1%})" if n else "—"
+        if net:
+            result.append(t("内地网络实测|Mainland network|国内ネットワーク|중국 본토 네트워크")+" · "+
+                          " · ".join(k.upper()+" "+metric(net,k) for k in ("dns","tcp","tls")))
+            result.append(t("DNS 缓存跳过 / 主机恢复 / 补测新增频道|DNS holds / host recovery / extra channels|DNS 保留 / ホスト復旧 / 追加チャンネル|DNS 보류 / 호스트 복구 / 추가 채널")
+                          +f" · {net.get('dns_cached',0)} / {net.get('host_recovered',0)}∕{net.get('host_trial',0)} / {net.get('extra_channels',0)}")
+            result.append(t("主机跳过 / 降频 / DNS 重试恢复|Host skips / deferred / DNS recoveries|ホスト保留 / 頻度低減 / DNS 復旧|호스트 건너뜀 / 보류 / DNS 복구")
+                          +f" · {net.get('host_deferred',0)} / {tuning.get('host_adjustments',{}).get('deferred',0)} / {net.get('dns_recovered',0)}")
+        if relay:
+            result.append(t("中继最近 128 次请求以内 · 默认 / 直连 / 重试恢复|Relay up to 128 requests · default / direct / recovered|中継直近128件以内 · 通常 / 直接 / 復旧|중계 최근 최대 128건 · 기본 / 직접 / 복구")
+                          +" · "+metric(relay,"default")+" / "+metric(relay,"direct")+f" / {relay.get('recovered',0)}")
         peak = tuning.get("peak","—")
         mean = str(tuning["mean_x100"]/100) if "mean_x100" in tuning else "—"
         age = receipt.get("age_at_slot_seconds")
