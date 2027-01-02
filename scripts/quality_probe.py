@@ -72,6 +72,38 @@ def choose(api,batch,entries):
     return selected
 
 
+def recheck_new(api,batch,entries,deadline):
+    """Verify new channel representatives with a new pool, within the slot budget."""
+    if not os.getenv("STREAMTV_STAGE") or not batch.hosts:
+        return entries
+    remaining = min(40,deadline-time.monotonic()-12)
+    if remaining < 14:
+        return entries
+    candidates = {}
+    by_host = Counter()
+    for entry in entries:
+        key = api.normalize_name(entry.name)
+        if key in batch.hosts or key in candidates or api.is_adult_entry(entry) or api.is_ad_entry(entry):
+            continue
+        host = urlsplit(entry.url).hostname
+        if by_host[host]>=12:
+            continue
+        candidates[key] = entry
+        by_host[host]+=1
+        if len(candidates)>=768:
+            break
+    if not candidates:
+        return entries
+    import copy
+    budget = engine.ProbeBudget(time.monotonic()+remaining-10)
+    checked = asyncio.run(api.probe_streams_async([copy.copy(e) for e in candidates.values()],
+                          timeout=3,concurrency=64,log_progress=False,budget=budget))
+    confirmed = {e.url for e in checked}
+    failed = set(budget.dispatched)-confirmed
+    batch.summary["new_recheck"] = dict(checked=len(budget.dispatched),confirmed=len(confirmed),withheld=len(failed))
+    return [entry for entry in entries if entry.url not in failed]
+
+
 def sample(api,batch,entries,deadline):
     batch.media={}
     batch.deep={}

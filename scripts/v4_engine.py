@@ -1017,6 +1017,8 @@ async def scan_lanes(entries, pool, probe_one, timeout, concurrency, budget, log
             if memory:
                 memory.observe(host,getattr(entry,"latency_ms",None),ok,time.monotonic()-start)
             if ok:
+                if getattr(budget,"mainland",False):
+                    budget.losses.pop(urllib.parse.urlsplit(item.url).hostname,None)
                 healthy.append(entry)
             done += 1
             if log_progress and (done % 2500 == 0 or done == total):
@@ -1032,6 +1034,9 @@ class ProbeBudget:
         self.started = 0
         self.retry_limit = retry_limit
         self.dispatched = []
+        self.losses = collections.Counter()
+        self.network_detail = collections.Counter()
+        self.unreached = set()
         self.blocked_routes = set()
         self.review_routes = {}
         self.timeouts = []
@@ -1051,6 +1056,17 @@ def failed_probe(entry, exc, budget):
                 "timeout" if isinstance(exc, TimeoutError) else
                 "dns" if isinstance(exc, socket.gaierror) else
                 "network" if isinstance(exc, OSError) else "other")
+        if getattr(budget,"mainland",False):
+            if kind=="host_skip":
+                budget.unreached.add(entry.url)
+            elif kind in ("timeout","network","dns"):
+                host = urllib.parse.urlsplit(entry.url).hostname
+                budget.losses[host] += 1
+                if kind=="network":
+                    detail = {10061:"refused",111:"refused",61:"refused",10054:"reset",104:"reset",54:"reset",
+                              10051:"unreachable",10065:"unreachable",101:"unreachable",113:"unreachable"}.get(
+                                  getattr(exc,"winerror",None) or getattr(exc,"errno",None),"other")
+                    budget.network_detail[detail] += 1
         budget.failures[kind] += 1
         if kind in ("timeout", "network", "dns") and len(budget.timeouts) < budget.retry_limit:
             budget.timeouts.append(entry.url)
@@ -1089,8 +1105,10 @@ def _run_partition(task):
     cutoff = deadline - 2 * timeout
     budget = ProbeBudget(cutoff, retry_cap)
     budget.hosts = probe_tuning.Hosts()
+    budget.mainland = mainland
     widths = []
     retry = ProbeBudget(cutoff - 6)
+    retry.mainland = mainland
     budget.activity = retry.activity = [] if mainland else None
     feedback = collections.Counter()
 
@@ -1104,6 +1122,19 @@ def _run_partition(task):
             if time.monotonic() >= cutoff:
                 break
             chunk = entries[pos:pos+size]
+            if mainland:
+                # Only thin redundant cold hosts after sustained transport errors.
+                # Never count deferred routes as measured, always retain periodic sentinels.
+                selected = []
+                for e in chunk:
+                    host = urllib.parse.urlsplit(e.url).hostname
+                    if probe_tuning.defer_host(budget.losses[host],getattr(e,"_probe_tier",1),e.url):
+                        budget.hosts.adjustments["deferred"] += 1
+                    else:
+                        selected.append(e)
+                if not selected:
+                    continue
+                chunk = selected
             widths.append(speed)
             before = budget.started
             previous = budget.failures.copy()
@@ -1152,7 +1183,11 @@ def _run_partition(task):
         return passed, recovered
 
     passed, recovered = asyncio.run(scan())
-    return passed, budget.dispatched, retry.started, recovered, budget.failures, budget.blocked_routes | retry.blocked_routes, budget.review_routes | retry.review_routes, feedback, widths, budget.hosts.adjustments, budget.activity
+    reached = {e.url for e in passed}
+    dispatched = [u for u in budget.dispatched if u not in budget.unreached or u in reached]
+    for key,count in budget.network_detail.items():
+        budget.hosts.adjustments["network_"+key] += count
+    return passed, dispatched, retry.started, recovered, budget.failures, budget.blocked_routes | retry.blocked_routes, budget.review_routes | retry.review_routes, feedback, widths, budget.hosts.adjustments, budget.activity
 
 
 def probe_window(count, workers):

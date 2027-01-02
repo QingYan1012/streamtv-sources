@@ -363,10 +363,21 @@ def quality(status, t, root=None):
         result.append(t("领取 / 有效回传 / 采用|Pickup / return / adoption|受取 / 返信 / 採用|수신 / 회신 / 적용")
             +" · "+" / ".join("—" if x is None else "✓" if x else "×" for x in
                               (receipt.get("downloads"),receipt.get("returned"),receipt.get("accepted"))))
+        if receipt.get("channels_total"):
+            result.append(t("独立频道检测覆盖|Unique channels tested|検査済みチャンネル|검사 채널")
+                          +f" · {receipt['channels_checked']:,}/{receipt['channels_total']:,} ({receipt['channels_checked']/receipt['channels_total']:.1%})")
         if receipt.get("failures"):
             result.append(t("国内失败分布|Domestic failures|国内失敗内訳|국내 실패 원인")+" · "+
                 " / ".join(f"{k} {v}" for k,v in sorted(receipt["failures"].items()))+
                 f" / decode {receipt.get('decode_failed',0)}")
+    guard = status.get("domestic_guard",{})
+    if guard:
+        rescue = guard.get("rescue",{})
+        result.append(t("历史线路补测 / 重新通过 / 新覆盖|Historical checks / recovered / extra coverage|再検査 / 復旧 / 追加検査|재검사 / 복구 / 추가 검사")
+                      +" · "+" / ".join(str(rescue.get(k,"—")) for k in ("checked","recovered","additional")))
+        if guard.get("below"):
+            result.append("> ⚠️ "+t("较上轮减少至少 20%|Down at least 20%|前回比20%以上減|이전 대비 20% 이상 감소")
+                          +" · "+", ".join(f"{k} {guard['before'][k]} → {guard['after'][k]}" for k in guard["below"]))
     if local.get("state") != "ready":
         alert = {"rejected":"国内回传未达质量门槛|Domestic result rejected|国内結果が基準未満|국내 결과 기준 미달",
                  "not_collected":"未观察到国内节点领取本轮候选，沿用可用历史订阅|No domestic pickup observed. Previous feeds retained where available.|国内受取未確認。前回分を維持|국내 수신 미확인. 이전 결과 유지",

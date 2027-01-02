@@ -11,6 +11,13 @@ def scan_seconds(request, now):
     return int(min(2100, end-now-205))
 
 
+def defer_host(losses,tier,url):
+    if tier==0 or losses<12:
+        return False
+    import hashlib
+    return hashlib.blake2s(url.encode(),digest_size=1).digest()[0] % 4 != 0
+
+
 def next_width(ceiling, speed, reason, signals, n, hits):
     if reason in ("network", "timeout", "anomaly"):
         return max(ceiling//2, min(speed, 3*ceiling//4))
@@ -110,7 +117,7 @@ def public_tuning(data):
         return type(x) is int and 0 <= x <= 120000
     result = {k:data[k] for k in ("initial","ceiling","seconds") if number(data.get(k))}
     for key,allowed in (("feedback",("clear","steady","small","anomaly","network","timeout")),
-                        ("host_adjustments",("slow_backup","fast")),
+                        ("host_adjustments",("slow_backup","fast","deferred","network_refused","network_reset","network_unreachable","network_other")),
                         ("strata",("cctv","local","satellite","other"))):
         group = data.get(key)
         if isinstance(group,dict):
@@ -120,6 +127,10 @@ def public_tuning(data):
             result[k]=data[k]
     if data.get("exit") in ("cn","outside","unknown"):
         result["exit"]=data["exit"]
+    rescue = data.get("rescue")
+    if isinstance(rescue,dict):
+        result["rescue"] = {k:rescue[k] for k in ("triggered","checked","recovered","additional","retries")
+                            if number(rescue.get(k))}
     widths=data.get("workers_by_partition")
     if isinstance(widths,list):
         result["workers_by_partition"] = [[v for v in w[:256] if number(v) and v<=64]

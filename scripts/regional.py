@@ -20,6 +20,7 @@ import time
 import v4_engine as engine
 import channel_guard
 import joint_probe
+import domestic_guard
 import relay_transport
 import probe_tuning
 
@@ -223,7 +224,7 @@ def relay(repo, path, upload=False, previous=None, *, downloads=False):
     return relay_transport.transfer(repo, path, upload, previous, downloads=downloads)
 
 
-def snapshot(entries, probe_fn, timeout, workers, deadline, adult, domestic_memory=()):
+def snapshot(entries, probe_fn, timeout, workers, deadline, adult, domestic_memory=(), batch=None):
     """Hook at the last point before overseas testing, not after overseas filtering."""
     dest = os.getenv("STREAMTV_STAGE")
     if not dest:
@@ -238,10 +239,14 @@ def snapshot(entries, probe_fn, timeout, workers, deadline, adult, domestic_memo
                                          joint_probe.weak_domestic(Path.cwd(),now), now//21600, policy,
                                          probe_tuning.uncovered(Path.cwd(),now))
     rows = [[e.name, e.url, e.group, e.tvg_id, e.tvg_logo] for e in arranged]
+    recovery = domestic_guard.prior_candidates(batch.root,rows,policy,sync) if batch is not None else {}
     save(root / "local.gz", rows)
-    save(root / REQUEST, {"return_by": int(os.getenv("STREAMTV_RETURN_BY") or 0), "domestic_policy": policy, "hongkong_enabled": os.getenv("HK_NODE_ENABLED") == "true", "id": os.environ["STREAMTV_JOB"], "time": int(time.time()),
+    save(root / REQUEST, {"return_by": int(os.getenv("STREAMTV_RETURN_BY") or 0), "domestic_policy": policy, "recovery": recovery, "hongkong_enabled": os.getenv("HK_NODE_ENABLED") == "true", "id": os.environ["STREAMTV_JOB"], "time": int(time.time()),
                           "slot": int(os.getenv("STREAMTV_SLOT") or 0), "items": [r[:3] for r in rows]})
     passed, stats = engine.run_probes(entries, probe_fn, timeout, workers, deadline)
+    if batch is not None:
+        import quality_probe
+        passed = quality_probe.recheck_new(sync,batch,passed,deadline)
     counts = collections.Counter(src for e in entries for src in (e.source_urls or [e.source_url]) if src)
     ok = collections.Counter(src for e in passed for src in (e.source_urls or [e.source_url]) if src)
     for src, n in counts.items():
@@ -467,9 +472,14 @@ def node_once(repo, workers, last, folder, region="domestic"):
         return asset
     limit = min(workers,64 if region=="domestic" else 32)
     relay_transport.log("probing",region=region,job=job,candidates=len(items),ceiling=limit,seconds=seconds)
-    ok, stats = engine.run_probes(items, sync.probe_streams_async, 4, limit, time.monotonic()+seconds,
-                                  mainland=region=="domestic" and limit>48)
+    if region=="domestic":
+        ok,stats = domestic_guard.run(request,items,seconds,limit,sync)
+    else:
+        ok,stats = engine.run_probes(items,sync.probe_streams_async,4,limit,time.monotonic()+seconds)
     result = measure(request["items"], items, ok, sync.is_adult_entry)
+    if region=="domestic":
+        rescue = stats.get("probe_tuning",{}).get("rescue",{})
+        relay_transport.log("rescue",job=job,**rescue)
     def classify(row):
         entry = sync.ChannelEntry(*row[:3])
         bucket = sync.classify_cn_bucket(entry)
@@ -651,8 +661,12 @@ def combine(root, previous, rows, foreign, domestic=None, *, stages=None, hongko
     channel_guard.clean_retained(root,status,PACKS+STABLE+HK_PACKS,sync,engine)
     channel_guard.finish(root,status,sync,engine)
     joint_probe.receipt(status, stages, domestic, valid, foreign)
+    domestic_guard.audit(root,status,previous)
     if domestic:
         audit = status["domestic_receipt"]
+        indices = domestic["checked"]
+        audit["channels_checked"] = len({sync.normalize_name(rows[i][0]) for i in indices})
+        audit["channels_total"] = len({sync.normalize_name(r[0]) for r in rows[:audit.get("scheduled") or len(rows)]})
         audit["decode_failed"] = max(0,domestic.get("sample",{}).get("attempts",0)-domestic.get("sample",{}).get("decoded",0))
         audit["failures"] = {k:v for k,v in domestic.get("failures",{}).items()
                              if k in ("dns","network","timeout","http","segment","media","host_skip","empty","access_denied")
